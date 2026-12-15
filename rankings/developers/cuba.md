@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1217,7 +1217,7 @@
 | 567 | [Frank Orlando](https://github.com/fomenendez) <sub>&#64;fomenendez</sub> | **5** | 0 | <sub>Habana, Cuba</sub> |
 | 568 | [Eduin Garcia Cordero](https://github.com/eduinlight) <sub>&#64;eduinlight</sub> | **4** | 115 | <sub>Manzanillo - Cuba</sub> |
 | 569 | [Jose Carlos](https://github.com/jcmsbits) <sub>&#64;jcmsbits</sub> | **4** | 49 | <sub>Cuba</sub> |
-| 570 | [Juseph Ortiz Reyes](https://github.com/Yusei-0) <sub>&#64;Yusei-0</sub> | **4** | 43 | <sub>Havana, Cuba</sub> |
+| 570 | [Juseph Ortiz Reyes](https://github.com/Yusei-0) <sub>&#64;Yusei-0</sub> | **4** | 45 | <sub>Havana, Cuba</sub> |
 | 571 | [Leudis Estrada González](https://github.com/LeudiX) <sub>&#64;LeudiX</sub> | **4** | 40 | <sub>Havana, Cuba</sub> |
 | 572 | [Victor Ricardo Díaz](https://github.com/victorricardo) <sub>&#64;victorricardo</sub> | **4** | 39 | <sub>La Habana. Cuba</sub> |
 | 573 | [Daniel Muñiz](https://github.com/dmuniz41) <sub>&#64;dmuniz41</sub> | **4** | 36 | <sub>Havana, Cuba</sub> |

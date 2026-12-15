@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 24</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,157 +570,157 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/Kaissanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaissanes/DEI-StudyBloom"><b>Kaissanes/DEI-StudyBloom</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/Kaissanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaissanes/safarloc"><b>Kaissanes/safarloc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Twig</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Analyse-resultats-bac-2023-ngazidja--Comores-"><b>Kymhd/Analyse-resultats-bac-2023-ngazidja--Comores-</b></a><br><sub>Ce dépôt contient un programme Python qui permet de gérer les données CSV des résultats du baccalauréat 2023 aux Comore…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Apprendre-coder-avec-python-FUN-MOOC"><b>Kymhd/Apprendre-coder-avec-python-FUN-MOOC</b></a><br><sub>MOOC, apprendre à coder avec python, proposé par France Université Numérique (FUN).</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Challenges"><b>Kymhd/Challenges</b></a><br><sub>Codewars challenge,</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur"><b>Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur</b></a><br><sub>Ce programme a pour objectif de simuler le processus d’inscription des étudiants à l’Université des Comores (UDC), dans…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/dowload-youtube-video-with-python"><b>Kymhd/dowload-youtube-video-with-python</b></a><br><sub>juste two lines of code in python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/kymhd"><b>Kymhd/kymhd</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Meta_Front-End_Developer_Certificat_Professionnel"><b>Kymhd/Meta&#95;Front-End&#95;Developer&#95;Certificat&#95;Professionnel</b></a><br><sub>Meta Front-End Developer Certificat Professionnel, est une Formation proposée par Meta via Coursera, elle vise à donner…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/pythonProject1"><b>Kymhd/pythonProject1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Kymhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kymhd/Tutorial-python"><b>Kymhd/Tutorial-python</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/LaGuildeInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaGuildeInteractive/scenario-dataset"><b>LaGuildeInteractive/scenario-dataset</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/LaGuildeInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaGuildeInteractive/script-generation"><b>LaGuildeInteractive/script-generation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/cookbook-app"><b>linkhousni/cookbook-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/listbook"><b>linkhousni/listbook</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/scorevb"><b>linkhousni/scorevb</b></a><br><sub>Gestion du score sur le jeu de questions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/m-abz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-abz/School_Management"><b>m-abz/School&#95;Management</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/cv"><b>maanrouf/cv</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/divers"><b>maanrouf/divers</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/maanrouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maanrouf/fil_rouge1.md"><b>maanrouf/fil&#95;rouge1.md</b></a><br><sub>Mooc Afrique Innovation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mymouzioini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mymouzioini/MOHAMEDIAS.sarlu"><b>mymouzioini/MOHAMEDIAS.sarlu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/mymouzioini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mymouzioini/playground-8rbcevh0"><b>mymouzioini/playground-8rbcevh0</b></a><br><sub>Tech.io playground</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/myuni-su.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myuni-su/myuni.github.io"><b>myuni-su/myuni.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -745,8 +745,8 @@
 | Go | 1 | ▎ | 1 | #5 <a href="https://github.com/azad-YM/learn-go-by-tdd">azad-YM/learn-go-by-tdd</a> |
 | Blade | 1 | ▎ | 0 | #32 <a href="https://github.com/AnkidineIbrahim/cs-moindzazamboini">AnkidineIbrahim/cs-moindzazamboini</a> |
 | Ruby | 1 | ▎ | 0 | #63 <a href="https://github.com/daroussilab88/github-slideshow">daroussilab88/github-slideshow</a> |
-| Twig | 1 | ▎ | 0 | #79 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
-| Visual Basic | 1 | ▎ | 0 | #93 <a href="https://github.com/linkhousni/scorevb">linkhousni/scorevb</a> |
+| Twig | 1 | ▎ | 0 | #80 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
+| Visual Basic | 1 | ▎ | 0 | #94 <a href="https://github.com/linkhousni/scorevb">linkhousni/scorevb</a> |
 
 </details>
 
@@ -756,8 +756,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 23 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 88 in round 1.
+- 11 multi-repository owners are queued for expansion.
+- **Location discovery:** term 38 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

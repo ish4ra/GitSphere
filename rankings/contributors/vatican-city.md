@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/UnTradi"><img src="https://avatars.githubusercontent.com/u/286452033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnTradi"><b>Un dev en el Novus Ordo</b></a><br><sub>&#64;UnTradi · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">17</td>
+<td align="right"><b>21</b></td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/NOPR9D"><img src="https://avatars.githubusercontent.com/u/75882457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOPR9D"><b>NOPR9D ☄️</b></a><br><sub>&#64;NOPR9D · 16 followers</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>

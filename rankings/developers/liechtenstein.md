@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 288</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 83</sub></a> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 288</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 84</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

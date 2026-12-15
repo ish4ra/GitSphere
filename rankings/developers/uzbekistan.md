@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">192</td>
 <td><sub>uzbekistan</sub></td>
 </tr>
@@ -905,7 +905,7 @@
 | 263 | [Diyor Khaydarov](https://github.com/diyor28) <sub>&#64;diyor28</sub> | **50** | 26 | <sub>Uzbekistan, Tashkent</sub> |
 | 264 | [Axror Adhamxo&#39;jayev](https://github.com/Adhamxojayev) <sub>&#64;Adhamxojayev</sub> | **50** | 25 | <sub>Uzbekistan Tashkent</sub> |
 | 265 | [Faxriddin Baltayev](https://github.com/faxriddin) <sub>&#64;faxriddin</sub> | **50** | 14 | <sub>Tashkent, Uzbekistan</sub> |
-| 266 | [Azizbek Isroilov](https://github.com/azizdevfull) <sub>&#64;azizdevfull</sub> | **49** | 207 | <sub>Uzbekistan</sub> |
+| 266 | [Azizbek Isroilov](https://github.com/azizdevfull) <sub>&#64;azizdevfull</sub> | **49** | 208 | <sub>Uzbekistan</sub> |
 | 267 | [Abdullayevkhamidullo](https://github.com/abdullayevkhamidulla) <sub>&#64;abdullayevkhamidulla</sub> | **49** | 90 | <sub>Uzbekistan</sub> |
 | 268 | [Jahongir Yusupov](https://github.com/jahongiry) <sub>&#64;jahongiry</sub> | **49** | 84 | <sub>Tashkent, Uzbekistan</sub> |
 | 269 | [Shokhrukh Abduvokhidov](https://github.com/Mrshokhrukh) <sub>&#64;Mrshokhrukh</sub> | **49** | 61 | <sub>Tashkent, Uzbekistan</sub> |

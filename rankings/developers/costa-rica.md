@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glittercowboy"><b>TÂCHES</b></a><br><sub>&#64;glittercowboy</sub></td>
-<td align="right"><b>1,286</b></td>
+<td align="right"><b>1,287</b></td>
 <td align="right">28</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -930,7 +930,7 @@
 | 288 | [David Mora](https://github.com/dmora) <sub>&#64;dmora</sub> | **21** | 7 | <sub>Costa Rica</sub> |
 | 289 | [Sol Calderón](https://github.com/sol1217) <sub>&#64;sol1217</sub> | **21** | 2 | <sub>Costa Rica, Cartago</sub> |
 | 290 | [Carlos Galan Cladera](https://github.com/cladera) <sub>&#64;cladera</sub> | **21** | 0 | <sub>Mallorca</sub> |
-| 291 | [Kriskoin](https://github.com/kriskoin) <sub>&#64;kriskoin</sub> | **20** | 137 | <sub>Costa Rica</sub> |
+| 291 | [Kriskoin](https://github.com/kriskoin) <sub>&#64;kriskoin</sub> | **20** | 139 | <sub>Costa Rica</sub> |
 | 292 | [Mario Zamora](https://github.com/mortasoft) <sub>&#64;mortasoft</sub> | **20** | 92 | <sub>Costa Rica</sub> |
 | 293 | [Sahid Rojas Chacon](https://github.com/reds98) <sub>&#64;reds98</sub> | **20** | 92 | <sub>Costa Rica</sub> |
 | 294 | [Cesar Redondo](https://github.com/credondocr) <sub>&#64;credondocr</sub> | **20** | 68 | <sub>Costa rica</sub> |

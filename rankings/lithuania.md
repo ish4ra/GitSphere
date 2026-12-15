@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
-<td align="right"><b>623</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">58</td>
 <td>—</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 293 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

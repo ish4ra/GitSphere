@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 24</sub> |
+| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 23</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
 
 </div>
 
@@ -215,15 +215,6 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/geoffintelligence-byte"><img src="https://avatars.githubusercontent.com/u/249107883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoffintelligence-byte"><b>MyNameIsGeoff</b></a><br><sub>&#64;geoffintelligence-byte · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/mymouzioini"><img src="https://avatars.githubusercontent.com/u/27345899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mymouzioini"><b>mymouzioini</b></a><br><sub>&#64;mymouzioini · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/NovaKom-startup"><img src="https://avatars.githubusercontent.com/u/283351938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NovaKom-startup"><b>NovaKom</b></a><br><sub>&#64;NovaKom-startup · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -261,7 +252,7 @@
 - **Measured:** 53 of 53 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 35 of 88 in round 1.
+- **Location discovery:** term 38 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

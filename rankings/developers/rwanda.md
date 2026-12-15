@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,426</b></td>
+<td align="right"><b>1,425</b></td>
 <td align="right">48</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Nsoro-Allan"><img src="https://avatars.githubusercontent.com/u/135638821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nsoro-Allan"><b>Nsoro Allan</b></a><br><sub>&#64;Nsoro-Allan</sub></td>
-<td align="right"><b>966</b></td>
-<td align="right">446</td>
+<td align="right"><b>967</b></td>
+<td align="right">447</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>

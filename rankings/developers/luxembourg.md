@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -812,14 +812,14 @@
 | 178 | [Michaël Karpe](https://github.com/MichaelKarpe) <sub>&#64;MichaelKarpe</sub> | **34** | 26 | <sub>Luxembourg, Luxembourg</sub> |
 | 179 | [Lorenzo Mainetti](https://github.com/LorenzoMainetti) <sub>&#64;LorenzoMainetti</sub> | **34** | 9 | <sub>Luxembourg</sub> |
 | 180 | [Ayoub](https://github.com/ayoubkochbati) <sub>&#64;ayoubkochbati</sub> | **33** | 181 | <sub>Luxembourg</sub> |
-| 181 | [Bernard Sadaka](https://github.com/SDKAAA) <sub>&#64;SDKAAA</sub> | **33** | 148 | <sub>Luxembourg</sub> |
-| 182 | [Artur Carvalho](https://github.com/arturcarvalho) <sub>&#64;arturcarvalho</sub> | **33** | 79 | <sub>Luxembourg</sub> |
-| 183 | [Andrey Gerasimov](https://github.com/geri4) <sub>&#64;geri4</sub> | **33** | 62 | <sub>Luxembourg</sub> |
-| 184 | [Laurent Heirendt](https://github.com/laurentheirendt) <sub>&#64;laurentheirendt</sub> | **33** | 28 | <sub>Luxembourg</sub> |
-| 185 | [Hatice Sireci](https://github.com/severHatice) <sub>&#64;severHatice</sub> | **33** | 27 | <sub>Luxembourg</sub> |
-| 186 | [Kalpesh Singh](https://github.com/kalpeshsingh) <sub>&#64;kalpeshsingh</sub> | **33** | 25 | <sub>Luxembourg</sub> |
-| 187 | [Grima04](https://github.com/Grima04) <sub>&#64;Grima04</sub> | **33** | 18 | <sub>Luxembourg</sub> |
-| 188 | [seryuroot](https://github.com/Seryu-Ub) <sub>&#64;Seryu-Ub</sub> | **33** | 5 | <sub>Luxembourg</sub> |
+| 181 | [Artur Carvalho](https://github.com/arturcarvalho) <sub>&#64;arturcarvalho</sub> | **33** | 79 | <sub>Luxembourg</sub> |
+| 182 | [Andrey Gerasimov](https://github.com/geri4) <sub>&#64;geri4</sub> | **33** | 62 | <sub>Luxembourg</sub> |
+| 183 | [Laurent Heirendt](https://github.com/laurentheirendt) <sub>&#64;laurentheirendt</sub> | **33** | 28 | <sub>Luxembourg</sub> |
+| 184 | [Hatice Sireci](https://github.com/severHatice) <sub>&#64;severHatice</sub> | **33** | 27 | <sub>Luxembourg</sub> |
+| 185 | [Kalpesh Singh](https://github.com/kalpeshsingh) <sub>&#64;kalpeshsingh</sub> | **33** | 25 | <sub>Luxembourg</sub> |
+| 186 | [Grima04](https://github.com/Grima04) <sub>&#64;Grima04</sub> | **33** | 18 | <sub>Luxembourg</sub> |
+| 187 | [seryuroot](https://github.com/Seryu-Ub) <sub>&#64;Seryu-Ub</sub> | **33** | 5 | <sub>Luxembourg</sub> |
+| 188 | [Bernard Sadaka](https://github.com/SDKAAA) <sub>&#64;SDKAAA</sub> | **32** | 148 | <sub>Luxembourg</sub> |
 | 189 | [Francois Planque](https://github.com/fplanque) <sub>&#64;fplanque</sub> | **32** | 13 | <sub>Luxembourg</sub> |
 | 190 | [Shishir Agrawal](https://github.com/Agrawal-31) <sub>&#64;Agrawal-31</sub> | **32** | 10 | <sub>Luxembourg</sub> |
 | 191 | [Mauro](https://github.com/fireantology) <sub>&#64;fireantology</sub> | **32** | 4 | <sub>Luxembourg</sub> |
@@ -991,7 +991,7 @@
 | 349 | [Yannis Rousochatzakis](https://github.com/rousso) <sub>&#64;rousso</sub> | **19** | 4 | <sub>Luxembourg</sub> |
 | 350 | [schopenhauer](https://github.com/schopenhauer) <sub>&#64;schopenhauer</sub> | **19** | 4 | <sub>Luxembourg</sub> |
 | 351 | [Pierrick Vandenbroucke](https://github.com/pvandenbroucke) <sub>&#64;pvandenbroucke</sub> | **19** | 2 | <sub>Luxembourg</sub> |
-| 352 | [Julien Boucaron](https://github.com/boucaron) <sub>&#64;boucaron</sub> | **18** | 158 | <sub>Luxembourg</sub> |
+| 352 | [Julien Boucaron](https://github.com/boucaron) <sub>&#64;boucaron</sub> | **18** | 159 | <sub>Luxembourg</sub> |
 | 353 | [Piotr Nowak](https://github.com/pnowak2) <sub>&#64;pnowak2</sub> | **18** | 54 | <sub>Luxembourg</sub> |
 | 354 | [krufab](https://github.com/krufab) <sub>&#64;krufab</sub> | **18** | 47 | <sub>Luxembourg</sub> |
 | 355 | [Claudio Cimarelli](https://github.com/ClaudioCimarelli) <sub>&#64;ClaudioCimarelli</sub> | **18** | 45 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,403 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,419 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

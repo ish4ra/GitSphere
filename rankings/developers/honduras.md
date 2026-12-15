@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -959,7 +959,7 @@
 | 317 | [Orlin Alvarado](https://github.com/OrlinAlvarado) <sub>&#64;OrlinAlvarado</sub> | **7** | 151 | <sub>Honduras</sub> |
 | 318 | [Jose L. Rodriguez](https://github.com/Elpuma) <sub>&#64;Elpuma</sub> | **7** | 123 | <sub>Honduras, Central America</sub> |
 | 319 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **7** | 106 | <sub>Honduras, San Pedro Sula</sub> |
-| 320 | [Miguel C](https://github.com/Immac) <sub>&#64;Immac</sub> | **7** | 93 | <sub>Honduras</sub> |
+| 320 | [Miguel C](https://github.com/Immac) <sub>&#64;Immac</sub> | **7** | 94 | <sub>Honduras</sub> |
 | 321 | [Cristian Delcid](https://github.com/cristiandelcidd) <sub>&#64;cristiandelcidd</sub> | **7** | 86 | <sub>Honduras</sub> |
 | 322 | [Jose Enrique Peraza Santamaria](https://github.com/jperaza1) <sub>&#64;jperaza1</sub> | **7** | 71 | <sub>Honduras</sub> |
 | 323 | [Allan Castro](https://github.com/fr4nkastro) <sub>&#64;fr4nkastro</sub> | **7** | 58 | <sub>Honduras</sub> |

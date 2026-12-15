@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/gabonator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabonator/LA104"><b>gabonator/LA104</b></a><br><sub>LA104 logic analyser alternative firmware and experiments</sub></td>
-<td align="right"><b>602</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">95</td>
 <td>C</td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

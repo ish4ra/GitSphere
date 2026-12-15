@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,31 +647,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
+<td align="right"><b>634</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/rexa-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rexa-developer/tiks"><b>rexa-developer/tiks</b></a><br><sub>Procedural UI sounds for the web. Zero audio files. Pure synthesis.</sub></td>
 <td align="right"><b>634</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/PriontoAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers"><b>PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers</b></a><br><sub>🔥🚀 Here you will find all the materials required for a fresher front-end interview. 💡📚 A list of helpful front-end…</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">170</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
 <td align="right"><b>631</b></td>
 <td align="right">94</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">70</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -682,31 +682,31 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/TareqMonwer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqMonwer/Django-School-Management"><b>TareqMonwer/Django-School-Management</b></a><br><sub>Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admiss…</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">270</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/Hacking-Resources"><b>rng70/Hacking-Resources</b></a><br><sub>This repository contains some resources for ethical hackers penetration tester 😊 This may contain some files, tools, b…</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">144</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><img src="https://github.com/TareqMonwer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqMonwer/Django-School-Management"><b>TareqMonwer/Django-School-Management</b></a><br><sub>Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admiss…</sub></td>
+<td align="right"><b>597</b></td>
+<td align="right">269</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">97</td>
-<td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tailwind-cards"><b>hasinhayder/tailwind-cards</b></a><br><sub>A growing collection of text/image cards you can use/copy-paste in your tailwind css projects</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">74</td>
-<td>CSS</td>
+<td><img src="https://github.com/seeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seeam/Practical-Digital-Product-Design-2025-Free"><b>seeam/Practical-Digital-Product-Design-2025-Free</b></a><br><sub>A free version of my paid use interface and digital product design course in Bengali.</sub></td>
+<td align="right"><b>590</b></td>
+<td align="right">181</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/seeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seeam/Practical-Digital-Product-Design-2025-Free"><b>seeam/Practical-Digital-Product-Design-2025-Free</b></a><br><sub>A free version of my paid use interface and digital product design course in Bengali.</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">181</td>
-<td>—</td>
+<td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tailwind-cards"><b>hasinhayder/tailwind-cards</b></a><br><sub>A growing collection of text/image cards you can use/copy-paste in your tailwind css projects</sub></td>
+<td align="right"><b>590</b></td>
+<td align="right">74</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -749,7 +749,7 @@
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #26 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |
 | Rust | 1 | ▍ | 668 | #82 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
-| C++ | 1 | ▍ | 631 | #92 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
+| C++ | 1 | ▍ | 631 | #93 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
 
 </details>
 

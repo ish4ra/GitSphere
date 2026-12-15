@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/godofredoninja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godofredoninja/Mapache"><b>godofredoninja/Mapache</b></a><br><sub>You can use the theme Mapache for ghost in: Blog - Magazine - Landing page - Personal page - Photographers. and in many…</sub></td>
 <td align="right"><b>638</b></td>
-<td align="right">207</td>
+<td align="right">206</td>
 <td>Handlebars</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>582</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>

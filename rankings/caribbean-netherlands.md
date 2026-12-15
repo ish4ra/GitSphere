@@ -304,423 +304,423 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/AgentsTrading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgentsTrading/TurboAgent"><b>AgentsTrading/TurboAgent</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/AgentsTrading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgentsTrading/TurboProxy"><b>AgentsTrading/TurboProxy</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/AugustusEngine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AugustusEngine/vast-gpu-market"><b>AugustusEngine/vast-gpu-market</b></a><br><sub>Toolchain for collecting and analyzing vast.ai GPU spot-market data: logger, feature pipeline, risk-scoring API, and ba…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/cat-clicker"><b>bandymedic/cat-clicker</b></a><br><sub>Cat Clicker project for Udacity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/fccjscalc"><b>bandymedic/fccjscalc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/fccpomoclock"><b>bandymedic/fccpomoclock</b></a><br><sub>Pomodoro Clock for Free Code Camp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/fccsimongame"><b>bandymedic/fccsimongame</b></a><br><sub>Free Code Camp Project: Simon Game</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/fcctictactoe"><b>bandymedic/fcctictactoe</b></a><br><sub>Free code camp Tic Tac Toe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/mockup-to-article"><b>bandymedic/mockup-to-article</b></a><br><sub>Udacity Project Mockup to Article</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/proDev"><b>bandymedic/proDev</b></a><br><sub>Practice for professional development</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/quotegen"><b>bandymedic/quotegen</b></a><br><sub>Totally 90&#39;s Random Quote Generator - Free Code Camp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/todolistapp"><b>bandymedic/todolistapp</b></a><br><sub>todo list app in html</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/bandymedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandymedic/twitchtv-app"><b>bandymedic/twitchtv-app</b></a><br><sub>Twitch.tv App for Free Code Camp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/acnh-critterhelper"><b>cwiswell/acnh-critterhelper</b></a><br><sub>Small electron/react app to determine what fish/bugs available at a particular time.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/flutter_startup_name_app"><b>cwiswell/flutter&#95;startup&#95;name&#95;app</b></a><br><sub>First flutter application using the flutter codelabs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/flutter-budget-app"><b>cwiswell/flutter-budget-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/js-playground"><b>cwiswell/js-playground</b></a><br><sub>Application to play with javascript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/react-mui-table"><b>cwiswell/react-mui-table</b></a><br><sub>React Material UI table</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/reactCalculator"><b>cwiswell/reactCalculator</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/reactPokedex"><b>cwiswell/reactPokedex</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/redux-tutorial"><b>cwiswell/redux-tutorial</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/ToDoFrontEnd"><b>cwiswell/ToDoFrontEnd</b></a><br><sub>React front end for To Do application</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/cwiswell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwiswell/Warhammer40K-LC-portal"><b>cwiswell/Warhammer40K-LC-portal</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/adventofcode"><b>debruijn/adventofcode</b></a><br><sub>My repository for Advent of Code: code challenges for Christmas (see adventofcode.com)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/adventofsql"><b>debruijn/adventofsql</b></a><br><sub>Repository for participating in the upcoming Advent of SQL event at adventofsql.com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>SQL</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/battlegrounds-simulator"><b>debruijn/battlegrounds-simulator</b></a><br><sub>Old project to simulate Battlegrounds battles, from before this idea was integrated in Deck Trackers. Mirror of my gitl…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/codingquest"><b>debruijn/codingquest</b></a><br><sub>My solutions for codingquest.io</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/corona_agnostic_impact"><b>debruijn/corona&#95;agnostic&#95;impact</b></a><br><sub>A project from 2020 to estimate the impact of covid on death counts without detailed assumptions. This is a mirror of m…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/debruijn"><b>debruijn/debruijn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/debruijn.github.io"><b>debruijn/debruijn.github.io</b></a><br><sub>Repository for my personal website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/derangements"><b>debruijn/derangements</b></a><br><sub>Generate derangements and variants</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/everybody.codes"><b>debruijn/everybody.codes</b></a><br><sub>My solutions for everybody.codes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/intervalues"><b>debruijn/intervalues</b></a><br><sub>Combine valued intervals together efficiently</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/my_rustlings"><b>debruijn/my&#95;rustlings</b></a><br><sub>My progress tracker and implementations of the rustlings project.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/my-odin-project"><b>debruijn/my-odin-project</b></a><br><sub>My work for following the Odin Project for learning more about HTML/CSS/JavaScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/nl_maps"><b>debruijn/nl&#95;maps</b></a><br><sub>Create informative maps of the Netherlands, including the BES islands.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/random_stuff"><b>debruijn/random&#95;stuff</b></a><br><sub>Dumping ground for random ideas - might not all be good ideas or working code. Mirror of my gitlab repository.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/rust_itertools"><b>debruijn/rust&#95;itertools</b></a><br><sub>Experimental repo to run Rusts itertools in Python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/sudoku-variants-solver"><b>debruijn/sudoku-variants-solver</b></a><br><sub>Old uncommitted code of my attempt to (and largely success) of solving sudoku&#39;s using logic (so solving it &quot;as a human…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/sudoku-via-z3"><b>debruijn/sudoku-via-z3</b></a><br><sub>Solve sudoku&#39;s (classic and variants) using the Z3 solver. Mirror of my gitlab repository.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/website_examples"><b>debruijn/website&#95;examples</b></a><br><sub>Example code and analyses used for my website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
+<td><img src="https://github.com/headoffandigarcia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/headoffandigarcia/headoffandigarcia"><b>headoffandigarcia/headoffandigarcia</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/athena_logs"><b>IanLKaplan/athena&#95;logs</b></a><br><sub>Java code to query and AWS Athena database of S3 web log data in ORC format.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/cash_trigger"><b>IanLKaplan/cash&#95;trigger</b></a><br><sub>This is a Python notebook that explores a stock market timing strategy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/ETF_Rotation"><b>IanLKaplan/ETF&#95;Rotation</b></a><br><sub>A second ETF Rotation investment model that uses sector rotation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/GalleryBuilder"><b>IanLKaplan/GalleryBuilder</b></a><br><sub>A Java application that will build static photo gallery HTML from Gallery directories</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/InvestmentStrategies"><b>IanLKaplan/InvestmentStrategies</b></a><br><sub>An exploration of various conservative investment strategies.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/LRUCache"><b>IanLKaplan/LRUCache</b></a><br><sub>A C++ generic Least Recently Used Cache</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/matrix"><b>IanLKaplan/matrix</b></a><br><sub>Matrix multiply app for Workstorm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/s3logreader"><b>IanLKaplan/s3logreader</b></a><br><sub>This application Apache ORC formatted files from Amazon Web Services S3 web log files (stored on S3).</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/IanLKaplan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IanLKaplan/S3Update"><b>IanLKaplan/S3Update</b></a><br><sub>A Java application that copies/updates files in an Amazon Web Services S3 bucket with files from a local directory tree.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/.github"><b>inversepolarity/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/awkword"><b>inversepolarity/awkword</b></a><br><sub>a markov chain based chatbot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Awk</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/babel-prop-name-value-shorthand"><b>inversepolarity/babel-prop-name-value-shorthand</b></a><br><sub>JSX shorthand babel plugin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/dartssh3"><b>inversepolarity/dartssh3</b></a><br><sub>dartssh2 with pointycastle 4.0.0 support</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/dom-broadcaster"><b>inversepolarity/dom-broadcaster</b></a><br><sub>Relays a live, structured view of a page&#39;s DOM/Devtools Console from the browser to a local server</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/ip"><b>inversepolarity/ip</b></a><br><sub>nobody&#39;s computer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/ip_theme"><b>inversepolarity/ip&#95;theme</b></a><br><sub>the inversepolarity theme for textmate/coderunner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/LICENSE"><b>inversepolarity/LICENSE</b></a><br><sub>the inversepolarity license</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/multi-tenant-google-oauth2"><b>inversepolarity/multi-tenant-google-oauth2</b></a><br><sub>multi-tenant google oauth2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/pedal"><b>inversepolarity/pedal</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/tfhe-appleclang-prebuilt"><b>inversepolarity/tfhe-appleclang-prebuilt</b></a><br><sub>tfhe binaries on clang 15.0</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/inversepolarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversepolarity/Upstream"><b>inversepolarity/Upstream</b></a><br><sub>upstream is a game about a little cube trying to stay afloat and alive while on an infinite river in space</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by JavaScript (19 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 85 | #3 <a href="https://github.com/inversepolarity/ZYT">inversepolarity/ZYT</a> |
-| Python | 16 | ██████▊ | 7 | #16 <a href="https://github.com/debruijn/cs2">debruijn/cs2</a> |
-| Java | 14 | █████▉ | 73 | #4 <a href="https://github.com/IanLKaplan/CognitoDemo">IanLKaplan/CognitoDemo</a> |
-| No language detected | 9 | ███▊ | 127 | #1 <a href="https://github.com/IanLKaplan/matchingEngine">IanLKaplan/matchingEngine</a> |
-| TypeScript | 9 | ███▊ | 1 | #24 <a href="https://github.com/inversepolarity/nextris">inversepolarity/nextris</a> |
-| Rust | 7 | ███ | 3 | #30 <a href="https://github.com/debruijn/intervalues_rust">debruijn/intervalues&#95;rust</a> |
-| Jupyter Notebook | 6 | ██▌ | 85 | #5 <a href="https://github.com/IanLKaplan/pairs_trading">IanLKaplan/pairs&#95;trading</a> |
-| HTML | 5 | ██▏ | 0 | #43 <a href="https://github.com/bandymedic/fccjscalc">bandymedic/fccjscalc</a> |
-| Shell | 3 | █▎ | 76 | #2 <a href="https://github.com/UncleJ4ck/CVE-2021-41091">UncleJ4ck/CVE-2021-41091</a> |
-| C++ | 3 | █▎ | 0 | #36 <a href="https://github.com/yes91/Copper_Dahlia-Engine">yes91/Copper&#95;Dahlia-Engine</a> |
-| Dart | 3 | █▎ | 0 | #53 <a href="https://github.com/cwiswell/flutter_startup_name_app">cwiswell/flutter&#95;startup&#95;name&#95;app</a> |
-| Awk | 1 | ▍ | 0 | #90 <a href="https://github.com/inversepolarity/awkword">inversepolarity/awkword</a> |
-| C | 1 | ▍ | 0 | #35 <a href="https://github.com/yes91/split-earth">yes91/split-earth</a> |
-| C# | 1 | ▍ | 0 | #38 <a href="https://github.com/cwiswell/WarCardGame">cwiswell/WarCardGame</a> |
-| Go | 1 | ▍ | 0 | #39 <a href="https://github.com/inversepolarity/kanastar">inversepolarity/kanastar</a> |
-| Makefile | 1 | ▍ | 0 | #68 <a href="https://github.com/debruijn/debruijn.github.io">debruijn/debruijn.github.io</a> |
-| SQL | 1 | ▍ | 0 | #63 <a href="https://github.com/debruijn/adventofsql">debruijn/adventofsql</a> |
+| JavaScript | 18 | ████████ | 85 | #3 <a href="https://github.com/inversepolarity/ZYT">inversepolarity/ZYT</a> |
+| Python | 17 | ███████▌ | 7 | #16 <a href="https://github.com/debruijn/cs2">debruijn/cs2</a> |
+| Java | 14 | ██████▎ | 73 | #4 <a href="https://github.com/IanLKaplan/CognitoDemo">IanLKaplan/CognitoDemo</a> |
+| No language detected | 11 | ████▉ | 127 | #1 <a href="https://github.com/IanLKaplan/matchingEngine">IanLKaplan/matchingEngine</a> |
+| TypeScript | 8 | ███▌ | 1 | #24 <a href="https://github.com/inversepolarity/nextris">inversepolarity/nextris</a> |
+| Rust | 7 | ███▏ | 3 | #30 <a href="https://github.com/debruijn/intervalues_rust">debruijn/intervalues&#95;rust</a> |
+| Jupyter Notebook | 6 | ██▋ | 85 | #5 <a href="https://github.com/IanLKaplan/pairs_trading">IanLKaplan/pairs&#95;trading</a> |
+| HTML | 5 | ██▎ | 0 | #45 <a href="https://github.com/bandymedic/fccjscalc">bandymedic/fccjscalc</a> |
+| Shell | 3 | █▍ | 76 | #2 <a href="https://github.com/UncleJ4ck/CVE-2021-41091">UncleJ4ck/CVE-2021-41091</a> |
+| Dart | 3 | █▍ | 0 | #55 <a href="https://github.com/cwiswell/flutter_startup_name_app">cwiswell/flutter&#95;startup&#95;name&#95;app</a> |
+| C++ | 2 | ▉ | 0 | #36 <a href="https://github.com/yes91/Copper_Dahlia-Engine">yes91/Copper&#95;Dahlia-Engine</a> |
+| Awk | 1 | ▌ | 0 | #93 <a href="https://github.com/inversepolarity/awkword">inversepolarity/awkword</a> |
+| C | 1 | ▌ | 0 | #35 <a href="https://github.com/yes91/split-earth">yes91/split-earth</a> |
+| C# | 1 | ▌ | 0 | #38 <a href="https://github.com/cwiswell/WarCardGame">cwiswell/WarCardGame</a> |
+| Go | 1 | ▌ | 0 | #39 <a href="https://github.com/inversepolarity/kanastar">inversepolarity/kanastar</a> |
+| Makefile | 1 | ▌ | 0 | #70 <a href="https://github.com/debruijn/debruijn.github.io">debruijn/debruijn.github.io</a> |
+| SQL | 1 | ▌ | 0 | #65 <a href="https://github.com/debruijn/adventofsql">debruijn/adventofsql</a> |
 
 </details>
 
@@ -757,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 141 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 144 attributed candidates are tracked.
+- 13 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

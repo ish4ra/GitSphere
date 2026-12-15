@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 44</sub> | <a href="./developers/falkland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 48</sub> | <a href="./developers/falkland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FK.json">JSON</a>
 
 </div>
 
@@ -157,174 +157,202 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/martinglhf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinglhf/paraliparis-bathypelagicus-poster-references"><b>martinglhf/paraliparis-bathypelagicus-poster-references</b></a><br><sub>Formatted reference list used in the poster presented at the “Topics of Fish Systematics” Conference (St Petersburg, Ma…</sub></td>
+<td><img src="https://github.com/martinglhf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinglhf/careproctus-argosgeorgiae-references-poster"><b>martinglhf/careproctus-argosgeorgiae-references-poster</b></a><br><sub>Zootaxa-style formatted reference list used in the poster presented at the “Topics of Fish Systematics” Conference (St…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/MauriOfc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauriOfc/MauriBOT"><b>MauriOfc/MauriBOT</b></a></td>
+<td><img src="https://github.com/martinglhf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinglhf/martinglhf"><b>martinglhf/martinglhf</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/missprissmadk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missprissmadk/missprissmadk"><b>missprissmadk/missprissmadk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/martinglhf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinglhf/paraliparis-bathypelagicus-poster-references"><b>martinglhf/paraliparis-bathypelagicus-poster-references</b></a><br><sub>Formatted reference list used in the poster presented at the “Topics of Fish Systematics” Conference (St Petersburg, Ma…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/netzeeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netzeeek/proyecto"><b>netzeeek/proyecto</b></a></td>
+<td><img src="https://github.com/MauriOfc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauriOfc/MauriBOT"><b>MauriOfc/MauriBOT</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/OmaRadio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmaRadio/omaradio-numbers-station"><b>OmaRadio/omaradio-numbers-station</b></a><br><sub>OmaRadio number station broadcast signal generator</sub></td>
+<td><img src="https://github.com/missprissmadk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missprissmadk/missprissmadk"><b>missprissmadk/missprissmadk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/OwenRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwenRF/C-Projects"><b>OwenRF/C-Projects</b></a></td>
+<td><img src="https://github.com/netzeeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netzeeek/chillyxs1q"><b>netzeeek/chillyxs1q</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/OwenRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwenRF/CSHARPWORK"><b>OwenRF/CSHARPWORK</b></a></td>
+<td><img src="https://github.com/netzeeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netzeeek/proyecto"><b>netzeeek/proyecto</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/OwenRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwenRF/Team-Maker"><b>OwenRF/Team-Maker</b></a></td>
+<td><img src="https://github.com/OmaRadio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmaRadio/omaradio-numbers-station"><b>OmaRadio/omaradio-numbers-station</b></a><br><sub>OmaRadio number station broadcast signal generator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/saeri-ims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeri-ims/1956-aerial-imagery"><b>saeri-ims/1956-aerial-imagery</b></a><br><sub>1956 Aerial Imagery</sub></td>
+<td><img src="https://github.com/OmaRadio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmaRadio/omaradio-platform"><b>OmaRadio/omaradio-platform</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/saeri-ims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeri-ims/biosecurity"><b>saeri-ims/biosecurity</b></a><br><sub>Bugs and Plants DataBase</sub></td>
+<td><img src="https://github.com/OwenRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwenRF/C-Projects"><b>OwenRF/C-Projects</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/TipsetFalseBan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TipsetFalseBan/sphinx_rtd_theme"><b>TipsetFalseBan/sphinx&#95;rtd&#95;theme</b></a></td>
+<td><img src="https://github.com/OwenRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwenRF/CSHARPWORK"><b>OwenRF/CSHARPWORK</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/Git_Course"><b>toastershock/Git&#95;Course</b></a><br><sub>Git Course with Webmasters Academy</sub></td>
+<td><img src="https://github.com/OwenRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwenRF/Team-Maker"><b>OwenRF/Team-Maker</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/saeri-ims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeri-ims/1956-aerial-imagery"><b>saeri-ims/1956-aerial-imagery</b></a><br><sub>1956 Aerial Imagery</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/saeri-ims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeri-ims/biosecurity"><b>saeri-ims/biosecurity</b></a><br><sub>Bugs and Plants DataBase</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/TipsetFalseBan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TipsetFalseBan/sphinx_rtd_theme"><b>TipsetFalseBan/sphinx&#95;rtd&#95;theme</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/Git_Course"><b>toastershock/Git&#95;Course</b></a><br><sub>Git Course with Webmasters Academy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/NetCDF"><b>toastershock/NetCDF</b></a><br><sub>A R shiny App to open NetCDF files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">37</td>
 <td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/Python-example-files"><b>toastershock/Python-example-files</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">38</td>
 <td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/Sunrise"><b>toastershock/Sunrise</b></a><br><sub>A R shiny app to calculate sunrise, sunset and hours of daylight for a given position</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">39</td>
 <td><img src="https://github.com/toastershock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toastershock/VideoCreator"><b>toastershock/VideoCreator</b></a><br><sub>R shiny app VideoCreator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">40</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/client-server-rest-server-gin-and-postgresql"><b>trrt54999/client-server-rest-server-gin-and-postgresql</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">41</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/pr1-mobile"><b>trrt54999/pr1-mobile</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/pr14-oop"><b>trrt54999/pr14-oop</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">43</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/spring-boot-test-proj"><b>trrt54999/spring-boot-test-proj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">44</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/summer-is-never-end"><b>trrt54999/summer-is-never-end</b></a><br><sub>Summer NEVER END!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">45</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/trrt54999"><b>trrt54999/trrt54999</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/web-online-store-electronics-and-gadgets"><b>trrt54999/web-online-store-electronics-and-gadgets</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">47</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/yt-sh-downloader"><b>trrt54999/yt-sh-downloader</b></a><br><sub>It&#39;s youtube downloader, work with ffmpeg and yt-dlp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><img src="https://github.com/warpathprostfrost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warpathprostfrost/warpathprostfrost"><b>warpathprostfrost/warpathprostfrost</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -336,23 +364,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by No language detected (16 repositories)</summary>
+<summary><b>13 languages</b> — led by No language detected (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 16 | ████████ | 3 | #1 <a href="https://github.com/hewn-py/hewn">hewn-py/hewn</a> |
-| Java | 4 | ██ | 2 | #5 <a href="https://github.com/trrt54999/cinema-ticket-booking">trrt54999/cinema-ticket-booking</a> |
-| R | 4 | ██ | 1 | #4 <a href="https://github.com/toastershock/PDF">toastershock/PDF</a> |
-| JavaScript | 4 | ██ | 0 | #10 <a href="https://github.com/saeri-ims/code">saeri-ims/code</a> |
-| Jupyter Notebook | 3 | █▌ | 0 | #13 <a href="https://github.com/Dunedayl/CursPyS2">Dunedayl/CursPyS2</a> |
-| TypeScript | 3 | █▌ | 0 | #9 <a href="https://github.com/Dunedayl/GustavusAbotus">Dunedayl/GustavusAbotus</a> |
-| C# | 2 | █ | 2 | #2 <a href="https://github.com/trrt54999/notes-winui3">trrt54999/notes-winui3</a> |
-| HTML | 2 | █ | 0 | #14 <a href="https://github.com/Dunedayl/KNTU-2023">Dunedayl/KNTU-2023</a> |
-| Python | 2 | █ | 0 | #7 <a href="https://github.com/saeri-ims/omero-docker-compose">saeri-ims/omero-docker-compose</a> |
-| C | 1 | ▌ | 0 | #40 <a href="https://github.com/trrt54999/summer-is-never-end">trrt54999/summer-is-never-end</a> |
-| Go | 1 | ▌ | 0 | #36 <a href="https://github.com/trrt54999/client-server-rest-server-gin-and-postgresql">trrt54999/client-server-rest-server-gin…</a> |
+| No language detected | 18 | ████████ | 3 | #1 <a href="https://github.com/hewn-py/hewn">hewn-py/hewn</a> |
+| Java | 4 | █▊ | 2 | #5 <a href="https://github.com/trrt54999/cinema-ticket-booking">trrt54999/cinema-ticket-booking</a> |
+| R | 4 | █▊ | 1 | #4 <a href="https://github.com/toastershock/PDF">toastershock/PDF</a> |
+| JavaScript | 4 | █▊ | 0 | #10 <a href="https://github.com/saeri-ims/code">saeri-ims/code</a> |
+| HTML | 3 | █▍ | 0 | #14 <a href="https://github.com/Dunedayl/KNTU-2023">Dunedayl/KNTU-2023</a> |
+| Jupyter Notebook | 3 | █▍ | 0 | #13 <a href="https://github.com/Dunedayl/CursPyS2">Dunedayl/CursPyS2</a> |
+| Python | 3 | █▍ | 0 | #7 <a href="https://github.com/saeri-ims/omero-docker-compose">saeri-ims/omero-docker-compose</a> |
+| TypeScript | 3 | █▍ | 0 | #9 <a href="https://github.com/Dunedayl/GustavusAbotus">Dunedayl/GustavusAbotus</a> |
+| C# | 2 | ▉ | 2 | #2 <a href="https://github.com/trrt54999/notes-winui3">trrt54999/notes-winui3</a> |
+| C | 1 | ▌ | 0 | #44 <a href="https://github.com/trrt54999/summer-is-never-end">trrt54999/summer-is-never-end</a> |
+| Go | 1 | ▌ | 0 | #40 <a href="https://github.com/trrt54999/client-server-rest-server-gin-and-postgresql">trrt54999/client-server-rest-server-gin…</a> |
 | PHP | 1 | ▌ | 0 | #15 <a href="https://github.com/Dunedayl/postindustria">Dunedayl/postindustria</a> |
-| Shell | 1 | ▌ | 0 | #43 <a href="https://github.com/trrt54999/yt-sh-downloader">trrt54999/yt-sh-downloader</a> |
+| Shell | 1 | ▌ | 0 | #47 <a href="https://github.com/trrt54999/yt-sh-downloader">trrt54999/yt-sh-downloader</a> |
 
 </details>
 
@@ -361,8 +389,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 44 attributed candidates are tracked.
-- 6 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 48 attributed candidates are tracked.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

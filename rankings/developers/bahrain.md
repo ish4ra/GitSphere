@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -943,7 +943,7 @@
 | 301 | [Muhammad Sohail Nazar](https://github.com/MuhammadSohailNazar) <sub>&#64;MuhammadSohailNazar</sub> | **3** | 71 | <sub>Seef, Bahrain</sub> |
 | 302 | [ali hadi](https://github.com/alihadi202) <sub>&#64;alihadi202</sub> | **3** | 59 | <sub>Bahrain</sub> |
 | 303 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **3** | 59 | <sub>BAHRAIN</sub> |
-| 304 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **3** | 56 | <sub>Bahrain</sub> |
+| 304 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **3** | 59 | <sub>Bahrain</sub> |
 | 305 | [Kamal Khalaf](https://github.com/KamalKhalaf) <sub>&#64;KamalKhalaf</sub> | **3** | 47 | <sub>Bahrain</sub> |
 | 306 | [Fadhel Alsaegh](https://github.com/fadelyking) <sub>&#64;fadelyking</sub> | **3** | 45 | <sub>Bahrain</sub> |
 | 307 | [Code Crafter](https://github.com/codecrafter05) <sub>&#64;codecrafter05</sub> | **3** | 40 | <sub>Manama, Bahrain</sub> |
@@ -1164,7 +1164,7 @@
 | 514 | [Ammar Al Sabba](https://github.com/ammaralsabba) <sub>&#64;ammaralsabba</sub> | **1** | 86 | <sub>Seef - Bahrain</sub> |
 | 515 | [Technocense IT Solutions](https://github.com/mrizwan1974) <sub>&#64;mrizwan1974</sub> | **1** | 62 | <sub>Bahrain</sub> |
 | 516 | [Hashem Alkhanaizi](https://github.com/Alkhanizi-hashem) <sub>&#64;Alkhanizi-hashem</sub> | **1** | 59 | <sub>Bahrain</sub> |
-| 517 | [Salmaln abdulla alhashemi](https://github.com/xpo1256) <sub>&#64;xpo1256</sub> | **1** | 58 | <sub>Bahrain</sub> |
+| 517 | [Salman Alhashemi](https://github.com/xpo1256) <sub>&#64;xpo1256</sub> | **1** | 59 | <sub>Bahrain</sub> |
 | 518 | [Qasim AlHamad](https://github.com/qassimalhamad) <sub>&#64;qassimalhamad</sub> | **1** | 57 | <sub>Bahrain</sub> |
 | 519 | [Ammar Yaser](https://github.com/3mm2ry) <sub>&#64;3mm2ry</sub> | **1** | 50 | <sub>Bahrain</sub> |
 | 520 | [Husain Ali Saleh](https://github.com/husainsaleh123) <sub>&#64;husainsaleh123</sub> | **1** | 49 | <sub>Manama, Bahrain</sub> |

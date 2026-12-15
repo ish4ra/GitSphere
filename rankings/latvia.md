@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot_goodies"><b>nezvers/Godot&#95;goodies</b></a><br><sub>Collection of nice stuff for Godot</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/quick-portfolio"><b>evanca/quick-portfolio</b></a><br><sub>&#91;DISCONTINUED&#93; Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll them…</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">5,688</td>
+<td align="right">5,689</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/rsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsim/oracle-enhanced"><b>rsim/oracle-enhanced</b></a><br><sub>Oracle enhaced adapter for ActiveRecord</sub></td>
 <td align="right"><b>569</b></td>
-<td align="right">322</td>
+<td align="right">321</td>
 <td>Ruby</td>
 </tr>
 <tr>

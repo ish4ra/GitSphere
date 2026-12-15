@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 94</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1021,7 +1021,7 @@
 | 379 | [Bruno Ferrari](https://github.com/FerrariBruno) <sub>&#64;FerrariBruno</sub> | **25** | 3 | <sub>Uruguay</sub> |
 | 380 | [Federico Baña](https://github.com/banafederico) <sub>&#64;banafederico</sub> | **25** | 2 | <sub>Montevideo, Uruguay</sub> |
 | 381 | [Augusto](https://github.com/august10) <sub>&#64;august10</sub> | **25** | 0 | <sub>Uruguay</sub> |
-| 382 | [Martin Coimbra](https://github.com/MartinCoimbra) <sub>&#64;MartinCoimbra</sub> | **24** | 109 | <sub>Uruguay</sub> |
+| 382 | [Martin Coimbra](https://github.com/MartinCoimbra) <sub>&#64;MartinCoimbra</sub> | **24** | 110 | <sub>Uruguay</sub> |
 | 383 | [Mathias Battistella](https://github.com/mathiasuy) <sub>&#64;mathiasuy</sub> | **24** | 78 | <sub>Uruguay</sub> |
 | 384 | [Max Techera](https://github.com/maxtechera) <sub>&#64;maxtechera</sub> | **24** | 74 | <sub>Montevideo, Uruguay</sub> |
 | 385 | [Alf](https://github.com/alfius) <sub>&#64;alfius</sub> | **24** | 27 | <sub>Uruguay</sub> |

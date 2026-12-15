@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -758,16 +758,16 @@
 | 124 | [Santiago Valdez](https://github.com/SantiagoValdez) <sub>&#64;SantiagoValdez</sub> | **37** | 33 | <sub>Paraguay</sub> |
 | 125 | [Marcelo Sosa](https://github.com/sosa-marcelo) <sub>&#64;sosa-marcelo</sub> | **37** | 22 | <sub>Paraguay</sub> |
 | 126 | [Roberto::Gamarra &#91; icarus &#93;](https://github.com/mcrose) <sub>&#64;mcrose</sub> | **37** | 18 | <sub>Paraguay</sub> |
-| 127 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **36** | 124 | <sub>Paraguay</sub> |
-| 128 | [Dario Garcia](https://github.com/dario61081) <sub>&#64;dario61081</sub> | **36** | 77 | <sub>Villeta, Paraguay</sub> |
-| 129 | [Willy](https://github.com/WilsonOviedo) <sub>&#64;WilsonOviedo</sub> | **36** | 53 | <sub>Paraguay</sub> |
-| 130 | [Nelba Barreto](https://github.com/NelbaBarreto) <sub>&#64;NelbaBarreto</sub> | **36** | 19 | <sub>Paraguay</sub> |
-| 131 | [Giulliano Albrecht](https://github.com/giullianocht) <sub>&#64;giullianocht</sub> | **36** | 15 | <sub>Paraguay</sub> |
-| 132 | [Jesus Krauer](https://github.com/jkrauer) <sub>&#64;jkrauer</sub> | **36** | 5 | <sub>Asuncion, Paraguay</sub> |
-| 133 | [Diego Díaz](https://github.com/berithpy) <sub>&#64;berithpy</sub> | **35** | 45 | <sub>Paraguay</sub> |
-| 134 | [Adrián Halaburda](https://github.com/ahalaburda) <sub>&#64;ahalaburda</sub> | **35** | 26 | <sub>Paraguay</sub> |
-| 135 | [Hugo Salinas](https://github.com/salinash4) <sub>&#64;salinash4</sub> | **35** | 13 | <sub>Paraguay</sub> |
-| 136 | [gusgdf](https://github.com/Gustavogdfpy) <sub>&#64;Gustavogdfpy</sub> | **35** | 0 | <sub>Asuncion Paraguay</sub> |
+| 127 | [Dario Garcia](https://github.com/dario61081) <sub>&#64;dario61081</sub> | **36** | 77 | <sub>Villeta, Paraguay</sub> |
+| 128 | [Willy](https://github.com/WilsonOviedo) <sub>&#64;WilsonOviedo</sub> | **36** | 53 | <sub>Paraguay</sub> |
+| 129 | [Nelba Barreto](https://github.com/NelbaBarreto) <sub>&#64;NelbaBarreto</sub> | **36** | 19 | <sub>Paraguay</sub> |
+| 130 | [Giulliano Albrecht](https://github.com/giullianocht) <sub>&#64;giullianocht</sub> | **36** | 15 | <sub>Paraguay</sub> |
+| 131 | [Jesus Krauer](https://github.com/jkrauer) <sub>&#64;jkrauer</sub> | **36** | 5 | <sub>Asuncion, Paraguay</sub> |
+| 132 | [Diego Díaz](https://github.com/berithpy) <sub>&#64;berithpy</sub> | **35** | 45 | <sub>Paraguay</sub> |
+| 133 | [Adrián Halaburda](https://github.com/ahalaburda) <sub>&#64;ahalaburda</sub> | **35** | 26 | <sub>Paraguay</sub> |
+| 134 | [Hugo Salinas](https://github.com/salinash4) <sub>&#64;salinash4</sub> | **35** | 13 | <sub>Paraguay</sub> |
+| 135 | [gusgdf](https://github.com/Gustavogdfpy) <sub>&#64;Gustavogdfpy</sub> | **35** | 0 | <sub>Asuncion Paraguay</sub> |
+| 136 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **34** | 125 | <sub>Paraguay</sub> |
 | 137 | [Juan Gonzalez](https://github.com/gallopelado) <sub>&#64;gallopelado</sub> | **34** | 113 | <sub>Villa Elisa, Paraguay</sub> |
 | 138 | [Yohanna Lisnichuk](https://github.com/yolile) <sub>&#64;yolile</sub> | **34** | 36 | <sub>Paraguay</sub> |
 | 139 | [Christian Amado](https://github.com/cmasdev) <sub>&#64;cmasdev</sub> | **34** | 4 | <sub>Asunción, Paraguay</sub> |

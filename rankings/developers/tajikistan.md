@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Nazirov Ilhomjon](https://github.com/NazirovJr) <sub>&#64;NazirovJr</sub> | **15** | 47 | <sub>Penjikent, Tajikistan · Remote</sub> |
+| 101 | [Nazirov Ilhomjon](https://github.com/NazirovJr) <sub>&#64;NazirovJr</sub> | **15** | 48 | <sub>Penjikent, Tajikistan · Remote</sub> |
 | 102 | [Bakha](https://github.com/BahodurTursunov) <sub>&#64;BahodurTursunov</sub> | **15** | 45 | <sub>Tajikistan</sub> |
 | 103 | [Shukur](https://github.com/shukurismoilov) <sub>&#64;shukurismoilov</sub> | **15** | 33 | <sub>Dushanbe, Tajikistan</sub> |
 | 104 | [Muhammad](https://github.com/MukumovMuhammad) <sub>&#64;MukumovMuhammad</sub> | **15** | 32 | <sub>Tajikistan, Dushanbe</sub> |

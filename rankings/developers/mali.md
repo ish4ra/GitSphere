@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 774</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 774</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,38 +409,38 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Mictar"><img src="https://avatars.githubusercontent.com/u/58907602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mictar"><b>Moctar cisse</b></a><br><sub>&#64;Mictar</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">11</td>
-<td><sub>Bamako/Mali</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/flyBoy667"><img src="https://avatars.githubusercontent.com/u/172265230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flyBoy667"><b>Salifou Dembélé</b></a><br><sub>&#64;flyBoy667</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">43</td>
 <td><sub>Bamako-Mali</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/aboubacarbane"><img src="https://avatars.githubusercontent.com/u/137860295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aboubacarbane"><b>Aboubacar BANE</b></a><br><sub>&#64;aboubacarbane</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">25</td>
 <td><sub>Mali Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Ibraci"><img src="https://avatars.githubusercontent.com/u/24506500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibraci"><b>Ibrahim CISSE</b></a><br><sub>&#64;Ibraci</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">23</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Exosuit"><img src="https://avatars.githubusercontent.com/u/32544823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Exosuit"><b>Opengheimer</b></a><br><sub>&#64;Exosuit</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">21</td>
 <td><sub>South-Western Timbuktu</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/Mictar"><img src="https://avatars.githubusercontent.com/u/58907602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mictar"><b>Moctar cisse</b></a><br><sub>&#64;Mictar</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">11</td>
+<td><sub>Bamako/Mali</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1038,10 +1038,10 @@
 | 396 | [Devle](https://github.com/devle-coder) <sub>&#64;devle-coder</sub> | **0** | 14 | <sub>Mali</sub> |
 | 397 | [Moussa Diakite](https://github.com/moussa2811) <sub>&#64;moussa2811</sub> | **0** | 14 | <sub>Mali</sub> |
 | 398 | [nomad](https://github.com/cepstralspike) <sub>&#64;cepstralspike</sub> | **0** | 13 | <sub>Timbuktu</sub> |
-| 399 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 12 | <sub>Bamako</sub> |
-| 400 | [Mamadou KONATE](https://github.com/geek-Konate) <sub>&#64;geek-Konate</sub> | **0** | 12 | <sub>Mali</sub> |
-| 401 | [Hamza Sanmo](https://github.com/HamzaSANMO) <sub>&#64;HamzaSANMO</sub> | **0** | 12 | <sub>Bamako-Mali</sub> |
-| 402 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 12 | <sub>Bamako</sub> |
+| 399 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 13 | <sub>Bamako</sub> |
+| 400 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 12 | <sub>Bamako</sub> |
+| 401 | [Mamadou KONATE](https://github.com/geek-Konate) <sub>&#64;geek-Konate</sub> | **0** | 12 | <sub>Mali</sub> |
+| 402 | [Hamza Sanmo](https://github.com/HamzaSANMO) <sub>&#64;HamzaSANMO</sub> | **0** | 12 | <sub>Bamako-Mali</sub> |
 | 403 | [Kassim KÉÏTA](https://github.com/Peaplekeita) <sub>&#64;Peaplekeita</sub> | **0** | 12 | <sub>Bamako, Mali</sub> |
 | 404 | [Salif KEITA](https://github.com/salifkeita) <sub>&#64;salifkeita</sub> | **0** | 12 | <sub>Bamako</sub> |
 | 405 | [Aminata TAMBADOU](https://github.com/AminataTAMBADOU) <sub>&#64;AminataTAMBADOU</sub> | **0** | 11 | <sub>Bamako Mali</sub> |
@@ -1443,9 +1443,9 @@
 | Bamako | 382 | ████████ | #2 <a href="https://github.com/rgaudin">&#64;rgaudin</a> |
 | Timbuktu | 26 | ▌ | #4 <a href="https://github.com/lilpacy">&#64;lilpacy</a> |
 | Bamako Mali | 20 | ▍ | #83 <a href="https://github.com/Zoubooy97">&#64;Zoubooy97</a> |
-| Bamako-Mali | 12 | ▎ | #57 <a href="https://github.com/flyBoy667">&#64;flyBoy667</a> |
+| Bamako-Mali | 12 | ▎ | #56 <a href="https://github.com/flyBoy667">&#64;flyBoy667</a> |
 | Bamako - Mali | 10 | ▎ | #11 <a href="https://github.com/diarisdiakite">&#64;diarisdiakite</a> |
-| Mali Bamako | 6 | ▏ | #58 <a href="https://github.com/aboubacarbane">&#64;aboubacarbane</a> |
+| Mali Bamako | 6 | ▏ | #57 <a href="https://github.com/aboubacarbane">&#64;aboubacarbane</a> |
 | Mali-Bamako | 5 | ▏ | #250 <a href="https://github.com/kondjiri">&#64;kondjiri</a> |
 | Gao | 4 | ▏ | #140 <a href="https://github.com/maigus223">&#64;maigus223</a> |
 | Mopti | 3 | ▏ | #106 <a href="https://github.com/kv5t">&#64;kv5t</a> |
@@ -1462,7 +1462,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 774 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 80 in round 1.
+- **Location discovery:** term 27 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

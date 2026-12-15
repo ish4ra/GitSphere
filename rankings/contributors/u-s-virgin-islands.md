@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 76</sub></a> | <a href="../developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 14</sub> |
+| <a href="../u-s-virgin-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 79</sub></a> | <a href="../developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 14</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
 
 </div>
 

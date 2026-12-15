@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/h9-tect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h9-tect/ML-DL_Roadmap."><b>h9-tect/ML-DL&#95;Roadmap.</b></a></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/donn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donn/nudelta"><b>donn/nudelta</b></a><br><sub>Open source NuPhy Console alternative</sub></td>
 <td align="right"><b>611</b></td>
-<td align="right">30</td>
+<td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/mkassm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkassm/References_Books"><b>mkassm/References&#95;Books</b></a><br><sub>My awseome reference books library</sub></td>
-<td align="right"><b>585</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">27</td>
 <td>HTML</td>
 </tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 585 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 584 stars; 150 attributed candidates are tracked.
 - 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

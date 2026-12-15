@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:43:53.876Z",
 "terms": {"count":112,"fingerprint":"112:f0e63342"},
-"termIndex": 27,
+"termIndex": 30,
 "specIndex": 0,
-"active": {"term":"Vientiane","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T17:12:21.149Z","stats":{"pages":6}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":72,"accounts":1035},
-"updatedAt": "2026-12-14T04:24:55.506Z"
+"stats": {"requests":78,"pages":78,"accounts":1064},
+"updatedAt": "2026-12-15T13:10:01.248Z"
 }

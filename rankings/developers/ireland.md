@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Hstkj23"><img src="https://avatars.githubusercontent.com/u/86565570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hstkj23"><b>Hase</b></a><br><sub>&#64;Hstkj23</sub></td>
-<td align="right"><b>1,263</b></td>
+<td align="right"><b>1,262</b></td>
 <td align="right">56</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -131,13 +131,13 @@
 <td align="right">16</td>
 <td><a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filipesilva"><b>Filipe Silva</b></a><br><sub>&#64;filipesilva</sub></td>
 <td align="right"><b>1,159</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/stephenfewer"><img src="https://avatars.githubusercontent.com/u/1172185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenfewer"><b>Stephen Fewer</b></a><br><sub>&#64;stephenfewer</sub></td>
-<td align="right"><b>1,137</b></td>
+<td align="right"><b>1,138</b></td>
 <td align="right">12</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Prdsilva80"><img src="https://avatars.githubusercontent.com/u/110048042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prdsilva80"><b>Paulo Roberto</b></a><br><sub>&#64;Prdsilva80</sub></td>
-<td align="right"><b>856</b></td>
+<td align="right"><b>855</b></td>
 <td align="right">15</td>
 <td><sub>Dublin - Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/avidLearnerInProgress"><img src="https://avatars.githubusercontent.com/u/28640082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avidLearnerInProgress"><b>Chirag Shah</b></a><br><sub>&#64;avidLearnerInProgress</sub></td>
-<td align="right"><b>805</b></td>
+<td align="right"><b>806</b></td>
 <td align="right">126</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/timmyomahony"><img src="https://avatars.githubusercontent.com/u/615149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timmyomahony"><b>Timmy O&#39;Mahony</b></a><br><sub>&#64;timmyomahony</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">40</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,496 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 1,559 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

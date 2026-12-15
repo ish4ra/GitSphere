@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/pushitchaudhary"><img src="https://avatars.githubusercontent.com/u/56717453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushitchaudhary"><b>Pushit Chaudhary</b></a><br><sub>&#64;pushitchaudhary</sub></td>
-<td align="right"><b>1,364</b></td>
+<td align="right"><b>1,362</b></td>
 <td align="right">53</td>
 <td><sub>Pokhara, Nepal</sub></td>
 </tr>
@@ -123,28 +123,28 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/iamtekson"><img src="https://avatars.githubusercontent.com/u/39838116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtekson"><b>Tek Kshetri</b></a><br><sub>&#64;iamtekson</sub></td>
-<td align="right"><b>941</b></td>
+<td align="right"><b>942</b></td>
 <td align="right">88</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Rorychhattish"><img src="https://avatars.githubusercontent.com/u/189593596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rorychhattish"><b>Chhatish kumar Sah</b></a><br><sub>&#64;Rorychhattish</sub></td>
-<td align="right"><b>936</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">21</td>
 <td><sub>Janakpur, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritesh-chauhan0x1"><b>Ritesh Chauhan</b></a><br><sub>&#64;ritesh-chauhan0x1</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>840</b></td>
 <td align="right">99</td>
 <td><sub>Birgunj , Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>829</b></td>
 <td align="right">131</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -1285,7 +1285,7 @@
 | 635 | [Ishwari Rauniyar](https://github.com/IshwariRauniyar) <sub>&#64;IshwariRauniyar</sub> | **43** | 12 | <sub>Nepal</sub> |
 | 636 | [Dripshak](https://github.com/dripshakbachhar) <sub>&#64;dripshakbachhar</sub> | **43** | 8 | <sub>Nepal</sub> |
 | 637 | [Smaran](https://github.com/SmaranDhg) <sub>&#64;SmaranDhg</sub> | **43** | 2 | <sub>Kathmandu,Nepal</sub> |
-| 638 | [Biraj Rai](https://github.com/birajrai) <sub>&#64;birajrai</sub> | **42** | 190 | <sub>Nepal</sub> |
+| 638 | [Biraj Rai](https://github.com/birajrai) <sub>&#64;birajrai</sub> | **42** | 191 | <sub>Nepal</sub> |
 | 639 | [Roshan Banstola](https://github.com/Roshanb54) <sub>&#64;Roshanb54</sub> | **42** | 177 | <sub>Pokhara, Nepal</sub> |
 | 640 | [adam tombleson](https://github.com/rek) <sub>&#64;rek</sub> | **42** | 106 | <sub>Kathmandu, Nepal</sub> |
 | 641 | [Prakash](https://github.com/poudelprakash) <sub>&#64;poudelprakash</sub> | **42** | 102 | <sub>Kathmandu, Nepal</sub> |

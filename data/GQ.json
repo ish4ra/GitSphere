@@ -5,7 +5,7 @@
 "country": {"code":"GQ","name":"Equatorial Guinea","slug":"equatorial-guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":36,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":21,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKRsgYg","name":"MMAUD","nameWithOwner":"ntu-aris/MMAUD","url":"https://github.com/ntu-aris/MMAUD","description":"[ICRA-2024] MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats","stars":299,"forks":30,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2023-09-10T13:15:30Z","pushedAt":"2026-10-27T19:53:13Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMzU1Mzc2ODc=","name":"ntu_viral_dataset","nameWithOwner":"ntu-aris/ntu_viral_dataset","url":"https://github.com/ntu-aris/ntu_viral_dataset","description":null,"stars":241,"forks":19,"primaryLanguage":"SCSS","license":{"spdxId":"MIT"},"createdAt":"2021-02-03T07:07:17Z","pushedAt":"2026-10-25T20:27:37Z","archived":false,"owner":{"login":"ntu-aris","name":"NTU ARIS","type":"Organization","url":"https://github.com/ntu-aris","location":"S1-B4C-14, NTU, 50 Nanyang Avenue, Singapore 639798","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-15"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPOkFpg","name":".github","nameWithOwner":"Clinica-Medica-MiSalud-SL/.github","url":"https://github.com/Clinica-Medica-MiSalud-SL/.github","description":"Molema - Better doctors, better care. Everywhere","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-07-18T06:15:17Z","pushedAt":"2025-07-18T06:28:39Z","archived":false,"owner":{"login":"Clinica-Medica-MiSalud-SL","name":"Clínica Médica MiSalud SL","type":"Organization","url":"https://github.com/Clinica-Medica-MiSalud-SL","location":"Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMDAyMzQ1ODY=","name":"Digi-Admin","nameWithOwner":"clinton341/Digi-Admin","url":"https://github.com/clinton341/Digi-Admin","description":"Simple School Admin System","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2020-10-01T10:12:53Z","pushedAt":"2020-10-01T11:09:52Z","archived":false,"owner":{"login":"clinton341","name":"Clinton Ezeronye","type":"User","url":"https://github.com/clinton341","location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "c2f0468c47d6d26b",
-"updatedAt": "2026-12-15T12:49:40.214Z",
+"contentHash": "6cf02fa93ba8db07",
+"updatedAt": "2026-12-15T13:30:13.183Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T12:49:40.214Z"
+"generatedAt": "2026-12-15T13:30:13.183Z"
 }

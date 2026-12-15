@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/cazzwastaken"><img src="https://avatars.githubusercontent.com/u/86018767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cazzwastaken"><b>cazz</b></a><br><sub>&#64;cazzwastaken</sub></td>
 <td align="right"><b>1,538</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Raphasha27"><img src="https://avatars.githubusercontent.com/u/220842167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raphasha27"><b>Koketso Raphasha</b></a><br><sub>&#64;Raphasha27</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">60</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">130</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -1060,9 +1060,9 @@
 | 418 | [Nonhlanhla Monica Hlatywayo](https://github.com/NonnyH) <sub>&#64;NonnyH</sub> | **61** | 0 | <sub>South Africa</sub> |
 | 419 | [Sylvia Jozi](https://github.com/Bhekisile) <sub>&#64;Bhekisile</sub> | **60** | 106 | <sub>South Africa</sub> |
 | 420 | [Sithe Ncube](https://github.com/LadySith) <sub>&#64;LadySith</sub> | **60** | 71 | <sub>Johannesburg, South Africa</sub> |
-| 421 | [Dave](https://github.com/dbfx) <sub>&#64;dbfx</sub> | **60** | 42 | <sub>Johannesburg, South Africa</sub> |
-| 422 | [Justin van der Merwe](https://github.com/justinvdm) <sub>&#64;justinvdm</sub> | **60** | 42 | <sub>South Africa</sub> |
-| 423 | [Rickert Mulder](https://github.com/circlingthesun) <sub>&#64;circlingthesun</sub> | **60** | 0 | <sub>Cape Town</sub> |
+| 421 | [Rickert Mulder](https://github.com/circlingthesun) <sub>&#64;circlingthesun</sub> | **60** | 43 | <sub>Cape Town</sub> |
+| 422 | [Dave](https://github.com/dbfx) <sub>&#64;dbfx</sub> | **60** | 42 | <sub>Johannesburg, South Africa</sub> |
+| 423 | [Justin van der Merwe](https://github.com/justinvdm) <sub>&#64;justinvdm</sub> | **60** | 42 | <sub>South Africa</sub> |
 | 424 | [Thabang Gideon](https://github.com/Gideon877) <sub>&#64;Gideon877</sub> | **59** | 144 | <sub>Cape Town, South Africa</sub> |
 | 425 | [Tawanda Kembo](https://github.com/tawandakembo) <sub>&#64;tawandakembo</sub> | **59** | 13 | <sub>Johannesburg, South Africa</sub> |
 | 426 | [&lt;/Neilwe&#95;&#95;](https://github.com/KeneilweD) <sub>&#64;KeneilweD</sub> | **59** | 8 | <sub>South Africa</sub> |

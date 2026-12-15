@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/JavatoDev-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices"><b>JavatoDev-com/internet-banking-concept-microservices</b></a><br><sub>Internet Banking Concept Microservices</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">307</td>
 <td>Java</td>
 </tr>
@@ -745,7 +745,7 @@
 | PHP | 3 | ▉ | 1.2k | #51 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | HTML | 3 | ▉ | 1.0k | #48 <a href="https://github.com/Optane002/ZPhisher">Optane002/ZPhisher</a> |
 | Go | 2 | ▋ | 907 | #38 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
-| Java | 2 | ▋ | 856 | #36 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
+| Java | 2 | ▋ | 857 | #36 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
 | Jupyter Notebook | 2 | ▋ | 551 | #79 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
 | C++ | 1 | ▎ | 2.6k | #9 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |

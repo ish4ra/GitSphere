@@ -381,42 +381,42 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/haylie28575"><img src="https://avatars.githubusercontent.com/u/26137296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haylie28575"><b>Haylie Halvorson</b></a><br><sub>&#64;haylie28575</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>French Guiana</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/LOPESDECASTRO"><img src="https://avatars.githubusercontent.com/u/55699317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LOPESDECASTRO"><b>Valerie LOPES</b></a><br><sub>&#64;LOPESDECASTRO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Cayenne, French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Mediamazonie"><img src="https://avatars.githubusercontent.com/u/208321074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mediamazonie"><b>Royaltiz</b></a><br><sub>&#64;Mediamazonie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/sminder973"><img src="https://avatars.githubusercontent.com/u/75027460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sminder973"><b>Stéphanie MINDER</b></a><br><sub>&#64;sminder973</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guyane Française</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/ashiyr-agency"><img src="https://avatars.githubusercontent.com/u/265414058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashiyr-agency"><b>ashiyr-agency</b></a><br><sub>&#64;ashiyr-agency</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><a href="https://github.com/CRESSGuyane"><img src="https://avatars.githubusercontent.com/u/114575451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRESSGuyane"><b>CRESS de Guyane</b></a><br><sub>&#64;CRESSGuyane</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Guiana</sub></td>
-</tr>
-<tr>
 <td align="right">57</td>
-<td><a href="https://github.com/haylie28575"><img src="https://avatars.githubusercontent.com/u/26137296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haylie28575"><b>Haylie Halvorson</b></a><br><sub>&#64;haylie28575</sub></td>
+<td><a href="https://github.com/CRESSGuyane"><img src="https://avatars.githubusercontent.com/u/114575451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRESSGuyane"><b>CRESS de Guyane</b></a><br><sub>&#64;CRESSGuyane</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>French Guiana</sub></td>

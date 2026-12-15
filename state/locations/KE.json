@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:b41dd1e1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kenya","kind":"users","queue":[{"metric":[36,47],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:37.853Z","stats":{"splits":23,"leaves":21,"pages":49}},
+"active": {"term":"Kenya","kind":"users","queue":[{"metric":[36,47],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:37.853Z","stats":{"splits":23,"leaves":21,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":49,"accounts":1584},
+"stats": {"requests":78,"pages":55,"accounts":1884},
 "updatedAt": "2026-11-23T03:03:37.852Z"
 }

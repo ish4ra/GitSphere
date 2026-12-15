@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 78</sub> | <a href="./developers/heard-mcdonald-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | <a href="./contributors/heard-mcdonald-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 8</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 86</sub> | <a href="./developers/heard-mcdonald-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | <a href="./contributors/heard-mcdonald-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 8</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;293 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;293 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HM.json">JSON</a>
 
 </div>
 
@@ -164,405 +164,461 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/AnvilTweaks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnvilTweaks/AnvilAgent"><b>AnvilTweaks/AnvilAgent</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/AnvilTweaks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnvilTweaks/AnvilFiles"><b>AnvilTweaks/AnvilFiles</b></a><br><sub>Files for Anvil Modding</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/AnvilTweaks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnvilTweaks/OpenAnvil"><b>AnvilTweaks/OpenAnvil</b></a><br><sub>This is the adware called Feather Client without ads</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/gametime_fungsionalitas"><b>B9JagoNgadpro/gametime&#95;fungsionalitas</b></a><br><sub>gametime&#95;fungsionalitas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">25</td>
 <td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/gametime_riwayat"><b>B9JagoNgadpro/gametime&#95;riwayat</b></a><br><sub>Implementasi microservice Riwayat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">26</td>
 <td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/KeranjangBelanja"><b>B9JagoNgadpro/KeranjangBelanja</b></a><br><sub>Keranjang Belanja Jago Ngadpro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">27</td>
 <td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/Modul12Architecture"><b>B9JagoNgadpro/Modul12Architecture</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/PenjualanPembelian"><b>B9JagoNgadpro/PenjualanPembelian</b></a><br><sub>Microservice Penjualan dan Pembelian Game</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/RatingUlasan"><b>B9JagoNgadpro/RatingUlasan</b></a><br><sub>Microservice Rating dan Ulasan Game Advanced Programming B9</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><img src="https://github.com/cewmates-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cewmates-1/.github"><b>cewmates-1/.github</b></a><br><sub>Right people Right Spirit and a couple inside jokes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><img src="https://github.com/cewmates-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cewmates-1/GameTrade"><b>cewmates-1/GameTrade</b></a><br><sub>A MERN full stack web app repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><img src="https://github.com/cewmates-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cewmates-1/showcase-landing"><b>cewmates-1/showcase-landing</b></a><br><sub>Showcase Landing Page for Newsletter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><img src="https://github.com/CoderRoyale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderRoyale/CoderRoyale"><b>CoderRoyale/CoderRoyale</b></a><br><sub>Read me, read my life, read my story</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><img src="https://github.com/cwabbatron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwabbatron/Discord.JS-v14-typescript-bot-template"><b>cwabbatron/Discord.JS-v14-typescript-bot-template</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/dreamybitchlulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamybitchlulu/dreamybitchlulu"><b>dreamybitchlulu/dreamybitchlulu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><img src="https://github.com/DuLeGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuLeGroup/.github"><b>DuLeGroup/.github</b></a><br><sub>yo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><img src="https://github.com/DuLeGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuLeGroup/DuLeCord_Avatars_Gallery"><b>DuLeGroup/DuLeCord&#95;Avatars&#95;Gallery</b></a><br><sub>galery of beatifull DuLeCord default profile pictures</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
 <td><img src="https://github.com/DuLeGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuLeGroup/DuLePolls"><b>DuLeGroup/DuLePolls</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">39</td>
 <td><img src="https://github.com/DuLeGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuLeGroup/DuLeVibeCord"><b>DuLeGroup/DuLeVibeCord</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">40</td>
 <td><img src="https://github.com/full-restore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/full-restore/.github"><b>full-restore/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">41</td>
+<td><img src="https://github.com/full-restore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/full-restore/fullrestore-assistant"><b>full-restore/fullrestore-assistant</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/full-restore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/full-restore/fullrestore-database"><b>full-restore/fullrestore-database</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PLpgSQL</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/full-restore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/full-restore/fullrestore-importer"><b>full-restore/fullrestore-importer</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/full-restore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/full-restore/fullrestore-server"><b>full-restore/fullrestore-server</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/full-restore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/full-restore/super-potion"><b>full-restore/super-potion</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/GallusOleracea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GallusOleracea/.github"><b>GallusOleracea/.github</b></a><br><sub>...</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">47</td>
 <td><img src="https://github.com/hauntenterprises.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hauntenterprises/.github"><b>hauntenterprises/.github</b></a><br><sub>Welcome to Haunt Enterprises.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Iguana-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iguana-Team/.github"><b>Iguana-Team/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Iguana-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iguana-Team/backend"><b>Iguana-Team/backend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Iguana-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iguana-Team/data-related"><b>Iguana-Team/data-related</b></a><br><sub>ML related part</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Iguana-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iguana-Team/frontend"><b>Iguana-Team/frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">52</td>
 <td><img src="https://github.com/JeremyMcfly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeremyMcfly/gbgreen"><b>JeremyMcfly/gbgreen</b></a><br><sub>gameboy emulator made by a beginner on c++</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">53</td>
 <td><img src="https://github.com/MM-Industries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MM-Industries/demo-repository"><b>MM-Industries/demo-repository</b></a><br><sub>A code repository designed to show the best GitHub has to offer.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">54</td>
 <td><img src="https://github.com/myautomationteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myautomationteam/Tg-dwn-bot"><b>myautomationteam/Tg-dwn-bot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">55</td>
 <td><img src="https://github.com/R-Pax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-Pax/dev"><b>R-Pax/dev</b></a><br><sub>Personal configs for all OSs I use when developing software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">56</td>
 <td><img src="https://github.com/R-Pax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-Pax/mac.hm"><b>R-Pax/mac.hm</b></a><br><sub>website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Remotix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remotix/.github"><b>Remotix/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Remotix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remotix/request"><b>Remotix/request</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">59</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/A51"><b>SHOGGOTH-SECTOR/A51</b></a><br><sub>Secret DevOps</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">60</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/ApexComputerUse"><b>SHOGGOTH-SECTOR/ApexComputerUse</b></a><br><sub>ApexComputerUse reads the Windows accessibility tree (the same data the OS exposes to screen readers) and serves it ove…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">61</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/ESP32-USB-HID-Advanced-Control"><b>SHOGGOTH-SECTOR/ESP32-USB-HID-Advanced-Control</b></a><br><sub>A powerful ESP32-based HID (Human Interface Device) controller with web interface, AI integration, and Ducky Script sup…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">62</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/F11-compiler-0"><b>SHOGGOTH-SECTOR/F11-compiler-0</b></a><br><sub>Boostrap compiler for the 𝔽₁₁ language</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">63</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/gigwerks"><b>SHOGGOTH-SECTOR/gigwerks</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">64</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/USBArmyKnife"><b>SHOGGOTH-SECTOR/USBArmyKnife</b></a><br><sub>USB Army Knife – the ultimate close access tool for penetration testers and red teamers.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">65</td>
 <td><img src="https://github.com/shruubsspoons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shruubsspoons/.github"><b>shruubsspoons/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">66</td>
 <td><img src="https://github.com/shruubsspoons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shruubsspoons/do-not-use-byet-host"><b>shruubsspoons/do-not-use-byet-host</b></a><br><sub>yes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/.github"><b>Simon-s-trash-pile/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/.Heimdall-Vis-UI"><b>Simon-s-trash-pile/.Heimdall-Vis-UI</b></a> <sub>archived</sub><br><sub>Side repo for Heimdall.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/babelpaste"><b>Simon-s-trash-pile/babelpaste</b></a> <sub>archived</sub><br><sub>Paste Service using https://libraryofbabel.info/</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/CExtractor"><b>Simon-s-trash-pile/CExtractor</b></a> <sub>archived</sub><br><sub>Python library to extract captchas from headless Browser Sessions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/CGOLTOP"><b>Simon-s-trash-pile/CGOLTOP</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/goFile-Crawler"><b>Simon-s-trash-pile/goFile-Crawler</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/Heimdall"><b>Simon-s-trash-pile/Heimdall</b></a> <sub>archived</sub><br><sub>Dead &#124; No real world use case</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/infinibot"><b>Simon-s-trash-pile/infinibot</b></a> <sub>archived</sub><br><sub>Webhook url is outdated, im not that stupid lol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/LS-Crawler"><b>Simon-s-trash-pile/LS-Crawler</b></a> <sub>archived</sub><br><sub>To be edited</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/nmc-scraper"><b>Simon-s-trash-pile/nmc-scraper</b></a> <sub>archived</sub><br><sub>NameMC Scraper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/susbot-v1-but-better"><b>Simon-s-trash-pile/susbot-v1-but-better</b></a> <sub>archived</sub><br><sub>susbot for pixelplace.io</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">78</td>
 <td><img src="https://github.com/SuperDubious-SmallLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuperDubious-SmallLabs/Luma3DS-MC-CPU80"><b>SuperDubious-SmallLabs/Luma3DS-MC-CPU80</b></a><br><sub>o3ds only</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">79</td>
 <td><img src="https://github.com/synclyn-templates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/synclyn-templates/discordjs-starter"><b>synclyn-templates/discordjs-starter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">80</td>
 <td><img src="https://github.com/synclyn-templates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/synclyn-templates/nextjs-starter"><b>synclyn-templates/nextjs-starter</b></a><br><sub>NextJS Starter Repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">81</td>
 <td><img src="https://github.com/synclyn-templates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/synclyn-templates/TypeRaceBot"><b>synclyn-templates/TypeRaceBot</b></a><br><sub>⌨️A Type Racing Discord Bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">82</td>
 <td><img src="https://github.com/the-place-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-place-dev/.github"><b>the-place-dev/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ThePearProject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThePearProject/pearproject.eu.org"><b>ThePearProject/pearproject.eu.org</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">84</td>
 <td><img src="https://github.com/WildChickenUniversity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChickenUniversity/.github"><b>WildChickenUniversity/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">85</td>
 <td><img src="https://github.com/WildChickenUniversity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChickenUniversity/mascot"><b>WildChickenUniversity/mascot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">86</td>
 <td><img src="https://github.com/zero-width-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zero-width-space/autocompleter"><b>zero-width-space/autocompleter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -574,27 +630,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (23 repositories)</summary>
+<summary><b>19 languages</b> — led by No language detected (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 23 | ████████ | 0 | #19 <a href="https://github.com/4wi/.github">4wi/.github</a> |
-| Python | 14 | ████▉ | 4 | #6 <a href="https://github.com/ilikeshiny/CHATAFT">ilikeshiny/CHATAFT</a> |
+| No language detected | 24 | ████████ | 0 | #19 <a href="https://github.com/4wi/.github">4wi/.github</a> |
+| Python | 14 | ████▋ | 4 | #6 <a href="https://github.com/ilikeshiny/CHATAFT">ilikeshiny/CHATAFT</a> |
+| TypeScript | 8 | ██▋ | 129 | #1 <a href="https://github.com/WildChickenUniversity/WildChickenUniversity">WildChickenUniversity/WildChickenUniver…</a> |
+| JavaScript | 7 | ██▍ | 1 | #15 <a href="https://github.com/WildChickenUniversity/WildChickenAssets">WildChickenUniversity/WildChickenAssets</a> |
 | HTML | 7 | ██▍ | 0 | #17 <a href="https://github.com/MM-Industries/MedMera.se">MM-Industries/MedMera.se</a> |
-| C++ | 6 | ██▏ | 146 | #2 <a href="https://github.com/4wi/php_server_mapper">4wi/php&#95;server&#95;mapper</a> |
-| JavaScript | 6 | ██▏ | 1 | #15 <a href="https://github.com/WildChickenUniversity/WildChickenAssets">WildChickenUniversity/WildChickenAssets</a> |
-| TypeScript | 5 | █▊ | 129 | #1 <a href="https://github.com/WildChickenUniversity/WildChickenUniversity">WildChickenUniversity/WildChickenUniver…</a> |
-| Java | 5 | █▊ | 2 | #8 <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi">B9JagoNgadpro/PencarianFiltrasi</a> |
+| C++ | 6 | ██ | 146 | #2 <a href="https://github.com/4wi/php_server_mapper">4wi/php&#95;server&#95;mapper</a> |
+| Java | 6 | ██ | 2 | #8 <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi">B9JagoNgadpro/PencarianFiltrasi</a> |
 | C | 3 | █ | 8 | #4 <a href="https://github.com/SuperDubious-SmallLabs/GridLauncher">SuperDubious-SmallLabs/GridLauncher</a> |
 | Dart | 1 | ▍ | 2 | #7 <a href="https://github.com/ygbnocap/HEAR-ME-">ygbnocap/HEAR-ME-</a> |
 | R | 1 | ▍ | 1 | #9 <a href="https://github.com/SHOGGOTH-SECTOR/sica-fondt">SHOGGOTH-SECTOR/sica-fondt</a> |
-| C# | 1 | ▍ | 0 | #52 <a href="https://github.com/SHOGGOTH-SECTOR/ApexComputerUse">SHOGGOTH-SECTOR/ApexComputerUse</a> |
-| CSS | 1 | ▍ | 0 | #63 <a href="https://github.com/Simon-s-trash-pile/CGOLTOP">Simon-s-trash-pile/CGOLTOP</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #42 <a href="https://github.com/Iguana-Team/data-related">Iguana-Team/data-related</a> |
-| OCaml | 1 | ▍ | 0 | #55 <a href="https://github.com/SHOGGOTH-SECTOR/gigwerks">SHOGGOTH-SECTOR/gigwerks</a> |
-| PHP | 1 | ▍ | 0 | #36 <a href="https://github.com/DuLeGroup/DuLeVibeCord">DuLeGroup/DuLeVibeCord</a> |
-| Rust | 1 | ▍ | 0 | #22 <a href="https://github.com/B9JagoNgadpro/gametime_riwayat">B9JagoNgadpro/gametime&#95;riwayat</a> |
-| Shell | 1 | ▍ | 0 | #47 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
+| C# | 1 | ▍ | 0 | #60 <a href="https://github.com/SHOGGOTH-SECTOR/ApexComputerUse">SHOGGOTH-SECTOR/ApexComputerUse</a> |
+| CSS | 1 | ▍ | 0 | #71 <a href="https://github.com/Simon-s-trash-pile/CGOLTOP">Simon-s-trash-pile/CGOLTOP</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #50 <a href="https://github.com/Iguana-Team/data-related">Iguana-Team/data-related</a> |
+| OCaml | 1 | ▍ | 0 | #63 <a href="https://github.com/SHOGGOTH-SECTOR/gigwerks">SHOGGOTH-SECTOR/gigwerks</a> |
+| PHP | 1 | ▍ | 0 | #39 <a href="https://github.com/DuLeGroup/DuLeVibeCord">DuLeGroup/DuLeVibeCord</a> |
+| PLpgSQL | 1 | ▍ | 0 | #42 <a href="https://github.com/full-restore/fullrestore-database">full-restore/fullrestore-database</a> |
+| Rust | 1 | ▍ | 0 | #25 <a href="https://github.com/B9JagoNgadpro/gametime_riwayat">B9JagoNgadpro/gametime&#95;riwayat</a> |
+| Shell | 1 | ▍ | 0 | #55 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
+| Svelte | 1 | ▍ | 0 | #45 <a href="https://github.com/full-restore/super-potion">full-restore/super-potion</a> |
 
 </details>
 
@@ -603,8 +661,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 78 attributed candidates are tracked.
-- 10 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 86 attributed candidates are tracked.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

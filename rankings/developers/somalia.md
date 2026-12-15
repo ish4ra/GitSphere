@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,24 +598,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/abdifitahaa"><img src="https://avatars.githubusercontent.com/u/82603475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdifitahaa"><b>Abdifitah Abdulkadir</b></a><br><sub>&#64;abdifitahaa</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">71</td>
-<td><sub>Mogadisho, Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/saedMuhamed"><img src="https://avatars.githubusercontent.com/u/42750217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saedMuhamed"><b>Saeed Mohomed</b></a><br><sub>&#64;saedMuhamed</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td><sub>Hargeisa, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/JacfarMohaz"><img src="https://avatars.githubusercontent.com/u/81006944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacfarMohaz"><b>Abdullahi Mohamed Yusuf</b></a><br><sub>&#64;JacfarMohaz</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">93</td>
 <td><sub>Mogadishu-Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/abdifitahaa"><img src="https://avatars.githubusercontent.com/u/82603475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdifitahaa"><b>Abdifitah Abdulkadir</b></a><br><sub>&#64;abdifitahaa</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">72</td>
+<td><sub>Mogadisho, Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

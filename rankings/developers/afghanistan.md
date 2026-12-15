@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -927,7 +927,7 @@
 | 285 | [Abdul Rahman Mamnoon](https://github.com/AbRahmanMamnoon) <sub>&#64;AbRahmanMamnoon</sub> | **16** | 9 | <sub>Kandahar, Afghanistan</sub> |
 | 286 | [Wahid Ullah amarkhil](https://github.com/wahidullahamarkhil137-del) <sub>&#64;wahidullahamarkhil137-del</sub> | **16** | 3 | <sub>Kabul Afghanistan</sub> |
 | 287 | [Mr zaki](https://github.com/zaki1383) <sub>&#64;zaki1383</sub> | **16** | 2 | <sub>shar-e-now ,Kabul, Afghanistan</sub> |
-| 288 | [Abdul Baset Ghafoori](https://github.com/abg-ub) <sub>&#64;abg-ub</sub> | **15** | 84 | <sub>Afghanistan</sub> |
+| 288 | [Abdul Baset Ghafoori](https://github.com/abg-ub) <sub>&#64;abg-ub</sub> | **15** | 85 | <sub>Afghanistan</sub> |
 | 289 | [Sayed Mukhtar Faqiri](https://github.com/sayed-m-faqiri) <sub>&#64;sayed-m-faqiri</sub> | **15** | 44 | <sub>Herat - Afghanistan</sub> |
 | 290 | [Mujib Rahman Halimi](https://github.com/mujibhalimi) <sub>&#64;mujibhalimi</sub> | **15** | 32 | <sub>Afghanistan</sub> |
 | 291 | [Hamid Reza Sepehr](https://github.com/HamidRezaSepehr) <sub>&#64;HamidRezaSepehr</sub> | **15** | 31 | <sub>Kabul, Afghanistan</sub> |
@@ -1007,7 +1007,7 @@
 | 365 | [farpmanbarnyins](https://github.com/farpmanbarnyins) <sub>&#64;farpmanbarnyins</sub> | **12** | 1 | <sub>afghanistan</sub> |
 | 366 | [Ramish Sajid](https://github.com/RamishCodes) <sub>&#64;RamishCodes</sub> | **12** | 1 | <sub>Kabul/Afghanistan</sub> |
 | 367 | [Murtaza Sultani](https://github.com/msdev313) <sub>&#64;msdev313</sub> | **12** | 0 | <sub>Kabul, Afghanistan</sub> |
-| 368 | [Ali Sina Yousofi](https://github.com/AliSinaYOusofi) <sub>&#64;AliSinaYOusofi</sub> | **11** | 76 | <sub>Afghanistan</sub> |
+| 368 | [Ali Sina Yousofi](https://github.com/AliSinaYOusofi) <sub>&#64;AliSinaYOusofi</sub> | **11** | 77 | <sub>Afghanistan</sub> |
 | 369 | [Mukhtar Rahimi](https://github.com/Mukhtarrahimi) <sub>&#64;Mukhtarrahimi</sub> | **11** | 68 | <sub>Kabul - Afghanistan</sub> |
 | 370 | [Sajjad Nowrozi](https://github.com/sajadnowroozi2003) <sub>&#64;sajadnowroozi2003</sub> | **11** | 60 | <sub>Herat/Afghanistan</sub> |
 | 371 | [Sarwar Sateer](https://github.com/sarwarsateer) <sub>&#64;sarwarsateer</sub> | **11** | 49 | <sub>Afghanistan</sub> |

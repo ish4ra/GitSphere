@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DJ-Raven"><img src="https://avatars.githubusercontent.com/u/58245926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJ-Raven"><b>Raven Laing</b></a><br><sub>&#64;DJ-Raven</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,208</b></td>
 <td align="right">178</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Kampotboy"><img src="https://avatars.githubusercontent.com/u/111836496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kampotboy"><b>Sothach Ly</b></a><br><sub>&#64;Kampotboy</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">1</td>
 <td><sub>Kampot, Cambodia</sub></td>
 </tr>

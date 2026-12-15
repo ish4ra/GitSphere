@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,31 +577,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Uss-Momas"><img src="https://avatars.githubusercontent.com/u/89344441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uss-Momas"><b>Ussumane Momade</b></a><br><sub>&#64;Uss-Momas</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">65</td>
-<td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/RichaldoElias"><img src="https://avatars.githubusercontent.com/u/33977992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichaldoElias"><b>Richaldo Elias</b></a><br><sub>&#64;RichaldoElias</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">4</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ReneMuala"><img src="https://avatars.githubusercontent.com/u/64354602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReneMuala"><b>René Descartes Muala</b></a><br><sub>&#64;ReneMuala</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">72</td>
 <td><sub>Africa / Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/ctivir"><img src="https://avatars.githubusercontent.com/u/14822477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctivir"><b>&#64;jaguar</b></a><br><sub>&#64;ctivir</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">66</td>
 <td><sub>Matola, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/Uss-Momas"><img src="https://avatars.githubusercontent.com/u/89344441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uss-Momas"><b>Ussumane Momade</b></a><br><sub>&#64;Uss-Momas</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">65</td>
+<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1171,7 +1171,7 @@
 | 521 | [aliensixteen](https://github.com/aliensixteen-dev) <sub>&#64;aliensixteen-dev</sub> | **12** | 3 | <sub>Luanda, Angola</sub> |
 | 522 | [Edivaldo Domingos](https://github.com/aleator1o) <sub>&#64;aleator1o</sub> | **12** | 2 | <sub>Luanda, Angola</sub> |
 | 523 | [Benvindo Muila404](https://github.com/BenvindoMuila) <sub>&#64;BenvindoMuila</sub> | **12** | 1 | <sub>Luanda-Angola</sub> |
-| 524 | [António Mantente](https://github.com/anvimaa) <sub>&#64;anvimaa</sub> | **11** | 94 | <sub>Angola - Uíge</sub> |
+| 524 | [António Mantente](https://github.com/anvimaa) <sub>&#64;anvimaa</sub> | **11** | 95 | <sub>Angola - Uíge</sub> |
 | 525 | [Nelson Muquissi](https://github.com/NelsonMuquissi) <sub>&#64;NelsonMuquissi</sub> | **11** | 94 | <sub>Angola/Luanda</sub> |
 | 526 | [Azevedo Tau](https://github.com/azevedotau-ai) <sub>&#64;azevedotau-ai</sub> | **11** | 63 | <sub>Luanda Angola</sub> |
 | 527 | [Hecroesmo De Jesus](https://github.com/Hecroesmo) <sub>&#64;Hecroesmo</sub> | **11** | 57 | <sub>Angola, Luanda</sub> |

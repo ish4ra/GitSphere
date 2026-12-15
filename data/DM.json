@@ -5,7 +5,7 @@
 "country": {"code":"DM","name":"Dominica","slug":"dominica"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":17,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":7,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":18,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNzU0NTE2MA==","name":"socializr","nameWithOwner":"bigmountainideas/socializr","url":"https://github.com/bigmountainideas/socializr","description":"Realtime library for streaming data from social network apis.","stars":12,"forks":1,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-03-08T15:57:31Z","pushedAt":"2015-05-04T21:06:15Z","archived":false,"owner":{"login":"bigmountainideas","name":"Big Mountain Solutions","type":"Organization","url":"https://github.com/bigmountainideas","location":"Toronto/ Dominica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOUhndyA","name":"Clatasha-HUD","nameWithOwner":"Clatasha/Clatasha-HUD","url":"https://github.com/Clatasha/Clatasha-HUD","description":"Clatasha HUD is a OBS Studio Plugin that Creates a Status indication HUD that only you can see while streaming or recording. it tells how long you've been reco…","stars":9,"forks":2,"primaryLanguage":"C++","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-09-19T17:16:32Z","pushedAt":"2026-10-03T11:26:56Z","archived":false,"owner":{"login":"Clatasha","name":"Clatasha","type":"User","url":"https://github.com/Clatasha","location":"Portsmouth,Dominica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNjM2NDU2NQ==","name":"mongoose-hookup","nameWithOwner":"bigmountainideas/mongoose-hookup","url":"https://github.com/bigmountainideas/mongoose-hookup","description":"Mongoose Hookup is a connection manager for Mongoose.","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-01-30T00:50:40Z","pushedAt":"2014-01-30T06:39:00Z","archived":false,"owner":{"login":"bigmountainideas","name":"Big Mountain Solutions","type":"Organization","url":"https://github.com/bigmountainideas","location":"Toronto/ Dominica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMzczNDE3NA==","name":"roq-sample-app","nameWithOwner":"bigmountainideas/roq-sample-app","url":"https://github.com/bigmountainideas/roq-sample-app","description":"Sample application for Roq Platform.","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-10-21T06:01:10Z","pushedAt":"2013-11-22T17:18:09Z","archived":false,"owner":{"login":"bigmountainideas","name":"Big Mountain Solutions","type":"Organization","url":"https://github.com/bigmountainideas","location":"Toronto/ Dominica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "1e46a03f9cfe276a",
-"updatedAt": "2026-12-15T12:49:40.214Z",
+"contentHash": "8264b0001387db61",
+"updatedAt": "2026-12-15T13:30:13.183Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T12:49:40.214Z"
+"generatedAt": "2026-12-15T13:30:13.183Z"
 }

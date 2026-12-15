@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;288 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;289 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">4,400</td>
+<td align="right"><b>67</b></td>
+<td align="right">4,414</td>
 <td><sub>St Kitts and Nevis</sub></td>
 </tr>
 <tr>
@@ -464,7 +464,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 59 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 35 of 47 in round 1.
+- **Location discovery:** term 38 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

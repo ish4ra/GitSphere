@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 36</sub> | <a href="./developers/st-pierre-miquelon.md">👥<br><sub>Developers</sub><br><sub>🟢 24</sub></a> | <a href="./contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 38</sub> | <a href="./developers/st-pierre-miquelon.md">👥<br><sub>Developers</sub><br><sub>🟢 24</sub></a> | <a href="./contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PM.json">JSON</a>
 
 </div>
 
@@ -269,6 +269,20 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/yanreitman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanreitman/audiophile"><b>yanreitman/audiophile</b></a><br><sub>Fullstack e-commerce website</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/yanreitman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanreitman/boltzshift-web-dev"><b>yanreitman/boltzshift-web-dev</b></a><br><sub>Corporate website on React</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/yanreitman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanreitman/multi-step-form"><b>yanreitman/multi-step-form</b></a><br><sub>Multi-step form</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -287,11 +301,11 @@
 | No language detected | 16 | ████████ | 0 | #1 <a href="https://github.com/Biscuiterie975/Biscuiterie">Biscuiterie975/Biscuiterie</a> |
 | JavaScript | 10 | █████ | 0 | #17 <a href="https://github.com/Sduruty/BnB">Sduruty/BnB</a> |
 | C++ | 4 | ██ | 0 | #6 <a href="https://github.com/LesQuatrePoggers/epihelp-inheritance">LesQuatrePoggers/epihelp-inheritance</a> |
+| TypeScript | 3 | █▌ | 0 | #36 <a href="https://github.com/yanreitman/audiophile">yanreitman/audiophile</a> |
 | HTML | 2 | █ | 0 | #20 <a href="https://github.com/Sduruty/DidiFlix">Sduruty/DidiFlix</a> |
 | CSS | 1 | ▌ | 0 | #26 <a href="https://github.com/Sduruty/MyTripAdvisorSD">Sduruty/MyTripAdvisorSD</a> |
 | MDX | 1 | ▌ | 0 | #32 <a href="https://github.com/spmsn/doc">spmsn/doc</a> |
 | Python | 1 | ▌ | 0 | #14 <a href="https://github.com/raymond-kimberlee/renewai">raymond-kimberlee/renewai</a> |
-| TypeScript | 1 | ▌ | 0 | #36 <a href="https://github.com/yanreitman/multi-step-form">yanreitman/multi-step-form</a> |
 
 </details>
 
@@ -300,8 +314,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 36 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 38 attributed candidates are tracked.
+- 8 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

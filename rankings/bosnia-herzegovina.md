@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/WiFi-password-stealer"><b>AleksaMCode/WiFi-password-stealer</b></a><br><sub>Simple Windows and Linux keystroke injection tool that exfiltrates stored WiFi data (SSID and password).</sub></td>
-<td align="right"><b>613</b></td>
+<td align="right"><b>612</b></td>
 <td align="right">53</td>
 <td>PowerShell</td>
 </tr>
@@ -747,7 +747,7 @@
 | Rust | 2 | ▊ | 916 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 572 | #25 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | Scala | 2 | ▊ | 189 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
-| PowerShell | 1 | ▍ | 613 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
+| PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 560 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 304 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
 | C++ | 1 | ▍ | 266 | #41 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |

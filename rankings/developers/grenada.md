@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 729</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 50</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 729</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 57</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/lulivi"><img src="https://avatars.githubusercontent.com/u/10894592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lulivi"><b>Luvo</b></a><br><sub>&#64;lulivi</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">64</td>
 <td><sub>Granada</sub></td>
 </tr>
@@ -770,7 +770,7 @@
 | 136 | [Guillermo Gómez](https://github.com/guillermogotre) <sub>&#64;guillermogotre</sub> | **17** | 13 | <sub>Granada</sub> |
 | 137 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **17** | 9 | <sub>Granada</sub> |
 | 138 | [Sergio Fernández](https://github.com/sergioffdez) <sub>&#64;sergioffdez</sub> | **17** | 8 | <sub>Granada</sub> |
-| 139 | [Javier Cantón](https://github.com/javicanton) <sub>&#64;javicanton</sub> | **16** | 64 | <sub>Granada</sub> |
+| 139 | [Javier Cantón](https://github.com/javicanton) <sub>&#64;javicanton</sub> | **16** | 66 | <sub>Granada</sub> |
 | 140 | [Victor Ramón](https://github.com/victormrch) <sub>&#64;victormrch</sub> | **16** | 28 | <sub>Granada</sub> |
 | 141 | [Ángel Oreste](https://github.com/alpargatagazer) <sub>&#64;alpargatagazer</sub> | **16** | 16 | <sub>Granada</sub> |
 | 142 | [Javier Bueno López](https://github.com/JaviBL8) <sub>&#64;JaviBL8</sub> | **16** | 16 | <sub>Granada</sub> |

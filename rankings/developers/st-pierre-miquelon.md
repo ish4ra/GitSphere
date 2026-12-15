@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../st-pierre-miquelon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 36</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 24</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| <a href="../st-pierre-miquelon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 38</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 24</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

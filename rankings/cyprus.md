@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/opencobra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencobra/cobrapy"><b>opencobra/cobrapy</b></a><br><sub>COBRApy is a package for constraint-based modeling of metabolic networks.</sub></td>
 <td align="right"><b>604</b></td>
-<td align="right">252</td>
+<td align="right">253</td>
 <td>Python</td>
 </tr>
 <tr>

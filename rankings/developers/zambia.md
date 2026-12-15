@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,16 +416,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/WazDevZm"><img src="https://avatars.githubusercontent.com/u/121240982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WazDevZm"><b>&#95;bittensor</b></a><br><sub>&#64;WazDevZm</sub></td>
+<td><a href="https://github.com/chichi88lyang"><img src="https://avatars.githubusercontent.com/u/91734692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chichi88lyang"><b>The Developer</b></a><br><sub>&#64;chichi88lyang</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">115</td>
+<td align="right">28</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/chichi88lyang"><img src="https://avatars.githubusercontent.com/u/91734692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chichi88lyang"><b>The Developer</b></a><br><sub>&#64;chichi88lyang</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/WazDevZm"><img src="https://avatars.githubusercontent.com/u/121240982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WazDevZm"><b>&#95;bittensor</b></a><br><sub>&#64;WazDevZm</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">115</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
@@ -668,31 +668,31 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/teke85"><img src="https://avatars.githubusercontent.com/u/29442846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teke85"><b>Isiteketo Mutau</b></a><br><sub>&#64;teke85</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">119</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/Tchilo"><img src="https://avatars.githubusercontent.com/u/25851836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tchilo"><b>Taro Chilongoshi</b></a><br><sub>&#64;Tchilo</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">77</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/kampsy"><img src="https://avatars.githubusercontent.com/u/6406123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kampsy"><b>kampsy</b></a><br><sub>&#64;kampsy</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">22</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/comfortchambeshi"><img src="https://avatars.githubusercontent.com/u/31566863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comfortchambeshi"><b>Comfort Chambeshi</b></a><br><sub>&#64;comfortchambeshi</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">20</td>
 <td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/teke85"><img src="https://avatars.githubusercontent.com/u/29442846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teke85"><b>Isiteketo Mutau</b></a><br><sub>&#64;teke85</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">119</td>
+<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

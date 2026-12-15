@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/alexskapene"><img src="https://avatars.githubusercontent.com/u/188174850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexskapene"><b>alexsKapene</b></a><br><sub>&#64;alexskapene</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">25</td>
-<td><sub>Goma/Drc</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/Denismaka"><img src="https://avatars.githubusercontent.com/u/196351727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denismaka"><b>Denismaka</b></a><br><sub>&#64;Denismaka</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">52</td>
 <td><sub>Kinshasa (DRC)</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/lys-0243"><img src="https://avatars.githubusercontent.com/u/102465652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lys-0243"><b>Sylvain Tshiasuma Lys</b></a><br><sub>&#64;lys-0243</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">42</td>
 <td><sub>RD Congo</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/GUELORD-MWENDERWA"><img src="https://avatars.githubusercontent.com/u/177535461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUELORD-MWENDERWA"><b>Guelord Mwenderwa</b></a><br><sub>&#64;GUELORD-MWENDERWA</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">28</td>
 <td><sub>Goma, DR Congo</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/alexskapene"><img src="https://avatars.githubusercontent.com/u/188174850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexskapene"><b>alexsKapene</b></a><br><sub>&#64;alexskapene</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">25</td>
+<td><sub>Goma/Drc</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

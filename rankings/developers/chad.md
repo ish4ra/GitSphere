@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 332</sub> | <a href="../contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
+| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 332</sub> | <a href="../contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 101</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -773,34 +773,34 @@
 | 139 | [Steve NANOUDJAL](https://github.com/steve-nanou) <sub>&#64;steve-nanou</sub> | **1** | 7 | <sub>Chad</sub> |
 | 140 | [Haoua Adoum Ibeth](https://github.com/Tachadia) <sub>&#64;Tachadia</sub> | **1** | 7 | <sub>Moundou, Tchad</sub> |
 | 141 | [Moudjahid](https://github.com/moudjahid) <sub>&#64;moudjahid</sub> | **1** | 6 | <sub>Chad</sub> |
-| 142 | [Codecontenu](https://github.com/asraaznarulrich-glitch) <sub>&#64;asraaznarulrich-glitch</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
-| 143 | [Ahmed Hussein](https://github.com/bokhw) <sub>&#64;bokhw</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
-| 144 | [CENTRE DE RECHERCHE, FORMATION ET EXPER…](https://github.com/drkebfene) <sub>&#64;drkebfene</sub> | **1** | 5 | <sub>Moundou, Logone Occidental</sub> |
-| 145 | [Hamid Tahir](https://github.com/Gagayo) <sub>&#64;Gagayo</sub> | **1** | 5 | <sub>Ndjamena, Chad</sub> |
-| 146 | [Moussa Youssouf issa](https://github.com/moussa-youssouf-issa) <sub>&#64;moussa-youssouf-issa</sub> | **1** | 5 | <sub>N’Djamena, Chad</sub> |
-| 147 | [San&#95;BH7](https://github.com/SanaaBH7) <sub>&#64;SanaaBH7</sub> | **1** | 5 | <sub>Chad</sub> |
-| 148 | [MAHAMAT TCHALLE GOLLE](https://github.com/Tchalle) <sub>&#64;Tchalle</sub> | **1** | 5 | <sub>Chad</sub> |
-| 149 | [TelvanniChad](https://github.com/TelvanniChad) <sub>&#64;TelvanniChad</sub> | **1** | 5 | <sub>Tel Chad, Vvardenfell, Morrowind</sub> |
-| 150 | [Yassine](https://github.com/Yassine235) <sub>&#64;Yassine235</sub> | **1** | 5 | <sub>Tchad</sub> |
-| 151 | [cgfoz](https://github.com/cgfoz) <sub>&#64;cgfoz</sub> | **1** | 4 | <sub>N&#39;Djamena, Chad</sub> |
-| 152 | [kisaigo](https://github.com/kisaigo) <sub>&#64;kisaigo</sub> | **1** | 4 | <sub>Chad</sub> |
-| 153 | [&#91;email&#93;](https://github.com/LEDOUM) <sub>&#64;LEDOUM</sub> | **1** | 4 | <sub>Chad</sub> |
-| 154 | [DON DE DIEU NDJENODJI](https://github.com/ndjenodji) <sub>&#64;ndjenodji</sub> | **1** | 4 | <sub>TCHAD/GUERA/MONGO</sub> |
-| 155 | [DJIKOLOUM ARMAND](https://github.com/Ndouba432) <sub>&#64;Ndouba432</sub> | **1** | 4 | <sub>N&#39;Djamena/TCHAD</sub> |
-| 156 | [Robert Djondene](https://github.com/neorobert) <sub>&#64;neorobert</sub> | **1** | 4 | <sub>Chad</sub> |
-| 157 | [SAbakar](https://github.com/SAbakar) <sub>&#64;SAbakar</sub> | **1** | 4 | <sub>chad</sub> |
-| 158 | [Hassan Mahamat Ali](https://github.com/88hassan8) <sub>&#64;88hassan8</sub> | **1** | 3 | <sub>N&#39;djamena Tchad</sub> |
-| 159 | [Aguidi Weidegue Tabah](https://github.com/aguidiweidegue) <sub>&#64;aguidiweidegue</sub> | **1** | 3 | <sub>Chad</sub> |
-| 160 | [Djamnone](https://github.com/Djamnone) <sub>&#64;Djamnone</sub> | **1** | 3 | <sub>N&#39;djaména, Tchad</sub> |
-| 161 | [Eissa](https://github.com/iss7a99) <sub>&#64;iss7a99</sub> | **1** | 3 | <sub>N&#39;djamena</sub> |
-| 162 | [Mahamat-Abdoulkerim-Mahamat-Amadou](https://github.com/Mahamat-Abdoulkerim-Mahamat-Amadou) <sub>&#64;Mahamat-Abdoulkerim-Mahamat-Amadou</sub> | **1** | 3 | <sub>Tchad/N&#39;Djamena</sub> |
-| 163 | [Z-services](https://github.com/Neyrod946) <sub>&#64;Neyrod946</sub> | **1** | 3 | <sub>Tchad sar</sub> |
-| 164 | [stacdur](https://github.com/stacdur) <sub>&#64;stacdur</sub> | **1** | 3 | <sub>Ndjamena/Tchad</sub> |
-| 165 | [Kaden](https://github.com/1KadenDev) <sub>&#64;1KadenDev</sub> | **1** | 2 | <sub>Chad</sub> |
-| 166 | [Chad](https://github.com/6308-75-II2-TheMostAdvancedNameToDate) <sub>&#64;6308-75-II2-TheMostAdvancedNameToDate</sub> | **1** | 2 | <sub>Chad</sub> |
-| 167 | [Abdoulaye Abgoudja Issa](https://github.com/abdoulayeabgoudjaissa42-ship-it) <sub>&#64;abdoulayeabgoudjaissa42-ship-it</sub> | **1** | 2 | <sub>Tchad,Guéra,Mongo</sub> |
-| 168 | [AIR MIDADE TV](https://github.com/airmidadetv) <sub>&#64;airmidadetv</sub> | **1** | 2 | <sub>Goz-beida Tchad</sub> |
-| 169 | [Alfredtakene09](https://github.com/Alfredtakene09) <sub>&#64;Alfredtakene09</sub> | **1** | 2 | <sub>Tchad, Abéché</sub> |
+| 142 | [Ahmed Hussein](https://github.com/bokhw) <sub>&#64;bokhw</sub> | **1** | 5 | <sub>N&#39;djamena</sub> |
+| 143 | [CENTRE DE RECHERCHE, FORMATION ET EXPER…](https://github.com/drkebfene) <sub>&#64;drkebfene</sub> | **1** | 5 | <sub>Moundou, Logone Occidental</sub> |
+| 144 | [Hamid Tahir](https://github.com/Gagayo) <sub>&#64;Gagayo</sub> | **1** | 5 | <sub>Ndjamena, Chad</sub> |
+| 145 | [Moussa Youssouf issa](https://github.com/moussa-youssouf-issa) <sub>&#64;moussa-youssouf-issa</sub> | **1** | 5 | <sub>N’Djamena, Chad</sub> |
+| 146 | [San&#95;BH7](https://github.com/SanaaBH7) <sub>&#64;SanaaBH7</sub> | **1** | 5 | <sub>Chad</sub> |
+| 147 | [MAHAMAT TCHALLE GOLLE](https://github.com/Tchalle) <sub>&#64;Tchalle</sub> | **1** | 5 | <sub>Chad</sub> |
+| 148 | [TelvanniChad](https://github.com/TelvanniChad) <sub>&#64;TelvanniChad</sub> | **1** | 5 | <sub>Tel Chad, Vvardenfell, Morrowind</sub> |
+| 149 | [Yassine](https://github.com/Yassine235) <sub>&#64;Yassine235</sub> | **1** | 5 | <sub>Tchad</sub> |
+| 150 | [cgfoz](https://github.com/cgfoz) <sub>&#64;cgfoz</sub> | **1** | 4 | <sub>N&#39;Djamena, Chad</sub> |
+| 151 | [kisaigo](https://github.com/kisaigo) <sub>&#64;kisaigo</sub> | **1** | 4 | <sub>Chad</sub> |
+| 152 | [&#91;email&#93;](https://github.com/LEDOUM) <sub>&#64;LEDOUM</sub> | **1** | 4 | <sub>Chad</sub> |
+| 153 | [DON DE DIEU NDJENODJI](https://github.com/ndjenodji) <sub>&#64;ndjenodji</sub> | **1** | 4 | <sub>TCHAD/GUERA/MONGO</sub> |
+| 154 | [DJIKOLOUM ARMAND](https://github.com/Ndouba432) <sub>&#64;Ndouba432</sub> | **1** | 4 | <sub>N&#39;Djamena/TCHAD</sub> |
+| 155 | [Robert Djondene](https://github.com/neorobert) <sub>&#64;neorobert</sub> | **1** | 4 | <sub>Chad</sub> |
+| 156 | [SAbakar](https://github.com/SAbakar) <sub>&#64;SAbakar</sub> | **1** | 4 | <sub>chad</sub> |
+| 157 | [Hassan Mahamat Ali](https://github.com/88hassan8) <sub>&#64;88hassan8</sub> | **1** | 3 | <sub>N&#39;djamena Tchad</sub> |
+| 158 | [Aguidi Weidegue Tabah](https://github.com/aguidiweidegue) <sub>&#64;aguidiweidegue</sub> | **1** | 3 | <sub>Chad</sub> |
+| 159 | [Djamnone](https://github.com/Djamnone) <sub>&#64;Djamnone</sub> | **1** | 3 | <sub>N&#39;djaména, Tchad</sub> |
+| 160 | [Eissa](https://github.com/iss7a99) <sub>&#64;iss7a99</sub> | **1** | 3 | <sub>N&#39;djamena</sub> |
+| 161 | [Mahamat-Abdoulkerim-Mahamat-Amadou](https://github.com/Mahamat-Abdoulkerim-Mahamat-Amadou) <sub>&#64;Mahamat-Abdoulkerim-Mahamat-Amadou</sub> | **1** | 3 | <sub>Tchad/N&#39;Djamena</sub> |
+| 162 | [Z-services](https://github.com/Neyrod946) <sub>&#64;Neyrod946</sub> | **1** | 3 | <sub>Tchad sar</sub> |
+| 163 | [stacdur](https://github.com/stacdur) <sub>&#64;stacdur</sub> | **1** | 3 | <sub>Ndjamena/Tchad</sub> |
+| 164 | [Kaden](https://github.com/1KadenDev) <sub>&#64;1KadenDev</sub> | **1** | 2 | <sub>Chad</sub> |
+| 165 | [Chad](https://github.com/6308-75-II2-TheMostAdvancedNameToDate) <sub>&#64;6308-75-II2-TheMostAdvancedNameToDate</sub> | **1** | 2 | <sub>Chad</sub> |
+| 166 | [Abdoulaye Abgoudja Issa](https://github.com/abdoulayeabgoudjaissa42-ship-it) <sub>&#64;abdoulayeabgoudjaissa42-ship-it</sub> | **1** | 2 | <sub>Tchad,Guéra,Mongo</sub> |
+| 167 | [AIR MIDADE TV](https://github.com/airmidadetv) <sub>&#64;airmidadetv</sub> | **1** | 2 | <sub>Goz-beida Tchad</sub> |
+| 168 | [Alfredtakene09](https://github.com/Alfredtakene09) <sub>&#64;Alfredtakene09</sub> | **1** | 2 | <sub>Tchad, Abéché</sub> |
+| 169 | [Codecontenu](https://github.com/asraaznarulrich-glitch) <sub>&#64;asraaznarulrich-glitch</sub> | **1** | 2 | <sub>N&#39;djamena</sub> |
 | 170 | [DJANGRANG](https://github.com/Djangrang) <sub>&#64;Djangrang</sub> | **1** | 2 | <sub>Tchad</sub> |
 | 171 | [elroyd94](https://github.com/elroyd94) <sub>&#64;elroyd94</sub> | **1** | 2 | <sub>N&#39;Djamena, rue 5102</sub> |
 | 172 | [FORLAMY DREAMS ORGANIZATION](https://github.com/forlamydreams) <sub>&#64;forlamydreams</sub> | **1** | 2 | <sub>Chad</sub> |

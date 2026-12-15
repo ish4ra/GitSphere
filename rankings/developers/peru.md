@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bastndev"><img src="https://avatars.githubusercontent.com/u/113950039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastndev"><b>bastndev</b></a><br><sub>&#64;bastndev</sub></td>
-<td align="right"><b>1,384</b></td>
+<td align="right"><b>1,383</b></td>
 <td align="right">155</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mitocode21"><img src="https://avatars.githubusercontent.com/u/13408490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitocode21"><b>MitoCode</b></a><br><sub>&#64;mitocode21</sub></td>
-<td align="right"><b>1,323</b></td>
+<td align="right"><b>1,322</b></td>
 <td align="right">39</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/matedor159"><img src="https://avatars.githubusercontent.com/u/63132120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matedor159"><b>Gonzalo Moreno Villalobos</b></a><br><sub>&#64;matedor159</sub></td>
 <td align="right"><b>1,282</b></td>
-<td align="right">9</td>
+<td align="right">18</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaderytm"><b>Jade</b></a><br><sub>&#64;jaderytm</sub></td>
-<td align="right"><b>1,163</b></td>
+<td align="right"><b>1,162</b></td>
 <td align="right">62</td>
 <td><sub>Lima</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/JinSSJ3"><img src="https://avatars.githubusercontent.com/u/43678736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinSSJ3"><b>Jin Jose Manuel</b></a><br><sub>&#64;JinSSJ3</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">24</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -542,23 +542,23 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">39</td>
+<td><sub>Peru</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/alexmarinmendez"><img src="https://avatars.githubusercontent.com/u/77815088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmarinmendez"><b>Alex Marin Mendez</b></a><br><sub>&#64;alexmarinmendez</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">546</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/marcelo-earth"><img src="https://avatars.githubusercontent.com/u/47821093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelo-earth"><b>Marcelo</b></a><br><sub>&#64;marcelo-earth</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">156</td>
-<td><sub>Peru</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">39</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
@@ -913,10 +913,10 @@
 | 271 | [Erik Porroa](https://github.com/eporroa) <sub>&#64;eporroa</sub> | **46** | 19 | <sub>Lima, Peru</sub> |
 | 272 | [Dany](https://github.com/xorb) <sub>&#64;xorb</sub> | **46** | 8 | <sub>Peru</sub> |
 | 273 | [Jose Flavio Quispe Irrazábal](https://github.com/jflavio11) <sub>&#64;jflavio11</sub> | **46** | 0 | <sub>Lima - Perú</sub> |
-| 274 | [memelser](https://github.com/nglmercer) <sub>&#64;nglmercer</sub> | **45** | 281 | <sub>Peru</sub> |
-| 275 | [Paolo Flores](https://github.com/paoloose) <sub>&#64;paoloose</sub> | **45** | 91 | <sub>Peru</sub> |
-| 276 | [Javier Pacheco](https://github.com/JPachecoZ) <sub>&#64;JPachecoZ</sub> | **45** | 50 | <sub>Lima, Peru</sub> |
-| 277 | [Kevin Rodríguez](https://github.com/kevinrodbe) <sub>&#64;kevinrodbe</sub> | **44** | 868 | <sub>Lima, Peru</sub> |
+| 274 | [Paolo Flores](https://github.com/paoloose) <sub>&#64;paoloose</sub> | **45** | 91 | <sub>Peru</sub> |
+| 275 | [Javier Pacheco](https://github.com/JPachecoZ) <sub>&#64;JPachecoZ</sub> | **45** | 50 | <sub>Lima, Peru</sub> |
+| 276 | [Kevin Rodríguez](https://github.com/kevinrodbe) <sub>&#64;kevinrodbe</sub> | **44** | 868 | <sub>Lima, Peru</sub> |
+| 277 | [memelser](https://github.com/nglmercer) <sub>&#64;nglmercer</sub> | **44** | 286 | <sub>Peru</sub> |
 | 278 | [Paula Asto](https://github.com/paucaro) <sub>&#64;paucaro</sub> | **44** | 57 | <sub>Arequipa, Peru</sub> |
 | 279 | [Angel Sullon](https://github.com/asullom) <sub>&#64;asullom</sub> | **44** | 34 | <sub>Juliaca, Peru</sub> |
 | 280 | [karenciita](https://github.com/karenciita) <sub>&#64;karenciita</sub> | **44** | 16 | <sub>Peru</sub> |

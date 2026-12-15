@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mkobuolys"><img src="https://avatars.githubusercontent.com/u/17415795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkobuolys"><b>Mangirdas Kazlauskas</b></a><br><sub>&#64;mkobuolys</sub></td>
-<td align="right"><b>840</b></td>
+<td align="right"><b>838</b></td>
 <td align="right">38</td>
 <td><sub>Kaunas</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/kibertoad"><img src="https://avatars.githubusercontent.com/u/1847934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kibertoad"><b>Igor Savin</b></a><br><sub>&#64;kibertoad</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">228</td>
 <td><sub>Vilnius</sub></td>
 </tr>
@@ -762,9 +762,9 @@
 | 128 | [Gintautas Miselis](https://github.com/Naktibalda) <sub>&#64;Naktibalda</sub> | **59** | 62 | <sub>Vilnius, Lithuania</sub> |
 | 129 | [Žygimantas Medelis](https://github.com/zmedelis) <sub>&#64;zmedelis</sub> | **58** | 32 | <sub>Vilnius, Lithuania</sub> |
 | 130 | [Maryia Krauchanka](https://github.com/mariakravchenko) <sub>&#64;mariakravchenko</sub> | **58** | 9 | <sub>Vilnius, Lithuania</sub> |
-| 131 | [Justas Brazauskas](https://github.com/jutaz) <sub>&#64;jutaz</sub> | **57** | 138 | <sub>Kaunas, Lithuania</sub> |
-| 132 | [Echo J.](https://github.com/TheComputerGuy96) <sub>&#64;TheComputerGuy96</sub> | **57** | 132 | <sub>Lithuania</sub> |
-| 133 | [Vaidotas Zemlys-Balevičius](https://github.com/vzemlys) <sub>&#64;vzemlys</sub> | **57** | 24 | <sub>Lithuania</sub> |
+| 131 | [Echo J.](https://github.com/TheComputerGuy96) <sub>&#64;TheComputerGuy96</sub> | **57** | 132 | <sub>Lithuania</sub> |
+| 132 | [Vaidotas Zemlys-Balevičius](https://github.com/vzemlys) <sub>&#64;vzemlys</sub> | **57** | 24 | <sub>Lithuania</sub> |
+| 133 | [Justas Brazauskas](https://github.com/jutaz) <sub>&#64;jutaz</sub> | **56** | 138 | <sub>Kaunas, Lithuania</sub> |
 | 134 | [Dainius Jocas](https://github.com/dainiusjocas) <sub>&#64;dainiusjocas</sub> | **55** | 97 | <sub>Vilnius</sub> |
 | 135 | [Ali Amini](https://github.com/AliAmini93) <sub>&#64;AliAmini93</sub> | **55** | 42 | <sub>Kaunas, Lithuania</sub> |
 | 136 | [Alan Mendelevich](https://github.com/ailon) <sub>&#64;ailon</sub> | **55** | 37 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,406 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,502 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -938,7 +938,7 @@
 | 296 | [Kevin Echalar](https://github.com/Keevsh) <sub>&#64;Keevsh</sub> | **14** | 5 | <sub>Bolivia, Santa Cruz</sub> |
 | 297 | [Vladimir Costas](https://github.com/vladimircostaj) <sub>&#64;vladimircostaj</sub> | **14** | 2 | <sub>Cochabamba, Bolivia</sub> |
 | 298 | [Christian Marcelo](https://github.com/ctola91) <sub>&#64;ctola91</sub> | **13** | 192 | <sub>Cochabamba - Bolivia</sub> |
-| 299 | [Carlos V.](https://github.com/Carlosdvp) <sub>&#64;Carlosdvp</sub> | **13** | 136 | <sub>Santa Cruz, Bolivia</sub> |
+| 299 | [Carlos V.](https://github.com/Carlosdvp) <sub>&#64;Carlosdvp</sub> | **13** | 137 | <sub>Santa Cruz, Bolivia</sub> |
 | 300 | [Davp94](https://github.com/Davp94) <sub>&#64;Davp94</sub> | **13** | 84 | <sub>La Paz, Bolivia</sub> |
 | 301 | [Alejandro Zeballos](https://github.com/alejandrozeb) <sub>&#64;alejandrozeb</sub> | **13** | 75 | <sub>La Paz - Bolivia</sub> |
 | 302 | [Raccoon](https://github.com/0xmapachex) <sub>&#64;0xmapachex</sub> | **13** | 73 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |

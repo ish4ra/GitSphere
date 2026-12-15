@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,035</b></td>
 <td align="right">94</td>
 <td>Svelte</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/YT-Navigator"><b>wassim249/YT-Navigator</b></a><br><sub>YT Navigator: AI-powered YouTube content explorer that lets you search and chat with channel videos using AI agents. Ex…</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">78</td>
 <td>Python</td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/PE-Obfuscator"><b>SaadAhla/PE-Obfuscator</b></a><br><sub>PE obfuscator with Evasion in mind</sub></td>
+<td><img src="https://github.com/mediarayek-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mediarayek-me/smmbooster"><b>mediarayek-me/smmbooster</b></a><br><sub>SMMBOOSTER is an online social media marketing tool (web application) that allows to buy SMM services from your service…</sub></td>
 <td align="right"><b>211</b></td>
-<td align="right">41</td>
-<td>C</td>
+<td align="right">116</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -735,7 +735,7 @@
 | Python | 14 | ████████ | 8.9k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
 | JavaScript | 10 | █████▊ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
 | C++ | 10 | █████▊ | 4.3k | #16 <a href="https://github.com/SaadAhla/FilelessPELoader">SaadAhla/FilelessPELoader</a> |
-| PHP | 8 | ████▋ | 3.9k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
+| PHP | 9 | █████▏ | 4.1k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
 | Go | 7 | ████ | 6.4k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
 | TypeScript | 7 | ████ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
 | No language detected | 6 | ███▍ | 2.5k | #23 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
@@ -743,11 +743,11 @@
 | Shell | 5 | ██▉ | 2.0k | #25 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
 | Rust | 4 | ██▎ | 2.8k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
 | Jupyter Notebook | 3 | █▊ | 1.6k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
-| C | 3 | █▊ | 903 | #38 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
 | Vue | 2 | █▏ | 1.4k | #18 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
 | Ruby | 2 | █▏ | 1.2k | #29 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
 | Dart | 2 | █▏ | 975 | #28 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
+| C | 2 | █▏ | 692 | #38 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | PLSQL | 1 | ▋ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▋ | 593 | #31 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▋ | 510 | #33 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

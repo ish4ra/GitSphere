@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/imbue-bit"><img src="https://avatars.githubusercontent.com/u/219517514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imbue-bit"><b>栀染</b></a><br><sub>&#64;imbue-bit</sub></td>
-<td align="right"><b>875</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">21</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -783,7 +783,7 @@
 | 149 | [Yara Polana](https://github.com/yarapolana) <sub>&#64;yarapolana</sub> | **53** | 47 | <sub>Iceland</sub> |
 | 150 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **53** | 14 | <sub>Iceland</sub> |
 | 151 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **53** | 0 | <sub>Remote Island</sub> |
-| 152 | [Pac.](https://github.com/pacman2108) <sub>&#64;pacman2108</sub> | **53** | 0 | <sub>Reykjavik</sub> |
+| 152 | [Pac.](https://github.com/pacman2108) <sub>&#64;pacman2108</sub> | **52** | 180 | <sub>Reykjavik</sub> |
 | 153 | [Arnar Þór Sveinsson](https://github.com/arnarthor) <sub>&#64;arnarthor</sub> | **51** | 66 | <sub>Iceland</sub> |
 | 154 | [Kryptonian](https://github.com/zaahidali) <sub>&#64;zaahidali</sub> | **50** | 32 | <sub>Reykjavík, Iceland</sub> |
 | 155 | [Igor Klimer](https://github.com/klimeryk) <sub>&#64;klimeryk</sub> | **50** | 10 | <sub>Reykjavík, Iceland</sub> |
@@ -842,9 +842,9 @@
 | 208 | [Denys Kolisnychenko](https://github.com/denisolid) <sub>&#64;denisolid</sub> | **31** | 65 | <sub>Iceland</sub> |
 | 209 | [Þórarinn Bjartur Breiðfjörð](https://github.com/hanndoddi) <sub>&#64;hanndoddi</sub> | **31** | 35 | <sub>Iceland</sub> |
 | 210 | [Kormákur](https://github.com/korri123) <sub>&#64;korri123</sub> | **31** | 34 | <sub>Iceland</sub> |
-| 211 | [gardar](https://github.com/gardar) <sub>&#64;gardar</sub> | **30** | 99 | <sub>Reykjavik, Iceland</sub> |
-| 212 | [Haukur Kristinsson](https://github.com/haukurk) <sub>&#64;haukurk</sub> | **30** | 63 | <sub>Iceland</sub> |
-| 213 | [Gui Guy](https://github.com/LeftistTachyon) <sub>&#64;LeftistTachyon</sub> | **30** | 63 | <sub>Reykjavík, Iceland</sub> |
+| 211 | [Haukur Kristinsson](https://github.com/haukurk) <sub>&#64;haukurk</sub> | **30** | 63 | <sub>Iceland</sub> |
+| 212 | [Gui Guy](https://github.com/LeftistTachyon) <sub>&#64;LeftistTachyon</sub> | **30** | 63 | <sub>Reykjavík, Iceland</sub> |
+| 213 | [gardar](https://github.com/gardar) <sub>&#64;gardar</sub> | **29** | 99 | <sub>Reykjavik, Iceland</sub> |
 | 214 | [Kobayashi](https://github.com/kobayashi90) <sub>&#64;kobayashi90</sub> | **29** | 46 | <sub>Reykjavik, Iceland</sub> |
 | 215 | [Tomas Edwardsson](https://github.com/tomas-edwardsson) <sub>&#64;tomas-edwardsson</sub> | **29** | 45 | <sub>Reykjavik, Iceland</sub> |
 | 216 | [Árni Jónsson](https://github.com/addi) <sub>&#64;addi</sub> | **29** | 17 | <sub>Reykjavík, Iceland</sub> |
@@ -1042,7 +1042,7 @@
 | 400 | [Guðrún Margrét Ívansdóttir](https://github.com/guggaivans) <sub>&#64;guggaivans</sub> | **12** | 0 | <sub>Reykjavík, Iceland</sub> |
 | 401 | [Jóhann Eiríksson](https://github.com/JoiBlumen) <sub>&#64;JoiBlumen</sub> | **12** | 0 | <sub>Iceland</sub> |
 | 402 | [Vignir Jónsson](https://github.com/vignir88) <sub>&#64;vignir88</sub> | **12** | 0 | <sub>Iceland</sub> |
-| 403 | [Sigurður Jón](https://github.com/WesternIcelander) <sub>&#64;WesternIcelander</sub> | **11** | 100 | <sub>Reykjavík, Iceland</sub> |
+| 403 | [Sigurður Jón](https://github.com/WesternIcelander) <sub>&#64;WesternIcelander</sub> | **11** | 101 | <sub>Reykjavík, Iceland</sub> |
 | 404 | [Aðalsteinn Rúnarsson](https://github.com/allir) <sub>&#64;allir</sub> | **11** | 55 | <sub>Iceland</sub> |
 | 405 | [valgardg](https://github.com/valgardg) <sub>&#64;valgardg</sub> | **11** | 50 | <sub>Iceland</sub> |
 | 406 | [Helgi Steinarr](https://github.com/HelgiSteinarr) <sub>&#64;HelgiSteinarr</sub> | **11** | 39 | <sub>Iceland</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,362 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,425 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

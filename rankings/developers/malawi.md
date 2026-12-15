@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza</sub></td>
-<td align="right"><b>1,435</b></td>
+<td align="right"><b>1,432</b></td>
 <td align="right">51</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -780,13 +780,13 @@
 | 146 | [Samson Mpangowalimba](https://github.com/sam-01et) <sub>&#64;sam-01et</sub> | **23** | 5 | <sub>Malawi</sub> |
 | 147 | [Ericlyndert](https://github.com/lyndertmanani) <sub>&#64;lyndertmanani</sub> | **23** | 2 | <sub>Blantyre, Malawi</sub> |
 | 148 | [Farook Kalumbi](https://github.com/FAROOKKALUMBI) <sub>&#64;FAROOKKALUMBI</sub> | **23** | 0 | <sub>MALAWI</sub> |
-| 149 | [Evan Chimwaza](https://github.com/finalSay9) <sub>&#64;finalSay9</sub> | **22** | 51 | <sub>Lilongwe, Malawi</sub> |
-| 150 | [Ernest Lasten](https://github.com/Lasten-Ernest) <sub>&#64;Lasten-Ernest</sub> | **22** | 47 | <sub>Blantyre, Malawi, Southern Afri…</sub> |
-| 151 | [Themba Longwe](https://github.com/Logicc-17) <sub>&#64;Logicc-17</sub> | **22** | 19 | <sub>Lilongwe, Malawi</sub> |
-| 152 | [Yamikani Sita](https://github.com/YamikaniSita) <sub>&#64;YamikaniSita</sub> | **22** | 16 | <sub>Malawi</sub> |
-| 153 | [Bernie Kawamba Hamie](https://github.com/Bernard411) <sub>&#64;Bernard411</sub> | **22** | 15 | <sub>lilongwe malawi</sub> |
-| 154 | [Enerst Binzie Banda](https://github.com/bed-com-37-20) <sub>&#64;bed-com-37-20</sub> | **22** | 8 | <sub>zomba, Malawi</sub> |
-| 155 | [Pawa, Lucious](https://github.com/luciouspawa) <sub>&#64;luciouspawa</sub> | **22** | 2 | <sub>Lilongwe, Malawi</sub> |
+| 149 | [Ernest Lasten](https://github.com/Lasten-Ernest) <sub>&#64;Lasten-Ernest</sub> | **22** | 47 | <sub>Blantyre, Malawi, Southern Afri…</sub> |
+| 150 | [Themba Longwe](https://github.com/Logicc-17) <sub>&#64;Logicc-17</sub> | **22** | 19 | <sub>Lilongwe, Malawi</sub> |
+| 151 | [Yamikani Sita](https://github.com/YamikaniSita) <sub>&#64;YamikaniSita</sub> | **22** | 16 | <sub>Malawi</sub> |
+| 152 | [Bernie Kawamba Hamie](https://github.com/Bernard411) <sub>&#64;Bernard411</sub> | **22** | 15 | <sub>lilongwe malawi</sub> |
+| 153 | [Enerst Binzie Banda](https://github.com/bed-com-37-20) <sub>&#64;bed-com-37-20</sub> | **22** | 8 | <sub>zomba, Malawi</sub> |
+| 154 | [Pawa, Lucious](https://github.com/luciouspawa) <sub>&#64;luciouspawa</sub> | **22** | 2 | <sub>Lilongwe, Malawi</sub> |
+| 155 | [Evan Chimwaza](https://github.com/finalSay9) <sub>&#64;finalSay9</sub> | **21** | 52 | <sub>Lilongwe, Malawi</sub> |
 | 156 | [Jones Thukuta](https://github.com/thukutaJones) <sub>&#64;thukutaJones</sub> | **21** | 46 | <sub>Malawi</sub> |
 | 157 | [Immanuel matewere](https://github.com/riley071) <sub>&#64;riley071</sub> | **21** | 35 | <sub>Blantyre, malawi</sub> |
 | 158 | [carlxx0405](https://github.com/carlxx0405) <sub>&#64;carlxx0405</sub> | **21** | 16 | <sub>Malawi</sub> |

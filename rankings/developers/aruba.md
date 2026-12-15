@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;241 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;240 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
 
 </div>
 
@@ -87,28 +87,28 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/QVault"><img src="https://avatars.githubusercontent.com/u/120405099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QVault"><b>Quincent</b></a><br><sub>&#64;QVault</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/juntechpcaruba"><img src="https://avatars.githubusercontent.com/u/78127636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juntechpcaruba"><b>Juny Engelhart (AWS Aruba)</b></a><br><sub>&#64;juntechpcaruba</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/awsaruba"><img src="https://avatars.githubusercontent.com/u/146963965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awsaruba"><b>⟨Amazing Web Solutions Aruba⟩</b></a><br><sub>&#64;awsaruba</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Oranjestad,Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/ivanfeli"><img src="https://avatars.githubusercontent.com/u/1448157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanfeli"><b>Ivan Feliciano</b></a><br><sub>&#64;ivanfeli</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td><sub>Aruba</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/QVault"><img src="https://avatars.githubusercontent.com/u/120405099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QVault"><b>Quincent</b></a><br><sub>&#64;QVault</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Aruba</sub></td>

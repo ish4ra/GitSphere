@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,243 followers</sub></td>
+<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,242 followers</sub></td>
 <td align="right"><b>899</b></td>
 <td align="right">754</td>
 <td align="right">73</td>
@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/larpSTATGL"><img src="https://avatars.githubusercontent.com/u/14994906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larpSTATGL"><b>Lars Pedersen</b></a><br><sub>&#64;larpSTATGL · 12 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">19</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/MiniScoob"><img src="https://avatars.githubusercontent.com/u/55055972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiniScoob"><b>Brede Jørgensen</b></a><br><sub>&#64;MiniScoob · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/larpSTATGL"><img src="https://avatars.githubusercontent.com/u/14994906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larpSTATGL"><b>Lars Pedersen</b></a><br><sub>&#64;larpSTATGL · 12 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -498,7 +498,7 @@
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **71** | #5 |
 | 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **26** | #6 |
 | 5 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **23** | #7 |
-| 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
+| 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #21 |
 | 7 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **13** | #15 |
 | 8 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #8 |
 | 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
@@ -524,7 +524,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **19** | #6 |
-| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **14** | #21 |
+| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **13** | #22 |
 | 🥉 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **9** | #1 |
 | 4 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **6** | #32 |
 | 5 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |

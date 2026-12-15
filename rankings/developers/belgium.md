@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hintjens"><img src="https://avatars.githubusercontent.com/u/307976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hintjens"><b>Pieter Hintjens</b></a><br><sub>&#64;hintjens</sub></td>
-<td align="right"><b>1,345</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">94</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/hazexone"><img src="https://avatars.githubusercontent.com/u/33762985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazexone"><b>Haze</b></a><br><sub>&#64;hazexone</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,184</b></td>
 <td align="right">4</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/sebastiandedeyne"><img src="https://avatars.githubusercontent.com/u/1561079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastiandedeyne"><b>Sebastian De Deyne</b></a><br><sub>&#64;sebastiandedeyne</sub></td>
-<td align="right"><b>1,047</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">152</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/svlandeg"><img src="https://avatars.githubusercontent.com/u/8796347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svlandeg"><b>Sofie Van Landeghem</b></a><br><sub>&#64;svlandeg</sub></td>
-<td align="right"><b>1,006</b></td>
-<td align="right">180</td>
+<td align="right"><b>1,005</b></td>
+<td align="right">181</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/bramus"><img src="https://avatars.githubusercontent.com/u/213073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramus"><b>Bramus</b></a><br><sub>&#64;bramus</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">154</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -255,16 +255,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/timdeschryver"><img src="https://avatars.githubusercontent.com/u/28659384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdeschryver"><b>Tim Deschryver</b></a><br><sub>&#64;timdeschryver</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">192</td>
+<td><a href="https://github.com/jonathanslenders"><img src="https://avatars.githubusercontent.com/u/216638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanslenders"><b>Jonathan Slenders</b></a><br><sub>&#64;jonathanslenders</sub></td>
+<td align="right"><b>818</b></td>
+<td align="right">68</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/jonathanslenders"><img src="https://avatars.githubusercontent.com/u/216638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanslenders"><b>Jonathan Slenders</b></a><br><sub>&#64;jonathanslenders</sub></td>
-<td align="right"><b>818</b></td>
-<td align="right">68</td>
+<td><a href="https://github.com/timdeschryver"><img src="https://avatars.githubusercontent.com/u/28659384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdeschryver"><b>Tim Deschryver</b></a><br><sub>&#64;timdeschryver</sub></td>
+<td align="right"><b>817</b></td>
+<td align="right">192</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -1193,16 +1193,16 @@
 | 543 | [Matthias Benaets](https://github.com/MatthiasBenaets) <sub>&#64;MatthiasBenaets</sub> | **82** | 29 | <sub>Hasselt, Belgium</sub> |
 | 544 | [Sreedev Kodichath](https://github.com/sreedevk) <sub>&#64;sreedevk</sub> | **82** | 23 | <sub>Brussels, Belgium</sub> |
 | 545 | [Vladimir Somers](https://github.com/VlSomers) <sub>&#64;VlSomers</sub> | **82** | 18 | <sub>Belgium</sub> |
-| 546 | [sacha lewin](https://github.com/iSach) <sub>&#64;iSach</sub> | **81** | 79 | <sub>Liège, Belgium</sub> |
-| 547 | [Nick Trogh](https://github.com/ntrogh) <sub>&#64;ntrogh</sub> | **81** | 78 | <sub>Belgium</sub> |
-| 548 | [Shikhar Chauhan](https://github.com/xssChauhan) <sub>&#64;xssChauhan</sub> | **81** | 70 | <sub>Antwerp, Belgium</sub> |
-| 549 | [Julien Pardons](https://github.com/deStrO) <sub>&#64;deStrO</sub> | **81** | 43 | <sub>Belgique</sub> |
-| 550 | [AMZIL Ayoub](https://github.com/amzilayoub) <sub>&#64;amzilayoub</sub> | **81** | 32 | <sub>Brussels, Belgium</sub> |
-| 551 | [stijn-volckaert](https://github.com/stijn-volckaert) <sub>&#64;stijn-volckaert</sub> | **81** | 28 | <sub>Ghent, Belgium</sub> |
-| 552 | [Denis Ledoux](https://github.com/beledouxdenis) <sub>&#64;beledouxdenis</sub> | **81** | 13 | <sub>Brussels, Belgium</sub> |
-| 553 | [Bram De Buyser](https://github.com/chton) <sub>&#64;chton</sub> | **81** | 1 | <sub>Belgium</sub> |
-| 554 | [Ionut Stoica](https://github.com/iongion) <sub>&#64;iongion</sub> | **81** | 0 | <sub>Louvain-la-Neuve</sub> |
-| 555 | [Marius van den Beek](https://github.com/mvdbeek) <sub>&#64;mvdbeek</sub> | **80** | 250 | <sub>Belgium</sub> |
+| 546 | [Marius van den Beek](https://github.com/mvdbeek) <sub>&#64;mvdbeek</sub> | **81** | 250 | <sub>Belgium</sub> |
+| 547 | [sacha lewin](https://github.com/iSach) <sub>&#64;iSach</sub> | **81** | 79 | <sub>Liège, Belgium</sub> |
+| 548 | [Nick Trogh](https://github.com/ntrogh) <sub>&#64;ntrogh</sub> | **81** | 78 | <sub>Belgium</sub> |
+| 549 | [Shikhar Chauhan](https://github.com/xssChauhan) <sub>&#64;xssChauhan</sub> | **81** | 70 | <sub>Antwerp, Belgium</sub> |
+| 550 | [Julien Pardons](https://github.com/deStrO) <sub>&#64;deStrO</sub> | **81** | 43 | <sub>Belgique</sub> |
+| 551 | [AMZIL Ayoub](https://github.com/amzilayoub) <sub>&#64;amzilayoub</sub> | **81** | 32 | <sub>Brussels, Belgium</sub> |
+| 552 | [stijn-volckaert](https://github.com/stijn-volckaert) <sub>&#64;stijn-volckaert</sub> | **81** | 28 | <sub>Ghent, Belgium</sub> |
+| 553 | [Denis Ledoux](https://github.com/beledouxdenis) <sub>&#64;beledouxdenis</sub> | **81** | 13 | <sub>Brussels, Belgium</sub> |
+| 554 | [Bram De Buyser](https://github.com/chton) <sub>&#64;chton</sub> | **81** | 1 | <sub>Belgium</sub> |
+| 555 | [Ionut Stoica](https://github.com/iongion) <sub>&#64;iongion</sub> | **81** | 0 | <sub>Louvain-la-Neuve</sub> |
 | 556 | [Wim Mostmans](https://github.com/Sitebase) <sub>&#64;Sitebase</sub> | **80** | 114 | <sub>Belgium</sub> |
 | 557 | [Benoit Billington](https://github.com/Shusshu) <sub>&#64;Shusshu</sub> | **80** | 78 | <sub>Brussels</sub> |
 | 558 | [Peter Korsgaard](https://github.com/jacmet) <sub>&#64;jacmet</sub> | **80** | 67 | <sub>Belgium</sub> |

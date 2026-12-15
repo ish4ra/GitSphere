@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -31,17 +31,17 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><img src="https://github.com/debpalash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debpalash/VoiceStudio"><b>debpalash/VoiceStudio</b></a><br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictat…</sub></td>
+<td align="right"><b>128,262</b></td>
+<td align="right">14,435</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Hack-with-Github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hack-with-Github/Awesome-Hacking"><b>Hack-with-Github/Awesome-Hacking</b></a><br><sub>A collection of various awesome lists for hackers, pentesters and security researchers</sub></td>
 <td align="right"><b>128,154</b></td>
 <td align="right">11,162</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
-<td><img src="https://github.com/debpalash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debpalash/VoiceStudio"><b>debpalash/VoiceStudio</b></a><br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictat…</sub></td>
-<td align="right"><b>127,603</b></td>
-<td align="right">14,349</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Gathin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gathin23/cleanyourtv"><b>Gathin23/cleanyourtv</b></a><br><sub>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</sub></td>
-<td align="right"><b>64,749</b></td>
-<td align="right">8,603</td>
+<td align="right"><b>64,910</b></td>
+<td align="right">8,618</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/elementalsouls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elementalsouls/Claude-BugHunter"><b>elementalsouls/Claude-BugHunter</b></a><br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-rep…</sub></td>
-<td align="right"><b>38,307</b></td>
-<td align="right">3,575</td>
+<td align="right"><b>38,547</b></td>
+<td align="right">3,595</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/rahuldkjain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahuldkjain/github-profile-readme-generator"><b>rahuldkjain/github-profile-readme-generator</b></a><br><sub>🚀 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc using minimal U…</sub></td>
-<td align="right"><b>24,504</b></td>
-<td align="right">8,407</td>
+<td align="right"><b>24,509</b></td>
+<td align="right">8,404</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/dipakkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dipakkr/awesome-ai-engineering"><b>dipakkr/awesome-ai-engineering</b></a><br><sub>🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP,…</sub></td>
-<td align="right"><b>22,721</b></td>
-<td align="right">4,898</td>
+<td align="right"><b>22,724</b></td>
+<td align="right">4,901</td>
 <td>—</td>
 </tr>
 <tr>
@@ -277,8 +277,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Arindam200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arindam200/awesome-ai-apps"><b>Arindam200/awesome-ai-apps</b></a><br><sub>A collection of projects showcasing RAG, agents, workflows, and other AI use cases</sub></td>
-<td align="right"><b>17,320</b></td>
-<td align="right">1,974</td>
+<td align="right"><b>17,319</b></td>
+<td align="right">1,973</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hackiftekhar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hackiftekhar/IQKeyboardManager"><b>hackiftekhar/IQKeyboardManager</b></a><br><sub>Codeless drop-in universal library allows to prevent issues of keyboard sliding up and cover UITextField/UITextView. Ne…</sub></td>
-<td align="right"><b>16,621</b></td>
+<td align="right"><b>16,619</b></td>
 <td align="right">2,444</td>
 <td>Swift</td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/janishar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janishar/mit-deep-learning-book-pdf"><b>janishar/mit-deep-learning-book-pdf</b></a><br><sub>MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow, Yoshua Bengio and Aaron Courville</sub></td>
-<td align="right"><b>14,326</b></td>
+<td align="right"><b>14,327</b></td>
 <td align="right">2,904</td>
 <td>Java</td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/AkashSingh3031.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation"><b>AkashSingh3031/The-Complete-FAANG-Preparation</b></a><br><sub>Dive into this repository, a comprehensive resource covering Data Structures, Algorithms, 450 DSA by Love Babbar, Striv…</sub></td>
-<td align="right"><b>12,357</b></td>
+<td align="right"><b>12,355</b></td>
 <td align="right">2,643</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/blueedgetechno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blueedgetechno/win11React"><b>blueedgetechno/win11React</b></a> <sub>archived</sub><br><sub>Windows 11 in React 💻🌈⚡</sub></td>
-<td align="right"><b>9,649</b></td>
-<td align="right">1,279</td>
+<td align="right"><b>9,648</b></td>
+<td align="right">1,278</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/0xInfection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInfection/Awesome-WAF"><b>0xInfection/Awesome-WAF</b></a><br><sub>Everything about Web Application Firewalls (WAFs) from a security eyelens! 🔥</sub></td>
+<td align="right"><b>7,705</b></td>
+<td align="right">1,170</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/techiescamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techiescamp/kubernetes-learning-path"><b>techiescamp/kubernetes-learning-path</b></a><br><sub>A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)</sub></td>
 <td align="right"><b>7,705</b></td>
 <td align="right">1,017</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/0xInfection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInfection/Awesome-WAF"><b>0xInfection/Awesome-WAF</b></a><br><sub>Everything about Web Application Firewalls (WAFs) from a security eyelens! 🔥</sub></td>
-<td align="right"><b>7,704</b></td>
-<td align="right">1,170</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/KathanP19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KathanP19/HowToHunt"><b>KathanP19/HowToHunt</b></a><br><sub>Collection of methodology and test case for various web vulnerabilities.</sub></td>
-<td align="right"><b>7,403</b></td>
+<td align="right"><b>7,402</b></td>
 <td align="right">1,987</td>
 <td>—</td>
 </tr>
@@ -718,8 +718,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/KalyanM45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KalyanM45/AI-Project-Gallery"><b>KalyanM45/AI-Project-Gallery</b></a><br><sub>This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative…</sub></td>
-<td align="right"><b>7,222</b></td>
-<td align="right">1,418</td>
+<td align="right"><b>7,223</b></td>
+<td align="right">1,419</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -732,8 +732,8 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 24 | ████████ | 864k | #1 <a href="https://github.com/TheAlgorithms/Python">TheAlgorithms/Python</a> |
-| No language detected | 17 | █████▋ | 369k | #2 <a href="https://github.com/Hack-with-Github/Awesome-Hacking">Hack-with-Github/Awesome-Hacking</a> |
+| Python | 24 | ████████ | 865k | #1 <a href="https://github.com/TheAlgorithms/Python">TheAlgorithms/Python</a> |
+| No language detected | 17 | █████▋ | 369k | #3 <a href="https://github.com/Hack-with-Github/Awesome-Hacking">Hack-with-Github/Awesome-Hacking</a> |
 | JavaScript | 12 | ████ | 217k | #5 <a href="https://github.com/anuraghazra/github-readme-stats">anuraghazra/github-readme-stats</a> |
 | TypeScript | 9 | ███ | 153k | #8 <a href="https://github.com/abhigyanpatwari/GitNexus">abhigyanpatwari/GitNexus</a> |
 | Java | 6 | ██ | 120k | #6 <a href="https://github.com/TheAlgorithms/Java">TheAlgorithms/Java</a> |
@@ -759,8 +759,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7,222 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7,223 stars; 150 attributed candidates are tracked.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

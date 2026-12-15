@@ -6,9 +6,9 @@
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Jordan","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:11.695Z","stats":{"splits":24,"leaves":23,"pages":48}},
+"active": {"term":"Jordan","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:11.695Z","stats":{"splits":25,"leaves":24,"pages":53}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":48,"accounts":1376},
+"stats": {"requests":78,"pages":53,"accounts":1612},
 "updatedAt": "2026-11-23T03:03:11.695Z"
 }

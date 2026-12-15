@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
 
 </div>
 
@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Pace417"><img src="https://avatars.githubusercontent.com/u/181229466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pace417"><b>AH</b></a><br><sub>&#64;Pace417 · 1 followers</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -405,9 +405,8 @@
 | 🥈 | [James](https://github.com/james151br) <sub>&#64;james151br</sub> | **3** | #20 |
 | 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **1** | #2 |
 | 4 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |
-| 5 | [AH](https://github.com/Pace417) <sub>&#64;Pace417</sub> | **1** | #9 |
-| 6 | [Zayron](https://github.com/zayronnn) <sub>&#64;zayronnn</sub> | **1** | #16 |
-| 7 | [CRYST4L](https://github.com/ccrryysstt44ll) <sub>&#64;ccrryysstt44ll</sub> | **1** | #18 |
+| 5 | [Zayron](https://github.com/zayronnn) <sub>&#64;zayronnn</sub> | **1** | #16 |
+| 6 | [CRYST4L](https://github.com/ccrryysstt44ll) <sub>&#64;ccrryysstt44ll</sub> | **1** | #18 |
 
 </details>
 

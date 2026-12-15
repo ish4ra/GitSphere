@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/martinique.md">👥<br><sub>Developers</sub><br><sub>🟢 180</sub></a> | <a href="./contributors/martinique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 79</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/martinique.md">👥<br><sub>Developers</sub><br><sub>🟢 180</sub></a> | <a href="./contributors/martinique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 80</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/qwen3.8-Flash-DGX"><b>blazux/qwen3.8-Flash-DGX</b></a><br><sub>recipe for running Qwen3.8-Flash-Next on a single DGX Spark</sub></td>
 <td align="right"><b>565</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>

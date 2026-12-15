@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 76</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 79</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>76</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
 
 </div>
 
@@ -402,153 +402,174 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/MrHappyNSad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrHappyNSad/MrHappyNSad"><b>MrHappyNSad/MrHappyNSad</b></a><br><sub>Yeah, dunno what this is.</sub></td>
+<td><img src="https://github.com/kirocodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirocodes/kirocodes"><b>kirocodes/kirocodes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/nnLabs-ProjectAlpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnLabs-ProjectAlpha/.github"><b>nnLabs-ProjectAlpha/.github</b></a><br><sub>Organization defaults: security policy, contributing guide, templates</sub></td>
+<td><img src="https://github.com/MrHappyNSad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrHappyNSad/MrHappyNSad"><b>MrHappyNSad/MrHappyNSad</b></a><br><sub>Yeah, dunno what this is.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/Photoflicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Photoflicks/flicks"><b>Photoflicks/flicks</b></a></td>
+<td><img src="https://github.com/nnLabs-ProjectAlpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnLabs-ProjectAlpha/.github"><b>nnLabs-ProjectAlpha/.github</b></a><br><sub>Organization defaults: security policy, contributing guide, templates</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/Photoflicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Photoflicks/flicks"><b>Photoflicks/flicks</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/Rotgarg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rotgarg/lazyUpdatellama"><b>Rotgarg/lazyUpdatellama</b></a><br><sub>updates all on ollama list in reverse alphabeticalorder so it looks nice.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">59</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/City-Skyline"><b>snurse91/City-Skyline</b></a><br><sub>I created this city skyline using HTML and CSS. This project used a media query that enables the image of the skyline t…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
 <td align="right">60</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Custom-Responsive-Email-Template-"><b>snurse91/Custom-Responsive-Email-Template-</b></a><br><sub>I created this email template using HTML and CSS.</sub></td>
+<td><img src="https://github.com/Rotgarg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rotgarg/poe2filter"><b>Rotgarg/poe2filter</b></a><br><sub>poe 2 pretty good filter</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Flappy-the-animated-Penguin"><b>snurse91/Flappy-the-animated-Penguin</b></a><br><sub>I created this penguin using HTML and CSS. The penguin is animated as well!</sub></td>
+<td><img src="https://github.com/Rotgarg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rotgarg/POEB2-CLONE"><b>Rotgarg/POEB2-CLONE</b></a><br><sub>POEB2 CLONE</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Home-Made-Video-Player"><b>snurse91/Home-Made-Video-Player</b></a><br><sub>Video player created with JavaScript, HTML. and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/City-Skyline"><b>snurse91/City-Skyline</b></a><br><sub>I created this city skyline using HTML and CSS. This project used a media query that enables the image of the skyline t…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Interactive-Drumkit-Keyboard"><b>snurse91/Interactive-Drumkit-Keyboard</b></a><br><sub>I created this interactive drumkit key board using HTML, CSS, and JavaScript.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Custom-Responsive-Email-Template-"><b>snurse91/Custom-Responsive-Email-Template-</b></a><br><sub>I created this email template using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Interactive-Video-Speed-Simulation"><b>snurse91/Interactive-Video-Speed-Simulation</b></a><br><sub>move mouse back and forth over the speed that is written underneath the video to change the speed back and forth. JavaS…</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Flappy-the-animated-Penguin"><b>snurse91/Flappy-the-animated-Penguin</b></a><br><sub>I created this penguin using HTML and CSS. The penguin is animated as well!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/JavaScript-and-CSS-Clock"><b>snurse91/JavaScript-and-CSS-Clock</b></a><br><sub>This clock was created using JavaScript, CSS, and HTML.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Home-Made-Video-Player"><b>snurse91/Home-Made-Video-Player</b></a><br><sub>Video player created with JavaScript, HTML. and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/JS-and-CSS-Variables-Scoped"><b>snurse91/JS-and-CSS-Variables-Scoped</b></a><br><sub>I used JavaScript and CSS to created this interactive color scoped picture.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Interactive-Drumkit-Keyboard"><b>snurse91/Interactive-Drumkit-Keyboard</b></a><br><sub>I created this interactive drumkit key board using HTML, CSS, and JavaScript.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Magazine"><b>snurse91/Magazine</b></a><br><sub>I created this magazine using HTML and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Interactive-Video-Speed-Simulation"><b>snurse91/Interactive-Video-Speed-Simulation</b></a><br><sub>move mouse back and forth over the speed that is written underneath the video to change the speed back and forth. JavaS…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Nutrition-Label-"><b>snurse91/Nutrition-Label-</b></a><br><sub>I created this nutrition label using HTML and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/JavaScript-and-CSS-Clock"><b>snurse91/JavaScript-and-CSS-Clock</b></a><br><sub>This clock was created using JavaScript, CSS, and HTML.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Product-Landing-Page"><b>snurse91/Product-Landing-Page</b></a><br><sub>I created this awesome landing page about natural hair products using HTML and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/JS-and-CSS-Variables-Scoped"><b>snurse91/JS-and-CSS-Variables-Scoped</b></a><br><sub>I used JavaScript and CSS to created this interactive color scoped picture.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Registration-Form-"><b>snurse91/Registration-Form-</b></a><br><sub>I created this registration form using HTML and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Magazine"><b>snurse91/Magazine</b></a><br><sub>I created this magazine using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Sharifa-Nurse-Junior-Developer-Portfolio"><b>snurse91/Sharifa-Nurse-Junior-Developer-Portfolio</b></a><br><sub>Portfolio that contains some of my projects created with HTML and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Nutrition-Label-"><b>snurse91/Nutrition-Label-</b></a><br><sub>I created this nutrition label using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Technical-Page"><b>snurse91/Technical-Page</b></a><br><sub>I created this technical page about java and javascript using HTML and CSS.</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Product-Landing-Page"><b>snurse91/Product-Landing-Page</b></a><br><sub>I created this awesome landing page about natural hair products using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Tribute-Page-Lauryn-Hill-"><b>snurse91/Tribute-Page-Lauryn-Hill-</b></a><br><sub>I created this tribute page using HTML and CSS. Witness the timeline of the great Lauryn Hill!</sub></td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Registration-Form-"><b>snurse91/Registration-Form-</b></a><br><sub>I created this registration form using HTML and CSS.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Sharifa-Nurse-Junior-Developer-Portfolio"><b>snurse91/Sharifa-Nurse-Junior-Developer-Portfolio</b></a><br><sub>Portfolio that contains some of my projects created with HTML and CSS.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Technical-Page"><b>snurse91/Technical-Page</b></a><br><sub>I created this technical page about java and javascript using HTML and CSS.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Tribute-Page-Lauryn-Hill-"><b>snurse91/Tribute-Page-Lauryn-Hill-</b></a><br><sub>I created this tribute page using HTML and CSS. Witness the timeline of the great Lauryn Hill!</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/snurse91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snurse91/Whack-A-Crab-Game-"><b>snurse91/Whack-A-Crab-Game-</b></a><br><sub>Created using HTML, CSS, and JavaScript. There is a start button at the top that needs to be clicked to start the game…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/suzunaxyzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suzunaxyzz/test12321451325"><b>suzunaxyzz/test12321451325</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/thesteinagen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesteinagen/thesteinagen"><b>thesteinagen/thesteinagen</b></a><br><sub>About Me</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -560,15 +581,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>9 languages</b> — led by HTML (20 repositories)</summary>
+<summary><b>9 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 20 | ████████ | 4 | #9 <a href="https://github.com/CousinRicky/POV-Spectrum">CousinRicky/POV-Spectrum</a> |
-| POV-Ray SDL | 19 | ███████▋ | 10 | #1 <a href="https://github.com/CousinRicky/POV-BrightStar5">CousinRicky/POV-BrightStar5</a> |
-| No language detected | 18 | ███████▎ | 2 | #6 <a href="https://github.com/CousinRicky/POV-Ray-Object-Collection">CousinRicky/POV-Ray-Object-Collection</a> |
-| R | 9 | ███▋ | 0 | #43 <a href="https://github.com/JahNorr/Census">JahNorr/Census</a> |
-| CSS | 4 | █▋ | 0 | #59 <a href="https://github.com/snurse91/City-Skyline">snurse91/City-Skyline</a> |
+| No language detected | 21 | ████████ | 2 | #6 <a href="https://github.com/CousinRicky/POV-Ray-Object-Collection">CousinRicky/POV-Ray-Object-Collection</a> |
+| HTML | 20 | ███████▋ | 4 | #9 <a href="https://github.com/CousinRicky/POV-Spectrum">CousinRicky/POV-Spectrum</a> |
+| POV-Ray SDL | 19 | ███████▎ | 10 | #1 <a href="https://github.com/CousinRicky/POV-BrightStar5">CousinRicky/POV-BrightStar5</a> |
+| R | 9 | ███▍ | 0 | #43 <a href="https://github.com/JahNorr/Census">JahNorr/Census</a> |
+| CSS | 4 | █▌ | 0 | #62 <a href="https://github.com/snurse91/City-Skyline">snurse91/City-Skyline</a> |
 | PowerShell | 2 | ▊ | 0 | #18 <a href="https://github.com/blakeg83/AgentInstructions">blakeg83/AgentInstructions</a> |
 | Python | 2 | ▊ | 0 | #14 <a href="https://github.com/0catx/random-ass-game-py">0catx/random-ass-game-py</a> |
 | C# | 1 | ▍ | 0 | #19 <a href="https://github.com/blakeg83/taiga-mcp">blakeg83/taiga-mcp</a> |
@@ -581,8 +602,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 76 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 79 attributed candidates are tracked.
+- 6 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"MH","name":"Marshall Islands","slug":"marshall-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":31,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":62,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":31,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":39,"terms":62,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORy3CbQ","name":"awesome-codex-plugins","nameWithOwner":"hashgraph-online/awesome-codex-plugins","url":"https://github.com/hashgraph-online/awesome-codex-plugins","description":"A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plugins at: https://hol.org/plugins/best-co…","stars":1679,"forks":673,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-03-28T02:38:44Z","pushedAt":"2026-12-14T14:18:56Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOODFGLg","name":"standards-sdk","nameWithOwner":"hashgraph-online/standards-sdk","url":"https://github.com/hashgraph-online/standards-sdk","description":"The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards","stars":1286,"forks":24,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-03-04T16:08:39Z","pushedAt":"2026-10-19T14:57:06Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIQ8VqQ","name":"ui-sample","nameWithOwner":"bonq-ch/ui-sample","url":"https://github.com/bonq-ch/ui-sample","description":null,"stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-10-20T06:13:04Z","pushedAt":"2022-10-20T06:18:25Z","archived":false,"owner":{"login":"bonq-ch","name":"3A DAO","type":"Organization","url":"https://github.com/bonq-ch","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOWCUlnw","name":"devtools-detecter-pages","nameWithOwner":"Charles-Hello/devtools-detecter-pages","url":"https://github.com/Charles-Hello/devtools-detecter-pages","description":"DevTools performance timing detection demo based on MHuiG devtools-detecter 1.3.2","stars":1,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-12-01T05:06:19Z","pushedAt":"2026-12-01T05:06:27Z","archived":false,"owner":{"login":"Charles-Hello","name":"Charles","type":"User","url":"https://github.com/Charles-Hello","location":"10327 ,Reynolds Meadows ,West Ilana ,Wyoming ,Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "6faf76962df05dac",
-"updatedAt": "2026-12-14T18:59:16.996Z",
+"contentHash": "9c3ba26a61198f77",
+"updatedAt": "2026-12-15T13:30:13.183Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T18:59:16.996Z"
+"generatedAt": "2026-12-15T13:30:13.183Z"
 }

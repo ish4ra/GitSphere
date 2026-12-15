@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 126</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 31</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 139</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 36</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">84</td>
+<td align="right"><b>610</b></td>
+<td align="right">86</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -465,262 +465,262 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/jordanwright.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanwright/Meatmaps"><b>jordanwright/Meatmaps</b></a><br><sub>A map of meats from meatspac.es</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/SCCMOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCCMOG/Home-Assistant"><b>SCCMOG/Home-Assistant</b></a><br><sub>Home Assitant</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/Movuploader"><b>brianokeefe/Movuploader</b></a><br><sub>An OSX app for uploading pictures of your moustache to movember.com</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/digitalbuddha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalbuddha/RedditReaderDemo"><b>digitalbuddha/RedditReaderDemo</b></a><br><sub>Reddit Reader Project for a Live Code Demo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/virajchitnis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/virajchitnis/wireguard-demo"><b>virajchitnis/wireguard-demo</b></a><br><sub>WireGuard configuration using multiple Vagrant VMs</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/filmstarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filmstarr/cube"><b>filmstarr/cube</b></a><br><sub>Swift and SceneKit cube game</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/jeffMullen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeffMullen/recipe-residence"><b>jeffMullen/recipe-residence</b></a><br><sub>A digital cookbook to record your own recipes with, find other users&#39; recipes, and adjust them according to your prefer…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/oidz1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oidz1234/Examples"><b>oidz1234/Examples</b></a><br><sub>Examples that don&#39;t have a home anywhere else</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/vhost_writer"><b>brianokeefe/vhost&#95;writer</b></a><br><sub>Virtual host configuration generator</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/simonbrowndotje.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonbrowndotje/softwarearchitecturefordevelopers"><b>simonbrowndotje/softwarearchitecturefordevelopers</b></a><br><sub>The website at softwarearchitecturefordevelopers.com</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
+<td><img src="https://github.com/EvilPeanut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvilPeanut/EvilBook"><b>EvilPeanut/EvilBook</b></a><br><sub>Maximize profitability, reliability and functionality in bukkit and spigot servers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/garyedwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garyedwards/spin-kickstarts"><b>garyedwards/spin-kickstarts</b></a><br><sub>Mirror of fedora kickstarts</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/dgautsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgautsch/steam-roi"><b>dgautsch/steam-roi</b></a><br><sub>An app to find out a steam game&#39;s ROI</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/timkrins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkrins/hackmelbournecnc"><b>timkrins/hackmelbournecnc</b></a> <sub>archived</sub><br><sub>Firmware for the HackMelbourne CNC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/maytakahashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maytakahashi/blueprint-fall-25"><b>maytakahashi/blueprint-fall-25</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mhaddon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhaddon/Sound.je"><b>mhaddon/Sound.je</b></a><br><sub>A website that brings together the musical community of Jersey, Channel Islands</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/oidz1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oidz1234/good_websites"><b>oidz1234/good&#95;websites</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/PhilETaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilETaylor/Joomla1.5.999"><b>PhilETaylor/Joomla1.5.999</b></a><br><sub>Joomla 1.5.x End Of Life + all hot fixes from the community</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Adrian609.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adrian609/ReactDocs"><b>Adrian609/ReactDocs</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/ai-evolution-360-studio"><b>aievolutionpl/ai-evolution-360-studio</b></a><br><sub>Open-source local video-to-3D studio for Insta360 footage. Gaussian Splatting with Spirula and PlayCanvas. Built by AI…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/chrisbraddock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisbraddock/js-cdll"><b>chrisbraddock/js-cdll</b></a><br><sub>A JavaScript implementation of the Circular Doubly-Linked List data structure</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Chrisedmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chrisedmo/Sketch-AppIconTemplate"><b>Chrisedmo/Sketch-AppIconTemplate</b></a><br><sub>Use these templates to design properly scaled versions of your Home screen app icons and iMessage app icons</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/digitalbuddha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalbuddha/GitPullRank"><b>digitalbuddha/GitPullRank</b></a><br><sub>Rest Service that returns top 5 repos for an organization by number of pull requests</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
+<td><img src="https://github.com/EvilPeanut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvilPeanut/GSM-Modem"><b>EvilPeanut/GSM-Modem</b></a><br><sub>A Python GSM modem implementation based on the SIM868 specification</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/filmstarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filmstarr/S3FileCompressor"><b>filmstarr/S3FileCompressor</b></a><br><sub>A .NET Core, AWS Lambda function to compress files as they are uploaded to an S3 bucket.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
+<td><img src="https://github.com/hydrojava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hydrojava/VelocityAlreadyConnected"><b>hydrojava/VelocityAlreadyConnected</b></a><br><sub>Fixes the &quot;Already Connected&quot; message when a user that lost connection attempts to join back.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/Sun-Wukong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sun-Wukong/bizstrapper"><b>Sun-Wukong/bizstrapper</b></a><br><sub>Anything used to bootstrap / setup tools for business use</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/TafadzwaD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TafadzwaD/mastra-multi-channel-ai-agent"><b>TafadzwaD/mastra-multi-channel-ai-agent</b></a><br><sub>A multi-channel AI agent built with Mastra Channels and Chat SDK, starting with WhatsApp and Telegram support.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jahdasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahdasha/crystal-game"><b>jahdasha/crystal-game</b></a><br><sub>Week 4 homework assignment: Crystals Collector Game</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
+<td><img src="https://github.com/AlaraBread.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaraBread/team6-resume-analyser"><b>AlaraBread/team6-resume-analyser</b></a><br><sub>an ai powered resume analyser</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/shiaoligreen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shiaoligreen/practical-data-science"><b>shiaoligreen/practical-data-science</b></a><br><sub>A selection of files from team sprints at Minerva.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/get-hyped"><b>brianokeefe/get-hyped</b></a><br><sub>A Hype Machine song scraper written in Ruby.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/AI-EVOLUTION-POLSKA-Branding"><b>aievolutionpl/AI-EVOLUTION-POLSKA-Branding</b></a><br><sub>Mózg firmy AI Evolution Polska dla agentow AI. Kim jestesmy, co sprzedajemy, komu uczymy, jak o nas pisac.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/todo_finder"><b>brianokeefe/todo&#95;finder</b></a><br><sub>A simple command line tool for finding TODOs in a codebase and outputting them in a clean, readable way.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Chrisedmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chrisedmo/ThumbnailGridExpandingPreview"><b>Chrisedmo/ThumbnailGridExpandingPreview</b></a><br><sub>Google Image style image expanding grid</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/dgautsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgautsch/urbn-gitbot"><b>dgautsch/urbn-gitbot</b></a><br><sub>A slackbot that gets your github information on command.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/filmstarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filmstarr/AwsToAzureFileUploader"><b>filmstarr/AwsToAzureFileUploader</b></a><br><sub>A .NET Core, AWS Lambda function to upload files from S3 to Azure Blob storage.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/jahdasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahdasha/liri-node-app"><b>jahdasha/liri-node-app</b></a><br><sub>Week of 10.1, 10.2, 10.3 homework for Node.js</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/mhaddon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhaddon/google_translate_pdfs_batch"><b>mhaddon/google&#95;translate&#95;pdfs&#95;batch</b></a><br><sub>Batch translate pdfs with Google Translate</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Sun-Wukong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sun-Wukong/code-without-borders"><b>Sun-Wukong/code-without-borders</b></a><br><sub>IBM Bob Hackathon Project for team Code Without Borders</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/waynethewizard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynethewizard/community"><b>waynethewizard/community</b></a><br><sub>Data engineering for community news and events around a topic</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Adrian609.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adrian609/gatsby-docs"><b>Adrian609/gatsby-docs</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,32 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by JavaScript (23 repositories)</summary>
+<summary><b>22 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 23 | ████████ | 1.3k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
-| Java | 14 | ████▉ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
-| Python | 12 | ████▏ | 295 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
-| No language detected | 7 | ██▍ | 123 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
-| HTML | 6 | ██▏ | 224 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
-| TypeScript | 6 | ██▏ | 198 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
-| Kotlin | 5 | █▊ | 189 | #19 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
-| PHP | 5 | █▊ | 50 | #36 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
-| Shell | 3 | █ | 12 | #65 <a href="https://github.com/brianokeefe/Movuploader">brianokeefe/Movuploader</a> |
-| Ruby | 3 | █ | 8 | #71 <a href="https://github.com/brianokeefe/vhost_writer">brianokeefe/vhost&#95;writer</a> |
+| JavaScript | 21 | ████████ | 1.2k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
+| Java | 16 | ██████▏ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
+| Python | 11 | ████▎ | 294 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| TypeScript | 7 | ██▋ | 200 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
+| No language detected | 7 | ██▋ | 123 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
+| HTML | 6 | ██▎ | 224 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
+| PHP | 6 | ██▎ | 55 | #36 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
+| Kotlin | 5 | █▉ | 189 | #19 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
+| Ruby | 3 | █▏ | 8 | #72 <a href="https://github.com/brianokeefe/vhost_writer">brianokeefe/vhost&#95;writer</a> |
 | Go | 2 | ▊ | 90 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
 | CSS | 2 | ▊ | 19 | #38 <a href="https://github.com/brianokeefe/sheet">brianokeefe/sheet</a> |
+| Shell | 2 | ▊ | 10 | #66 <a href="https://github.com/brianokeefe/Movuploader">brianokeefe/Movuploader</a> |
 | Swift | 2 | ▊ | 10 | #61 <a href="https://github.com/martinblampied/DropShadows">martinblampied/DropShadows</a> |
-| C# | 2 | ▊ | 5 | #85 <a href="https://github.com/filmstarr/S3FileCompressor">filmstarr/S3FileCompressor</a> |
+| C# | 2 | ▊ | 5 | #88 <a href="https://github.com/filmstarr/S3FileCompressor">filmstarr/S3FileCompressor</a> |
 | Objective-C | 1 | ▍ | 415 | #5 <a href="https://github.com/martinblampied/MBTwitterScroll">martinblampied/MBTwitterScroll</a> |
 | Rust | 1 | ▍ | 166 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | ASL | 1 | ▍ | 39 | #23 <a href="https://github.com/structurizr/structurizr.github.io">structurizr/structurizr.github.io</a> |
 | Scala | 1 | ▍ | 17 | #40 <a href="https://github.com/acjay/taggy">acjay/taggy</a> |
 | Vim Script | 1 | ▍ | 14 | #42 <a href="https://github.com/oidz1234/vimrc">oidz1234/vimrc</a> |
 | PowerShell | 1 | ▍ | 9 | #50 <a href="https://github.com/SCCMOG/SCCM-MDT">SCCMOG/SCCM-MDT</a> |
-| C | 1 | ▍ | 3 | #75 <a href="https://github.com/timkrins/hackmelbournecnc">timkrins/hackmelbournecnc</a> |
-| Jupyter Notebook | 1 | ▍ | 2 | #89 <a href="https://github.com/shiaoligreen/practical-data-science">shiaoligreen/practical-data-science</a> |
+| C | 1 | ▍ | 3 | #77 <a href="https://github.com/timkrins/hackmelbournecnc">timkrins/hackmelbournecnc</a> |
+| Jupyter Notebook | 1 | ▍ | 2 | #94 <a href="https://github.com/shiaoligreen/practical-data-science">shiaoligreen/practical-data-science</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

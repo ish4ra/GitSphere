@@ -430,297 +430,297 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/1stLauxus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1stLauxus/The-Heart"><b>1stLauxus/The-Heart</b></a><br><sub>Projects that mark milestones in my development</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/505Poly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/505Poly/PixelAttack"><b>505Poly/PixelAttack</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
+<td><img src="https://github.com/505Poly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/505Poly/TaskForge"><b>505Poly/TaskForge</b></a><br><sub>Better Task Manager.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/ACT-Antigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACT-Antigua/agent-pn-segmentation"><b>ACT-Antigua/agent-pn-segmentation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Agalvf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agalvf/Adonis-CRUD"><b>Agalvf/Adonis-CRUD</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Agalvf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agalvf/ch-maquina"><b>Agalvf/ch-maquina</b></a><br><sub>Programa en HTML y JS, usando Vue y Vite para el proceso de paginado WEB, además de Bootstrap para los estilos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Agalvf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agalvf/Proyecto-final"><b>Agalvf/Proyecto-final</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Agalvf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agalvf/Vue-3-Vis-network"><b>Agalvf/Vue-3-Vis-network</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
+<td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-assignment1"><b>AkeemGit/comp2245-assignment1</b></a><br><sub>Repository to host all push for COMP2245 Assignment 1</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-assignment2"><b>AkeemGit/comp2245-assignment2</b></a><br><sub>Repository to push assignment 2 code to.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-assignment3"><b>AkeemGit/comp2245-assignment3</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-assignment4"><b>AkeemGit/comp2245-assignment4</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-project1"><b>AkeemGit/comp2245-project1</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/AkeemGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkeemGit/comp2245-project2"><b>AkeemGit/comp2245-project2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ArcherDiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArcherDiaz/medieval-meth"><b>ArcherDiaz/medieval-meth</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ArcherDiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArcherDiaz/WelpTV"><b>ArcherDiaz/WelpTV</b></a><br><sub>WelpTV is an Antiguan project, made with the goal of bringing together the island&#39;s anime community for a a premium exp…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-Final"><b>autumnToT/comp3420-Final</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/berkeidoiwant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berkeidoiwant/berkeidoiwant"><b>berkeidoiwant/berkeidoiwant</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/brandonreifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brandonreifer/fuzzy-ears"><b>brandonreifer/fuzzy-ears</b></a><br><sub>A test Git Repo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/bridgbenladen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bridgbenladen/bridgbenladen"><b>bridgbenladen/bridgbenladen</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/BrokenHeeaart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrokenHeeaart/translate-shell"><b>BrokenHeeaart/translate-shell</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/assn6-transformation"><b>CasperJasper/assn6-transformation</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/assn7-shading"><b>CasperJasper/assn7-shading</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">75</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/assn8-textures"><b>CasperJasper/assn8-textures</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp2245-assignment1"><b>autumnToT/comp2245-assignment1</b></a><br><sub>This repository includes my projects and assignments for a web development class. It covers basic web design and develo…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/chinese_checkers_ai"><b>CasperJasper/chinese&#95;checkers&#95;ai</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp2245-assignment2"><b>autumnToT/comp2245-assignment2</b></a><br><sub>This is assignment 2 for my web development class.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245--assignment4"><b>CasperJasper/comp2245--assignment4</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment2"><b>CasperJasper/comp2245-assignment2</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp2245-assignment3"><b>autumnToT/comp2245-assignment3</b></a><br><sub>This is assignment 3 for my web development class.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
+<td align="right">78</td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp2245-assignment4"><b>autumnToT/comp2245-assignment4</b></a><br><sub>This is assignment 4 for my web development class.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">79</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment3pt2"><b>CasperJasper/comp2245-assignment3pt2</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp2245-assignment5"><b>autumnToT/comp2245-assignment5</b></a><br><sub>This is assignment 5 for my web development class.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment5"><b>CasperJasper/comp2245-assignment5</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-project1"><b>CasperJasper/comp2245-project1</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp2245-project1"><b>autumnToT/comp2245-project1</b></a><br><sub>This is my first project for my web development class.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp3385-project-1"><b>CasperJasper/comp3385-project-1</b></a></td>
+<td align="right">81</td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3385-project-1"><b>autumnToT/comp3385-project-1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-assignment5"><b>autumnToT/comp3420-assignment5</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp3385-project-1.pt2"><b>CasperJasper/comp3385-project-1.pt2</b></a><br><sub>COMP3385-PROJECT-1 Repo</sub></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-assignment6"><b>autumnToT/comp3420-assignment6</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp3385-project-2"><b>CasperJasper/comp3385-project-2</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-assignment7"><b>autumnToT/comp3420-assignment7</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Blade</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp3385-project2"><b>CasperJasper/comp3385-project2</b></a></td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-assignment8"><b>autumnToT/comp3420-assignment8</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/autumnToT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autumnToT/comp3420-Final"><b>autumnToT/comp3420-Final</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/berkeidoiwant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berkeidoiwant/berkeidoiwant"><b>berkeidoiwant/berkeidoiwant</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/New-stuff"><b>CasperJasper/New-stuff</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/OS-Scheduling-Simulator"><b>CasperJasper/OS-Scheduling-Simulator</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">88</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/PaintMyWorldFinal"><b>CasperJasper/PaintMyWorldFinal</b></a></td>
+<td><img src="https://github.com/brandonreifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brandonreifer/fuzzy-ears"><b>brandonreifer/fuzzy-ears</b></a><br><sub>A test Git Repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/WebGLTessellation"><b>CasperJasper/WebGLTessellation</b></a></td>
+<td><img src="https://github.com/bridgbenladen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bridgbenladen/bridgbenladen"><b>bridgbenladen/bridgbenladen</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/BrokenHeeaart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrokenHeeaart/diesel"><b>BrokenHeeaart/diesel</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/BrokenHeeaart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrokenHeeaart/translate-shell"><b>BrokenHeeaart/translate-shell</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/assn6-transformation"><b>CasperJasper/assn6-transformation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/abbi-sven-wedding"><b>dadlian/abbi-sven-wedding</b></a><br><sub>Abbi &amp; Sven Wedding Website</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/chantico"><b>dadlian/chantico</b></a><br><sub>Wadapi Access Token Management Service</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/gretna"><b>dadlian/gretna</b></a><br><sub>Gretna is a WhatsApp ChatBot with Antiguan flair</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">93</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/league-fees"><b>dadlian/league-fees</b></a></td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/assn7-shading"><b>CasperJasper/assn7-shading</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/mysql-client"><b>dadlian/mysql-client</b></a><br><sub>Docker image allowing remote TTY MySQL sessions through containers.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Dockerfile</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/react-mpa-shell"><b>dadlian/react-mpa-shell</b></a><br><sub>Project Structure for a ReactJS Multi-Page Application</sub></td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/assn8-textures"><b>CasperJasper/assn8-textures</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">95</td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/chinese_checkers_ai"><b>CasperJasper/chinese&#95;checkers&#95;ai</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">96</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/wadapi"><b>dadlian/wadapi</b></a><br><sub>The Wadapi PHP API Framework.</sub></td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245--assignment4"><b>CasperJasper/comp2245--assignment4</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/wadapi-dashboard"><b>dadlian/wadapi-dashboard</b></a><br><sub>An Angular Dashboard for visualising Wadapi Profiling Data</sub></td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment2"><b>CasperJasper/comp2245-assignment2</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment3pt2"><b>CasperJasper/comp2245-assignment3pt2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/wadapi-framework"><b>dadlian/wadapi-framework</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment5"><b>CasperJasper/comp2245-assignment5</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/world-cup-pool"><b>dadlian/world-cup-pool</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/dariusscotland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dariusscotland/dariusscotland"><b>dariusscotland/dariusscotland</b></a></td>
+<td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-project1"><b>CasperJasper/comp2245-project1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>19 languages</b> — led by JavaScript (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 14 | #11 <a href="https://github.com/lerontonge/Mission-Data-Dash-for-AC-ACC-AM2">lerontonge/Mission-Data-Dash-for-AC-ACC…</a> |
-| No language detected | 16 | ███████▏ | 15 | #9 <a href="https://github.com/saveourtool/benedikt">saveourtool/benedikt</a> |
-| Kotlin | 14 | ██████▎ | 745 | #1 <a href="https://github.com/saveourtool/diktat">saveourtool/diktat</a> |
-| PHP | 10 | ████▌ | 0 | #48 <a href="https://github.com/dadlian/addendum">dadlian/addendum</a> |
-| TypeScript | 8 | ███▌ | 9 | #14 <a href="https://github.com/peyssoa/cra-ts-boilerplate">peyssoa/cra-ts-boilerplate</a> |
-| Dart | 5 | ██▎ | 19 | #7 <a href="https://github.com/MeshaMakes/PenNote">MeshaMakes/PenNote</a> |
-| HTML | 5 | ██▎ | 0 | #59 <a href="https://github.com/505Poly/PixelAttack">505Poly/PixelAttack</a> |
-| Java | 3 | █▍ | 3 | #25 <a href="https://github.com/Agalvf/Cronometro-Java">Agalvf/Cronometro-Java</a> |
-| Python | 3 | █▍ | 2 | #23 <a href="https://github.com/OceanwareDEV/Remote3-TV-Logo-Project">OceanwareDEV/Remote3-TV-Logo-Project</a> |
-| CSS | 3 | █▍ | 1 | #40 <a href="https://github.com/peyssoa/waffle">peyssoa/waffle</a> |
-| C# | 3 | █▍ | 0 | #54 <a href="https://github.com/MarmaJFoundation/chainteamtactics">MarmaJFoundation/chainteamtactics</a> |
-| GDScript | 2 | ▉ | 1 | #45 <a href="https://github.com/TZF-365/Choya-Mark-Of-Exile-T">TZF-365/Choya-Mark-Of-Exile-T</a> |
-| Vue | 2 | ▉ | 0 | #62 <a href="https://github.com/Agalvf/ch-maquina">Agalvf/ch-maquina</a> |
-| Rust | 1 | ▌ | 4 | #17 <a href="https://github.com/danausx/ffmpeg-cluster">danausx/ffmpeg-cluster</a> |
-| C | 1 | ▌ | 1 | #42 <a href="https://github.com/saveourtool/GSAC-SAVE">saveourtool/GSAC-SAVE</a> |
-| C++ | 1 | ▌ | 1 | #41 <a href="https://github.com/saveourtool/codeql-test">saveourtool/codeql-test</a> |
-| Haskell | 1 | ▌ | 1 | #31 <a href="https://github.com/lerontonge/Haskell-Practice">lerontonge/Haskell-Practice</a> |
-| Shell | 1 | ▌ | 1 | #44 <a href="https://github.com/taikigz/dotfiles">taikigz/dotfiles</a> |
-| Blade | 1 | ▌ | 0 | #84 <a href="https://github.com/CasperJasper/comp3385-project-2">CasperJasper/comp3385-project-2</a> |
-| Dockerfile | 1 | ▌ | 0 | #94 <a href="https://github.com/dadlian/mysql-client">dadlian/mysql-client</a> |
-| SCSS | 1 | ▌ | 0 | #53 <a href="https://github.com/MarmaJFoundation/allies-marketplace">MarmaJFoundation/allies-marketplace</a> |
+| JavaScript | 20 | ████████ | 14 | #11 <a href="https://github.com/lerontonge/Mission-Data-Dash-for-AC-ACC-AM2">lerontonge/Mission-Data-Dash-for-AC-ACC…</a> |
+| No language detected | 16 | ██████▍ | 15 | #9 <a href="https://github.com/saveourtool/benedikt">saveourtool/benedikt</a> |
+| Kotlin | 14 | █████▋ | 745 | #1 <a href="https://github.com/saveourtool/diktat">saveourtool/diktat</a> |
+| HTML | 9 | ███▋ | 0 | #60 <a href="https://github.com/505Poly/PixelAttack">505Poly/PixelAttack</a> |
+| TypeScript | 7 | ██▊ | 9 | #14 <a href="https://github.com/peyssoa/cra-ts-boilerplate">peyssoa/cra-ts-boilerplate</a> |
+| PHP | 6 | ██▍ | 0 | #48 <a href="https://github.com/dadlian/addendum">dadlian/addendum</a> |
+| Dart | 5 | ██ | 19 | #7 <a href="https://github.com/MeshaMakes/PenNote">MeshaMakes/PenNote</a> |
+| CSS | 4 | █▋ | 1 | #40 <a href="https://github.com/peyssoa/waffle">peyssoa/waffle</a> |
+| Java | 3 | █▎ | 3 | #25 <a href="https://github.com/Agalvf/Cronometro-Java">Agalvf/Cronometro-Java</a> |
+| Python | 3 | █▎ | 2 | #23 <a href="https://github.com/OceanwareDEV/Remote3-TV-Logo-Project">OceanwareDEV/Remote3-TV-Logo-Project</a> |
+| C# | 3 | █▎ | 0 | #54 <a href="https://github.com/MarmaJFoundation/chainteamtactics">MarmaJFoundation/chainteamtactics</a> |
+| GDScript | 2 | ▊ | 1 | #45 <a href="https://github.com/TZF-365/Choya-Mark-Of-Exile-T">TZF-365/Choya-Mark-Of-Exile-T</a> |
+| Vue | 2 | ▊ | 0 | #64 <a href="https://github.com/Agalvf/ch-maquina">Agalvf/ch-maquina</a> |
+| Rust | 1 | ▍ | 4 | #17 <a href="https://github.com/danausx/ffmpeg-cluster">danausx/ffmpeg-cluster</a> |
+| C | 1 | ▍ | 1 | #42 <a href="https://github.com/saveourtool/GSAC-SAVE">saveourtool/GSAC-SAVE</a> |
+| C++ | 1 | ▍ | 1 | #41 <a href="https://github.com/saveourtool/codeql-test">saveourtool/codeql-test</a> |
+| Haskell | 1 | ▍ | 1 | #31 <a href="https://github.com/lerontonge/Haskell-Practice">lerontonge/Haskell-Practice</a> |
+| Shell | 1 | ▍ | 1 | #44 <a href="https://github.com/taikigz/dotfiles">taikigz/dotfiles</a> |
+| SCSS | 1 | ▍ | 0 | #53 <a href="https://github.com/MarmaJFoundation/allies-marketplace">MarmaJFoundation/allies-marketplace</a> |
 
 </details>
 
@@ -762,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 23 multi-repository owners are queued for expansion.
+- 9 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

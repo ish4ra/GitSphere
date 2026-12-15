@@ -710,14 +710,14 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/PhiSIBS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhiSIBS/LimotiAnyama"><b>PhiSIBS/LimotiAnyama</b></a></td>
+<td><img src="https://github.com/PhiSIBS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhiSIBS/html"><b>PhiSIBS/html</b></a><br><sub>Site web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ringcamomile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringcamomile/ringcamomile"><b>ringcamomile/ringcamomile</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/PhiSIBS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhiSIBS/LimotiAnyama"><b>PhiSIBS/LimotiAnyama</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -752,8 +752,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 103 attributed candidates are tracked.
-- 13 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 113 attributed candidates are tracked.
+- 10 multi-repository owners are queued for expansion.
 - **Location discovery:** term 39 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

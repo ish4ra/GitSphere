@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 43</sub> | <a href="./developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 48</sub> | <a href="./developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
 
 </div>
 
@@ -276,49 +276,84 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/sunshinepuku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunshinepuku/sunshinepuku"><b>sunshinepuku/sunshinepuku</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/steveduzanson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steveduzanson/new-test-repo"><b>steveduzanson/new-test-repo</b></a><br><sub>testing the link with Rstudio and Github</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/SxMAbel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SxMAbel/media_hosting_api_documentation"><b>SxMAbel/media&#95;hosting&#95;api&#95;documentation</b></a></td>
+<td><img src="https://github.com/steveduzanson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steveduzanson/Project-not-under-VC2"><b>steveduzanson/Project-not-under-VC2</b></a><br><sub>project not under version control 2nd try</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/SxMAbel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SxMAbel/SxMAbel"><b>SxMAbel/SxMAbel</b></a></td>
+<td><img src="https://github.com/steveduzanson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steveduzanson/Test-3"><b>steveduzanson/Test-3</b></a><br><sub>Trying to link GitHub with Rstudio again 2x</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Synthotech-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Synthotech-Solutions/.github"><b>Synthotech-Solutions/.github</b></a></td>
+<td><img src="https://github.com/sunshinepuku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunshinepuku/sunshinepuku"><b>sunshinepuku/sunshinepuku</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/twittyobiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twittyobiron/twittyobiron"><b>twittyobiron/twittyobiron</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/SxMAbel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SxMAbel/media_hosting_api_documentation"><b>SxMAbel/media&#95;hosting&#95;api&#95;documentation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/wavltopia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wavltopia/.github"><b>wavltopia/.github</b></a><br><sub>wsg cuh</sub></td>
+<td><img src="https://github.com/SxMAbel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SxMAbel/SxMAbel"><b>SxMAbel/SxMAbel</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/Synthotech-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Synthotech-Solutions/.github"><b>Synthotech-Solutions/.github</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/twittyobiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twittyobiron/twittyobiron"><b>twittyobiron/twittyobiron</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/wavltopia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wavltopia/.github"><b>wavltopia/.github</b></a><br><sub>wsg cuh</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/WWilliamsEdwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WWilliamsEdwards/odin-recipes"><b>WWilliamsEdwards/odin-recipes</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/WWilliamsEdwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WWilliamsEdwards/TOP_Landing_Project"><b>WWilliamsEdwards/TOP&#95;Landing&#95;Project</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/WWilliamsEdwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WWilliamsEdwards/W-Williams-Edwards"><b>WWilliamsEdwards/W-Williams-Edwards</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -329,23 +364,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by No language detected (17 repositories)</summary>
+<summary><b>13 languages</b> — led by No language detected (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 17 | ████████ | 1 | #10 <a href="https://github.com/Nyanport/laser.io">Nyanport/laser.io</a> |
-| JavaScript | 9 | ████▎ | 17 | #1 <a href="https://github.com/SxMAbel/web_vulnerabilities_checker">SxMAbel/web&#95;vulnerabilities&#95;checker</a> |
-| TypeScript | 2 | █ | 4 | #3 <a href="https://github.com/SxMAbel/media_hosting_api">SxMAbel/media&#95;hosting&#95;api</a> |
-| Python | 2 | █ | 2 | #7 <a href="https://github.com/regattaguru/Build123d_to_CAD">regattaguru/Build123d&#95;to&#95;CAD</a> |
-| Shell | 2 | █ | 2 | #8 <a href="https://github.com/maartenSXM/cpphash">maartenSXM/cpphash</a> |
-| HTML | 2 | █ | 0 | #20 <a href="https://github.com/DiceyOrganic922/Passion-Milkshake">DiceyOrganic922/Passion-Milkshake</a> |
-| PHP | 2 | █ | 0 | #15 <a href="https://github.com/ccnicholls99/akauntiger">ccnicholls99/akauntiger</a> |
-| Swift | 2 | █ | 0 | #31 <a href="https://github.com/regattaguru/SailArea">regattaguru/SailArea</a> |
-| Makefile | 1 | ▌ | 5 | #2 <a href="https://github.com/maartenSXM/espmake">maartenSXM/espmake</a> |
-| C | 1 | ▌ | 0 | #27 <a href="https://github.com/maartenSXM/GrowOS">maartenSXM/GrowOS</a> |
-| C++ | 1 | ▌ | 0 | #26 <a href="https://github.com/maartenSXM/esphome_components">maartenSXM/esphome&#95;components</a> |
-| Ruby | 1 | ▌ | 0 | #22 <a href="https://github.com/GoSolarSXM/gosolarsxm.github.io">GoSolarSXM/gosolarsxm.github.io</a> |
-| SCSS | 1 | ▌ | 0 | #19 <a href="https://github.com/DiceyOrganic922/Kooly-Carwash721">DiceyOrganic922/Kooly-Carwash721</a> |
+| No language detected | 21 | ████████ | 1 | #10 <a href="https://github.com/Nyanport/laser.io">Nyanport/laser.io</a> |
+| JavaScript | 9 | ███▍ | 17 | #1 <a href="https://github.com/SxMAbel/web_vulnerabilities_checker">SxMAbel/web&#95;vulnerabilities&#95;checker</a> |
+| HTML | 3 | █▏ | 0 | #20 <a href="https://github.com/DiceyOrganic922/Passion-Milkshake">DiceyOrganic922/Passion-Milkshake</a> |
+| TypeScript | 2 | ▊ | 4 | #3 <a href="https://github.com/SxMAbel/media_hosting_api">SxMAbel/media&#95;hosting&#95;api</a> |
+| Python | 2 | ▊ | 2 | #7 <a href="https://github.com/regattaguru/Build123d_to_CAD">regattaguru/Build123d&#95;to&#95;CAD</a> |
+| Shell | 2 | ▊ | 2 | #8 <a href="https://github.com/maartenSXM/cpphash">maartenSXM/cpphash</a> |
+| PHP | 2 | ▊ | 0 | #15 <a href="https://github.com/ccnicholls99/akauntiger">ccnicholls99/akauntiger</a> |
+| Swift | 2 | ▊ | 0 | #31 <a href="https://github.com/regattaguru/SailArea">regattaguru/SailArea</a> |
+| Makefile | 1 | ▍ | 5 | #2 <a href="https://github.com/maartenSXM/espmake">maartenSXM/espmake</a> |
+| C | 1 | ▍ | 0 | #27 <a href="https://github.com/maartenSXM/GrowOS">maartenSXM/GrowOS</a> |
+| C++ | 1 | ▍ | 0 | #26 <a href="https://github.com/maartenSXM/esphome_components">maartenSXM/esphome&#95;components</a> |
+| Ruby | 1 | ▍ | 0 | #22 <a href="https://github.com/GoSolarSXM/gosolarsxm.github.io">GoSolarSXM/gosolarsxm.github.io</a> |
+| SCSS | 1 | ▍ | 0 | #19 <a href="https://github.com/DiceyOrganic922/Kooly-Carwash721">DiceyOrganic922/Kooly-Carwash721</a> |
 
 </details>
 
@@ -354,8 +389,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 43 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 48 attributed candidates are tracked.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 01 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

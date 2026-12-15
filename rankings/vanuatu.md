@@ -570,154 +570,154 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/gbaltor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbaltor/gbaltor"><b>gbaltor/gbaltor</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/gbaltor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbaltor/Handicraft-Industrial-Permits"><b>gbaltor/Handicraft-Industrial-Permits</b></a><br><sub>Database of Vanuatu Handicraft Industrial Permits issued by the Department of Industries.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Girany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Girany/VAC"><b>Girany/VAC</b></a><br><sub>Institution</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/AWS"><b>gtauanearu/AWS</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/community-starter-kit"><b>gtauanearu/community-starter-kit</b></a><br><sub>A starting block of my project in this community-starter-kit on Github</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/djangorep"><b>gtauanearu/djangorep</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/gtauanearu"><b>gtauanearu/gtauanearu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/ITDI110OnlineApplicationandRecruitmentSystem"><b>gtauanearu/ITDI110OnlineApplicationandRecruitmentSystem</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/javascriptprogramminglanguage"><b>gtauanearu/javascriptprogramminglanguage</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/StaticWebsite"><b>gtauanearu/StaticWebsite</b></a><br><sub>Static Website Repository consist of learning codes to design StaticWebsite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/vanuatutouroperatorandaccommodation"><b>gtauanearu/vanuatutouroperatorandaccommodation</b></a><br><sub>This is a template for tour operators and accommodation bungalows entrepreneurs! anyone can picked up from this platfor…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/vanwebsitedevelopment4teachers"><b>gtauanearu/vanwebsitedevelopment4teachers</b></a><br><sub>This repository is created to enhance trainee teachers or teachers to shift out from their comfort zone of classroom te…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/gtauanearu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtauanearu/VITEonline"><b>gtauanearu/VITEonline</b></a><br><sub>This repository consists of folders, files, images, videos, spreadsheets, and data sets – VITE will use to allow his co…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/henryotto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryotto/moetrbs"><b>henryotto/moetrbs</b></a><br><sub>MOET Room Booking System</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/irwin5je863.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irwin5je863/grafana-dashboard"><b>irwin5je863/grafana-dashboard</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/itselfXclamationPoint781.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itselfXclamationPoint781/dircolors-solarized"><b>itselfXclamationPoint781/dircolors-solarized</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/JackKnoxKalsakau-only1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JackKnoxKalsakau-only1/eShopOnWeb"><b>JackKnoxKalsakau-only1/eShopOnWeb</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jah-ky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jah-ky/animated-train"><b>jah-ky/animated-train</b></a><br><sub>for test purposes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jah-ky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jah-ky/digital-clock"><b>jah-ky/digital-clock</b></a><br><sub>A global digital clock displaying multiple time zones</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/jah-ky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jah-ky/NSDP-openplatform"><b>jah-ky/NSDP-openplatform</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jah-ky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jah-ky/nsdp-upgrade"><b>jah-ky/nsdp-upgrade</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/jdynsmalldoll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdynsmalldoll/jdynsmalldoll"><b>jdynsmalldoll/jdynsmalldoll</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/JTanguay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JTanguay/test-repo"><b>JTanguay/test-repo</b></a><br><sub>This is a test repo</sub></td>
+<td><img src="https://github.com/jdynsmalldoll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdynsmalldoll/jdynsmalldoll"><b>jdynsmalldoll/jdynsmalldoll</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 21 multi-repository owners are queued for expansion.
+- 14 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 22 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

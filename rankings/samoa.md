@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/drake8c3cr0cc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drake8c3cr0cc/rscatter-plot"><b>drake8c3cr0cc/rscatter-plot</b></a></td>
+<td><img src="https://github.com/Cidni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cidni/Cash-for-Sound-Effects"><b>Cidni/Cash-for-Sound-Effects</b></a><br><sub>Paying $20 per Sound Effect</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/duchonic"><b>duchonic/duchonic</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/drake8c3cr0cc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drake8c3cr0cc/rscatter-plot"><b>drake8c3cr0cc/rscatter-plot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/duchonic"><b>duchonic/duchonic</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/fischer"><b>duchonic/fischer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/fit"><b>duchonic/fit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/flipper"><b>duchonic/flipper</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/nRF52832-buttonless-dfu"><b>duchonic/nRF52832-buttonless-dfu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Batchfile</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/offroad"><b>duchonic/offroad</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 36 | ████████ | 15 | #5 <a href="https://github.com/Green-Ranger11/toloa-ui">Green-Ranger11/toloa-ui</a> |
-| No language detected | 18 | ████ | 9 | #12 <a href="https://github.com/ainsofs/presentations">ainsofs/presentations</a> |
-| C++ | 8 | █▊ | 14 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
+| No language detected | 19 | ████▎ | 9 | #12 <a href="https://github.com/ainsofs/presentations">ainsofs/presentations</a> |
 | HTML | 8 | █▊ | 0 | #44 <a href="https://github.com/duchonic/stcc-strategy">duchonic/stcc-strategy</a> |
+| C++ | 7 | █▌ | 14 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
 | PHP | 6 | █▍ | 8 | #2 <a href="https://github.com/sita-samoa/sita-membership">sita-samoa/sita-membership</a> |
 | Python | 6 | █▍ | 4 | #10 <a href="https://github.com/genebarker/shrikenet">genebarker/shrikenet</a> |
 | Shell | 3 | ▋ | 8 | #6 <a href="https://github.com/genebarker/frontaccounting">genebarker/frontaccounting</a> |
@@ -745,7 +745,7 @@
 | CSS | 2 | ▌ | 1 | #23 <a href="https://github.com/5thAttemptCode/LandingPages_HeroSections_NetlifyLink">5thAttemptCode/LandingPages&#95;HeroSection…</a> |
 | Svelte | 1 | ▎ | 7 | #3 <a href="https://github.com/SamoaCodeHub/website">SamoaCodeHub/website</a> |
 | Dart | 1 | ▎ | 1 | #22 <a href="https://github.com/SPREP/tms-mobile">SPREP/tms-mobile</a> |
-| Batchfile | 1 | ▎ | 0 | #99 <a href="https://github.com/duchonic/nRF52832-buttonless-dfu">duchonic/nRF52832-buttonless-dfu</a> |
+| Batchfile | 1 | ▎ | 0 | #100 <a href="https://github.com/duchonic/nRF52832-buttonless-dfu">duchonic/nRF52832-buttonless-dfu</a> |
 | Makefile | 1 | ▎ | 0 | #53 <a href="https://github.com/tavitas/madness">tavitas/madness</a> |
 | Vue | 1 | ▎ | 0 | #52 <a href="https://github.com/SPREP/mobile-app">SPREP/mobile-app</a> |
 
@@ -757,7 +757,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 16 multi-repository owners are queued for expansion.
+- 11 multi-repository owners are queued for expansion.
 - **Location discovery:** term 31 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

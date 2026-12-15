@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/NOPR9D"><img src="https://avatars.githubusercontent.com/u/75882457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOPR9D"><b>NOPR9D ☄️</b></a><br><sub>&#64;NOPR9D</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Vatican City State (Holy See)</sub></td>
 </tr>
 <tr>

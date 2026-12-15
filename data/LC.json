@@ -5,7 +5,7 @@
 "country": {"code":"LC","name":"St. Lucia","slug":"st-lucia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":35,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":30,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":22,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":30,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyODU5MTczMzg=","name":"bitcoin-ux","nameWithOwner":"peakshift/bitcoin-ux","url":"https://github.com/peakshift/bitcoin-ux","description":"💅💸 Ongoing assessment of bitcoin payments and privacy UX for @BitcoinDesign Community as well as tools to help designers understand the underlying protocols…","stars":42,"forks":5,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-08-07T20:41:41Z","pushedAt":"2025-11-06T10:27:28Z","archived":false,"owner":{"login":"peakshift","name":"Peak Shift Ltd.","type":"Organization","url":"https://github.com/peakshift","location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MTE1NTk3","name":"cakephp-highcharts","nameWithOwner":"destinydriven/cakephp-highcharts","url":"https://github.com/destinydriven/cakephp-highcharts","description":"CakePHP 2.* Highcharts Plugin","stars":40,"forks":29,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2012-07-19T21:01:41Z","pushedAt":"2019-03-10T16:10:45Z","archived":false,"owner":{"login":"destinydriven","name":"destinydriven","type":"User","url":"https://github.com/destinydriven","location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJ0TlcQ","name":"webln-chatbot","nameWithOwner":"peakshift/webln-chatbot","url":"https://github.com/peakshift/webln-chatbot","description":null,"stars":0,"forks":2,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-06-26T15:10:41Z","pushedAt":"2023-07-12T13:52:45Z","archived":false,"owner":{"login":"peakshift","name":"Peak Shift Ltd.","type":"Organization","url":"https://github.com/peakshift","location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOPa_3Kw","name":"Bhutan_ClimateSense","nameWithOwner":"amello69/Bhutan_ClimateSense","url":"https://github.com/amello69/Bhutan_ClimateSense","description":null,"stars":0,"forks":1,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2025-08-09T10:07:58Z","pushedAt":"2025-08-20T15:38:34Z","archived":false,"owner":{"login":"amello69","name":"Alvinus Melius","type":"User","url":"https://github.com/amello69","location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "a7cf20795a8d4c67",
-"updatedAt": "2026-12-15T12:49:40.214Z",
+"contentHash": "2b55ac70dd24b976",
+"updatedAt": "2026-12-15T13:30:13.183Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T12:49:40.214Z"
+"generatedAt": "2026-12-15T13:30:13.183Z"
 }

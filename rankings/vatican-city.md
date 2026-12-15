@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/codex-exercitiorum"><b>arturoregueira/codex-exercitiorum</b></a><br><sub>Solutio problematum logicorum et algorithmicorum e variis fontibus sicut Exercism, LeetCode, et alii.</sub></td>
+<td><img src="https://github.com/1601FrozenWarrior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1601FrozenWarrior/js-beautify"><b>1601FrozenWarrior/js-beautify</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/codex-exercitiorum"><b>arturoregueira/codex-exercitiorum</b></a><br><sub>Solutio problematum logicorum et algorithmicorum e variis fontibus sicut Exercism, LeetCode, et alii.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/collectio-datorum-ad-fiscum"><b>arturoregueira/collectio-datorum-ad-fiscum</b></a><br><sub>Repository pro EDGAR (Excerpendi, Disputandi, Gerendi, Accipiendi, Referendique Systema), instrumento ad acta negotiato…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/usbpcap-control"><b>arturoregueira/usbpcap-control</b></a><br><sub>To spy on the spy using usbpcap on win 7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/b0o0q.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b0o0q/b0o0q"><b>b0o0q/b0o0q</b></a><br><sub>b0o0q</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/b0o0q.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b0o0q/cpp_edu"><b>b0o0q/cpp&#95;edu</b></a><br><sub>edu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/Arizona-WRF"><b>Bayu-Risanto/Arizona-WRF</b></a><br><sub>This repository contains the scripts that are used in EAGER project, especially the GPS-PWV assimilation work.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/CAZMEX_2017"><b>Bayu-Risanto/CAZMEX&#95;2017</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/Generalized_Gaspari_Cohn_Project"><b>Bayu-Risanto/Generalized&#95;Gaspari&#95;Cohn&#95;Project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Fortran</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/hello-world"><b>Bayu-Risanto/hello-world</b></a><br><sub>This is a welcome greeting to GitHub following the tradition of computer programming.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Boris-Boarman-The-Banker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boris-Boarman-The-Banker/Boris-Boarman-Pool-Disbursement-Very-Smart-Contract"><b>Boris-Boarman-The-Banker/Boris-Boarman-Pool-Disbursement-Very-Smart-Contract</b></a><br><sub>Boris Boarman (private)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Move</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Boris-Boarman-The-Banker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boris-Boarman-The-Banker/Boris-Boarman-Team-Background-Analyst-Agent"><b>Boris-Boarman-The-Banker/Boris-Boarman-Team-Background-Analyst-Agent</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,40 +728,40 @@
 ## 🧩 By language
 
 <details>
-<summary><b>30 languages</b> — led by No language detected (18 repositories)</summary>
+<summary><b>30 languages</b> — led by No language detected (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 18 | ████████ | 46 | #5 <a href="https://github.com/LBreda/costituzione">LBreda/costituzione</a> |
-| Python | 13 | █████▊ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
-| JavaScript | 13 | █████▊ | 31 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
-| PHP | 8 | ███▌ | 134 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
-| HTML | 5 | ██▎ | 3 | #43 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
-| Rust | 4 | █▊ | 5 | #23 <a href="https://github.com/Cosmic-Stars-Team/rebound-rs">Cosmic-Stars-Team/rebound-rs</a> |
-| C | 4 | █▊ | 4 | #24 <a href="https://github.com/Czuowuek-SOS/C-RidEdid">Czuowuek-SOS/C-RidEdid</a> |
-| TypeScript | 4 | █▊ | 4 | #19 <a href="https://github.com/Ventexx/rovyl-custom">Ventexx/rovyl-custom</a> |
-| C++ | 4 | █▊ | 2 | #46 <a href="https://github.com/Czuowuek-SOS/Arcflux">Czuowuek-SOS/Arcflux</a> |
-| TeX | 3 | █▍ | 4 | #22 <a href="https://github.com/LBreda/libretto-matrimonio">LBreda/libretto-matrimonio</a> |
-| C# | 3 | █▍ | 1 | #61 <a href="https://github.com/JumperLiu/Catalog-V1">JumperLiu/Catalog-V1</a> |
+| No language detected | 19 | ████████ | 46 | #5 <a href="https://github.com/LBreda/costituzione">LBreda/costituzione</a> |
+| Python | 13 | █████▌ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
+| JavaScript | 13 | █████▌ | 31 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
+| PHP | 8 | ███▍ | 134 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
+| HTML | 5 | ██▏ | 3 | #43 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
+| Rust | 4 | █▋ | 5 | #23 <a href="https://github.com/Cosmic-Stars-Team/rebound-rs">Cosmic-Stars-Team/rebound-rs</a> |
+| C | 4 | █▋ | 4 | #24 <a href="https://github.com/Czuowuek-SOS/C-RidEdid">Czuowuek-SOS/C-RidEdid</a> |
+| C++ | 4 | █▋ | 2 | #46 <a href="https://github.com/Czuowuek-SOS/Arcflux">Czuowuek-SOS/Arcflux</a> |
+| TeX | 3 | █▎ | 4 | #22 <a href="https://github.com/LBreda/libretto-matrimonio">LBreda/libretto-matrimonio</a> |
+| TypeScript | 3 | █▎ | 4 | #19 <a href="https://github.com/Ventexx/rovyl-custom">Ventexx/rovyl-custom</a> |
+| C# | 3 | █▎ | 1 | #61 <a href="https://github.com/JumperLiu/Catalog-V1">JumperLiu/Catalog-V1</a> |
 | Ruby | 2 | ▉ | 75 | #2 <a href="https://github.com/derails/derails">derails/derails</a> |
 | Lua | 2 | ▉ | 2 | #48 <a href="https://github.com/Difficulty-Immersion-Quality/Goon-Gear-Throwing-Overhaul">Difficulty-Immersion-Quality/Goon-Gear-…</a> |
-| Objective-C | 1 | ▌ | 47 | #3 <a href="https://github.com/xiaoye88/hackintosh-5600X-b450Mortar-max">xiaoye88/hackintosh-5600X-b450Mortar-max</a> |
-| Dart | 1 | ▌ | 3 | #17 <a href="https://github.com/Gli-Informatici-Bestemmiatori-Seriali/gibs_generatore_bestemmie">Gli-Informatici-Bestemmiatori-Seriali/g…</a> |
-| CSS | 1 | ▌ | 2 | #32 <a href="https://github.com/stanlin21/kek">stanlin21/kek</a> |
-| Hack | 1 | ▌ | 2 | #33 <a href="https://github.com/stanlin21/NextAnarchySite">stanlin21/NextAnarchySite</a> |
-| Go | 1 | ▌ | 1 | #67 <a href="https://github.com/MVerseZ/cerera">MVerseZ/cerera</a> |
-| HLSL | 1 | ▌ | 1 | #39 <a href="https://github.com/meereuk/HSSSS">meereuk/HSSSS</a> |
-| Jinja | 1 | ▌ | 1 | #59 <a href="https://github.com/halavah/libra-boot-low">halavah/libra-boot-low</a> |
-| MDX | 1 | ▌ | 1 | #35 <a href="https://github.com/fishstrap/docs">fishstrap/docs</a> |
-| NSIS | 1 | ▌ | 1 | #69 <a href="https://github.com/sourusophy/Xantes.gmx">sourusophy/Xantes.gmx</a> |
-| Svelte | 1 | ▌ | 1 | #38 <a href="https://github.com/fishstrap/fishstrap.app">fishstrap/fishstrap.app</a> |
-| Wolfram Language | 1 | ▌ | 1 | #50 <a href="https://github.com/Difficulty-Immersion-Quality/UnpackedData">Difficulty-Immersion-Quality/UnpackedDa…</a> |
-| Fortran | 1 | ▌ | 0 | #97 <a href="https://github.com/Bayu-Risanto/Generalized_Gaspari_Cohn_Project">Bayu-Risanto/Generalized&#95;Gaspari&#95;Cohn&#95;P…</a> |
-| Java | 1 | ▌ | 0 | #75 <a href="https://github.com/OLE-UMC-5th/ole-backend">OLE-UMC-5th/ole-backend</a> |
-| Jupyter Notebook | 1 | ▌ | 0 | #95 <a href="https://github.com/Bayu-Risanto/Arizona-WRF">Bayu-Risanto/Arizona-WRF</a> |
-| MATLAB | 1 | ▌ | 0 | #96 <a href="https://github.com/Bayu-Risanto/CAZMEX_2017">Bayu-Risanto/CAZMEX&#95;2017</a> |
-| Move | 1 | ▌ | 0 | #99 <a href="https://github.com/Boris-Boarman-The-Banker/Boris-Boarman-Pool-Disbursement-Very-Smart-Contract">Boris-Boarman-The-Banker/Boris-Boarman-…</a> |
-| PowerShell | 1 | ▌ | 0 | #92 <a href="https://github.com/arturoregueira/usbpcap-control">arturoregueira/usbpcap-control</a> |
+| Objective-C | 1 | ▍ | 47 | #3 <a href="https://github.com/xiaoye88/hackintosh-5600X-b450Mortar-max">xiaoye88/hackintosh-5600X-b450Mortar-max</a> |
+| Dart | 1 | ▍ | 3 | #17 <a href="https://github.com/Gli-Informatici-Bestemmiatori-Seriali/gibs_generatore_bestemmie">Gli-Informatici-Bestemmiatori-Seriali/g…</a> |
+| CSS | 1 | ▍ | 2 | #32 <a href="https://github.com/stanlin21/kek">stanlin21/kek</a> |
+| Hack | 1 | ▍ | 2 | #33 <a href="https://github.com/stanlin21/NextAnarchySite">stanlin21/NextAnarchySite</a> |
+| Go | 1 | ▍ | 1 | #67 <a href="https://github.com/MVerseZ/cerera">MVerseZ/cerera</a> |
+| HLSL | 1 | ▍ | 1 | #39 <a href="https://github.com/meereuk/HSSSS">meereuk/HSSSS</a> |
+| Jinja | 1 | ▍ | 1 | #59 <a href="https://github.com/halavah/libra-boot-low">halavah/libra-boot-low</a> |
+| MDX | 1 | ▍ | 1 | #35 <a href="https://github.com/fishstrap/docs">fishstrap/docs</a> |
+| NSIS | 1 | ▍ | 1 | #69 <a href="https://github.com/sourusophy/Xantes.gmx">sourusophy/Xantes.gmx</a> |
+| Svelte | 1 | ▍ | 1 | #38 <a href="https://github.com/fishstrap/fishstrap.app">fishstrap/fishstrap.app</a> |
+| Wolfram Language | 1 | ▍ | 1 | #50 <a href="https://github.com/Difficulty-Immersion-Quality/UnpackedData">Difficulty-Immersion-Quality/UnpackedDa…</a> |
+| Fortran | 1 | ▍ | 0 | #98 <a href="https://github.com/Bayu-Risanto/Generalized_Gaspari_Cohn_Project">Bayu-Risanto/Generalized&#95;Gaspari&#95;Cohn&#95;P…</a> |
+| Java | 1 | ▍ | 0 | #75 <a href="https://github.com/OLE-UMC-5th/ole-backend">OLE-UMC-5th/ole-backend</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #96 <a href="https://github.com/Bayu-Risanto/Arizona-WRF">Bayu-Risanto/Arizona-WRF</a> |
+| MATLAB | 1 | ▍ | 0 | #97 <a href="https://github.com/Bayu-Risanto/CAZMEX_2017">Bayu-Risanto/CAZMEX&#95;2017</a> |
+| Move | 1 | ▍ | 0 | #100 <a href="https://github.com/Boris-Boarman-The-Banker/Boris-Boarman-Pool-Disbursement-Very-Smart-Contract">Boris-Boarman-The-Banker/Boris-Boarman-…</a> |
+| PowerShell | 1 | ▍ | 0 | #93 <a href="https://github.com/arturoregueira/usbpcap-control">arturoregueira/usbpcap-control</a> |
 
 </details>
 
@@ -771,7 +771,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 22 multi-repository owners are queued for expansion.
+- 7 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
