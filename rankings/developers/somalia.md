@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CanoGel"><img src="https://avatars.githubusercontent.com/u/190362716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CanoGel"><b>Ahmad Isse Farah</b></a><br><sub>&#64;CanoGel</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">22</td>
 <td><sub>Mogadishu</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihhanna"><b>Rehana Hassan Muhumed</b></a><br><sub>&#64;rihhanna</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">58</td>
 <td><sub>Hargeisa/Somaliland</sub></td>
 </tr>
@@ -767,16 +767,16 @@
 | 133 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **17** | 23 | <sub>Somalia</sub> |
 | 134 | [Abdullahidirie](https://github.com/cabduali) <sub>&#64;cabduali</sub> | **17** | 21 | <sub>Somalia</sub> |
 | 135 | [Ibrahim A. Ahmed](https://github.com/himarbi) <sub>&#64;himarbi</sub> | **17** | 9 | <sub>Mogadoshu,Somalia</sub> |
-| 136 | [Yaser Issa(KernelQ)](https://github.com/yaseressa) <sub>&#64;yaseressa</sub> | **16** | 71 | <sub>Hargeisa, Somalia</sub> |
-| 137 | [Mohamed Apdifitah](https://github.com/Mohamed-apdi) <sub>&#64;Mohamed-apdi</sub> | **16** | 65 | <sub>Mogadishu-Somalia</sub> |
-| 138 | [Sadaq Elmi](https://github.com/SadaqElmi) <sub>&#64;SadaqElmi</sub> | **16** | 53 | <sub>Mogadishu-Somalia</sub> |
-| 139 | [Nafiisa mohamed omar](https://github.com/Nafiisa7) <sub>&#64;Nafiisa7</sub> | **16** | 34 | <sub>Mogadishu, Somalia</sub> |
-| 140 | [Sabirin Mohamed Ali](https://github.com/SabirinMohamedAli) <sub>&#64;SabirinMohamedAli</sub> | **16** | 34 | <sub>Mogadishu-Somalia</sub> |
-| 141 | [abdulahi sharif hassan](https://github.com/abdal-sharif) <sub>&#64;abdal-sharif</sub> | **16** | 30 | <sub>Somalia</sub> |
-| 142 | [Mohamed Mohamud Ahmed](https://github.com/Mosomali) <sub>&#64;Mosomali</sub> | **16** | 23 | <sub>Mogadishu somalia</sub> |
-| 143 | [Anas Abdullahi](https://github.com/Anas4167) <sub>&#64;Anas4167</sub> | **16** | 16 | <sub>Mogadishu, Somalia</sub> |
-| 144 | [JOHN DOE](https://github.com/romalukin777) <sub>&#64;romalukin777</sub> | **16** | 16 | <sub>SOMALIA</sub> |
-| 145 | [Abdirahman Ahmed](https://github.com/gadeed) <sub>&#64;gadeed</sub> | **16** | 3 | <sub>Mogadisho,Somalia</sub> |
+| 136 | [Mohamed Apdifitah](https://github.com/Mohamed-apdi) <sub>&#64;Mohamed-apdi</sub> | **16** | 65 | <sub>Mogadishu-Somalia</sub> |
+| 137 | [Sadaq Elmi](https://github.com/SadaqElmi) <sub>&#64;SadaqElmi</sub> | **16** | 53 | <sub>Mogadishu-Somalia</sub> |
+| 138 | [Nafiisa mohamed omar](https://github.com/Nafiisa7) <sub>&#64;Nafiisa7</sub> | **16** | 34 | <sub>Mogadishu, Somalia</sub> |
+| 139 | [Sabirin Mohamed Ali](https://github.com/SabirinMohamedAli) <sub>&#64;SabirinMohamedAli</sub> | **16** | 34 | <sub>Mogadishu-Somalia</sub> |
+| 140 | [abdulahi sharif hassan](https://github.com/abdal-sharif) <sub>&#64;abdal-sharif</sub> | **16** | 30 | <sub>Somalia</sub> |
+| 141 | [Mohamed Mohamud Ahmed](https://github.com/Mosomali) <sub>&#64;Mosomali</sub> | **16** | 23 | <sub>Mogadishu somalia</sub> |
+| 142 | [Anas Abdullahi](https://github.com/Anas4167) <sub>&#64;Anas4167</sub> | **16** | 16 | <sub>Mogadishu, Somalia</sub> |
+| 143 | [JOHN DOE](https://github.com/romalukin777) <sub>&#64;romalukin777</sub> | **16** | 16 | <sub>SOMALIA</sub> |
+| 144 | [Abdirahman Ahmed](https://github.com/gadeed) <sub>&#64;gadeed</sub> | **16** | 3 | <sub>Mogadisho,Somalia</sub> |
+| 145 | [Yaser Issa(KernelQ)](https://github.com/yaseressa) <sub>&#64;yaseressa</sub> | **15** | 71 | <sub>Hargeisa, Somalia</sub> |
 | 146 | [Mohamud Abdikarim](https://github.com/mohamudabdikarin) <sub>&#64;mohamudabdikarin</sub> | **15** | 59 | <sub>Somalia</sub> |
 | 147 | [Faysal-Maxamed](https://github.com/Faysal-Maxamed) <sub>&#64;Faysal-Maxamed</sub> | **15** | 45 | <sub>Mogadishu,somalia</sub> |
 | 148 | [Hibo Alasow](https://github.com/HiboCalasow) <sub>&#64;HiboCalasow</sub> | **15** | 39 | <sub>Somalia</sub> |

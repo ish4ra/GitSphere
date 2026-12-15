@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 96</sub></a> | <a href="./contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 29</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | <a href="./contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 29</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/bryanrscott.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryanrscott/gitactions"><b>bryanrscott/gitactions</b></a><br><sub>Github Action Testing</sub></td>
+<td><img src="https://github.com/BeJlukuuEHOTmonth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeJlukuuEHOTmonth/ievms"><b>BeJlukuuEHOTmonth/ievms</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>PHP</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/bryanrscott.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryanrscott/SB-Sample"><b>bryanrscott/SB-Sample</b></a></td>
+<td><img src="https://github.com/blueberryfrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blueberryfrank/blueberryfrank"><b>blueberryfrank/blueberryfrank</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/clearheadednervok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clearheadednervok/clearheadednervok"><b>clearheadednervok/clearheadednervok</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/bradmyfirstname.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bradmyfirstname/bradmyfirstname"><b>bradmyfirstname/bradmyfirstname</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/crazyladyleon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crazyladyleon/crazyladyleon"><b>crazyladyleon/crazyladyleon</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/bryanrscott.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryanrscott/gitactions"><b>bryanrscott/gitactions</b></a><br><sub>Github Action Testing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/dimdumon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimdumon/MJRefresh"><b>dimdumon/MJRefresh</b></a></td>
+<td><img src="https://github.com/bryanrscott.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryanrscott/SB-Sample"><b>bryanrscott/SB-Sample</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/duindoorn15esbrosas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duindoorn15esbrosas/android-ui"><b>duindoorn15esbrosas/android-ui</b></a></td>
+<td><img src="https://github.com/clearheadednervok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clearheadednervok/clearheadednervok"><b>clearheadednervok/clearheadednervok</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/duindoorn15esbrosas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duindoorn15esbrosas/Dexie.js"><b>duindoorn15esbrosas/Dexie.js</b></a></td>
+<td><img src="https://github.com/crazyladyleon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crazyladyleon/crazyladyleon"><b>crazyladyleon/crazyladyleon</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/duindoorn15esbrosas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duindoorn15esbrosas/FCModel"><b>duindoorn15esbrosas/FCModel</b></a></td>
+<td><img src="https://github.com/dimdumon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimdumon/.tmux"><b>dimdumon/.tmux</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/duindoorn15esbrosas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duindoorn15esbrosas/kendo-ui-core"><b>duindoorn15esbrosas/kendo-ui-core</b></a></td>
+<td><img src="https://github.com/dimdumon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimdumon/MJRefresh"><b>dimdumon/MJRefresh</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/etech20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etech20/Ranosi"><b>etech20/Ranosi</b></a></td>
+<td><img src="https://github.com/dimdumon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimdumon/react-ui"><b>dimdumon/react-ui</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,15 +728,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (37 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (38 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 37 | ████████ | 65 | #4 <a href="https://github.com/sb-sb/sm-ms-app">sb-sb/sm-ms-app</a> |
+| No language detected | 38 | ████████ | 65 | #4 <a href="https://github.com/sb-sb/sm-ms-app">sb-sb/sm-ms-app</a> |
 | JavaScript | 14 | ███ | 195 | #1 <a href="https://github.com/h-a-s-k/clewd">h-a-s-k/clewd</a> |
-| Python | 12 | ██▋ | 57 | #5 <a href="https://github.com/latch-verified/bulk-rnaseq">latch-verified/bulk-rnaseq</a> |
+| Python | 12 | ██▌ | 57 | #5 <a href="https://github.com/latch-verified/bulk-rnaseq">latch-verified/bulk-rnaseq</a> |
 | TypeScript | 7 | █▌ | 94 | #2 <a href="https://github.com/lininn/openflow">lininn/openflow</a> |
-| HTML | 6 | █▎ | 5 | #25 <a href="https://github.com/rebays/rebays-website">rebays/rebays-website</a> |
+| HTML | 5 | █ | 5 | #25 <a href="https://github.com/rebays/rebays-website">rebays/rebays-website</a> |
 | Java | 4 | ▉ | 6 | #22 <a href="https://github.com/lininn/timi-android">lininn/timi-android</a> |
 | PHP | 3 | ▋ | 46 | #3 <a href="https://github.com/sb-sb/smms-wordpress-plugin">sb-sb/smms-wordpress-plugin</a> |
 | Shell | 3 | ▋ | 2 | #34 <a href="https://github.com/lininn/agent-worklog-memory">lininn/agent-worklog-memory</a> |
@@ -759,8 +759,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 12 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 37 in round 1.
+- 2 multi-repository owners are queued for expansion.
+- **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

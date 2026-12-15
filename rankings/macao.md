@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 935</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/MOCSCTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MOCSCTF/CTF-Write-UP"><b>MOCSCTF/CTF-Write-UP</b></a><br><sub>澳門網絡安全暨奪旗競賽協會(Macau Cyber Security and Capture The Flag Association)MOCSCTF/MOCTF</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-FMCW-LiDAR"><b>DoongLi/awesome-FMCW-LiDAR</b></a><br><sub>A curated list of FMCW-LiDAR papers and resources.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/DigitalVox3"><b>yangfengzzz/DigitalVox3</b></a> <sub>archived</sub><br><sub>Entity-Component Based Graphics Engine rendered by Metal</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/LiSe"><b>Ruiyang-061X/LiSe</b></a><br><sub>&#91;ECCV&#39;24&#93; Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/Var_Risk_Agent"><b>HeCC928/Var&#95;Risk&#95;Agent</b></a><br><sub>DeepSeek-powered portfolio risk research agent for Shanghai A-shares and U.S. equities, featuring VaR/ES backtesting, e…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/AMD-RX-Series-VBIOS-macOS"><b>igarashikenshin/AMD-RX-Series-VBIOS-macOS</b></a> <sub>archived</sub><br><sub>VBIOS for macOS AMD Native Graphics Card</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">21</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>17 languages</b> — led by Python (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| Python | 24 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| JavaScript | 13 | ████▍ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| Jupyter Notebook | 4 | █▍ | 330 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
-| C# | 4 | █▍ | 201 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
+| Python | 25 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| No language detected | 24 | ███████▋ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| JavaScript | 13 | ████▏ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| C++ | 8 | ██▌ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| Jupyter Notebook | 4 | █▎ | 330 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 348 | #20 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| C# | 3 | █ | 162 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #23 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
 | MATLAB | 1 | ▍ | 83 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
@@ -757,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 39 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -985,7 +985,7 @@
 | 343 | [Veronique04](https://github.com/Veronique04) <sub>&#64;Veronique04</sub> | **4** | 1 | <sub>TOGO-Lomé</sub> |
 | 344 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **3** | 147 | <sub>Lomé, Togo</sub> |
 | 345 | [Shieldish](https://github.com/Shieldish) <sub>&#64;Shieldish</sub> | **3** | 49 | <sub>Lomé, Togo</sub> |
-| 346 | [Duah Prince Yao AMANKWAAH](https://github.com/flex68016-del) <sub>&#64;flex68016-del</sub> | **3** | 39 | <sub>Lome, TOGO</sub> |
+| 346 | [Duah Prince Yao AMANKWAAH](https://github.com/flex68016-del) <sub>&#64;flex68016-del</sub> | **3** | 40 | <sub>Lome, TOGO</sub> |
 | 347 | [Grégoir SABA](https://github.com/Gregoir30) <sub>&#64;Gregoir30</sub> | **3** | 39 | <sub>Lomé - TOGO</sub> |
 | 348 | [Amenson](https://github.com/Amenson) <sub>&#64;Amenson</sub> | **3** | 36 | <sub>Togo -lomé</sub> |
 | 349 | [Clément Adouna](https://github.com/clems023) <sub>&#64;clems023</sub> | **3** | 35 | <sub>Lomé - Togo</sub> |

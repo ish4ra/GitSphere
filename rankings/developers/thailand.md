@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/un4ckn0wl3z"><b>unacknowledged¹³³⁷</b></a><br><sub>&#64;un4ckn0wl3z</sub></td>
-<td align="right"><b>618</b></td>
+<td align="right"><b>617</b></td>
 <td align="right">910</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1054,11 +1054,11 @@
 | 412 | [Umaporn Supasitthimethee](https://github.com/umaporn-sup) <sub>&#64;umaporn-sup</sub> | **77** | 84 | <sub>126 Pracha Uthit Rd., Bang Mod,…</sub> |
 | 413 | [Pawitchaya C.](https://github.com/GToidZ) <sub>&#64;GToidZ</sub> | **77** | 67 | <sub>Bangkok, Thailand</sub> |
 | 414 | [Suvir Kumar](https://github.com/talkkonnect) <sub>&#64;talkkonnect</sub> | **77** | 62 | <sub>Bangkok, Thailand</sub> |
-| 415 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **76** | 457 | <sub>Thailand</sub> |
-| 416 | [Siwat Kaolueng](https://github.com/perjerz) <sub>&#64;perjerz</sub> | **76** | 258 | <sub>Thailand</sub> |
-| 417 | [Promlert Lovichit](https://github.com/3bugs) <sub>&#64;3bugs</sub> | **76** | 220 | <sub>Bangkok, Thailand</sub> |
-| 418 | [Sainy (Tanakorn Karode)](https://github.com/SainyTK) <sub>&#64;SainyTK</sub> | **76** | 165 | <sub>Phuket, Thailand</sub> |
-| 419 | [Maew](https://github.com/maewlila) <sub>&#64;maewlila</sub> | **76** | 28 | <sub>Bangkok, Thailand</sub> |
+| 415 | [Siwat Kaolueng](https://github.com/perjerz) <sub>&#64;perjerz</sub> | **76** | 258 | <sub>Thailand</sub> |
+| 416 | [Promlert Lovichit](https://github.com/3bugs) <sub>&#64;3bugs</sub> | **76** | 220 | <sub>Bangkok, Thailand</sub> |
+| 417 | [Sainy (Tanakorn Karode)](https://github.com/SainyTK) <sub>&#64;SainyTK</sub> | **76** | 165 | <sub>Phuket, Thailand</sub> |
+| 418 | [Maew](https://github.com/maewlila) <sub>&#64;maewlila</sub> | **76** | 28 | <sub>Bangkok, Thailand</sub> |
+| 419 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **75** | 457 | <sub>Thailand</sub> |
 | 420 | [Mark](https://github.com/nattatorn-dev) <sub>&#64;nattatorn-dev</sub> | **75** | 231 | <sub>Bangkok, Thailand</sub> |
 | 421 | [varkaria](https://github.com/varkaria) <sub>&#64;varkaria</sub> | **75** | 97 | <sub>Thailand</sub> |
 | 422 | [benznest](https://github.com/benznest) <sub>&#64;benznest</sub> | **75** | 53 | <sub>Bangkok</sub> |
@@ -1429,7 +1429,7 @@
 | 771 | [(Tum) Poomtum Rattanarat](https://github.com/FreeSpirit0) <sub>&#64;FreeSpirit0</sub> | **45** | 23 | <sub>Bangkok, Thailand</sub> |
 | 772 | [Chanakarn Limprasertsiri](https://github.com/minklim) <sub>&#64;minklim</sub> | **45** | 20 | <sub>Bangkok, Thailand</sub> |
 | 773 | [Gary Johnson](https://github.com/lambdatronic) <sub>&#64;lambdatronic</sub> | **45** | 11 | <sub>Chiang Rai, Thailand</sub> |
-| 774 | [Ye Min Naing](https://github.com/thargyi74) <sub>&#64;thargyi74</sub> | **44** | 412 | <sub>Chiang Mai, Thailand</sub> |
+| 774 | [Ye Min Naing](https://github.com/thargyi74) <sub>&#64;thargyi74</sub> | **44** | 413 | <sub>Chiang Mai, Thailand</sub> |
 | 775 | [Ross Golder](https://github.com/rossigee) <sub>&#64;rossigee</sub> | **44** | 190 | <sub>Prachuab Kirikhan, Thailand.</sub> |
 | 776 | [龍](https://github.com/idontknowtoobrother) <sub>&#64;idontknowtoobrother</sub> | **44** | 131 | <sub>Thailand</sub> |
 | 777 | [pongtsu](https://github.com/pongib) <sub>&#64;pongib</sub> | **44** | 123 | <sub>bangkok, thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,438 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,439 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

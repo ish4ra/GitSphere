@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;694 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;694 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/Brian-ED"><img src="https://avatars.githubusercontent.com/u/72316548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brian-ED"><b>Brian E</b></a><br><sub>&#64;Brian-ED</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
@@ -192,14 +192,14 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/MaterBater"><img src="https://avatars.githubusercontent.com/u/100362062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaterBater"><b>Mater</b></a><br><sub>&#64;MaterBater</sub></td>
+<td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam</sub></td>
+<td><a href="https://github.com/MaterBater"><img src="https://avatars.githubusercontent.com/u/100362062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaterBater"><b>Mater</b></a><br><sub>&#64;MaterBater</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Faroe Islands</sub></td>

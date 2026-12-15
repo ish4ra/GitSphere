@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../pitcairn-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 57</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 16</sub> | <a href="../contributors/pitcairn-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| <a href="../pitcairn-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 62</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 16</sub> | <a href="../contributors/pitcairn-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PN.json">JSON</a>
 
 </div>
 

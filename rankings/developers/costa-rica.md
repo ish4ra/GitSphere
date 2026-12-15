@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jorneycr"><img src="https://avatars.githubusercontent.com/u/30164447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorneycr"><b>Jorney Lopez</b></a><br><sub>&#64;jorneycr</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">111</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/mlopez-u"><img src="https://avatars.githubusercontent.com/u/175177939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlopez-u"><b>MLopez-u</b></a><br><sub>&#64;mlopez-u</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">1</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/JustinCast"><img src="https://avatars.githubusercontent.com/u/17890146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinCast"><b>JustinCast</b></a><br><sub>&#64;JustinCast</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">78</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/get-itips"><img src="https://avatars.githubusercontent.com/u/36666927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/get-itips"><b>Andres Mariano Gorzelany</b></a><br><sub>&#64;get-itips</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">42</td>
 <td><sub>Argentinian in Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/vugar005"><img src="https://avatars.githubusercontent.com/u/28726265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vugar005"><b>Vugar</b></a><br><sub>&#64;vugar005</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td><sub>Andromeda</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/mlopez-u"><img src="https://avatars.githubusercontent.com/u/175177939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlopez-u"><b>MLopez-u</b></a><br><sub>&#64;mlopez-u</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">1</td>
-<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -465,23 +465,23 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpuas"><b>Alfredo Navas Fernandini</b></a><br><sub>&#64;elpuas</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">215</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/brav88"><img src="https://avatars.githubusercontent.com/u/36654323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brav88"><b>Braulio Sandi</b></a><br><sub>&#64;brav88</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">65</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/mikeguzman"><img src="https://avatars.githubusercontent.com/u/53465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeguzman"><b>Maikol Guzmán Alán</b></a><br><sub>&#64;mikeguzman</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">25</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpuas"><b>Alfredo Navas Fernandini</b></a><br><sub>&#64;elpuas</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">215</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -549,38 +549,38 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/xmorera"><img src="https://avatars.githubusercontent.com/u/7174278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmorera"><b>Xavier Morera</b></a><br><sub>&#64;xmorera</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">23</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/bertini36"><img src="https://avatars.githubusercontent.com/u/7657421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertini36"><b>Alberto</b></a><br><sub>&#64;bertini36</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td><sub>Mallorca</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/yeco"><img src="https://avatars.githubusercontent.com/u/54058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeco"><b>Jasson Cascante</b></a><br><sub>&#64;yeco</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">113</td>
+<td align="right">77</td>
+<td><a href="https://github.com/xmorera"><img src="https://avatars.githubusercontent.com/u/7174278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmorera"><b>Xavier Morera</b></a><br><sub>&#64;xmorera</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">23</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/zSnails"><img src="https://avatars.githubusercontent.com/u/35583049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zSnails"><b>zSnails</b></a><br><sub>&#64;zSnails</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">62</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/KevinLatino"><img src="https://avatars.githubusercontent.com/u/111583322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinLatino"><b>Kevin Latino</b></a><br><sub>&#64;KevinLatino</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">60</td>
 <td><sub>San José, Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/yeco"><img src="https://avatars.githubusercontent.com/u/54058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeco"><b>Jasson Cascante</b></a><br><sub>&#64;yeco</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">113</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/MohamedKhattat"><img src="https://avatars.githubusercontent.com/u/76012233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedKhattat"><b>Mohamed Habib Khattat - DarwinX</b></a><br><sub>&#64;MohamedKhattat</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">76</td>
 <td><sub>Kairouan</sub></td>
 </tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/jassercherif"><img src="https://avatars.githubusercontent.com/u/147918952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jassercherif"><b>jasser cherif</b></a><br><sub>&#64;jassercherif</sub></td>
-<td align="right"><b>609</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">22</td>
 <td><sub>Kelibia, Nabeul, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tekteku"><img src="https://avatars.githubusercontent.com/u/185788515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tekteku"><b>Taher Chabaane</b></a><br><sub>&#64;tekteku</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">40</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -1069,7 +1069,7 @@
 | 427 | [Aziz Zina](https://github.com/aziz-zina) <sub>&#64;aziz-zina</sub> | **35** | 18 | <sub>Tunis, Tunisia</sub> |
 | 428 | [Bacem Ben Daly](https://github.com/bacembendaly99) <sub>&#64;bacembendaly99</sub> | **35** | 12 | <sub>Tunisia</sub> |
 | 429 | [Feriel Zarrouki](https://github.com/feriel214) <sub>&#64;feriel214</sub> | **35** | 0 | <sub>Tunis</sub> |
-| 430 | [Hamza Khchine](https://github.com/khchine5) <sub>&#64;khchine5</sub> | **34** | 167 | <sub>World citizen / Tunisia</sub> |
+| 430 | [Hamza Khchine](https://github.com/khchine5) <sub>&#64;khchine5</sub> | **34** | 166 | <sub>World citizen / Tunisia</sub> |
 | 431 | [Bilel Bouzid](https://github.com/bilelBZ) <sub>&#64;bilelBZ</sub> | **34** | 112 | <sub>Tunisia</sub> |
 | 432 | [Taher Jerbi](https://github.com/TaherJerbi) <sub>&#64;TaherJerbi</sub> | **34** | 63 | <sub>Tunisia</sub> |
 | 433 | [Bassem Krayem](https://github.com/bassem-krayem) <sub>&#64;bassem-krayem</sub> | **34** | 44 | <sub>Tunisia</sub> |

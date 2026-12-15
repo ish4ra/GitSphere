@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 579</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 111</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 579</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>579</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>579</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KZ.json">JSON</a>
 
 </div>
 
@@ -854,7 +854,7 @@
 | 220 | [Ulan Nurym](https://github.com/ulan17) <sub>&#64;ulan17</sub> | **7** | 0 | <sub>Kazakhstan, Astana</sub> |
 | 221 | [Fabius Bile](https://github.com/fabiusBile) <sub>&#64;fabiusBile</sub> | **6** | 26 | <sub>Almaty, Kazakhstan</sub> |
 | 222 | [Toskin Nikolay](https://github.com/itonik) <sub>&#64;itonik</sub> | **6** | 3 | <sub>Kazakhstan</sub> |
-| 223 | [Beknazar](https://github.com/beasygo1ng) <sub>&#64;beasygo1ng</sub> | **5** | 0 | <sub>Almaty</sub> |
+| 223 | [Beknazar](https://github.com/beasygo1ng) <sub>&#64;beasygo1ng</sub> | **5** | 17 | <sub>Almaty</sub> |
 | 224 | [Aidyn Torgayev](https://github.com/adntgv) <sub>&#64;adntgv</sub> | **4** | 110 | <sub>Astana, Kazakhstan</sub> |
 | 225 | [Diyaz Seisenbayev](https://github.com/RakamakadoN) <sub>&#64;RakamakadoN</sub> | **4** | 10 | <sub>Kazakhstan</sub> |
 | 226 | [Alimzhan Abuov](https://github.com/CTOlet) <sub>&#64;CTOlet</sub> | **4** | 0 | <sub>Kazakhstan, Almaty</sub> |

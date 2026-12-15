@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 623</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 623</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>623</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>623</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
 
 </div>
 
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><a href="https://github.com/Djochrist"><img src="https://avatars.githubusercontent.com/u/162450948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djochrist"><b>Djochrist K</b></a><br><sub>&#64;Djochrist</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Democratic Republic of Congo</sub></td>
 </tr>
 <tr>

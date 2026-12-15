@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/french-polynesia.md">👥<br><sub>Developers</sub><br><sub>🟡 172</sub></a> | <a href="./contributors/french-polynesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/french-polynesia.md">👥<br><sub>Developers</sub><br><sub>🟡 173</sub></a> | <a href="./contributors/french-polynesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -763,8 +763,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 55 in round 1.
+- 88 multi-repository owners are queued for expansion.
+- **Location discovery:** term 38 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

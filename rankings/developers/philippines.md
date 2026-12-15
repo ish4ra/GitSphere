@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Coretech001"><img src="https://avatars.githubusercontent.com/u/288683121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coretech001"><b>Full Stack Software Developer</b></a><br><sub>&#64;Coretech001</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">9</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Gerald200422"><img src="https://avatars.githubusercontent.com/u/177162394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerald200422"><b>Gerald P. Balete</b></a><br><sub>&#64;Gerald200422</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">4</td>
 <td><sub>Metro Manila Philippines</sub></td>
 </tr>
@@ -192,15 +192,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/RyannKim327"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyannKim327"><b>Beyond Possibilities</b></a><br><sub>&#64;RyannKim327</sub></td>
-<td align="right"><b>605</b></td>
+<td><a href="https://github.com/RyannKim327"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyannKim327"><b>あゆみ</b></a><br><sub>&#64;RyannKim327</sub></td>
+<td align="right"><b>604</b></td>
 <td align="right">152</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tyron12233"><img src="https://avatars.githubusercontent.com/u/74818961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyron12233"><b>tyron</b></a><br><sub>&#64;tyron12233</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">66</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -1310,7 +1310,7 @@
 | 660 | [Larry Bert Mahumot](https://github.com/ishall21) <sub>&#64;ishall21</sub> | **55** | 23 | <sub>Philippines</sub> |
 | 661 | [Franco Gabriel Oliveros](https://github.com/francogabrieloliveros) <sub>&#64;francogabrieloliveros</sub> | **55** | 17 | <sub>Philippines</sub> |
 | 662 | [John Cyrill Corsanes](https://github.com/jcchikikomori) <sub>&#64;jcchikikomori</sub> | **54** | 431 | <sub>Philippines</sub> |
-| 663 | [Ildar](https://github.com/iledarn) <sub>&#64;iledarn</sub> | **54** | 247 | <sub>Philippines</sub> |
+| 663 | [Ildar](https://github.com/iledarn) <sub>&#64;iledarn</sub> | **54** | 248 | <sub>Philippines</sub> |
 | 664 | [Leigh Rodrigo Dinaya](https://github.com/leighayanid) <sub>&#64;leighayanid</sub> | **54** | 131 | <sub>Bataan, Philippines</sub> |
 | 665 | [kapitanluffy](https://github.com/kapitanluffy) <sub>&#64;kapitanluffy</sub> | **54** | 104 | <sub>Philippines</sub> |
 | 666 | [Krista Mae Rectra](https://github.com/krectra) <sub>&#64;krectra</sub> | **54** | 53 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,490 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 1,540 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

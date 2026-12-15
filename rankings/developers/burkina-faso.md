@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 714</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 714</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>714</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>714</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
 
 </div>
 
@@ -1062,9 +1062,9 @@
 | 420 | [zabel10](https://github.com/zabel10) <sub>&#64;zabel10</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
 | 421 | [BONKOUNGOU Djemilatou](https://github.com/djemila-programmer) <sub>&#64;djemila-programmer</sub> | **0** | 13 | <sub>BURKINA FASO</sub> |
 | 422 | [Barry Oumarou](https://github.com/oumbarry3000-create) <sub>&#64;oumbarry3000-create</sub> | **0** | 13 | <sub>Bobo dioulasso</sub> |
-| 423 | [OUMAR](https://github.com/newton20com-ui) <sub>&#64;newton20com-ui</sub> | **0** | 12 | <sub>BURKINA FASO</sub> |
-| 424 | [Lassan Kabore](https://github.com/Klass2024) <sub>&#64;Klass2024</sub> | **0** | 11 | <sub>Burkina Faso</sub> |
-| 425 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **0** | 11 | <sub>Burkina Faso</sub> |
+| 423 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **0** | 12 | <sub>Burkina Faso</sub> |
+| 424 | [OUMAR](https://github.com/newton20com-ui) <sub>&#64;newton20com-ui</sub> | **0** | 12 | <sub>BURKINA FASO</sub> |
+| 425 | [Lassan Kabore](https://github.com/Klass2024) <sub>&#64;Klass2024</sub> | **0** | 11 | <sub>Burkina Faso</sub> |
 | 426 | [Bance Gnitogna Narcisse](https://github.com/Modre93) <sub>&#64;Modre93</sub> | **0** | 11 | <sub>Burkina Faso</sub> |
 | 427 | [Lionel Traore](https://github.com/traoregex) <sub>&#64;traoregex</sub> | **0** | 11 | <sub>Ouagadougou - Burkina Faso</sub> |
 | 428 | [Warma226](https://github.com/Warma226) <sub>&#64;Warma226</sub> | **0** | 11 | <sub>Burkina Faso</sub> |

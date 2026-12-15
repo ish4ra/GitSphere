@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 67</sub> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 69</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -620,6 +620,24 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/arina23003"><img src="https://avatars.githubusercontent.com/u/272546629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arina23003"><b>Alexandrina N.F. Sarmento</b></a><br><sub>&#64;arina23003 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/armindojoel1-sudo"><img src="https://avatars.githubusercontent.com/u/274741371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armindojoel1-sudo"><b>KEHI METAN</b></a><br><sub>&#64;armindojoel1-sudo · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/celesamaral"><img src="https://avatars.githubusercontent.com/u/48397614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celesamaral"><b>Celes Amaral</b></a><br><sub>&#64;celesamaral · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -677,7 +695,7 @@
 | 7 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **2** | #47 |
 | 8 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **1** | #2 |
 | 9 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #42 |
-| 10 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **1** | #67 |
+| 10 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **1** | #69 |
 
 </details>
 
@@ -685,7 +703,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 216 discovered developers (49 awaiting measurement).
+- **Measured:** 173 of 216 discovered developers (43 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 34 of 49 in round 1.

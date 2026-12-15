@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/amoola1992"><img src="https://avatars.githubusercontent.com/u/16816527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoola1992"><b>Amal Mansour</b></a><br><sub>&#64;amoola1992</sub></td>
-<td align="right"><b>774</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">19</td>
 <td><sub>Mecca, Saudi Arabia</sub></td>
 </tr>
@@ -895,7 +895,7 @@
 | 253 | [Abdulatif Henno](https://github.com/abada) <sub>&#64;abada</sub> | **57** | 314 | <sub>Saudi Arabia</sub> |
 | 254 | [Tareq Fadel](https://github.com/deltaworld) <sub>&#64;deltaworld</sub> | **57** | 45 | <sub>Riyadh, Saudi Arabia</sub> |
 | 255 | [lujain bugis](https://github.com/xilujain) <sub>&#64;xilujain</sub> | **57** | 11 | <sub>Saudi arabia</sub> |
-| 256 | [Samy Al Zahrani](https://github.com/salzhrani) <sub>&#64;salzhrani</sub> | **56** | 172 | <sub>Saudi Arabia</sub> |
+| 256 | [Samy Al Zahrani](https://github.com/salzhrani) <sub>&#64;salzhrani</sub> | **56** | 173 | <sub>Saudi Arabia</sub> |
 | 257 | [saudgl](https://github.com/saudgl) <sub>&#64;saudgl</sub> | **56** | 53 | <sub>Saudi Arabia</sub> |
 | 258 | [Yaser abdulrahman](https://github.com/yassabdulrhman) <sub>&#64;yassabdulrhman</sub> | **56** | 42 | <sub>Saudi Arabia, Riyadh</sub> |
 | 259 | [Jaseemakhtar](https://github.com/Jaseemakhtar) <sub>&#64;Jaseemakhtar</sub> | **56** | 31 | <sub>Riyadh, Saudi Arabia</sub> |
@@ -907,11 +907,11 @@
 | 265 | [ahmed bahaj](https://github.com/ahmedbahaj) <sub>&#64;ahmedbahaj</sub> | **55** | 25 | <sub>Jeddah, Saudi Arabia</sub> |
 | 266 | [amjad alqasemi](https://github.com/aqasemi) <sub>&#64;aqasemi</sub> | **55** | 19 | <sub>Saudi Arabia</sub> |
 | 267 | [YASSER AL-HARBI](https://github.com/3-pr) <sub>&#64;3-pr</sub> | **55** | 14 | <sub>saudi arabia</sub> |
-| 268 | [Biswabijaya Samal](https://github.com/biswabijaya) <sub>&#64;biswabijaya</sub> | **54** | 182 | <sub>Dammam, Saudi Arabia</sub> |
-| 269 | [Asim Altayb](https://github.com/asim-altayb) <sub>&#64;asim-altayb</sub> | **54** | 151 | <sub>Riyadh, Saudi Arabia</sub> |
-| 270 | [Khalid Alharbi](https://github.com/kalharbi) <sub>&#64;kalharbi</sub> | **54** | 35 | <sub>Saudi Arabia</sub> |
-| 271 | [Ahmed Elsayed Molahez](https://github.com/molahez) <sub>&#64;molahez</sub> | **54** | 11 | <sub>Riyadh, Saudi Arabia</sub> |
-| 272 | [Mohammad Alhobayyeb](https://github.com/malhobayyeb) <sub>&#64;malhobayyeb</sub> | **54** | 2 | <sub>Riyadh, Saudi Arabia</sub> |
+| 268 | [Asim Altayb](https://github.com/asim-altayb) <sub>&#64;asim-altayb</sub> | **54** | 151 | <sub>Riyadh, Saudi Arabia</sub> |
+| 269 | [Khalid Alharbi](https://github.com/kalharbi) <sub>&#64;kalharbi</sub> | **54** | 35 | <sub>Saudi Arabia</sub> |
+| 270 | [Ahmed Elsayed Molahez](https://github.com/molahez) <sub>&#64;molahez</sub> | **54** | 11 | <sub>Riyadh, Saudi Arabia</sub> |
+| 271 | [Mohammad Alhobayyeb](https://github.com/malhobayyeb) <sub>&#64;malhobayyeb</sub> | **54** | 2 | <sub>Riyadh, Saudi Arabia</sub> |
+| 272 | [Biswabijaya Samal](https://github.com/biswabijaya) <sub>&#64;biswabijaya</sub> | **53** | 182 | <sub>Dammam, Saudi Arabia</sub> |
 | 273 | [نافع الهلالي](https://github.com/NafieAlhilaly) <sub>&#64;NafieAlhilaly</sub> | **53** | 86 | <sub>Saudi Arabia</sub> |
 | 274 | [Yaser Alraddadi](https://github.com/gam-phon) <sub>&#64;gam-phon</sub> | **53** | 64 | <sub>Saudi Arabia</sub> |
 | 275 | [Fahad Alduraibi](https://github.com/fduraibi) <sub>&#64;fduraibi</sub> | **53** | 36 | <sub>Saudi Arabia, Riyadh</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,341 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,466 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

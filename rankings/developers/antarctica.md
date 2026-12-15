@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1174,8 +1174,8 @@
 | 524 | [Gordon McKenn](https://github.com/iamgordo) <sub>&#64;iamgordo</sub> | **0** | 18 | <sub>Antarctica</sub> |
 | 525 | [re and tard](https://github.com/RetardedReindeer) <sub>&#64;RetardedReindeer</sub> | **0** | 18 | <sub>Antarctica</sub> |
 | 526 | [Ella](https://github.com/ellatonin) <sub>&#64;ellatonin</sub> | **0** | 16 | <sub>Antarctica</sub> |
-| 527 | [Flippy](https://github.com/mussocherly) <sub>&#64;mussocherly</sub> | **0** | 16 | <sub>Antarctica (AQ)</sub> |
-| 528 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **0** | 15 | <sub>Antarctica</sub> |
+| 527 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **0** | 16 | <sub>Antarctica</sub> |
+| 528 | [Flippy](https://github.com/mussocherly) <sub>&#64;mussocherly</sub> | **0** | 16 | <sub>Antarctica (AQ)</sub> |
 | 529 | [haxdo](https://github.com/haxdo1) <sub>&#64;haxdo1</sub> | **0** | 15 | <sub>🇦🇶 Antarctica</sub> |
 | 530 | [Lunix1747](https://github.com/Lunix1747) <sub>&#64;Lunix1747</sub> | **0** | 15 | <sub>Antarctica</sub> |
 | 531 | [Shyaam Ramesh](https://github.com/shyaamr) <sub>&#64;shyaamr</sub> | **0** | 15 | <sub>Antarctica</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | McMurdo Station | 4 | ████████ | #1 <a href="https://github.com/Washi1337">&#64;Washi1337</a> |
 | Somewhere in Antarctica | 4 | ████████ | #56 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
-| Antarctica (AQ) | 3 | ██████ | #527 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |
+| Antarctica (AQ) | 3 | ██████ | #528 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

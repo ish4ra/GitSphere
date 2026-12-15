@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟡 527</sub></a> | <a href="./contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟡 527</sub></a> | <a href="./contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 118 multi-repository owners are queued for expansion.
-- **Location discovery:** term 26 of 65 in round 1.
+- **Location discovery:** term 29 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

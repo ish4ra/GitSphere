@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 103</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,15 +242,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
-<td align="right"><b>530</b></td>
-<td align="right">78</td>
+<td align="right"><b>531</b></td>
+<td align="right">79</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/free-heroku-alternatives"><b>DmitryScaletta/free-heroku-alternatives</b></a><br><sub>Comparison of free Heroku alternatives for backend applications</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>

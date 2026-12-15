@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 81</sub> | <a href="./developers/st-martin.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | <a href="./contributors/st-martin.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 82</sub> | <a href="./developers/st-martin.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | <a href="./contributors/st-martin.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>81</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MF.json">JSON</a>
 
 </div>
 
@@ -416,174 +416,181 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/DiDzHey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiDzHey/didzsera"><b>DiDzHey/didzsera</b></a></td>
+<td><img src="https://github.com/deermatteopowell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deermatteopowell/deermatteopowell"><b>deermatteopowell/deermatteopowell</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/DiDzHey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiDzHey/didzsera"><b>DiDzHey/didzsera</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/DiDzHey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiDzHey/Tp-git"><b>DiDzHey/Tp-git</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/fbeiger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbeiger/ML-standford-coursera"><b>fbeiger/ML-standford-coursera</b></a><br><sub>This repo contains .m files related to Standford&#39;s Machine Learning Course on Coursera.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/lucilebgt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucilebgt/lucilebgt"><b>lucilebgt/lucilebgt</b></a><br><sub>presentation en Markdown de mon profil</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Advanced-Api-Access-control-in-cloud-native-environment"><b>maham-kayani/Advanced-Api-Access-control-in-cloud-native-environment</b></a><br><sub>In this project we compares security approaches in controlled and shared environments to improve API protection, authen…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/coursera-crash-course-on-python-google"><b>maham-kayani/coursera-crash-course-on-python-google</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Event-Detection-in-Mobile-Phone-Traffic-with-BiLSTM-and-LSTM-Autoencoders"><b>maham-kayani/Event-Detection-in-Mobile-Phone-Traffic-with-BiLSTM-and-LSTM-Autoencoders</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Hands-on-Linux-and-shell-IBM"><b>maham-kayani/Hands-on-Linux-and-shell-IBM</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/maham-kayani"><b>maham-kayani/maham-kayani</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/maham-microsoft"><b>maham-kayani/maham-microsoft</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/maham-microsoft1"><b>maham-kayani/maham-microsoft1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Microsoft_maham"><b>maham-kayani/Microsoft&#95;maham</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Microsoft-Azure-AI-Fundamentals-AI-900-Exam-Prep-Specialization"><b>maham-kayani/Microsoft-Azure-AI-Fundamentals-AI-900-Exam-Prep-Specialization</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/SIREN-Symbolic-Signature-Based-Event-Detection-in-the-Milan-and-Shanghai-Mobile-Network-Datasets"><b>maham-kayani/SIREN-Symbolic-Signature-Based-Event-Detection-in-the-Milan-and-Shanghai-Mobile-Network-Datasets</b></a><br><sub>An experiment is perfomed on Real Wolrd Datasets, Milan and Shanghai to detect event on them using digital signatures</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Spatio-Temporal-Real-World-Event-Detection-"><b>maham-kayani/Spatio-Temporal-Real-World-Event-Detection-</b></a><br><sub>Real Event is detected by digital signatures based on the volume of activity of users</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Unsupervised-Deep-Learn-for-5G-Resources-Allocation-Network-Analysis"><b>maham-kayani/Unsupervised-Deep-Learn-for-5G-Resources-Allocation-Network-Analysis</b></a><br><sub>An unsupervised deep learning pipeline that analyzes 5G resource allocation by evaluating required versus allocated ban…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/maham-kayani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maham-kayani/Unsupervised-Deep-Learn-for-Behavioral-Anomaly-detection-in-5G-Networks-Early-Methods-and-Challenges"><b>maham-kayani/Unsupervised-Deep-Learn-for-Behavioral-Anomaly-detection-in-5G-Networks-Early-Methods-and-Challenges</b></a><br><sub>This project uses &#42;&#42;clustering and FeedForward autoencoder technique&#42;&#42; to group data and identify normal and abnormal p…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/muffinthemonster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muffinthemonster/muffinthemonster"><b>muffinthemonster/muffinthemonster</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/sdoquet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdoquet/cnd-carnaval"><b>sdoquet/cnd-carnaval</b></a><br><sub>Application carnavalesque</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/smerlinm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smerlinm/sgs-ener-licenses"><b>smerlinm/sgs-ener-licenses</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/CAHL-Website"><b>tanyaschmitt2/CAHL-Website</b></a><br><sub>CAHL Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/P4_Ohmyfood"><b>tanyaschmitt2/P4&#95;Ohmyfood</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/P6_Portfolio-architecte-sophie-bluel-master"><b>tanyaschmitt2/P6&#95;Portfolio-architecte-sophie-bluel-master</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/Print_it_JS"><b>tanyaschmitt2/Print&#95;it&#95;JS</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tanyaschmitt2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanyaschmitt2/tanyaschmitt2"><b>tanyaschmitt2/tanyaschmitt2</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -595,24 +602,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by No language detected (18 repositories)</summary>
+<summary><b>14 languages</b> — led by No language detected (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 18 | ████████ | 3 | #3 <a href="https://github.com/achoisy/javascript">achoisy/javascript</a> |
-| JavaScript | 16 | ███████▏ | 7 | #5 <a href="https://github.com/lucilebgt/Cookies">lucilebgt/Cookies</a> |
-| HTML | 14 | ██████▎ | 6 | #4 <a href="https://github.com/lucilebgt/CAROT-CRUE">lucilebgt/CAROT-CRUE</a> |
-| TypeScript | 12 | █████▍ | 3 | #1 <a href="https://github.com/bluepnwage/yalography-website">bluepnwage/yalography-website</a> |
-| CSS | 5 | ██▎ | 2 | #8 <a href="https://github.com/lucilebgt/IMC-calculateur">lucilebgt/IMC-calculateur</a> |
-| Svelte | 4 | █▊ | 0 | #45 <a href="https://github.com/bluepnwage/pix-edit">bluepnwage/pix-edit</a> |
-| Jupyter Notebook | 3 | █▍ | 0 | #62 <a href="https://github.com/maham-kayani/coursera-crash-course-on-python-google">maham-kayani/coursera-crash-course-on-p…</a> |
-| Python | 2 | ▉ | 0 | #61 <a href="https://github.com/maham-kayani/Advanced-Api-Access-control-in-cloud-native-environment">maham-kayani/Advanced-Api-Access-contro…</a> |
+| No language detected | 19 | ████████ | 3 | #3 <a href="https://github.com/achoisy/javascript">achoisy/javascript</a> |
+| JavaScript | 16 | ██████▊ | 7 | #5 <a href="https://github.com/lucilebgt/Cookies">lucilebgt/Cookies</a> |
+| HTML | 14 | █████▉ | 6 | #4 <a href="https://github.com/lucilebgt/CAROT-CRUE">lucilebgt/CAROT-CRUE</a> |
+| TypeScript | 12 | █████ | 3 | #1 <a href="https://github.com/bluepnwage/yalography-website">bluepnwage/yalography-website</a> |
+| CSS | 5 | ██▏ | 2 | #8 <a href="https://github.com/lucilebgt/IMC-calculateur">lucilebgt/IMC-calculateur</a> |
+| Svelte | 4 | █▋ | 0 | #45 <a href="https://github.com/bluepnwage/pix-edit">bluepnwage/pix-edit</a> |
+| Jupyter Notebook | 3 | █▎ | 0 | #63 <a href="https://github.com/maham-kayani/coursera-crash-course-on-python-google">maham-kayani/coursera-crash-course-on-p…</a> |
+| Python | 2 | ▉ | 0 | #62 <a href="https://github.com/maham-kayani/Advanced-Api-Access-control-in-cloud-native-environment">maham-kayani/Advanced-Api-Access-contro…</a> |
 | Vue | 2 | ▉ | 0 | #30 <a href="https://github.com/achoisy/homesecours">achoisy/homesecours</a> |
-| EJS | 1 | ▌ | 1 | #11 <a href="https://github.com/lucilebgt/MARAICHER">lucilebgt/MARAICHER</a> |
-| SCSS | 1 | ▌ | 1 | #15 <a href="https://github.com/lucilebgt/pink">lucilebgt/pink</a> |
-| MATLAB | 1 | ▌ | 0 | #59 <a href="https://github.com/fbeiger/ML-standford-coursera">fbeiger/ML-standford-coursera</a> |
-| Shell | 1 | ▌ | 0 | #64 <a href="https://github.com/maham-kayani/Hands-on-Linux-and-shell-IBM">maham-kayani/Hands-on-Linux-and-shell-I…</a> |
-| Solidity | 1 | ▌ | 0 | #39 <a href="https://github.com/achoisy/trustyline">achoisy/trustyline</a> |
+| EJS | 1 | ▍ | 1 | #11 <a href="https://github.com/lucilebgt/MARAICHER">lucilebgt/MARAICHER</a> |
+| SCSS | 1 | ▍ | 1 | #15 <a href="https://github.com/lucilebgt/pink">lucilebgt/pink</a> |
+| MATLAB | 1 | ▍ | 0 | #60 <a href="https://github.com/fbeiger/ML-standford-coursera">fbeiger/ML-standford-coursera</a> |
+| Shell | 1 | ▍ | 0 | #65 <a href="https://github.com/maham-kayani/Hands-on-Linux-and-shell-IBM">maham-kayani/Hands-on-Linux-and-shell-I…</a> |
+| Solidity | 1 | ▍ | 0 | #39 <a href="https://github.com/achoisy/trustyline">achoisy/trustyline</a> |
 
 </details>
 
@@ -621,8 +628,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 81 attributed candidates are tracked.
-- 5 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 82 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 04 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

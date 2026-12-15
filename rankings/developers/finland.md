@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;216k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;216k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FI.json">JSON</a>
 
 </div>
 
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/agronholm"><img src="https://avatars.githubusercontent.com/u/130003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agronholm"><b>Alex Grönholm</b></a><br><sub>&#64;agronholm</sub></td>
-<td align="right"><b>786</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">144</td>
 <td><sub>Nurmijärvi, Finland</sub></td>
 </tr>
@@ -354,23 +354,23 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/mstahv"><img src="https://avatars.githubusercontent.com/u/1478052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstahv"><b>Matti Tahvonen</b></a><br><sub>&#64;mstahv</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">349</td>
 <td><sub>Turku, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikohoffren"><b>Niko Hoffrén</b></a><br><sub>&#64;nikohoffren</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">70</td>
-<td><sub>Kuopio, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/pakastin"><img src="https://avatars.githubusercontent.com/u/1475902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pakastin"><b>Juha Lindstedt</b></a><br><sub>&#64;pakastin</sub></td>
 <td align="right"><b>628</b></td>
 <td align="right">123</td>
 <td><sub>Finland</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikohoffren"><b>Niko Hoffrén</b></a><br><sub>&#64;nikohoffren</sub></td>
+<td align="right"><b>628</b></td>
+<td align="right">70</td>
+<td><sub>Kuopio, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -792,7 +792,7 @@
 | 158 | [Juho Teperi](https://github.com/Deraen) <sub>&#64;Deraen</sub> | **229** | 159 | <sub>Tampere, Finland</sub> |
 | 159 | [Fabrizio Ferrai](https://github.com/f-f) <sub>&#64;f-f</sub> | **227** | 82 | <sub>Helsinki, Finland</sub> |
 | 160 | [Richard Topchii](https://github.com/richardtop) <sub>&#64;richardtop</sub> | **226** | 11 | <sub>Kauniainen, Finland</sub> |
-| 161 | [Joonas Rikkonen](https://github.com/Regalis11) <sub>&#64;Regalis11</sub> | **225** | 3 | <sub>Turku, Finland</sub> |
+| 161 | [Joonas Rikkonen](https://github.com/Regalis11) <sub>&#64;Regalis11</sub> | **226** | 3 | <sub>Turku, Finland</sub> |
 | 162 | [David Hérault](https://github.com/dherault) <sub>&#64;dherault</sub> | **224** | 220 | <sub>Helsinki, Finland</sub> |
 | 163 | [Tamal Sen](https://github.com/tamal-sen) <sub>&#64;tamal-sen</sub> | **224** | 10 | <sub>Finland</sub> |
 | 164 | [Forrest O.](https://github.com/forresto) <sub>&#64;forresto</sub> | **223** | 114 | <sub>Brasstown, NC / Helsinki, Finla…</sub> |
@@ -1176,10 +1176,10 @@
 | 526 | [Aleksandr Beshkenadze](https://github.com/beshkenadze) <sub>&#64;beshkenadze</sub> | **78** | 340 | <sub>Helsinki, Finland</sub> |
 | 527 | [Onni Wahlberg](https://github.com/onnimonni) <sub>&#64;onnimonni</sub> | **78** | 282 | <sub>Tampere, Finland</sub> |
 | 528 | [Skyler Mäntysaari](https://github.com/samip5) <sub>&#64;samip5</sub> | **78** | 164 | <sub>Oulu, Finland</sub> |
-| 529 | [Binghui Liu](https://github.com/aceisScope) <sub>&#64;aceisScope</sub> | **78** | 75 | <sub>Helsinki</sub> |
-| 530 | [Sebastian Lindgren](https://github.com/Sebbestune) <sub>&#64;Sebbestune</sub> | **78** | 68 | <sub>Finland</sub> |
-| 531 | [Jussi Isotalo](https://github.com/jisotalo) <sub>&#64;jisotalo</sub> | **78** | 18 | <sub>Finland</sub> |
-| 532 | [Martti Rannanjärvi](https://github.com/mrannanj) <sub>&#64;mrannanj</sub> | **78** | 16 | <sub>Helsinki, Finland</sub> |
+| 529 | [Sebastian Lindgren](https://github.com/Sebbestune) <sub>&#64;Sebbestune</sub> | **78** | 68 | <sub>Finland</sub> |
+| 530 | [Jussi Isotalo](https://github.com/jisotalo) <sub>&#64;jisotalo</sub> | **78** | 18 | <sub>Finland</sub> |
+| 531 | [Martti Rannanjärvi](https://github.com/mrannanj) <sub>&#64;mrannanj</sub> | **78** | 16 | <sub>Helsinki, Finland</sub> |
+| 532 | [Binghui Liu](https://github.com/aceisScope) <sub>&#64;aceisScope</sub> | **77** | 75 | <sub>Helsinki</sub> |
 | 533 | [Atte Haarni](https://github.com/Ajhaa) <sub>&#64;Ajhaa</sub> | **77** | 74 | <sub>Helsinki, Finland</sub> |
 | 534 | [Ranjam A.](https://github.com/ryanzam) <sub>&#64;ryanzam</sub> | **77** | 69 | <sub>Helsinki, Finland</sub> |
 | 535 | [Sina Rüeger](https://github.com/sinarueeger) <sub>&#64;sinarueeger</sub> | **77** | 60 | <sub>Finland</sub> |

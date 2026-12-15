@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../martinique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/martinique.md">👥<br><sub>Developers</sub><br><sub>🟢 180</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 80</sub> |
+| <a href="../martinique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/martinique.md">👥<br><sub>Developers</sub><br><sub>🟢 180</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 81</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>81</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MQ.json">JSON</a>
 
 </div>
 
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/scse972"><img src="https://avatars.githubusercontent.com/u/73779039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scse972"><b>GRANDJEAN XAVIER</b></a><br><sub>&#64;scse972 · 0 followers</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">332</td>
+<td align="right"><b>358</b></td>
+<td align="right">356</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/xgrandjean"><img src="https://avatars.githubusercontent.com/u/37784269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgrandjean"><b>Xavier GRANDJEAN</b></a><br><sub>&#64;xgrandjean · 0 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">94</td>
+<td align="right"><b>116</b></td>
+<td align="right">105</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -270,10 +270,10 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/jnnkp"><img src="https://avatars.githubusercontent.com/u/211108857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnnkp"><b>jnnkp</b></a><br><sub>&#64;jnnkp · 1 followers</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td align="right">27</td>
 </tr>
 <tr>
@@ -744,6 +744,15 @@
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/vduchamp"><img src="https://avatars.githubusercontent.com/u/308563289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vduchamp"><b>Valentin DUCHAMP</b></a><br><sub>&#64;vduchamp · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -775,7 +784,7 @@
 | 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **50** | #15 |
 | 🥈 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **19** | #3 |
 | 🥉 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **17** | #6 |
-| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **9** | #28 |
+| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #28 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **1** | #12 |
 | 6 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **1** | #14 |
 
@@ -802,8 +811,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 178 of 180 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 180 of 180 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;131 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;131 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
 
 </div>
 
@@ -409,318 +409,318 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/divineubg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divineubg/drd"><b>divineubg/drd</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/divineubg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divineubg/dsf"><b>divineubg/dsf</b></a><br><sub>dsf</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/divineubg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divineubg/dva"><b>divineubg/dva</b></a><br><sub>dva</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>XSLT</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/divineubg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divineubg/indiantrucksimulator-fork"><b>divineubg/indiantrucksimulator-fork</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/divineubg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divineubg/lsd"><b>divineubg/lsd</b></a><br><sub>lsd</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/divineubg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divineubg/webdashers-fork"><b>divineubg/webdashers-fork</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/aplicacao_defensivos"><b>fcoliveira-utfpr/aplicacao&#95;defensivos</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/change_climate"><b>fcoliveira-utfpr/change&#95;climate</b></a><br><sub>Análise e dados para avaliação de mudanças climática por meio de classificações climáticas e series temporais</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/climate_argentina"><b>fcoliveira-utfpr/climate&#95;argentina</b></a><br><sub>ClimaTec AR — Köppen-Geiger, Thornthwaite and Holdridge climate classifications of Argentina (CHELSA V2.1, 1991–2020, ~…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/climate_chile"><b>fcoliveira-utfpr/climate&#95;chile</b></a><br><sub>Climate classifications of Köppen-Geiger, Thornthwaite and Holdridge life zones for continental Chile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">66</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/climate_for_soil"><b>fcoliveira-utfpr/climate&#95;for&#95;soil</b></a><br><sub>Repositório para análises do MapBiomas Solos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/climate_paraguay"><b>fcoliveira-utfpr/climate&#95;paraguay</b></a><br><sub>Clasificaciones climáticas de Köppen-Geiger, Thornthwaite y zonas de vida de Holdridge para todo el Paraguay, calculada…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">68</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/crop_model_book"><b>fcoliveira-utfpr/crop&#95;model&#95;book</b></a><br><sub>repositório reúne materiais complementares ao livro Modelagem de Culturas Agrícolas em Python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">69</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/CROPGRO_soybean_br"><b>fcoliveira-utfpr/CROPGRO&#95;soybean&#95;br</b></a><br><sub>Analyses, data and products of a calibration of the CSM-CROPGRO-Soybean (DSSAT 4.8) coefficients as functions of the re…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">70</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/dados_met"><b>fcoliveira-utfpr/dados&#95;met</b></a><br><sub>brdwgd — dados meteorológicos diários do Brasil (BR-DWGD, 1961–2025)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">71</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/emulator_crop"><b>fcoliveira-utfpr/emulator&#95;crop</b></a><br><sub>Fast, validated emulators of process-based crop models</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">72</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/eto_cfa_nasapower"><b>fcoliveira-utfpr/eto&#95;cfa&#95;nasapower</b></a><br><sub>Código e resultados do artigo Reanalysis-based machine learning and empirical models for daily reference evapotranspira…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">73</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/ETo_oeste_pr"><b>fcoliveira-utfpr/ETo&#95;oeste&#95;pr</b></a><br><sub>Data, code, and results for the article &quot;Performance of alternative reference evapotranspiration methods with NASA/POWE…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">74</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/fcoliveira-utfpr"><b>fcoliveira-utfpr/fcoliveira-utfpr</b></a><br><sub>Readme for show in gitHub presentation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">75</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/holdridge_latam"><b>fcoliveira-utfpr/holdridge&#95;latam</b></a><br><sub>Zonas de vida de Holdridge (classificação completa) da América Latina continental — México, América Central e América d…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">76</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/Ky_br"><b>fcoliveira-utfpr/Ky&#95;br</b></a><br><sub>Este repositório traz o código, os dados processados, as figuras e o manuscrito do artigo &quot;Coeficiente de resposta da p…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">77</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/milho_oeste"><b>fcoliveira-utfpr/milho&#95;oeste</b></a><br><sub>Análise e instruções para a seguinte pesquisa: Partição do yield gap do milho segunda safra no Oeste do Paraná com coef…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">78</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/ML_maize_pr"><b>fcoliveira-utfpr/ML&#95;maize&#95;pr</b></a><br><sub>Research code, data and analyses for the article Sowing date as a risk-management decision in soybean–maize double crop…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">79</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/model_emulator"><b>fcoliveira-utfpr/model&#95;emulator</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">80</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/mudanca_climatica_br"><b>fcoliveira-utfpr/mudanca&#95;climatica&#95;br</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/pedoclima"><b>fcoliveira-utfpr/pedoclima</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">82</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/physics_guided_soybean"><b>fcoliveira-utfpr/physics&#95;guided&#95;soybean</b></a><br><sub>Adapting physics-guided deep learning to soybean yield estimation in southern Brazil: which physics matters?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">83</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/soybean_framework"><b>fcoliveira-utfpr/soybean&#95;framework</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">84</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/soybean_yield_forecasts"><b>fcoliveira-utfpr/soybean&#95;yield&#95;forecasts</b></a><br><sub>The study forecasts the soybean yield of 49 municipalities of western Paraná, Brazil, for the harvests of 2001 to 2025.…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/spi_oni_pr"><b>fcoliveira-utfpr/spi&#95;oni&#95;pr</b></a><br><sub>Analises e instruções para a seguinte pesquisa: Índice de Precipitação Padronizada no estado do Paraná associado aos ev…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/trigo_mask"><b>fcoliveira-utfpr/trigo&#95;mask</b></a><br><sub>Document proposal for annual mapping of wheat in Brazil using SICOR plots and remote sensing time series.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/uses_bhc_br"><b>fcoliveira-utfpr/uses&#95;bhc&#95;br</b></a><br><sub>BHC para o Brasil e implicações</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/flamesongjasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flamesongjasper/flamesongjasper"><b>flamesongjasper/flamesongjasper</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/agent-workflow-orchestrator-dotnet-maf"><b>Gabegi/agent-workflow-orchestrator-dotnet-maf</b></a><br><sub>Agentic workflow using Microsoft Agent Framework with .NET (dotnet) and Azure</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/ApiPerformanceComparison_Controller_MinimalAPI_FastEndpoint"><b>Gabegi/ApiPerformanceComparison&#95;Controller&#95;MinimalAPI&#95;FastEndpoint</b></a><br><sub>Comparing Controllers vs Minimal APIs vs FastEndpoints</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/azure-ai-landing-zone-foundry-terraform-caf-waf-aaz"><b>Gabegi/azure-ai-landing-zone-foundry-terraform-caf-waf-aaz</b></a><br><sub>Azure AI Landing Zone for Azure Foundry following Cloud Adoption Framework (CAF), Azure Architecture Centre (AAC) and W…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/azure-landing-zone-caf-waf-terraform"><b>Gabegi/azure-landing-zone-caf-waf-terraform</b></a><br><sub>Azure Landing Zone following Cloud Adoption Framework and Well-Architected Framework</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/CrimsonWine_React_.NET_FullStack"><b>Gabegi/CrimsonWine&#95;React&#95;.NET&#95;FullStack</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/devops-templates"><b>Gabegi/devops-templates</b></a><br><sub>ci/cd pipelines templates and git best practices</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/dotnet-api-controller"><b>Gabegi/dotnet-api-controller</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/dotnet-caching-benchmarks-IMemoryCache-IDistributedCache-Hybrid"><b>Gabegi/dotnet-caching-benchmarks-IMemoryCache-IDistributedCache-Hybrid</b></a><br><sub>IMemoryCache vs IDistributedCache vs Hybrid caching performance</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/dotnet-miminal-api"><b>Gabegi/dotnet-miminal-api</b></a><br><sub>Minimal APIs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/FullStack_.NET_React"><b>Gabegi/FullStack&#95;.NET&#95;React</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/Kubernetes_.NET"><b>Gabegi/Kubernetes&#95;.NET</b></a><br><sub>Microservices</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/RepositoryPattern_.Net_EFCore"><b>Gabegi/RepositoryPattern&#95;.Net&#95;EFCore</b></a><br><sub>Repository Pattern Entity Framework Core .Net</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/Terraform_Modules"><b>Gabegi/Terraform&#95;Modules</b></a><br><sub>Terraform Modules Example</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HCL</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/tsjstest"><b>Gabegi/tsjstest</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/GuilhermeLSchneider.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuilhermeLSchneider/GuilhermeLSchneider-Fastcamp_Dados_Sinteticos"><b>GuilhermeLSchneider/GuilhermeLSchneider-Fastcamp&#95;Dados&#95;Sinteticos</b></a><br><sub>Fastcamp do LAMIA voltado para geração de dados sintéticos utilizando o Blender. Nesse repositório será concentrado tod…</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/GuilhermeLSchneider.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuilhermeLSchneider/Pyhton-Bootcamp"><b>GuilhermeLSchneider/Pyhton-Bootcamp</b></a><br><sub>Repostório que contém os conteúdos abordados nas aulas do Bootcamp de Aprendizado de máquina LAMIA</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/helldragonsoftly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helldragonsoftly/helldragonsoftly"><b>helldragonsoftly/helldragonsoftly</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/hendrik-j-roux-nl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrik-j-roux-nl/dockerapi"><b>hendrik-j-roux-nl/dockerapi</b></a><br><sub>Docker API example</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
-| No language detected | 19 | ████████ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
-| C# | 18 | ███████▋ | 66 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
-| Jupyter Notebook | 15 | ██████▍ | 5 | #16 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
-| HCL | 9 | ███▊ | 7 | #10 <a href="https://github.com/Gabegi/azure-apim-terraform-module">Gabegi/azure-apim-terraform-module</a> |
-| TypeScript | 6 | ██▌ | 4 | #17 <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA">lamiautfpr/GTI01-2020---Site-LAMIA</a> |
+| No language detected | 20 | ████████ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
+| Python | 19 | ███████▋ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
+| C# | 17 | ██████▊ | 66 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
+| Jupyter Notebook | 14 | █████▋ | 5 | #16 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
+| HCL | 8 | ███▎ | 7 | #10 <a href="https://github.com/Gabegi/azure-apim-terraform-module">Gabegi/azure-apim-terraform-module</a> |
+| TypeScript | 5 | ██ | 4 | #17 <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA">lamiautfpr/GTI01-2020---Site-LAMIA</a> |
 | HTML | 3 | █▎ | 2 | #19 <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App">openprojectlabs/Feasitly-Open-Project-R…</a> |
-| C++ | 2 | ▉ | 4 | #12 <a href="https://github.com/declued/upl">declued/upl</a> |
-| C | 2 | ▉ | 3 | #14 <a href="https://github.com/bitomaxsp/pflogd">bitomaxsp/pflogd</a> |
+| C++ | 2 | ▊ | 4 | #12 <a href="https://github.com/declued/upl">declued/upl</a> |
+| C | 2 | ▊ | 3 | #14 <a href="https://github.com/bitomaxsp/pflogd">bitomaxsp/pflogd</a> |
+| JavaScript | 2 | ▊ | 0 | #59 <a href="https://github.com/divineubg/indiantrucksimulator-fork">divineubg/indiantrucksimulator-fork</a> |
 | TeX | 1 | ▍ | 9 | #5 <a href="https://github.com/lamiautfpr/TCC-Latex-COCIC-UTFPR-SH">lamiautfpr/TCC-Latex-COCIC-UTFPR-SH</a> |
 | CSS | 1 | ▍ | 2 | #18 <a href="https://github.com/openprojectlabs/AI-Editor-Pro-Open-Project">openprojectlabs/AI-Editor-Pro-Open-Proj…</a> |
 | Dockerfile | 1 | ▍ | 1 | #33 <a href="https://github.com/openprojectlabs/openproject-ai-coding">openprojectlabs/openproject-ai-coding</a> |
 | Kotlin | 1 | ▍ | 1 | #20 <a href="https://github.com/lamiautfpr/CLB01-2021---Reconhecimento-e-Classificao-de-Produtos-de-Varejo">lamiautfpr/CLB01-2021---Reconhecimento-…</a> |
 | CMake | 1 | ▍ | 0 | #45 <a href="https://github.com/bitomaxsp/avr-gcc-cmake-toolchain">bitomaxsp/avr-gcc-cmake-toolchain</a> |
-| PowerShell | 1 | ▍ | 0 | #88 <a href="https://github.com/Gabegi/devops-templates">Gabegi/devops-templates</a> |
+| PowerShell | 1 | ▍ | 0 | #94 <a href="https://github.com/Gabegi/devops-templates">Gabegi/devops-templates</a> |
 | Swift | 1 | ▍ | 0 | #46 <a href="https://github.com/bitomaxsp/leparquet">bitomaxsp/leparquet</a> |
+| XSLT | 1 | ▍ | 0 | #58 <a href="https://github.com/divineubg/dva">divineubg/dva</a> |
 
 </details>
 
@@ -757,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 9 multi-repository owners are queued for expansion.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

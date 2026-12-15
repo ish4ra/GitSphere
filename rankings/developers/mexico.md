@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/marcos1394"><img src="https://avatars.githubusercontent.com/u/76020778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos1394"><b>Marcos Sandoval</b></a><br><sub>&#64;marcos1394</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>769</b></td>
 <td align="right">71</td>
 <td><sub>Los Mochis, Sinaloa</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/cldrn"><img src="https://avatars.githubusercontent.com/u/191724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cldrn"><b>Paulino Calderon</b></a><br><sub>&#64;cldrn</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">74</td>
 <td><sub>Mexico city</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/lavrton"><img src="https://avatars.githubusercontent.com/u/1443320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavrton"><b>Anton Lavrenov</b></a><br><sub>&#64;lavrton</sub></td>
-<td align="right"><b>718</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">40</td>
 <td><sub>Cancun, Mexico</sub></td>
 </tr>
@@ -242,14 +242,14 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/urielhdz"><img src="https://avatars.githubusercontent.com/u/1594405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urielhdz"><b>Uriel Hernández</b></a><br><sub>&#64;urielhdz</sub></td>
-<td align="right"><b>709</b></td>
+<td align="right"><b>710</b></td>
 <td align="right">105</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/IgnacioAntonioCruzPerez"><img src="https://avatars.githubusercontent.com/u/262681588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgnacioAntonioCruzPerez"><b>Ignacio Antonio Cruz Perez</b></a><br><sub>&#64;IgnacioAntonioCruzPerez</sub></td>
-<td align="right"><b>691</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">27</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">26</td>
 <td><sub>Mexico City, Mexico</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/xiam"><img src="https://avatars.githubusercontent.com/u/385670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiam"><b>José</b></a><br><sub>&#64;xiam</sub></td>
 <td align="right"><b>603</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
@@ -1542,7 +1542,7 @@
 | 884 | [Claudia](https://github.com/clausalgado) <sub>&#64;clausalgado</sub> | **48** | 10 | <sub>Mexico City</sub> |
 | 885 | [Salvador López Mendoza](https://github.com/sallomendo) <sub>&#64;sallomendo</sub> | **48** | 1 | <sub>Mexico</sub> |
 | 886 | [Ricardo Zertuche](https://github.com/richzertuche) <sub>&#64;richzertuche</sub> | **48** | 0 | <sub>México</sub> |
-| 887 | [Jonathan](https://github.com/soequelle) <sub>&#64;soequelle</sub> | **47** | 235 | <sub>Mexico City</sub> |
+| 887 | [Jonathan](https://github.com/soequelle) <sub>&#64;soequelle</sub> | **47** | 237 | <sub>Mexico City</sub> |
 | 888 | [Carlos Rangel](https://github.com/ThorondorManwe) <sub>&#64;ThorondorManwe</sub> | **47** | 115 | <sub>Mexico</sub> |
 | 889 | [Power](https://github.com/powermx) <sub>&#64;powermx</sub> | **47** | 95 | <sub>Mexico</sub> |
 | 890 | [Diego Vidal Lopez](https://github.com/Diegogagan2587) <sub>&#64;Diegogagan2587</sub> | **47** | 85 | <sub>Villahermosa, Tabasco, Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,527 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 1,584 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

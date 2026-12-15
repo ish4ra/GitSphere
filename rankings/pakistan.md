@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Ovi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ovi/DummyJSON"><b>Ovi/DummyJSON</b></a><br><sub>DummyJSON.com provides different types of REST Endpoints filled with JSON data which you can use in developing the fron…</sub></td>
-<td align="right"><b>3,005</b></td>
-<td align="right">317</td>
+<td align="right"><b>3,007</b></td>
+<td align="right">318</td>
 <td>EJS</td>
 </tr>
 <tr>
@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
-<td align="right"><b>2,042</b></td>
-<td align="right">333</td>
+<td align="right"><b>2,043</b></td>
+<td align="right">334</td>
 <td>—</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 576 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 132 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

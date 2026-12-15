@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 885</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 885</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>885</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>885</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
 
 </div>
 
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/oreofreakshake"><img src="https://avatars.githubusercontent.com/u/53213763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oreofreakshake"><b>oreo</b></a><br><sub>&#64;oreofreakshake</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -521,37 +521,37 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/nullptrz"><img src="https://avatars.githubusercontent.com/u/35647978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullptrz"><b>Ali Ahsan Saeed</b></a><br><sub>&#64;nullptrz</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">10</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/infosecjunky"><img src="https://avatars.githubusercontent.com/u/909969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infosecjunky"><b>farxad</b></a><br><sub>&#64;infosecjunky</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">9</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/ashrafmajdee"><img src="https://avatars.githubusercontent.com/u/3441250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashrafmajdee"><b>Ashraf</b></a><br><sub>&#64;ashrafmajdee</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">444</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/yusuf"><img src="https://avatars.githubusercontent.com/u/90121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusuf"><b>Yusuf</b></a><br><sub>&#64;yusuf</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">64</td>
 <td><sub>male&#39;, maldives</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/zaruto"><img src="https://avatars.githubusercontent.com/u/25619787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaruto"><b>Zaruto</b></a><br><sub>&#64;zaruto</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">42</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/nullptrz"><img src="https://avatars.githubusercontent.com/u/35647978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullptrz"><b>Ali Ahsan Saeed</b></a><br><sub>&#64;nullptrz</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">11</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -1574,7 +1574,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 885 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 25 of 68 in round 1.
+- **Location discovery:** term 28 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

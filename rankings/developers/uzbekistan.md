@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AbdullohRazzoqov"><img src="https://avatars.githubusercontent.com/u/113353554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullohRazzoqov"><b>Abdulloh (Shohjahon)</b></a><br><sub>&#64;AbdullohRazzoqov</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">42</td>
 <td><sub>Samarqand, Uzbekistan</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smixs"><b>serge shima</b></a><br><sub>&#64;smixs</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">78</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
@@ -780,8 +780,8 @@
 | 146 | [Nodir Odilov](https://github.com/NodirOdilov) <sub>&#64;NodirOdilov</sub> | **92** | 79 | <sub>Uzbekistan</sub> |
 | 147 | [Kamronbek Osimjonov](https://github.com/kamronbek29) <sub>&#64;kamronbek29</sub> | **92** | 36 | <sub>Tashkent, Uzbekistan</sub> |
 | 148 | [Xaitov Ozodbek](https://github.com/Ordo-xsenos) <sub>&#64;Ordo-xsenos</sub> | **92** | 12 | <sub>Tashkent, Uzbekistan</sub> |
-| 149 | [tojik&#95;proof&#95;93](https://github.com/FlutterGenerator) <sub>&#64;FlutterGenerator</sub> | **91** | 169 | <sub>Samarqand Uzbekistan</sub> |
-| 150 | [Abdukhoshimov Khondamir](https://github.com/iCloudBMX) <sub>&#64;iCloudBMX</sub> | **91** | 37 | <sub>Tashkent, Uzbekistan</sub> |
+| 149 | [Abdukhoshimov Khondamir](https://github.com/iCloudBMX) <sub>&#64;iCloudBMX</sub> | **91** | 37 | <sub>Tashkent, Uzbekistan</sub> |
+| 150 | [tojik&#95;proof&#95;93](https://github.com/FlutterGenerator) <sub>&#64;FlutterGenerator</sub> | **90** | 171 | <sub>Samarqand Uzbekistan</sub> |
 | 151 | [Diyorbek Rustamjonov](https://github.com/diyorbekrustamjonov) <sub>&#64;diyorbekrustamjonov</sub> | **89** | 15 | <sub>Tashkent, Uzbekistan</sub> |
 | 152 | [O&#39;tkirbek Abdumajidov](https://github.com/Abdumajidov2005) <sub>&#64;Abdumajidov2005</sub> | **88** | 194 | <sub>Uzbekistan Fergana</sub> |
 | 153 | [Ulugbek](https://github.com/samigjonov) <sub>&#64;samigjonov</sub> | **88** | 10 | <sub>Tashkent, Uzbekistan</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:50:07.386Z",
 "terms": {"count":104,"fingerprint":"104:87edd07d"},
-"termIndex": 32,
+"termIndex": 33,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Nouakchott","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T13:44:51.931Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":72,"accounts":436},
-"updatedAt": "2026-12-14T17:51:08.175Z"
+"stats": {"requests":78,"pages":78,"accounts":636},
+"updatedAt": "2026-12-15T13:44:51.931Z"
 }

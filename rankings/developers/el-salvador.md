@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/max"><img src="https://avatars.githubusercontent.com/u/111631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max"><b>Max Schoening</b></a><br><sub>&#64;max</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">227</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
@@ -1344,7 +1344,7 @@
 | 694 | [MyPizarron](https://github.com/MyPizarron) <sub>&#64;MyPizarron</sub> | **7** | 0 | <sub>Santa Ana, El Salvador</sub> |
 | 695 | [jgarcia92](https://github.com/jgarcia92) <sub>&#64;jgarcia92</sub> | **6** | 208 | <sub>San Salvador, El Salvador</sub> |
 | 696 | [Gustavo González Montero](https://github.com/Gustavolando) <sub>&#64;Gustavolando</sub> | **6** | 133 | <sub>San José Costa Rica</sub> |
-| 697 | [Vladimir Ascencio](https://github.com/Ascencio7) <sub>&#64;Ascencio7</sub> | **6** | 116 | <sub>El Salvador</sub> |
+| 697 | [Vladimir Ascencio](https://github.com/Ascencio7) <sub>&#64;Ascencio7</sub> | **6** | 119 | <sub>El Salvador</sub> |
 | 698 | [Julio Avalos](https://github.com/JulioAvalos) <sub>&#64;JulioAvalos</sub> | **6** | 115 | <sub>El Salvador</sub> |
 | 699 | [calderonra](https://github.com/calderonra) <sub>&#64;calderonra</sub> | **6** | 97 | <sub>El Salvador</sub> |
 | 700 | [David Coreas](https://github.com/josuecorea5) <sub>&#64;josuecorea5</sub> | **6** | 93 | <sub>El Salvador</sub> |

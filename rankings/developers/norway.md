@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NO.json">JSON</a>
 
 </div>
 
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/mhjensen"><img src="https://avatars.githubusercontent.com/u/2732953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhjensen"><b>Morten Hjorth-Jensen</b></a><br><sub>&#64;mhjensen</sub></td>
-<td align="right"><b>707</b></td>
+<td align="right"><b>708</b></td>
 <td align="right">24</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -341,27 +341,27 @@
 <td align="right">46</td>
 <td><a href="https://github.com/webmaxru"><img src="https://avatars.githubusercontent.com/u/1560278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webmaxru"><b>Maxim Salnikov</b></a><br><sub>&#64;webmaxru</sub></td>
 <td align="right"><b>684</b></td>
-<td align="right">280</td>
+<td align="right">281</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto</sub></td>
 <td align="right"><b>677</b></td>
-<td align="right">628</td>
+<td align="right">629</td>
 <td><sub>Oslo</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/chrfalch"><img src="https://avatars.githubusercontent.com/u/875252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrfalch"><b>Christian Falch</b></a><br><sub>&#64;chrfalch</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">110</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/p01"><img src="https://avatars.githubusercontent.com/u/807202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p01"><b>Mathieu &#39;p01&#39; Henri</b></a><br><sub>&#64;p01</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">64</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -893,9 +893,9 @@
 | 251 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **162** | 163 | <sub>Bergen, Norway</sub> |
 | 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **162** | 154 | <sub>Norway</sub> |
 | 253 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **162** | 64 | <sub>Oslo</sub> |
-| 254 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **161** | 55 | <sub>Oslo, Norway</sub> |
-| 255 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **161** | 32 | <sub>Bergen, Norway</sub> |
-| 256 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **160** | 62 | <sub>Oslo</sub> |
+| 254 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
+| 255 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **161** | 55 | <sub>Oslo, Norway</sub> |
+| 256 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **161** | 32 | <sub>Bergen, Norway</sub> |
 | 257 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **160** | 32 | <sub>Trondheim</sub> |
 | 258 | [Alfred Bratterud](https://github.com/alfreb) <sub>&#64;alfreb</sub> | **160** | 28 | <sub>Oslo, Norway</sub> |
 | 259 | [Mustafa Gezen](https://github.com/mstg) <sub>&#64;mstg</sub> | **159** | 95 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,502 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,571 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

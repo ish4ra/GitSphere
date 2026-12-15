@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>728</b></td>
 <td align="right">440</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/DiogoRibeiro7"><img src="https://avatars.githubusercontent.com/u/15965640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoRibeiro7"><b>Diogo Ribeiro</b></a><br><sub>&#64;DiogoRibeiro7</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>662</b></td>
 <td align="right">249</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/codebuil"><img src="https://avatars.githubusercontent.com/u/112607693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebuil"><b>&#91;email&#93;</b></a><br><sub>&#64;codebuil</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">257</td>
 <td><sub>lisbon portugal</sub></td>
 </tr>
@@ -762,8 +762,8 @@
 | 128 | [Thibault Houdon](https://github.com/ThibH) <sub>&#64;ThibH</sub> | **312** | 28 | <sub>Portugal</sub> |
 | 129 | [Rui Lopes](https://github.com/rgl) <sub>&#64;rgl</sub> | **310** | 597 | <sub>Lisbon, Portugal</sub> |
 | 130 | [miguelpruivo](https://github.com/miguelpruivo) <sub>&#64;miguelpruivo</sub> | **309** | 51 | <sub>Portugal</sub> |
-| 131 | [Gonçalo Sá](https://github.com/GNSPS) <sub>&#64;GNSPS</sub> | **305** | 34 | <sub>Portugal</sub> |
-| 132 | [João Nuno Carvalho](https://github.com/joaocarvalhoopen) <sub>&#64;joaocarvalhoopen</sub> | **304** | 315 | <sub>Portugal - Lisbon</sub> |
+| 131 | [João Nuno Carvalho](https://github.com/joaocarvalhoopen) <sub>&#64;joaocarvalhoopen</sub> | **304** | 315 | <sub>Portugal - Lisbon</sub> |
+| 132 | [Gonçalo Sá](https://github.com/GNSPS) <sub>&#64;GNSPS</sub> | **304** | 34 | <sub>Portugal</sub> |
 | 133 | [Rogério Vicente](https://github.com/rogeriopvl) <sub>&#64;rogeriopvl</sub> | **303** | 109 | <sub>Lisbon, Portugal</sub> |
 | 134 | [Rizo](https://github.com/rizo) <sub>&#64;rizo</sub> | **302** | 250 | <sub>Porto, Portugal</sub> |
 | 135 | [Ricardo Mendes](https://github.com/locks) <sub>&#64;locks</sub> | **301** | 44 | <sub>Porto, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,461 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 1,544 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

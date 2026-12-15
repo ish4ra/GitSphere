@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 136</sub> | <a href="../contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 62</sub></a> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 136</sub> | <a href="../contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 63</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AX.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/rahulwagh"><img src="https://avatars.githubusercontent.com/u/6808425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulwagh"><b>Rahul Wagh</b></a><br><sub>&#64;rahulwagh</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">65</td>
+<td align="right"><b>633</b></td>
+<td align="right">70</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>

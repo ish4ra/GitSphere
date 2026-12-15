@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
 
 </div>
 
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Sreekanth Harigovindan](https://github.com/aiqualitylab) <sub>&#64;aiqualitylab</sub> | **99** | 12 | <sub>Estonia</sub> |
-| 102 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **97** | 77 | <sub>Tallinn, Estonia (EET, UTC +2 h…</sub> |
-| 103 | [Asko Nõmm](https://github.com/askonomm) <sub>&#64;askonomm</sub> | **96** | 59 | <sub>Tallinn, Estonia</sub> |
+| 101 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **97** | 77 | <sub>Tallinn, Estonia (EET, UTC +2 h…</sub> |
+| 102 | [Asko Nõmm](https://github.com/askonomm) <sub>&#64;askonomm</sub> | **96** | 59 | <sub>Tallinn, Estonia</sub> |
+| 103 | [Sreekanth Harigovindan](https://github.com/aiqualitylab) <sub>&#64;aiqualitylab</sub> | **95** | 12 | <sub>Estonia</sub> |
 | 104 | [Kiur Jullis](https://github.com/77ccreed) <sub>&#64;77ccreed</sub> | **94** | 24 | <sub>Estonia</sub> |
 | 105 | [Paul Grau](https://github.com/graup) <sub>&#64;graup</sub> | **93** | 101 | <sub>Tallinn, Estonia</sub> |
 | 106 | [GNAQ](https://github.com/GNAQ) <sub>&#64;GNAQ</sub> | **93** | 8 | <sub>Tallinn, Estonia</sub> |
@@ -940,7 +940,7 @@
 | 298 | [Gamal Elkoumy](https://github.com/Elkoumy) <sub>&#64;Elkoumy</sub> | **42** | 62 | <sub>Estonia</sub> |
 | 299 | [M. Hamit YANIK](https://github.com/hamityanik) <sub>&#64;hamityanik</sub> | **42** | 15 | <sub>Tallinn, Estonia</sub> |
 | 300 | [Raivo Kolde](https://github.com/raivokolde) <sub>&#64;raivokolde</sub> | **42** | 14 | <sub>Tartu, Estonia</sub> |
-| 301 | [SHA-666-NÆÜLLED](https://github.com/Fato07) <sub>&#64;Fato07</sub> | **41** | 143 | <sub>Tallinn, Estonia</sub> |
+| 301 | [SHA-666-NÆÜLLED](https://github.com/Fato07) <sub>&#64;Fato07</sub> | **41** | 147 | <sub>Tallinn, Estonia</sub> |
 | 302 | [Ashfaq Hussain Ahmed](https://github.com/ashfaqshuvo007) <sub>&#64;ashfaqshuvo007</sub> | **41** | 105 | <sub>Tartu, Estonia</sub> |
 | 303 | [Mihkel Sokk](https://github.com/msokk) <sub>&#64;msokk</sub> | **41** | 64 | <sub>Tallinn, Estonia</sub> |
 | 304 | [Andres Jaan Tack](https://github.com/ajtack) <sub>&#64;ajtack</sub> | **41** | 33 | <sub>Tallinn, Estonia</sub> |

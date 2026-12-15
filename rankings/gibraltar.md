@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/android-app"><b>ivpn/android-app</b></a><br><sub>Official IVPN Android app</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">80</td>
 <td>C</td>
 </tr>
@@ -739,7 +739,7 @@
 | Vue | 6 | █▉ | 315 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 740 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
-| C | 3 | ▉ | 950 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
+| C | 3 | ▉ | 949 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
 | Swift | 3 | ▉ | 679 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
 | Shell | 3 | ▉ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
 | CSS | 3 | ▉ | 157 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,16 +360,16 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/ElaAdmin"><b>puikinsh/ElaAdmin</b></a><br><sub>A clean &amp; completely free Bootstrap 5 admin dashboard template</sub></td>
+<td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/srtdash-admin-dashboard"><b>puikinsh/srtdash-admin-dashboard</b></a><br><sub>Free Bootstrap 5.3.8 admin dashboard template for crypto and finance SaaS</sub></td>
 <td align="right"><b>516</b></td>
-<td align="right">337</td>
+<td align="right">257</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/srtdash-admin-dashboard"><b>puikinsh/srtdash-admin-dashboard</b></a><br><sub>Free Bootstrap 5.3.8 admin dashboard template for crypto and finance SaaS</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">257</td>
+<td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/ElaAdmin"><b>puikinsh/ElaAdmin</b></a><br><sub>A clean &amp; completely free Bootstrap 5 admin dashboard template</sub></td>
+<td align="right"><b>515</b></td>
+<td align="right">337</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -54,7 +54,7 @@ GitHub Markdown cannot sort tables, so each useful ordering is its own page. Pic
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/8161064?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/saberzero1"><b>Emile Bangma</b></a> <sub>&#64;saberzero1</sub> | <b>287,649</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/1006477?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/felixonmars"><b>Felix Yan</b></a> <sub>&#64;felixonmars</sub> | <b>231,618</b> | 🇨🇳 <a href="../contributors/china.md">China</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/276020288?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a> <sub>&#64;Dippp10-ally</sub> | <b>228,742</b> | 🇴🇲 <a href="../contributors/oman.md">Oman</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="../contributors/ghana.md">Ghana</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/105989347?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/RensithUdara"><b>Rensith Udara Gonalagoda</b></a> <sub>&#64;RensithUdara</sub> | <b>193,622</b> | 🇱🇰 <a href="../contributors/sri-lanka.md">Sri Lanka</a> |
 
 
 ---

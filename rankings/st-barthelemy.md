@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 19</sub> | <a href="./developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 20</sub> | <a href="./developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BL.json">JSON</a>
 
 </div>
 
@@ -94,62 +94,69 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/bambinafrankriver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambinafrankriver/bambinafrankriver"><b>bambinafrankriver/bambinafrankriver</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/amazingpinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amazingpinkpiggys/amazingpinkpiggys"><b>amazingpinkpiggys/amazingpinkpiggys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/cadiou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cadiou/testGH"><b>cadiou/testGH</b></a></td>
+<td><img src="https://github.com/bambinafrankriver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambinafrankriver/bambinafrankriver"><b>bambinafrankriver/bambinafrankriver</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/cadiou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cadiou/testGH"><b>cadiou/testGH</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/Hackteam-Red.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hackteam-Red/nikki-ai-cli-assistent"><b>Hackteam-Red/nikki-ai-cli-assistent</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/malmesbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malmesbourne/malmesbourne"><b>malmesbourne/malmesbourne</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Moxxie-GIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moxxie-GIT/devismaker-LAPELEC"><b>Moxxie-GIT/devismaker-LAPELEC</b></a><br><sub>Créateur de devis importable sur Esabora pour LAPELEC.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Moxxie-GIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moxxie-GIT/PrefixBlock"><b>Moxxie-GIT/PrefixBlock</b></a><br><sub>small app for myself mainly used to block spoofed international numbers from spamming me</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/Moxxie-GIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moxxie-GIT/ProtoPI"><b>Moxxie-GIT/ProtoPI</b></a><br><sub>Protogen software for Raspberry Pi 4, with adafruit RGB bonnet and 64x32 matrix HUB75 pannels</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/sandstormundead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandstormundead/sandstormundead"><b>sandstormundead/sandstormundead</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/tonyshuzhi666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonyshuzhi666/booking_script"><b>tonyshuzhi666/booking&#95;script</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -161,17 +168,17 @@
 ## 🧩 By language
 
 <details>
-<summary><b>7 languages</b> — led by No language detected (7 repositories)</summary>
+<summary><b>7 languages</b> — led by No language detected (8 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 7 | ████████ | 5 | #3 <a href="https://github.com/Hackteam-Red/Hackteam-Red-Public">Hackteam-Red/Hackteam-Red-Public</a> |
-| Python | 5 | █████▊ | 5 | #1 <a href="https://github.com/Hackteam-Red/redteam-ai-benchmark">Hackteam-Red/redteam-ai-benchmark</a> |
-| PHP | 3 | ███▍ | 5 | #2 <a href="https://github.com/cadiou/vizrt">cadiou/vizrt</a> |
-| PowerShell | 1 | █▏ | 2 | #4 <a href="https://github.com/Hackteam-Red/thc-scalpel">Hackteam-Red/thc-scalpel</a> |
-| C | 1 | █▏ | 1 | #7 <a href="https://github.com/Hackteam-Red/bl00dym4ry">Hackteam-Red/bl00dym4ry</a> |
-| Kotlin | 1 | █▏ | 0 | #16 <a href="https://github.com/Moxxie-GIT/PrefixBlock">Moxxie-GIT/PrefixBlock</a> |
-| Shell | 1 | █▏ | 0 | #13 <a href="https://github.com/Hackteam-Red/nikki-ai-cli-assistent">Hackteam-Red/nikki-ai-cli-assistent</a> |
+| No language detected | 8 | ████████ | 5 | #3 <a href="https://github.com/Hackteam-Red/Hackteam-Red-Public">Hackteam-Red/Hackteam-Red-Public</a> |
+| Python | 5 | █████ | 5 | #1 <a href="https://github.com/Hackteam-Red/redteam-ai-benchmark">Hackteam-Red/redteam-ai-benchmark</a> |
+| PHP | 3 | ███ | 5 | #2 <a href="https://github.com/cadiou/vizrt">cadiou/vizrt</a> |
+| PowerShell | 1 | █ | 2 | #4 <a href="https://github.com/Hackteam-Red/thc-scalpel">Hackteam-Red/thc-scalpel</a> |
+| C | 1 | █ | 1 | #7 <a href="https://github.com/Hackteam-Red/bl00dym4ry">Hackteam-Red/bl00dym4ry</a> |
+| Kotlin | 1 | █ | 0 | #17 <a href="https://github.com/Moxxie-GIT/PrefixBlock">Moxxie-GIT/PrefixBlock</a> |
+| Shell | 1 | █ | 0 | #14 <a href="https://github.com/Hackteam-Red/nikki-ai-cli-assistent">Hackteam-Red/nikki-ai-cli-assistent</a> |
 
 </details>
 
@@ -180,8 +187,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
-- 4 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 20 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 02 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

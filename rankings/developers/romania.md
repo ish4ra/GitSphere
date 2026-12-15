@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/eddyb"><img src="https://avatars.githubusercontent.com/u/77424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddyb"><b>Eduard-Mihai Burtescu</b></a><br><sub>&#64;eddyb</sub></td>
-<td align="right"><b>762</b></td>
+<td align="right"><b>763</b></td>
 <td align="right">109</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/lazarnarcis"><img src="https://avatars.githubusercontent.com/u/82839799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarnarcis"><b>Narcis Lazăr</b></a><br><sub>&#64;lazarnarcis</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>606</b></td>
 <td align="right">47</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -500,16 +500,16 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ibrahimgunduz34"><img src="https://avatars.githubusercontent.com/u/1161927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimgunduz34"><b>İbrahim Gündüz</b></a><br><sub>&#64;ibrahimgunduz34</sub></td>
+<td><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristicretu"><b>Cristian Crețu</b></a><br><sub>&#64;cristicretu</sub></td>
 <td align="right"><b>284</b></td>
-<td align="right">75</td>
+<td align="right">187</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristicretu"><b>Cristian Crețu</b></a><br><sub>&#64;cristicretu</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">187</td>
+<td><a href="https://github.com/ibrahimgunduz34"><img src="https://avatars.githubusercontent.com/u/1161927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimgunduz34"><b>İbrahim Gündüz</b></a><br><sub>&#64;ibrahimgunduz34</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">75</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -1013,11 +1013,11 @@
 | 371 | [Veronica Mihai](https://github.com/VeronicaM) <sub>&#64;VeronicaM</sub> | **63** | 74 | <sub>Bucharest, Romania</sub> |
 | 372 | [Dan Farcas](https://github.com/dmfarcas) <sub>&#64;dmfarcas</sub> | **63** | 60 | <sub>Romania</sub> |
 | 373 | [Alexu](https://github.com/alexugthub) <sub>&#64;alexugthub</sub> | **63** | 26 | <sub>Romania</sub> |
-| 374 | [Ioan Popovici](https://github.com/Ioan-Popovici) <sub>&#64;Ioan-Popovici</sub> | **63** | 0 | <sub>Sibiu, Romania</sub> |
-| 375 | [Lucian Radu Teodorescu](https://github.com/lucteo) <sub>&#64;lucteo</sub> | **63** | 0 | <sub>Cluj-Napoca</sub> |
-| 376 | [Petru Isfan](https://github.com/petruisfan) <sub>&#64;petruisfan</sub> | **63** | 0 | <sub>Timisoara, RO</sub> |
-| 377 | [Razvan Dimescu](https://github.com/razvandimescu) <sub>&#64;razvandimescu</sub> | **62** | 29 | <sub>Craiova, Romania</sub> |
-| 378 | [Péter Pandula](https://github.com/pandulapeter) <sub>&#64;pandulapeter</sub> | **62** | 18 | <sub>Cluj-Napoca</sub> |
+| 374 | [Péter Pandula](https://github.com/pandulapeter) <sub>&#64;pandulapeter</sub> | **63** | 18 | <sub>Cluj-Napoca</sub> |
+| 375 | [Ioan Popovici](https://github.com/Ioan-Popovici) <sub>&#64;Ioan-Popovici</sub> | **63** | 0 | <sub>Sibiu, Romania</sub> |
+| 376 | [Lucian Radu Teodorescu](https://github.com/lucteo) <sub>&#64;lucteo</sub> | **63** | 0 | <sub>Cluj-Napoca</sub> |
+| 377 | [Petru Isfan](https://github.com/petruisfan) <sub>&#64;petruisfan</sub> | **63** | 0 | <sub>Timisoara, RO</sub> |
+| 378 | [Razvan Dimescu](https://github.com/razvandimescu) <sub>&#64;razvandimescu</sub> | **62** | 29 | <sub>Craiova, Romania</sub> |
 | 379 | [Adrian Vladu](https://github.com/ader1990) <sub>&#64;ader1990</sub> | **61** | 216 | <sub>Timisoara, Romania</sub> |
 | 380 | [Andrei Hrs](https://github.com/andreihrs) <sub>&#64;andreihrs</sub> | **61** | 50 | <sub>Romania</sub> |
 | 381 | [Codrin Iftimie](https://github.com/codrin-iftimie) <sub>&#64;codrin-iftimie</sub> | **61** | 48 | <sub>Iasi, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,458 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 1,566 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

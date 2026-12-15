@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -501,14 +501,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">80</td>
 <td>Typst</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/mattenarle10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattenarle10/markamd"><b>mattenarle10/markamd</b></a><br><sub>local-first markdown editor with live preview, reading mode, diagrams, themes, and context bundles.</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/guerzon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guerzon/vaultwarden"><b>guerzon/vaultwarden</b></a><br><sub>Helm chart for Vaultwarden, the (unofficial) Bitwarden-compatible server written in Rust</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">122</td>
+<td>Go Template</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/johndavedecano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johndavedecano/laragym"><b>johndavedecano/laragym</b></a><br><sub>A laravel gym management system</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">195</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jayehernandez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jayehernandez/letra-extension"><b>jayehernandez/letra-extension</b></a><br><sub>Passively learn a new language every time you open a new tab</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">265</td>
 <td>SCSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/yulz008.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yulz008/GOLD_ORB"><b>yulz008/GOLD&#95;ORB</b></a><br><sub>Open Range Breakout Expert Advisor for XAUUSD (GOLD)</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">112</td>
-<td>MQL5</td>
 </tr>
 </tbody>
 </table>
@@ -755,10 +755,10 @@
 | QML | 1 | ▌ | 783 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 630 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
-| Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Typst | 1 | ▌ | 520 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #73 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
-| SCSS | 1 | ▌ | 363 | #99 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
-| MQL5 | 1 | ▌ | 358 | #100 <a href="https://github.com/yulz008/GOLD_ORB">yulz008/GOLD&#95;ORB</a> |
+| Go Template | 1 | ▌ | 368 | #98 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
+| SCSS | 1 | ▌ | 363 | #100 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
 
 </details>
 
@@ -767,8 +767,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 358 stars; 150 attributed candidates are tracked.
-- 84 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 363 stars; 150 attributed candidates are tracked.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

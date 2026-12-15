@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 694</sub> | <a href="../contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 694</sub> | <a href="../contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>694</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>694</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon</sub></td>
-<td align="right"><b>609</b></td>
+<td align="right"><b>610</b></td>
 <td align="right">2</td>
 <td><sub>𝚟𝚒𝚎𝚝&gt;𝚜𝚊𝚏𝚎; 𝚙𝚕𝚜 𝚍𝚘𝚗𝚝 𝚌𝚘𝚙𝚢 𝚖�…</sub></td>
 </tr>
@@ -769,7 +769,7 @@
 | 135 | [Maxdevlao](https://github.com/Maxdevlao) <sub>&#64;Maxdevlao</sub> | **4** | 11 | <sub>Vientiane</sub> |
 | 136 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **4** | 10 | <sub>Vientiane</sub> |
 | 137 | [long &#39;jack&#39;](https://github.com/longlongneck) <sub>&#64;longlongneck</sub> | **4** | 10 | <sub>laos</sub> |
-| 138 | [LOYSURYYA&#95;Punh](https://github.com/PPunh) <sub>&#64;PPunh</sub> | **4** | 9 | <sub>Vientiane,Lao</sub> |
+| 138 | [LOYSURYYA&#95;Punh](https://github.com/PPunh) <sub>&#64;PPunh</sub> | **4** | 10 | <sub>Vientiane,Lao</sub> |
 | 139 | [PANE99](https://github.com/ffff3450) <sub>&#64;ffff3450</sub> | **4** | 8 | <sub>Laos</sub> |
 | 140 | [Vorlavoud](https://github.com/vorlavoudketthongsy) <sub>&#64;vorlavoudketthongsy</sub> | **4** | 8 | <sub>Laos</sub> |
 | 141 | [AT](https://github.com/a-digital-gh) <sub>&#64;a-digital-gh</sub> | **4** | 7 | <sub>Vientiane, Laos</sub> |

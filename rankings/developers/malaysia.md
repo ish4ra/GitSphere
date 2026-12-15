@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -835,12 +835,12 @@
 | 201 | [Zi Nean Teoh](https://github.com/zineanteoh) <sub>&#64;zineanteoh</sub> | **100** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 202 | [Tian Fengshou](https://github.com/TianFengshou) <sub>&#64;TianFengshou</sub> | **99** | 55 | <sub>Johor Bahru, Johor, Malaysia</sub> |
 | 203 | [wolfyxbt](https://github.com/wolfyxbt) <sub>&#64;wolfyxbt</sub> | **99** | 28 | <sub>Malaysia</sub> |
-| 204 | [(Holloway) Chew, Kean Ho](https://github.com/hollowaykeanho) <sub>&#64;hollowaykeanho</sub> | **99** | 13 | <sub>Malaysia, South East Asia</sub> |
-| 205 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 80 | <sub>Penang, Malaysia</sub> |
-| 206 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **98** | 70 | <sub>Malaysia</sub> |
-| 207 | [dark-warlord14](https://github.com/dark-warlord14) <sub>&#64;dark-warlord14</sub> | **98** | 33 | <sub>Malaysia</sub> |
-| 208 | [Clarence K](https://github.com/clarencelol) <sub>&#64;clarencelol</sub> | **97** | 75 | <sub>UniMAP, Malaysia</sub> |
-| 209 | [Dabi](https://github.com/g3nj1z) <sub>&#64;g3nj1z</sub> | **97** | 4 | <sub>Malaysia</sub> |
+| 204 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 80 | <sub>Penang, Malaysia</sub> |
+| 205 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **98** | 70 | <sub>Malaysia</sub> |
+| 206 | [dark-warlord14](https://github.com/dark-warlord14) <sub>&#64;dark-warlord14</sub> | **98** | 33 | <sub>Malaysia</sub> |
+| 207 | [Clarence K](https://github.com/clarencelol) <sub>&#64;clarencelol</sub> | **97** | 75 | <sub>UniMAP, Malaysia</sub> |
+| 208 | [Dabi](https://github.com/g3nj1z) <sub>&#64;g3nj1z</sub> | **97** | 4 | <sub>Malaysia</sub> |
+| 209 | [(Holloway) Chew, Kean Ho](https://github.com/hollowaykeanho) <sub>&#64;hollowaykeanho</sub> | **96** | 13 | <sub>Malaysia, South East Asia</sub> |
 | 210 | [Gan Jun Kai](https://github.com/jk-gan) <sub>&#64;jk-gan</sub> | **94** | 116 | <sub>Malaysia</sub> |
 | 211 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **94** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 212 | [longyap](https://github.com/longyap) <sub>&#64;longyap</sub> | **93** | 115 | <sub>Malaysia</sub> |
@@ -1000,7 +1000,7 @@
 | 358 | [Tan Jun Liang](https://github.com/poig) <sub>&#64;poig</sub> | **58** | 26 | <sub>Malaysia</sub> |
 | 359 | [TensorFlow &amp; Deep Learning Malaysia](https://github.com/tensorflowmy) <sub>&#64;tensorflowmy</sub> | **58** | 15 | <sub>Malaysia</sub> |
 | 360 | [Tee Jian Wei](https://github.com/Jian0518) <sub>&#64;Jian0518</sub> | **58** | 10 | <sub>Malaysia</sub> |
-| 361 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 280 | <sub>Selangor, Malaysia</sub> |
+| 361 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 282 | <sub>Selangor, Malaysia</sub> |
 | 362 | [Joel](https://github.com/joevo2) <sub>&#64;joevo2</sub> | **57** | 86 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 363 | [Sam Suresh](https://github.com/sam-suresh) <sub>&#64;sam-suresh</sub> | **57** | 63 | <sub>Malaysia</sub> |
 | 364 | [Alie Pratama](https://github.com/aliepratama) <sub>&#64;aliepratama</sub> | **57** | 54 | <sub>Penang, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,304 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 1,429 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

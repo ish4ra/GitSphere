@@ -5,7 +5,7 @@
 "country": {"code":"GU","name":"Guam","slug":"guam"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":13,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":2,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":34,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTAyNDA2MzE=","name":"Accidental-Woman-Public","nameWithOwner":"ThaumX/Accidental-Woman-Public","url":"https://github.com/ThaumX/Accidental-Woman-Public","description":"A text-based adult game.","stars":13,"forks":3,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-11-10T11:38:19Z","pushedAt":"2021-09-15T00:07:27Z","archived":false,"owner":{"login":"ThaumX","name":"ThaumX","type":"User","url":"https://github.com/ThaumX","location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNjM1MTM2Nzc=","name":"BuildVariantMapsDemo","nameWithOwner":"Disav0wed/BuildVariantMapsDemo","url":"https://github.com/Disav0wed/BuildVariantMapsDemo","description":"Implementation of Huawei & Google Maps on single codebase by using build variants.","stars":8,"forks":1,"primaryLanguage":"Kotlin","license":null,"createdAt":"2020-05-13T03:17:53Z","pushedAt":"2021-03-04T12:47:16Z","archived":false,"owner":{"login":"Disav0wed","name":"Ibrahim R Serpici","type":"User","url":"https://github.com/Disav0wed","location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJIKsdQ","name":"SimpleChattyBot","nameWithOwner":"AlfredoLondono/SimpleChattyBot","url":"https://github.com/AlfredoLondono/SimpleChattyBot","description":"Simply Chatty Bot project done on https://hyperskills.org","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2023-03-11T09:04:20Z","pushedAt":"2023-03-11T09:21:18Z","archived":false,"owner":{"login":"AlfredoLondono","name":"Alfredo Londono","type":"User","url":"https://github.com/AlfredoLondono","location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOJIhRXA","name":"TicTacToe","nameWithOwner":"AlfredoLondono/TicTacToe","url":"https://github.com/AlfredoLondono/TicTacToe","description":"Simple Tic Tac Toe game with i/o that I made with hyperskills.org","stars":0,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2023-03-12T11:11:11Z","pushedAt":"2023-03-12T11:12:15Z","archived":false,"owner":{"login":"AlfredoLondono","name":"Alfredo Londono","type":"User","url":"https://github.com/AlfredoLondono","location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "0b4cd91bda636876",
-"updatedAt": "2026-12-15T13:30:13.183Z",
+"contentHash": "81472c660ae909b4",
+"updatedAt": "2026-12-15T14:12:31.475Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T13:30:13.183Z"
+"generatedAt": "2026-12-15T14:12:31.475Z"
 }

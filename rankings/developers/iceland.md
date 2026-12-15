@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/eggchann"><img src="https://avatars.githubusercontent.com/u/228252054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eggchann"><b>eggchann</b></a><br><sub>&#64;eggchann</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">0</td>
 <td><sub>docks / party island / pmoon area</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/cola-addict"><img src="https://avatars.githubusercontent.com/u/231642402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cola-addict"><b>‧₊˚ ᕼᗩᑎᗩKO-Kᑌᑎ ˚₊‧ ౨ৎ ˚₊‧꒰ა❤︎໒꒱ ‧₊˚ ౨ৎ</b></a><br><sub>&#64;cola-addict</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>616</b></td>
 <td align="right">1</td>
 <td><sub>➟ Im mostly on my island, though every now and…</sub></td>
 </tr>
@@ -101,8 +101,8 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/skippadonn"><img src="https://avatars.githubusercontent.com/u/214052626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skippadonn"><b>. ˘˘ ოυֹׅn ݁⏔</b></a><br><sub>&#64;skippadonn</sub></td>
-<td align="right"><b>602</b></td>
+<td><a href="https://github.com/skippadonn"><img src="https://avatars.githubusercontent.com/u/214052626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skippadonn"><b>🦔 ოυֹׅn ݁⏔</b></a><br><sub>&#64;skippadonn</sub></td>
+<td align="right"><b>605</b></td>
 <td align="right">10</td>
 <td><sub>bakery , sonic area , island , docs</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **88** | 75 | <sub>Iceland</sub> |
 | 106 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **88** | 44 | <sub>Iceland</sub> |
 | 107 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **88** | 0 | <sub>Monkey Island</sub> |
-| 108 | [FollowMeYouDo](https://github.com/followfemale) <sub>&#64;followfemale</sub> | **86** | 0 | <sub>The Territory of Christmas Isla…</sub> |
+| 108 | [FollowMeYouDo](https://github.com/followfemale) <sub>&#64;followfemale</sub> | **85** | 0 | <sub>The Territory of Christmas Isla…</sub> |
 | 109 | [Anthony Clark](https://github.com/driftingly) <sub>&#64;driftingly</sub> | **84** | 0 | <sub>Vancouver Island</sub> |
 | 110 | [Hobert Desager](https://github.com/cryptodiamond) <sub>&#64;cryptodiamond</sub> | **82** | 1 | <sub>iceland</sub> |
 | 111 | [Bruno Ghisi](https://github.com/brunogh) <sub>&#64;brunogh</sub> | **82** | 0 | <sub>Florianópolis - Silicon Island</sub> |
@@ -1103,7 +1103,7 @@
 | 461 | [Hafsteinn Fannar](https://github.com/haffi13) <sub>&#64;haffi13</sub> | **10** | 1 | <sub>Iceland</sub> |
 | 462 | [Thorlakur Ludviksson](https://github.com/thorri) <sub>&#64;thorri</sub> | **10** | 0 | <sub>Reykjavik, Iceland</sub> |
 | 463 | [Hannes Baldursson](https://github.com/hannson) <sub>&#64;hannson</sub> | **9** | 104 | <sub>Iceland</sub> |
-| 464 | [Einar Valur Aðalsteinsson](https://github.com/fizk) <sub>&#64;fizk</sub> | **9** | 87 | <sub>Reykjavik, Iceland</sub> |
+| 464 | [Einar Valur Aðalsteinsson](https://github.com/fizk) <sub>&#64;fizk</sub> | **9** | 88 | <sub>Reykjavik, Iceland</sub> |
 | 465 | [Benedikt Hólm Þórðarson](https://github.com/benedikthth) <sub>&#64;benedikthth</sub> | **9** | 49 | <sub>Iceland</sub> |
 | 466 | [Gbit](https://github.com/gbit-is) <sub>&#64;gbit-is</sub> | **9** | 47 | <sub>Reykjavik, Iceland</sub> |
 | 467 | [Sindri Þór Stefánsson](https://github.com/sindri55) <sub>&#64;sindri55</sub> | **9** | 35 | <sub>Iceland</sub> |

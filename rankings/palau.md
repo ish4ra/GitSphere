@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 70</sub> | <a href="./developers/palau.md">👥<br><sub>Developers</sub><br><sub>🟡 17</sub></a> | <a href="./contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 77</sub> | <a href="./developers/palau.md">👥<br><sub>Developers</sub><br><sub>🟡 17</sub></a> | <a href="./contributors/palau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>70</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
 
 </div>
 
@@ -199,314 +199,363 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/3ngineglobal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ngineglobal/.github"><b>3ngineglobal/.github</b></a></td>
+<td><img src="https://github.com/1CherryCandy1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1CherryCandy1/lwan"><b>1CherryCandy1/lwan</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/bcys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcys/bcys.github.io"><b>bcys/bcys.github.io</b></a><br><sub>alone</sub></td>
+<td><img src="https://github.com/1CherryCandy1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1CherryCandy1/mojito"><b>1CherryCandy1/mojito</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/bcys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcys/Learn_Note-"><b>bcys/Learn&#95;Note-</b></a><br><sub>Daily Record</sub></td>
+<td><img src="https://github.com/1CherryCandy1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1CherryCandy1/rcm"><b>1CherryCandy1/rcm</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/CMPUT301F25chicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CMPUT301F25chicks/.github"><b>CMPUT301F25chicks/.github</b></a></td>
+<td><img src="https://github.com/1CherryCandy1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1CherryCandy1/swipebox"><b>1CherryCandy1/swipebox</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/CMPUT301F25chicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CMPUT301F25chicks/lab-04"><b>CMPUT301F25chicks/lab-04</b></a><br><sub>baby shark</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/courteousgold.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/courteousgold/courteousgold"><b>courteousgold/courteousgold</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/3ngineglobal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ngineglobal/.github"><b>3ngineglobal/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">31</td>
+<td><img src="https://github.com/bcys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcys/bcys.github.io"><b>bcys/bcys.github.io</b></a><br><sub>alone</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
 <td align="right">32</td>
-<td><img src="https://github.com/dohrnii-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dohrnii-dev/DHN-V2-Logo"><b>dohrnii-dev/DHN-V2-Logo</b></a><br><sub>This Repo is only for the New DHN V2 Logo</sub></td>
+<td><img src="https://github.com/bcys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcys/Learn_Note-"><b>bcys/Learn&#95;Note-</b></a><br><sub>Daily Record</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/dohrnii-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dohrnii-dev/Dohrnii_token_project"><b>dohrnii-dev/Dohrnii&#95;token&#95;project</b></a></td>
+<td><img src="https://github.com/CMPUT301F25chicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CMPUT301F25chicks/.github"><b>CMPUT301F25chicks/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>TypeScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice"><b>Dohrnii-Labs/Academy-Backoffice</b></a></td>
+<td><img src="https://github.com/CMPUT301F25chicks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CMPUT301F25chicks/lab-04"><b>CMPUT301F25chicks/lab-04</b></a><br><sub>baby shark</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/Academy-Mobile-App"><b>Dohrnii-Labs/Academy-Mobile-App</b></a></td>
+<td><img src="https://github.com/courteousgold.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/courteousgold/courteousgold"><b>courteousgold/courteousgold</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/DohrniiAcademyBackoffice"><b>Dohrnii-Labs/DohrniiAcademyBackoffice</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/DohrniiAcademyMobile"><b>Dohrnii-Labs/DohrniiAcademyMobile</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/fatobeedeepee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatobeedeepee/fatobeedeepee"><b>fatobeedeepee/fatobeedeepee</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/dohrnii-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dohrnii-dev/DHN-V2-Logo"><b>dohrnii-dev/DHN-V2-Logo</b></a><br><sub>This Repo is only for the New DHN V2 Logo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">37</td>
+<td><img src="https://github.com/dohrnii-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dohrnii-dev/Dohrnii_token_project"><b>dohrnii-dev/Dohrnii&#95;token&#95;project</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice"><b>Dohrnii-Labs/Academy-Backoffice</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">39</td>
-<td><img src="https://github.com/GonnaGiveYouUp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GonnaGiveYouUp/wireframe"><b>GonnaGiveYouUp/wireframe</b></a></td>
+<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/Academy-Mobile-App"><b>Dohrnii-Labs/Academy-Mobile-App</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/DohrniiAcademyBackoffice"><b>Dohrnii-Labs/DohrniiAcademyBackoffice</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Dohrnii-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dohrnii-Labs/DohrniiAcademyMobile"><b>Dohrnii-Labs/DohrniiAcademyMobile</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/fatobeedeepee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatobeedeepee/fatobeedeepee"><b>fatobeedeepee/fatobeedeepee</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/GonnaGiveYouUp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GonnaGiveYouUp/boot2docker"><b>GonnaGiveYouUp/boot2docker</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/GonnaGiveYouUp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GonnaGiveYouUp/regenerator"><b>GonnaGiveYouUp/regenerator</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/GonnaGiveYouUp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GonnaGiveYouUp/scikit-learn"><b>GonnaGiveYouUp/scikit-learn</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/GonnaGiveYouUp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GonnaGiveYouUp/wireframe"><b>GonnaGiveYouUp/wireframe</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/ArrayAndArrayList"><b>jbalbalosa/ArrayAndArrayList</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">48</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/ArrayExercises"><b>jbalbalosa/ArrayExercises</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">49</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/ArrayList-2"><b>jbalbalosa/ArrayList-2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">50</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/ArrayListChallenge"><b>jbalbalosa/ArrayListChallenge</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">51</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/ArrayReferences"><b>jbalbalosa/ArrayReferences</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">52</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/BillsBurgerChallenge"><b>jbalbalosa/BillsBurgerChallenge</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">53</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/CompositionBedroom"><b>jbalbalosa/CompositionBedroom</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">54</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/CompositionChallenge"><b>jbalbalosa/CompositionChallenge</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">55</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/CompositionChallengeTim"><b>jbalbalosa/CompositionChallengeTim</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">56</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/ComputerFactory"><b>jbalbalosa/ComputerFactory</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">57</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/EagleReportToolRapid_2024"><b>jbalbalosa/EagleReportToolRapid&#95;2024</b></a><br><sub>Eagle Report Tool for Eagle Epicor Software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">58</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/Encapsulation"><b>jbalbalosa/Encapsulation</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024: Encapsulation Demonstration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">59</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/EncapsulationChallenge"><b>jbalbalosa/EncapsulationChallenge</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024: oop, encapsulation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">60</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/EncapsulationChallengeTim"><b>jbalbalosa/EncapsulationChallengeTim</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">61</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/EncapsulationExercise"><b>jbalbalosa/EncapsulationExercise</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">62</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/MultipleArrays"><b>jbalbalosa/MultipleArrays</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/Packages"><b>jbalbalosa/Packages</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">64</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/Polymorphism"><b>jbalbalosa/Polymorphism</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">65</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/PolymorphismExercise"><b>jbalbalosa/PolymorphismExercise</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">66</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/PoolArea"><b>jbalbalosa/PoolArea</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/SortedArray"><b>jbalbalosa/SortedArray</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">68</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/UsingArrays"><b>jbalbalosa/UsingArrays</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">69</td>
 <td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/VarArgs"><b>jbalbalosa/VarArgs</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">70</td>
 <td><img src="https://github.com/lustrecker-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lustrecker-lang/fwt-email-kit"><b>lustrecker-lang/fwt-email-kit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">71</td>
 <td><img src="https://github.com/nbaulesglobalsolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbaulesglobalsolutions/probable-potato"><b>nbaulesglobalsolutions/probable-potato</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Redacted85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-"><b>Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-</b></a><br><sub>//blinding speed solana tx&#39;s - money printer on steroids</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">73</td>
 <td><img src="https://github.com/rite-of-moloch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rite-of-moloch/.github"><b>rite-of-moloch/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">74</td>
 <td><img src="https://github.com/rite-of-moloch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1"><b>rite-of-moloch/RiteOfMoloch-v0.1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">75</td>
 <td><img src="https://github.com/rite-of-moloch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rite-of-moloch/rom-frontend"><b>rite-of-moloch/rom-frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">76</td>
 <td><img src="https://github.com/satosheetcorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satosheetcorp/satosheet"><b>satosheetcorp/satosheet</b></a><br><sub>satosheet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">77</td>
 <td><img src="https://github.com/tekinged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tekinged/.github"><b>tekinged/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -518,19 +567,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>9 languages</b> — led by Java (29 repositories)</summary>
+<summary><b>9 languages</b> — led by No language detected (35 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Java | 29 | ████████ | 7 | #3 <a href="https://github.com/CMPUT301F25chicks/chicks-events">CMPUT301F25chicks/chicks-events</a> |
-| No language detected | 28 | ███████▊ | 19 | #1 <a href="https://github.com/tekinged/missing">tekinged/missing</a> |
-| TypeScript | 3 | ▉ | 2 | #4 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v1.0">rite-of-moloch/RiteOfMoloch-v1.0</a> |
-| JavaScript | 3 | ▉ | 0 | #34 <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice">Dohrnii-Labs/Academy-Backoffice</a> |
+| No language detected | 35 | ████████ | 19 | #1 <a href="https://github.com/tekinged/missing">tekinged/missing</a> |
+| Java | 29 | ██████▋ | 7 | #3 <a href="https://github.com/CMPUT301F25chicks/chicks-events">CMPUT301F25chicks/chicks-events</a> |
+| TypeScript | 3 | ▋ | 2 | #4 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v1.0">rite-of-moloch/RiteOfMoloch-v1.0</a> |
+| JavaScript | 3 | ▋ | 0 | #38 <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice">Dohrnii-Labs/Academy-Backoffice</a> |
 | C# | 2 | ▌ | 1 | #7 <a href="https://github.com/jbalbalosa/JokesWebApp_">jbalbalosa/JokesWebApp&#95;</a> |
-| CSS | 2 | ▌ | 0 | #27 <a href="https://github.com/bcys/bcys.github.io">bcys/bcys.github.io</a> |
+| CSS | 2 | ▌ | 0 | #31 <a href="https://github.com/bcys/bcys.github.io">bcys/bcys.github.io</a> |
 | HTML | 1 | ▎ | 6 | #2 <a href="https://github.com/tekinged/tekinged.com">tekinged/tekinged.com</a> |
 | Visual Basic .NET | 1 | ▎ | 1 | #12 <a href="https://github.com/jbalbalosa/Surangel_and_Sons_ERT4">jbalbalosa/Surangel&#95;and&#95;Sons&#95;ERT4</a> |
-| Solidity | 1 | ▎ | 0 | #67 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1">rite-of-moloch/RiteOfMoloch-v0.1</a> |
+| Solidity | 1 | ▎ | 0 | #74 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1">rite-of-moloch/RiteOfMoloch-v0.1</a> |
 
 </details>
 
@@ -539,9 +588,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 70 attributed candidates are tracked.
-- 4 multi-repository owners are queued for expansion.
-- **Location discovery:** term 36 of 40 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 77 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
+- **Location discovery:** term 39 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

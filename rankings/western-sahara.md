@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;150 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;150 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EH.json">JSON</a>
 
 </div>
 
@@ -682,42 +682,42 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/ItsOnlySkilz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsOnlySkilz/reconnecting-websocket"><b>ItsOnlySkilz/reconnecting-websocket</b></a></td>
+<td><img src="https://github.com/ItsOnlySkilz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsOnlySkilz/caravel"><b>ItsOnlySkilz/caravel</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/kiberkingnicksari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiberkingnicksari/kiberkingnicksari"><b>kiberkingnicksari/kiberkingnicksari</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/ItsOnlySkilz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsOnlySkilz/reconnecting-websocket"><b>ItsOnlySkilz/reconnecting-websocket</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/leshiychester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leshiychester/leshiychester"><b>leshiychester/leshiychester</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/kiberkingnicksari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiberkingnicksari/kiberkingnicksari"><b>kiberkingnicksari/kiberkingnicksari</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/mBghost26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mBghost26/mBghost26"><b>mBghost26/mBghost26</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/leshiychester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leshiychester/leshiychester"><b>leshiychester/leshiychester</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/NajemeZaidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NajemeZaidan/NajemeZaidan"><b>NajemeZaidan/NajemeZaidan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/mBghost26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mBghost26/mBghost26"><b>mBghost26/mBghost26</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ob-aion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ob-aion/ob-aion"><b>ob-aion/ob-aion</b></a><br><sub>Profile</sub></td>
+<td><img src="https://github.com/NajemeZaidan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NajemeZaidan/NajemeZaidan"><b>NajemeZaidan/NajemeZaidan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 132 attributed candidates are tracked.
-- 7 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 133 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 35 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

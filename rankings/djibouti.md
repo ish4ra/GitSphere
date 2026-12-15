@@ -661,63 +661,63 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/ABASS10y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABASS10y/ABASS10-"><b>ABASS10y/ABASS10-</b></a></td>
+<td><img src="https://github.com/ABASS10y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABASS10y/ABASS-10-"><b>ABASS10y/ABASS-10-</b></a><br><sub>Bienvenue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/AbassO71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbassO71/Djibouti-Gis-Hotlink"><b>AbassO71/Djibouti-Gis-Hotlink</b></a><br><sub>Djibouti Gis Hotlink is aiming at the numerisation of GIS shapefiles. It is utilised in a various ways. Students, busin…</sub></td>
+<td><img src="https://github.com/ABASS10y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABASS10y/ABASS10-"><b>ABASS10y/ABASS10-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/AbassO71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbassO71/Djibouti-Gis-Hotlink"><b>AbassO71/Djibouti-Gis-Hotlink</b></a><br><sub>Djibouti Gis Hotlink is aiming at the numerisation of GIS shapefiles. It is utilised in a various ways. Students, busin…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Abdifatah-Abdilahi"><b>abdibogor/Abdifatah-Abdilahi</b></a><br><sub>All source from tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Accio-Code"><b>abdibogor/Accio-Code</b></a><br><sub>HTML5 and PHP and AngularJs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/advanced-node1"><b>abdibogor/advanced-node1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/advanced-node2"><b>abdibogor/advanced-node2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Alison"><b>abdibogor/Alison</b></a><br><sub>webdesign using html5 and css3 and Introduction to new features of Html5 and Web page Development and other</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/codedamn"><b>abdibogor/codedamn</b></a><br><sub>All source from tutorial</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/CodeTime"><b>abdibogor/CodeTime</b></a><br><sub>All Source from Tutorial</sub></td>
+<td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/codedamn"><b>abdibogor/codedamn</b></a><br><sub>All source from tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -745,7 +745,7 @@
 | C# | 1 | ▎ | 5 | #5 <a href="https://github.com/inamkhosa/csharpdiameterstack">inamkhosa/csharpdiameterstack</a> |
 | Astro | 1 | ▎ | 1 | #46 <a href="https://github.com/djiboutix/id-day">djiboutix/id-day</a> |
 | Java | 1 | ▎ | 1 | #30 <a href="https://github.com/inamkhosa/msrpstack">inamkhosa/msrpstack</a> |
-| Shell | 1 | ▎ | 0 | #96 <a href="https://github.com/abdibogor/advanced-node1">abdibogor/advanced-node1</a> |
+| Shell | 1 | ▎ | 0 | #97 <a href="https://github.com/abdibogor/advanced-node1">abdibogor/advanced-node1</a> |
 
 </details>
 
@@ -755,7 +755,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 31 multi-repository owners are queued for expansion.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** term 37 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

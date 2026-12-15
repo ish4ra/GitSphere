@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/dominica.md">👥<br><sub>Developers</sub><br><sub>🟢 91</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 38</sub> |
+| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/dominica.md">👥<br><sub>Developers</sub><br><sub>🟢 90</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 37</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
 
 </div>
 
@@ -332,15 +332,6 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/jeanmerkel037"><img src="https://avatars.githubusercontent.com/u/298612977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanmerkel037"><b>Luísa Oliva</b></a><br><sub>&#64;jeanmerkel037 · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/jules-attain"><img src="https://avatars.githubusercontent.com/u/328894328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jules-attain"><b>jules-attain</b></a><br><sub>&#64;jules-attain · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/kbcgroupsn22-byte"><img src="https://avatars.githubusercontent.com/u/248798587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbcgroupsn22-byte"><b>Kebe libasse</b></a><br><sub>&#64;kbcgroupsn22-byte · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/zekeriyacalisir38-code"><img src="https://avatars.githubusercontent.com/u/351568670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zekeriyacalisir38-code"><b>Uney Lim</b></a><br><sub>&#64;zekeriyacalisir38-code · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -416,7 +407,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 91 of 91 discovered developers (0 awaiting measurement).
+- **Measured:** 90 of 90 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 08 Dec 2026.

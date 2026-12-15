@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
 </div>
 
@@ -640,84 +640,84 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/MoteNakau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoteNakau/mhms-oral-screening"><b>MoteNakau/mhms-oral-screening</b></a><br><sub>MHMS Oral Health Screening Application - Kiribati Ministry of Health and Medical Services</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/.github"><b>PAJO-egg/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-analytics"><b>Sahur-PTU/sahur-analytics</b></a><br><sub>Sahur Analytics - программа отображающая актуальное время, пинг, инфо о диске и курсы валют. есть в консольном и оконно…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-chat"><b>Sahur-PTU/sahur-chat</b></a><br><sub>Консольный мессенджер, который позволяет вам: общаться, настраивать, и контролировать его как угодно. подключайте его к…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-system-1"><b>Sahur-PTU/sahur-system-1</b></a><br><sub>Автозапуск процессов с приколдесным меню, CLI управлением и записью сессий. Актуальные функции: открытие папок/файлов,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-timer"><b>Sahur-PTU/sahur-timer</b></a><br><sub>Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-ToDo"><b>Sahur-PTU/sahur-ToDo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/3dRenderPython"><b>truneosprinter/3dRenderPython</b></a><br><sub>Silly human tries to create 3d object on 2d screen (dumb ahh monkey)</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/aqa_pseudocode_ide"><b>truneosprinter/aqa&#95;pseudocode&#95;ide</b></a><br><sub>An IDE which has full support for the AQA Pseudocode language.</sub></td>
+<td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/3dRenderPython"><b>truneosprinter/3dRenderPython</b></a><br><sub>Silly human tries to create 3d object on 2d screen (dumb ahh monkey)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | HTML | 26 | ████████ | 3 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
 | No language detected | 22 | ██████▊ | 0 | #25 <a href="https://github.com/Aj-Kazza/skills-introduction-to-github">Aj-Kazza/skills-introduction-to-github</a> |
-| Python | 13 | ████ | 0 | #17 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
+| Python | 12 | ███▊ | 0 | #17 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
 | C | 9 | ██▊ | 4 | #7 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
 | JavaScript | 8 | ██▌ | 0 | #14 <a href="https://github.com/hellopir2/cc-mods">hellopir2/cc-mods</a> |
-| TypeScript | 7 | ██▏ | 0 | #38 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
+| TypeScript | 8 | ██▌ | 0 | #38 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
 | CMake | 5 | █▌ | 0 | #78 <a href="https://github.com/Minecraft-COMiC/-byteorder">Minecraft-COMiC/-byteorder</a> |
 | C# | 3 | ▉ | 4 | #2 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
 | Assembly | 2 | ▋ | 2 | #10 <a href="https://github.com/truneosprinter/snakeboot2">truneosprinter/snakeboot2</a> |
@@ -754,8 +754,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 127 attributed candidates are tracked.
-- 8 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 128 attributed candidates are tracked.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

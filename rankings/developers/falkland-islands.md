@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../falkland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 48</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| <a href="../falkland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 51</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

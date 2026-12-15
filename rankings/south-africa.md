@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ThaumRystra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumRystra/DiceCloud"><b>ThaumRystra/DiceCloud</b></a><br><sub>D&amp;D 5e digital character manager</sub></td>
-<td align="right"><b>522</b></td>
-<td align="right">137</td>
+<td align="right"><b>523</b></td>
+<td align="right">138</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/redrabbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redrabbit/git.limo"><b>redrabbit/git.limo</b></a><br><sub>A Git source code management tool powered by Elixir with easy installation &amp; high extensibility.</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">45</td>
 <td>Elixir</td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/django-wedding-website"><b>czue/django-wedding-website</b></a><br><sub>A django-powered wedding website and guest-management system</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">288</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><img src="https://github.com/Superbalist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Superbalist/laravel-google-cloud-storage"><b>Superbalist/laravel-google-cloud-storage</b></a> <sub>archived</sub><br><sub>A Google Cloud Storage filesystem for Laravel</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">139</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/django-wedding-website"><b>czue/django-wedding-website</b></a><br><sub>A django-powered wedding website and guest-management system</sub></td>
+<td align="right"><b>501</b></td>
+<td align="right">287</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -751,8 +751,8 @@
 | Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |
 | Lua | 1 | ▍ | 1.1k | #20 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
 | Scala | 1 | ▍ | 669 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
-| Vue | 1 | ▍ | 522 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
-| Elixir | 1 | ▍ | 513 | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
+| Vue | 1 | ▍ | 523 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
+| Elixir | 1 | ▍ | 512 | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Kotlin | 1 | ▍ | 433 | #74 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
 | Pascal | 1 | ▍ | 373 | #84 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
 | C++ | 1 | ▍ | 359 | #88 <a href="https://github.com/hfjooste/UltimateStarterKit">hfjooste/UltimateStarterKit</a> |

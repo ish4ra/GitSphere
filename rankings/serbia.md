@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 458</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 460</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
 <td align="right"><b>15,872</b></td>
-<td align="right">1,122</td>
+<td align="right">1,121</td>
 <td>Vim Script</td>
 </tr>
 <tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/s3rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s3rius/FastAPI-template"><b>s3rius/FastAPI-template</b></a><br><sub>Feature rich robust FastAPI template.</sub></td>
-<td align="right"><b>2,837</b></td>
-<td align="right">241</td>
+<td align="right"><b>2,836</b></td>
+<td align="right">242</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -123,22 +123,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>2,059</b></td>
+<td align="right"><b>2,060</b></td>
 <td align="right">142</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>1,992</b></td>
-<td align="right">91</td>
+<td align="right"><b>2,026</b></td>
+<td align="right">92</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/luka0x12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luka0x12/Lyra"><b>luka0x12/Lyra</b></a><br><sub>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…</sub></td>
-<td align="right"><b>1,988</b></td>
-<td align="right">250</td>
+<td align="right"><b>1,993</b></td>
+<td align="right">252</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,339</b></td>
+<td align="right"><b>1,340</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
-<td align="right"><b>952</b></td>
-<td align="right">102</td>
+<td align="right"><b>954</b></td>
+<td align="right">103</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/vpn-how-to"><b>ClusterM/vpn-how-to</b></a><br><sub>Максимально простые инструкции по созданию своего персонального VPN сервера</sub></td>
+<td align="right"><b>555</b></td>
+<td align="right">57</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/language-list"><b>umpirsky/language-list</b></a><br><sub>List of all languages with names and ISO 639-1 codes in all languages and all data formats.</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">218</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/vpn-how-to"><b>ClusterM/vpn-how-to</b></a><br><sub>Максимально простые инструкции по созданию своего персонального VPN сервера</sub></td>
-<td align="right"><b>554</b></td>
-<td align="right">57</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -746,7 +746,7 @@
 | PHP | 3 | █▍ | 5.3k | #10 <a href="https://github.com/orangehill/iseed">orangehill/iseed</a> |
 | C | 3 | █▍ | 4.3k | #12 <a href="https://github.com/gen2brain/raylib-go">gen2brain/raylib-go</a> |
 | HTML | 2 | █ | 5.8k | #4 <a href="https://github.com/umpirsky/country-list">umpirsky/country-list</a> |
-| Rust | 2 | █ | 5.3k | #7 <a href="https://github.com/pamburus/hl">pamburus/hl</a> |
+| Rust | 2 | █ | 5.4k | #7 <a href="https://github.com/pamburus/hl">pamburus/hl</a> |
 | Jupyter Notebook | 1 | ▌ | 1.9k | #19 <a href="https://github.com/Arturus/kaggle-web-traffic">Arturus/kaggle-web-traffic</a> |
 | SCSS | 1 | ▌ | 1.8k | #21 <a href="https://github.com/morhetz/gruvbox-contrib">morhetz/gruvbox-contrib</a> |
 | Common Lisp | 1 | ▌ | 1.5k | #27 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
-- 14 multi-repository owners are queued for expansion.
+- 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -126,7 +126,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Makmont"><img src="https://avatars.githubusercontent.com/u/111459362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makmont"><b>Magdiel Paz-Montiel</b></a><br><sub>&#64;Makmont · 1 followers</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

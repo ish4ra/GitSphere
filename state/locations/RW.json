@@ -6,9 +6,9 @@
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Rwanda","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:08.263Z","stats":{"splits":24,"leaves":23,"pages":47}},
+"active": {"term":"Rwanda","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:08.263Z","stats":{"splits":25,"leaves":24,"pages":52}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":71,"pages":47,"accounts":1341},
+"stats": {"requests":77,"pages":52,"accounts":1568},
 "updatedAt": "2026-11-24T01:09:08.263Z"
 }

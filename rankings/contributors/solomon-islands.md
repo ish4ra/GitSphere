@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 29</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 29</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai · 32 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">29</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/masachi"><img src="https://avatars.githubusercontent.com/u/16058804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masachi"><b>YukinoshitaKyaru</b></a><br><sub>&#64;masachi · 25 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">33</td>
@@ -79,20 +88,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai · 32 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">29</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><a href="https://github.com/h-a-s-k"><img src="https://avatars.githubusercontent.com/u/140975143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-a-s-k"><b>Hask</b></a><br><sub>&#64;h-a-s-k · 6 followers</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">32</td>
-<td align="right">1</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -299,11 +299,11 @@
 | 🥈 | [Aziel Douglas Orihao](https://github.com/ReversalRedGarnet) <sub>&#64;ReversalRedGarnet</sub> | **25** | #2 |
 | 🥉 | [Geolynx Saemane](https://github.com/M4573RLYNX) <sub>&#64;M4573RLYNX</sub> | **17** | #4 |
 | 4 | [Brandon Ryan Tupiti](https://github.com/b-tupiti) <sub>&#64;b-tupiti</sub> | **6** | #10 |
-| 5 | [YukinoshitaKyaru](https://github.com/masachi) <sub>&#64;masachi</sub> | **3** | #6 |
-| 6 | [Gary Grossmith](https://github.com/MilkMeat25) <sub>&#64;MilkMeat25</sub> | **2** | #5 |
-| 7 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **2** | #7 |
-| 8 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
-| 9 | [Hask](https://github.com/h-a-s-k) <sub>&#64;h-a-s-k</sub> | **1** | #8 |
+| 5 | [YukinoshitaKyaru](https://github.com/masachi) <sub>&#64;masachi</sub> | **3** | #7 |
+| 6 | [Hask](https://github.com/h-a-s-k) <sub>&#64;h-a-s-k</sub> | **3** | #8 |
+| 7 | [Gary Grossmith](https://github.com/MilkMeat25) <sub>&#64;MilkMeat25</sub> | **2** | #5 |
+| 8 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **2** | #6 |
+| 9 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
 | 10 | [SRL LOGISTICS &amp; HOLDINGS](https://github.com/srllogisticservices) <sub>&#64;srllogisticservices</sub> | **1** | #11 |
 
 </details>
@@ -314,7 +314,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Emerson Towne](https://github.com/lininn) <sub>&#64;lininn</sub> | **5** | #1 |
-| 🥈 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **3** | #7 |
+| 🥈 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **4** | #6 |
 | 🥉 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
 
 </details>
@@ -322,11 +322,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 93 of 96 discovered developers (3 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 96 of 96 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 35 of 37 in round 1.
+- **Location discovery:** round completed 15 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

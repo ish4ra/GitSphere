@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HlaingMinThan"><img src="https://avatars.githubusercontent.com/u/65280043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HlaingMinThan"><b>Hlaing Min Than(Faizal)</b></a><br><sub>&#64;HlaingMinThan</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">178</td>
 <td><sub>Yangon,Myanmar</sub></td>
 </tr>
@@ -995,28 +995,28 @@
 | 353 | [San Pyae Lin](https://github.com/sanpyaelin) <sub>&#64;sanpyaelin</sub> | **16** | 8 | <sub>Yangon, Myanmar</sub> |
 | 354 | [Aung Myint Myat](https://github.com/AungMyintMyat-30) <sub>&#64;AungMyintMyat-30</sub> | **16** | 4 | <sub>Yangon, Myanmar</sub> |
 | 355 | [KoZawMin](https://github.com/kzml2850) <sub>&#64;kzml2850</sub> | **16** | 1 | <sub>Myanmar</sub> |
-| 356 | [Ko Phyo](https://github.com/myohanhtet) <sub>&#64;myohanhtet</sub> | **15** | 76 | <sub>Yangon,Myanmar</sub> |
-| 357 | [Myat Thu](https://github.com/myat90thu) <sub>&#64;myat90thu</sub> | **15** | 68 | <sub>Myanmar</sub> |
-| 358 | [Khine Zin (Kai)](https://github.com/Khinexin) <sub>&#64;Khinexin</sub> | **15** | 62 | <sub>Myanmar</sub> |
-| 359 | [hwaung](https://github.com/kokim2022) <sub>&#64;kokim2022</sub> | **15** | 56 | <sub>Yangon, Myanmar</sub> |
-| 360 | [Khin Thandar Nwet](https://github.com/khin-thandar-nwet) <sub>&#64;khin-thandar-nwet</sub> | **15** | 49 | <sub>Yangon, Myanmar</sub> |
-| 361 | [Ken Nebula](https://github.com/hnineiphyu-ken) <sub>&#64;hnineiphyu-ken</sub> | **15** | 35 | <sub>Yangon, Myanmar</sub> |
-| 362 | [Kyawminn Khant](https://github.com/kyawminnkhant) <sub>&#64;kyawminnkhant</sub> | **15** | 34 | <sub>Mandalay, Myanmar</sub> |
-| 363 | [Thet Htar Thu Zar](https://github.com/Thet-Htar-Thu-Zar) <sub>&#64;Thet-Htar-Thu-Zar</sub> | **15** | 32 | <sub>Yangon, Myanmar</sub> |
-| 364 | [Kaung Htet](https://github.com/KaungHtet21) <sub>&#64;KaungHtet21</sub> | **15** | 26 | <sub>Myanmar</sub> |
-| 365 | [Min Thit Tun](https://github.com/minthittun) <sub>&#64;minthittun</sub> | **15** | 26 | <sub>Myanmar</sub> |
-| 366 | [Lakyar](https://github.com/lakyar) <sub>&#64;lakyar</sub> | **15** | 25 | <sub>Myanmar</sub> |
-| 367 | [Sai Thi Han](https://github.com/SaiThihan) <sub>&#64;SaiThihan</sub> | **15** | 24 | <sub>Taunggyi,Myanmar</sub> |
-| 368 | [Kyaw San Win](https://github.com/kyawsanwin) <sub>&#64;kyawsanwin</sub> | **15** | 20 | <sub>Myanmar</sub> |
-| 369 | [Wai Yan Linn](https://github.com/ducothepaladin) <sub>&#64;ducothepaladin</sub> | **15** | 14 | <sub>Yangon/Myanmar</sub> |
-| 370 | [WhiteGold](https://github.com/09768065) <sub>&#64;09768065</sub> | **15** | 11 | <sub>Myanmar</sub> |
-| 371 | [Myat Noe Oo](https://github.com/myatnoeoo001) <sub>&#64;myatnoeoo001</sub> | **15** | 10 | <sub>Tatkon ,Mandalay ,Myanmar</sub> |
-| 372 | [Khant Kyaw Khaung](https://github.com/achilles288) <sub>&#64;achilles288</sub> | **15** | 8 | <sub>Yangon, Myanmar</sub> |
-| 373 | [Htet Arkar Kyaw](https://github.com/Luminous152) <sub>&#64;Luminous152</sub> | **15** | 8 | <sub>North Dagon,Yangon,Myanmar</sub> |
-| 374 | [Ko Ko Naing](https://github.com/Ko-kn3t) <sub>&#64;Ko-kn3t</sub> | **15** | 4 | <sub>Myanmar</sub> |
-| 375 | [Ko Ko Htike Aung](https://github.com/KokoHtikeaung) <sub>&#64;KokoHtikeaung</sub> | **15** | 3 | <sub>Yangon, Myanmar</sub> |
-| 376 | [Kaung Khant Ko Ko Han (Kent)](https://github.com/DrKaung-Khant-Ko-Ko-Han) <sub>&#64;DrKaung-Khant-Ko-Ko-Han</sub> | **14** | 178 | <sub>Burma</sub> |
-| 377 | [Htet Oo Wai Yan](https://github.com/sc3p73r-it) <sub>&#64;sc3p73r-it</sub> | **14** | 154 | <sub>Myanmar</sub> |
+| 356 | [Htet Oo Wai Yan](https://github.com/sc3p73r-it) <sub>&#64;sc3p73r-it</sub> | **15** | 154 | <sub>Myanmar</sub> |
+| 357 | [Ko Phyo](https://github.com/myohanhtet) <sub>&#64;myohanhtet</sub> | **15** | 76 | <sub>Yangon,Myanmar</sub> |
+| 358 | [Myat Thu](https://github.com/myat90thu) <sub>&#64;myat90thu</sub> | **15** | 68 | <sub>Myanmar</sub> |
+| 359 | [Khine Zin (Kai)](https://github.com/Khinexin) <sub>&#64;Khinexin</sub> | **15** | 62 | <sub>Myanmar</sub> |
+| 360 | [hwaung](https://github.com/kokim2022) <sub>&#64;kokim2022</sub> | **15** | 56 | <sub>Yangon, Myanmar</sub> |
+| 361 | [Khin Thandar Nwet](https://github.com/khin-thandar-nwet) <sub>&#64;khin-thandar-nwet</sub> | **15** | 49 | <sub>Yangon, Myanmar</sub> |
+| 362 | [Ken Nebula](https://github.com/hnineiphyu-ken) <sub>&#64;hnineiphyu-ken</sub> | **15** | 35 | <sub>Yangon, Myanmar</sub> |
+| 363 | [Kyawminn Khant](https://github.com/kyawminnkhant) <sub>&#64;kyawminnkhant</sub> | **15** | 34 | <sub>Mandalay, Myanmar</sub> |
+| 364 | [Thet Htar Thu Zar](https://github.com/Thet-Htar-Thu-Zar) <sub>&#64;Thet-Htar-Thu-Zar</sub> | **15** | 32 | <sub>Yangon, Myanmar</sub> |
+| 365 | [Kaung Htet](https://github.com/KaungHtet21) <sub>&#64;KaungHtet21</sub> | **15** | 26 | <sub>Myanmar</sub> |
+| 366 | [Min Thit Tun](https://github.com/minthittun) <sub>&#64;minthittun</sub> | **15** | 26 | <sub>Myanmar</sub> |
+| 367 | [Lakyar](https://github.com/lakyar) <sub>&#64;lakyar</sub> | **15** | 25 | <sub>Myanmar</sub> |
+| 368 | [Sai Thi Han](https://github.com/SaiThihan) <sub>&#64;SaiThihan</sub> | **15** | 24 | <sub>Taunggyi,Myanmar</sub> |
+| 369 | [Kyaw San Win](https://github.com/kyawsanwin) <sub>&#64;kyawsanwin</sub> | **15** | 20 | <sub>Myanmar</sub> |
+| 370 | [Wai Yan Linn](https://github.com/ducothepaladin) <sub>&#64;ducothepaladin</sub> | **15** | 14 | <sub>Yangon/Myanmar</sub> |
+| 371 | [WhiteGold](https://github.com/09768065) <sub>&#64;09768065</sub> | **15** | 11 | <sub>Myanmar</sub> |
+| 372 | [Myat Noe Oo](https://github.com/myatnoeoo001) <sub>&#64;myatnoeoo001</sub> | **15** | 10 | <sub>Tatkon ,Mandalay ,Myanmar</sub> |
+| 373 | [Khant Kyaw Khaung](https://github.com/achilles288) <sub>&#64;achilles288</sub> | **15** | 8 | <sub>Yangon, Myanmar</sub> |
+| 374 | [Htet Arkar Kyaw](https://github.com/Luminous152) <sub>&#64;Luminous152</sub> | **15** | 8 | <sub>North Dagon,Yangon,Myanmar</sub> |
+| 375 | [Ko Ko Naing](https://github.com/Ko-kn3t) <sub>&#64;Ko-kn3t</sub> | **15** | 4 | <sub>Myanmar</sub> |
+| 376 | [Ko Ko Htike Aung](https://github.com/KokoHtikeaung) <sub>&#64;KokoHtikeaung</sub> | **15** | 3 | <sub>Yangon, Myanmar</sub> |
+| 377 | [Kaung Khant Ko Ko Han (Kent)](https://github.com/DrKaung-Khant-Ko-Ko-Han) <sub>&#64;DrKaung-Khant-Ko-Ko-Han</sub> | **14** | 178 | <sub>Burma</sub> |
 | 378 | [May](https://github.com/Tr-May) <sub>&#64;Tr-May</sub> | **14** | 78 | <sub>Myanmar</sub> |
 | 379 | [myominhtoo](https://github.com/mmhtoo) <sub>&#64;mmhtoo</sub> | **14** | 42 | <sub>Yangon/Myanmar</sub> |
 | 380 | [Arkar Mann Aung](https://github.com/arkarMannAung) <sub>&#64;arkarMannAung</sub> | **14** | 40 | <sub>yangon, myanmar</sub> |

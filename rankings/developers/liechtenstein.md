@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 288</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 84</sub></a> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 288</sub> | <a href="../contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>288</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>288</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LI.json">JSON</a>
 
 </div>
 
@@ -395,87 +395,87 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/anondotli"><img src="https://avatars.githubusercontent.com/u/250000431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anondotli"><b>anon.li</b></a><br><sub>&#64;anondotli</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">34</td>
+<td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/tpcgold"><img src="https://avatars.githubusercontent.com/u/66625570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpcgold"><b>Goldener Stefan</b></a><br><sub>&#64;tpcgold</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">19</td>
 <td><sub>Schaan</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/imjokey"><img src="https://avatars.githubusercontent.com/u/71683988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imjokey"><b>Jokey</b></a><br><sub>&#64;imjokey</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">18</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/H0walD"><img src="https://avatars.githubusercontent.com/u/7295144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H0walD"><b>H0walD</b></a><br><sub>&#64;H0walD</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/502BadGatewayFL"><img src="https://avatars.githubusercontent.com/u/195455464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/502BadGatewayFL"><b>502 Bad Gateway</b></a><br><sub>&#64;502BadGatewayFL</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/yohami"><img src="https://avatars.githubusercontent.com/u/12057409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yohami"><b>Yohami</b></a><br><sub>&#64;yohami</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Sandokan-CH"><img src="https://avatars.githubusercontent.com/u/117186466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sandokan-CH"><b>Sandro Giallella</b></a><br><sub>&#64;Sandokan-CH</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>9492 Eschen, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/LabelsCoin"><img src="https://avatars.githubusercontent.com/u/42442523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LabelsCoin"><b>LabelsCoin</b></a><br><sub>&#64;LabelsCoin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Kirchstrasse 39, 9490 Vaduz, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/meretracz"><img src="https://avatars.githubusercontent.com/u/136455609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meretracz"><b>Meret</b></a><br><sub>&#64;meretracz</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Elysiox"><img src="https://avatars.githubusercontent.com/u/51864368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elysiox"><b>Elysiox</b></a><br><sub>&#64;Elysiox</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/hkoestin"><img src="https://avatars.githubusercontent.com/u/13849875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkoestin"><b>Harald Koestinger</b></a><br><sub>&#64;hkoestin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/hemi86"><img src="https://avatars.githubusercontent.com/u/1104712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hemi86"><b>Michael Helmberger</b></a><br><sub>&#64;hemi86</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>Schaan</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/anondotli"><img src="https://avatars.githubusercontent.com/u/250000431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anondotli"><b>anon.li</b></a><br><sub>&#64;anondotli</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 19</sub> | <a href="./developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | <a href="./contributors/norfolk-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 23</sub> | <a href="./developers/norfolk-island.md">👥<br><sub>Developers</sub><br><sub>🟢 6</sub></a> | <a href="./contributors/norfolk-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NF.json">JSON</a>
 
 </div>
 
@@ -150,7 +150,35 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/Specularpota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Specularpota/nodeclub"><b>Specularpota/nodeclub</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Specularpota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Specularpota/rtop"><b>Specularpota/rtop</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/Specularpota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Specularpota/sketch-data-populator"><b>Specularpota/sketch-data-populator</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/Specularpota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Specularpota/snabbt.js"><b>Specularpota/snabbt.js</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Specularpota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Specularpota/vim"><b>Specularpota/vim</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -161,16 +189,16 @@
 ## 🧩 By language
 
 <details>
-<summary><b>6 languages</b> — led by C++ (5 repositories)</summary>
+<summary><b>6 languages</b> — led by No language detected (9 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C++ | 5 | ████████ | 9 | #1 <a href="https://github.com/FoxerMoxer/Helltaker-PSP">FoxerMoxer/Helltaker-PSP</a> |
-| No language detected | 5 | ████████ | 0 | #11 <a href="https://github.com/lemonthebestolob/lemonthebestolob">lemonthebestolob/lemonthebestolob</a> |
-| Python | 5 | ████████ | 0 | #5 <a href="https://github.com/MoreChickenDelivered/binance_caller">MoreChickenDelivered/binance&#95;caller</a> |
-| TypeScript | 2 | ███▎ | 0 | #12 <a href="https://github.com/mark-ssd/claude-code-brain">mark-ssd/claude-code-brain</a> |
-| Shell | 1 | █▋ | 1 | #4 <a href="https://github.com/mark-ssd/uncensored-local-agent">mark-ssd/uncensored-local-agent</a> |
-| JavaScript | 1 | █▋ | 0 | #14 <a href="https://github.com/mark-ssd/lastclock.io">mark-ssd/lastclock.io</a> |
+| No language detected | 9 | ████████ | 0 | #11 <a href="https://github.com/lemonthebestolob/lemonthebestolob">lemonthebestolob/lemonthebestolob</a> |
+| C++ | 5 | ████▌ | 9 | #1 <a href="https://github.com/FoxerMoxer/Helltaker-PSP">FoxerMoxer/Helltaker-PSP</a> |
+| Python | 5 | ████▌ | 0 | #5 <a href="https://github.com/MoreChickenDelivered/binance_caller">MoreChickenDelivered/binance&#95;caller</a> |
+| TypeScript | 2 | █▊ | 0 | #12 <a href="https://github.com/mark-ssd/claude-code-brain">mark-ssd/claude-code-brain</a> |
+| Shell | 1 | ▉ | 1 | #4 <a href="https://github.com/mark-ssd/uncensored-local-agent">mark-ssd/uncensored-local-agent</a> |
+| JavaScript | 1 | ▉ | 0 | #14 <a href="https://github.com/mark-ssd/lastclock.io">mark-ssd/lastclock.io</a> |
 
 </details>
 
@@ -179,8 +207,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
-- 3 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 23 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

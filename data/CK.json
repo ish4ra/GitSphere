@@ -5,7 +5,7 @@
 "country": {"code":"CK","name":"Cook Islands","slug":"cook-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":6,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":1,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPdcFZA","name":"fatality-source-fixed","nameWithOwner":"cacamelio/fatality-source-fixed","url":"https://github.com/cacamelio/fatality-source-fixed","description":null,"stars":24,"forks":7,"primaryLanguage":"C++","license":null,"createdAt":"2025-08-13T17:06:13Z","pushedAt":"2026-07-12T08:58:29Z","archived":false,"owner":{"login":"cacamelio","name":null,"type":"User","url":"https://github.com/cacamelio","location":"Aitutaki, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOQH61eA","name":"contrib-pool-3-694","nameWithOwner":"kortizol2/contrib-pool-3-694","url":"https://github.com/kortizol2/contrib-pool-3-694","description":"Auto-generated repo for contributions","stars":5,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-23T16:49:23Z","pushedAt":"2025-10-23T16:52:01Z","archived":false,"owner":{"login":"kortizol2","name":"Joshua Harris","type":"User","url":"https://github.com/kortizol2","location":"North Megantown, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGYg_9g","name":"dots_bebe","nameWithOwner":"Jasielprogramador/dots_bebe","url":"https://github.com/Jasielprogramador/dots_bebe","description":null,"stars":0,"forks":0,"primaryLanguage":"Shell","license":null,"createdAt":"2021-11-15T17:30:29Z","pushedAt":"2021-11-15T17:49:11Z","archived":false,"owner":{"login":"Jasielprogramador","name":"Asier","type":"User","url":"https://github.com/Jasielprogramador","location":"Islas cook","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"R_kgDOHFRRCg","name":"euskera_presentazioa","nameWithOwner":"Jasielprogramador/euskera_presentazioa","url":"https://github.com/Jasielprogramador/euskera_presentazioa","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-03-29T05:05:01Z","pushedAt":"2022-03-29T05:05:14Z","archived":false,"owner":{"login":"Jasielprogramador","name":"Asier","type":"User","url":"https://github.com/Jasielprogramador","location":"Islas cook","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "15450c7a3703e1fa",
-"updatedAt": "2026-12-15T13:30:13.183Z",
+"contentHash": "17b9f51d83b5876a",
+"updatedAt": "2026-12-15T14:12:31.475Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-15T13:30:13.183Z"
+"generatedAt": "2026-12-15T14:12:31.475Z"
 }

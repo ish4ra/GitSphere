@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 729</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 57</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 729</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 63</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>729</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>729</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
 
 </div>
 
@@ -255,30 +255,30 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/GuilleFerres"><img src="https://avatars.githubusercontent.com/u/76900122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilleFerres"><b>Guillermo Ferres</b></a><br><sub>&#64;GuilleFerres</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">60</td>
-<td><sub>Granada</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/miguelposadas"><img src="https://avatars.githubusercontent.com/u/43543275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelposadas"><b>Miguel Ángel Posadas</b></a><br><sub>&#64;miguelposadas</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">2</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/harvestcore"><img src="https://avatars.githubusercontent.com/u/22531231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harvestcore"><b>Ángel Gómez</b></a><br><sub>&#64;harvestcore</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">56</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/pilarnavarro"><img src="https://avatars.githubusercontent.com/u/32315195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pilarnavarro"><b>Pilar</b></a><br><sub>&#64;pilarnavarro</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">26</td>
+<td><sub>Granada</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/GuilleFerres"><img src="https://avatars.githubusercontent.com/u/76900122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilleFerres"><b>Guillermo Ferres</b></a><br><sub>&#64;GuilleFerres</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">60</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>

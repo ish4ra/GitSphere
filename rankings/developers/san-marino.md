@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/simooooone"><img src="https://avatars.githubusercontent.com/u/926141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simooooone"><b>Simos</b></a><br><sub>&#64;simooooone</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>

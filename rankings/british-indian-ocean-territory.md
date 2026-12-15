@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 89</sub> | <a href="./developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | <a href="./contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 92</sub> | <a href="./developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | <a href="./contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;343 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;343 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
 
 </div>
 
@@ -409,237 +409,258 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/ObsoleteForma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObsoleteForma/mysql"><b>ObsoleteForma/mysql</b></a></td>
+<td><img src="https://github.com/ObsoleteForma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObsoleteForma/accounting.js"><b>ObsoleteForma/accounting.js</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/onsecurityorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onsecurityorg/clientapp-releases"><b>onsecurityorg/clientapp-releases</b></a></td>
+<td><img src="https://github.com/ObsoleteForma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObsoleteForma/cpython"><b>ObsoleteForma/cpython</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/rondaskeletik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rondaskeletik/rondaskeletik"><b>rondaskeletik/rondaskeletik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/ObsoleteForma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObsoleteForma/gorethink"><b>ObsoleteForma/gorethink</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/stackermanbaflocer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackermanbaflocer/stackermanbaflocer"><b>stackermanbaflocer/stackermanbaflocer</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/ObsoleteForma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObsoleteForma/mysql"><b>ObsoleteForma/mysql</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/pdf"><b>txdywy/pdf</b></a></td>
+<td><img src="https://github.com/onsecurityorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onsecurityorg/clientapp-releases"><b>onsecurityorg/clientapp-releases</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/prompt_samples"><b>txdywy/prompt&#95;samples</b></a></td>
+<td><img src="https://github.com/rondaskeletik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rondaskeletik/rondaskeletik"><b>rondaskeletik/rondaskeletik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/ror"><b>txdywy/ror</b></a><br><sub>learn ruby and rails</sub></td>
+<td><img src="https://github.com/stackermanbaflocer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackermanbaflocer/stackermanbaflocer"><b>stackermanbaflocer/stackermanbaflocer</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/sc5"><b>txdywy/sc5</b></a></td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/pdf"><b>txdywy/pdf</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/scitock"><b>txdywy/scitock</b></a><br><sub>scitock</sub></td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/prompt_samples"><b>txdywy/prompt&#95;samples</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/Sites"><b>txdywy/Sites</b></a><br><sub>Django learning</sub></td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/ror"><b>txdywy/ror</b></a><br><sub>learn ruby and rails</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/smash"><b>txdywy/smash</b></a><br><sub>Hack with SMASH</sub></td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/sc5"><b>txdywy/sc5</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/scitock"><b>txdywy/scitock</b></a><br><sub>scitock</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/Sites"><b>txdywy/Sites</b></a><br><sub>Django learning</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/smash"><b>txdywy/smash</b></a><br><sub>Hack with SMASH</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/ssr"><b>txdywy/ssr</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/stellar"><b>txdywy/stellar</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/TestImageLoader"><b>txdywy/TestImageLoader</b></a><br><sub>测试Android平台上的各个图片加载框架</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/titanic"><b>txdywy/titanic</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/try_git"><b>txdywy/try&#95;git</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/ttt"><b>txdywy/ttt</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/txdywy"><b>txdywy/txdywy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/txdywy.github.io"><b>txdywy/txdywy.github.io</b></a><br><sub>blog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/voicekey"><b>txdywy/voicekey</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/wellbore"><b>txdywy/wellbore</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/wiki20"><b>txdywy/wiki20</b></a><br><sub>turbogears 1.5</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/xrs"><b>txdywy/xrs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/txdywy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/txdywy/yy"><b>txdywy/yy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/.github"><b>Vitorlas-Devs/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/futar-docs"><b>Vitorlas-Devs/futar-docs</b></a><br><sub>Ez a futár feladat leírása + általános cuccok</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/futar-frontend"><b>Vitorlas-Devs/futar-frontend</b></a><br><sub>Vue frontend a futár feladathoz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/futar-nodejs"><b>Vitorlas-Devs/futar-nodejs</b></a><br><sub>Typescript megoldása a futár feladatnak</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/notes"><b>Vitorlas-Devs/notes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/proxy-server"><b>Vitorlas-Devs/proxy-server</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/TravelAgency"><b>Vitorlas-Devs/TravelAgency</b></a><br><sub>side project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Vitorlas-Devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vitorlas-Devs/txt-to-anki"><b>Vitorlas-Devs/txt-to-anki</b></a><br><sub>Case Study #1: How to learn Jogiismereteket without actually studying</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/WaterCompanyY10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaterCompanyY10/watercompany"><b>WaterCompanyY10/watercompany</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Wejang-Health-Care.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wejang-Health-Care/WWH-Wejang-Inc"><b>Wejang-Health-Care/WWH-Wejang-Inc</b></a><br><sub>World Wide Health Care: Wejang Inc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -651,37 +672,36 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (26 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 26 | ████████ | 106 | #2 <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation">LixvYang/Writing-a-Interpreter-in-Go-Tr…</a> |
-| Go | 16 | ████▉ | 28 | #6 <a href="https://github.com/LixvYang/polymarket-sdk-go">LixvYang/polymarket-sdk-go</a> |
-| Python | 12 | ███▊ | 5 | #12 <a href="https://github.com/txdywy/toptoon">txdywy/toptoon</a> |
-| Java | 6 | █▉ | 20 | #3 <a href="https://github.com/3rd-Stage-ACP-SUE-ABH/Java-Rasterizer">3rd-Stage-ACP-SUE-ABH/Java-Rasterizer</a> |
-| JavaScript | 5 | █▌ | 22 | #4 <a href="https://github.com/txdywy/ubuntu_vpn">txdywy/ubuntu&#95;vpn</a> |
-| Shell | 5 | █▌ | 5 | #31 <a href="https://github.com/LixvYang/selefra-terraform-provider-akamai">LixvYang/selefra-terraform-provider-aka…</a> |
-| TypeScript | 4 | █▎ | 147 | #1 <a href="https://github.com/silkjs/tedis">silkjs/tedis</a> |
-| C++ | 2 | ▋ | 2 | #37 <a href="https://github.com/LixvYang/TinySTL">LixvYang/TinySTL</a> |
-| Rust | 2 | ▋ | 2 | #14 <a href="https://github.com/LixvYang/mixin-sdk-rs">LixvYang/mixin-sdk-rs</a> |
-| Vue | 2 | ▋ | 2 | #22 <a href="https://github.com/LixvYang/fluxor-governance-ui">LixvYang/fluxor-governance-ui</a> |
-| HTML | 2 | ▋ | 1 | #30 <a href="https://github.com/LixvYang/RumPassBuild">LixvYang/RumPassBuild</a> |
-| Jupyter Notebook | 2 | ▋ | 0 | #68 <a href="https://github.com/txdywy/stellar">txdywy/stellar</a> |
+| No language detected | 29 | ████████ | 106 | #2 <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation">LixvYang/Writing-a-Interpreter-in-Go-Tr…</a> |
+| Go | 16 | ████▍ | 28 | #6 <a href="https://github.com/LixvYang/polymarket-sdk-go">LixvYang/polymarket-sdk-go</a> |
+| Python | 12 | ███▎ | 5 | #12 <a href="https://github.com/txdywy/toptoon">txdywy/toptoon</a> |
+| Java | 6 | █▋ | 20 | #3 <a href="https://github.com/3rd-Stage-ACP-SUE-ABH/Java-Rasterizer">3rd-Stage-ACP-SUE-ABH/Java-Rasterizer</a> |
+| JavaScript | 5 | █▍ | 22 | #4 <a href="https://github.com/txdywy/ubuntu_vpn">txdywy/ubuntu&#95;vpn</a> |
+| Shell | 5 | █▍ | 5 | #31 <a href="https://github.com/LixvYang/selefra-terraform-provider-akamai">LixvYang/selefra-terraform-provider-aka…</a> |
+| TypeScript | 4 | █▏ | 147 | #1 <a href="https://github.com/silkjs/tedis">silkjs/tedis</a> |
+| C++ | 2 | ▌ | 2 | #37 <a href="https://github.com/LixvYang/TinySTL">LixvYang/TinySTL</a> |
+| Rust | 2 | ▌ | 2 | #14 <a href="https://github.com/LixvYang/mixin-sdk-rs">LixvYang/mixin-sdk-rs</a> |
+| Vue | 2 | ▌ | 2 | #22 <a href="https://github.com/LixvYang/fluxor-governance-ui">LixvYang/fluxor-governance-ui</a> |
+| HTML | 2 | ▌ | 1 | #30 <a href="https://github.com/LixvYang/RumPassBuild">LixvYang/RumPassBuild</a> |
+| Jupyter Notebook | 2 | ▌ | 0 | #71 <a href="https://github.com/txdywy/stellar">txdywy/stellar</a> |
 | C# | 1 | ▎ | 2 | #16 <a href="https://github.com/Vitorlas-Devs/friendli-or-angri">Vitorlas-Devs/friendli-or-angri</a> |
 | Ruby | 1 | ▎ | 1 | #41 <a href="https://github.com/txdywy/sample_app">txdywy/sample&#95;app</a> |
-| CSS | 1 | ▎ | 0 | #74 <a href="https://github.com/txdywy/txdywy.github.io">txdywy/txdywy.github.io</a> |
+| CSS | 1 | ▎ | 0 | #77 <a href="https://github.com/txdywy/txdywy.github.io">txdywy/txdywy.github.io</a> |
 | Solidity | 1 | ▎ | 0 | #49 <a href="https://github.com/ALGOBLOCKS/algoblocks-genesis-config">ALGOBLOCKS/algoblocks-genesis-config</a> |
-| Swift | 1 | ▎ | 0 | #75 <a href="https://github.com/txdywy/voicekey">txdywy/voicekey</a> |
+| Swift | 1 | ▎ | 0 | #78 <a href="https://github.com/txdywy/voicekey">txdywy/voicekey</a> |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 89 attributed candidates are tracked.
-- 3 multi-repository owners are queued for expansion.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Cutoff:** the last listed repository has 0 stars; 92 attributed candidates are tracked.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

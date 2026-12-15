@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 44</sub> | <a href="../contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟢 15</sub></a> |
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 43</sub> | <a href="../contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟢 15</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
 
 </div>
 
@@ -213,118 +213,111 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/roman-struchev-libertexgroup"><img src="https://avatars.githubusercontent.com/u/81408782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman-struchev-libertexgroup"><b>Roman Struchev (Libertex)</b></a><br><sub>&#64;roman-struchev-libertexgroup</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Vincent and the Grenadines</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/stalkrdancingman"><img src="https://avatars.githubusercontent.com/u/183162187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stalkrdancingman"><b>stalkrdancingman</b></a><br><sub>&#64;stalkrdancingman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St. Vincent &amp; Grenadines (VC)</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/ALASKACorporation"><img src="https://avatars.githubusercontent.com/u/177580567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALASKACorporation"><b>ALASKA Corporation</b></a><br><sub>&#64;ALASKACorporation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/corenodesvc-cyber"><img src="https://avatars.githubusercontent.com/u/268216784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corenodesvc-cyber"><b>CoreNodes.vc</b></a><br><sub>&#64;corenodesvc-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent &amp; the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Dominic577"><img src="https://avatars.githubusercontent.com/u/186504254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dominic577"><b>KoolCreeper64</b></a><br><sub>&#64;Dominic577</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/donrickgarnes"><img src="https://avatars.githubusercontent.com/u/55724805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donrickgarnes"><b>donrickgarnes</b></a><br><sub>&#64;donrickgarnes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and The Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/FCILLC"><img src="https://avatars.githubusercontent.com/u/247166325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FCILLC"><b>Libertex</b></a><br><sub>&#64;FCILLC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Stoney Ground, Kingstown, VC0100, Saint Vincent…</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Jableio"><img src="https://avatars.githubusercontent.com/u/106208935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jableio"><b>Jable</b></a><br><sub>&#64;Jableio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/knathwani-hue"><img src="https://avatars.githubusercontent.com/u/298909069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knathwani-hue"><b>Krisha Nathwani</b></a><br><sub>&#64;knathwani-hue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>saint vincent and the grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/m5os1owemt2e"><img src="https://avatars.githubusercontent.com/u/321617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m5os1owemt2e"><b>Eric Lopez</b></a><br><sub>&#64;m5os1owemt2e</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Boydburgh, Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/meniads-dev"><img src="https://avatars.githubusercontent.com/u/122889822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meniads-dev"><b>Meniads Dev Team</b></a><br><sub>&#64;meniads-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Natalya-15"><img src="https://avatars.githubusercontent.com/u/216446958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natalya-15"><b>Natalya Nanton</b></a><br><sub>&#64;Natalya-15</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>St. Vincent &amp; Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/nichecrafts"><img src="https://avatars.githubusercontent.com/u/187754333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nichecrafts"><b>nichecrafts studio</b></a><br><sub>&#64;nichecrafts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/ShemarJohn"><img src="https://avatars.githubusercontent.com/u/73840702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShemarJohn"><b>Shemar John</b></a><br><sub>&#64;ShemarJohn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/sonaev"><img src="https://avatars.githubusercontent.com/u/111741813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonaev"><b>Maddy</b></a><br><sub>&#64;sonaev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent And The Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/StealthEX-crypto"><img src="https://avatars.githubusercontent.com/u/290647490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StealthEX-crypto"><b>StealthEX</b></a><br><sub>&#64;StealthEX-crypto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Kingstown, St. Vincent &amp; Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/vintra-dev"><img src="https://avatars.githubusercontent.com/u/292905385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vintra-dev"><b>Vintra Development</b></a><br><sub>&#64;vintra-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -340,7 +333,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Saint Vincent and the Grenadines | 28 | ████████ | #2 <a href="https://github.com/lihadaway">&#64;lihadaway</a> |
+| Saint Vincent and the Grenadines | 27 | ████████ | #2 <a href="https://github.com/lihadaway">&#64;lihadaway</a> |
 | Saint Vincent &amp; the Grenadines | 3 | ▉ | #1 <a href="https://github.com/karimcambridge">&#64;karimcambridge</a> |
 | Kingstown | 3 | ▉ | #5 <a href="https://github.com/2Remus">&#64;2Remus</a> |
 
@@ -353,7 +346,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 44 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 43 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

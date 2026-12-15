@@ -619,105 +619,105 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/0ud2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0ud2/yozo"><b>0ud2/yozo</b></a><br><sub>E2EE client for Hikari</sub></td>
+<td><img src="https://github.com/0pen-crab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0pen-crab/Watchtower"><b>0pen-crab/Watchtower</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/13261932075.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/13261932075/13261932075"><b>13261932075/13261932075</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/0ud2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0ud2/yozo"><b>0ud2/yozo</b></a><br><sub>E2EE client for Hikari</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/AcaDAMNmia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AcaDAMNmia/knycspeedrunanypercent"><b>AcaDAMNmia/knycspeedrunanypercent</b></a></td>
+<td><img src="https://github.com/13261932075.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/13261932075/13261932075"><b>13261932075/13261932075</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/AcaDAMNmia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AcaDAMNmia/knycspeedrunanypercent"><b>AcaDAMNmia/knycspeedrunanypercent</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/3806ICT_Assignment2"><b>Altidias/3806ICT&#95;Assignment2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/altidias.github.io"><b>Altidias/altidias.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/auth-server"><b>Altidias/auth-server</b></a><br><sub>Simple auth server used in some of my projects (docker ready)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/cartobase"><b>Altidias/cartobase</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/e-commerce-app"><b>Altidias/e-commerce-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/imguiclientserver"><b>Altidias/imguiclientserver</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/Milestone1_Group52"><b>Altidias/Milestone1&#95;Group52</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/SmartAudit-Deploy"><b>Altidias/SmartAudit-Deploy</b></a><br><sub>For cloud training</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/tetris-game"><b>Altidias/tetris-game</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Altidias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Altidias/tokenized_cpt_sc"><b>Altidias/tokenized&#95;cpt&#95;sc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/AnjooWk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnjooWk/Testekkk"><b>AnjooWk/Testekkk</b></a><br><sub>Calculadora faculdade.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/AnyKeyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnyKeyer/agents-config"><b>AnyKeyer/agents-config</b></a></td>
+<td><img src="https://github.com/AnjooWk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnjooWk/Testekkk"><b>AnjooWk/Testekkk</b></a><br><sub>Calculadora faculdade.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -751,7 +751,7 @@
 | Dart | 1 | ▍ | 1 | #51 <a href="https://github.com/ECE-366-Final-Project/front_end">ECE-366-Final-Project/front&#95;end</a> |
 | PLpgSQL | 1 | ▍ | 1 | #64 <a href="https://github.com/ScriptKitKat/inci-database">ScriptKitKat/inci-database</a> |
 | Ruby | 1 | ▍ | 1 | #54 <a href="https://github.com/j0nk0/msf4">j0nk0/msf4</a> |
-| EJS | 1 | ▍ | 0 | #93 <a href="https://github.com/Altidias/e-commerce-app">Altidias/e-commerce-app</a> |
+| EJS | 1 | ▍ | 0 | #94 <a href="https://github.com/Altidias/e-commerce-app">Altidias/e-commerce-app</a> |
 | Svelte | 1 | ▍ | 0 | #76 <a href="https://github.com/BOH-AG/boh-site">BOH-AG/boh-site</a> |
 
 </details>
@@ -762,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 10 multi-repository owners are queued for expansion.
+- 3 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

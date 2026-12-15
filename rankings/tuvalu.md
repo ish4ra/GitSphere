@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 93</sub> | <a href="./developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 95</sub> | <a href="./developers/tuvalu.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>93</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;56 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;56 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TV.json">JSON</a>
 
 </div>
 
@@ -479,195 +479,209 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/KriminalExpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KriminalExpert/Surge"><b>KriminalExpert/Surge</b></a></td>
+<td><img src="https://github.com/KriminalExpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KriminalExpert/howto-make-more-money"><b>KriminalExpert/howto-make-more-money</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/liga-negra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liga-negra/liga-negra"><b>liga-negra/liga-negra</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/KriminalExpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KriminalExpert/jquery-textcomplete"><b>KriminalExpert/jquery-textcomplete</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/.github"><b>maid-zone/.github</b></a></td>
+<td><img src="https://github.com/KriminalExpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KriminalExpert/Surge"><b>KriminalExpert/Surge</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/maid-zone.github.io"><b>maid-zone/maid-zone.github.io</b></a></td>
+<td><img src="https://github.com/liga-negra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liga-negra/liga-negra"><b>liga-negra/liga-negra</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/pedromaestu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedromaestu/pedromaestu"><b>pedromaestu/pedromaestu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/.github"><b>maid-zone/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/hello-world"><b>qaZmlP0111100/hello-world</b></a><br><sub>my python3 journey</sub></td>
+<td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/maid-zone.github.io"><b>maid-zone/maid-zone.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/hello-world2"><b>qaZmlP0111100/hello-world2</b></a><br><sub>hello-world2 again</sub></td>
+<td><img src="https://github.com/pedromaestu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedromaestu/pedromaestu"><b>pedromaestu/pedromaestu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1"><b>qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1</b></a><br><sub>This is an assessment test result from my Python course. My errors and corrections are in here so as to remind me to im…</sub></td>
+<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/hello-world"><b>qaZmlP0111100/hello-world</b></a><br><sub>my python3 journey</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/ringfighting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringfighting/ringfighting"><b>ringfighting/ringfighting</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/hello-world2"><b>qaZmlP0111100/hello-world2</b></a><br><sub>hello-world2 again</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/s11253934-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11253934-bit/PNMS2026s"><b>s11253934-bit/PNMS2026s</b></a><br><sub>I love GitHub</sub></td>
+<td><img src="https://github.com/qaZmlP0111100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1"><b>qaZmlP0111100/Objects-and-Data-Structures-Assessment-Test-1</b></a><br><sub>This is an assessment test result from my Python course. My errors and corrections are in here so as to remind me to im…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/temapr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temapr0/UltraMiner-Max"><b>temapr0/UltraMiner-Max</b></a></td>
+<td><img src="https://github.com/ringfighting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringfighting/ringfighting"><b>ringfighting/ringfighting</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/weltkindpoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weltkindpoka/weltkindpoka"><b>weltkindpoka/weltkindpoka</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/s11253934-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11253934-bit/PNMS2026s"><b>s11253934-bit/PNMS2026s</b></a><br><sub>I love GitHub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/temapr0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temapr0/UltraMiner-Max"><b>temapr0/UltraMiner-Max</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/weltkindpoka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weltkindpoka/weltkindpoka"><b>weltkindpoka/weltkindpoka</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/coolshellscripts"><b>xubeiyan/coolshellscripts</b></a><br><sub>code of the book &lt;cool shell script&gt;</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/electron-desktop-capture"><b>xubeiyan/electron-desktop-capture</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/fondue-master"><b>xubeiyan/fondue-master</b></a><br><sub>a fondue cooking timer web application made by Svelte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/hecto"><b>xubeiyan/hecto</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/hina-project"><b>xubeiyan/hina-project</b></a><br><sub>an online sheet system</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/kuroproject"><b>xubeiyan/kuroproject</b></a><br><sub>an adventure game saving backup system</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/lifeForChenhai"><b>xubeiyan/lifeForChenhai</b></a><br><sub>A game like Monopoly which is based on Chenhai University</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/python-learning"><b>xubeiyan/python-learning</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/ruc6-torrent-delete-tool"><b>xubeiyan/ruc6-torrent-delete-tool</b></a> <sub>archived</sub><br><sub>解放你们的双手，品知人大倾情推出的删种工具</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/scrapy_ex"><b>xubeiyan/scrapy&#95;ex</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/shiro-pad"><b>xubeiyan/shiro-pad</b></a><br><sub>a opensource pastebin, name with TAMAYURA MIRAI heroin Kohaku Shiro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/snake_game_golang"><b>xubeiyan/snake&#95;game&#95;golang</b></a><br><sub>A snake game write with Go</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/SubRip-Subtitle-Sort"><b>xubeiyan/SubRip-Subtitle-Sort</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/TicTacToePlus"><b>xubeiyan/TicTacToePlus</b></a><br><sub>a new version of tic-tac-toe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/vitepress_chenhai.net"><b>xubeiyan/vitepress&#95;chenhai.net</b></a><br><sub>chenhai.net website content generated by Vitepress</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/websites"><b>xubeiyan/websites</b></a><br><sub>web site file backup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -679,13 +693,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by No language detected (31 repositories)</summary>
+<summary><b>16 languages</b> — led by No language detected (33 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 31 | ████████ | 3 | #8 <a href="https://github.com/CasualModernPGM/ModernMaps">CasualModernPGM/ModernMaps</a> |
-| JavaScript | 21 | █████▍ | 7 | #5 <a href="https://github.com/xubeiyan/yukiyukiProject">xubeiyan/yukiyukiProject</a> |
-| HTML | 12 | ███▏ | 10 | #2 <a href="https://github.com/xubeiyan/Nscripter2-API">xubeiyan/Nscripter2-API</a> |
+| No language detected | 33 | ████████ | 3 | #8 <a href="https://github.com/CasualModernPGM/ModernMaps">CasualModernPGM/ModernMaps</a> |
+| JavaScript | 21 | █████▏ | 7 | #5 <a href="https://github.com/xubeiyan/yukiyukiProject">xubeiyan/yukiyukiProject</a> |
+| HTML | 12 | ██▉ | 10 | #2 <a href="https://github.com/xubeiyan/Nscripter2-API">xubeiyan/Nscripter2-API</a> |
 | Python | 7 | █▊ | 2 | #15 <a href="https://github.com/xubeiyan/pygame-example">xubeiyan/pygame-example</a> |
 | Svelte | 5 | █▎ | 3 | #3 <a href="https://github.com/xubeiyan/nimingban">xubeiyan/nimingban</a> |
 | CSS | 3 | ▊ | 1 | #18 <a href="https://github.com/xubeiyan/uav-simulator">xubeiyan/uav-simulator</a> |
@@ -696,9 +710,9 @@
 | Vue | 1 | ▎ | 1 | #19 <a href="https://github.com/xubeiyan/ZLMediaKit-Manager">xubeiyan/ZLMediaKit-Manager</a> |
 | CoffeeScript | 1 | ▎ | 0 | #58 <a href="https://github.com/enaros/mtg">enaros/mtg</a> |
 | PHP | 1 | ▎ | 0 | #22 <a href="https://github.com/xubeiyan/kagariNMB">xubeiyan/kagariNMB</a> |
-| Rust | 1 | ▎ | 0 | #81 <a href="https://github.com/xubeiyan/hecto">xubeiyan/hecto</a> |
+| Rust | 1 | ▎ | 0 | #83 <a href="https://github.com/xubeiyan/hecto">xubeiyan/hecto</a> |
 | Sass | 1 | ▎ | 0 | #44 <a href="https://github.com/enaros/ag-landing">enaros/ag-landing</a> |
-| Shell | 1 | ▎ | 0 | #78 <a href="https://github.com/xubeiyan/coolshellscripts">xubeiyan/coolshellscripts</a> |
+| Shell | 1 | ▎ | 0 | #80 <a href="https://github.com/xubeiyan/coolshellscripts">xubeiyan/coolshellscripts</a> |
 
 </details>
 
@@ -707,8 +721,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 93 attributed candidates are tracked.
-- 5 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 95 attributed candidates are tracked.
+- 1 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
