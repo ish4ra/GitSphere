@@ -20,7 +20,7 @@ Every ranked repository grouped by its primary language.
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
 | 1 | **Python** | 3,367 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 3,187 | ███████▋ | 7.5M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 2 | **JavaScript** | 3,185 | ███████▋ | 7.5M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
 | 3 | **TypeScript** | 2,376 | █████▋ | 8.9M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,191 | ██▉ | 1.1M | 237 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,093 | ██▋ | 1.1M | 211 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
@@ -36,7 +36,7 @@ Every ranked repository grouped by its primary language.
 | 15 | **Kotlin** | 424 | █ | 843k | 144 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
 | 16 | **Jupyter Notebook** | 409 | █ | 1.5M | 153 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
 | 17 | **Swift** | 352 | ▉ | 872k | 128 | <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
-| 18 | **Ruby** | 311 | ▊ | 308k | 118 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
+| 18 | **Ruby** | 312 | ▊ | 308k | 118 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
 | 19 | **Lua** | 202 | ▌ | 237k | 92 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
 | 20 | **Vue** | 184 | ▍ | 428k | 94 | <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
 | 21 | **Objective-C** | 137 | ▍ | 221k | 77 | <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 3,187 repositories · ★ 7.5M</summary>
+<summary><b>JavaScript</b> — 3,185 repositories · ★ 7.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -361,7 +361,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Ruby</b> — 311 repositories · ★ 308k</summary>
+<summary><b>Ruby</b> — 312 repositories · ★ 308k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

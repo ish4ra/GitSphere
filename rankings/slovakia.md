@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,22 +556,22 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
-<td align="right"><b>448</b></td>
-<td align="right">290</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">78</td>
+<td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
+<td align="right"><b>447</b></td>
+<td align="right">290</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">987</td>
 <td>—</td>
 </tr>
@@ -592,15 +592,15 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">62</td>
+<td align="right"><b>413</b></td>
+<td align="right">63</td>
 <td>Rust</td>
 </tr>
 <tr>

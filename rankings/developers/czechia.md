@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/encukou"><img src="https://avatars.githubusercontent.com/u/302922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encukou"><b>Petr Viktorin</b></a><br><sub>&#64;encukou</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">440</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/tomnemec"><img src="https://avatars.githubusercontent.com/u/110103053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomnemec"><b>Tom</b></a><br><sub>&#64;tomnemec</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">71</td>
-<td><sub>Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/pepe"><img src="https://avatars.githubusercontent.com/u/3204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepe"><b>Josef Pospíšil</b></a><br><sub>&#64;pepe</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">209</td>
 <td><sub>Liberec, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/tomnemec"><img src="https://avatars.githubusercontent.com/u/110103053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomnemec"><b>Tom</b></a><br><sub>&#64;tomnemec</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">71</td>
+<td><sub>Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1036,10 +1036,10 @@
 | 394 | [chylex](https://github.com/chylex) <sub>&#64;chylex</sub> | **94** | 54 | <sub>Czech republic</sub> |
 | 395 | [Locoloader](https://github.com/locoloader) <sub>&#64;locoloader</sub> | **94** | 2 | <sub>Prague</sub> |
 | 396 | [Marek Fajkus](https://github.com/turboMaCk) <sub>&#64;turboMaCk</sub> | **93** | 206 | <sub>Brünn &amp; Ingrowitz; Czechia</sub> |
-| 397 | [Ruslan Agishev](https://github.com/rlnav) <sub>&#64;rlnav</sub> | **93** | 37 | <sub>Prague, CZ</sub> |
-| 398 | [Murad Akhundov](https://github.com/akhundMurad) <sub>&#64;akhundMurad</sub> | **93** | 33 | <sub>Brno, Czech Republic</sub> |
-| 399 | [Vladyslav Horbachov](https://github.com/LeftTwixWand) <sub>&#64;LeftTwixWand</sub> | **92** | 60 | <sub>Prague, Czech Republic</sub> |
-| 400 | [Ondrej Lexa](https://github.com/ondrolexa) <sub>&#64;ondrolexa</sub> | **92** | 41 | <sub>Czech Republic</sub> |
+| 397 | [Murad Akhundov](https://github.com/akhundMurad) <sub>&#64;akhundMurad</sub> | **93** | 33 | <sub>Brno, Czech Republic</sub> |
+| 398 | [Vladyslav Horbachov](https://github.com/LeftTwixWand) <sub>&#64;LeftTwixWand</sub> | **92** | 60 | <sub>Prague, Czech Republic</sub> |
+| 399 | [Ondrej Lexa](https://github.com/ondrolexa) <sub>&#64;ondrolexa</sub> | **92** | 41 | <sub>Czech Republic</sub> |
+| 400 | [Ruslan Agishev](https://github.com/rlnav) <sub>&#64;rlnav</sub> | **92** | 37 | <sub>Prague, CZ</sub> |
 | 401 | [Doug Silkstone](https://github.com/dougwithseismic) <sub>&#64;dougwithseismic</sub> | **92** | 0 | <sub>Prague, Europe.</sub> |
 | 402 | [Ciaran Fisher](https://github.com/ciribob) <sub>&#64;ciribob</sub> | **91** | 25 | <sub>Prague</sub> |
 | 403 | [Jan Vorisek](https://github.com/odditica) <sub>&#64;odditica</sub> | **91** | 15 | <sub>Prague, Czech Republic</sub> |
@@ -1670,7 +1670,7 @@
 | Brno | 113 | █▉ | #13 <a href="https://github.com/petrnohejl">&#64;petrnohejl</a> |
 | Ostrava | 12 | ▎ | #142 <a href="https://github.com/Janiczek">&#64;Janiczek</a> |
 | Praha | 11 | ▏ | #16 <a href="https://github.com/vrana">&#64;vrana</a> |
-| Liberec | 7 | ▏ | #61 <a href="https://github.com/pepe">&#64;pepe</a> |
+| Liberec | 7 | ▏ | #60 <a href="https://github.com/pepe">&#64;pepe</a> |
 | Pilsen | 5 | ▏ | #69 <a href="https://github.com/petrbroz">&#64;petrbroz</a> |
 | Česká republika | 5 | ▏ | #318 <a href="https://github.com/voipmonitor">&#64;voipmonitor</a> |
 | Olomouc | 4 | ▏ | #268 <a href="https://github.com/lzap">&#64;lzap</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,575 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 1,584 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 0 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

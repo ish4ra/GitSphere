@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 124</sub></a> |
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td><sub>Niamey</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/Kounou25"><img src="https://avatars.githubusercontent.com/u/126075768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kounou25"><b>Kounou Gilbert</b></a><br><sub>&#64;Kounou25</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">38</td>
 <td><sub>Niamey,Niger</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/codelive227"><img src="https://avatars.githubusercontent.com/u/200808872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codelive227"><b>codelive227</b></a><br><sub>&#64;codelive227</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>Niamey Niger</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td><sub>Niamey</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -585,14 +585,14 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/dlarroder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlarroder/dalelarroder"><b>dlarroder/dalelarroder</b></a><br><sub>⚡️ My website built with Next.js, TypeScript, Tailwind, MDX</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">219</td>
 <td>—</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/afgprogrammer"><img src="https://avatars.githubusercontent.com/u/17293422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afgprogrammer"><b>Mohammad Rahmani</b></a><br><sub>&#64;afgprogrammer</sub></td>
-<td align="right"><b>3,462</b></td>
+<td align="right"><b>3,461</b></td>
 <td align="right">70</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">58</td>
-<td><sub>Kabul-Afghanistan</sub></td>
+<td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">18</td>
+<td><sub>Kabul</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">18</td>
-<td><sub>Kabul</sub></td>
+<td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">58</td>
+<td><sub>Kabul-Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -1673,7 +1673,7 @@
 | Herat-Afghanistan | 17 | ▍ | #54 <a href="https://github.com/adela-ahmadi">&#64;adela-ahmadi</a> |
 | Kandahar | 10 | ▎ | #285 <a href="https://github.com/AbRahmanMamnoon">&#64;AbRahmanMamnoon</a> |
 | Kabul - Afghanistan | 8 | ▎ | #238 <a href="https://github.com/bizhan01">&#64;bizhan01</a> |
-| Kabul-Afghanistan | 7 | ▏ | #4 <a href="https://github.com/SanaTameem">&#64;SanaTameem</a> |
+| Kabul-Afghanistan | 7 | ▏ | #5 <a href="https://github.com/SanaTameem">&#64;SanaTameem</a> |
 | Ghazni Afghanistan | 6 | ▏ | #87 <a href="https://github.com/Komail-Ahmadi25">&#64;Komail-Ahmadi25</a> |
 | Afghanistan-Herat | 5 | ▏ | #3 <a href="https://github.com/sghr-sdqi">&#64;sghr-sdqi</a> |
 | Khost | 5 | ▏ | #32 <a href="https://github.com/Hussain-hamim">&#64;Hussain-hamim</a> |

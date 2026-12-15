@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/FaithNaja"><img src="https://avatars.githubusercontent.com/u/28420003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaithNaja"><b>FaithNaja</b></a><br><sub>&#64;FaithNaja</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">12</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/lkarlslund"><img src="https://avatars.githubusercontent.com/u/8929787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lkarlslund"><b>Lars Karlslund</b></a><br><sub>&#64;lkarlslund</sub></td>
 <td align="right"><b>437</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -528,16 +528,16 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/alexrp"><img src="https://avatars.githubusercontent.com/u/44076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexrp"><b>Alex Rønne Petersen</b></a><br><sub>&#64;alexrp</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxandersen"><b>Max Rydahl Andersen</b></a><br><sub>&#64;maxandersen</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">720</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxandersen"><b>Max Rydahl Andersen</b></a><br><sub>&#64;maxandersen</sub></td>
+<td><a href="https://github.com/alexrp"><img src="https://avatars.githubusercontent.com/u/44076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexrp"><b>Alex Rønne Petersen</b></a><br><sub>&#64;alexrp</sub></td>
 <td align="right"><b>430</b></td>
-<td align="right">719</td>
+<td align="right">8</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -556,22 +556,22 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/kasperisager"><img src="https://avatars.githubusercontent.com/u/1174718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasperisager"><b>Kasper Isager Dalsgarð</b></a><br><sub>&#64;kasperisager</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">4</td>
-<td><sub>Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/Munter"><img src="https://avatars.githubusercontent.com/u/331790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munter"><b>Peter Müller</b></a><br><sub>&#64;Munter</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">280</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>
+<td align="right">78</td>
+<td><a href="https://github.com/kasperisager"><img src="https://avatars.githubusercontent.com/u/1174718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasperisager"><b>Kasper Isager Dalsgarð</b></a><br><sub>&#64;kasperisager</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">4</td>
+<td><sub>Denmark</sub></td>
+</tr>
+<tr>
 <td align="right">79</td>
 <td><a href="https://github.com/AJenbo"><img src="https://avatars.githubusercontent.com/u/204594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJenbo"><b>Anders Jenbo</b></a><br><sub>&#64;AJenbo</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">152</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -591,36 +591,36 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniele-Cangi"><b>DaC</b></a><br><sub>&#64;Daniele-Cangi</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">46</td>
-<td><sub>Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/Cheesebaron"><img src="https://avatars.githubusercontent.com/u/249719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheesebaron"><b>Tomasz Cielecki</b></a><br><sub>&#64;Cheesebaron</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">184</td>
-<td><sub>Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/Siccity"><img src="https://avatars.githubusercontent.com/u/6402525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siccity"><b>Thor Brigsted</b></a><br><sub>&#64;Siccity</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">23</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">83</td>
+<td><a href="https://github.com/Cheesebaron"><img src="https://avatars.githubusercontent.com/u/249719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheesebaron"><b>Tomasz Cielecki</b></a><br><sub>&#64;Cheesebaron</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">184</td>
+<td><sub>Denmark</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/keleshev"><img src="https://avatars.githubusercontent.com/u/619158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keleshev"><b>Vladimir Keleshev</b></a><br><sub>&#64;keleshev</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">66</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>
+<td align="right">85</td>
+<td><a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniele-Cangi"><b>DaC</b></a><br><sub>&#64;Daniele-Cangi</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">45</td>
+<td><sub>Denmark</sub></td>
+</tr>
+<tr>
 <td align="right">86</td>
 <td><a href="https://github.com/bytewreck"><img src="https://avatars.githubusercontent.com/u/11381503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytewreck"><b>Valdemar Carøe</b></a><br><sub>&#64;bytewreck</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">8</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -1494,25 +1494,25 @@
 | 836 | [Sebastian Sbirna](https://github.com/seby-sbirna) <sub>&#64;seby-sbirna</sub> | **52** | 12 | <sub>Copenhagen, Denmark</sub> |
 | 837 | [ejurgensen](https://github.com/ejurgensen) <sub>&#64;ejurgensen</sub> | **52** | 9 | <sub>Denmark</sub> |
 | 838 | [Morten Vistisen](https://github.com/MBvisti) <sub>&#64;MBvisti</sub> | **52** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 839 | [olebeck](https://github.com/olebeck) <sub>&#64;olebeck</sub> | **51** | 109 | <sub>Denmark</sub> |
-| 840 | [Toby](https://github.com/BitOfAByte) <sub>&#64;BitOfAByte</sub> | **51** | 98 | <sub>Denmark</sub> |
-| 841 | [Márton Kardos](https://github.com/x-tabdeveloping) <sub>&#64;x-tabdeveloping</sub> | **51** | 86 | <sub>Aarhus, Denmark</sub> |
-| 842 | [Steffen Mogensen](https://github.com/Silverbaq) <sub>&#64;Silverbaq</sub> | **51** | 74 | <sub>Odense, Denmark</sub> |
-| 843 | [Simon Sessingø](https://github.com/skipperbent) <sub>&#64;skipperbent</sub> | **51** | 70 | <sub>Denmark</sub> |
-| 844 | [Tales Pinheiro](https://github.com/talesp) <sub>&#64;talesp</sub> | **51** | 67 | <sub>Copenhagen, Denmark</sub> |
-| 845 | [Nikolaj Løvenhardt](https://github.com/nikolajlovenhardt) <sub>&#64;nikolajlovenhardt</sub> | **51** | 61 | <sub>Copenhagen, Denmark</sub> |
-| 846 | [Sherry List](https://github.com/sazimi) <sub>&#64;sazimi</sub> | **51** | 51 | <sub>Copenhagen, Denmark</sub> |
-| 847 | [Michael Mortensen](https://github.com/gimlichael) <sub>&#64;gimlichael</sub> | **51** | 47 | <sub>Denmark</sub> |
-| 848 | [Martin Hejnfelt](https://github.com/skumlos) <sub>&#64;skumlos</sub> | **51** | 45 | <sub>Denmark</sub> |
-| 849 | [Kenneth Rose](https://github.com/krose) <sub>&#64;krose</sub> | **51** | 39 | <sub>Copenhagen, Denmark</sub> |
-| 850 | [Kaj Bromose](https://github.com/kbr-ucl) <sub>&#64;kbr-ucl</sub> | **51** | 36 | <sub>Vejle, Denmark</sub> |
-| 851 | [Stefan Georgiev](https://github.com/NoHop3) <sub>&#64;NoHop3</sub> | **51** | 33 | <sub>Denmark</sub> |
-| 852 | [vib](https://github.com/vibber) <sub>&#64;vibber</sub> | **51** | 18 | <sub>Copenhagen, Denmark</sub> |
-| 853 | [Sebastian Lauwers](https://github.com/teotwaki) <sub>&#64;teotwaki</sub> | **51** | 17 | <sub>Copenhagen, Denmark</sub> |
-| 854 | [Lukas Stauersbøl](https://github.com/stauersbol) <sub>&#64;stauersbol</sub> | **51** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 855 | [Brian Estrada](https://github.com/BrianEstrada) <sub>&#64;BrianEstrada</sub> | **51** | 6 | <sub>Copenhagen</sub> |
-| 856 | [Ricki Gregersen](https://github.com/RickiG) <sub>&#64;RickiG</sub> | **51** | 0 | <sub>Silkeborg</sub> |
-| 857 | [ivivek87](https://github.com/vd4mmind) <sub>&#64;vd4mmind</sub> | **50** | 159 | <sub>Copenhagen, Denmark</sub> |
+| 839 | [ivivek87](https://github.com/vd4mmind) <sub>&#64;vd4mmind</sub> | **51** | 159 | <sub>Copenhagen, Denmark</sub> |
+| 840 | [olebeck](https://github.com/olebeck) <sub>&#64;olebeck</sub> | **51** | 109 | <sub>Denmark</sub> |
+| 841 | [Toby](https://github.com/BitOfAByte) <sub>&#64;BitOfAByte</sub> | **51** | 98 | <sub>Denmark</sub> |
+| 842 | [Márton Kardos](https://github.com/x-tabdeveloping) <sub>&#64;x-tabdeveloping</sub> | **51** | 86 | <sub>Aarhus, Denmark</sub> |
+| 843 | [Steffen Mogensen](https://github.com/Silverbaq) <sub>&#64;Silverbaq</sub> | **51** | 74 | <sub>Odense, Denmark</sub> |
+| 844 | [Simon Sessingø](https://github.com/skipperbent) <sub>&#64;skipperbent</sub> | **51** | 70 | <sub>Denmark</sub> |
+| 845 | [Tales Pinheiro](https://github.com/talesp) <sub>&#64;talesp</sub> | **51** | 67 | <sub>Copenhagen, Denmark</sub> |
+| 846 | [Nikolaj Løvenhardt](https://github.com/nikolajlovenhardt) <sub>&#64;nikolajlovenhardt</sub> | **51** | 61 | <sub>Copenhagen, Denmark</sub> |
+| 847 | [Sherry List](https://github.com/sazimi) <sub>&#64;sazimi</sub> | **51** | 51 | <sub>Copenhagen, Denmark</sub> |
+| 848 | [Michael Mortensen](https://github.com/gimlichael) <sub>&#64;gimlichael</sub> | **51** | 47 | <sub>Denmark</sub> |
+| 849 | [Martin Hejnfelt](https://github.com/skumlos) <sub>&#64;skumlos</sub> | **51** | 45 | <sub>Denmark</sub> |
+| 850 | [Kenneth Rose](https://github.com/krose) <sub>&#64;krose</sub> | **51** | 39 | <sub>Copenhagen, Denmark</sub> |
+| 851 | [Kaj Bromose](https://github.com/kbr-ucl) <sub>&#64;kbr-ucl</sub> | **51** | 36 | <sub>Vejle, Denmark</sub> |
+| 852 | [Stefan Georgiev](https://github.com/NoHop3) <sub>&#64;NoHop3</sub> | **51** | 33 | <sub>Denmark</sub> |
+| 853 | [vib](https://github.com/vibber) <sub>&#64;vibber</sub> | **51** | 18 | <sub>Copenhagen, Denmark</sub> |
+| 854 | [Sebastian Lauwers](https://github.com/teotwaki) <sub>&#64;teotwaki</sub> | **51** | 17 | <sub>Copenhagen, Denmark</sub> |
+| 855 | [Lukas Stauersbøl](https://github.com/stauersbol) <sub>&#64;stauersbol</sub> | **51** | 9 | <sub>Copenhagen, Denmark</sub> |
+| 856 | [Brian Estrada](https://github.com/BrianEstrada) <sub>&#64;BrianEstrada</sub> | **51** | 6 | <sub>Copenhagen</sub> |
+| 857 | [Ricki Gregersen](https://github.com/RickiG) <sub>&#64;RickiG</sub> | **51** | 0 | <sub>Silkeborg</sub> |
 | 858 | [rud](https://github.com/rud) <sub>&#64;rud</sub> | **50** | 130 | <sub>Aarhus, Denmark</sub> |
 | 859 | [Kristian Trenskow](https://github.com/trenskow) <sub>&#64;trenskow</sub> | **50** | 128 | <sub>Aarhus, Denmark</sub> |
 | 860 | [Jens Dahl Møllerhøj](https://github.com/mollerhoj) <sub>&#64;mollerhoj</sub> | **50** | 87 | <sub>Denmark</sub> |
@@ -1604,30 +1604,30 @@
 | 946 | [Humayun Kabir](https://github.com/mhkmcp) <sub>&#64;mhkmcp</sub> | **45** | 157 | <sub>Copenhagen, Denmark</sub> |
 | 947 | [Oliver Bøving](https://github.com/oeb25) <sub>&#64;oeb25</sub> | **45** | 119 | <sub>Denmark</sub> |
 | 948 | [Rune Nielsen](https://github.com/runeanielsen) <sub>&#64;runeanielsen</sub> | **45** | 96 | <sub>Denmark</sub> |
-| 949 | [Alireza Mirian](https://github.com/alirezamirian) <sub>&#64;alirezamirian</sub> | **45** | 74 | <sub>Copenhagen, Denmark</sub> |
-| 950 | [Ricardo Ribalda Delgado](https://github.com/ribalda) <sub>&#64;ribalda</sub> | **45** | 68 | <sub>Copenhagen, Denmark</sub> |
-| 951 | [Rodel E. Dagumampan](https://github.com/rdagumampan) <sub>&#64;rdagumampan</sub> | **45** | 67 | <sub>Copenhagen, Denmark</sub> |
-| 952 | [Anders Brams](https://github.com/Minibrams) <sub>&#64;Minibrams</sub> | **45** | 44 | <sub>Birkerød, Denmark</sub> |
-| 953 | [Kirill Zhirnov](https://github.com/kirill-zhirnov) <sub>&#64;kirill-zhirnov</sub> | **45** | 43 | <sub>Copenhagen, Denmark</sub> |
-| 954 | [Kasper Groes Albin Ludvigsen](https://github.com/KasperGroesLudvigsen) <sub>&#64;KasperGroesLudvigsen</sub> | **45** | 39 | <sub>Copenhagen, Denmark</sub> |
-| 955 | [Benjamin](https://github.com/Rotendahl) <sub>&#64;Rotendahl</sub> | **45** | 39 | <sub>Denmark</sub> |
-| 956 | [Dag Andersen](https://github.com/dag-andersen) <sub>&#64;dag-andersen</sub> | **45** | 38 | <sub>Copenhagen, Denmark</sub> |
-| 957 | [Yuejiao Shi](https://github.com/YuejiaoShi) <sub>&#64;YuejiaoShi</sub> | **45** | 36 | <sub>Copenhagen, Denmark</sub> |
-| 958 | [Martin Mose Facondini](https://github.com/martinmose) <sub>&#64;martinmose</sub> | **45** | 33 | <sub>Denmark</sub> |
-| 959 | [Richard Brooks](https://github.com/RBrooksDK) <sub>&#64;RBrooksDK</sub> | **45** | 29 | <sub>Denmark</sub> |
-| 960 | [Benjamin Stigsen](https://github.com/benstigsen) <sub>&#64;benstigsen</sub> | **45** | 26 | <sub>Denmark</sub> |
-| 961 | [David Matzig](https://github.com/yesdavid) <sub>&#64;yesdavid</sub> | **45** | 26 | <sub>Denmark</sub> |
-| 962 | [Sebastian Rehnby](https://github.com/sebreh) <sub>&#64;sebreh</sub> | **45** | 25 | <sub>Copenhagen, Denmark</sub> |
-| 963 | [Elif Pulukcu](https://github.com/elifpulukcu) <sub>&#64;elifpulukcu</sub> | **45** | 23 | <sub>Copenhagen, Denmark</sub> |
-| 964 | [Jesper](https://github.com/jryom) <sub>&#64;jryom</sub> | **45** | 20 | <sub>Denmark</sub> |
-| 965 | [Karl M. Laundal](https://github.com/klaundal) <sub>&#64;klaundal</sub> | **45** | 12 | <sub>Denmark</sub> |
-| 966 | [Jesper Kjær Nielsen](https://github.com/jkjaer) <sub>&#64;jkjaer</sub> | **45** | 6 | <sub>Denmark</sub> |
-| 967 | [Duke](https://github.com/M4Duke) <sub>&#64;M4Duke</sub> | **45** | 6 | <sub>Denmark</sub> |
-| 968 | [Shuai Zhao](https://github.com/ms140429) <sub>&#64;ms140429</sub> | **45** | 4 | <sub>Denmark</sub> |
-| 969 | [Rune Kaagaard](https://github.com/runekaagaard) <sub>&#64;runekaagaard</sub> | **44** | 109 | <sub>Copenhagen, Denmark</sub> |
-| 970 | [Gunjan Patel](https://github.com/gunjanpatel) <sub>&#64;gunjanpatel</sub> | **44** | 80 | <sub>Copenhagen, Denmark</sub> |
-| 971 | [Braedon Gough](https://github.com/braedongough) <sub>&#64;braedongough</sub> | **44** | 77 | <sub>Copenhagen, Denmark</sub> |
-| 972 | [Christoffer Nissen](https://github.com/ChristofferNissen) <sub>&#64;ChristofferNissen</sub> | **44** | 77 | <sub>København</sub> |
+| 949 | [Christoffer Nissen](https://github.com/ChristofferNissen) <sub>&#64;ChristofferNissen</sub> | **45** | 77 | <sub>København</sub> |
+| 950 | [Alireza Mirian](https://github.com/alirezamirian) <sub>&#64;alirezamirian</sub> | **45** | 74 | <sub>Copenhagen, Denmark</sub> |
+| 951 | [Ricardo Ribalda Delgado](https://github.com/ribalda) <sub>&#64;ribalda</sub> | **45** | 68 | <sub>Copenhagen, Denmark</sub> |
+| 952 | [Rodel E. Dagumampan](https://github.com/rdagumampan) <sub>&#64;rdagumampan</sub> | **45** | 67 | <sub>Copenhagen, Denmark</sub> |
+| 953 | [Anders Brams](https://github.com/Minibrams) <sub>&#64;Minibrams</sub> | **45** | 44 | <sub>Birkerød, Denmark</sub> |
+| 954 | [Kirill Zhirnov](https://github.com/kirill-zhirnov) <sub>&#64;kirill-zhirnov</sub> | **45** | 43 | <sub>Copenhagen, Denmark</sub> |
+| 955 | [Kasper Groes Albin Ludvigsen](https://github.com/KasperGroesLudvigsen) <sub>&#64;KasperGroesLudvigsen</sub> | **45** | 39 | <sub>Copenhagen, Denmark</sub> |
+| 956 | [Benjamin](https://github.com/Rotendahl) <sub>&#64;Rotendahl</sub> | **45** | 39 | <sub>Denmark</sub> |
+| 957 | [Dag Andersen](https://github.com/dag-andersen) <sub>&#64;dag-andersen</sub> | **45** | 38 | <sub>Copenhagen, Denmark</sub> |
+| 958 | [Yuejiao Shi](https://github.com/YuejiaoShi) <sub>&#64;YuejiaoShi</sub> | **45** | 36 | <sub>Copenhagen, Denmark</sub> |
+| 959 | [Martin Mose Facondini](https://github.com/martinmose) <sub>&#64;martinmose</sub> | **45** | 33 | <sub>Denmark</sub> |
+| 960 | [Richard Brooks](https://github.com/RBrooksDK) <sub>&#64;RBrooksDK</sub> | **45** | 29 | <sub>Denmark</sub> |
+| 961 | [Benjamin Stigsen](https://github.com/benstigsen) <sub>&#64;benstigsen</sub> | **45** | 26 | <sub>Denmark</sub> |
+| 962 | [David Matzig](https://github.com/yesdavid) <sub>&#64;yesdavid</sub> | **45** | 26 | <sub>Denmark</sub> |
+| 963 | [Sebastian Rehnby](https://github.com/sebreh) <sub>&#64;sebreh</sub> | **45** | 25 | <sub>Copenhagen, Denmark</sub> |
+| 964 | [Elif Pulukcu](https://github.com/elifpulukcu) <sub>&#64;elifpulukcu</sub> | **45** | 23 | <sub>Copenhagen, Denmark</sub> |
+| 965 | [Jesper](https://github.com/jryom) <sub>&#64;jryom</sub> | **45** | 20 | <sub>Denmark</sub> |
+| 966 | [Karl M. Laundal](https://github.com/klaundal) <sub>&#64;klaundal</sub> | **45** | 12 | <sub>Denmark</sub> |
+| 967 | [Jesper Kjær Nielsen](https://github.com/jkjaer) <sub>&#64;jkjaer</sub> | **45** | 6 | <sub>Denmark</sub> |
+| 968 | [Duke](https://github.com/M4Duke) <sub>&#64;M4Duke</sub> | **45** | 6 | <sub>Denmark</sub> |
+| 969 | [Shuai Zhao](https://github.com/ms140429) <sub>&#64;ms140429</sub> | **45** | 4 | <sub>Denmark</sub> |
+| 970 | [Rune Kaagaard](https://github.com/runekaagaard) <sub>&#64;runekaagaard</sub> | **44** | 109 | <sub>Copenhagen, Denmark</sub> |
+| 971 | [Gunjan Patel](https://github.com/gunjanpatel) <sub>&#64;gunjanpatel</sub> | **44** | 80 | <sub>Copenhagen, Denmark</sub> |
+| 972 | [Braedon Gough](https://github.com/braedongough) <sub>&#64;braedongough</sub> | **44** | 77 | <sub>Copenhagen, Denmark</sub> |
 | 973 | [Johan Brinch](https://github.com/brinchj) <sub>&#64;brinchj</sub> | **44** | 62 | <sub>Copenhagen, Denmark</sub> |
 | 974 | [Gregory Eremin](https://github.com/localhots) <sub>&#64;localhots</sub> | **44** | 59 | <sub>Copenhagen, Denmark</sub> |
 | 975 | [Anders Bredgaard Thuesen](https://github.com/andersthuesen) <sub>&#64;andersthuesen</sub> | **44** | 50 | <sub>Copenhagen, Denmark</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"BT","name":"Bhutan","slug":"bhutan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":38,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":38,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNDIyMjM2Nw==","name":"anon.to","nameWithOwner":"bhutanio/anon.to","url":"https://github.com/bhutanio/anon.to","description":"Anonymous url redirector and shortener","stars":119,"forks":38,"primaryLanguage":"Blade","license":null,"createdAt":"2015-04-19T20:05:23Z","pushedAt":"2026-12-12T16:43:44Z","archived":false,"owner":{"login":"bhutanio","name":"bhutan.io","type":"Organization","url":"https://github.com/bhutanio","location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNDAxNjgzNDY=","name":"phd-dissertation","nameWithOwner":"Joi/phd-dissertation","url":"https://github.com/Joi/phd-dissertation","description":"The Practice of Change - PhD Dissertation by Joichi Ito for Keio University Graduate School of Media and Governance","stars":49,"forks":8,"primaryLanguage":"TeX","license":{"spdxId":"CC-BY-4.0"},"createdAt":"2018-07-08T13:04:17Z","pushedAt":"2026-12-06T17:48:16Z","archived":false,"owner":{"login":"Joi","name":"Joi Ito","type":"User","url":"https://github.com/Joi","location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOP37Gjg","name":"BMI-Calculator-using-Python","nameWithOwner":"sangay84-leof/BMI-Calculator-using-Python","url":"https://github.com/sangay84-leof/BMI-Calculator-using-Python","description":"This Python script calculates the Body Mass Index (BMI) of a person. The user provides their weight (in kilograms) and height (in meters), and the script calcu…","stars":2,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2025-09-27T11:46:54Z","pushedAt":"2025-09-27T11:47:10Z","archived":false,"owner":{"login":"sangay84-leof","name":"Sangay Wangchen","type":"User","url":"https://github.com/sangay84-leof","location":"Thimphu Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOQQh3ZQ","name":"client","nameWithOwner":"sangay84-leof/client","url":"https://github.com/sangay84-leof/client","description":null,"stars":2,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-11-06T14:20:17Z","pushedAt":"2025-11-06T14:22:33Z","archived":false,"owner":{"login":"sangay84-leof","name":"Sangay Wangchen","type":"User","url":"https://github.com/sangay84-leof","location":"Thimphu Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "98518d81e1c6a789",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "cf54b34bc01487c6",
+"updatedAt": "2026-12-15T15:35:02.289Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T15:35:02.289Z"
 }

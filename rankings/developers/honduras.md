@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -910,7 +910,7 @@
 | 268 | [Michael Sanchez](https://github.com/michael-sanchez-uvi) <sub>&#64;michael-sanchez-uvi</sub> | **9** | 4 | <sub>Honduras</sub> |
 | 269 | [Marcelo Melara](https://github.com/mmelara) <sub>&#64;mmelara</sub> | **9** | 0 | <sub>Honduras</sub> |
 | 270 | [Sully Mancia](https://github.com/sullymancia) <sub>&#64;sullymancia</sub> | **9** | 0 | <sub>Honduras</sub> |
-| 271 | [Oscar Sánchez](https://github.com/Oscarluiis) <sub>&#64;Oscarluiis</sub> | **8** | 75 | <sub>Honduras</sub> |
+| 271 | [Oscar Sánchez](https://github.com/Oscarluiis) <sub>&#64;Oscarluiis</sub> | **8** | 77 | <sub>Honduras</sub> |
 | 272 | [Cristian Turcios](https://github.com/CristianTurcios) <sub>&#64;CristianTurcios</sub> | **8** | 68 | <sub>Tegucigalpa, Honduras</sub> |
 | 273 | [Renan Alberto Zelaya](https://github.com/renanz) <sub>&#64;renanz</sub> | **8** | 68 | <sub>Honduras</sub> |
 | 274 | [Estiven J. Mejia](https://github.com/estvn) <sub>&#64;estvn</sub> | **8** | 62 | <sub>Tegucigalpa, Honduras</sub> |

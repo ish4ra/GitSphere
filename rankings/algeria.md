@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/sales-outreach-automation-langgraph"><b>kaymen99/sales-outreach-automation-langgraph</b></a><br><sub>Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and c…</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends.…</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">20</td>
 <td>Kotlin</td>
 </tr>

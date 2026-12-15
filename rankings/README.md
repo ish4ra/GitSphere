@@ -83,7 +83,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 30 | 🇸🇩 [Sudan](./sudan.md) | 🟡 100 | 2.9k | <sub>wadgamaraldeen/My-Hunting-Methodolo… · ★ 457</sub> |
 | 31 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.7k | <sub>edouard-claude/snip · ★ 492</sub> |
 | 32 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.6k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 867</sub> |
-| 33 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.2k | <sub>Is-Daouda/is-Engine · ★ 236</sub> |
+| 33 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.5k | <sub>HACKER2025998/cvedeck · ★ 410</sub> |
 | 34 | 🇧🇼 [Botswana](./botswana.md) | 🟡 100 | 2.0k | <sub>darula-hpp/shimmer-from-structure · ★ 1.1k</sub> |
 | 35 | 🇲🇼 [Malawi](./malawi.md) | 🟡 100 | 1.9k | <sub>ngomile/anigrab · ★ 135</sub> |
 | 36 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 100 | 1.8k | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> |

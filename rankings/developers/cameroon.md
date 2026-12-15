@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -825,17 +825,17 @@
 | 191 | [HANS KEPPER](https://github.com/hanskepper) <sub>&#64;hanskepper</sub> | **30** | 10 | <sub>Cameroon</sub> |
 | 192 | [Paul Otto](https://github.com/akamaotto) <sub>&#64;akamaotto</sub> | **30** | 4 | <sub>Cameroon</sub> |
 | 193 | [Favour Nde](https://github.com/favour-777) <sub>&#64;favour-777</sub> | **30** | 1 | <sub>Bamenda, Cameroon</sub> |
-| 194 | [Bright Efoo](https://github.com/BrightkyEfoo) <sub>&#64;BrightkyEfoo</sub> | **29** | 114 | <sub>Cameroon</sub> |
-| 195 | [Promise Fru](https://github.com/PromiseFru) <sub>&#64;PromiseFru</sub> | **29** | 100 | <sub>Cameroon</sub> |
-| 196 | [Ndzenyuy Jones Tsangue](https://github.com/Ndzenyuy) <sub>&#64;Ndzenyuy</sub> | **29** | 76 | <sub>Yaounde, Cameroon</sub> |
-| 197 | [Guy Ghislain Tissong](https://github.com/Guy-Ghis) <sub>&#64;Guy-Ghis</sub> | **29** | 62 | <sub>Cameroon, Bangangte</sub> |
-| 198 | [SirriRyisa](https://github.com/SirriRyisa) <sub>&#64;SirriRyisa</sub> | **29** | 51 | <sub>Cameroon, Douala</sub> |
-| 199 | [Nana Vanina](https://github.com/vanina123) <sub>&#64;vanina123</sub> | **29** | 51 | <sub>Douala-Cameroon</sub> |
-| 200 | [Chelsea Banke](https://github.com/chelsea-banke) <sub>&#64;chelsea-banke</sub> | **29** | 47 | <sub>Cameroon</sub> |
-| 201 | [Chestly Ace](https://github.com/chestlyace) <sub>&#64;chestlyace</sub> | **29** | 37 | <sub>Yaoundé, Cameroon</sub> |
-| 202 | [Nancy Muyeh](https://github.com/nancymuyeh) <sub>&#64;nancymuyeh</sub> | **29** | 30 | <sub>Bangangte Cameroon</sub> |
-| 203 | [Chia Hans](https://github.com/hanswizzy) <sub>&#64;hanswizzy</sub> | **29** | 22 | <sub>Cameroon, Bangante.</sub> |
-| 204 | [Calson Chiatiah](https://github.com/n05la3) <sub>&#64;n05la3</sub> | **29** | 22 | <sub>Buea-Cameroon</sub> |
+| 194 | [Promise Fru](https://github.com/PromiseFru) <sub>&#64;PromiseFru</sub> | **29** | 100 | <sub>Cameroon</sub> |
+| 195 | [Ndzenyuy Jones Tsangue](https://github.com/Ndzenyuy) <sub>&#64;Ndzenyuy</sub> | **29** | 76 | <sub>Yaounde, Cameroon</sub> |
+| 196 | [Guy Ghislain Tissong](https://github.com/Guy-Ghis) <sub>&#64;Guy-Ghis</sub> | **29** | 62 | <sub>Cameroon, Bangangte</sub> |
+| 197 | [SirriRyisa](https://github.com/SirriRyisa) <sub>&#64;SirriRyisa</sub> | **29** | 51 | <sub>Cameroon, Douala</sub> |
+| 198 | [Nana Vanina](https://github.com/vanina123) <sub>&#64;vanina123</sub> | **29** | 51 | <sub>Douala-Cameroon</sub> |
+| 199 | [Chelsea Banke](https://github.com/chelsea-banke) <sub>&#64;chelsea-banke</sub> | **29** | 47 | <sub>Cameroon</sub> |
+| 200 | [Chestly Ace](https://github.com/chestlyace) <sub>&#64;chestlyace</sub> | **29** | 37 | <sub>Yaoundé, Cameroon</sub> |
+| 201 | [Nancy Muyeh](https://github.com/nancymuyeh) <sub>&#64;nancymuyeh</sub> | **29** | 30 | <sub>Bangangte Cameroon</sub> |
+| 202 | [Chia Hans](https://github.com/hanswizzy) <sub>&#64;hanswizzy</sub> | **29** | 22 | <sub>Cameroon, Bangante.</sub> |
+| 203 | [Calson Chiatiah](https://github.com/n05la3) <sub>&#64;n05la3</sub> | **29** | 22 | <sub>Buea-Cameroon</sub> |
+| 204 | [Bright Efoo](https://github.com/BrightkyEfoo) <sub>&#64;BrightkyEfoo</sub> | **28** | 114 | <sub>Cameroon</sub> |
 | 205 | [Kamgo N Elton](https://github.com/kelton-glitch) <sub>&#64;kelton-glitch</sub> | **28** | 75 | <sub>Buea,Cameroon</sub> |
 | 206 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **28** | 38 | <sub>Cameroon</sub> |
 | 207 | [benjamin OHANDJA](https://github.com/bendevtech16) <sub>&#64;bendevtech16</sub> | **28** | 24 | <sub>yaounde-Cameroon</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,387 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,428 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

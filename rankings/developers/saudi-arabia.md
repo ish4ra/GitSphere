@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -771,9 +771,9 @@
 | 137 | [Mohamad Bahamdain](https://github.com/imhmdb) <sub>&#64;imhmdb</sub> | **100** | 11 | <sub>Riyadh, SA</sub> |
 | 138 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **99** | 157 | <sub>saudia arabia</sub> |
 | 139 | [Naif Alshaye](https://github.com/naifalshaye) <sub>&#64;naifalshaye</sub> | **99** | 27 | <sub>Saudi Arabia</sub> |
-| 140 | [Wadah Esam](https://github.com/WadhahEssam) <sub>&#64;WadhahEssam</sub> | **98** | 110 | <sub>Riyadh , Saudi Arabia</sub> |
-| 141 | [Paul Gavrikov](https://github.com/paulgavrikov) <sub>&#64;paulgavrikov</sub> | **98** | 76 | <sub>Saudi Arabia</sub> |
-| 142 | [Abdulraheem](https://github.com/Abdulrah33m) <sub>&#64;Abdulrah33m</sub> | **98** | 4 | <sub>Saudi Arabia</sub> |
+| 140 | [Paul Gavrikov](https://github.com/paulgavrikov) <sub>&#64;paulgavrikov</sub> | **98** | 76 | <sub>Saudi Arabia</sub> |
+| 141 | [Abdulraheem](https://github.com/Abdulrah33m) <sub>&#64;Abdulrah33m</sub> | **98** | 4 | <sub>Saudi Arabia</sub> |
+| 142 | [Wadah Esam](https://github.com/WadhahEssam) <sub>&#64;WadhahEssam</sub> | **97** | 110 | <sub>Riyadh , Saudi Arabia</sub> |
 | 143 | [iWAN Research Group](https://github.com/iwan-rg) <sub>&#64;iwan-rg</sub> | **97** | 26 | <sub>Riyadh, Saudi Arabia</sub> |
 | 144 | [Athoug](https://github.com/athoug) <sub>&#64;athoug</sub> | **96** | 11 | <sub>Saudi Arabia</sub> |
 | 145 | [Basel](https://github.com/mrbasel) <sub>&#64;mrbasel</sub> | **95** | 61 | <sub>Saudi Arabia</sub> |

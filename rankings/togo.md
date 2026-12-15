@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
 
 </div>
 
@@ -24,24 +24,24 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><img src="https://github.com/HACKER2025998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HACKER2025998/cvedeck"><b>HACKER2025998/cvedeck</b></a><br><sub>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV,…</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">98</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Is-Daouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Is-Daouda/is-Engine"><b>Is-Daouda/is-Engine</b></a><br><sub>C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">22</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JeanKouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanKouss/godot-third-person-camera"><b>JeanKouss/godot-third-person-camera</b></a><br><sub>A Third Person Camera for Godot Engine</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">10</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
-<td><img src="https://github.com/HACKER2025998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HACKER2025998/cvedeck"><b>HACKER2025998/cvedeck</b></a><br><sub>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV,…</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">17</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -743,11 +743,11 @@
 | C++ | 4 | █▉ | 53 | #27 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
 | Go | 4 | █▉ | 47 | #40 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
 | CSS | 4 | █▉ | 34 | #64 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
-| Rust | 3 | █▍ | 131 | #3 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
+| Rust | 3 | █▍ | 443 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
 | PHP | 3 | █▍ | 28 | #54 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | Shell | 2 | █ | 91 | #9 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
-| C | 1 | ▌ | 236 | #1 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
-| GDScript | 1 | ▌ | 186 | #2 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
+| C | 1 | ▌ | 236 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
+| GDScript | 1 | ▌ | 186 | #3 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
 | R | 1 | ▌ | 13 | #42 <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION">gsmadjaa05/APPLE-A12-INJECTION</a> |
 | C# | 1 | ▌ | 7 | #86 <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK">gsmadjaa05/iCloudBypass&#95;SDK</a> |

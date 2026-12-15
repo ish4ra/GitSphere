@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/SmileyChris"><img src="https://avatars.githubusercontent.com/u/109951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SmileyChris"><b>Chris Beaven</b></a><br><sub>&#64;SmileyChris</sub></td>
 <td align="right"><b>431</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/julianoes"><img src="https://avatars.githubusercontent.com/u/1419688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianoes"><b>Julian Oes</b></a><br><sub>&#64;julianoes</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">81</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **277** | 131 | <sub>Auckland, New Zealand</sub> |
 | 103 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **275** | 62 | <sub>New Zealand</sub> |
 | 104 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **271** | 266 | <sub>Nelson, New Zealand</sub> |
-| 105 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **264** | 90 | <sub>New Zealand</sub> |
+| 105 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **265** | 90 | <sub>New Zealand</sub> |
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **263** | 158 | <sub>Auckland</sub> |
 | 107 | [Mohamed Noor](https://github.com/MohamedHNoor) <sub>&#64;MohamedHNoor</sub> | **250** | 136 | <sub>Wellington New Zealand</sub> |
 | 108 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **250** | 33 | <sub>Auckland, New Zealand</sub> |
@@ -1349,7 +1349,7 @@
 | 699 | [Regan McEntyre](https://github.com/maknz) <sub>&#64;maknz</sub> | **48** | 8 | <sub>New Zealand</sub> |
 | 700 | [Michael McKenna](https://github.com/myquay) <sub>&#64;myquay</sub> | **48** | 0 | <sub>Hawke&#39;s Bay</sub> |
 | 701 | [Michael Standen](https://github.com/ScreamingHawk) <sub>&#64;ScreamingHawk</sub> | **47** | 170 | <sub>Auckland, New Zealand</sub> |
-| 702 | [Michael](https://github.com/UXVirtual) <sub>&#64;UXVirtual</sub> | **47** | 159 | <sub>Auckland, New Zealand</sub> |
+| 702 | [Michael](https://github.com/UXVirtual) <sub>&#64;UXVirtual</sub> | **47** | 160 | <sub>Auckland, New Zealand</sub> |
 | 703 | [Alex Henderson](https://github.com/bittercoder) <sub>&#64;bittercoder</sub> | **47** | 78 | <sub>Auckland, New Zealand</sub> |
 | 704 | [Ademar Tutor](https://github.com/iamademar) <sub>&#64;iamademar</sub> | **47** | 76 | <sub>Hamilton, New Zealand</sub> |
 | 705 | [Chris Pearce](https://github.com/cpearce) <sub>&#64;cpearce</sub> | **47** | 57 | <sub>Auckland, New Zealand</sub> |

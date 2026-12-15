@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/ionutms"><img src="https://avatars.githubusercontent.com/u/41343543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionutms"><b>Mihai Ionut Suciu</b></a><br><sub>&#64;ionutms</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">52</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -360,9 +360,9 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">149</td>
+<td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
+<td align="right"><b>380</b></td>
+<td align="right">118</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -374,9 +374,9 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
-<td align="right"><b>378</b></td>
-<td align="right">118</td>
+<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">149</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -1259,19 +1259,19 @@
 | 609 | [Dan Haiduc](https://github.com/danuker) <sub>&#64;danuker</sub> | **42** | 27 | <sub>Timișoara, Romania</sub> |
 | 610 | [Georgiana Loba](https://github.com/GeorgianaLoba) <sub>&#64;GeorgianaLoba</sub> | **42** | 20 | <sub>Cluj-Napoca, Romania</sub> |
 | 611 | [IntNico](https://github.com/IntNico) <sub>&#64;IntNico</sub> | **42** | 6 | <sub>Romania</sub> |
-| 612 | [Octavian Ruda](https://github.com/tavicu) <sub>&#64;tavicu</sub> | **42** | 2 | <sub>Bucharest</sub> |
-| 613 | [Andrei Paraschiv](https://github.com/AndyTheFactory) <sub>&#64;AndyTheFactory</sub> | **42** | 0 | <sub>Bucharest</sub> |
-| 614 | [Matyrobbrt](https://github.com/Matyrobbrt) <sub>&#64;Matyrobbrt</sub> | **41** | 135 | <sub>Romania</sub> |
-| 615 | [Nashwan Azhari](https://github.com/aznashwan) <sub>&#64;aznashwan</sub> | **41** | 119 | <sub>Timisoara, Romania.</sub> |
-| 616 | [Hattrick HttrckCldHKS](https://github.com/ClaudiuHKS) <sub>&#64;ClaudiuHKS</sub> | **41** | 95 | <sub>Turda, Cluj, Romania</sub> |
-| 617 | [Alexandru S.](https://github.com/rainbowdashh) <sub>&#64;rainbowdashh</sub> | **41** | 63 | <sub>Romania</sub> |
-| 618 | [Serban Balamaci](https://github.com/balamaci) <sub>&#64;balamaci</sub> | **41** | 38 | <sub>Romania</sub> |
-| 619 | [Rooble Cali](https://github.com/RoobleCali) <sub>&#64;RoobleCali</sub> | **41** | 31 | <sub>Bucharest, romania</sub> |
-| 620 | [Alex-Edward Iakab](https://github.com/edwardinio18) <sub>&#64;edwardinio18</sub> | **41** | 20 | <sub>Romania</sub> |
-| 621 | [TechLxrd](https://github.com/techlxrd) <sub>&#64;techlxrd</sub> | **41** | 14 | <sub>Romania</sub> |
-| 622 | [Incubo&#95;](https://github.com/OfficialIncubo) <sub>&#64;OfficialIncubo</sub> | **41** | 10 | <sub>Iași, Romania</sub> |
-| 623 | [Dimu](https://github.com/pdimu) <sub>&#64;pdimu</sub> | **41** | 8 | <sub>Romania</sub> |
-| 624 | [Marius Șucan](https://github.com/marius-sucan) <sub>&#64;marius-sucan</sub> | **41** | 6 | <sub>Romania</sub> |
+| 612 | [Marius Șucan](https://github.com/marius-sucan) <sub>&#64;marius-sucan</sub> | **42** | 6 | <sub>Romania</sub> |
+| 613 | [Octavian Ruda](https://github.com/tavicu) <sub>&#64;tavicu</sub> | **42** | 2 | <sub>Bucharest</sub> |
+| 614 | [Andrei Paraschiv](https://github.com/AndyTheFactory) <sub>&#64;AndyTheFactory</sub> | **42** | 0 | <sub>Bucharest</sub> |
+| 615 | [Matyrobbrt](https://github.com/Matyrobbrt) <sub>&#64;Matyrobbrt</sub> | **41** | 135 | <sub>Romania</sub> |
+| 616 | [Nashwan Azhari](https://github.com/aznashwan) <sub>&#64;aznashwan</sub> | **41** | 119 | <sub>Timisoara, Romania.</sub> |
+| 617 | [Hattrick HttrckCldHKS](https://github.com/ClaudiuHKS) <sub>&#64;ClaudiuHKS</sub> | **41** | 95 | <sub>Turda, Cluj, Romania</sub> |
+| 618 | [Alexandru S.](https://github.com/rainbowdashh) <sub>&#64;rainbowdashh</sub> | **41** | 63 | <sub>Romania</sub> |
+| 619 | [Serban Balamaci](https://github.com/balamaci) <sub>&#64;balamaci</sub> | **41** | 38 | <sub>Romania</sub> |
+| 620 | [Rooble Cali](https://github.com/RoobleCali) <sub>&#64;RoobleCali</sub> | **41** | 31 | <sub>Bucharest, romania</sub> |
+| 621 | [Alex-Edward Iakab](https://github.com/edwardinio18) <sub>&#64;edwardinio18</sub> | **41** | 20 | <sub>Romania</sub> |
+| 622 | [TechLxrd](https://github.com/techlxrd) <sub>&#64;techlxrd</sub> | **41** | 14 | <sub>Romania</sub> |
+| 623 | [Incubo&#95;](https://github.com/OfficialIncubo) <sub>&#64;OfficialIncubo</sub> | **41** | 10 | <sub>Iași, Romania</sub> |
+| 624 | [Dimu](https://github.com/pdimu) <sub>&#64;pdimu</sub> | **41** | 8 | <sub>Romania</sub> |
 | 625 | [Teodor Cervinski](https://github.com/tcervinski-csie) <sub>&#64;tcervinski-csie</sub> | **41** | 5 | <sub>Bucharest, Romania</sub> |
 | 626 | [mental.os()](https://github.com/mental-os) <sub>&#64;mental-os</sub> | **41** | 1 | <sub>Romania</sub> |
 | 627 | [Vladut Cosmin](https://github.com/vcosmin2701) <sub>&#64;vcosmin2701</sub> | **40** | 112 | <sub>Romania</sub> |

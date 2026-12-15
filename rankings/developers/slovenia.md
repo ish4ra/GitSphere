@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -796,10 +796,10 @@
 | 162 | [Tadej Borovšak](https://github.com/tadeboro) <sub>&#64;tadeboro</sub> | **44** | 17 | <sub>Slovenia</sub> |
 | 163 | [Martin Jagodic](https://github.com/martinjagodic) <sub>&#64;martinjagodic</sub> | **44** | 14 | <sub>Slovenia</sub> |
 | 164 | [Dep](https://github.com/DeprecatedNether) <sub>&#64;DeprecatedNether</sub> | **44** | 10 | <sub>Slovenia</sub> |
-| 165 | [Milovan Tomašević](https://github.com/MilovanTomasevic) <sub>&#64;MilovanTomasevic</sub> | **43** | 105 | <sub>Slovenia</sub> |
-| 166 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **43** | 35 | <sub>Slovenia</sub> |
-| 167 | [Artyom](https://github.com/ArutyunyanA) <sub>&#64;ArutyunyanA</sub> | **43** | 15 | <sub>Slovenia, Ljubljana</sub> |
-| 168 | [Erika Pogorelc](https://github.com/ercchy) <sub>&#64;ercchy</sub> | **42** | 108 | <sub>Looblanah, Slovenia</sub> |
+| 165 | [Nikola Tasev](https://github.com/steelsnake93) <sub>&#64;steelsnake93</sub> | **43** | 35 | <sub>Slovenia</sub> |
+| 166 | [Artyom](https://github.com/ArutyunyanA) <sub>&#64;ArutyunyanA</sub> | **43** | 15 | <sub>Slovenia, Ljubljana</sub> |
+| 167 | [Erika Pogorelc](https://github.com/ercchy) <sub>&#64;ercchy</sub> | **42** | 108 | <sub>Looblanah, Slovenia</sub> |
+| 168 | [Milovan Tomašević](https://github.com/MilovanTomasevic) <sub>&#64;MilovanTomasevic</sub> | **42** | 105 | <sub>Slovenia</sub> |
 | 169 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **42** | 69 | <sub>Jesenice, Slovenia</sub> |
 | 170 | [Miha Stopar](https://github.com/miha-stopar) <sub>&#64;miha-stopar</sub> | **42** | 48 | <sub>Slovenia</sub> |
 | 171 | [Matjaz Mozetic](https://github.com/sysadminmatmoz) <sub>&#64;sysadminmatmoz</sub> | **42** | 14 | <sub>Slovenia</sub> |

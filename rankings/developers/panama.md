@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,52 +423,52 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/AdanSaavedra"><img src="https://avatars.githubusercontent.com/u/90541865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdanSaavedra"><b>Adan Saavedra</b></a><br><sub>&#64;AdanSaavedra</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">59</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/ericdaniel"><img src="https://avatars.githubusercontent.com/u/17369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericdaniel"><b>Eric Acevedo</b></a><br><sub>&#64;ericdaniel</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/ulatinaedupa"><img src="https://avatars.githubusercontent.com/u/42699106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulatinaedupa"><b>Biomed School</b></a><br><sub>&#64;ulatinaedupa</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">13</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/christhoval06"><img src="https://avatars.githubusercontent.com/u/7133189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christhoval06"><b>Christhoval Barba</b></a><br><sub>&#64;christhoval06</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">175</td>
 <td><sub>Panama, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Ernestoc14"><img src="https://avatars.githubusercontent.com/u/74624259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ernestoc14"><b>Ernesto Cassino</b></a><br><sub>&#64;Ernestoc14</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">83</td>
 <td><sub>Panama, Panama City</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/maryito"><img src="https://avatars.githubusercontent.com/u/12788867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryito"><b>Maryon Torres</b></a><br><sub>&#64;maryito</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">35</td>
 <td><sub>panama</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Oil3"><img src="https://avatars.githubusercontent.com/u/22565084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oil3"><b>Quet Almahdi Morris</b></a><br><sub>&#64;Oil3</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>Panamá</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/AdanSaavedra"><img src="https://avatars.githubusercontent.com/u/90541865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdanSaavedra"><b>Adan Saavedra</b></a><br><sub>&#64;AdanSaavedra</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">59</td>
+<td><sub>Panama</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

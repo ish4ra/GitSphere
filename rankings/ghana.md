@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 562</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 562</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/mkhstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhstar/suneditor-react"><b>mkhstar/suneditor-react</b></a><br><sub>A React Component for SunEditor (WYSIWYG editor)</sub></td>
 <td align="right"><b>438</b></td>
-<td align="right">99</td>
+<td align="right">98</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/biancarosa"><img src="https://avatars.githubusercontent.com/u/1480558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biancarosa"><b>bianca rosa</b></a><br><sub>&#64;biancarosa</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">225</td>
 <td><sub>Buenos Aires, AR</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/dandelg88"><img src="https://avatars.githubusercontent.com/u/19698148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dandelg88"><b>Dan Delgado</b></a><br><sub>&#64;dandelg88</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">32</td>
 <td><sub>Rosario, Santa Fe, Argentina.</sub></td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/polsebas"><img src="https://avatars.githubusercontent.com/u/7651123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polsebas"><b>Pol</b></a><br><sub>&#64;polsebas</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">26</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/martriay"><img src="https://avatars.githubusercontent.com/u/1703831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martriay"><b>Martín Triay</b></a><br><sub>&#64;martriay</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">77</td>
 <td><sub>Buenos Aires</sub></td>
 </tr>
@@ -684,13 +684,13 @@
 <td align="right">95</td>
 <td><a href="https://github.com/israpps"><img src="https://avatars.githubusercontent.com/u/57065102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israpps"><b>Matías Israelson</b></a><br><sub>&#64;israpps</sub></td>
 <td align="right"><b>370</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/kragen"><img src="https://avatars.githubusercontent.com/u/31350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kragen"><b>Kragen Javier Sitaker</b></a><br><sub>&#64;kragen</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">77</td>
 <td><sub>Buenos Aires</sub></td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/DarioSamo"><img src="https://avatars.githubusercontent.com/u/538504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarioSamo"><b>Darío</b></a><br><sub>&#64;DarioSamo</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">28</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -829,7 +829,7 @@
 | 195 | [Agustín Benassi](https://github.com/abenassi) <sub>&#64;abenassi</sub> | **215** | 59 | <sub>Buenos Aires, Argentina</sub> |
 | 196 | [Emmanuel M](https://github.com/EmmanuelMess) <sub>&#64;EmmanuelMess</sub> | **214** | 179 | <sub>Argentina</sub> |
 | 197 | [Phosphorus Moscu](https://github.com/Phosphorus-M) <sub>&#64;Phosphorus-M</sub> | **213** | 175 | <sub>Argentina</sub> |
-| 198 | [bitwiseAr](https://github.com/bitwiseAr) <sub>&#64;bitwiseAr</sub> | **212** | 1 | <sub>Buenos Aires, Argentina</sub> |
+| 198 | [bitwiseAr](https://github.com/bitwiseAr) <sub>&#64;bitwiseAr</sub> | **213** | 1 | <sub>Buenos Aires, Argentina</sub> |
 | 199 | [Jonathan](https://github.com/jd-apprentice) <sub>&#64;jd-apprentice</sub> | **211** | 177 | <sub>Argentina</sub> |
 | 200 | [Mauro Vera](https://github.com/Mauro069) <sub>&#64;Mauro069</sub> | **210** | 88 | <sub>Rosario, Santa Fe, Argentina</sub> |
 | 201 | [Lucas Siles](https://github.com/lucassoliz) <sub>&#64;lucassoliz</sub> | **209** | 17 | <sub>Buenos Aires</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,599 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 1,682 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

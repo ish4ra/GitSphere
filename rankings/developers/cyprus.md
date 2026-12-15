@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1150,33 +1150,33 @@
 | --: | :-- | --: | --: | :-- |
 | 501 | [DrSuicune](https://github.com/DrSuicune) <sub>&#64;DrSuicune</sub> | **17** | 0 | <sub>Cyprus, Limassol</sub> |
 | 502 | [Pavel Smirnov](https://github.com/PavelPavells) <sub>&#64;PavelPavells</sub> | **16** | 148 | <sub>Cyprus, Nicosia</sub> |
-| 503 | [Eugene](https://github.com/VasenevEA) <sub>&#64;VasenevEA</sub> | **16** | 94 | <sub>Cyprus</sub> |
-| 504 | [Denis Zakharenkov](https://github.com/muhazzz) <sub>&#64;muhazzz</sub> | **16** | 70 | <sub>Cyprus</sub> |
-| 505 | [Dmitriy Ivliev](https://github.com/moofkit) <sub>&#64;moofkit</sub> | **16** | 63 | <sub>Limassol, Cyprus</sub> |
-| 506 | [Slava Dobromyslov](https://github.com/dobromyslov) <sub>&#64;dobromyslov</sub> | **16** | 61 | <sub>Limassol, Cyprus</sub> |
-| 507 | [Abdelrahman Mostafa](https://github.com/abdomody35) <sub>&#64;abdomody35</sub> | **16** | 38 | <sub>Northern Cyprus</sub> |
-| 508 | [Ayşe Oduncu](https://github.com/codergirll-droid) <sub>&#64;codergirll-droid</sub> | **16** | 38 | <sub>North Cyprus</sub> |
-| 509 | [Nearchos Paspallis](https://github.com/nearchos) <sub>&#64;nearchos</sub> | **16** | 35 | <sub>Cyprus</sub> |
-| 510 | [Somtochukwu Samuel Aronu](https://github.com/somtoaronu) <sub>&#64;somtoaronu</sub> | **16** | 30 | <sub>Cyprus</sub> |
-| 511 | [Charis Tsevis](https://github.com/tsevis) <sub>&#64;tsevis</sub> | **16** | 27 | <sub>Paphos, Cyprus</sub> |
-| 512 | [Mohsen Mahmoodi](https://github.com/mohsen-mahmoodi) <sub>&#64;mohsen-mahmoodi</sub> | **16** | 25 | <sub>Limassol, Cyprus</sub> |
-| 513 | [Dimetrius](https://github.com/senchkim) <sub>&#64;senchkim</sub> | **16** | 25 | <sub>Limassol, Cyprus</sub> |
-| 514 | [Pavel Bobkov](https://github.com/chipenable) <sub>&#64;chipenable</sub> | **16** | 24 | <sub>Cyprus</sub> |
-| 515 | [Serge](https://github.com/sergey-zakharov) <sub>&#64;sergey-zakharov</sub> | **16** | 24 | <sub>Paphos, Cyprus</sub> |
-| 516 | [Iliya](https://github.com/imJustik) <sub>&#64;imJustik</sub> | **16** | 23 | <sub>Cyprus</sub> |
-| 517 | [Halil Emre Yildiz](https://github.com/JahnStar) <sub>&#64;JahnStar</sub> | **16** | 18 | <sub>Cyprus</sub> |
-| 518 | [Sergei Medvedev](https://github.com/sergusha) <sub>&#64;sergusha</sub> | **16** | 18 | <sub>Cyprus</sub> |
-| 519 | [Anton Guzun](https://github.com/antonguzun) <sub>&#64;antonguzun</sub> | **16** | 16 | <sub>Limassol, Cyprus</sub> |
-| 520 | [Tuğberk Ata](https://github.com/TugberkAta) <sub>&#64;TugberkAta</sub> | **16** | 15 | <sub>Nicosia, Cyprus</sub> |
-| 521 | [Ilya Borisov](https://github.com/Klaster1) <sub>&#64;Klaster1</sub> | **16** | 14 | <sub>Paphos, Cyprus</sub> |
-| 522 | [mxenoph](https://github.com/mxenoph) <sub>&#64;mxenoph</sub> | **16** | 14 | <sub>Nicosia, Cyprus</sub> |
-| 523 | [Hleb Levitski](https://github.com/glevv) <sub>&#64;glevv</sub> | **16** | 11 | <sub>Cyprus</sub> |
-| 524 | [Daniil Detter](https://github.com/Tarodictrl) <sub>&#64;Tarodictrl</sub> | **16** | 11 | <sub>Limassol, Cyprus</sub> |
-| 525 | [Georgios Larkou](https://github.com/ntenisOT) <sub>&#64;ntenisOT</sub> | **16** | 10 | <sub>University of Cyprus, Nicosia,…</sub> |
-| 526 | [Sergkei Melingk](https://github.com/SergkeiM) <sub>&#64;SergkeiM</sub> | **16** | 8 | <sub>Cyprus, Limassol</sub> |
-| 527 | [Alexandra Mirzuitova](https://github.com/alexandra-mara) <sub>&#64;alexandra-mara</sub> | **16** | 4 | <sub>Paphos, Cyprus</sub> |
-| 528 | [Falk Wolsky](https://github.com/FalkWolsky) <sub>&#64;FalkWolsky</sub> | **16** | 3 | <sub>Cyprus · Mediterranean</sub> |
-| 529 | [NickY](https://github.com/nicky2pc) <sub>&#64;nicky2pc</sub> | **15** | 124 | <sub>Cyprus</sub> |
+| 503 | [Denis Zakharenkov](https://github.com/muhazzz) <sub>&#64;muhazzz</sub> | **16** | 70 | <sub>Cyprus</sub> |
+| 504 | [Dmitriy Ivliev](https://github.com/moofkit) <sub>&#64;moofkit</sub> | **16** | 63 | <sub>Limassol, Cyprus</sub> |
+| 505 | [Slava Dobromyslov](https://github.com/dobromyslov) <sub>&#64;dobromyslov</sub> | **16** | 61 | <sub>Limassol, Cyprus</sub> |
+| 506 | [Abdelrahman Mostafa](https://github.com/abdomody35) <sub>&#64;abdomody35</sub> | **16** | 38 | <sub>Northern Cyprus</sub> |
+| 507 | [Ayşe Oduncu](https://github.com/codergirll-droid) <sub>&#64;codergirll-droid</sub> | **16** | 38 | <sub>North Cyprus</sub> |
+| 508 | [Nearchos Paspallis](https://github.com/nearchos) <sub>&#64;nearchos</sub> | **16** | 35 | <sub>Cyprus</sub> |
+| 509 | [Somtochukwu Samuel Aronu](https://github.com/somtoaronu) <sub>&#64;somtoaronu</sub> | **16** | 30 | <sub>Cyprus</sub> |
+| 510 | [Charis Tsevis](https://github.com/tsevis) <sub>&#64;tsevis</sub> | **16** | 27 | <sub>Paphos, Cyprus</sub> |
+| 511 | [Mohsen Mahmoodi](https://github.com/mohsen-mahmoodi) <sub>&#64;mohsen-mahmoodi</sub> | **16** | 25 | <sub>Limassol, Cyprus</sub> |
+| 512 | [Dimetrius](https://github.com/senchkim) <sub>&#64;senchkim</sub> | **16** | 25 | <sub>Limassol, Cyprus</sub> |
+| 513 | [Pavel Bobkov](https://github.com/chipenable) <sub>&#64;chipenable</sub> | **16** | 24 | <sub>Cyprus</sub> |
+| 514 | [Serge](https://github.com/sergey-zakharov) <sub>&#64;sergey-zakharov</sub> | **16** | 24 | <sub>Paphos, Cyprus</sub> |
+| 515 | [Iliya](https://github.com/imJustik) <sub>&#64;imJustik</sub> | **16** | 23 | <sub>Cyprus</sub> |
+| 516 | [Halil Emre Yildiz](https://github.com/JahnStar) <sub>&#64;JahnStar</sub> | **16** | 18 | <sub>Cyprus</sub> |
+| 517 | [Sergei Medvedev](https://github.com/sergusha) <sub>&#64;sergusha</sub> | **16** | 18 | <sub>Cyprus</sub> |
+| 518 | [Anton Guzun](https://github.com/antonguzun) <sub>&#64;antonguzun</sub> | **16** | 16 | <sub>Limassol, Cyprus</sub> |
+| 519 | [Tuğberk Ata](https://github.com/TugberkAta) <sub>&#64;TugberkAta</sub> | **16** | 15 | <sub>Nicosia, Cyprus</sub> |
+| 520 | [Ilya Borisov](https://github.com/Klaster1) <sub>&#64;Klaster1</sub> | **16** | 14 | <sub>Paphos, Cyprus</sub> |
+| 521 | [mxenoph](https://github.com/mxenoph) <sub>&#64;mxenoph</sub> | **16** | 14 | <sub>Nicosia, Cyprus</sub> |
+| 522 | [Hleb Levitski](https://github.com/glevv) <sub>&#64;glevv</sub> | **16** | 11 | <sub>Cyprus</sub> |
+| 523 | [Daniil Detter](https://github.com/Tarodictrl) <sub>&#64;Tarodictrl</sub> | **16** | 11 | <sub>Limassol, Cyprus</sub> |
+| 524 | [Georgios Larkou](https://github.com/ntenisOT) <sub>&#64;ntenisOT</sub> | **16** | 10 | <sub>University of Cyprus, Nicosia,…</sub> |
+| 525 | [Sergkei Melingk](https://github.com/SergkeiM) <sub>&#64;SergkeiM</sub> | **16** | 8 | <sub>Cyprus, Limassol</sub> |
+| 526 | [Alexandra Mirzuitova](https://github.com/alexandra-mara) <sub>&#64;alexandra-mara</sub> | **16** | 4 | <sub>Paphos, Cyprus</sub> |
+| 527 | [Falk Wolsky](https://github.com/FalkWolsky) <sub>&#64;FalkWolsky</sub> | **16** | 3 | <sub>Cyprus · Mediterranean</sub> |
+| 528 | [NickY](https://github.com/nicky2pc) <sub>&#64;nicky2pc</sub> | **15** | 124 | <sub>Cyprus</sub> |
+| 529 | [Eugene](https://github.com/VasenevEA) <sub>&#64;VasenevEA</sub> | **15** | 94 | <sub>Cyprus</sub> |
 | 530 | [Andreas Karpasitis](https://github.com/akarpas) <sub>&#64;akarpas</sub> | **15** | 85 | <sub>Larnaca, Cyprus</sub> |
 | 531 | [werowe](https://github.com/werowe) <sub>&#64;werowe</sub> | **15** | 78 | <sub>Cyprus</sub> |
 | 532 | [Neofytos Dimitriou](https://github.com/jerily) <sub>&#64;jerily</sub> | **15** | 72 | <sub>Cyprus</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,454 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,528 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -875,7 +875,7 @@
 | 241 | [Shamir Beishebaev](https://github.com/Binqie) <sub>&#64;Binqie</sub> | **15** | 4 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 242 | [Bektur](https://github.com/ubulem) <sub>&#64;ubulem</sub> | **15** | 3 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 243 | [Alibek Altynbek uulu](https://github.com/mealibekaltynbekuulu) <sub>&#64;mealibekaltynbekuulu</sub> | **15** | 2 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 244 | [Iskhak Asanov](https://github.com/asanoviskhak) <sub>&#64;asanoviskhak</sub> | **14** | 75 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 244 | [Iskhak Asanov](https://github.com/asanoviskhak) <sub>&#64;asanoviskhak</sub> | **14** | 76 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 245 | [Oleg Smirnov](https://github.com/sovaz1997) <sub>&#64;sovaz1997</sub> | **14** | 53 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 246 | [Jasurbek Sadiev](https://github.com/JasurSadiev) <sub>&#64;JasurSadiev</sub> | **14** | 50 | <sub>Kyrgyzstan, Naryn</sub> |
 | 247 | [Islam Os.](https://github.com/iosmonbekov) <sub>&#64;iosmonbekov</sub> | **14** | 49 | <sub>Kyrgyzstan/Bishkek</sub> |
@@ -1421,7 +1421,7 @@
 | 763 | [nrknrsbv](https://github.com/nrysbaev) <sub>&#64;nrysbaev</sub> | **5** | 0 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 764 | [Ibrokhim](https://github.com/ibrodevs) <sub>&#64;ibrodevs</sub> | **4** | 122 | <sub>Kyrgyzstan</sub> |
 | 765 | [Aigerim](https://github.com/AigerimAkmatalieva) <sub>&#64;AigerimAkmatalieva</sub> | **4** | 73 | <sub>Bishkek/Kyrgyzstan</sub> |
-| 766 | [Marat](https://github.com/bemulima) <sub>&#64;bemulima</sub> | **4** | 73 | <sub>Kyrgyzstan/Osh</sub> |
+| 766 | [Marat](https://github.com/bemulima) <sub>&#64;bemulima</sub> | **4** | 72 | <sub>Kyrgyzstan/Osh</sub> |
 | 767 | [Eldiyar](https://github.com/RowdyKGZ) <sub>&#64;RowdyKGZ</sub> | **4** | 67 | <sub>Kyrgyzstan</sub> |
 | 768 | [Dmitrii](https://github.com/dimonss) <sub>&#64;dimonss</sub> | **4** | 62 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 769 | [Baiysh](https://github.com/Baiysh155f) <sub>&#64;Baiysh155f</sub> | **4** | 57 | <sub>Kyrgyzstan/Bishkek</sub> |

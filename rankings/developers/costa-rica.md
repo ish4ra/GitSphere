@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -762,8 +762,8 @@
 | 128 | [Marcelo Magallon](https://github.com/mem) <sub>&#64;mem</sub> | **42** | 56 | <sub>Costa Rica</sub> |
 | 129 | [ORAMI](https://github.com/oramirez13) <sub>&#64;oramirez13</sub> | **42** | 40 | <sub>San José, Costa Rica</sub> |
 | 130 | [Kai Staats](https://github.com/kstaats) <sub>&#64;kstaats</sub> | **42** | 0 | <sub>Cascabel, Arizona</sub> |
-| 131 | [Matias Aguilar](https://github.com/aguilar1x) <sub>&#64;aguilar1x</sub> | **41** | 115 | <sub>Costa Rica</sub> |
-| 132 | [Pre-Columbian Gandalf](https://github.com/Alegarciy) <sub>&#64;Alegarciy</sub> | **41** | 8 | <sub>Costa Rica</sub> |
+| 131 | [Pre-Columbian Gandalf](https://github.com/Alegarciy) <sub>&#64;Alegarciy</sub> | **41** | 8 | <sub>Costa Rica</sub> |
+| 132 | [Matias Aguilar](https://github.com/aguilar1x) <sub>&#64;aguilar1x</sub> | **40** | 115 | <sub>Costa Rica</sub> |
 | 133 | [Fernando Valverde](https://github.com/fdocr) <sub>&#64;fdocr</sub> | **40** | 83 | <sub>San José, Costa Rica</sub> |
 | 134 | [Roy Rojas](https://github.com/royrojas) <sub>&#64;royrojas</sub> | **40** | 21 | <sub>Costa Rica</sub> |
 | 135 | [Randall Valenciano Fallas](https://github.com/rvalenciano) <sub>&#64;rvalenciano</sub> | **39** | 95 | <sub>Costa Rica</sub> |
@@ -789,11 +789,11 @@
 | 155 | [Soleil Rojas](https://github.com/Solybum) <sub>&#64;Solybum</sub> | **35** | 14 | <sub>Costa Rica</sub> |
 | 156 | [Mario Rodríguez](https://github.com/Marioriatto) <sub>&#64;Marioriatto</sub> | **35** | 13 | <sub>Cartago, Costa Rica</sub> |
 | 157 | [Carlos Duran](https://github.com/cduran) <sub>&#64;cduran</sub> | **34** | 552 | <sub>Costa Rica</sub> |
-| 158 | [David Pastor](https://github.com/Davidcreador) <sub>&#64;Davidcreador</sub> | **34** | 114 | <sub>Costa Rica</sub> |
-| 159 | [Kevin Blanco](https://github.com/kevinblanco) <sub>&#64;kevinblanco</sub> | **34** | 55 | <sub>Costa Rica</sub> |
-| 160 | [Andrés Romero](https://github.com/andresromerodev) <sub>&#64;andresromerodev</sub> | **34** | 30 | <sub>Costa Rica</sub> |
-| 161 | [Alejandro Bermúdez Vargas](https://github.com/mejorandro) <sub>&#64;mejorandro</sub> | **34** | 20 | <sub>Costa Rica</sub> |
-| 162 | [Steven Pérez Alfaro](https://github.com/stevengpa) <sub>&#64;stevengpa</sub> | **33** | 205 | <sub>Costa Rica</sub> |
+| 158 | [Kevin Blanco](https://github.com/kevinblanco) <sub>&#64;kevinblanco</sub> | **34** | 55 | <sub>Costa Rica</sub> |
+| 159 | [Andrés Romero](https://github.com/andresromerodev) <sub>&#64;andresromerodev</sub> | **34** | 30 | <sub>Costa Rica</sub> |
+| 160 | [Alejandro Bermúdez Vargas](https://github.com/mejorandro) <sub>&#64;mejorandro</sub> | **34** | 20 | <sub>Costa Rica</sub> |
+| 161 | [Steven Pérez Alfaro](https://github.com/stevengpa) <sub>&#64;stevengpa</sub> | **33** | 205 | <sub>Costa Rica</sub> |
+| 162 | [David Pastor](https://github.com/Davidcreador) <sub>&#64;Davidcreador</sub> | **33** | 114 | <sub>Costa Rica</sub> |
 | 163 | [Jose](https://github.com/jleiva) <sub>&#64;jleiva</sub> | **33** | 100 | <sub>SJO, Costa Rica</sub> |
 | 164 | [Fabian Sanchez](https://github.com/FabianSanchezD) <sub>&#64;FabianSanchezD</sub> | **33** | 99 | <sub>Costa Rica</sub> |
 | 165 | [David Guevara](https://github.com/datwaft) <sub>&#64;datwaft</sub> | **33** | 58 | <sub>Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,453 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,546 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

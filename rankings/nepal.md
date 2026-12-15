@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,20 +201,20 @@
 <td align="right">26</td>
 <td><img src="https://github.com/shishir0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shishir0x/GoogleUnlimited"><b>shishir0x/GoogleUnlimited</b></a><br><sub>Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.</sub></td>
 <td align="right"><b>446</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/django-student-management-system"><b>vijaythapa333/django-student-management-system</b></a><br><sub>This is a Simple Student Management System Developed for Educational Purpose using Python (Django).</sub></td>
 <td align="right"><b>443</b></td>
-<td align="right">279</td>
+<td align="right">280</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/ultimate-nest"><b>rubiin/ultimate-nest</b></a><br><sub>Starter template with blog clone as project</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">56</td>
 <td>TypeScript</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/friendofsvelte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/friendofsvelte/tipex"><b>friendofsvelte/tipex</b></a><br><sub>A goto styled text editor for SvelteKit; based on TipTap; tipex</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">14</td>
 <td>Svelte</td>
 </tr>
@@ -243,22 +243,22 @@
 <td align="right">32</td>
 <td><img src="https://github.com/gtiwari333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example"><b>gtiwari333/spring-boot-real-world-web-application-example</b></a><br><sub>Real World Spring Boot Web Application Example with tons of ready to use features</sub></td>
 <td align="right"><b>429</b></td>
-<td align="right">147</td>
+<td align="right">146</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/flutter_rating_bar"><b>sarbagyastha/flutter&#95;rating&#95;bar</b></a><br><sub>⭐ Customizable rating bar for Flutter: any fraction, any icon, shape or widget, Material 3 Expressive morphing shapes,…</sub></td>
+<td align="right"><b>420</b></td>
+<td align="right">117</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">48</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/flutter_rating_bar"><b>sarbagyastha/flutter&#95;rating&#95;bar</b></a><br><sub>⭐ Customizable rating bar for Flutter: any fraction, any icon, shape or widget, Material 3 Expressive morphing shapes,…</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">117</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -740,14 +740,14 @@
 | Kotlin | 4 | █▊ | 3.6k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | HTML | 4 | █▊ | 1.4k | #25 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #32 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
-| Rust | 3 | █▍ | 1.0k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
+| Rust | 3 | █▍ | 1.0k | #34 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
 | PHP | 3 | █▍ | 731 | #42 <a href="https://github.com/TheBinitGhimire/Web-Shells">TheBinitGhimire/Web-Shells</a> |
 | Go | 2 | ▉ | 967 | #24 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
 | Jupyter Notebook | 2 | ▉ | 899 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
 | Blade | 1 | ▌ | 1.0k | #12 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
 | PowerShell | 1 | ▌ | 446 | #26 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
-| Svelte | 1 | ▌ | 433 | #30 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
+| Svelte | 1 | ▌ | 434 | #30 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▌ | 218 | #70 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
 | Zig | 1 | ▌ | 207 | #73 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
 | C# | 1 | ▌ | 172 | #88 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |

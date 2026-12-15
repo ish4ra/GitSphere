@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
+<td align="right"><b>415</b></td>
+<td align="right">56</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/impresionante-javascript"><b>sergiodxa/impresionante-javascript</b></a><br><sub>Recopilación de links en español sobre JavaScript</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">145</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">55</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">39</td>

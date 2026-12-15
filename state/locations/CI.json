@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:00:16.413Z",
 "terms": {"count":151,"fingerprint":"151:6c72033d"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Côte d'Ivoire","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T11:46:29.596Z","stats":{"pages":5}},
+"termIndex": 1,
+"specIndex": 0,
+"active": {"term":"Ivory Coast","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T15:14:52.143Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":74,"pages":50,"accounts":1368},
-"updatedAt": "2026-12-15T11:46:29.596Z"
+"stats": {"requests":80,"pages":56,"accounts":1621},
+"updatedAt": "2026-12-15T15:14:52.143Z"
 }

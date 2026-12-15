@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -522,14 +522,14 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/cecton"><img src="https://avatars.githubusercontent.com/u/3018448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cecton"><b>Cecile Tonglet</b></a><br><sub>&#64;cecton</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">166</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/nicoverbruggen"><img src="https://avatars.githubusercontent.com/u/3715845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicoverbruggen"><b>Nico Verbruggen</b></a><br><sub>&#64;nicoverbruggen</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">82</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/sbidoul"><img src="https://avatars.githubusercontent.com/u/692075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbidoul"><b>Stéphane Bidoul</b></a><br><sub>&#64;sbidoul</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">75</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/PinkDraconian"><img src="https://avatars.githubusercontent.com/u/44903767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PinkDraconian"><b>PinkDraconian</b></a><br><sub>&#64;PinkDraconian</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">98</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Arno Di Nunzio](https://github.com/Aqro) <sub>&#64;Aqro</sub> | **342** | 5 | <sub>Belgium</sub> |
+| 101 | [Arno Di Nunzio](https://github.com/Aqro) <sub>&#64;Aqro</sub> | **341** | 5 | <sub>Belgium</sub> |
 | 102 | [Fawaz Sammani](https://github.com/fawazsammani) <sub>&#64;fawazsammani</sub> | **337** | 22 | <sub>Brussels, Belgium</sub> |
 | 103 | [goffinet](https://github.com/goffinet) <sub>&#64;goffinet</sub> | **336** | 591 | <sub>Brussels</sub> |
 | 104 | [Benoît Legat](https://github.com/blegat) <sub>&#64;blegat</sub> | **331** | 345 | <sub>Louvain-la-Neuve, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,590 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 1,639 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

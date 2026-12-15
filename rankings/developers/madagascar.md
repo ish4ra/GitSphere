@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -992,7 +992,7 @@
 | 350 | [Zo Michael](https://github.com/Zora029) <sub>&#64;Zora029</sub> | **13** | 4 | <sub>Madagascar</sub> |
 | 351 | [Koloina](https://github.com/koulienathalie) <sub>&#64;koulienathalie</sub> | **13** | 2 | <sub>Antananarivo, Madagascar</sub> |
 | 352 | [AHsytraka](https://github.com/AHsytraka) <sub>&#64;AHsytraka</sub> | **13** | 1 | <sub>Madagascar</sub> |
-| 353 | [Milà](https://github.com/tsiresymila1) <sub>&#64;tsiresymila1</sub> | **12** | 89 | <sub>Antananarivo Madagascar</sub> |
+| 353 | [Milà](https://github.com/tsiresymila1) <sub>&#64;tsiresymila1</sub> | **12** | 91 | <sub>Antananarivo Madagascar</sub> |
 | 354 | [Finaritra Haritiana ANDRIANIAINA](https://github.com/FinaritrAndrianiaina) <sub>&#64;FinaritrAndrianiaina</sub> | **12** | 59 | <sub>Antananarivo, Madagascar</sub> |
 | 355 | [RANARISON Rina](https://github.com/ryurina) <sub>&#64;ryurina</sub> | **12** | 46 | <sub>Antananarivo - Madagascar</sub> |
 | 356 | [Irzhy Ranaivoarivony](https://github.com/malaDev) <sub>&#64;malaDev</sub> | **12** | 43 | <sub>Antananarivo, Madagascar</sub> |

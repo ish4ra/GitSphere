@@ -5,7 +5,7 @@
 "country": {"code":"CF","name":"Central African Republic","slug":"central-african-republic"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":33,"measuredAccounts":33,"measurementBacklog":0,"window":{"from":"2025-12-11T09:00:00Z","to":"2026-12-11T09:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":39,"terms":59,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":33,"measuredAccounts":33,"measurementBacklog":0,"window":{"from":"2025-12-11T09:00:00Z","to":"2026-12-11T09:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":42,"terms":59,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE0NTMxOTA2","login":"xusenlin","name":"Selwyn","url":"https://github.com/xusenlin","avatarUrl":"https://avatars.githubusercontent.com/u/14531906?s=80&v=4","followers":131,"publicRepos":196,"location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15","contributions":{"public":600,"commits":562,"pullRequests":2,"reviews":0,"issues":4,"repositories":31,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
   {"rank":2,"id":"U_kgDOCmAEpA","login":"yadiOs-a-darel","name":"Alphonso Darel","url":"https://github.com/yadiOs-a-darel","avatarUrl":"https://avatars.githubusercontent.com/u/174064804?s=80&v=4","followers":3,"publicRepos":9,"location":"Bangui, Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15","contributions":{"public":66,"commits":54,"pullRequests":7,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}},
@@ -20,8 +20,8 @@
   {"rank":11,"id":"U_kgDOEHgfoA","login":"Elsoldat","name":"NERY CHANEL","url":"https://github.com/Elsoldat","avatarUrl":"https://avatars.githubusercontent.com/u/276307872?s=80&v=4","followers":0,"publicRepos":1,"location":"République Centrafricaine - Bangui","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":3,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":12,"id":"U_kgDOB8V-cw","login":"nguerekamba","name":"NGUEREKAMBA Berenger Pestige","url":"https://github.com/nguerekamba","avatarUrl":"https://avatars.githubusercontent.com/u/130383475?s=80&v=4","followers":0,"publicRepos":1,"location":"Bangui, République Centrafricaine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}}
 ],
-"contentHash": "44142b15f8f02459",
-"updatedAt": "2026-12-15T14:52:54.249Z",
+"contentHash": "4ab6f42fd7b9316a",
+"updatedAt": "2026-12-15T15:35:02.289Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-15T14:52:54.249Z"
+"generatedAt": "2026-12-15T15:35:02.289Z"
 }

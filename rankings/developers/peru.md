@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/carlosal1015"><img src="https://avatars.githubusercontent.com/u/21283014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosal1015"><b>Oromion</b></a><br><sub>&#64;carlosal1015</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">643</td>
+<td align="right">644</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">32</td>
 <td><sub>Peru</sub></td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><a href="https://github.com/marco-soria"><img src="https://avatars.githubusercontent.com/u/138739751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marco-soria"><b>Marco Soria</b></a><br><sub>&#64;marco-soria</sub></td>
 <td align="right"><b>370</b></td>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><sub>Huancayo, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/jhondevcode"><img src="https://avatars.githubusercontent.com/u/74926296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhondevcode"><b>Jhon Fernandez</b></a><br><sub>&#64;jhondevcode</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">39</td>
 <td><sub>Perú</sub></td>
 </tr>

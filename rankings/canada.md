@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/AnthonyCalandra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonyCalandra/modern-cpp-features"><b>AnthonyCalandra/modern-cpp-features</b></a><br><sub>A cheatsheet of modern C++ language and library features.</sub></td>
-<td align="right"><b>21,973</b></td>
-<td align="right">2,259</td>
+<td align="right"><b>21,976</b></td>
+<td align="right">2,258</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/bloc97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloc97/Anime4K"><b>bloc97/Anime4K</b></a><br><sub>A High-Quality Real Time Upscaler for Anime Video</sub></td>
-<td align="right"><b>21,759</b></td>
+<td align="right"><b>21,764</b></td>
 <td align="right">1,411</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/Idnan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Idnan/bash-guide"><b>Idnan/bash-guide</b></a><br><sub>A guide to learn bash</sub></td>
-<td align="right"><b>12,473</b></td>
+<td align="right"><b>12,472</b></td>
 <td align="right">1,044</td>
 <td>—</td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/spencermountain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spencermountain/compromise"><b>spencermountain/compromise</b></a><br><sub>modest natural-language processing</sub></td>
 <td align="right"><b>12,179</b></td>
-<td align="right">677</td>
+<td align="right">678</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8,236 stars; 150 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

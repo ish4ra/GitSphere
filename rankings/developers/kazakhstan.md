@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 580</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 580</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">47</td>
 <td><sub>Kazakhstan, Atyrau</sub></td>
 </tr>
@@ -781,7 +781,7 @@
 | 147 | [mfhonley](https://github.com/mfhonley) <sub>&#64;mfhonley</sub> | **44** | 0 | <sub>Kazakhstan</sub> |
 | 148 | [Binur Konarbai](https://github.com/binchik) <sub>&#64;binchik</sub> | **42** | 0 | <sub>Kazakhstan, Almaty</sub> |
 | 149 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 0 | <sub>Almaty, Kazakhstan</sub> |
-| 150 | [Shakhizat Nurgaliyev](https://github.com/shahizat) <sub>&#64;shahizat</sub> | **41** | 33 | <sub>Kazakhstan</sub> |
+| 150 | [Shakhizat Nurgaliyev](https://github.com/shahizat) <sub>&#64;shahizat</sub> | **40** | 33 | <sub>Kazakhstan</sub> |
 | 151 | [Sultan Arziyev](https://github.com/sultan99) <sub>&#64;sultan99</sub> | **40** | 0 | <sub>Almaty</sub> |
 | 152 | [TensorForger](https://github.com/tensorforger) <sub>&#64;tensorforger</sub> | **40** | 0 | <sub>Astana, Kazakhstan</sub> |
 | 153 | [dKosarevsky](https://github.com/dKosarevsky) <sub>&#64;dKosarevsky</sub> | **37** | 0 | <sub>Karaganda</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -812,7 +812,7 @@
 | 178 | [Gemechis Chala](https://github.com/venopyX) <sub>&#64;venopyX</sub> | **75** | 224 | <sub>Addis Ababa, Ethiopia</sub> |
 | 179 | [Abdelmejid Oumer Ali](https://github.com/amejid) <sub>&#64;amejid</sub> | **75** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
 | 180 | [Dagim Assefa](https://github.com/Dagimassefa) <sub>&#64;Dagimassefa</sub> | **75** | 54 | <sub>Ethiopia, Addis Ababa</sub> |
-| 181 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **74** | 113 | <sub>Addis Ababa, Ethiopia</sub> |
+| 181 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **73** | 113 | <sub>Addis Ababa, Ethiopia</sub> |
 | 182 | [Fireayehu Zekarias](https://github.com/fireayehu) <sub>&#64;fireayehu</sub> | **73** | 70 | <sub>Ethiopia</sub> |
 | 183 | [Eyuel Engida](https://github.com/Eul45) <sub>&#64;Eul45</sub> | **73** | 30 | <sub>Ethiopia, Addis Ababa</sub> |
 | 184 | [Heiliger](https://github.com/Heiliger4) <sub>&#64;Heiliger4</sub> | **73** | 26 | <sub>Addis Ababa, Ethiopia</sub> |

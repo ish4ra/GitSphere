@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,9 +764,9 @@
 | 130 | [Orbis Alonzo Gutierrez](https://github.com/Orbis25) <sub>&#64;Orbis25</sub> | **41** | 63 | <sub>Dominican Republic</sub> |
 | 131 | [Larizza Tueros](https://github.com/larizzatg) <sub>&#64;larizzatg</sub> | **41** | 19 | <sub>Dominican Republic, Santo Domin…</sub> |
 | 132 | [Héctor Vásquez](https://github.com/hecvasro) <sub>&#64;hecvasro</sub> | **41** | 1 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 133 | [JoseAbel](https://github.com/jose-Abel) <sub>&#64;jose-Abel</sub> | **40** | 97 | <sub>Dominican Republic</sub> |
-| 134 | [Willian](https://github.com/Willianwt2000) <sub>&#64;Willianwt2000</sub> | **40** | 50 | <sub>Dominican Republic</sub> |
-| 135 | [Samuel de la Cruz Guillermo](https://github.com/samueldlacruz) <sub>&#64;samueldlacruz</sub> | **40** | 23 | <sub>Dominican Republic</sub> |
+| 133 | [Willian](https://github.com/Willianwt2000) <sub>&#64;Willianwt2000</sub> | **40** | 50 | <sub>Dominican Republic</sub> |
+| 134 | [Samuel de la Cruz Guillermo](https://github.com/samueldlacruz) <sub>&#64;samueldlacruz</sub> | **40** | 23 | <sub>Dominican Republic</sub> |
+| 135 | [JoseAbel](https://github.com/jose-Abel) <sub>&#64;jose-Abel</sub> | **39** | 97 | <sub>Dominican Republic</sub> |
 | 136 | [Samuel David De La Cruz](https://github.com/samueldaviddelacruz) <sub>&#64;samueldaviddelacruz</sub> | **39** | 77 | <sub>Dominican Republic</sub> |
 | 137 | [Jean Carlos Reyes Encarnación](https://github.com/Z3r0J) <sub>&#64;Z3r0J</sub> | **39** | 60 | <sub>Dominican Republic</sub> |
 | 138 | [Cristal Tavárez](https://github.com/CristalpyC) <sub>&#64;CristalpyC</sub> | **39** | 35 | <sub>Dominican Republic</sub> |

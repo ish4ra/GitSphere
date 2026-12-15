@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -757,20 +757,20 @@
 | 123 | [arion263](https://github.com/Arion263) <sub>&#64;Arion263</sub> | **21** | 5 | <sub>Cuba</sub> |
 | 124 | [Reynier Lester Claro Escalona](https://github.com/rclarofynpal) <sub>&#64;rclarofynpal</sub> | **21** | 0 | <sub>La Habana, Cuba</sub> |
 | 125 | [K4L1NUX](https://github.com/DarkHater01) <sub>&#64;DarkHater01</sub> | **20** | 46 | <sub>CUBA</sub> |
-| 126 | [dkysuarez](https://github.com/dkysuarez) <sub>&#64;dkysuarez</sub> | **20** | 35 | <sub>Cuba</sub> |
-| 127 | [Julio Cesar García García](https://github.com/sanjuli14) <sub>&#64;sanjuli14</sub> | **20** | 35 | <sub>La Habana, Cuba</sub> |
-| 128 | [Alexis Manuel Hurtado García](https://github.com/A4GOD-AMHG) <sub>&#64;A4GOD-AMHG</sub> | **20** | 34 | <sub>Cuba</sub> |
-| 129 | [Arlan](https://github.com/Arlan00101) <sub>&#64;Arlan00101</sub> | **20** | 31 | <sub>Holguín, Cuba</sub> |
-| 130 | [Marco Antonio Romero Albanez](https://github.com/MazMorrDev) <sub>&#64;MazMorrDev</sub> | **20** | 26 | <sub>Cárdenas, Matanzas, Cuba</sub> |
-| 131 | [Gabriel Esteban Rodríguez Delgado](https://github.com/KITEG21) <sub>&#64;KITEG21</sub> | **20** | 22 | <sub>La Habana, CUba</sub> |
-| 132 | [Walkercito](https://github.com/Walkercito) <sub>&#64;Walkercito</sub> | **20** | 20 | <sub>🌍 Coding from Cienfuegos, Cuba</sub> |
-| 133 | [Pedro Velázquez Borrero](https://github.com/pedrydev) <sub>&#64;pedrydev</sub> | **20** | 14 | <sub>Habana, Cuba</sub> |
-| 134 | [Javier Domínguez](https://github.com/dmguezjaviersnet) <sub>&#64;dmguezjaviersnet</sub> | **20** | 10 | <sub>Havana, Cuba</sub> |
-| 135 | [MistiX](https://github.com/Mistixx) <sub>&#64;Mistixx</sub> | **20** | 8 | <sub>Cuba</sub> |
-| 136 | [Rocío Cruz Linares](https://github.com/rocioxl) <sub>&#64;rocioxl</sub> | **20** | 7 | <sub>La Habana, Cuba</sub> |
-| 137 | [Darell Perdomo González](https://github.com/daredomo) <sub>&#64;daredomo</sub> | **20** | 4 | <sub>La Habana, Cuba</sub> |
-| 138 | [Altro](https://github.com/Altro31) <sub>&#64;Altro31</sub> | **19** | 42 | <sub>La Habana, Cuba</sub> |
-| 139 | [Joan Matias](https://github.com/joanmat117) <sub>&#64;joanmat117</sub> | **19** | 41 | <sub>Matanzas, Cuba</sub> |
+| 126 | [Julio Cesar García García](https://github.com/sanjuli14) <sub>&#64;sanjuli14</sub> | **20** | 35 | <sub>La Habana, Cuba</sub> |
+| 127 | [Alexis Manuel Hurtado García](https://github.com/A4GOD-AMHG) <sub>&#64;A4GOD-AMHG</sub> | **20** | 34 | <sub>Cuba</sub> |
+| 128 | [Arlan](https://github.com/Arlan00101) <sub>&#64;Arlan00101</sub> | **20** | 31 | <sub>Holguín, Cuba</sub> |
+| 129 | [Marco Antonio Romero Albanez](https://github.com/MazMorrDev) <sub>&#64;MazMorrDev</sub> | **20** | 26 | <sub>Cárdenas, Matanzas, Cuba</sub> |
+| 130 | [Gabriel Esteban Rodríguez Delgado](https://github.com/KITEG21) <sub>&#64;KITEG21</sub> | **20** | 22 | <sub>La Habana, CUba</sub> |
+| 131 | [Walkercito](https://github.com/Walkercito) <sub>&#64;Walkercito</sub> | **20** | 20 | <sub>🌍 Coding from Cienfuegos, Cuba</sub> |
+| 132 | [Pedro Velázquez Borrero](https://github.com/pedrydev) <sub>&#64;pedrydev</sub> | **20** | 14 | <sub>Habana, Cuba</sub> |
+| 133 | [Javier Domínguez](https://github.com/dmguezjaviersnet) <sub>&#64;dmguezjaviersnet</sub> | **20** | 10 | <sub>Havana, Cuba</sub> |
+| 134 | [MistiX](https://github.com/Mistixx) <sub>&#64;Mistixx</sub> | **20** | 8 | <sub>Cuba</sub> |
+| 135 | [Rocío Cruz Linares](https://github.com/rocioxl) <sub>&#64;rocioxl</sub> | **20** | 7 | <sub>La Habana, Cuba</sub> |
+| 136 | [Darell Perdomo González](https://github.com/daredomo) <sub>&#64;daredomo</sub> | **20** | 4 | <sub>La Habana, Cuba</sub> |
+| 137 | [Altro](https://github.com/Altro31) <sub>&#64;Altro31</sub> | **19** | 42 | <sub>La Habana, Cuba</sub> |
+| 138 | [Joan Matias](https://github.com/joanmat117) <sub>&#64;joanmat117</sub> | **19** | 41 | <sub>Matanzas, Cuba</sub> |
+| 139 | [dkysuarez](https://github.com/dkysuarez) <sub>&#64;dkysuarez</sub> | **19** | 34 | <sub>Cuba</sub> |
 | 140 | [Jorge Senjudo](https://github.com/EndYou01) <sub>&#64;EndYou01</sub> | **19** | 29 | <sub>La Habana, Cuba</sub> |
 | 141 | [Jery Rodríguez](https://github.com/jery04) <sub>&#64;jery04</sub> | **19** | 27 | <sub>La Habana, Cuba</sub> |
 | 142 | [Yoinier Hernandez Nieves](https://github.com/YnievesDotNet) <sub>&#64;YnievesDotNet</sub> | **19** | 24 | <sub>Cuba</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,312 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,387 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

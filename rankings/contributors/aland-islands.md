@@ -179,15 +179,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/olegamobile"><img src="https://avatars.githubusercontent.com/u/167710198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegamobile"><b>Oleg Balandin</b></a><br><sub>&#64;olegamobile · 8 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">49</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/mavka1207"><img src="https://avatars.githubusercontent.com/u/199073154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavka1207"><b>Kateryna Ovsiienko</b></a><br><sub>&#64;mavka1207 · 4 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">34</td>
@@ -196,11 +187,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/pregamer189"><img src="https://avatars.githubusercontent.com/u/144891485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pregamer189"><b>Elias Blomberg</b></a><br><sub>&#64;pregamer189 · 2 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">40</td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/olegamobile"><img src="https://avatars.githubusercontent.com/u/167710198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegamobile"><b>Oleg Balandin</b></a><br><sub>&#64;olegamobile · 8 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">39</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/sagarishere"><img src="https://avatars.githubusercontent.com/u/5121817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagarishere"><b>sagarishere</b></a><br><sub>&#64;sagarishere · 60 followers</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">42</td>
+<td align="right"><b>45</b></td>
+<td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

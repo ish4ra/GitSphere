@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 714</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 715</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/awesome-one-person-games"><b>Yonaba/awesome-one-person-games</b></a><br><sub>:video&#95;game: A curated list of successul games, made (quite) entirely by a lone gamedev.</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">30</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | Lua | 25 | ████████ | 2.3k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
 | Python | 11 | ███▌ | 138 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
 | TypeScript | 10 | ███▎ | 103 | #16 <a href="https://github.com/bsrodrigue/buildshare">bsrodrigue/buildshare</a> |
-| No language detected | 9 | ██▉ | 474 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
+| No language detected | 9 | ██▉ | 473 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
 | JavaScript | 7 | ██▎ | 158 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
 | PHP | 7 | ██▎ | 60 | #13 <a href="https://github.com/faso-dev/orange-money-burkina-sdk">faso-dev/orange-money-burkina-sdk</a> |
 | HTML | 7 | ██▎ | 57 | #14 <a href="https://github.com/ArielShadrac/Tigmi">ArielShadrac/Tigmi</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 31 of 115 in round 1.
+- **Location discovery:** term 34 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

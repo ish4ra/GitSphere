@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1112,7 +1112,7 @@
 | 470 | [Nguirane120](https://github.com/Nguirane120) <sub>&#64;Nguirane120</sub> | **2** | 80 | <sub>Senegal</sub> |
 | 471 | [Seydina](https://github.com/crybaby050) <sub>&#64;crybaby050</sub> | **2** | 65 | <sub>Senegal</sub> |
 | 472 | [Mamadou Diouf](https://github.com/MAMADOU12-max) <sub>&#64;MAMADOU12-max</sub> | **2** | 63 | <sub>Dakar/SENEGAL</sub> |
-| 473 | [Mame Ngoné Diagne](https://github.com/Ngone060104) <sub>&#64;Ngone060104</sub> | **2** | 56 | <sub>Senegal</sub> |
+| 473 | [Mame Ngoné Diagne](https://github.com/Ngone060104) <sub>&#64;Ngone060104</sub> | **2** | 57 | <sub>Senegal</sub> |
 | 474 | [Youssouf A. TRAORE](https://github.com/nzomedia) <sub>&#64;nzomedia</sub> | **2** | 48 | <sub>senegal, dakar</sub> |
 | 475 | [Magueye Gueye](https://github.com/Magueye717) <sub>&#64;Magueye717</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
 | 476 | [Pappa laity](https://github.com/PappaLaity) <sub>&#64;PappaLaity</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,24 +339,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/barakplasma"><img src="https://avatars.githubusercontent.com/u/62937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barakplasma"><b>Michael Salaverry</b></a><br><sub>&#64;barakplasma</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">270</td>
+<td><sub>Tel Aviv, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/tebeka"><img src="https://avatars.githubusercontent.com/u/87697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tebeka"><b>Miki Tebeka</b></a><br><sub>&#64;tebeka</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">95</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/roman-shneer"><img src="https://avatars.githubusercontent.com/u/313599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman-shneer"><b>Roman Shneer</b></a><br><sub>&#64;roman-shneer</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">16</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/barakplasma"><img src="https://avatars.githubusercontent.com/u/62937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barakplasma"><b>Michael Salaverry</b></a><br><sub>&#64;barakplasma</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">269</td>
-<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/thedrow"><img src="https://avatars.githubusercontent.com/u/48936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedrow"><b>Omer Katz</b></a><br><sub>&#64;thedrow</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">509</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -735,7 +735,7 @@
 | 101 | [Tomer Eyzenberg](https://github.com/eLoopWoo) <sub>&#64;eLoopWoo</sub> | **221** | 37 | <sub>Israel</sub> |
 | 102 | [Yuval Hazaz](https://github.com/yuval-hazaz) <sub>&#64;yuval-hazaz</sub> | **219** | 23 | <sub>Tel Aviv</sub> |
 | 103 | [Mali](https://github.com/mali053) <sub>&#64;mali053</sub> | **219** | 11 | <sub>israel</sub> |
-| 104 | [ruben hassid](https://github.com/rubenhassid1) <sub>&#64;rubenhassid1</sub> | **215** | 18 | <sub>tel aviv, israel</sub> |
+| 104 | [ruben hassid](https://github.com/rubenhassid1) <sub>&#64;rubenhassid1</sub> | **216** | 18 | <sub>tel aviv, israel</sub> |
 | 105 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **214** | 241 | <sub>Raanana, Israel</sub> |
 | 106 | [Elisha Hollander](https://github.com/donno2048) <sub>&#64;donno2048</sub> | **210** | 191 | <sub>Israel</sub> |
 | 107 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **210** | 40 | <sub>Israel</sub> |

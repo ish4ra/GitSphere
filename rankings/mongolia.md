@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/intelligo-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intelligo-dev/intelligo"><b>intelligo-dev/intelligo</b></a><br><sub>The application framework for vertical AI SaaS &#124; auth, workspaces, billing, credits, execution boundary, page registry.…</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">74</td>
+<td align="right"><b>435</b></td>
+<td align="right">73</td>
 <td>TypeScript</td>
 </tr>
 <tr>

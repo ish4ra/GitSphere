@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,23 +626,23 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madlabs-ally"><b>Madalitso Simbeye</b></a><br><sub>&#64;madlabs-ally</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">92</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/leemlwando"><img src="https://avatars.githubusercontent.com/u/32931161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leemlwando"><b>Lee Lwando</b></a><br><sub>&#64;leemlwando</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">72</td>
 <td><sub>zambia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/wazabanda"><img src="https://avatars.githubusercontent.com/u/65979616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wazabanda"><b>Waza Banda</b></a><br><sub>&#64;wazabanda</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">46</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/madlabs-ally"><img src="https://avatars.githubusercontent.com/u/55710867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madlabs-ally"><b>Madalitso Simbeye</b></a><br><sub>&#64;madlabs-ally</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">92</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>

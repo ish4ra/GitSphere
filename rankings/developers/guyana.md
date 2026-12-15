@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 280</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 88</sub></a> |
+| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 280</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 89</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">2</td>
 <td><sub>docks ⠀⠀ down spawn ⠀⠀w/ friends</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/vrudikov"><img src="https://avatars.githubusercontent.com/u/493714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrudikov"><b>Valentin</b></a><br><sub>&#64;vrudikov</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">314</td>
+<td><sub>Wastelands</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Alien-nick"><img src="https://avatars.githubusercontent.com/u/8863382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alien-nick"><b>Nicholas Seetaram</b></a><br><sub>&#64;Alien-nick</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>South America, Guyana, Georgetown</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/vrudikov"><img src="https://avatars.githubusercontent.com/u/493714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrudikov"><b>Valentin</b></a><br><sub>&#64;vrudikov</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>Wastelands</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

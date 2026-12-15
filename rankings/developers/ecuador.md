@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -848,7 +848,7 @@
 | 214 | [Taws](https://github.com/TawsEspol) <sub>&#64;TawsEspol</sub> | **32** | 11 | <sub>Guayaquil, Ecuador</sub> |
 | 215 | [SourceStat Lab Ec](https://github.com/sourcestatlab) <sub>&#64;sourcestatlab</sub> | **32** | 6 | <sub>Ecuador</sub> |
 | 216 | [Allan](https://github.com/aavendan) <sub>&#64;aavendan</sub> | **31** | 141 | <sub>Guayaquil, Ecuador</sub> |
-| 217 | [Sergio Díaz](https://github.com/codediaz) <sub>&#64;codediaz</sub> | **31** | 133 | <sub>Ecuador, Guayaquil</sub> |
+| 217 | [Sergio Díaz](https://github.com/codediaz) <sub>&#64;codediaz</sub> | **31** | 134 | <sub>Ecuador, Guayaquil</sub> |
 | 218 | [Jerick Toro](https://github.com/JerickTwO) <sub>&#64;JerickTwO</sub> | **31** | 113 | <sub>Santo Domingo, Ecuador</sub> |
 | 219 | [Vanessa Bonito](https://github.com/VaneCode) <sub>&#64;VaneCode</sub> | **31** | 79 | <sub>Ecuador</sub> |
 | 220 | [Diego Mero](https://github.com/DiegoMero) <sub>&#64;DiegoMero</sub> | **31** | 65 | <sub>Ecuador</sub> |

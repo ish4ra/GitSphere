@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 567</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 98</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 567</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/witnessai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection"><b>witnessai/Awesome-Open-Vocabulary-Object-Detection</b></a><br><sub>A curated list of papers, datasets and resources pertaining to open vocabulary object detection.</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
-| No language detected | 16 | ████▊ | 922 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| No language detected | 16 | ████▊ | 923 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
 | Go | 10 | ███ | 862 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | Java | 6 | █▊ | 34 | #36 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |

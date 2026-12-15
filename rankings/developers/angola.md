@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/JoseCage"><img src="https://avatars.githubusercontent.com/u/4200487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseCage"><b>José Cage</b></a><br><sub>&#64;JoseCage</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">40</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Josue-Diogo-Pedro"><img src="https://avatars.githubusercontent.com/u/113693486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josue-Diogo-Pedro"><b>Josué Diogo Pedro</b></a><br><sub>&#64;Josue-Diogo-Pedro</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">77</td>
-<td><sub>Angola-Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedin01"><b>Abner Lourenço</b></a><br><sub>&#64;jedin01</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">41</td>
 <td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/Josue-Diogo-Pedro"><img src="https://avatars.githubusercontent.com/u/113693486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josue-Diogo-Pedro"><b>Josué Diogo Pedro</b></a><br><sub>&#64;Josue-Diogo-Pedro</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">77</td>
+<td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -758,16 +758,16 @@
 | 124 | [Marcio Zebedeu](https://github.com/Zebedeu) <sub>&#64;Zebedeu</sub> | **41** | 171 | <sub>Angola</sub> |
 | 125 | [Hamilton Silva](https://github.com/tiohs) <sub>&#64;tiohs</sub> | **41** | 112 | <sub>Angola</sub> |
 | 126 | [Afranio Alves](https://github.com/Afranioalves) <sub>&#64;Afranioalves</sub> | **41** | 89 | <sub>Luanda,Angola</sub> |
-| 127 | [Vicente Sombo](https://github.com/sombo20) <sub>&#64;sombo20</sub> | **41** | 76 | <sub>Angola</sub> |
-| 128 | [Mário Salembe](https://github.com/mariosalembe23) <sub>&#64;mariosalembe23</sub> | **41** | 39 | <sub>Angola</sub> |
-| 129 | [António Miguel](https://github.com/antoniomiguel-77) <sub>&#64;antoniomiguel-77</sub> | **41** | 34 | <sub>LUANDA,ANGOLA</sub> |
-| 130 | [Crischy Valente](https://github.com/Crischy) <sub>&#64;Crischy</sub> | **41** | 29 | <sub>Angola</sub> |
-| 131 | [Edson Dos Santos](https://github.com/Edson2001) <sub>&#64;Edson2001</sub> | **41** | 17 | <sub>Angola/Luanda</sub> |
-| 132 | [Osvaldo de Sousa](https://github.com/Osvaldo943) <sub>&#64;Osvaldo943</sub> | **41** | 16 | <sub>Angola, Luanda</sub> |
-| 133 | [Aldmiro Passagem](https://github.com/aldmiropassagem) <sub>&#64;aldmiropassagem</sub> | **41** | 11 | <sub>Benguela - Angola</sub> |
-| 134 | [Elton Kamuango](https://github.com/eltonoak) <sub>&#64;eltonoak</sub> | **41** | 10 | <sub>Luanda, Angola</sub> |
-| 135 | [Lana-Dev](https://github.com/Lana-Dev-js) <sub>&#64;Lana-Dev-js</sub> | **41** | 3 | <sub>Luanda-Angola</sub> |
-| 136 | [marseloo](https://github.com/bigmarselo) <sub>&#64;bigmarselo</sub> | **41** | 0 | <sub>Angola</sub> |
+| 127 | [Mário Salembe](https://github.com/mariosalembe23) <sub>&#64;mariosalembe23</sub> | **41** | 39 | <sub>Angola</sub> |
+| 128 | [António Miguel](https://github.com/antoniomiguel-77) <sub>&#64;antoniomiguel-77</sub> | **41** | 34 | <sub>LUANDA,ANGOLA</sub> |
+| 129 | [Crischy Valente](https://github.com/Crischy) <sub>&#64;Crischy</sub> | **41** | 29 | <sub>Angola</sub> |
+| 130 | [Edson Dos Santos](https://github.com/Edson2001) <sub>&#64;Edson2001</sub> | **41** | 17 | <sub>Angola/Luanda</sub> |
+| 131 | [Osvaldo de Sousa](https://github.com/Osvaldo943) <sub>&#64;Osvaldo943</sub> | **41** | 16 | <sub>Angola, Luanda</sub> |
+| 132 | [Aldmiro Passagem](https://github.com/aldmiropassagem) <sub>&#64;aldmiropassagem</sub> | **41** | 11 | <sub>Benguela - Angola</sub> |
+| 133 | [Elton Kamuango](https://github.com/eltonoak) <sub>&#64;eltonoak</sub> | **41** | 10 | <sub>Luanda, Angola</sub> |
+| 134 | [Lana-Dev](https://github.com/Lana-Dev-js) <sub>&#64;Lana-Dev-js</sub> | **41** | 3 | <sub>Luanda-Angola</sub> |
+| 135 | [marseloo](https://github.com/bigmarselo) <sub>&#64;bigmarselo</sub> | **41** | 0 | <sub>Angola</sub> |
+| 136 | [Vicente Sombo](https://github.com/sombo20) <sub>&#64;sombo20</sub> | **40** | 76 | <sub>Angola</sub> |
 | 137 | [Walter Alexandre Santana](https://github.com/mr-body) <sub>&#64;mr-body</sub> | **40** | 73 | <sub>Africa,Angola,Luanda, golf2</sub> |
 | 138 | [Esmeraldo Alberto](https://github.com/esmeraldo17) <sub>&#64;esmeraldo17</sub> | **40** | 46 | <sub>Angola-Luanda</sub> |
 | 139 | [Helder Cambuta](https://github.com/nangazaki) <sub>&#64;nangazaki</sub> | **40** | 40 | <sub>Luanda, Angola</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,419 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,508 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

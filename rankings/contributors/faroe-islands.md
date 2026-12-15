@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic · 7 followers</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">145</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/samal-rasmussen"><img src="https://avatars.githubusercontent.com/u/1503031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samal-rasmussen"><b>Sámal Rasmussen</b></a><br><sub>&#64;samal-rasmussen · 13 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">112</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">13</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic · 7 followers</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">130</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam · 6 followers</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">93</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Rogn"><img src="https://avatars.githubusercontent.com/u/3670768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rogn"><b>Hallur Holm Johannessen</b></a><br><sub>&#64;Rogn · 2 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">83</td>
@@ -187,16 +196,16 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam · 6 followers</sub></td>
+<td align="right">20</td>
+<td><a href="https://github.com/argilzar"><img src="https://avatars.githubusercontent.com/u/60230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argilzar"><b>Brian Bischoff</b></a><br><sub>&#64;argilzar · 11 followers</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">70</td>
-<td align="right">4</td>
+<td align="right">42</td>
+<td align="right">10</td>
+<td align="right">31</td>
 <td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/michaelgyp"><img src="https://avatars.githubusercontent.com/u/137516611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelgyp"><b>Michael Gusti Yanu Putra</b></a><br><sub>&#64;michaelgyp · 2 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">70</td>
@@ -205,20 +214,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/argilzar"><img src="https://avatars.githubusercontent.com/u/60230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argilzar"><b>Brian Bischoff</b></a><br><sub>&#64;argilzar · 11 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">42</td>
-<td align="right">9</td>
-<td align="right">27</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mashema"><img src="https://avatars.githubusercontent.com/u/2392231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mashema"><b>John Eyðstein Johannesen</b></a><br><sub>&#64;mashema · 6 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">68</td>
-<td align="right">2</td>
+<td align="right"><b>71</b></td>
+<td align="right">67</td>
+<td align="right">1</td>
 <td align="right">1</td>
 <td align="right">1</td>
 </tr>
@@ -635,9 +635,9 @@
 | 5 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **54** | #12 |
 | 6 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **40** | #4 |
 | 7 | [forkh](https://github.com/forkh) <sub>&#64;forkh</sub> | **17** | #17 |
-| 8 | [Michael Gusti Yanu Putra](https://github.com/michaelgyp) <sub>&#64;michaelgyp</sub> | **10** | #20 |
-| 9 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **9** | #5 |
-| 10 | [krvi](https://github.com/krvi) <sub>&#64;krvi</sub> | **9** | #7 |
+| 8 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **10** | #20 |
+| 9 | [Michael Gusti Yanu Putra](https://github.com/michaelgyp) <sub>&#64;michaelgyp</sub> | **10** | #21 |
+| 10 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **9** | #5 |
 
 </details>
 
@@ -649,7 +649,7 @@
 | 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **35** | #8 |
 | 🥈 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **35** | #25 |
 | 🥉 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #10 |
-| 4 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **27** | #21 |
+| 4 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **31** | #20 |
 | 5 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **24** | #4 |
 | 6 | [Halla W. Reinert](https://github.com/hallareinert) <sub>&#64;hallareinert</sub> | **10** | #30 |
 | 7 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #12 |
@@ -667,9 +667,9 @@
 | 🥇 | [Dan Poulsen](https://github.com/dangjogvara) <sub>&#64;dangjogvara</sub> | **175** | #9 |
 | 🥈 | [Ragnar Kruse](https://github.com/kruseio) <sub>&#64;kruseio</sub> | **51** | #2 |
 | 🥉 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **47** | #4 |
-| 4 | [Sámal Rasmussen](https://github.com/samal-rasmussen) <sub>&#64;samal-rasmussen</sub> | **13** | #15 |
+| 4 | [Sámal Rasmussen](https://github.com/samal-rasmussen) <sub>&#64;samal-rasmussen</sub> | **13** | #16 |
 | 5 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #12 |
-| 6 | [Oddmar Dam](https://github.com/OddmarDam) <sub>&#64;OddmarDam</sub> | **4** | #19 |
+| 6 | [Oddmar Dam](https://github.com/OddmarDam) <sub>&#64;OddmarDam</sub> | **6** | #18 |
 | 7 | [Hans Jákup Danielsen](https://github.com/hansjd) <sub>&#64;hansjd</sub> | **2** | #28 |
 | 8 | [Barbara Scalvini](https://github.com/barbaroo) <sub>&#64;barbaroo</sub> | **2** | #36 |
 | 9 | [Timon Peng](https://github.com/TimonPeng) <sub>&#64;TimonPeng</sub> | **2** | #39 |

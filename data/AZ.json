@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":40,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":40,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKUt_Hg","name":"invoify","nameWithOwner":"al1abb/invoify","url":"https://github.com/al1abb/invoify","description":"An invoice generator app built using Next.js, Typescript, and Shadcn","stars":6409,"forks":760,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-17T16:56:48Z","pushedAt":"2026-08-24T02:55:34Z","archived":false,"owner":{"login":"al1abb","name":"Ali Abbasov","type":"User","url":"https://github.com/al1abb","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOLQWt4Q","name":"ScrewFast","nameWithOwner":"mearashadowfax/ScrewFast","url":"https://github.com/mearashadowfax/ScrewFast","description":"Open-source Astro website template with sleek, customizable TailwindCSS components","stars":1456,"forks":395,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2024-02-09T23:52:17Z","pushedAt":"2026-12-13T17:26:03Z","archived":false,"owner":{"login":"mearashadowfax","name":"Emil Gulamov","type":"User","url":"https://github.com/mearashadowfax","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHUSk6w","name":"VOID","nameWithOwner":"theahmadov/VOID","url":"https://github.com/theahmadov/VOID","description":"VOID is for scanning and hacking. There is many popular tools in VOID. You can scan web databases and vulnerabilities. Also you can brute force and other thing…","stars":40,"forks":7,"primaryLanguage":"Python","license":null,"createdAt":"2022-05-11T09:13:37Z","pushedAt":"2022-05-23T14:27:51Z","archived":false,"owner":{"login":"theahmadov","name":"Ahmadov","type":"User","url":"https://github.com/theahmadov","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOJTntMA","name":"next-binfo","nameWithOwner":"nihaddev/next-binfo","url":"https://github.com/nihaddev/next-binfo","description":"Next.js Website Lookup","stars":40,"forks":2,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-04-06T18:19:04Z","pushedAt":"2024-09-12T17:42:33Z","archived":false,"owner":{"login":"nihaddev","name":"Nihad","type":"User","url":"https://github.com/nihaddev","location":"Azerbaijan, Baku","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "abcfe2c746857888",
-"updatedAt": "2026-12-15T14:12:31.475Z",
+"contentHash": "a2a90fadac5a9dcc",
+"updatedAt": "2026-12-15T15:35:02.289Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-15T14:12:31.475Z"
+"generatedAt": "2026-12-15T15:35:02.289Z"
 }

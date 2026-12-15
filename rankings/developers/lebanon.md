@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhaledSaeed18"><b>Khaled Saeed</b></a><br><sub>&#64;KhaledSaeed18</sub></td>
 <td align="right"><b>408</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
@@ -1007,7 +1007,7 @@
 | 365 | [Youssef Ben Khalifa](https://github.com/youssefbenkhalifa) <sub>&#64;youssefbenkhalifa</sub> | **13** | 8 | <sub>Lebanon</sub> |
 | 366 | [Omar Sawwas](https://github.com/OmarSawwas) <sub>&#64;OmarSawwas</sub> | **13** | 6 | <sub>Lebanon</sub> |
 | 367 | [Hassan Abou Daher](https://github.com/Hassan7Hlt) <sub>&#64;Hassan7Hlt</sub> | **13** | 1 | <sub>Lebanon</sub> |
-| 368 | [chrystalme](https://github.com/chrystalme) <sub>&#64;chrystalme</sub> | **12** | 87 | <sub>Lebanon</sub> |
+| 368 | [chrystalme](https://github.com/chrystalme) <sub>&#64;chrystalme</sub> | **12** | 88 | <sub>Lebanon</sub> |
 | 369 | [mohammad salimi](https://github.com/salimi2991) <sub>&#64;salimi2991</sub> | **12** | 49 | <sub>lebanon</sub> |
 | 370 | [Abdallah Deeb](https://github.com/abdallah) <sub>&#64;abdallah</sub> | **12** | 44 | <sub>Beirut, Lebanon</sub> |
 | 371 | [Mohamad Obeid](https://github.com/MohamadObeid9) <sub>&#64;MohamadObeid9</sub> | **12** | 40 | <sub>Tripoli , Lebanon</sub> |

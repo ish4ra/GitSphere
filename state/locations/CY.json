@@ -6,9 +6,9 @@
 "terms": {"count":105,"fingerprint":"105:a2074f74"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Cyprus","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:09.817Z","stats":{"splits":25,"leaves":24,"pages":53}},
+"active": {"term":"Cyprus","kind":"users","queue":[{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:09.817Z","stats":{"splits":25,"leaves":25,"pages":59}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":53,"accounts":1626},
+"stats": {"requests":84,"pages":59,"accounts":1887},
 "updatedAt": "2026-11-22T22:02:09.817Z"
 }

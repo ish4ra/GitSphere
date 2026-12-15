@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/mrfearless"><img src="https://avatars.githubusercontent.com/u/1768766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfearless"><b>fearless</b></a><br><sub>&#64;mrfearless</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">57</td>
 <td><sub>Drogheda, Ireland</sub></td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/sfewer-r7"><img src="https://avatars.githubusercontent.com/u/122022313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfewer-r7"><b>Stephen Fewer</b></a><br><sub>&#64;sfewer-r7</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">19</td>
+<td><sub>Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/vitaly-t"><img src="https://avatars.githubusercontent.com/u/5108906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitaly-t"><b>Code Scratcher</b></a><br><sub>&#64;vitaly-t</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">221</td>
 <td><sub>Wicklow, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/sfewer-r7"><img src="https://avatars.githubusercontent.com/u/122022313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfewer-r7"><b>Stephen Fewer</b></a><br><sub>&#64;sfewer-r7</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">19</td>
-<td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -750,8 +750,8 @@
 | 116 | [Sahil Bondre](https://github.com/godcrampy) <sub>&#64;godcrampy</sub> | **264** | 82 | <sub>Dublin</sub> |
 | 117 | [Abhishek Hegde](https://github.com/abhishekhegde) <sub>&#64;abhishekhegde</sub> | **262** | 1 | <sub>Dublin, Ireland</sub> |
 | 118 | [Howard](https://github.com/HouzuoGuo) <sub>&#64;HouzuoGuo</sub> | **261** | 79 | <sub>Dublin, Ireland</sub> |
-| 119 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
-| 120 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **258** | 254 | <sub>Ireland</sub> |
+| 119 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **259** | 254 | <sub>Ireland</sub> |
+| 120 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
 | 121 | [Michele Cattafesta](https://github.com/mesta1) <sub>&#64;mesta1</sub> | **257** | 48 | <sub>Dublin (Ireland)</sub> |
 | 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **251** | 115 | <sub>Limerick, Ireland</sub> |
 | 123 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **250** | 96 | <sub>Dublin</sub> |

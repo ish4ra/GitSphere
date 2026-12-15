@@ -5,7 +5,7 @@
 "country": {"code":"BI","name":"Burundi","slug":"burundi"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":33,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORLxJYA","name":"IMEI-Tracker","nameWithOwner":"alidi-hassani/IMEI-Tracker","url":"https://github.com/alidi-hassani/IMEI-Tracker","description":"🇨🇩🇺🇲Educational IMEI Tracker v2.0 — A Python-based project that teaches real-world device tracking concepts through guided workflows and official service l…","stars":14,"forks":4,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-02-09T02:27:42Z","pushedAt":"2026-02-10T03:27:56Z","archived":false,"owner":{"login":"alidi-hassani","name":"Alidi Hassani","type":"User","url":"https://github.com/alidi-hassani","location":"Bujumbura, Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzgyODAzMw==","name":"kivy_watsapp","nameWithOwner":"srugano/kivy_watsapp","url":"https://github.com/srugano/kivy_watsapp","description":"A WhatsApp like clone using Python: XMPP app as a Kivy application using this tutorial from Dusty's Diverse Domain","stars":11,"forks":4,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2014-09-09T09:51:26Z","pushedAt":"2019-10-22T12:13:40Z","archived":false,"owner":{"login":"srugano","name":"Allan Stockman RUGANO","type":"User","url":"https://github.com/srugano","location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHmYecw","name":"abrahamuller.github.io","nameWithOwner":"abrahamuller/abrahamuller.github.io","url":"https://github.com/abrahamuller/abrahamuller.github.io","description":null,"stars":3,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2022-07-03T11:52:05Z","pushedAt":"2024-01-11T06:57:36Z","archived":false,"owner":{"login":"abrahamuller","name":"Abraham Muller","type":"User","url":"https://github.com/abrahamuller","location":"Bujumbura","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDONDJt4w","name":"AenzbiStudio","nameWithOwner":"allyelvis/AenzbiStudio","url":"https://github.com/allyelvis/AenzbiStudio","description":"A powerful Cross platform IDE for Android,windows,and cloud platforms","stars":3,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2024-10-20T17:15:28Z","pushedAt":"2025-10-03T03:09:00Z","archived":false,"owner":{"login":"allyelvis","name":"Ally Elvis Nzeyimana","type":"User","url":"https://github.com/allyelvis","location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "82c5e8b768e2762b",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "803be770f48085c7",
+"updatedAt": "2026-12-15T15:35:02.289Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-15T15:35:02.289Z"
 }

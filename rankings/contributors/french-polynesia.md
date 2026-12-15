@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ferrucci-franco"><img src="https://avatars.githubusercontent.com/u/49470755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferrucci-franco"><b>Franco N. Ferrucci</b></a><br><sub>&#64;ferrucci-franco · 2 followers</sub></td>
-<td align="right"><b>2,303</b></td>
-<td align="right">1,604</td>
-<td align="right">613</td>
+<td align="right"><b>2,351</b></td>
+<td align="right">1,631</td>
+<td align="right">634</td>
 <td align="right">0</td>
 <td align="right">82</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ono7"><img src="https://avatars.githubusercontent.com/u/20385388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ono7"><b>ono7</b></a><br><sub>&#64;ono7 · 1 followers</sub></td>
-<td align="right"><b>1,633</b></td>
-<td align="right">1,629</td>
+<td align="right"><b>1,559</b></td>
+<td align="right">1,555</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,18 +54,18 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/smortex"><img src="https://avatars.githubusercontent.com/u/148721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smortex"><b>Romain Tartière</b></a><br><sub>&#64;smortex · 167 followers</sub></td>
-<td align="right"><b>1,077</b></td>
-<td align="right">681</td>
+<td align="right"><b>1,087</b></td>
+<td align="right">689</td>
 <td align="right">223</td>
-<td align="right">147</td>
+<td align="right">149</td>
 <td align="right">15</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jburckel"><img src="https://avatars.githubusercontent.com/u/11768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jburckel"><b>jburckel</b></a><br><sub>&#64;jburckel · 2 followers</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">679</td>
-<td align="right">210</td>
+<td align="right">212</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/marsender"><img src="https://avatars.githubusercontent.com/u/279979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsender"><b>Didier Corbière</b></a><br><sub>&#64;marsender · 15 followers</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">341</td>
+<td align="right"><b>400</b></td>
+<td align="right">364</td>
 <td align="right">6</td>
 <td align="right">0</td>
-<td align="right">25</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -556,10 +556,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **613** | #1 |
+| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **634** | #1 |
 | 🥈 | [Chelsea Murgia](https://github.com/Chelsea486MHz) <sub>&#64;Chelsea486MHz</sub> | **564** | #3 |
 | 🥉 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **223** | #4 |
-| 4 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **210** | #5 |
+| 4 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **212** | #5 |
 | 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **143** | #12 |
 | 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #15 |
 | 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #11 |
@@ -574,7 +574,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **147** | #4 |
+| 🥇 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **149** | #4 |
 | 🥈 | [Jeremie](https://github.com/jpcweb) <sub>&#64;jpcweb</sub> | **22** | #24 |
 | 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **21** | #12 |
 | 4 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #11 |
@@ -592,8 +592,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **82** | #1 |
-| 🥈 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **26** | #12 |
-| 🥉 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **25** | #8 |
+| 🥈 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **27** | #8 |
+| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **26** | #12 |
 | 4 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **25** | #16 |
 | 5 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **23** | #7 |
 | 6 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **15** | #4 |

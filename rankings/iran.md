@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>Pywarp is a powerful replacement for the official Cloudflare WARP app, offering an intuitive UI and extended options, i…</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">35</td>
 <td>QML</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/TheGreatAzizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheGreatAzizi/AzuDL-GC2GD"><b>TheGreatAzizi/AzuDL-GC2GD</b></a><br><sub>A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to…</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">108</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #60 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
-| QML | 1 | ▌ | 432 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
+| QML | 1 | ▌ | 434 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
 | GDScript | 1 | ▌ | 431 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |
 | Markdown | 1 | ▌ | 399 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
 | TSQL | 1 | ▌ | 352 | #100 <a href="https://github.com/Hameds/IranCountryDivisions">Hameds/IranCountryDivisions</a> |

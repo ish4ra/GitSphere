@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 729</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 69</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 729</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 73</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,12 +754,12 @@
 | 120 | [Víctor Rebollo Pérez](https://github.com/Rebits) <sub>&#64;Rebits</sub> | **19** | 1 | <sub>Granada</sub> |
 | 121 | [kerron gordon](https://github.com/kerrongordon) <sub>&#64;kerrongordon</sub> | **18** | 120 | <sub>Grenada</sub> |
 | 122 | [Wenceslao Arroyo-Machado](https://github.com/Wences91) <sub>&#64;Wences91</sub> | **18** | 68 | <sub>Granada</sub> |
-| 123 | [José Manuel](https://github.com/jluque0101) <sub>&#64;jluque0101</sub> | **18** | 50 | <sub>Granada</sub> |
-| 124 | [Juan Miguel Acosta Ortega](https://github.com/JuanmiAcosta) <sub>&#64;JuanmiAcosta</sub> | **18** | 40 | <sub>Granada</sub> |
-| 125 | [jose Pimentel Mesones](https://github.com/jopime) <sub>&#64;jopime</sub> | **18** | 27 | <sub>Granada</sub> |
-| 126 | [Luis Sanchez](https://github.com/hfegetude) <sub>&#64;hfegetude</sub> | **18** | 19 | <sub>Granada</sub> |
-| 127 | [Ignacio Martínez Rodríguez](https://github.com/igna1998) <sub>&#64;igna1998</sub> | **18** | 2 | <sub>Granada</sub> |
-| 128 | [Rafa Leblic](https://github.com/malfario) <sub>&#64;malfario</sub> | **17** | 96 | <sub>Granada</sub> |
+| 123 | [Juan Miguel Acosta Ortega](https://github.com/JuanmiAcosta) <sub>&#64;JuanmiAcosta</sub> | **18** | 40 | <sub>Granada</sub> |
+| 124 | [jose Pimentel Mesones](https://github.com/jopime) <sub>&#64;jopime</sub> | **18** | 27 | <sub>Granada</sub> |
+| 125 | [Luis Sanchez](https://github.com/hfegetude) <sub>&#64;hfegetude</sub> | **18** | 19 | <sub>Granada</sub> |
+| 126 | [Ignacio Martínez Rodríguez](https://github.com/igna1998) <sub>&#64;igna1998</sub> | **18** | 2 | <sub>Granada</sub> |
+| 127 | [Rafa Leblic](https://github.com/malfario) <sub>&#64;malfario</sub> | **17** | 96 | <sub>Granada</sub> |
+| 128 | [José Manuel](https://github.com/jluque0101) <sub>&#64;jluque0101</sub> | **17** | 50 | <sub>Granada</sub> |
 | 129 | [Joscha Meyer](https://github.com/schnipseljagd) <sub>&#64;schnipseljagd</sub> | **17** | 42 | <sub>Granada</sub> |
 | 130 | [Gonzalo](https://github.com/GonzaloTorreras) <sub>&#64;GonzaloTorreras</sub> | **17** | 41 | <sub>Granada</sub> |
 | 131 | [Mauri García](https://github.com/maurigarciavg) <sub>&#64;maurigarciavg</sub> | **17** | 40 | <sub>Granada</sub> |

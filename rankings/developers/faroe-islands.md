@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/Theoistic"><img src="https://avatars.githubusercontent.com/u/3510805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theoistic"><b>Theodor Solbjorg</b></a><br><sub>&#64;Theoistic</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>

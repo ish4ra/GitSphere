@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Czechia","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:20.933Z","stats":{"splits":27,"leaves":26,"pages":51}},
+"active": {"term":"Czechia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T11:01:11Z","2026-11-22T22:02:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:20.933Z","stats":{"splits":28,"leaves":27,"pages":56}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":51,"accounts":1470},
+"stats": {"requests":84,"pages":56,"accounts":1695},
 "updatedAt": "2026-11-22T22:02:20.933Z"
 }

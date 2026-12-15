@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/subtensor"><b>RaoFoundation/subtensor</b></a><br><sub>Bittensor</sub></td>
-<td align="right"><b>414</b></td>
-<td align="right">363</td>
+<td align="right"><b>415</b></td>
+<td align="right">366</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | HTML | 6 | ███▍ | 21 | #18 <a href="https://github.com/cake-tech/cakewallet-guides">cake-tech/cakewallet-guides</a> |
 | C | 4 | ██▎ | 59 | #9 <a href="https://github.com/Volkanite/TestSpoof">Volkanite/TestSpoof</a> |
 | Jupyter Notebook | 4 | ██▎ | 4 | #66 <a href="https://github.com/Allisterh/billio-etal-2012-econometric-measures-of-connectedness-systemic-risk">Allisterh/billio-etal-2012-econometric-…</a> |
-| Rust | 3 | █▊ | 440 | #4 <a href="https://github.com/RaoFoundation/subtensor">RaoFoundation/subtensor</a> |
+| Rust | 3 | █▊ | 441 | #4 <a href="https://github.com/RaoFoundation/subtensor">RaoFoundation/subtensor</a> |
 | JavaScript | 3 | █▊ | 5 | #42 <a href="https://github.com/25x-casino/eldorado">25x-casino/eldorado</a> |
 | MATLAB | 3 | █▊ | 4 | #55 <a href="https://github.com/Allisterh/term-premium-modelling-ACM-model">Allisterh/term-premium-modelling-ACM-mo…</a> |
 | Lua | 2 | █▏ | 10 | #19 <a href="https://github.com/typebrook/mapstew">typebrook/mapstew</a> |
