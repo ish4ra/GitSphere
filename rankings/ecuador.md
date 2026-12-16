@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>252</b></td>
 <td align="right">12</td>
 <td>C</td>
 </tr>

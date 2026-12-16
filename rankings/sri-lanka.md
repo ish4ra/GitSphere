@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -634,14 +634,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/url-shortener-app"><b>poorna-soysa/url-shortener-app</b></a><br><sub>This repository contains a n URL Shortener sample application built with .NET 10 , NET Aspire, PostgreSQL</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">98</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>

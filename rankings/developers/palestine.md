@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/mohammed-naji"><img src="https://avatars.githubusercontent.com/u/24436674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-naji"><b>Mohammed Naji</b></a><br><sub>&#64;mohammed-naji</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">99</td>
 <td><sub>Palestine / Gaza</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hetslop"><img src="https://avatars.githubusercontent.com/u/158423090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hetslop"><b>bob</b></a><br><sub>&#64;hetslop</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">5</td>
 <td><sub>https://arab.org/click-to-help/palestine/</sub></td>
 </tr>
@@ -1252,7 +1252,7 @@
 | 602 | [Ibrahim Abu Ghali](https://github.com/br4hmm) <sub>&#64;br4hmm</sub> | **13** | 1 | <sub>Palestine</sub> |
 | 603 | [Mohammed Naser Abu Shuqair](https://github.com/MohammedShuqair) <sub>&#64;MohammedShuqair</sub> | **12** | 82 | <sub>palestine-gaza</sub> |
 | 604 | [Mohammed Ashour](https://github.com/mohammedyashour) <sub>&#64;mohammedyashour</sub> | **12** | 82 | <sub>Gaza-palestine</sub> |
-| 605 | [Eng. Mohammed Mashharawi](https://github.com/Mashharawi) <sub>&#64;Mashharawi</sub> | **12** | 65 | <sub>Gaza - Palestine - No Border wi…</sub> |
+| 605 | [Eng. Mohammed Mashharawi](https://github.com/Mashharawi) <sub>&#64;Mashharawi</sub> | **12** | 67 | <sub>Gaza - Palestine - No Border wi…</sub> |
 | 606 | [Ibrahim&#95;Mrq](https://github.com/ibrahim-mrq) <sub>&#64;ibrahim-mrq</sub> | **12** | 61 | <sub>Palestine - Gaza</sub> |
 | 607 | [Sobhi Ashraf](https://github.com/xsobhi) <sub>&#64;xsobhi</sub> | **12** | 59 | <sub>Palestine - Gaza</sub> |
 | 608 | [Shadi Ammer Mohammed Sobhy Almohtas](https://github.com/Shadi-Almohtaseb) <sub>&#64;Shadi-Almohtaseb</sub> | **12** | 51 | <sub>Palestine</sub> |

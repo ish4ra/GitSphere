@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,23 +682,23 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/enricoaquilina"><img src="https://avatars.githubusercontent.com/u/17750052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enricoaquilina"><b>Enrico Aquilina</b></a><br><sub>&#64;enricoaquilina</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">52</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/devjony"><img src="https://avatars.githubusercontent.com/u/51264643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devjony"><b>Jonata</b></a><br><sub>&#64;devjony</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/enchantner"><img src="https://avatars.githubusercontent.com/u/158997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enchantner"><b>Nikolay Markov</b></a><br><sub>&#64;enchantner</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">53</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/enricoaquilina"><img src="https://avatars.githubusercontent.com/u/17750052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enricoaquilina"><b>Enrico Aquilina</b></a><br><sub>&#64;enricoaquilina</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">52</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,31 +325,31 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">42</td>
+<td><sub>Panama City, Panama</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/alienroom"><img src="https://avatars.githubusercontent.com/u/51281604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alienroom"><b>ALIEN ROOM</b></a><br><sub>&#64;alienroom</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td><sub>City of Panama, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/fabriguzden"><img src="https://avatars.githubusercontent.com/u/27593140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabriguzden"><b>Fabriccio Antonio Guzman Denham</b></a><br><sub>&#64;fabriguzden</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/coverlettersworld"><img src="https://avatars.githubusercontent.com/u/6204070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coverlettersworld"><b>Angela Adams</b></a><br><sub>&#64;coverlettersworld</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td><sub>PANAMA</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">42</td>
-<td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -961,7 +961,7 @@
 | 319 | [billmcglynn](https://github.com/billmcglynnokon) <sub>&#64;billmcglynnokon</sub> | **5** | 55 | <sub>Panama</sub> |
 | 320 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **5** | 49 | <sub>Panama</sub> |
 | 321 | [Luis Solano](https://github.com/gliberte) <sub>&#64;gliberte</sub> | **5** | 47 | <sub>Panama</sub> |
-| 322 | [Jose Arpaia Q](https://github.com/josearpaiaq) <sub>&#64;josearpaiaq</sub> | **5** | 41 | <sub>Panama</sub> |
+| 322 | [Jose Arpaia Q](https://github.com/josearpaiaq) <sub>&#64;josearpaiaq</sub> | **5** | 42 | <sub>Panama</sub> |
 | 323 | [Bolivar Delgado](https://github.com/bol507) <sub>&#64;bol507</sub> | **5** | 36 | <sub>Panama</sub> |
 | 324 | [Lucas Boniche](https://github.com/ConnorDarghaoui) <sub>&#64;ConnorDarghaoui</sub> | **5** | 30 | <sub>Panama</sub> |
 | 325 | [Leonardo Luxburg](https://github.com/leoluxburg) <sub>&#64;leoluxburg</sub> | **5** | 30 | <sub>Panama</sub> |

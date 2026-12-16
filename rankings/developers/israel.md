@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -750,18 +750,18 @@
 | 116 | [Rhydon](https://github.com/Rhydon1337) <sub>&#64;Rhydon1337</sub> | **193** | 25 | <sub>Israel</sub> |
 | 117 | [Doron Somech](https://github.com/somdoron) <sub>&#64;somdoron</sub> | **190** | 98 | <sub>Tel Aviv, Israel</sub> |
 | 118 | [Omer Katz](https://github.com/omerk2511) <sub>&#64;omerk2511</sub> | **187** | 17 | <sub>Israel</sub> |
-| 119 | [Nir Geier](https://github.com/nirgeier) <sub>&#64;nirgeier</sub> | **185** | 132 | <sub>Israel</sub> |
+| 119 | [Nir Geier](https://github.com/nirgeier) <sub>&#64;nirgeier</sub> | **185** | 133 | <sub>Israel</sub> |
 | 120 | [Guy Carmeli](https://github.com/guyca) <sub>&#64;guyca</sub> | **184** | 31 | <sub>Tel Aviv, Israel</sub> |
 | 121 | [Yoav Farhi](https://github.com/yoavf) <sub>&#64;yoavf</sub> | **183** | 76 | <sub>Israel</sub> |
-| 122 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **177** | 102 | <sub>Israel</sub> |
-| 123 | [Nitay Neeman](https://github.com/nitayneeman) <sub>&#64;nitayneeman</sub> | **176** | 53 | <sub>Israel</sub> |
-| 124 | [Kevin Cusnir (Lirioth Teltanion)](https://github.com/LiriothTeltanion) <sub>&#64;LiriothTeltanion</sub> | **176** | 11 | <sub>Be&#39;er Sheva, Israel</sub> |
-| 125 | [Eli Ben-Sasson](https://github.com/elibensasson) <sub>&#64;elibensasson</sub> | **176** | 4 | <sub>Israel</sub> |
-| 126 | [Rotem Yaari](https://github.com/vmalloc) <sub>&#64;vmalloc</sub> | **175** | 151 | <sub>Israel</sub> |
+| 122 | [Kevin Cusnir (Lirioth Teltanion)](https://github.com/LiriothTeltanion) <sub>&#64;LiriothTeltanion</sub> | **179** | 11 | <sub>Be&#39;er Sheva, Israel</sub> |
+| 123 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **177** | 102 | <sub>Israel</sub> |
+| 124 | [Eli Ben-Sasson](https://github.com/elibensasson) <sub>&#64;elibensasson</sub> | **176** | 4 | <sub>Israel</sub> |
+| 125 | [Rotem Yaari](https://github.com/vmalloc) <sub>&#64;vmalloc</sub> | **175** | 151 | <sub>Israel</sub> |
+| 126 | [Nitay Neeman](https://github.com/nitayneeman) <sub>&#64;nitayneeman</sub> | **175** | 53 | <sub>Israel</sub> |
 | 127 | [Alon Schwartzblat](https://github.com/Schwartzblat) <sub>&#64;Schwartzblat</sub> | **174** | 50 | <sub>Israel</sub> |
 | 128 | [Evgenii Zheltonozhskii](https://github.com/Randl) <sub>&#64;Randl</sub> | **173** | 152 | <sub>Haifa, Israel</sub> |
 | 129 | [Yuri Slobodyanyuk](https://github.com/yuriskinfo) <sub>&#64;yuriskinfo</sub> | **173** | 16 | <sub>Israel</sub> |
-| 130 | [saar-IL](https://github.com/saarors) <sub>&#64;saarors</sub> | **172** | 65 | <sub>israel</sub> |
+| 130 | [saar-IL](https://github.com/saarors) <sub>&#64;saarors</sub> | **172** | 66 | <sub>israel</sub> |
 | 131 | [Ofek Ashery](https://github.com/ofekashery) <sub>&#64;ofekashery</sub> | **172** | 50 | <sub>Israel</sub> |
 | 132 | [weizman](https://github.com/weizman) <sub>&#64;weizman</sub> | **169** | 77 | <sub>Israel</sub> |
 | 133 | [Shaked Zychlinski](https://github.com/shakedzy) <sub>&#64;shakedzy</sub> | **169** | 55 | <sub>Tel Aviv, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,604 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 1,650 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

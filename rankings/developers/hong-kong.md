@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Little-Podi"><img src="https://avatars.githubusercontent.com/u/96873712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Little-Podi"><b>Shenyuan Gao</b></a><br><sub>&#64;Little-Podi</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">15</td>
 <td><sub>Hong Kong SAR</sub></td>
 </tr>
@@ -838,7 +838,7 @@
 | 204 | [Harry Wu](https://github.com/HTGAzureX1212) <sub>&#64;HTGAzureX1212</sub> | **188** | 64 | <sub>Hong Kong</sub> |
 | 205 | [Mirza Waleed](https://github.com/waleedgeo) <sub>&#64;waleedgeo</sub> | **188** | 40 | <sub>Hong Kong SAR</sub> |
 | 206 | [Sida DAI](https://github.com/sddai) <sub>&#64;sddai</sub> | **187** | 783 | <sub>Hong Kong</sub> |
-| 207 | [Zhiyuan Chen](https://github.com/ZhiyuanChen) <sub>&#64;ZhiyuanChen</sub> | **187** | 134 | <sub>Hong Kong</sub> |
+| 207 | [Zhiyuan Chen](https://github.com/ZhiyuanChen) <sub>&#64;ZhiyuanChen</sub> | **186** | 134 | <sub>Hong Kong</sub> |
 | 208 | [Cyrus Wong](https://github.com/wongcyrus) <sub>&#64;wongcyrus</sub> | **183** | 149 | <sub>Hong Kong</sub> |
 | 209 | [Fu Wei](https://github.com/tekkamanninja) <sub>&#64;tekkamanninja</sub> | **183** | 50 | <sub>Hong Kong</sub> |
 | 210 | [Jasonandjay](https://github.com/jasonandjay) <sub>&#64;jasonandjay</sub> | **183** | 29 | <sub>HongKong</sub> |
@@ -1164,15 +1164,15 @@
 | 514 | [Zhipeng LIANG](https://github.com/liangzp) <sub>&#64;liangzp</sub> | **88** | 53 | <sub>Clear Water Bay, Hong Kong</sub> |
 | 515 | [Tin C.](https://github.com/tim5go) <sub>&#64;tim5go</sub> | **88** | 34 | <sub>Hong Kong</sub> |
 | 516 | [ZHU Lei](https://github.com/rayleizhu) <sub>&#64;rayleizhu</sub> | **88** | 29 | <sub>Hong Kong</sub> |
-| 517 | [Che ZHAO](https://github.com/simoncos) <sub>&#64;simoncos</sub> | **88** | 24 | <sub>Hong Kong</sub> |
-| 518 | [Jiahao Shao](https://github.com/jiahao-shao1) <sub>&#64;jiahao-shao1</sub> | **88** | 21 | <sub>Hong Kong</sub> |
-| 519 | [Sihui Ji](https://github.com/SihuiJi) <sub>&#64;SihuiJi</sub> | **88** | 9 | <sub>The University of Hong Kong, Po…</sub> |
-| 520 | [Yixuan Li](https://github.com/yixuanli98) <sub>&#64;yixuanli98</sub> | **88** | 7 | <sub>Hong Kong SAR</sub> |
-| 521 | [Sean Ng](https://github.com/seanng) <sub>&#64;seanng</sub> | **87** | 128 | <sub>Hong Kong</sub> |
-| 522 | [Charles Chin](https://github.com/eallion) <sub>&#64;eallion</sub> | **87** | 112 | <sub>HongKong</sub> |
-| 523 | [Louis](https://github.com/ShuaiLYU) <sub>&#64;ShuaiLYU</sub> | **87** | 41 | <sub>Hong Kong</sub> |
-| 524 | [Zhouyingcheng Liao(廖周应成)](https://github.com/zycliao) <sub>&#64;zycliao</sub> | **87** | 36 | <sub>Hong Kong</sub> |
-| 525 | [Renjie PI](https://github.com/pipilurj) <sub>&#64;pipilurj</sub> | **87** | 27 | <sub>Hongkong</sub> |
+| 517 | [Jiahao Shao](https://github.com/jiahao-shao1) <sub>&#64;jiahao-shao1</sub> | **88** | 21 | <sub>Hong Kong</sub> |
+| 518 | [Sihui Ji](https://github.com/SihuiJi) <sub>&#64;SihuiJi</sub> | **88** | 9 | <sub>The University of Hong Kong, Po…</sub> |
+| 519 | [Yixuan Li](https://github.com/yixuanli98) <sub>&#64;yixuanli98</sub> | **88** | 7 | <sub>Hong Kong SAR</sub> |
+| 520 | [Sean Ng](https://github.com/seanng) <sub>&#64;seanng</sub> | **87** | 128 | <sub>Hong Kong</sub> |
+| 521 | [Charles Chin](https://github.com/eallion) <sub>&#64;eallion</sub> | **87** | 112 | <sub>HongKong</sub> |
+| 522 | [Louis](https://github.com/ShuaiLYU) <sub>&#64;ShuaiLYU</sub> | **87** | 41 | <sub>Hong Kong</sub> |
+| 523 | [Zhouyingcheng Liao(廖周应成)](https://github.com/zycliao) <sub>&#64;zycliao</sub> | **87** | 36 | <sub>Hong Kong</sub> |
+| 524 | [Renjie PI](https://github.com/pipilurj) <sub>&#64;pipilurj</sub> | **87** | 27 | <sub>Hongkong</sub> |
+| 525 | [Che ZHAO](https://github.com/simoncos) <sub>&#64;simoncos</sub> | **87** | 24 | <sub>Hong Kong</sub> |
 | 526 | [Giovanni Lion](https://github.com/venetanji) <sub>&#64;venetanji</sub> | **86** | 111 | <sub>Hong Kong</sub> |
 | 527 | [Alex Fang](https://github.com/Neural-Finance) <sub>&#64;Neural-Finance</sub> | **86** | 75 | <sub>Hong Kong</sub> |
 | 528 | [Leon](https://github.com/leonli) <sub>&#64;leonli</sub> | **86** | 56 | <sub>Hong Kong SAR</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,610 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,678 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

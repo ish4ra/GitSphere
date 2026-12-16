@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1153,7 +1153,7 @@
 | 503 | [Nicodème VODOUNNOU](https://github.com/NicoSelomin) <sub>&#64;NicoSelomin</sub> | **0** | 54 | <sub>Benin</sub> |
 | 504 | [Isaac AWIGNAN](https://github.com/Isaaceldon) <sub>&#64;Isaaceldon</sub> | **0** | 48 | <sub>Cotonou,Benin</sub> |
 | 505 | [DarK Killer](https://github.com/Mahou25) <sub>&#64;Mahou25</sub> | **0** | 47 | <sub>Benin</sub> |
-| 506 | [Somboro](https://github.com/somboro08) <sub>&#64;somboro08</sub> | **0** | 43 | <sub>Cotonou,Benin</sub> |
+| 506 | [Somboro](https://github.com/somboro08) <sub>&#64;somboro08</sub> | **0** | 44 | <sub>Cotonou,Benin</sub> |
 | 507 | [Christian GOGO](https://github.com/Christian1315) <sub>&#64;Christian1315</sub> | **0** | 39 | <sub>COTONOU/BENIN</sub> |
 | 508 | [kamikael](https://github.com/kamikael) <sub>&#64;kamikael</sub> | **0** | 39 | <sub>Benin</sub> |
 | 509 | [Teddy Aballo](https://github.com/aaronted009) <sub>&#64;aaronted009</sub> | **0** | 38 | <sub>Benin</sub> |

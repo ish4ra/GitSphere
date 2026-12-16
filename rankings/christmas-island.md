@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dee-dee-catorce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dee-dee-catorce/desksaw"><b>dee-dee-catorce/desksaw</b></a><br><sub>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>
@@ -746,7 +746,7 @@
 | C# | 2 | ▉ | 3 | #32 <a href="https://github.com/BiteTheDDDDt/Putransfer">BiteTheDDDDt/Putransfer</a> |
 | Astro | 2 | ▉ | 2 | #34 <a href="https://github.com/IFREADLI/Astro-Ownio-blogs">IFREADLI/Astro-Ownio-blogs</a> |
 | HTML | 2 | ▉ | 2 | #39 <a href="https://github.com/teamhackme/teamhackme.github.io">teamhackme/teamhackme.github.io</a> |
-| GDScript | 1 | ▍ | 258 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
+| GDScript | 1 | ▍ | 261 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
 | C | 1 | ▍ | 4 | #20 <a href="https://github.com/Tango-Club/Sometime">Tango-Club/Sometime</a> |
 | Dart | 1 | ▍ | 1 | #51 <a href="https://github.com/ECE-366-Final-Project/front_end">ECE-366-Final-Project/front&#95;end</a> |
 | PLpgSQL | 1 | ▍ | 1 | #64 <a href="https://github.com/ScriptKitKat/inci-database">ScriptKitKat/inci-database</a> |

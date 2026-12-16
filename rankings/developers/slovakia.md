@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,45 +248,45 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/karpolan"><img src="https://avatars.githubusercontent.com/u/1213313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karpolan"><b>Anton Karpenko</b></a><br><sub>&#64;karpolan</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">47</td>
-<td><sub>Bratislava, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/skiselkov"><img src="https://avatars.githubusercontent.com/u/3300688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skiselkov"><b>Saso Kiselkov</b></a><br><sub>&#64;skiselkov</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">40</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/mfojtik"><img src="https://avatars.githubusercontent.com/u/44136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfojtik"><b>Michal Fojtik</b></a><br><sub>&#64;mfojtik</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">315</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><a href="https://github.com/janvajda"><img src="https://avatars.githubusercontent.com/u/3266245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janvajda"><b>Jan Vajda Attorney at Law Namestovo, Slovakia, Europe</b></a><br><sub>&#64;janvajda</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">1</td>
-<td><sub>Slovakia, Europe</sub></td>
+<td align="right">35</td>
+<td><a href="https://github.com/karpolan"><img src="https://avatars.githubusercontent.com/u/1213313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karpolan"><b>Anton Karpenko</b></a><br><sub>&#64;karpolan</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">47</td>
+<td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/JAndrassy"><img src="https://avatars.githubusercontent.com/u/10706773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAndrassy"><b>Juraj Andrássy</b></a><br><sub>&#64;JAndrassy</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">34</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/gabonator"><img src="https://avatars.githubusercontent.com/u/1020041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabonator"><b>Gabriel Valky</b></a><br><sub>&#64;gabonator</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">14</td>
 <td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/janvajda"><img src="https://avatars.githubusercontent.com/u/3266245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janvajda"><b>Jan Vajda Attorney at Law Namestovo, Slovakia, Europe</b></a><br><sub>&#64;janvajda</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">1</td>
+<td><sub>Slovakia, Europe</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,21 +354,21 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">77</td>
 <td><sub>Island</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">1</td>
 <td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/swanchorus"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swanchorus"><b>˚⟡💉 ◞ dessidy / swan / earth ﹒</b></a><br><sub>&#64;swanchorus</sub></td>
-<td align="right"><b>173</b></td>
+<td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
+<td align="right"><b>172</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
 </tr>
@@ -798,10 +798,10 @@
 | 164 | [Hlynur Óskar Guðmundsson](https://github.com/Glitch-is) <sub>&#64;Glitch-is</sub> | **44** | 29 | <sub>Iceland</sub> |
 | 165 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **44** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
 | 166 | [Guillaume Holley](https://github.com/GuillaumeHolley) <sub>&#64;GuillaumeHolley</sub> | **44** | 8 | <sub>Reykjavik, Iceland</sub> |
-| 167 | [Már Örlygsson](https://github.com/maranomynet) <sub>&#64;maranomynet</sub> | **43** | 46 | <sub>Iceland</sub> |
-| 168 | [Busindre](https://github.com/Busindre) <sub>&#64;Busindre</sub> | **43** | 42 | <sub>Mêlée Island</sub> |
-| 169 | [Snorri Sturluson](https://github.com/snorristurluson) <sub>&#64;snorristurluson</sub> | **43** | 41 | <sub>Reykjavik, Iceland</sub> |
-| 170 | [pa1n](https://github.com/pa1n-dev) <sub>&#64;pa1n-dev</sub> | **43** | 10 | <sub>Iceland</sub> |
+| 167 | [Busindre](https://github.com/Busindre) <sub>&#64;Busindre</sub> | **43** | 42 | <sub>Mêlée Island</sub> |
+| 168 | [Snorri Sturluson](https://github.com/snorristurluson) <sub>&#64;snorristurluson</sub> | **43** | 41 | <sub>Reykjavik, Iceland</sub> |
+| 169 | [pa1n](https://github.com/pa1n-dev) <sub>&#64;pa1n-dev</sub> | **43** | 10 | <sub>Iceland</sub> |
+| 170 | [Már Örlygsson](https://github.com/maranomynet) <sub>&#64;maranomynet</sub> | **42** | 46 | <sub>Iceland</sub> |
 | 171 | [Brynjolfur Gauti Jónsson](https://github.com/bgautijonsson) <sub>&#64;bgautijonsson</sub> | **41** | 162 | <sub>Reykjavík, Iceland</sub> |
 | 172 | [Hodl Club](https://github.com/hodl-club) <sub>&#64;hodl-club</sub> | **41** | 1 | <sub>Iceland</sub> |
 | 173 | [Ιερεμίας](https://github.com/Jayprecode) <sub>&#64;Jayprecode</sub> | **41** | 0 | <sub>Null Island</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,450 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,476 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

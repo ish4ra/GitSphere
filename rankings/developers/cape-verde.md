@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -818,50 +818,50 @@
 | 184 | [Elves Garcia (14)](https://github.com/Elves14) <sub>&#64;Elves14</sub> | **2** | 4 | <sub>Assomada</sub> |
 | 185 | [Ângelo Vaz](https://github.com/NightNightmare) <sub>&#64;NightNightmare</sub> | **2** | 4 | <sub>Praia, Cabo Verde</sub> |
 | 186 | [Admar Monteiro](https://github.com/admaradmarmonteiro15-hub) <sub>&#64;admaradmarmonteiro15-hub</sub> | **2** | 3 | <sub>Cabo Verde</sub> |
-| 187 | [Ava Correia](https://github.com/avacorreia) <sub>&#64;avacorreia</sub> | **2** | 2 | <sub>Cape Verde</sub> |
-| 188 | [Dyllf](https://github.com/dyllf) <sub>&#64;dyllf</sub> | **2** | 2 | <sub>cabo verde</sub> |
-| 189 | [Roz Rodrigues](https://github.com/RozRodrigues) <sub>&#64;RozRodrigues</sub> | **2** | 2 | <sub>Praia, Cabo Verde</sub> |
-| 190 | [Simone Delgado](https://github.com/simonedelgadoo) <sub>&#64;simonedelgadoo</sub> | **2** | 2 | <sub>Cape Verde</sub> |
-| 191 | [Bruno Soares](https://github.com/BrSoarez) <sub>&#64;BrSoarez</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
-| 192 | [N&#39;GUESSAN CESAIRE KOUADIO](https://github.com/Cesaire99) <sub>&#64;Cesaire99</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
-| 193 | [Edmilson Tavares](https://github.com/edmilsonedy) <sub>&#64;edmilsonedy</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
-| 194 | [Kelton Cabral](https://github.com/KeltonSS) <sub>&#64;KeltonSS</sub> | **2** | 1 | <sub>Cabo Verde - Praia</sub> |
-| 195 | [Ricardo Mendes](https://github.com/mendes32) <sub>&#64;mendes32</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
-| 196 | [Josimar Bazílio](https://github.com/Josimar7) <sub>&#64;Josimar7</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
-| 197 | [NAWRK, LDA](https://github.com/NAWRK-LDA) <sub>&#64;NAWRK-LDA</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
-| 198 | [Gabriel Néspoli](https://github.com/nespoligc) <sub>&#64;nespoligc</sub> | **2** | 0 | <sub>Cabo verde</sub> |
-| 199 | [NhaFarma](https://github.com/nhafarma) <sub>&#64;nhafarma</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
-| 200 | [Nilton Rocha](https://github.com/NiltonRocha10) <sub>&#64;NiltonRocha10</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
-| 201 | [Jailson Correia](https://github.com/Pires93) <sub>&#64;Pires93</sub> | **2** | 0 | <sub>Praia, Cap Vert</sub> |
-| 202 | [Joaquim Sancha](https://github.com/japsancha) <sub>&#64;japsancha</sub> | **1** | 149 | <sub>Cape Verde</sub> |
-| 203 | [ivaxfernandes](https://github.com/ivaxfernandes) <sub>&#64;ivaxfernandes</sub> | **1** | 64 | <sub>Cabo Verde - Praia, Santiago</sub> |
-| 204 | [Keven Fonseca](https://github.com/KevenFonseca) <sub>&#64;KevenFonseca</sub> | **1** | 34 | <sub>Cabo Verde</sub> |
-| 205 | [Ivan](https://github.com/ivan-moniz) <sub>&#64;ivan-moniz</sub> | **1** | 32 | <sub>Achada Grande Frente, Praia - C…</sub> |
-| 206 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **1** | 26 | <sub>Praia, Cabo Verde</sub> |
-| 207 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **1** | 12 | <sub>Praia, Cabo verde</sub> |
-| 208 | [Kelton Santos](https://github.com/keltonsantos) <sub>&#64;keltonsantos</sub> | **1** | 12 | <sub>Praia, Cape Verde</sub> |
-| 209 | [Ruby](https://github.com/rubenmartins21) <sub>&#64;rubenmartins21</sub> | **1** | 11 | <sub>Cape Verde</sub> |
-| 210 | [Heidi Mara do Rosário Sousa](https://github.com/Heidimara) <sub>&#64;Heidimara</sub> | **1** | 9 | <sub>Cabo Verde</sub> |
-| 211 | [Michel Canuto](https://github.com/mkanutos) <sub>&#64;mkanutos</sub> | **1** | 9 | <sub>Cidade da Praia - Cape Verde</sub> |
-| 212 | [Wilson Pereira](https://github.com/wilson4lbert0) <sub>&#64;wilson4lbert0</sub> | **1** | 9 | <sub>Cape Verde</sub> |
-| 213 | [Ana Rodrigues](https://github.com/anarodrigues1996) <sub>&#64;anarodrigues1996</sub> | **1** | 8 | <sub>Praia, Cabo Verde</sub> |
-| 214 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **1** | 8 | <sub>Praia, Cabo Verde</sub> |
-| 215 | [Mauro Alex Nobre Andrade](https://github.com/mauroandrade138) <sub>&#64;mauroandrade138</sub> | **1** | 8 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
-| 216 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **1** | 8 | <sub>Praia, Cape Verde</sub> |
-| 217 | [Yuri Santos](https://github.com/Yuri-Santos24) <sub>&#64;Yuri-Santos24</sub> | **1** | 8 | <sub>São Vicente, Cabo Verde</sub> |
-| 218 | [Bernaldino centeio fernandes](https://github.com/Bernaldino-Fernandes) <sub>&#64;Bernaldino-Fernandes</sub> | **1** | 7 | <sub>Cabo verde/Praia/Palmareijo</sub> |
-| 219 | [Éder Monteiro](https://github.com/edermonteiro) <sub>&#64;edermonteiro</sub> | **1** | 7 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
-| 220 | [NunoJoSantos](https://github.com/NunoJoSantos) <sub>&#64;NunoJoSantos</sub> | **1** | 7 | <sub>Cape Verde</sub> |
-| 221 | [Endi Soares](https://github.com/endisoares31) <sub>&#64;endisoares31</sub> | **1** | 6 | <sub>Praia, Cabo Verde</sub> |
-| 222 | [Estefânio Pereira Silva](https://github.com/KennySilva) <sub>&#64;KennySilva</sub> | **1** | 6 | <sub>Assomada - Cape Verde</sub> |
-| 223 | [pkpro](https://github.com/pkproductionsvisuals-creator) <sub>&#64;pkproductionsvisuals-creator</sub> | **1** | 6 | <sub>Cape Verde</sub> |
-| 224 | [Elvis Tomar](https://github.com/elviss7) <sub>&#64;elviss7</sub> | **1** | 5 | <sub>Cabo verde</sub> |
-| 225 | [Júnior Fernandes](https://github.com/JuniorFernandes22) <sub>&#64;JuniorFernandes22</sub> | **1** | 4 | <sub>Praia, Cabo Verde</sub> |
-| 226 | [n3wbie](https://github.com/MmrMrph) <sub>&#64;MmrMrph</sub> | **1** | 4 | <sub>Cabo Verde\São Vicente\Fonte Fr…</sub> |
-| 227 | [Paulo J Barros](https://github.com/pwotwo) <sub>&#64;pwotwo</sub> | **1** | 4 | <sub>Cabo Verde</sub> |
-| 228 | [Erickson Nunes](https://github.com/erickdon) <sub>&#64;erickdon</sub> | **1** | 3 | <sub>Praia- Fazenda- Cabo Verde</sub> |
-| 229 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **1** | 3 | <sub>Country in Africa, Cape Verde</sub> |
-| 230 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **1** | 2 | <sub>Praia Cabo Verde</sub> |
+| 187 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **2** | 2 | <sub>Praia Cabo Verde</sub> |
+| 188 | [Ava Correia](https://github.com/avacorreia) <sub>&#64;avacorreia</sub> | **2** | 2 | <sub>Cape Verde</sub> |
+| 189 | [Dyllf](https://github.com/dyllf) <sub>&#64;dyllf</sub> | **2** | 2 | <sub>cabo verde</sub> |
+| 190 | [Roz Rodrigues](https://github.com/RozRodrigues) <sub>&#64;RozRodrigues</sub> | **2** | 2 | <sub>Praia, Cabo Verde</sub> |
+| 191 | [Simone Delgado](https://github.com/simonedelgadoo) <sub>&#64;simonedelgadoo</sub> | **2** | 2 | <sub>Cape Verde</sub> |
+| 192 | [Bruno Soares](https://github.com/BrSoarez) <sub>&#64;BrSoarez</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
+| 193 | [N&#39;GUESSAN CESAIRE KOUADIO](https://github.com/Cesaire99) <sub>&#64;Cesaire99</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
+| 194 | [Edmilson Tavares](https://github.com/edmilsonedy) <sub>&#64;edmilsonedy</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
+| 195 | [Kelton Cabral](https://github.com/KeltonSS) <sub>&#64;KeltonSS</sub> | **2** | 1 | <sub>Cabo Verde - Praia</sub> |
+| 196 | [Ricardo Mendes](https://github.com/mendes32) <sub>&#64;mendes32</sub> | **2** | 1 | <sub>Cabo Verde</sub> |
+| 197 | [Josimar Bazílio](https://github.com/Josimar7) <sub>&#64;Josimar7</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
+| 198 | [NAWRK, LDA](https://github.com/NAWRK-LDA) <sub>&#64;NAWRK-LDA</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
+| 199 | [Gabriel Néspoli](https://github.com/nespoligc) <sub>&#64;nespoligc</sub> | **2** | 0 | <sub>Cabo verde</sub> |
+| 200 | [NhaFarma](https://github.com/nhafarma) <sub>&#64;nhafarma</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
+| 201 | [Nilton Rocha](https://github.com/NiltonRocha10) <sub>&#64;NiltonRocha10</sub> | **2** | 0 | <sub>Cabo Verde</sub> |
+| 202 | [Jailson Correia](https://github.com/Pires93) <sub>&#64;Pires93</sub> | **2** | 0 | <sub>Praia, Cap Vert</sub> |
+| 203 | [Joaquim Sancha](https://github.com/japsancha) <sub>&#64;japsancha</sub> | **1** | 149 | <sub>Cape Verde</sub> |
+| 204 | [ivaxfernandes](https://github.com/ivaxfernandes) <sub>&#64;ivaxfernandes</sub> | **1** | 64 | <sub>Cabo Verde - Praia, Santiago</sub> |
+| 205 | [Keven Fonseca](https://github.com/KevenFonseca) <sub>&#64;KevenFonseca</sub> | **1** | 34 | <sub>Cabo Verde</sub> |
+| 206 | [Ivan](https://github.com/ivan-moniz) <sub>&#64;ivan-moniz</sub> | **1** | 32 | <sub>Achada Grande Frente, Praia - C…</sub> |
+| 207 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **1** | 26 | <sub>Praia, Cabo Verde</sub> |
+| 208 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **1** | 12 | <sub>Praia, Cabo verde</sub> |
+| 209 | [Kelton Santos](https://github.com/keltonsantos) <sub>&#64;keltonsantos</sub> | **1** | 12 | <sub>Praia, Cape Verde</sub> |
+| 210 | [Ruby](https://github.com/rubenmartins21) <sub>&#64;rubenmartins21</sub> | **1** | 11 | <sub>Cape Verde</sub> |
+| 211 | [Heidi Mara do Rosário Sousa](https://github.com/Heidimara) <sub>&#64;Heidimara</sub> | **1** | 9 | <sub>Cabo Verde</sub> |
+| 212 | [Michel Canuto](https://github.com/mkanutos) <sub>&#64;mkanutos</sub> | **1** | 9 | <sub>Cidade da Praia - Cape Verde</sub> |
+| 213 | [Wilson Pereira](https://github.com/wilson4lbert0) <sub>&#64;wilson4lbert0</sub> | **1** | 9 | <sub>Cape Verde</sub> |
+| 214 | [Ana Rodrigues](https://github.com/anarodrigues1996) <sub>&#64;anarodrigues1996</sub> | **1** | 8 | <sub>Praia, Cabo Verde</sub> |
+| 215 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **1** | 8 | <sub>Praia, Cabo Verde</sub> |
+| 216 | [Mauro Alex Nobre Andrade](https://github.com/mauroandrade138) <sub>&#64;mauroandrade138</sub> | **1** | 8 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
+| 217 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **1** | 8 | <sub>Praia, Cape Verde</sub> |
+| 218 | [Yuri Santos](https://github.com/Yuri-Santos24) <sub>&#64;Yuri-Santos24</sub> | **1** | 8 | <sub>São Vicente, Cabo Verde</sub> |
+| 219 | [Bernaldino centeio fernandes](https://github.com/Bernaldino-Fernandes) <sub>&#64;Bernaldino-Fernandes</sub> | **1** | 7 | <sub>Cabo verde/Praia/Palmareijo</sub> |
+| 220 | [Éder Monteiro](https://github.com/edermonteiro) <sub>&#64;edermonteiro</sub> | **1** | 7 | <sub>Mindelo, São Vicente, Cabo Verde</sub> |
+| 221 | [NunoJoSantos](https://github.com/NunoJoSantos) <sub>&#64;NunoJoSantos</sub> | **1** | 7 | <sub>Cape Verde</sub> |
+| 222 | [Endi Soares](https://github.com/endisoares31) <sub>&#64;endisoares31</sub> | **1** | 6 | <sub>Praia, Cabo Verde</sub> |
+| 223 | [Estefânio Pereira Silva](https://github.com/KennySilva) <sub>&#64;KennySilva</sub> | **1** | 6 | <sub>Assomada - Cape Verde</sub> |
+| 224 | [pkpro](https://github.com/pkproductionsvisuals-creator) <sub>&#64;pkproductionsvisuals-creator</sub> | **1** | 6 | <sub>Cape Verde</sub> |
+| 225 | [Elvis Tomar](https://github.com/elviss7) <sub>&#64;elviss7</sub> | **1** | 5 | <sub>Cabo verde</sub> |
+| 226 | [Júnior Fernandes](https://github.com/JuniorFernandes22) <sub>&#64;JuniorFernandes22</sub> | **1** | 4 | <sub>Praia, Cabo Verde</sub> |
+| 227 | [n3wbie](https://github.com/MmrMrph) <sub>&#64;MmrMrph</sub> | **1** | 4 | <sub>Cabo Verde\São Vicente\Fonte Fr…</sub> |
+| 228 | [Paulo J Barros](https://github.com/pwotwo) <sub>&#64;pwotwo</sub> | **1** | 4 | <sub>Cabo Verde</sub> |
+| 229 | [Erickson Nunes](https://github.com/erickdon) <sub>&#64;erickdon</sub> | **1** | 3 | <sub>Praia- Fazenda- Cabo Verde</sub> |
+| 230 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **1** | 3 | <sub>Country in Africa, Cape Verde</sub> |
 | 231 | [Nicholas Alves](https://github.com/codewrldniclas) <sub>&#64;codewrldniclas</sub> | **1** | 2 | <sub>Praia, Cape Verde</sub> |
 | 232 | [Carla Martins](https://github.com/Dev-Carla) <sub>&#64;Dev-Carla</sub> | **1** | 2 | <sub>Cabo Verde</sub> |
 | 233 | [Ivan Lopes](https://github.com/ivex001) <sub>&#64;ivex001</sub> | **1** | 2 | <sub>Mindelo, Cabo Verde</sub> |

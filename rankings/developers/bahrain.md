@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -954,9 +954,9 @@
 | 312 | [iret33](https://github.com/iret33) <sub>&#64;iret33</sub> | **3** | 29 | <sub>Bahrain</sub> |
 | 313 | [Zahid Allaulddin](https://github.com/zahidala) <sub>&#64;zahidala</sub> | **3** | 29 | <sub>Bahrain</sub> |
 | 314 | [Ali Jasim](https://github.com/AliJasim03) <sub>&#64;AliJasim03</sub> | **3** | 28 | <sub>Bahrain</sub> |
-| 315 | [Rashid Janahi](https://github.com/Rashoooodi) <sub>&#64;Rashoooodi</sub> | **3** | 28 | <sub>Diyar Al Muharraq, Bahrain</sub> |
-| 316 | [Vineet Katiyar](https://github.com/vineetkatiyar) <sub>&#64;vineetkatiyar</sub> | **3** | 28 | <sub>Bahrain</sub> |
-| 317 | [Deshan Gautam](https://github.com/Deshan-5) <sub>&#64;Deshan-5</sub> | **3** | 27 | <sub>Bahrain</sub> |
+| 315 | [Deshan Gautam](https://github.com/Deshan-5) <sub>&#64;Deshan-5</sub> | **3** | 28 | <sub>Bahrain</sub> |
+| 316 | [Rashid Janahi](https://github.com/Rashoooodi) <sub>&#64;Rashoooodi</sub> | **3** | 28 | <sub>Diyar Al Muharraq, Bahrain</sub> |
+| 317 | [Vineet Katiyar](https://github.com/vineetkatiyar) <sub>&#64;vineetkatiyar</sub> | **3** | 28 | <sub>Bahrain</sub> |
 | 318 | [Ali](https://github.com/iAliJ) <sub>&#64;iAliJ</sub> | **3** | 24 | <sub>Bahrain</sub> |
 | 319 | [Subrahmanyam Kesani](https://github.com/subbu27iitb) <sub>&#64;subbu27iitb</sub> | **3** | 20 | <sub>Bahrain</sub> |
 | 320 | [Mohamed Latfalla](https://github.com/imohd23) <sub>&#64;imohd23</sub> | **3** | 19 | <sub>Bahrain</sub> |

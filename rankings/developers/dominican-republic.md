@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -908,7 +908,7 @@
 | 266 | [Juan Jimenez](https://github.com/jenriquejr) <sub>&#64;jenriquejr</sub> | **24** | 8 | <sub>Dominican Republic</sub> |
 | 267 | [Angel Marte](https://github.com/m4ert) <sub>&#64;m4ert</sub> | **24** | 8 | <sub>Santiago, Dominican Republic</sub> |
 | 268 | [Enrique Alcántara](https://github.com/enriquecastl) <sub>&#64;enriquecastl</sub> | **24** | 7 | <sub>Dominican Republic</sub> |
-| 269 | [Jeffry Jesus De La Rosa](https://github.com/jeffryjdelarosa) <sub>&#64;jeffryjdelarosa</sub> | **23** | 73 | <sub>Dominican Republic</sub> |
+| 269 | [Jeffry Jesus De La Rosa](https://github.com/jeffryjdelarosa) <sub>&#64;jeffryjdelarosa</sub> | **23** | 74 | <sub>Dominican Republic</sub> |
 | 270 | [Yander Sanchez](https://github.com/domicoder) <sub>&#64;domicoder</sub> | **23** | 57 | <sub>Dominican Republic</sub> |
 | 271 | [Alex Cueto](https://github.com/iCueto) <sub>&#64;iCueto</sub> | **23** | 54 | <sub>Dominican Republic</sub> |
 | 272 | [Gabriel Mendez Reyes](https://github.com/GaboMendez) <sub>&#64;GaboMendez</sub> | **23** | 50 | <sub>Santo Domingo, Dominican Republ…</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 715</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 715</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1073,16 +1073,16 @@
 | 431 | [SAKO](https://github.com/Cherif-Biton) <sub>&#64;Cherif-Biton</sub> | **0** | 9 | <sub>Bobo-Dioulasso au Burkina FASO</sub> |
 | 432 | [Esther OUEDRAOGO](https://github.com/estherazer) <sub>&#64;estherazer</sub> | **0** | 9 | <sub>Burkina Faso</sub> |
 | 433 | [Gaël Wendbennedo Ezzedine KAFANDO](https://github.com/ezzedinedev) <sub>&#64;ezzedinedev</sub> | **0** | 9 | <sub>Burkina Faso</sub> |
-| 434 | [GUITTI Amadé](https://github.com/guittiamade) <sub>&#64;guittiamade</sub> | **0** | 9 | <sub>Ouagadougou ,Burkina Faso</sub> |
-| 435 | [OUMAR SANON](https://github.com/oumar1er) <sub>&#64;oumar1er</sub> | **0** | 9 | <sub>BURKINA FASO/ OUAGADOUGOU</sub> |
-| 436 | [Saïdou SANKARA](https://github.com/sankarasaidou) <sub>&#64;sankarasaidou</sub> | **0** | 9 | <sub>Burkina Faso</sub> |
-| 437 | [SEBGO Jonas](https://github.com/SEBGO-Jonas) <sub>&#64;SEBGO-Jonas</sub> | **0** | 9 | <sub>BURKINA FASO</sub> |
-| 438 | [Dramane SOMBIE](https://github.com/SOMBIE-Dramane) <sub>&#64;SOMBIE-Dramane</sub> | **0** | 9 | <sub>Burkina Faso</sub> |
-| 439 | [Azaria KABORE](https://github.com/Uzziah1) <sub>&#64;Uzziah1</sub> | **0** | 9 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 440 | [Abdou Salam Koanda](https://github.com/ZHENITHVISION) <sub>&#64;ZHENITHVISION</sub> | **0** | 9 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 441 | [GUEYE Cheick Armel](https://github.com/Armel-gueye) <sub>&#64;Armel-gueye</sub> | **0** | 8 | <sub>Burkina Faso, Bobo-Dioulasso</sub> |
-| 442 | [Boukaré GANAME](https://github.com/boukareganame) <sub>&#64;boukareganame</sub> | **0** | 8 | <sub>Bobo-Dioulasso, Burkina Faso</sub> |
-| 443 | [Jonathan Gouba](https://github.com/FLICKWICK226) <sub>&#64;FLICKWICK226</sub> | **0** | 8 | <sub>Ouagadougou, Kadiogo, BURKINA F…</sub> |
+| 434 | [Jonathan Gouba](https://github.com/FLICKWICK226) <sub>&#64;FLICKWICK226</sub> | **0** | 9 | <sub>Ouagadougou, Kadiogo, BURKINA F…</sub> |
+| 435 | [GUITTI Amadé](https://github.com/guittiamade) <sub>&#64;guittiamade</sub> | **0** | 9 | <sub>Ouagadougou ,Burkina Faso</sub> |
+| 436 | [OUMAR SANON](https://github.com/oumar1er) <sub>&#64;oumar1er</sub> | **0** | 9 | <sub>BURKINA FASO/ OUAGADOUGOU</sub> |
+| 437 | [Saïdou SANKARA](https://github.com/sankarasaidou) <sub>&#64;sankarasaidou</sub> | **0** | 9 | <sub>Burkina Faso</sub> |
+| 438 | [SEBGO Jonas](https://github.com/SEBGO-Jonas) <sub>&#64;SEBGO-Jonas</sub> | **0** | 9 | <sub>BURKINA FASO</sub> |
+| 439 | [Dramane SOMBIE](https://github.com/SOMBIE-Dramane) <sub>&#64;SOMBIE-Dramane</sub> | **0** | 9 | <sub>Burkina Faso</sub> |
+| 440 | [Azaria KABORE](https://github.com/Uzziah1) <sub>&#64;Uzziah1</sub> | **0** | 9 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 441 | [Abdou Salam Koanda](https://github.com/ZHENITHVISION) <sub>&#64;ZHENITHVISION</sub> | **0** | 9 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 442 | [GUEYE Cheick Armel](https://github.com/Armel-gueye) <sub>&#64;Armel-gueye</sub> | **0** | 8 | <sub>Burkina Faso, Bobo-Dioulasso</sub> |
+| 443 | [Boukaré GANAME](https://github.com/boukareganame) <sub>&#64;boukareganame</sub> | **0** | 8 | <sub>Bobo-Dioulasso, Burkina Faso</sub> |
 | 444 | [Gomkoudougou Franck Rachid KABORE](https://github.com/GFranck-Tech) <sub>&#64;GFranck-Tech</sub> | **0** | 8 | <sub>Burkina Faso</sub> |
 | 445 | [Mohamed Wilfrid](https://github.com/Mohamed6225) <sub>&#64;Mohamed6225</sub> | **0** | 8 | <sub>Burkina Faso</sub> |
 | 446 | [M. Placide OUEDRAOGO](https://github.com/sedburkina) <sub>&#64;sedburkina</sub> | **0** | 8 | <sub>Ouagadougou / Burkina Faso</sub> |

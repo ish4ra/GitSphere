@@ -133,7 +133,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 199k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 196k | <sub>AdguardTeam/AdGuardHome · ★ 39k</sub> |
 | 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 167k | <sub>htr-tech/zphisher · ★ 18k</sub> |
-| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 124k | <sub>0xAX/linux-insides · ★ 34k</sub> |
+| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 125k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 122k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 117k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 110k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
@@ -165,7 +165,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.2k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
 | 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.5k | <sub>shukkkur/VolleyVision · ★ 343</sub> |
-| 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 893 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 254</sub> |
+| 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 892 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 253</sub> |
 | 50 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 100 | 663 | <sub>bhutanio/anon.to · ★ 119</sub> |
 | 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 100 | 492 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 182</sub> |
 
@@ -219,7 +219,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 42 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟡 100 | 11k | <sub>TokenMarketNet/smart-contracts · ★ 1.3k</sub> |
 | 43 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟡 100 | 8.0k | <sub>msanft/CVE-2025-55182 · ★ 1.4k</sub> |
 | 44 | 🇽🇰 [Kosovo](./kosovo.md) | 🟡 100 | 7.3k | <sub>arddluma/awesome-list-rpc-nodes-pro… · ★ 918</sub> |
-| 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.3k | <sub>structurizr/java · ★ 1.1k</sub> |
+| 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.4k | <sub>structurizr/java · ★ 1.1k</sub> |
 | 46 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 100 | 3.2k | <sub>tris203/precognition.nvim · ★ 1.4k</sub> |
 | 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.8k | <sub>mayabot/mynlp · ★ 686</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 100 | 2.4k | <sub>flowkeeper-org/fk-desktop · ★ 274</sub> |

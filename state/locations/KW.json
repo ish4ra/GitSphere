@@ -6,9 +6,9 @@
 "terms": {"count":32,"fingerprint":"32:218a3faf"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kuwait","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:32:21Z","2026-11-23T12:43:06Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:21:34Z","2022-02-09T03:32:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:21:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:43:06.324Z","stats":{"splits":29,"leaves":27,"pages":51}},
+"active": {"term":"Kuwait","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:32:21Z","2026-11-23T12:43:06Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:21:34Z","2022-02-09T03:32:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:21:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:43:06.324Z","stats":{"splits":29,"leaves":27,"pages":57}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":80,"pages":51,"accounts":1395},
+"stats": {"requests":86,"pages":57,"accounts":1695},
 "updatedAt": "2026-11-23T12:43:06.324Z"
 }

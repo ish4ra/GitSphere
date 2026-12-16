@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -901,8 +901,8 @@
 | 259 | [Shigure](https://github.com/Chrise2024) <sub>&#64;Chrise2024</sub> | **3** | 14 | <sub>Antarctica</sub> |
 | 260 | [CuteTux](https://github.com/cutetux) <sub>&#64;cutetux</sub> | **3** | 12 | <sub>Antarctica ;)</sub> |
 | 261 | [Raphael](https://github.com/Schlaumra) <sub>&#64;Schlaumra</sub> | **3** | 11 | <sub>Antarctica</sub> |
-| 262 | [CJ-Cate](https://github.com/CJ-Cate) <sub>&#64;CJ-Cate</sub> | **3** | 10 | <sub>Antarctica</sub> |
-| 263 | [Multyply](https://github.com/bloker0000) <sub>&#64;bloker0000</sub> | **3** | 9 | <sub>Antarctica</sub> |
+| 262 | [Multyply](https://github.com/bloker0000) <sub>&#64;bloker0000</sub> | **3** | 10 | <sub>Antarctica</sub> |
+| 263 | [CJ-Cate](https://github.com/CJ-Cate) <sub>&#64;CJ-Cate</sub> | **3** | 10 | <sub>Antarctica</sub> |
 | 264 | [ShinanSky](https://github.com/ShinanSky) <sub>&#64;ShinanSky</sub> | **3** | 9 | <sub>Antarctica</sub> |
 | 265 | [Daedalus-code](https://github.com/Daedalus-code) <sub>&#64;Daedalus-code</sub> | **3** | 8 | <sub>Antarctica</sub> |
 | 266 | [Final](https://github.com/yourfinalmemory) <sub>&#64;yourfinalmemory</sub> | **3** | 8 | <sub>Antarctica</sub> |

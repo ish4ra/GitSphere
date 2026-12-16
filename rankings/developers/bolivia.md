@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -870,7 +870,7 @@
 | 236 | [Jorge Urioste Hurtado](https://github.com/Jorur) <sub>&#64;Jorur</sub> | **17** | 5 | <sub>Santa Cruz De la Sierra, Bolivia</sub> |
 | 237 | [Ricardo Rojas Cruz](https://github.com/kiritodeveloper) <sub>&#64;kiritodeveloper</sub> | **16** | 578 | <sub>Bolivia</sub> |
 | 238 | [kernel](https://github.com/kernelboy34) <sub>&#64;kernelboy34</sub> | **16** | 240 | <sub>bolivia</sub> |
-| 239 | [Joseph Anthony Meneses Salguero](https://github.com/ElJoamy) <sub>&#64;ElJoamy</sub> | **16** | 84 | <sub>La Paz - Bolivia</sub> |
+| 239 | [Joseph Anthony Meneses Salguero](https://github.com/ElJoamy) <sub>&#64;ElJoamy</sub> | **16** | 85 | <sub>La Paz - Bolivia</sub> |
 | 240 | [Carlos Gómez](https://github.com/carliros) <sub>&#64;carliros</sub> | **16** | 65 | <sub>Cbba-Bolivia</sub> |
 | 241 | [Alejandro Monasterios](https://github.com/alemonas) <sub>&#64;alemonas</sub> | **16** | 62 | <sub>La Paz, Bolivia</sub> |
 | 242 | [Ariel Chura](https://github.com/arielscc) <sub>&#64;arielscc</sub> | **16** | 61 | <sub>La Paz, Bolivia</sub> |
@@ -939,7 +939,7 @@
 | 297 | [Vladimir Costas](https://github.com/vladimircostaj) <sub>&#64;vladimircostaj</sub> | **14** | 2 | <sub>Cochabamba, Bolivia</sub> |
 | 298 | [Christian Marcelo](https://github.com/ctola91) <sub>&#64;ctola91</sub> | **13** | 192 | <sub>Cochabamba - Bolivia</sub> |
 | 299 | [Carlos V.](https://github.com/Carlosdvp) <sub>&#64;Carlosdvp</sub> | **13** | 137 | <sub>Santa Cruz, Bolivia</sub> |
-| 300 | [Davp94](https://github.com/Davp94) <sub>&#64;Davp94</sub> | **13** | 84 | <sub>La Paz, Bolivia</sub> |
+| 300 | [Davp94](https://github.com/Davp94) <sub>&#64;Davp94</sub> | **13** | 85 | <sub>La Paz, Bolivia</sub> |
 | 301 | [Alejandro Zeballos](https://github.com/alejandrozeb) <sub>&#64;alejandrozeb</sub> | **13** | 75 | <sub>La Paz - Bolivia</sub> |
 | 302 | [Raccoon](https://github.com/0xmapachex) <sub>&#64;0xmapachex</sub> | **13** | 73 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 303 | [Javier Claros](https://github.com/xavit) <sub>&#64;xavit</sub> | **13** | 70 | <sub>La Paz, Bolivia</sub> |

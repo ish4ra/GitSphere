@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ElMassimo"><img src="https://avatars.githubusercontent.com/u/1158253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElMassimo"><b>Máximo Mussini</b></a><br><sub>&#64;ElMassimo</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">117</td>
 <td><sub>Colonia del Sacramento</sub></td>
 </tr>
@@ -735,8 +735,8 @@
 | 101 | [Alvaro Gil](https://github.com/zevarito) <sub>&#64;zevarito</sub> | **68** | 40 | <sub>Uruguay</sub> |
 | 102 | [Andrés Moreira](https://github.com/andrix) <sub>&#64;andrix</sub> | **68** | 38 | <sub>Montevideo, Uruguay</sub> |
 | 103 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
-| 104 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **67** | 71 | <sub>Uruguay</sub> |
-| 105 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 104 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 105 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **66** | 71 | <sub>Uruguay</sub> |
 | 106 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **66** | 56 | <sub>Montevideo, Uruguay</sub> |
 | 107 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **66** | 25 | <sub>Uruguay</sub> |
 | 108 | [Gustavo Villa](https://github.com/gfvcastro) <sub>&#64;gfvcastro</sub> | **66** | 15 | <sub>Montevideo, Uruguay</sub> |
@@ -785,11 +785,11 @@
 | 151 | [Nicolás Schmidt](https://github.com/Nicolas-Schmidt) <sub>&#64;Nicolas-Schmidt</sub> | **49** | 23 | <sub>Montevideo, Uruguay</sub> |
 | 152 | [Rafael Xavier](https://github.com/rxavier) <sub>&#64;rxavier</sub> | **49** | 22 | <sub>Montevideo, Uruguay</sub> |
 | 153 | [Leandro Ubilla Gonzalez](https://github.com/leanug) <sub>&#64;leanug</sub> | **49** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 154 | [Martín](https://github.com/iSnakeBuzz) <sub>&#64;iSnakeBuzz</sub> | **48** | 34 | <sub>Uruguay</sub> |
-| 155 | [Facundo Diaz](https://github.com/facu2279) <sub>&#64;facu2279</sub> | **48** | 25 | <sub>Uruguay</sub> |
-| 156 | [rabelenda](https://github.com/rabelenda) <sub>&#64;rabelenda</sub> | **48** | 19 | <sub>Montevideo, Uruguay</sub> |
-| 157 | [Emily Schinca](https://github.com/emmilydev) <sub>&#64;emmilydev</sub> | **48** | 15 | <sub>Uruguay</sub> |
-| 158 | [Alexander Lubovenko](https://github.com/typedev) <sub>&#64;typedev</sub> | **47** | 71 | <sub>Montevideo, Uruguay</sub> |
+| 154 | [Alexander Lubovenko](https://github.com/typedev) <sub>&#64;typedev</sub> | **48** | 71 | <sub>Montevideo, Uruguay</sub> |
+| 155 | [Martín](https://github.com/iSnakeBuzz) <sub>&#64;iSnakeBuzz</sub> | **48** | 34 | <sub>Uruguay</sub> |
+| 156 | [Facundo Diaz](https://github.com/facu2279) <sub>&#64;facu2279</sub> | **48** | 25 | <sub>Uruguay</sub> |
+| 157 | [rabelenda](https://github.com/rabelenda) <sub>&#64;rabelenda</sub> | **48** | 19 | <sub>Montevideo, Uruguay</sub> |
+| 158 | [Emily Schinca](https://github.com/emmilydev) <sub>&#64;emmilydev</sub> | **48** | 15 | <sub>Uruguay</sub> |
 | 159 | [Diego](https://github.com/dimartiro) <sub>&#64;dimartiro</sub> | **47** | 43 | <sub>Uruguay, Montevideo</sub> |
 | 160 | [Fabian Larrañaga](https://github.com/FLarra) <sub>&#64;FLarra</sub> | **47** | 14 | <sub>Montevideo, Uruguay</sub> |
 | 161 | [Sebastian](https://github.com/zzseba78) <sub>&#64;zzseba78</sub> | **47** | 4 | <sub>Montevideo, Uruguay.</sub> |
@@ -825,14 +825,14 @@
 | 191 | [valen](https://github.com/vatbq) <sub>&#64;vatbq</sub> | **42** | 15 | <sub>Montevideo, Uruguay.</sub> |
 | 192 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **42** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 193 | [Plan Ceibal - JAP - Development](https://github.com/japdevdep) <sub>&#64;japdevdep</sub> | **42** | 3 | <sub>LATU - Montevideo, Uruguay</sub> |
-| 194 | [Matias Pierobon](https://github.com/kerbaras) <sub>&#64;kerbaras</sub> | **41** | 72 | <sub>Uruguay</sub> |
-| 195 | [Sergio Cabrera](https://github.com/nekros1xx) <sub>&#64;nekros1xx</sub> | **41** | 41 | <sub>Uruguay</sub> |
-| 196 | [César Reyes](https://github.com/creyesp) <sub>&#64;creyesp</sub> | **41** | 35 | <sub>Montevideo, Uruguay</sub> |
-| 197 | [Diego Caraballo](https://github.com/DiegoCaraballo) <sub>&#64;DiegoCaraballo</sub> | **41** | 26 | <sub>Uruguay</sub> |
-| 198 | [Joaquín Cuitiño](https://github.com/Vextil) <sub>&#64;Vextil</sub> | **41** | 24 | <sub>Montevideo, Uruguay</sub> |
-| 199 | [Elina Gómez](https://github.com/elinagomez) <sub>&#64;elinagomez</sub> | **41** | 9 | <sub>Montevideo, Uruguay</sub> |
-| 200 | [LizzyFox-code](https://github.com/LizzyFox-code) <sub>&#64;LizzyFox-code</sub> | **41** | 7 | <sub>Uruguay, Montevideo</sub> |
-| 201 | [Enrique Galindo](https://github.com/enrigalmig) <sub>&#64;enrigalmig</sub> | **41** | 0 | <sub>Uruguay</sub> |
+| 194 | [Sergio Cabrera](https://github.com/nekros1xx) <sub>&#64;nekros1xx</sub> | **41** | 41 | <sub>Uruguay</sub> |
+| 195 | [César Reyes](https://github.com/creyesp) <sub>&#64;creyesp</sub> | **41** | 35 | <sub>Montevideo, Uruguay</sub> |
+| 196 | [Diego Caraballo](https://github.com/DiegoCaraballo) <sub>&#64;DiegoCaraballo</sub> | **41** | 26 | <sub>Uruguay</sub> |
+| 197 | [Joaquín Cuitiño](https://github.com/Vextil) <sub>&#64;Vextil</sub> | **41** | 24 | <sub>Montevideo, Uruguay</sub> |
+| 198 | [Elina Gómez](https://github.com/elinagomez) <sub>&#64;elinagomez</sub> | **41** | 9 | <sub>Montevideo, Uruguay</sub> |
+| 199 | [LizzyFox-code](https://github.com/LizzyFox-code) <sub>&#64;LizzyFox-code</sub> | **41** | 7 | <sub>Uruguay, Montevideo</sub> |
+| 200 | [Enrique Galindo](https://github.com/enrigalmig) <sub>&#64;enrigalmig</sub> | **41** | 0 | <sub>Uruguay</sub> |
+| 201 | [Matias Pierobon](https://github.com/kerbaras) <sub>&#64;kerbaras</sub> | **40** | 72 | <sub>Uruguay</sub> |
 | 202 | [Graziano Bolla](https://github.com/grazianobolla) <sub>&#64;grazianobolla</sub> | **40** | 30 | <sub>Uruguay</sub> |
 | 203 | [Nicolas Castellanos](https://github.com/nicastelo) <sub>&#64;nicastelo</sub> | **40** | 30 | <sub>Montevideo, Uruguay</sub> |
 | 204 | [Florencia Mestre](https://github.com/FloLys) <sub>&#64;FloLys</sub> | **40** | 20 | <sub>Montevideo, Uruguay</sub> |

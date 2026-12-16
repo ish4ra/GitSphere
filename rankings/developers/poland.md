@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia</sub></td>
-<td align="right"><b>4,074</b></td>
+<td align="right"><b>4,073</b></td>
 <td align="right">708</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/piomin"><img src="https://avatars.githubusercontent.com/u/2892502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piomin"><b>Piotr Mińkowski</b></a><br><sub>&#64;piomin</sub></td>
-<td align="right"><b>2,959</b></td>
+<td align="right"><b>2,960</b></td>
 <td align="right">175</td>
 <td><sub>Warsaw</sub></td>
 </tr>
@@ -654,31 +654,31 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/kamilkisiela"><img src="https://avatars.githubusercontent.com/u/8167190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamilkisiela"><b>Kamil Kisiela</b></a><br><sub>&#64;kamilkisiela</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">348</td>
-<td><sub>Warsaw, Poland</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/end3r"><img src="https://avatars.githubusercontent.com/u/373344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/end3r"><b>Andrzej Mazur</b></a><br><sub>&#64;end3r</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">45</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/lenhattung"><img src="https://avatars.githubusercontent.com/u/49211930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lenhattung"><b>Le Nhat Tung</b></a><br><sub>&#64;lenhattung</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">73</td>
 <td><sub>Warsaw</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/tsapeta"><img src="https://avatars.githubusercontent.com/u/1714764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsapeta"><b>Tomasz Sapeta</b></a><br><sub>&#64;tsapeta</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">14</td>
 <td><sub>Kraków, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/kamilkisiela"><img src="https://avatars.githubusercontent.com/u/8167190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamilkisiela"><b>Kamil Kisiela</b></a><br><sub>&#64;kamilkisiela</sub></td>
+<td align="right"><b>665</b></td>
+<td align="right">348</td>
+<td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -764,14 +764,14 @@
 | 130 | [Serghei Iakovlev](https://github.com/sergeyklay) <sub>&#64;sergeyklay</sub> | **524** | 64 | <sub>Wrocław, Poland</sub> |
 | 131 | [Jakub Kozłowski](https://github.com/kubukoz) <sub>&#64;kubukoz</sub> | **515** | 437 | <sub>Wrocław</sub> |
 | 132 | [Eryk Lewinson](https://github.com/erykml) <sub>&#64;erykml</sub> | **499** | 25 | <sub>Poland</sub> |
-| 133 | [Mateusz &quot;Serafin&quot; Gajewski](https://github.com/wendigo) <sub>&#64;wendigo</sub> | **497** | 84 | <sub>Poland</sub> |
+| 133 | [Mateusz &quot;Serafin&quot; Gajewski](https://github.com/wendigo) <sub>&#64;wendigo</sub> | **496** | 84 | <sub>Poland</sub> |
 | 134 | [Bogumił Kamiński](https://github.com/bkamins) <sub>&#64;bkamins</sub> | **483** | 88 | <sub>Poland</sub> |
 | 135 | [Wojciech Muła](https://github.com/WojciechMula) <sub>&#64;WojciechMula</sub> | **483** | 81 | <sub>Poland</sub> |
 | 136 | [Arkadiusz Kondas](https://github.com/akondas) <sub>&#64;akondas</sub> | **482** | 123 | <sub>Polska</sub> |
 | 137 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **478** | 230 | <sub>Gdańsk, Poland</sub> |
 | 138 | [Bartosz Sypytkowski](https://github.com/Horusiath) <sub>&#64;Horusiath</sub> | **478** | 177 | <sub>Warsaw, Poland</sub> |
 | 139 | [Piotr Wittchen](https://github.com/pwittchen) <sub>&#64;pwittchen</sub> | **475** | 170 | <sub>Gliwice, Poland</sub> |
-| 140 | [Andrei Lesnitsky](https://github.com/lesnitsky) <sub>&#64;lesnitsky</sub> | **472** | 160 | <sub>Poland, Gdańsk</sub> |
+| 140 | [Andrei Lesnitsky](https://github.com/lesnitsky) <sub>&#64;lesnitsky</sub> | **471** | 160 | <sub>Poland, Gdańsk</sub> |
 | 141 | [Michal Papis](https://github.com/mpapis) <sub>&#64;mpapis</sub> | **471** | 154 | <sub>Gliwice, Poland</sub> |
 | 142 | [Radek Kozieł](https://github.com/panr) <sub>&#64;panr</sub> | **469** | 20 | <sub>Poland</sub> |
 | 143 | [norman vidley](https://github.com/norman-vidley) <sub>&#64;norman-vidley</sub> | **468** | 16 | <sub>Kielce, Poland</sub> |
@@ -831,8 +831,8 @@
 | 197 | [Jakub Homlala](https://github.com/jhomlala) <sub>&#64;jhomlala</sub> | **372** | 48 | <sub>Poland , Zielona Góra</sub> |
 | 198 | [Michał Zaborowski](https://github.com/m1entus) <sub>&#64;m1entus</sub> | **372** | 48 | <sub>Cracow, Poland</sub> |
 | 199 | [Mateusz Pusz](https://github.com/mpusz) <sub>&#64;mpusz</sub> | **368** | 47 | <sub>Gdańsk, Poland</sub> |
-| 200 | [Adam Marczak](https://github.com/MarczakIO) <sub>&#64;MarczakIO</sub> | **366** | 26 | <sub>Warsaw</sub> |
-| 201 | [Albert Wolszon](https://github.com/Albert221) <sub>&#64;Albert221</sub> | **365** | 55 | <sub>Warsaw, Poland</sub> |
+| 200 | [Albert Wolszon](https://github.com/Albert221) <sub>&#64;Albert221</sub> | **366** | 55 | <sub>Warsaw, Poland</sub> |
+| 201 | [Adam Marczak](https://github.com/MarczakIO) <sub>&#64;MarczakIO</sub> | **366** | 26 | <sub>Warsaw</sub> |
 | 202 | [Piotr Plenik](https://github.com/piotrplenik) <sub>&#64;piotrplenik</sub> | **364** | 92 | <sub>Warsaw, Poland</sub> |
 | 203 | [Tasnim](https://github.com/FatimaTasnim) <sub>&#64;FatimaTasnim</sub> | **364** | 45 | <sub>Poland</sub> |
 | 204 | [Dariusz Rumiński](https://github.com/keradus) <sub>&#64;keradus</sub> | **359** | 144 | <sub>Szczecin, Poland</sub> |
@@ -1084,45 +1084,45 @@
 | 442 | [Paweł Konior](https://github.com/pawelkonior) <sub>&#64;pawelkonior</sub> | **189** | 135 | <sub>Kraków, Poland</sub> |
 | 443 | [pjastr](https://github.com/pjastr) <sub>&#64;pjastr</sub> | **188** | 430 | <sub>Olsztyn</sub> |
 | 444 | [Marek Goldmann](https://github.com/goldmann) <sub>&#64;goldmann</sub> | **188** | 250 | <sub>Poland</sub> |
-| 445 | [Adam Dobrawy](https://github.com/ad-m) <sub>&#64;ad-m</sub> | **188** | 114 | <sub>Warsaw, Poland</sub> |
-| 446 | [Paweł Zakrzewski](https://github.com/KrzaQ) <sub>&#64;KrzaQ</sub> | **188** | 94 | <sub>Poland</sub> |
-| 447 | [Piotr Osiewicz](https://github.com/osiewicz) <sub>&#64;osiewicz</sub> | **188** | 66 | <sub>Cracow, Poland</sub> |
-| 448 | [Rufus Black](https://github.com/BlladeRunner) <sub>&#64;BlladeRunner</sub> | **188** | 53 | <sub>Poland</sub> |
-| 449 | [Dmitry Nehaychik](https://github.com/nnixaa) <sub>&#64;nnixaa</sub> | **188** | 50 | <sub>Warsaw, Poland</sub> |
-| 450 | [Szaman](https://github.com/wojtek1wojtek) <sub>&#64;wojtek1wojtek</sub> | **187** | 25 | <sub>Poland</sub> |
+| 445 | [Paweł Zakrzewski](https://github.com/KrzaQ) <sub>&#64;KrzaQ</sub> | **188** | 94 | <sub>Poland</sub> |
+| 446 | [Piotr Osiewicz](https://github.com/osiewicz) <sub>&#64;osiewicz</sub> | **188** | 66 | <sub>Cracow, Poland</sub> |
+| 447 | [Rufus Black](https://github.com/BlladeRunner) <sub>&#64;BlladeRunner</sub> | **188** | 53 | <sub>Poland</sub> |
+| 448 | [Dmitry Nehaychik](https://github.com/nnixaa) <sub>&#64;nnixaa</sub> | **188** | 50 | <sub>Warsaw, Poland</sub> |
+| 449 | [Szaman](https://github.com/wojtek1wojtek) <sub>&#64;wojtek1wojtek</sub> | **187** | 25 | <sub>Poland</sub> |
+| 450 | [Adam Dobrawy](https://github.com/ad-m) <sub>&#64;ad-m</sub> | **186** | 114 | <sub>Warsaw, Poland</sub> |
 | 451 | [Ivan Charapanau](https://github.com/av) <sub>&#64;av</sub> | **186** | 79 | <sub>Warszawa</sub> |
 | 452 | [Krzysztof Joachimiak](https://github.com/krzjoa) <sub>&#64;krzjoa</sub> | **186** | 59 | <sub>Poznań, Poland</sub> |
 | 453 | [Wojciech Bilicki](https://github.com/wojciech-bilicki) <sub>&#64;wojciech-bilicki</sub> | **185** | 79 | <sub>Gdańsk</sub> |
 | 454 | [Bartosz Zagrodzki](https://github.com/Bartek532) <sub>&#64;Bartek532</sub> | **185** | 30 | <sub>Poland, Katowice</sub> |
 | 455 | [Krzysztof Sopyła](https://github.com/ksopyla) <sub>&#64;ksopyla</sub> | **184** | 41 | <sub>Poland</sub> |
-| 456 | [Stanislaw Jastrzebski](https://github.com/kudkudak) <sub>&#64;kudkudak</sub> | **184** | 31 | <sub>Warsaw</sub> |
-| 457 | [Mateusz Faderewski](https://github.com/Polprzewodnikowy) <sub>&#64;Polprzewodnikowy</sub> | **184** | 22 | <sub>Poland, Warsaw</sub> |
-| 458 | [Davyd NRB](https://github.com/retyui) <sub>&#64;retyui</sub> | **183** | 96 | <sub>Poland</sub> |
-| 459 | [pomian](https://github.com/pomianowski) <sub>&#64;pomianowski</sub> | **183** | 52 | <sub>Poland</sub> |
-| 460 | [Behram ÇELEN](https://github.com/behram) <sub>&#64;behram</sub> | **182** | 87 | <sub>Poland / Wrocław</sub> |
-| 461 | [Piotr Wilkin (ilintar)](https://github.com/pwilkin) <sub>&#64;pwilkin</sub> | **182** | 74 | <sub>Warsaw, Poland</sub> |
-| 462 | [Arseny Kravchenko](https://github.com/arsenyinfo) <sub>&#64;arsenyinfo</sub> | **182** | 40 | <sub>Warsaw, Poland</sub> |
+| 456 | [Arseny Kravchenko](https://github.com/arsenyinfo) <sub>&#64;arsenyinfo</sub> | **184** | 40 | <sub>Warsaw, Poland</sub> |
+| 457 | [Stanislaw Jastrzebski](https://github.com/kudkudak) <sub>&#64;kudkudak</sub> | **184** | 31 | <sub>Warsaw</sub> |
+| 458 | [Mateusz Faderewski](https://github.com/Polprzewodnikowy) <sub>&#64;Polprzewodnikowy</sub> | **184** | 22 | <sub>Poland, Warsaw</sub> |
+| 459 | [Davyd NRB](https://github.com/retyui) <sub>&#64;retyui</sub> | **183** | 97 | <sub>Poland</sub> |
+| 460 | [pomian](https://github.com/pomianowski) <sub>&#64;pomianowski</sub> | **183** | 52 | <sub>Poland</sub> |
+| 461 | [Behram ÇELEN](https://github.com/behram) <sub>&#64;behram</sub> | **182** | 87 | <sub>Poland / Wrocław</sub> |
+| 462 | [Piotr Wilkin (ilintar)](https://github.com/pwilkin) <sub>&#64;pwilkin</sub> | **182** | 74 | <sub>Warsaw, Poland</sub> |
 | 463 | [Alexander Kuzmik](https://github.com/alexkuzmik) <sub>&#64;alexkuzmik</sub> | **182** | 6 | <sub>Krakow, Poland</sub> |
 | 464 | [Wout Mertens](https://github.com/wmertens) <sub>&#64;wmertens</sub> | **181** | 266 | <sub>Warsaw, Poland</sub> |
 | 465 | [Bartosz Sławecki](https://github.com/johnslavik) <sub>&#64;johnslavik</sub> | **179** | 101 | <sub>Poland</sub> |
-| 466 | [Marek Wydmuch](https://github.com/mwydmuch) <sub>&#64;mwydmuch</sub> | **179** | 46 | <sub>Poland</sub> |
-| 467 | [ASL](https://github.com/ExeinfoASL) <sub>&#64;ExeinfoASL</sub> | **179** | 4 | <sub>Poland</sub> |
-| 468 | [Maks Rafalko](https://github.com/maks-rafalko) <sub>&#64;maks-rafalko</sub> | **178** | 128 | <sub>Warsaw</sub> |
-| 469 | [Paweł Karaś](https://github.com/Ph0enixKM) <sub>&#64;Ph0enixKM</sub> | **178** | 59 | <sub>Poland, Wrocław</sub> |
+| 466 | [Paweł Karaś](https://github.com/Ph0enixKM) <sub>&#64;Ph0enixKM</sub> | **179** | 59 | <sub>Poland, Wrocław</sub> |
+| 467 | [Marek Wydmuch](https://github.com/mwydmuch) <sub>&#64;mwydmuch</sub> | **179** | 46 | <sub>Poland</sub> |
+| 468 | [ASL](https://github.com/ExeinfoASL) <sub>&#64;ExeinfoASL</sub> | **179** | 4 | <sub>Poland</sub> |
+| 469 | [Maks Rafalko](https://github.com/maks-rafalko) <sub>&#64;maks-rafalko</sub> | **178** | 128 | <sub>Warsaw</sub> |
 | 470 | [Tomasz Lelek](https://github.com/tomekl007) <sub>&#64;tomekl007</sub> | **177** | 202 | <sub>Poland</sub> |
-| 471 | [Maciej Jastrzebski](https://github.com/mdjastrzebski) <sub>&#64;mdjastrzebski</sub> | **177** | 86 | <sub>Wrocław</sub> |
+| 471 | [Maciej Jastrzebski](https://github.com/mdjastrzebski) <sub>&#64;mdjastrzebski</sub> | **177** | 88 | <sub>Wrocław</sub> |
 | 472 | [Awawa](https://github.com/awawa-dev) <sub>&#64;awawa-dev</sub> | **177** | 25 | <sub>Poland, Warszawa</sub> |
 | 473 | [Artur Dryomov](https://github.com/arturdryomov) <sub>&#64;arturdryomov</sub> | **177** | 20 | <sub>Wrocław, Poland</sub> |
 | 474 | [Hubert](https://github.com/hub33k) <sub>&#64;hub33k</sub> | **177** | 20 | <sub>Warsaw, Poland</sub> |
-| 475 | [Krzysztof Borowy](https://github.com/krizzu) <sub>&#64;krizzu</sub> | **176** | 79 | <sub>Wrocław, Poland</sub> |
+| 475 | [Grzegorz Baranski](https://github.com/gbaranski) <sub>&#64;gbaranski</sub> | **176** | 50 | <sub>Warsaw, Poland</sub> |
 | 476 | [Piotr Chmolowski](https://github.com/pch) <sub>&#64;pch</sub> | **176** | 23 | <sub>Warsaw, Poland</sub> |
 | 477 | [Jakub Szwacz](https://github.com/szwacz) <sub>&#64;szwacz</sub> | **176** | 7 | <sub>Kraków, Poland</sub> |
 | 478 | [Kamil Rytarowski](https://github.com/krytarowski) <sub>&#64;krytarowski</sub> | **175** | 185 | <sub>Kraków, Poland</sub> |
 | 479 | [Krzysztof Kowalik](https://github.com/nu7hatch) <sub>&#64;nu7hatch</sub> | **175** | 98 | <sub>Warsaw, Poland</sub> |
-| 480 | [Jakub Dziworski](https://github.com/JakubDziworski) <sub>&#64;JakubDziworski</sub> | **175** | 61 | <sub>Lodz, Poland</sub> |
-| 481 | [Grzegorz Baranski](https://github.com/gbaranski) <sub>&#64;gbaranski</sub> | **175** | 50 | <sub>Warsaw, Poland</sub> |
-| 482 | [Wojciech Kaczmarski](https://github.com/sp5wwp) <sub>&#64;sp5wwp</sub> | **174** | 37 | <sub>Warsaw, Poland</sub> |
-| 483 | [Olimpiada AI](https://github.com/OlimpiadaAI) <sub>&#64;OlimpiadaAI</sub> | **174** | 5 | <sub>Poland</sub> |
+| 480 | [Krzysztof Borowy](https://github.com/krizzu) <sub>&#64;krizzu</sub> | **175** | 79 | <sub>Wrocław, Poland</sub> |
+| 481 | [Jakub Dziworski](https://github.com/JakubDziworski) <sub>&#64;JakubDziworski</sub> | **175** | 61 | <sub>Lodz, Poland</sub> |
+| 482 | [Olimpiada AI](https://github.com/OlimpiadaAI) <sub>&#64;OlimpiadaAI</sub> | **175** | 5 | <sub>Poland</sub> |
+| 483 | [Wojciech Kaczmarski](https://github.com/sp5wwp) <sub>&#64;sp5wwp</sub> | **174** | 37 | <sub>Warsaw, Poland</sub> |
 | 484 | [Łukasz Chruściel](https://github.com/lchrusciel) <sub>&#64;lchrusciel</sub> | **173** | 110 | <sub>Łódź, Poland</sub> |
 | 485 | [Aleksander Woźniak](https://github.com/aleksanderwozniak) <sub>&#64;aleksanderwozniak</sub> | **173** | 9 | <sub>Poland</sub> |
 | 486 | [Kadir Hizarci](https://github.com/kadirhzrc) <sub>&#64;kadirhzrc</sub> | **172** | 33 | <sub>Warsaw, Poland</sub> |

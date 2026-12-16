@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/C2-Hunter"><b>ZeroMemoryEx/C2-Hunter</b></a><br><sub>Extract C2 Traffic</sub></td>
+<td align="right"><b>256</b></td>
+<td align="right">38</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/bougarfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bougarfaoui/ng-socket-io"><b>bougarfaoui/ng-socket-io</b></a><br><sub>Socket.IO module for Angular</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/akiyamaSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akiyamaSM/larapoll"><b>akiyamaSM/larapoll</b></a><br><sub>A Laravel package to manage your polls</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">58</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/0xPwny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xPwny/Apkatshu"><b>0xPwny/Apkatshu</b></a><br><sub>Apkatshu is a Tool for extracting urls , emails , ip address , and interesting data from APK files</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">37</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/HeapCrypt"><b>SaadAhla/HeapCrypt</b></a><br><sub>Encypting the Heap while sleeping by hooking and modifying Sleep with our own sleep that encrypts the heap</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">43</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Forstman1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forstman1/inception-42"><b>Forstman1/inception-42</b></a><br><sub>🖥️ Docker images with services such as MariaDB, Nginx, WordPress, Redis, FTP-server, Adminer and cadvisor in virtual…</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/help-desk"><b>devaslanphp/help-desk</b></a><br><sub>An open source Help desk based on Laravel</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">89</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/aminebenkeroum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminebenkeroum/toggle-switch-react-native"><b>aminebenkeroum/toggle-switch-react-native</b></a><br><sub>Toggle Switch React Native Component works on both iOS and Android</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/dockerboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockerboard/dockerboard"><b>dockerboard/dockerboard</b></a><br><sub>Refactor, beginning with 2015-12-01T00:00:00Z</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">22</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/medbounaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbounaga/deftERP"><b>medbounaga/deftERP</b></a><br><sub>deftERP - Jakarta EE Web Profile (Java EE 7 : JSF, JPA, EJB, CDI, Bean Validation)</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">121</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Bahlaouane-Hamza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bahlaouane-Hamza/I-Miss-You"><b>Bahlaouane-Hamza/I-Miss-You</b></a><br><sub>jQuery plugin to change the title &amp; favicon of the page when the user is not viewing your website</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gdg-tangier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdg-tangier/vue-firestore"><b>gdg-tangier/vue-firestore</b></a><br><sub>:cloud: Cloud Firestore binding in realtime with Vuejs</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ael-bekk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ael-bekk/Cub3d-Advanced-Raycasting"><b>ael-bekk/Cub3d-Advanced-Raycasting</b></a><br><sub>#Cub3D: This project is a 3D game created from scratch written in C using an old graphic library mini-libx, presented w…</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">11</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/anyantudre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyantudre/florence-2-cookbook"><b>anyantudre/florence-2-cookbook</b></a><br><sub>Unofficial notebooks and resources for Microsoft&#39;s Florence-2 vision-language model: inference, auto-labelling and fine…</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/yassinebenaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebenaid/godump"><b>yassinebenaid/godump</b></a><br><sub>Dump any GO variable with ease</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AnasAito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnasAito/SkillNER"><b>AnasAito/SkillNER</b></a><br><sub>A (smart) rule based NLP module to extract job skills from text</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Conker&#39;s Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode…</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">14</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/elghazal-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elghazal-a/autowire"><b>elghazal-a/autowire</b></a><br><sub>Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">20</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/salahhusa9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salahhusa9/laravel-updater"><b>salahhusa9/laravel-updater</b></a><br><sub>Laravel Updater is a simple yet powerful package for updater your Laravel applications. It makes it easy to upgrade you…</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">19</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 8.9k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
+| C++ | 12 | ██████▉ | 4.8k | #16 <a href="https://github.com/SaadAhla/FilelessPELoader">SaadAhla/FilelessPELoader</a> |
 | JavaScript | 11 | ██████▎ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
-| C++ | 11 | ██████▎ | 4.6k | #16 <a href="https://github.com/SaadAhla/FilelessPELoader">SaadAhla/FilelessPELoader</a> |
 | Go | 7 | ████ | 6.4k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
 | TypeScript | 7 | ████ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
-| PHP | 7 | ████ | 3.5k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
+| PHP | 6 | ███▍ | 3.2k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
 | No language detected | 6 | ███▍ | 2.5k | #23 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
 | Java | 5 | ██▉ | 5.0k | #7 <a href="https://github.com/medyo/android-about-page">medyo/android-about-page</a> |
 | Shell | 5 | ██▉ | 2.0k | #25 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
@@ -756,8 +756,8 @@
 | OCaml | 1 | ▋ | 322 | #62 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
 | Blade | 1 | ▋ | 307 | #69 <a href="https://github.com/sheafui/components">sheafui/components</a> |
 | Astro | 1 | ▋ | 297 | #72 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |
-| CSS | 1 | ▋ | 244 | #87 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |
-| HTML | 1 | ▋ | 234 | #91 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
+| CSS | 1 | ▋ | 244 | #88 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |
+| HTML | 1 | ▋ | 234 | #92 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 215 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 216 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

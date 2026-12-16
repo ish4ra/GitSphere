@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,52 +276,52 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/HACKER2025998"><img src="https://avatars.githubusercontent.com/u/191906434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HACKER2025998"><b>ADJOGBLE Kossi Bernard Etonam</b></a><br><sub>&#64;HACKER2025998</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">29</td>
+<td><sub>Lomé,Togo</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">172</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Ridoineel"><img src="https://avatars.githubusercontent.com/u/73545399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ridoineel"><b>OURO-BANG&#39;NA Ridoine</b></a><br><sub>&#64;Ridoineel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">52</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/juniorGitH"><img src="https://avatars.githubusercontent.com/u/107947167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorGitH"><b>Emmanuel AMELA</b></a><br><sub>&#64;juniorGitH</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">45</td>
 <td><sub>Lome-TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/starlabman"><img src="https://avatars.githubusercontent.com/u/50450380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starlabman"><b>starlabman</b></a><br><sub>&#64;starlabman</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">155</td>
 <td><sub>Lomé TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Singosirutonamikaze"><img src="https://avatars.githubusercontent.com/u/161136950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Singosirutonamikaze"><b>SINGO Yao Dieu Donné</b></a><br><sub>&#64;Singosirutonamikaze</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">91</td>
 <td><sub>TOGO, Région maritime, Ville Lomé</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/borisagbo"><img src="https://avatars.githubusercontent.com/u/53098930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borisagbo"><b>Boris INK - JSGuru</b></a><br><sub>&#64;borisagbo</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">35</td>
 <td><sub>Togo</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/HACKER2025998"><img src="https://avatars.githubusercontent.com/u/191906434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HACKER2025998"><b>ADJOGBLE Kossi Bernard Etonam</b></a><br><sub>&#64;HACKER2025998</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">29</td>
-<td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

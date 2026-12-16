@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/CryptoLib4Pascal"><b>Xor-el/CryptoLib4Pascal</b></a><br><sub>Crypto for Modern Object Pascal</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">78</td>
+<td align="right"><b>269</b></td>
+<td align="right">79</td>
 <td>Pascal</td>
 </tr>
 <tr>
@@ -514,7 +514,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>An agent runtime for Python. Give your agent real work. Keep control: every action checked before it runs, every run su…</sub></td>
+<td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>The Python runtime for unattended, governed agents—policy-checked before every action, idempotency-safe across crashes,…</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">58</td>
 <td>Python</td>
@@ -747,7 +747,7 @@
 | Kotlin | 2 | ▉ | 385 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Vue | 1 | ▌ | 346 | #55 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 275 | #67 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
-| Pascal | 1 | ▌ | 268 | #69 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
+| Pascal | 1 | ▌ | 269 | #69 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
 | Java | 1 | ▌ | 240 | #80 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
 
 </details>

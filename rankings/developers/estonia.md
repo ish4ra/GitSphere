@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,219</b></td>
+<td align="right"><b>1,228</b></td>
 <td align="right">229</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -759,10 +759,10 @@
 | 125 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **80** | 126 | <sub>Estonia</sub> |
 | 126 | [Joosep Pata](https://github.com/jpata) <sub>&#64;jpata</sub> | **80** | 112 | <sub>Tallinn, Estonia</sub> |
 | 127 | [Melih Arık](https://github.com/meliharik) <sub>&#64;meliharik</sub> | **80** | 78 | <sub>Tallinn, Estonia</sub> |
-| 128 | [Pius John](https://github.com/jbrainz) <sub>&#64;jbrainz</sub> | **80** | 68 | <sub>Estonia</sub> |
-| 129 | [Joshua Alpuerto](https://github.com/joshuaalpuerto) <sub>&#64;joshuaalpuerto</sub> | **80** | 49 | <sub>Tallinn, Estonia</sub> |
-| 130 | [Roland Pihlakas](https://github.com/levitation) <sub>&#64;levitation</sub> | **79** | 103 | <sub>Estonia</sub> |
-| 131 | [ieviev](https://github.com/ieviev) <sub>&#64;ieviev</sub> | **79** | 70 | <sub>Tallinn, Estonia</sub> |
+| 128 | [ieviev](https://github.com/ieviev) <sub>&#64;ieviev</sub> | **80** | 70 | <sub>Tallinn, Estonia</sub> |
+| 129 | [Pius John](https://github.com/jbrainz) <sub>&#64;jbrainz</sub> | **80** | 68 | <sub>Estonia</sub> |
+| 130 | [Joshua Alpuerto](https://github.com/joshuaalpuerto) <sub>&#64;joshuaalpuerto</sub> | **80** | 49 | <sub>Tallinn, Estonia</sub> |
+| 131 | [Roland Pihlakas](https://github.com/levitation) <sub>&#64;levitation</sub> | **79** | 103 | <sub>Estonia</sub> |
 | 132 | [Andreas Tasoulas](https://github.com/atas76) <sub>&#64;atas76</sub> | **79** | 35 | <sub>Tallinn</sub> |
 | 133 | [Bəxtiyar](https://github.com/bachgarash) <sub>&#64;bachgarash</sub> | **78** | 21 | <sub>Tallinn, Estonia</sub> |
 | 134 | [Braffolk](https://github.com/Braffolk) <sub>&#64;Braffolk</sub> | **77** | 24 | <sub>Estonia</sub> |

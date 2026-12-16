@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,31 +444,31 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Noor600"><img src="https://avatars.githubusercontent.com/u/62808626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noor600"><b>Mohammed Noor</b></a><br><sub>&#64;Noor600</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">27</td>
-<td><sub>Sudan Khartoum</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/alfatih-fdll-almola"><img src="https://avatars.githubusercontent.com/u/74567396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfatih-fdll-almola"><b>Alfatih Fdll Almolla</b></a><br><sub>&#64;alfatih-fdll-almola</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Wadamzmail"><img src="https://avatars.githubusercontent.com/u/144057106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wadamzmail"><b>MutwakilX</b></a><br><sub>&#64;Wadamzmail</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">53</td>
 <td><sub>El-Obeid/Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/hima890"><img src="https://avatars.githubusercontent.com/u/48498413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hima890"><b>Ibrahim Hanafi Mohamed Hanafi</b></a><br><sub>&#64;hima890</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">49</td>
 <td><sub>Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/Noor600"><img src="https://avatars.githubusercontent.com/u/62808626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noor600"><b>Mohammed Noor</b></a><br><sub>&#64;Noor600</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">27</td>
+<td><sub>Sudan Khartoum</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1673,7 +1673,7 @@
 | Khartoum-Sudan | 17 | █ | #43 <a href="https://github.com/munzir1996">&#64;munzir1996</a> |
 | Sudan-Khartoum | 14 | ▊ | #35 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
 | Sudan - Khartoum | 11 | ▋ | #15 <a href="https://github.com/MohdMuslim92">&#64;MohdMuslim92</a> |
-| Sudan Khartoum | 10 | ▋ | #61 <a href="https://github.com/Noor600">&#64;Noor600</a> |
+| Sudan Khartoum | 10 | ▋ | #64 <a href="https://github.com/Noor600">&#64;Noor600</a> |
 | Omdurman | 5 | ▎ | #68 <a href="https://github.com/mohammed-elhaj">&#64;mohammed-elhaj</a> |
 | Juba-South Sudan | 4 | ▎ | #37 <a href="https://github.com/JohnMarit">&#64;JohnMarit</a> |
 | dw | 3 | ▏ | #1 <a href="https://github.com/sealsoro">&#64;sealsoro</a> |

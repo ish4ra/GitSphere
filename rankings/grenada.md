@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟡 842</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 94</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟡 944</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,276 +451,276 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/danielsp13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielsp13/kleptography"><b>danielsp13/kleptography</b></a><br><sub>An open-source educational project for studying and demonstrating kleptographic techniques</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/wizmik12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wizmik12/first-app-pytorch"><b>wizmik12/first-app-pytorch</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/klyone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klyone/HDLObf"><b>klyone/HDLObf</b></a><br><sub>HDL Obfuscator</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>ANTLR</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/andreamorgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreamorgar/poesIA"><b>andreamorgar/poesIA</b></a><br><sub>A poetry generator from a scrapped corpus of Spanish poetry. EDA and general NLP task included.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/jmrobles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmrobles/TDT-Spain"><b>jmrobles/TDT-Spain</b></a><br><sub>App simple para ver canales TDT en España sin publicidad adicional (ya lleva de serie la del canal TDT)</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBotsDocumentation"><b>rubenlagus/TelegramBotsDocumentation</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/ProgressButtonView"><b>voghDev/ProgressButtonView</b></a><br><sub>Simple CustomView that shows a Button with a ProgressBar</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Miguevrgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miguevrgo/cppdoc"><b>Miguevrgo/cppdoc</b></a><br><sub>Documentation tool to help C++ programmers write some code</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/paroma96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paroma96/TSN_5G_integration"><b>paroma96/TSN&#95;5G&#95;integration</b></a><br><sub>Code designed for MSc. Telecommunications Engineering Final Project</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/goboru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goboru/GhibliBrewer"><b>goboru/GhibliBrewer</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/jmv74211.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmv74211/LaTeX"><b>jmv74211/LaTeX</b></a><br><sub>Repositorio creado para el curso de &#42;Introducción a LaTeX para la edición de memorias docentes, libros, artículos y pre…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/josecamachop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josecamachop/FCParser"><b>josecamachop/FCParser</b></a><br><sub>Feature as a Counter Parser for Networkmetrics</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/pedroruizf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedroruizf/miniguia_processing"><b>pedroruizf/miniguia&#95;processing</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>Processing</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/JacintoCC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacintoCC/Discurso-DGIIM-11-16"><b>JacintoCC/Discurso-DGIIM-11-16</b></a><br><sub>Discurso colaborativo para la graduación de la promoción 11-16 del DGIIM</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/jmrobles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmrobles/ORM-HTML5"><b>jmrobles/ORM-HTML5</b></a><br><sub>ORM for JavaScript objects using HTML5 DB feature</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/JacintoCC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacintoCC/rNPBST"><b>JacintoCC/rNPBST</b></a><br><sub>R package for Non Parametric and Bayesian Statistical Tests</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/alebupal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alebupal/tvspy"><b>alebupal/tvspy</b></a><br><sub>A modern, fast, and responsive web application designed to monitor TVHeadend servers in real time. Effortlessly supervi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/gorgueugr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorgueugr/page-count"><b>gorgueugr/page-count</b></a><br><sub>Node package for counting pages of files pdf, docx, odt, etc...</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/PlayBattlegrounds"><b>voghDev/PlayBattlegrounds</b></a><br><sub>Sample project to do some requests to the PUBG Open API</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Miguevrgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miguevrgo/Oxide"><b>Miguevrgo/Oxide</b></a><br><sub>Spain Top Chess Engine written in Rust</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/DaniDeniz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaniDeniz/IndoorActionDataset"><b>DaniDeniz/IndoorActionDataset</b></a><br><sub>Indoor Action Dataset, this dataset includes daily life activities in indoor scenarios recorded in videos.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/saradelrio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saradelrio/Imb-sampling-ROS_and_RUS"><b>saradelrio/Imb-sampling-ROS&#95;and&#95;RUS</b></a><br><sub>Spark implementations of two data sampling methods (random oversampling and random undersampling) for imbalanced classi…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/dmolina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmolina/cec2005real"><b>dmolina/cec2005real</b></a><br><sub>Python version of the CEC&#39;2005 Special Session benchmark</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/schnipseljagd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schnipseljagd/riemann-php-client"><b>schnipseljagd/riemann-php-client</b></a> <sub>archived</sub><br><sub>A php client for the Riemann event system</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/sbert-spanish"><b>bukosabino/sbert-spanish</b></a><br><sub>Utils to train and evaluate sentence transformers models (using Spanish datasets)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/thebooort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebooort/math-books"><b>thebooort/math-books</b></a><br><sub>A recopilation of accesible math-related books</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/foodMVP"><b>voghDev/foodMVP</b></a><br><sub>An example MVP implementation for iOS, written in Objective-C</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/hds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hds/lunch.rs"><b>hds/lunch.rs</b></a><br><sub>Rust for Lunch Meetup</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/pedroruizf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedroruizf/escornabot_sensores"><b>pedroruizf/escornabot&#95;sensores</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/torressalinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/torressalinas/repositorio-de-guiones"><b>torressalinas/repositorio-de-guiones</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Franblueee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Franblueee/SmMIL"><b>Franblueee/SmMIL</b></a><br><sub>Sm: enhanced localization in Multiple Instance Learning for medical imaging classification (NeurIPS 2024)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/pedritomelenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedritomelenas/LMD"><b>pedritomelenas/LMD</b></a><br><sub>Lógica y Matemática Discreta</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/pedritomelenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedritomelenas/Software-Matematicas-GAP"><b>pedritomelenas/Software-Matematicas-GAP</b></a><br><sub>Bloque de GAP de la asignatura Software Matemáticas</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/aluque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aluque/strees"><b>aluque/strees</b></a><br><sub>Simulation of 3D streamer trees</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/guyikcgg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guyikcgg/UniversalShellBuilder"><b>guyikcgg/UniversalShellBuilder</b></a><br><sub>A library for building your own shell on any microcontroller (including Arduino)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/pabloimrik17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pabloimrik17/dotfiles"><b>pabloimrik17/dotfiles</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/somekg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somekg/Fractal-Image-Renderer"><b>somekg/Fractal-Image-Renderer</b></a><br><sub>Mandelbrot fractal runtime explorer with 4K SSAA images.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/somekg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somekg/gestures"><b>somekg/gestures</b></a><br><sub>Gesture recognizition app that allows on the fly custom gesture creation with an assigned keyboard macro for PC control…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/somekg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somekg/SnakeGameAi"><b>somekg/SnakeGameAi</b></a><br><sub>An optimized Double Deep Q-Network (DDQN) reinforcement learning agent featuring raycast state inputs. Built with PyTor…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/SQLito"><b>voghDev/SQLito</b></a><br><sub>Que no me entere yo que SQLito pasa hambre</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by Python (20 repositories)</summary>
+<summary><b>27 languages</b> — led by Python (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 20 | ████████ | 599 | #13 <a href="https://github.com/Jerry-Master/KAN-benchmarking">Jerry-Master/KAN-benchmarking</a> |
-| Java | 13 | █████▎ | 8.5k | #1 <a href="https://github.com/rubenlagus/TelegramBots">rubenlagus/TelegramBots</a> |
-| Jupyter Notebook | 9 | ███▋ | 5.6k | #2 <a href="https://github.com/bukosabino/ta">bukosabino/ta</a> |
-| C++ | 8 | ███▎ | 135 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |
-| JavaScript | 6 | ██▍ | 183 | #20 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |
-| No language detected | 5 | ██ | 492 | #6 <a href="https://github.com/voghDev/git-pushdemont">voghDev/git-pushdemont</a> |
-| TypeScript | 5 | ██ | 207 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
-| Swift | 4 | █▋ | 145 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
-| PHP | 4 | █▋ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
-| C# | 3 | █▎ | 800 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
-| Dart | 3 | █▎ | 70 | #37 <a href="https://github.com/kerrongordon/covid19">kerrongordon/covid19</a> |
+| Python | 21 | ████████ | 613 | #13 <a href="https://github.com/Jerry-Master/KAN-benchmarking">Jerry-Master/KAN-benchmarking</a> |
+| Java | 13 | █████ | 8.5k | #1 <a href="https://github.com/rubenlagus/TelegramBots">rubenlagus/TelegramBots</a> |
+| Jupyter Notebook | 9 | ███▍ | 5.6k | #2 <a href="https://github.com/bukosabino/ta">bukosabino/ta</a> |
+| C++ | 8 | ███ | 135 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |
+| JavaScript | 6 | ██▎ | 183 | #20 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |
+| TypeScript | 5 | █▉ | 207 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
+| No language detected | 4 | █▌ | 483 | #6 <a href="https://github.com/voghDev/git-pushdemont">voghDev/git-pushdemont</a> |
+| Swift | 4 | █▌ | 145 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
+| PHP | 4 | █▌ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
+| C# | 3 | █▏ | 800 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
+| Dart | 3 | █▏ | 70 | #37 <a href="https://github.com/kerrongordon/covid19">kerrongordon/covid19</a> |
 | CSS | 2 | ▊ | 67 | #17 <a href="https://github.com/jose-016al/Hyprland">jose-016al/Hyprland</a> |
 | Objective-C | 2 | ▊ | 50 | #26 <a href="https://github.com/lupidan/UIKeyboardCoView">lupidan/UIKeyboardCoView</a> |
 | C | 2 | ▊ | 42 | #32 <a href="https://github.com/rubenlagus/Tsupport">rubenlagus/Tsupport</a> |
@@ -751,14 +751,14 @@
 | HTML | 1 | ▍ | 151 | #11 <a href="https://github.com/bukosabino/justicio">bukosabino/justicio</a> |
 | Go | 1 | ▍ | 47 | #21 <a href="https://github.com/jmrobles/h2go">jmrobles/h2go</a> |
 | MATLAB | 1 | ▍ | 36 | #30 <a href="https://github.com/josecamachop/MEDA-Toolbox">josecamachop/MEDA-Toolbox</a> |
-| ANTLR | 1 | ▍ | 13 | #63 <a href="https://github.com/klyone/HDLObf">klyone/HDLObf</a> |
-| Lua | 1 | ▍ | 12 | #68 <a href="https://github.com/Miguevrgo/cppdoc">Miguevrgo/cppdoc</a> |
-| R | 1 | ▍ | 12 | #70 <a href="https://github.com/goboru/GhibliBrewer">goboru/GhibliBrewer</a> |
-| Processing | 1 | ▍ | 11 | #73 <a href="https://github.com/pedroruizf/miniguia_processing">pedroruizf/miniguia&#95;processing</a> |
-| TeX | 1 | ▍ | 11 | #71 <a href="https://github.com/jmv74211/LaTeX">jmv74211/LaTeX</a> |
-| Rust | 1 | ▍ | 10 | #80 <a href="https://github.com/Miguevrgo/Oxide">Miguevrgo/Oxide</a> |
-| Shell | 1 | ▍ | 10 | #81 <a href="https://github.com/DaniDeniz/IndoorActionDataset">DaniDeniz/IndoorActionDataset</a> |
-| Scala | 1 | ▍ | 9 | #82 <a href="https://github.com/saradelrio/Imb-sampling-ROS_and_RUS">saradelrio/Imb-sampling-ROS&#95;and&#95;RUS</a> |
+| ANTLR | 1 | ▍ | 13 | #64 <a href="https://github.com/klyone/HDLObf">klyone/HDLObf</a> |
+| Lua | 1 | ▍ | 12 | #69 <a href="https://github.com/Miguevrgo/cppdoc">Miguevrgo/cppdoc</a> |
+| R | 1 | ▍ | 12 | #71 <a href="https://github.com/goboru/GhibliBrewer">goboru/GhibliBrewer</a> |
+| Processing | 1 | ▍ | 11 | #74 <a href="https://github.com/pedroruizf/miniguia_processing">pedroruizf/miniguia&#95;processing</a> |
+| TeX | 1 | ▍ | 11 | #72 <a href="https://github.com/jmv74211/LaTeX">jmv74211/LaTeX</a> |
+| Rust | 1 | ▍ | 10 | #81 <a href="https://github.com/Miguevrgo/Oxide">Miguevrgo/Oxide</a> |
+| Shell | 1 | ▍ | 10 | #82 <a href="https://github.com/DaniDeniz/IndoorActionDataset">DaniDeniz/IndoorActionDataset</a> |
+| Scala | 1 | ▍ | 9 | #83 <a href="https://github.com/saradelrio/Imb-sampling-ROS_and_RUS">saradelrio/Imb-sampling-ROS&#95;and&#95;RUS</a> |
 
 </details>
 
@@ -768,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

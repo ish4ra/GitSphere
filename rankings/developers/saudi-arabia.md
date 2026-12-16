@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">228</td>
+<td align="right"><b>186</b></td>
+<td align="right">230</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/trsi-me"><img src="https://avatars.githubusercontent.com/u/111729973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trsi-me"><b>TLER AL-SHAHRANI &#124; تلر الشهراني</b></a><br><sub>&#64;trsi-me</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">20</td>
-<td><sub>المملكة العربية السعودية</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/salkhwlani"><img src="https://avatars.githubusercontent.com/u/10876587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salkhwlani"><b>Salah Alkhwlani</b></a><br><sub>&#64;salkhwlani</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">97</td>
 <td><sub>Riyadh, Ar Riyāḑ, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/trsi-me"><img src="https://avatars.githubusercontent.com/u/111729973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trsi-me"><b>TLER AL-SHAHRANI &#124; تلر الشهراني</b></a><br><sub>&#64;trsi-me</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">20</td>
+<td><sub>المملكة العربية السعودية</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/musabkhunaijir"><img src="https://avatars.githubusercontent.com/u/32375050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musabkhunaijir"><b>Musab Khunaijir</b></a><br><sub>&#64;musabkhunaijir</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">18</td>
-<td><sub>Riyadh - Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almo7aya"><b>Ali Almohaya</b></a><br><sub>&#64;Almo7aya</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">243</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/musabkhunaijir"><img src="https://avatars.githubusercontent.com/u/32375050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musabkhunaijir"><b>Musab Khunaijir</b></a><br><sub>&#64;musabkhunaijir</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">18</td>
+<td><sub>Riyadh - Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1672,7 +1672,7 @@
 | Dhahran | 15 | ▍ | #14 <a href="https://github.com/zaidalyafeai">&#64;zaidalyafeai</a> |
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
 | Saudi Arabia - Riyadh | 9 | ▎ | #123 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
-| Riyadh - Saudi Arabia | 8 | ▎ | #65 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
+| Riyadh - Saudi Arabia | 8 | ▎ | #66 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
 | Al Khobar | 7 | ▎ | #153 <a href="https://github.com/alioh">&#64;alioh</a> |
 | Saudi Arabia - Jeddah | 7 | ▎ | #166 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |
 | Khobar | 6 | ▏ | #32 <a href="https://github.com/vinayakumarr">&#64;vinayakumarr</a> |

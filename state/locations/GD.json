@@ -6,9 +6,9 @@
 "terms": {"count":15,"fingerprint":"15:bd0d14f1"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Granada","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:06:20.671Z","stats":{"splits":26,"leaves":25,"pages":54}},
+"active": {"term":"Granada","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:06:20.671Z","stats":{"splits":27,"leaves":26,"pages":59}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":58,"accounts":1780},
+"stats": {"requests":90,"pages":63,"accounts":2009},
 "updatedAt": "2026-11-22T22:06:20.671Z"
 }

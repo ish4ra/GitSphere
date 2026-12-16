@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/mderriey"><img src="https://avatars.githubusercontent.com/u/6102639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mderriey"><b>Mickaël Derriey</b></a><br><sub>&#64;mderriey</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">64</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/schymane"><img src="https://avatars.githubusercontent.com/u/4070141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schymane"><b>Emma Schymanski</b></a><br><sub>&#64;schymane</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">21</td>
 <td><sub>Belval, Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/rihp"><img src="https://avatars.githubusercontent.com/u/12145726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihp"><b>Media</b></a><br><sub>&#64;rihp</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td><sub>Schengen</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/mderriey"><img src="https://avatars.githubusercontent.com/u/6102639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mderriey"><b>Mickaël Derriey</b></a><br><sub>&#64;mderriey</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">65</td>
+<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -953,24 +953,24 @@
 | 311 | [newcanopies](https://github.com/newcanopies) <sub>&#64;newcanopies</sub> | **20** | 262 | <sub>Luxembourg</sub> |
 | 312 | [Sergei Zhitenev](https://github.com/falendary) <sub>&#64;falendary</sub> | **20** | 81 | <sub>Luxembourg</sub> |
 | 313 | [Alexandre](https://github.com/Alexandre-io) <sub>&#64;Alexandre-io</sub> | **20** | 63 | <sub>Luxembourg</sub> |
-| 314 | [Paul Aromolaran](https://github.com/PaulAroo) <sub>&#64;PaulAroo</sub> | **20** | 63 | <sub>Luxembourg</sub> |
-| 315 | [Johannes Herforth](https://github.com/DerAndereJohannes) <sub>&#64;DerAndereJohannes</sub> | **20** | 40 | <sub>Luxembourg</sub> |
-| 316 | [Cedric Richter](https://github.com/cedricrupb) <sub>&#64;cedricrupb</sub> | **20** | 38 | <sub>Luxembourg</sub> |
-| 317 | [Ali AZARY](https://github.com/ali-azary) <sub>&#64;ali-azary</sub> | **20** | 36 | <sub>Luxembourg</sub> |
-| 318 | [Stefan Penchev](https://github.com/StefanPenchev05) <sub>&#64;StefanPenchev05</sub> | **20** | 27 | <sub>Luxembourg</sub> |
-| 319 | [Andrea](https://github.com/afrittella) <sub>&#64;afrittella</sub> | **20** | 26 | <sub>Luxembourg</sub> |
-| 320 | [kawan16](https://github.com/kawan16) <sub>&#64;kawan16</sub> | **20** | 25 | <sub>Luxembourg</sub> |
-| 321 | [DB](https://github.com/DjihadBengati) <sub>&#64;DjihadBengati</sub> | **20** | 24 | <sub>Luxembourg</sub> |
-| 322 | [wesley deglise](https://github.com/degliwe) <sub>&#64;degliwe</sub> | **20** | 23 | <sub>luxembourg</sub> |
-| 323 | [Abel Bisch](https://github.com/apollocreed) <sub>&#64;apollocreed</sub> | **20** | 21 | <sub>Luxembourg</sub> |
-| 324 | [Thomas Binsfeld (ACSONE)](https://github.com/ThomasBinsfeld) <sub>&#64;ThomasBinsfeld</sub> | **20** | 12 | <sub>Luxembourg</sub> |
-| 325 | [Ehsan Ranjbari](https://github.com/EhsanRanjbari) <sub>&#64;EhsanRanjbari</sub> | **20** | 7 | <sub>Luxembourg</sub> |
-| 326 | [bouil](https://github.com/bouil) <sub>&#64;bouil</sub> | **20** | 6 | <sub>Luxembourg</sub> |
-| 327 | [Cédric Pigeon (Kolmio)](https://github.com/Cedric-Pigeon) <sub>&#64;Cedric-Pigeon</sub> | **20** | 5 | <sub>Oberpallen(Luxembourg)</sub> |
-| 328 | [Anita Lucchesi](https://github.com/lucchesia) <sub>&#64;lucchesia</sub> | **20** | 5 | <sub>Luxembourg</sub> |
-| 329 | [the-juju](https://github.com/the-juju) <sub>&#64;the-juju</sub> | **20** | 5 | <sub>Luxembourg</sub> |
-| 330 | [Boubker Boulahdid](https://github.com/bboulahdid) <sub>&#64;bboulahdid</sub> | **20** | 1 | <sub>Luxembourg</sub> |
-| 331 | [Aleksandr](https://github.com/alexff91) <sub>&#64;alexff91</sub> | **19** | 97 | <sub>Luxembourg</sub> |
+| 314 | [Johannes Herforth](https://github.com/DerAndereJohannes) <sub>&#64;DerAndereJohannes</sub> | **20** | 40 | <sub>Luxembourg</sub> |
+| 315 | [Cedric Richter](https://github.com/cedricrupb) <sub>&#64;cedricrupb</sub> | **20** | 38 | <sub>Luxembourg</sub> |
+| 316 | [Ali AZARY](https://github.com/ali-azary) <sub>&#64;ali-azary</sub> | **20** | 36 | <sub>Luxembourg</sub> |
+| 317 | [Stefan Penchev](https://github.com/StefanPenchev05) <sub>&#64;StefanPenchev05</sub> | **20** | 27 | <sub>Luxembourg</sub> |
+| 318 | [Andrea](https://github.com/afrittella) <sub>&#64;afrittella</sub> | **20** | 26 | <sub>Luxembourg</sub> |
+| 319 | [kawan16](https://github.com/kawan16) <sub>&#64;kawan16</sub> | **20** | 25 | <sub>Luxembourg</sub> |
+| 320 | [DB](https://github.com/DjihadBengati) <sub>&#64;DjihadBengati</sub> | **20** | 24 | <sub>Luxembourg</sub> |
+| 321 | [wesley deglise](https://github.com/degliwe) <sub>&#64;degliwe</sub> | **20** | 23 | <sub>luxembourg</sub> |
+| 322 | [Abel Bisch](https://github.com/apollocreed) <sub>&#64;apollocreed</sub> | **20** | 21 | <sub>Luxembourg</sub> |
+| 323 | [Thomas Binsfeld (ACSONE)](https://github.com/ThomasBinsfeld) <sub>&#64;ThomasBinsfeld</sub> | **20** | 12 | <sub>Luxembourg</sub> |
+| 324 | [Ehsan Ranjbari](https://github.com/EhsanRanjbari) <sub>&#64;EhsanRanjbari</sub> | **20** | 7 | <sub>Luxembourg</sub> |
+| 325 | [bouil](https://github.com/bouil) <sub>&#64;bouil</sub> | **20** | 6 | <sub>Luxembourg</sub> |
+| 326 | [Cédric Pigeon (Kolmio)](https://github.com/Cedric-Pigeon) <sub>&#64;Cedric-Pigeon</sub> | **20** | 5 | <sub>Oberpallen(Luxembourg)</sub> |
+| 327 | [Anita Lucchesi](https://github.com/lucchesia) <sub>&#64;lucchesia</sub> | **20** | 5 | <sub>Luxembourg</sub> |
+| 328 | [the-juju](https://github.com/the-juju) <sub>&#64;the-juju</sub> | **20** | 5 | <sub>Luxembourg</sub> |
+| 329 | [Boubker Boulahdid](https://github.com/bboulahdid) <sub>&#64;bboulahdid</sub> | **20** | 1 | <sub>Luxembourg</sub> |
+| 330 | [Aleksandr](https://github.com/alexff91) <sub>&#64;alexff91</sub> | **19** | 97 | <sub>Luxembourg</sub> |
+| 331 | [Paul Aromolaran](https://github.com/PaulAroo) <sub>&#64;PaulAroo</sub> | **19** | 63 | <sub>Luxembourg</sub> |
 | 332 | [Daniel Gray](https://github.com/danielthegray) <sub>&#64;danielthegray</sub> | **19** | 62 | <sub>Luxembourg</sub> |
 | 333 | [Fabrice Croiseaux](https://github.com/fcroiseaux) <sub>&#64;fcroiseaux</sub> | **19** | 54 | <sub>Luxembourg</sub> |
 | 334 | [Carlos Vega](https://github.com/carlosvega) <sub>&#64;carlosvega</sub> | **19** | 36 | <sub>Luxembourg</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Esch-sur-Alzette | 14 | ████████ | #120 <a href="https://github.com/kwisatz">&#64;kwisatz</a> |
-| Belval | 7 | ████ | #75 <a href="https://github.com/schymane">&#64;schymane</a> |
+| Belval | 7 | ████ | #74 <a href="https://github.com/schymane">&#64;schymane</a> |
 | Luxemburg | 4 | ██▎ | #4 <a href="https://github.com/righettod">&#64;righettod</a> |
 | Luxembourg City | 3 | █▊ | #48 <a href="https://github.com/qjerome">&#64;qjerome</a> |
 

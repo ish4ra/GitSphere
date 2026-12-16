@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/gornostay25"><img src="https://avatars.githubusercontent.com/u/36516130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gornostay25"><b>Volodymyr Palamar</b></a><br><sub>&#64;gornostay25</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>

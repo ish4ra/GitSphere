@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 581</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 781</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;124k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
 
 </div>
 
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/FluxRT"><b>tensorforger/FluxRT</b></a><br><sub>Real-time stream editing pipeline powered by the FLUX.2-klein-4B model, optimized for consumer GPUs</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>494</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
@@ -528,199 +528,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">4,056</td>
-<td>Python</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Mobile"><b>QazSmartVision-AI/FaceSDK-Mobile</b></a><br><sub>Face recognition SDK for Android and iOS: 1:1 verification and 1:N identification, passive face liveness detection (ant…</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">249</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">4,054</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/freeshooter"><b>henrypp/freeshooter</b></a><br><sub>This is old-school tool for taking screenshots without bloatware features, simple as life, light as air (same as my oth…</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">39</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/IncidentRelay"><b>roxy-wi/IncidentRelay</b></a><br><sub>Open-source self-hosted on-call scheduling, alert routing, escalation, and incident response platform for SRE and DevOp…</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-geo"><b>icerockdev/moko-geo</b></a><br><sub>Geolocation access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tulskiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tulskiy/jkeymaster"><b>tulskiy/jkeymaster</b></a><br><sub>A library for registering global hotkeys in java with JNA. The goal is to support X11-based platforms, Windows and MacO…</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">48</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Jurager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jurager/teams"><b>Jurager/teams</b></a><br><sub>Laravel package for managing teams and user permissions.</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">31</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/almassapargali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almassapargali/LocationPicker"><b>almassapargali/LocationPicker</b></a><br><sub>iOS location picker view controller</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">83</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/AnourValar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnourValar/office"><b>AnourValar/office</b></a><br><sub>Generate Excel, Word, PDF</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tokkozhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokkozhin/react-native-qrcode-styled"><b>tokkozhin/react-native-qrcode-styled</b></a><br><sub>Fully customizable QR Codes generator for React Native</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/binchik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binchik/SubscriptionPrompt"><b>binchik/SubscriptionPrompt</b></a><br><sub>Subscription View Controller like the Tinder uses</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">17</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/matrix"><b>henrypp/matrix</b></a><br><sub>Small, fast and elegant Windows screensaver of the green &quot;Matrix&quot; cypher-code seen in the films.</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">42</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
+<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">19</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/webinars"><b>Hexlet/webinars</b></a> <sub>archived</sub><br><sub>Hexlet webinars</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/andreyfedoseev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyfedoseev/django-static-precompiler"><b>andreyfedoseev/django-static-precompiler</b></a><br><sub>Django Static Precompiler provides template tags and filters to compile CoffeeScript, LiveScript, SASS / SCSS, LESS, St…</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/hiyali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiyali/vue-smooth-picker"><b>hiyali/vue-smooth-picker</b></a><br><sub>🏄🏼 A SmoothPicker for Vue 3 (like native datetime picker of iOS)</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">33</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/olzhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olzhas/rrt_toolbox"><b>olzhas/rrt&#95;toolbox</b></a><br><sub>RRT, RRT&#42;, RRT&#42;FN algorithms for MATLAB</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">50</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/git-cheat"><b>0xAX/git-cheat</b></a><br><sub>git cheat sheets in your command line</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">36</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/termi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termi/es6-transpiler"><b>termi/es6-transpiler</b></a><br><sub>Tomorrow&#39;s JavaScript syntax today</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ZhymabekRoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux"><b>ZhymabekRoman/Exagear-For-Termux</b></a><br><sub>Non official modified version of Exagear for Termux and proot based environemnts - Anlinux, AndroNix, UserLand and etc.…</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">17</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/awesome_ai_for_programmers"><b>rodion-m/awesome&#95;ai&#95;for&#95;programmers</b></a> <sub>archived</sub><br><sub>Сборник AI-инструментов, кейсов и всяких других полезностей для программистов</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/unstppbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unstppbl/gowap"><b>unstppbl/gowap</b></a><br><sub>Wappalyzer implementation in Go</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">43</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/franzose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franzose/symfony-ddd-wishlist"><b>franzose/symfony-ddd-wishlist</b></a><br><sub>Wishlist, a sample application on Symfony 3 and Vue.js built with DDD in mind</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">13</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/SwiftUI-by-Examples"><b>artemnovichkov/SwiftUI-by-Examples</b></a><br><sub>Examples of new SwiftUI framework</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">16</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/aidarnouman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aidarnouman/awesome-made-in-kz"><b>aidarnouman/awesome-made-in-kz</b></a><br><sub>🇰🇿 😎 Awesome open source projects made in Kazakhstan</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-media"><b>icerockdev/moko-media</b></a><br><sub>Media selection &amp; presenting for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">15</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/solrudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solrudev/Ackpine"><b>solrudev/Ackpine</b></a><br><sub>Android package installer toolkit</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">17</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-icon-editor"><b>kefir500/apk-icon-editor</b></a><br><sub>APK editor to easily change APK icons, name and version.</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">50</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/KickNext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KickNext/morphnext"><b>KickNext/morphnext</b></a><br><sub>Interruptible vector icon morphing for Flutter.</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">6</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (15 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 15 | ████████ | 41k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
-| No language detected | 12 | ██████▍ | 8.8k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
-| Kotlin | 11 | █████▉ | 7.5k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
-| JavaScript | 11 | █████▉ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
-| C | 6 | ███▎ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
-| Shell | 6 | ███▎ | 8.1k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
-| Swift | 5 | ██▋ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
-| C++ | 4 | ██▏ | 5.1k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
-| Go | 4 | ██▏ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
-| Java | 4 | ██▏ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
-| PHP | 4 | ██▏ | 1.1k | #44 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
-| Dart | 4 | ██▏ | 1.1k | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
-| TypeScript | 3 | █▋ | 1.7k | #18 <a href="https://github.com/millida/launcher">millida/launcher</a> |
-| C# | 3 | █▋ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
-| Rust | 2 | █▏ | 1.4k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
+| Python | 16 | ████████ | 42k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
+| No language detected | 13 | ██████▌ | 9.0k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
+| Kotlin | 11 | █████▌ | 7.5k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
+| JavaScript | 11 | █████▌ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
+| C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
+| Shell | 6 | ███ | 8.1k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
+| Swift | 5 | ██▌ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
+| Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
+| Java | 4 | ██ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
+| PHP | 4 | ██ | 1.1k | #44 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
+| C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
+| TypeScript | 3 | █▌ | 1.7k | #18 <a href="https://github.com/millida/launcher">millida/launcher</a> |
+| C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
+| Dart | 3 | █▌ | 869 | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
+| Rust | 2 | █ | 1.4k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
 | SCSS | 1 | ▌ | 436 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
 | Objective-C | 1 | ▌ | 390 | #52 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
 | CSS | 1 | ▌ | 344 | #56 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
-| Vue | 1 | ▌ | 220 | #86 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
-| MATLAB | 1 | ▌ | 216 | #87 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
+| Vue | 1 | ▌ | 220 | #88 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
+| MATLAB | 1 | ▌ | 216 | #89 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
 
 </details>
 
@@ -761,8 +761,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 187 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 190 stars; 150 attributed candidates are tracked.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

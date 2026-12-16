@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 755</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 757</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>755</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>757</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HT.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–755
+### Ranks 101–757
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1020,126 +1020,126 @@
 | 378 | [Bretius](https://github.com/Bretius) <sub>&#64;Bretius</sub> | **0** | 13 | <sub>Haiti</sub> |
 | 379 | [midley28](https://github.com/Josapha477) <sub>&#64;Josapha477</sub> | **0** | 13 | <sub>Port-au-Prince Haïti</sub> |
 | 380 | [kendybichotte](https://github.com/kendybichotte) <sub>&#64;kendybichotte</sub> | **0** | 13 | <sub>Jacmel, Haiti</sub> |
-| 381 | [Shaddai Myddyne Pierre](https://github.com/shameli2003) <sub>&#64;shameli2003</sub> | **0** | 12 | <sub>Haiti</sub> |
-| 382 | [johnnyjosephpro](https://github.com/johnnyjosephpro) <sub>&#64;johnnyjosephpro</sub> | **0** | 11 | <sub>Haiti</sub> |
-| 383 | [Gin](https://github.com/lestravauxdegin) <sub>&#64;lestravauxdegin</sub> | **0** | 11 | <sub>haiti</sub> |
-| 384 | [Rudmyr François](https://github.com/rudmyrfrancois525-blip) <sub>&#64;rudmyrfrancois525-blip</sub> | **0** | 11 | <sub>Haiti</sub> |
-| 385 | [L&#39;étudiant CALIXTE](https://github.com/CALIXTE2k) <sub>&#64;CALIXTE2k</sub> | **0** | 10 | <sub>Haiti (Delmas)</sub> |
-| 386 | [Jonathan Dorvilier](https://github.com/jdorvilier) <sub>&#64;jdorvilier</sub> | **0** | 9 | <sub>Haiti</sub> |
-| 387 | [Erick Clarke](https://github.com/ChasnickDesir1995) <sub>&#64;ChasnickDesir1995</sub> | **0** | 8 | <sub>Haiti</sub> |
-| 388 | [Guinther](https://github.com/Guinther96) <sub>&#64;Guinther96</sub> | **0** | 8 | <sub>Haiti</sub> |
-| 389 | [Ing. ST JEAN Josué](https://github.com/JosueStj) <sub>&#64;JosueStj</sub> | **0** | 8 | <sub>Port au Prince</sub> |
-| 390 | [Atlantech](https://github.com/Sergeo-j) <sub>&#64;Sergeo-j</sub> | **0** | 8 | <sub>Haiti</sub> |
-| 391 | [Gharths Eudd Dorelien](https://github.com/thewebmaster509) <sub>&#64;thewebmaster509</sub> | **0** | 8 | <sub>Haiti</sub> |
-| 392 | [Jimmy Joseph](https://github.com/dioucy) <sub>&#64;dioucy</sub> | **0** | 7 | <sub>PORT-AU-PRINCE</sub> |
-| 393 | [Harold NARCISSE](https://github.com/hnarcisse) <sub>&#64;hnarcisse</sub> | **0** | 7 | <sub>Port au Prince, Haiti</sub> |
-| 394 | [Abdiel AZEMAR](https://github.com/Jackal-glitch) <sub>&#64;Jackal-glitch</sub> | **0** | 7 | <sub>Ferrier, Nord-Est</sub> |
-| 395 | [Mulry Joe Davessenn Louis-Jeune](https://github.com/ljoedavessenn) <sub>&#64;ljoedavessenn</sub> | **0** | 7 | <sub>Haiti</sub> |
-| 396 | [Sabert](https://github.com/Lomontrandsabert) <sub>&#64;Lomontrandsabert</sub> | **0** | 7 | <sub>Delmas - Haiti</sub> |
-| 397 | [James Peter THAM](https://github.com/Maht01) <sub>&#64;Maht01</sub> | **0** | 7 | <sub>Tabarre, Port-au-Prince, Haiti</sub> |
-| 398 | [Tiger Prince](https://github.com/tigermount2024) <sub>&#64;tigermount2024</sub> | **0** | 7 | <sub>Port-au-Prince</sub> |
-| 399 | [Albenur Michelange](https://github.com/htmalbenur) <sub>&#64;htmalbenur</sub> | **0** | 6 | <sub>Haiti</sub> |
-| 400 | [NOBODY BOY OPPA](https://github.com/NOBODY-BOY-OPPA) <sub>&#64;NOBODY-BOY-OPPA</sub> | **0** | 6 | <sub>Haiti</sub> |
-| 401 | [Love Randy Bonnet](https://github.com/randytech509) <sub>&#64;randytech509</sub> | **0** | 6 | <sub>Haiti</sub> |
-| 402 | [Roodkenley Terveus](https://github.com/roodterveus-dev) <sub>&#64;roodterveus-dev</sub> | **0** | 6 | <sub>Haiti</sub> |
-| 403 | [edromedia](https://github.com/sironel) <sub>&#64;sironel</sub> | **0** | 6 | <sub>Haiti</sub> |
-| 404 | [Bernice Samuel Polynice](https://github.com/bernicespolynice-spec) <sub>&#64;bernicespolynice-spec</sub> | **0** | 5 | <sub>Port-au-Prince, Haiti</sub> |
-| 405 | [John Kervensley Cadet](https://github.com/Cadet-JK) <sub>&#64;Cadet-JK</sub> | **0** | 5 | <sub>Haiti</sub> |
-| 406 | [gadget1](https://github.com/gadget1) <sub>&#64;gadget1</sub> | **0** | 5 | <sub>haiti</sub> |
-| 407 | [Gessie Louis](https://github.com/GessieLouis) <sub>&#64;GessieLouis</sub> | **0** | 5 | <sub>Haiti</sub> |
-| 408 | [Lowin&#39;s John Anderson Philias](https://github.com/heijing-black-whale-ht) <sub>&#64;heijing-black-whale-ht</sub> | **0** | 5 | <sub>Haiti</sub> |
-| 409 | [Oscar Li](https://github.com/huaweirookie) <sub>&#64;huaweirookie</sub> | **0** | 5 | <sub>Balan, Habitation Baudin, Cap-H…</sub> |
-| 410 | [NexGen Spark](https://github.com/nexgenspark-General) <sub>&#64;nexgenspark-General</sub> | **0** | 5 | <sub>Belle-vue, l&#39;Asile, Nippes, Haï…</sub> |
-| 411 | [Quantum AI Computer Technology&#39;s](https://github.com/pierrelouisevensmaxai-blip) <sub>&#64;pierrelouisevensmaxai-blip</sub> | **0** | 5 | <sub>Haiti</sub> |
-| 412 | [すき](https://github.com/Rogreee) <sub>&#64;Rogreee</sub> | **0** | 5 | <sub>haiti</sub> |
-| 413 | [Widens Alexandre](https://github.com/waperfect) <sub>&#64;waperfect</sub> | **0** | 5 | <sub>Haiti</sub> |
-| 414 | [Elie Dessouce](https://github.com/addwinner) <sub>&#64;addwinner</sub> | **0** | 4 | <sub>haiti (port au prince)</sub> |
-| 415 | [Clivens Renevil](https://github.com/clivensrenevil-cell) <sub>&#64;clivensrenevil-cell</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 416 | [Deris](https://github.com/deris7648-design) <sub>&#64;deris7648-design</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 417 | [Haitian D.E.V. (Developers for Emerging…](https://github.com/devhaitian) <sub>&#64;devhaitian</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 418 | [Edejude JEAN JACQUES](https://github.com/edejude) <sub>&#64;edejude</sub> | **0** | 4 | <sub>HAITI</sub> |
-| 419 | [Ednor](https://github.com/ednor) <sub>&#64;ednor</sub> | **0** | 4 | <sub>Delmas, Haiti</sub> |
-| 420 | [Fedja Gentil](https://github.com/fedjagentil-cmd) <sub>&#64;fedjagentil-cmd</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 421 | [frizytkarapuz](https://github.com/frizytkarapuz) <sub>&#64;frizytkarapuz</sub> | **0** | 4 | <sub>Haiti (HT)</sub> |
-| 422 | [James E Bernhardt](https://github.com/jamesbernhardt) <sub>&#64;jamesbernhardt</sub> | **0** | 4 | <sub>Port-au-Prince, Haiti</sub> |
-| 423 | [Jennine Gemima Laguerre](https://github.com/jennGem) <sub>&#64;jennGem</sub> | **0** | 4 | <sub>Port-au-Prince</sub> |
-| 424 | [Jean Felix Riguerson](https://github.com/jfriguerson1) <sub>&#64;jfriguerson1</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 425 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **0** | 4 | <sub>Port au prince</sub> |
-| 426 | [BOURSIQUOT Leonaldo](https://github.com/Leoo667) <sub>&#64;Leoo667</sub> | **0** | 4 | <sub>HAITI</sub> |
-| 427 | [Beaucicot Duchelin Fresnel](https://github.com/libpnger) <sub>&#64;libpnger</sub> | **0** | 4 | <sub>Port-au-Prince, Haiti</sub> |
-| 428 | [pointfort5](https://github.com/pointfort5) <sub>&#64;pointfort5</sub> | **0** | 4 | <sub>64 cite macena,cayemites,lahoye…</sub> |
-| 429 | [Roodgess junior Jean-louis](https://github.com/Rood777) <sub>&#64;Rood777</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 430 | [Jean Berlin SINELUS](https://github.com/SBerlindo) <sub>&#64;SBerlindo</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 431 | [Romane Calojelo Timothée](https://github.com/timotheeromane2019-code) <sub>&#64;timotheeromane2019-code</sub> | **0** | 4 | <sub>cap-haitien haiti</sub> |
-| 432 | [Tvsps Haiti](https://github.com/Tvspshaiti) <sub>&#64;Tvspshaiti</sub> | **0** | 4 | <sub>Haiti</sub> |
-| 433 | [ulversluckycat](https://github.com/ulversluckycat) <sub>&#64;ulversluckycat</sub> | **0** | 4 | <sub>Haiti (HT)</sub> |
-| 434 | [Vincent Jean Daniel](https://github.com/VinceJD) <sub>&#64;VinceJD</sub> | **0** | 4 | <sub>port-au-prince, Haiti</sub> |
-| 435 | [Vital-Herne Zéphy](https://github.com/vital0071) <sub>&#64;vital0071</sub> | **0** | 4 | <sub>Les Cayes</sub> |
-| 436 | [aujacquet](https://github.com/aujacquet2016) <sub>&#64;aujacquet2016</sub> | **0** | 3 | <sub>Delmas, Port-au-Pince, West Dep…</sub> |
-| 437 | [Captain Haiti](https://github.com/captainhaiti) <sub>&#64;captainhaiti</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 438 | [CeloHT](https://github.com/CeloHTTeam) <sub>&#64;CeloHTTeam</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 439 | [Christine Ceant](https://github.com/Christinecdev) <sub>&#64;Christinecdev</sub> | **0** | 3 | <sub>Port-au-Prince, Haiti</sub> |
-| 440 | [Clinton Dely](https://github.com/clinton-01616) <sub>&#64;clinton-01616</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 441 | [Denilson Mentor](https://github.com/Denilsonmentor) <sub>&#64;Denilsonmentor</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 442 | [Dep Arts](https://github.com/departsnews-ship-it) <sub>&#64;departsnews-ship-it</sub> | **0** | 3 | <sub>Bainet, Haiti</sub> |
-| 443 | [John Grady DERILUS](https://github.com/DJG556) <sub>&#64;DJG556</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 444 | [Dorelien B. Junior](https://github.com/dorelien-benoit-junior) <sub>&#64;dorelien-benoit-junior</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 445 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **0** | 3 | <sub>Cap haïtien</sub> |
-| 446 | [Fénélus Germain](https://github.com/fenelusgermain75-png) <sub>&#64;fenelusgermain75-png</sub> | **0** | 3 | <sub>Port-au-Prince , Haïti</sub> |
-| 447 | [Frantzdy DORILUS](https://github.com/frantzdydorilus) <sub>&#64;frantzdydorilus</sub> | **0** | 3 | <sub>Port- au - Prince, Haiti</sub> |
-| 448 | [Carl Castry Calixte](https://github.com/geeklito) <sub>&#64;geeklito</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 449 | [Georges L. Ashley](https://github.com/georgeslashley) <sub>&#64;georgeslashley</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 450 | [Hants Temene](https://github.com/Hatem93-up) <sub>&#64;Hatem93-up</sub> | **0** | 3 | <sub>Cap-Haitien, Haiti</sub> |
-| 451 | [HorizonvertNaturals](https://github.com/HorizonvertNatural) <sub>&#64;HorizonvertNatural</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 452 | [ICEGAMER](https://github.com/ICEGAMER) <sub>&#64;ICEGAMER</sub> | **0** | 3 | <sub>haiti</sub> |
-| 453 | [Bellot ismael](https://github.com/ismaelbelo) <sub>&#64;ismaelbelo</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 454 | [jbej90](https://github.com/jbej90) <sub>&#64;jbej90</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 455 | [Jean Baptiste Kendy](https://github.com/Jean-Baptiste-Kendy) <sub>&#64;Jean-Baptiste-Kendy</sub> | **0** | 3 | <sub>Port-au-Prince, Haïti</sub> |
-| 456 | [Jean Claude JEUNE](https://github.com/jjeunej) <sub>&#64;jjeunej</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 457 | [Elie Cantave](https://github.com/legende99) <sub>&#64;legende99</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 458 | [YSMOND JUDE LOVENS](https://github.com/loovensysmond-cell) <sub>&#64;loovensysmond-cell</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 459 | [Jean francois Enece](https://github.com/marvelfrancois123-sketch) <sub>&#64;marvelfrancois123-sketch</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 460 | [joseph billy](https://github.com/NTSolution) <sub>&#64;NTSolution</sub> | **0** | 3 | <sub>Port-au-Prince</sub> |
-| 461 | [Odile Marcelin](https://github.com/Omarcelin) <sub>&#64;Omarcelin</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 462 | [Paolo Chilosi](https://github.com/paolochilosi) <sub>&#64;paolochilosi</sub> | **0** | 3 | <sub>rue Metellus 38, Petionville, H…</sub> |
-| 463 | [Paul Jephte](https://github.com/pjtech286) <sub>&#64;pjtech286</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 464 | [Mulet Obed](https://github.com/popobed) <sub>&#64;popobed</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 465 | [Jonathan Lafortune](https://github.com/POSTY-ai) <sub>&#64;POSTY-ai</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 466 | [Samedi Thovensky](https://github.com/sameditovenski56-prog) <sub>&#64;sameditovenski56-prog</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 467 | [Djouvens Sauvage](https://github.com/sauvagedjouvens1-cmd) <sub>&#64;sauvagedjouvens1-cmd</sub> | **0** | 3 | <sub>Port de paix</sub> |
-| 468 | [Boaz](https://github.com/seneboaz) <sub>&#64;seneboaz</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 469 | [SDCELL TI KANÈ PAM](https://github.com/senoldcell509-sudo) <sub>&#64;senoldcell509-sudo</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 470 | [Simples Technologies ERP and CRM E.I.](https://github.com/simples22) <sub>&#64;simples22</sub> | **0** | 3 | <sub>42, mercy, Les Cayes &#95;HAITI</sub> |
-| 471 | [Smide ALEXIS](https://github.com/Smithy-22) <sub>&#64;Smithy-22</sub> | **0** | 3 | <sub>Port-au-Prince, Haïti</sub> |
-| 472 | [TECHENY DERISIER](https://github.com/TechenyDerisier) <sub>&#64;TechenyDerisier</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 473 | [Thernie Lauree Djulieissie Fabrice](https://github.com/thernie2007) <sub>&#64;thernie2007</sub> | **0** | 3 | <sub>Haiti</sub> |
-| 474 | [Adlaire](https://github.com/Adlaire) <sub>&#64;Adlaire</sub> | **0** | 2 | <sub>Haiti Port-au-Prince</sub> |
-| 475 | [Jonathan Jules Alexis](https://github.com/AleeJojo) <sub>&#64;AleeJojo</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 476 | [APDEVS](https://github.com/APDEVSYSTEM) <sub>&#64;APDEVSYSTEM</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 477 | [Dr. Dieudelin Arcangel Legrand - Brothe…](https://github.com/Arcangellegrandbrotherswagg) <sub>&#64;Arcangellegrandbrotherswagg</sub> | **0** | 2 | <sub>Limonade, Cap-Haïtien (Haiti)</sub> |
-| 478 | [Benito Suprien](https://github.com/benitosuprien11-ui) <sub>&#64;benitosuprien11-ui</sub> | **0** | 2 | <sub>Haiti, Delmas</sub> |
-| 479 | [David Bernado](https://github.com/BernadoDavid-Tech) <sub>&#64;BernadoDavid-Tech</sub> | **0** | 2 | <sub>Jacmel,Haiti</sub> |
-| 480 | [BoletPam](https://github.com/boletPam) <sub>&#64;boletPam</sub> | **0** | 2 | <sub>Les Cayes Jacmel</sub> |
-| 481 | [Brunel GREGOIRE](https://github.com/brunelgregoire26) <sub>&#64;brunelgregoire26</sub> | **0** | 2 | <sub>HAITI</sub> |
-| 482 | [Djeytech](https://github.com/charlessonson964-dev) <sub>&#64;charlessonson964-dev</sub> | **0** | 2 | <sub>Cap-Haitien, Haiti</sub> |
-| 483 | [Christopher Joseph](https://github.com/Christo998-cmd) <sub>&#64;Christo998-cmd</sub> | **0** | 2 | <sub>Gonaïves, Haïti</sub> |
-| 484 | [Kenley NICOLAS](https://github.com/coding-rgba) <sub>&#64;coding-rgba</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 485 | [kit](https://github.com/DemonIsGay) <sub>&#64;DemonIsGay</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 486 | [DESTINE Fedalson](https://github.com/DF-TECH) <sub>&#64;DF-TECH</sub> | **0** | 2 | <sub>Péguy ville, Pétion ville. Haiti</sub> |
-| 487 | [Edelin](https://github.com/edelinscratch) <sub>&#64;edelinscratch</sub> | **0** | 2 | <sub>Fort st michel,rue du fort prol…</sub> |
-| 488 | [FAM-NATI](https://github.com/famnatiorganization-wq) <sub>&#64;famnatiorganization-wq</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 489 | [FoundationAAKLAMActionede509](https://github.com/FoundationAAKLAMActionede509) <sub>&#64;FoundationAAKLAMActionede509</sub> | **0** | 2 | <sub>Cornillon Grand Bois Haiti</sub> |
-| 490 | [Fred-Joe Global Services](https://github.com/fredjoeglobalservices) <sub>&#64;fredjoeglobalservices</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 491 | [Gamey Augustin](https://github.com/gameyaugustin) <sub>&#64;gameyaugustin</sub> | **0** | 2 | <sub>Cap-Haïtien</sub> |
-| 492 | [Patrick Garcia](https://github.com/garcia66240) <sub>&#64;garcia66240</sub> | **0** | 2 | <sub>sud est</sub> |
-| 493 | [Abbey](https://github.com/Gianttech12) <sub>&#64;Gianttech12</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 494 | [DGD](https://github.com/gikpro) <sub>&#64;gikpro</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 495 | [guy serge Pompilus](https://github.com/guysergep) <sub>&#64;guysergep</sub> | **0** | 2 | <sub>Port-au-Prince, HAITI</sub> |
-| 496 | [Racine Welsonn](https://github.com/Hilarious138) <sub>&#64;Hilarious138</sub> | **0** | 2 | <sub>Les Cayes</sub> |
-| 497 | [hilder bosse](https://github.com/hilderbosse19) <sub>&#64;hilderbosse19</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 498 | [Guerrier Jephly](https://github.com/jeph7) <sub>&#64;jeph7</sub> | **0** | 2 | <sub>Cap-Haitien, Haiti</sub> |
-| 499 | [Johnny Oge](https://github.com/JohnnyOge) <sub>&#64;JohnnyOge</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 500 | [Simon Karly](https://github.com/KarlySIMON) <sub>&#64;KarlySIMON</sub> | **0** | 2 | <sub>Cap-Haitien, Haiti</sub> |
+| 381 | [Haendel](https://github.com/haendelbot) <sub>&#64;haendelbot</sub> | **0** | 12 | <sub>Hinche</sub> |
+| 382 | [Shaddai Myddyne Pierre](https://github.com/shameli2003) <sub>&#64;shameli2003</sub> | **0** | 12 | <sub>Haiti</sub> |
+| 383 | [johnnyjosephpro](https://github.com/johnnyjosephpro) <sub>&#64;johnnyjosephpro</sub> | **0** | 11 | <sub>Haiti</sub> |
+| 384 | [Gin](https://github.com/lestravauxdegin) <sub>&#64;lestravauxdegin</sub> | **0** | 11 | <sub>haiti</sub> |
+| 385 | [Rudmyr François](https://github.com/rudmyrfrancois525-blip) <sub>&#64;rudmyrfrancois525-blip</sub> | **0** | 11 | <sub>Haiti</sub> |
+| 386 | [L&#39;étudiant CALIXTE](https://github.com/CALIXTE2k) <sub>&#64;CALIXTE2k</sub> | **0** | 10 | <sub>Haiti (Delmas)</sub> |
+| 387 | [Jonathan Dorvilier](https://github.com/jdorvilier) <sub>&#64;jdorvilier</sub> | **0** | 9 | <sub>Haiti</sub> |
+| 388 | [Erick Clarke](https://github.com/ChasnickDesir1995) <sub>&#64;ChasnickDesir1995</sub> | **0** | 8 | <sub>Haiti</sub> |
+| 389 | [Guinther](https://github.com/Guinther96) <sub>&#64;Guinther96</sub> | **0** | 8 | <sub>Haiti</sub> |
+| 390 | [Ing. ST JEAN Josué](https://github.com/JosueStj) <sub>&#64;JosueStj</sub> | **0** | 8 | <sub>Port au Prince</sub> |
+| 391 | [Atlantech](https://github.com/Sergeo-j) <sub>&#64;Sergeo-j</sub> | **0** | 8 | <sub>Haiti</sub> |
+| 392 | [Gharths Eudd Dorelien](https://github.com/thewebmaster509) <sub>&#64;thewebmaster509</sub> | **0** | 8 | <sub>Haiti</sub> |
+| 393 | [Jimmy Joseph](https://github.com/dioucy) <sub>&#64;dioucy</sub> | **0** | 7 | <sub>PORT-AU-PRINCE</sub> |
+| 394 | [Harold NARCISSE](https://github.com/hnarcisse) <sub>&#64;hnarcisse</sub> | **0** | 7 | <sub>Port au Prince, Haiti</sub> |
+| 395 | [Abdiel AZEMAR](https://github.com/Jackal-glitch) <sub>&#64;Jackal-glitch</sub> | **0** | 7 | <sub>Ferrier, Nord-Est</sub> |
+| 396 | [Mulry Joe Davessenn Louis-Jeune](https://github.com/ljoedavessenn) <sub>&#64;ljoedavessenn</sub> | **0** | 7 | <sub>Haiti</sub> |
+| 397 | [Sabert](https://github.com/Lomontrandsabert) <sub>&#64;Lomontrandsabert</sub> | **0** | 7 | <sub>Delmas - Haiti</sub> |
+| 398 | [James Peter THAM](https://github.com/Maht01) <sub>&#64;Maht01</sub> | **0** | 7 | <sub>Tabarre, Port-au-Prince, Haiti</sub> |
+| 399 | [Tiger Prince](https://github.com/tigermount2024) <sub>&#64;tigermount2024</sub> | **0** | 7 | <sub>Port-au-Prince</sub> |
+| 400 | [Albenur Michelange](https://github.com/htmalbenur) <sub>&#64;htmalbenur</sub> | **0** | 6 | <sub>Haiti</sub> |
+| 401 | [NOBODY BOY OPPA](https://github.com/NOBODY-BOY-OPPA) <sub>&#64;NOBODY-BOY-OPPA</sub> | **0** | 6 | <sub>Haiti</sub> |
+| 402 | [Love Randy Bonnet](https://github.com/randytech509) <sub>&#64;randytech509</sub> | **0** | 6 | <sub>Haiti</sub> |
+| 403 | [Roodkenley Terveus](https://github.com/roodterveus-dev) <sub>&#64;roodterveus-dev</sub> | **0** | 6 | <sub>Haiti</sub> |
+| 404 | [edromedia](https://github.com/sironel) <sub>&#64;sironel</sub> | **0** | 6 | <sub>Haiti</sub> |
+| 405 | [Bernice Samuel Polynice](https://github.com/bernicespolynice-spec) <sub>&#64;bernicespolynice-spec</sub> | **0** | 5 | <sub>Port-au-Prince, Haiti</sub> |
+| 406 | [John Kervensley Cadet](https://github.com/Cadet-JK) <sub>&#64;Cadet-JK</sub> | **0** | 5 | <sub>Haiti</sub> |
+| 407 | [gadget1](https://github.com/gadget1) <sub>&#64;gadget1</sub> | **0** | 5 | <sub>haiti</sub> |
+| 408 | [Gessie Louis](https://github.com/GessieLouis) <sub>&#64;GessieLouis</sub> | **0** | 5 | <sub>Haiti</sub> |
+| 409 | [Lowin&#39;s John Anderson Philias](https://github.com/heijing-black-whale-ht) <sub>&#64;heijing-black-whale-ht</sub> | **0** | 5 | <sub>Haiti</sub> |
+| 410 | [Oscar Li](https://github.com/huaweirookie) <sub>&#64;huaweirookie</sub> | **0** | 5 | <sub>Balan, Habitation Baudin, Cap-H…</sub> |
+| 411 | [NexGen Spark](https://github.com/nexgenspark-General) <sub>&#64;nexgenspark-General</sub> | **0** | 5 | <sub>Belle-vue, l&#39;Asile, Nippes, Haï…</sub> |
+| 412 | [Quantum AI Computer Technology&#39;s](https://github.com/pierrelouisevensmaxai-blip) <sub>&#64;pierrelouisevensmaxai-blip</sub> | **0** | 5 | <sub>Haiti</sub> |
+| 413 | [すき](https://github.com/Rogreee) <sub>&#64;Rogreee</sub> | **0** | 5 | <sub>haiti</sub> |
+| 414 | [Widens Alexandre](https://github.com/waperfect) <sub>&#64;waperfect</sub> | **0** | 5 | <sub>Haiti</sub> |
+| 415 | [Elie Dessouce](https://github.com/addwinner) <sub>&#64;addwinner</sub> | **0** | 4 | <sub>haiti (port au prince)</sub> |
+| 416 | [Clivens Renevil](https://github.com/clivensrenevil-cell) <sub>&#64;clivensrenevil-cell</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 417 | [Deris](https://github.com/deris7648-design) <sub>&#64;deris7648-design</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 418 | [Haitian D.E.V. (Developers for Emerging…](https://github.com/devhaitian) <sub>&#64;devhaitian</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 419 | [Edejude JEAN JACQUES](https://github.com/edejude) <sub>&#64;edejude</sub> | **0** | 4 | <sub>HAITI</sub> |
+| 420 | [Ednor](https://github.com/ednor) <sub>&#64;ednor</sub> | **0** | 4 | <sub>Delmas, Haiti</sub> |
+| 421 | [Fedja Gentil](https://github.com/fedjagentil-cmd) <sub>&#64;fedjagentil-cmd</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 422 | [frizytkarapuz](https://github.com/frizytkarapuz) <sub>&#64;frizytkarapuz</sub> | **0** | 4 | <sub>Haiti (HT)</sub> |
+| 423 | [James E Bernhardt](https://github.com/jamesbernhardt) <sub>&#64;jamesbernhardt</sub> | **0** | 4 | <sub>Port-au-Prince, Haiti</sub> |
+| 424 | [Jennine Gemima Laguerre](https://github.com/jennGem) <sub>&#64;jennGem</sub> | **0** | 4 | <sub>Port-au-Prince</sub> |
+| 425 | [Jean Felix Riguerson](https://github.com/jfriguerson1) <sub>&#64;jfriguerson1</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 426 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **0** | 4 | <sub>Port au prince</sub> |
+| 427 | [BOURSIQUOT Leonaldo](https://github.com/Leoo667) <sub>&#64;Leoo667</sub> | **0** | 4 | <sub>HAITI</sub> |
+| 428 | [Beaucicot Duchelin Fresnel](https://github.com/libpnger) <sub>&#64;libpnger</sub> | **0** | 4 | <sub>Port-au-Prince, Haiti</sub> |
+| 429 | [pointfort5](https://github.com/pointfort5) <sub>&#64;pointfort5</sub> | **0** | 4 | <sub>64 cite macena,cayemites,lahoye…</sub> |
+| 430 | [Roodgess junior Jean-louis](https://github.com/Rood777) <sub>&#64;Rood777</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 431 | [Jean Berlin SINELUS](https://github.com/SBerlindo) <sub>&#64;SBerlindo</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 432 | [Romane Calojelo Timothée](https://github.com/timotheeromane2019-code) <sub>&#64;timotheeromane2019-code</sub> | **0** | 4 | <sub>cap-haitien haiti</sub> |
+| 433 | [Tvsps Haiti](https://github.com/Tvspshaiti) <sub>&#64;Tvspshaiti</sub> | **0** | 4 | <sub>Haiti</sub> |
+| 434 | [ulversluckycat](https://github.com/ulversluckycat) <sub>&#64;ulversluckycat</sub> | **0** | 4 | <sub>Haiti (HT)</sub> |
+| 435 | [Vincent Jean Daniel](https://github.com/VinceJD) <sub>&#64;VinceJD</sub> | **0** | 4 | <sub>port-au-prince, Haiti</sub> |
+| 436 | [Vital-Herne Zéphy](https://github.com/vital0071) <sub>&#64;vital0071</sub> | **0** | 4 | <sub>Les Cayes</sub> |
+| 437 | [aujacquet](https://github.com/aujacquet2016) <sub>&#64;aujacquet2016</sub> | **0** | 3 | <sub>Delmas, Port-au-Pince, West Dep…</sub> |
+| 438 | [Captain Haiti](https://github.com/captainhaiti) <sub>&#64;captainhaiti</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 439 | [CeloHT](https://github.com/CeloHTTeam) <sub>&#64;CeloHTTeam</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 440 | [Christine Ceant](https://github.com/Christinecdev) <sub>&#64;Christinecdev</sub> | **0** | 3 | <sub>Port-au-Prince, Haiti</sub> |
+| 441 | [Clinton Dely](https://github.com/clinton-01616) <sub>&#64;clinton-01616</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 442 | [Denilson Mentor](https://github.com/Denilsonmentor) <sub>&#64;Denilsonmentor</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 443 | [Dep Arts](https://github.com/departsnews-ship-it) <sub>&#64;departsnews-ship-it</sub> | **0** | 3 | <sub>Bainet, Haiti</sub> |
+| 444 | [John Grady DERILUS](https://github.com/DJG556) <sub>&#64;DJG556</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 445 | [Dorelien B. Junior](https://github.com/dorelien-benoit-junior) <sub>&#64;dorelien-benoit-junior</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 446 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **0** | 3 | <sub>Cap haïtien</sub> |
+| 447 | [Fénélus Germain](https://github.com/fenelusgermain75-png) <sub>&#64;fenelusgermain75-png</sub> | **0** | 3 | <sub>Port-au-Prince , Haïti</sub> |
+| 448 | [Frantzdy DORILUS](https://github.com/frantzdydorilus) <sub>&#64;frantzdydorilus</sub> | **0** | 3 | <sub>Port- au - Prince, Haiti</sub> |
+| 449 | [Carl Castry Calixte](https://github.com/geeklito) <sub>&#64;geeklito</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 450 | [Georges L. Ashley](https://github.com/georgeslashley) <sub>&#64;georgeslashley</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 451 | [Hants Temene](https://github.com/Hatem93-up) <sub>&#64;Hatem93-up</sub> | **0** | 3 | <sub>Cap-Haitien, Haiti</sub> |
+| 452 | [HorizonvertNaturals](https://github.com/HorizonvertNatural) <sub>&#64;HorizonvertNatural</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 453 | [ICEGAMER](https://github.com/ICEGAMER) <sub>&#64;ICEGAMER</sub> | **0** | 3 | <sub>haiti</sub> |
+| 454 | [Bellot ismael](https://github.com/ismaelbelo) <sub>&#64;ismaelbelo</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 455 | [jbej90](https://github.com/jbej90) <sub>&#64;jbej90</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 456 | [Jean Baptiste Kendy](https://github.com/Jean-Baptiste-Kendy) <sub>&#64;Jean-Baptiste-Kendy</sub> | **0** | 3 | <sub>Port-au-Prince, Haïti</sub> |
+| 457 | [Jean Claude JEUNE](https://github.com/jjeunej) <sub>&#64;jjeunej</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 458 | [Elie Cantave](https://github.com/legende99) <sub>&#64;legende99</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 459 | [YSMOND JUDE LOVENS](https://github.com/loovensysmond-cell) <sub>&#64;loovensysmond-cell</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 460 | [Jean francois Enece](https://github.com/marvelfrancois123-sketch) <sub>&#64;marvelfrancois123-sketch</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 461 | [joseph billy](https://github.com/NTSolution) <sub>&#64;NTSolution</sub> | **0** | 3 | <sub>Port-au-Prince</sub> |
+| 462 | [Odile Marcelin](https://github.com/Omarcelin) <sub>&#64;Omarcelin</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 463 | [Paolo Chilosi](https://github.com/paolochilosi) <sub>&#64;paolochilosi</sub> | **0** | 3 | <sub>rue Metellus 38, Petionville, H…</sub> |
+| 464 | [Paul Jephte](https://github.com/pjtech286) <sub>&#64;pjtech286</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 465 | [Mulet Obed](https://github.com/popobed) <sub>&#64;popobed</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 466 | [Jonathan Lafortune](https://github.com/POSTY-ai) <sub>&#64;POSTY-ai</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 467 | [Samedi Thovensky](https://github.com/sameditovenski56-prog) <sub>&#64;sameditovenski56-prog</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 468 | [Djouvens Sauvage](https://github.com/sauvagedjouvens1-cmd) <sub>&#64;sauvagedjouvens1-cmd</sub> | **0** | 3 | <sub>Port de paix</sub> |
+| 469 | [Boaz](https://github.com/seneboaz) <sub>&#64;seneboaz</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 470 | [SDCELL TI KANÈ PAM](https://github.com/senoldcell509-sudo) <sub>&#64;senoldcell509-sudo</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 471 | [Simples Technologies ERP and CRM E.I.](https://github.com/simples22) <sub>&#64;simples22</sub> | **0** | 3 | <sub>42, mercy, Les Cayes &#95;HAITI</sub> |
+| 472 | [Smide ALEXIS](https://github.com/Smithy-22) <sub>&#64;Smithy-22</sub> | **0** | 3 | <sub>Port-au-Prince, Haïti</sub> |
+| 473 | [TECHENY DERISIER](https://github.com/TechenyDerisier) <sub>&#64;TechenyDerisier</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 474 | [Thernie Lauree Djulieissie Fabrice](https://github.com/thernie2007) <sub>&#64;thernie2007</sub> | **0** | 3 | <sub>Haiti</sub> |
+| 475 | [Adlaire](https://github.com/Adlaire) <sub>&#64;Adlaire</sub> | **0** | 2 | <sub>Haiti Port-au-Prince</sub> |
+| 476 | [Jonathan Jules Alexis](https://github.com/AleeJojo) <sub>&#64;AleeJojo</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 477 | [APDEVS](https://github.com/APDEVSYSTEM) <sub>&#64;APDEVSYSTEM</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 478 | [Dr. Dieudelin Arcangel Legrand - Brothe…](https://github.com/Arcangellegrandbrotherswagg) <sub>&#64;Arcangellegrandbrotherswagg</sub> | **0** | 2 | <sub>Limonade, Cap-Haïtien (Haiti)</sub> |
+| 479 | [Benito Suprien](https://github.com/benitosuprien11-ui) <sub>&#64;benitosuprien11-ui</sub> | **0** | 2 | <sub>Haiti, Delmas</sub> |
+| 480 | [David Bernado](https://github.com/BernadoDavid-Tech) <sub>&#64;BernadoDavid-Tech</sub> | **0** | 2 | <sub>Jacmel,Haiti</sub> |
+| 481 | [BoletPam](https://github.com/boletPam) <sub>&#64;boletPam</sub> | **0** | 2 | <sub>Les Cayes Jacmel</sub> |
+| 482 | [Brunel GREGOIRE](https://github.com/brunelgregoire26) <sub>&#64;brunelgregoire26</sub> | **0** | 2 | <sub>HAITI</sub> |
+| 483 | [Djeytech](https://github.com/charlessonson964-dev) <sub>&#64;charlessonson964-dev</sub> | **0** | 2 | <sub>Cap-Haitien, Haiti</sub> |
+| 484 | [Christopher Joseph](https://github.com/Christo998-cmd) <sub>&#64;Christo998-cmd</sub> | **0** | 2 | <sub>Gonaïves, Haïti</sub> |
+| 485 | [Kenley NICOLAS](https://github.com/coding-rgba) <sub>&#64;coding-rgba</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 486 | [kit](https://github.com/DemonIsGay) <sub>&#64;DemonIsGay</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 487 | [DESTINE Fedalson](https://github.com/DF-TECH) <sub>&#64;DF-TECH</sub> | **0** | 2 | <sub>Péguy ville, Pétion ville. Haiti</sub> |
+| 488 | [Edelin](https://github.com/edelinscratch) <sub>&#64;edelinscratch</sub> | **0** | 2 | <sub>Fort st michel,rue du fort prol…</sub> |
+| 489 | [FAM-NATI](https://github.com/famnatiorganization-wq) <sub>&#64;famnatiorganization-wq</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 490 | [FoundationAAKLAMActionede509](https://github.com/FoundationAAKLAMActionede509) <sub>&#64;FoundationAAKLAMActionede509</sub> | **0** | 2 | <sub>Cornillon Grand Bois Haiti</sub> |
+| 491 | [Fred-Joe Global Services](https://github.com/fredjoeglobalservices) <sub>&#64;fredjoeglobalservices</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 492 | [Gamey Augustin](https://github.com/gameyaugustin) <sub>&#64;gameyaugustin</sub> | **0** | 2 | <sub>Cap-Haïtien</sub> |
+| 493 | [Patrick Garcia](https://github.com/garcia66240) <sub>&#64;garcia66240</sub> | **0** | 2 | <sub>sud est</sub> |
+| 494 | [Abbey](https://github.com/Gianttech12) <sub>&#64;Gianttech12</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 495 | [DGD](https://github.com/gikpro) <sub>&#64;gikpro</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 496 | [guy serge Pompilus](https://github.com/guysergep) <sub>&#64;guysergep</sub> | **0** | 2 | <sub>Port-au-Prince, HAITI</sub> |
+| 497 | [Racine Welsonn](https://github.com/Hilarious138) <sub>&#64;Hilarious138</sub> | **0** | 2 | <sub>Les Cayes</sub> |
+| 498 | [hilder bosse](https://github.com/hilderbosse19) <sub>&#64;hilderbosse19</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 499 | [Guerrier Jephly](https://github.com/jeph7) <sub>&#64;jeph7</sub> | **0** | 2 | <sub>Cap-Haitien, Haiti</sub> |
+| 500 | [Johnny Oge](https://github.com/JohnnyOge) <sub>&#64;JohnnyOge</sub> | **0** | 2 | <sub>Haiti</sub> |
 
 </details>
 
@@ -1148,269 +1148,271 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Kendly Paul](https://github.com/kendly) <sub>&#64;kendly</sub> | **0** | 2 | <sub>petion-ville, haiti</sub> |
-| 502 | [JEAN BAPTISTE Mackendy](https://github.com/kendy7) <sub>&#64;kendy7</sub> | **0** | 2 | <sub>Port-au-Prince/ Haiti</sub> |
-| 503 | [John Rubens Similien](https://github.com/kingbens2007-bot) <sub>&#64;kingbens2007-bot</sub> | **0** | 2 | <sub>Port au Prince Haïti</sub> |
-| 504 | [Ralph Bathelemy](https://github.com/kliftong) <sub>&#64;kliftong</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 505 | [Ing,KMJ](https://github.com/kmj109) <sub>&#64;kmj109</sub> | **0** | 2 | <sub>Ouanaminthe, Nord-Est, Haiti</sub> |
-| 506 | [Louis Jacques Lebrun](https://github.com/lojale) <sub>&#64;lojale</sub> | **0** | 2 | <sub>Port-au-Prince, Haiti</sub> |
-| 507 | [Mais Saúde Conecta](https://github.com/maissaudecadu) <sub>&#64;maissaudecadu</sub> | **0** | 2 | <sub>Av. Haiti, 450, Jardim das Amér…</sub> |
-| 508 | [max F.](https://github.com/maxilvient) <sub>&#64;maxilvient</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 509 | [MELSE NAYTHER](https://github.com/MelseDigitalShop) <sub>&#64;MelseDigitalShop</sub> | **0** | 2 | <sub>Port au prince, haiti</sub> |
-| 510 | [MrI&#95;Phone.Repair](https://github.com/MrICode509) <sub>&#64;MrICode509</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 511 | [Jonathan Dorcelus](https://github.com/nathanDor) <sub>&#64;nathanDor</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 512 | [Nebin CIVIL](https://github.com/ncivil) <sub>&#64;ncivil</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 513 | [Nerdwar3](https://github.com/Nerdwar3) <sub>&#64;Nerdwar3</sub> | **0** | 2 | <sub>haiti</sub> |
-| 514 | [Nicolas Braun](https://github.com/nicobraun) <sub>&#64;nicobraun</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 515 | [Oliver Apollon](https://github.com/oliver509) <sub>&#64;oliver509</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 516 | [Love Randy Bonnet](https://github.com/RandyTech360) <sub>&#64;RandyTech360</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 517 | [Chokadze](https://github.com/rekeon) <sub>&#64;rekeon</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 518 | [Roosvelt Montiney](https://github.com/roosevelt85) <sub>&#64;roosevelt85</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 519 | [Samuel JULES](https://github.com/samyy121104) <sub>&#64;samyy121104</sub> | **0** | 2 | <sub>Jacmel,Haiti</sub> |
-| 520 | [Suprespirimus](https://github.com/suprespirimusunblocking) <sub>&#64;suprespirimusunblocking</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 521 | [Rachou](https://github.com/SuyRach) <sub>&#64;SuyRach</sub> | **0** | 2 | <sub>Haiti</sub> |
-| 522 | [TchenleySD06](https://github.com/TchenleySD06) <sub>&#64;TchenleySD06</sub> | **0** | 2 | <sub>Jacmel, Haiti</sub> |
-| 523 | [Thompson Emmaus Georges](https://github.com/thompsonemmaus) <sub>&#64;thompsonemmaus</sub> | **0** | 2 | <sub>Port-au-Prince</sub> |
-| 524 | [Wawensky99](https://github.com/Wawensky99) <sub>&#64;Wawensky99</sub> | **0** | 2 | <sub>Delmas 83, Haiti</sub> |
-| 525 | [WILLEMS NOEL](https://github.com/willemsnoel21) <sub>&#64;willemsnoel21</sub> | **0** | 2 | <sub>HAITI</sub> |
-| 526 | [Oulbadam Jean](https://github.com/adamjblaise) <sub>&#64;adamjblaise</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 527 | [Alain Mercius](https://github.com/alainmercius) <sub>&#64;alainmercius</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 528 | [Samuel Paul ALCE](https://github.com/alcesamuelpaul) <sub>&#64;alcesamuelpaul</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 529 | [Alexandre jonas](https://github.com/alexandrecharles-cyber) <sub>&#64;alexandrecharles-cyber</sub> | **0** | 1 | <sub>Port au Prince, Haïti</sub> |
-| 530 | [AWOBAZ LLC](https://github.com/awobazllc) <sub>&#64;awobazllc</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 531 | [Ayititech](https://github.com/ayititech-droid) <sub>&#64;ayititech-droid</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 532 | [Louis Benson Pierrot](https://github.com/B-f-ma) <sub>&#64;B-f-ma</sub> | **0** | 1 | <sub>Haiti 🇭🇹</sub> |
-| 533 | [Bayneri Louis](https://github.com/bayneri-zz) <sub>&#64;bayneri-zz</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
-| 534 | [MEFHaiti](https://github.com/beauharnais77) <sub>&#64;beauharnais77</sub> | **0** | 1 | <sub>5 ave charles sumner Port au Pr…</sub> |
-| 535 | [bekervincent](https://github.com/bekervincent) <sub>&#64;bekervincent</sub> | **0** | 1 | <sub>64 cite macena,cayemites,lahoye…</sub> |
-| 536 | [Chrisling Bijoux](https://github.com/bijouxchrisling63-sudo) <sub>&#64;bijouxchrisling63-sudo</sub> | **0** | 1 | <sub>sud,cayes,Haiti</sub> |
-| 537 | [Bouyon Teknolojik](https://github.com/Bouyonteknolojik) <sub>&#64;Bouyonteknolojik</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 538 | [BoyerEdrice](https://github.com/BoyerEdrice) <sub>&#64;BoyerEdrice</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 539 | [Honey.bee](https://github.com/cardenioedson57-coder) <sub>&#64;cardenioedson57-coder</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 540 | [Nicolas Carl C. J.](https://github.com/Carl-Ken) <sub>&#64;Carl-Ken</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 541 | [Georges Andy RENÉ](https://github.com/casena76) <sub>&#64;casena76</sub> | **0** | 1 | <sub>Port-au-Prince Haiti</sub> |
-| 542 | [Chris Chérubin](https://github.com/cncherubin) <sub>&#64;cncherubin</sub> | **0** | 1 | <sub>Port-au-Prince</sub> |
-| 543 | [Kadhaffi MacArthur DELINOIS](https://github.com/Cobrapacedel) <sub>&#64;Cobrapacedel</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 544 | [COMPETENCE](https://github.com/CSSHaiti) <sub>&#64;CSSHaiti</sub> | **0** | 1 | <sub>1, rue Vilaire, Bicentenaire, P…</sub> |
-| 545 | [Davidson Aurestyl](https://github.com/davee509) <sub>&#64;davee509</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 546 | [Deb](https://github.com/deboratemma) <sub>&#64;deboratemma</sub> | **0** | 1 | <sub>port-au-prince Haiti</sub> |
-| 547 | [Didier Ambroise](https://github.com/didier2309) <sub>&#64;didier2309</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
-| 548 | [Djeena](https://github.com/Djeena) <sub>&#64;Djeena</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 549 | [École Évangélique Baptiste Des Orangers](https://github.com/ecolebaptistedesorangers-design) <sub>&#64;ecolebaptistedesorangers-design</sub> | **0** | 1 | <sub>Jacmel-Haiti</sub> |
-| 550 | [Benson Junior François](https://github.com/erwin509) <sub>&#64;erwin509</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 551 | [Evens Emmanuel](https://github.com/Evens-Emmanuel) <sub>&#64;Evens-Emmanuel</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 552 | [deja voo](https://github.com/famous77) <sub>&#64;famous77</sub> | **0** | 1 | <sub>port au prince</sub> |
-| 553 | [Fito Damour](https://github.com/fdstrategy) <sub>&#64;fdstrategy</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 554 | [fernandothomas776-a11y](https://github.com/fernandothomas776-a11y) <sub>&#64;fernandothomas776-a11y</sub> | **0** | 1 | <sub>Port au prince</sub> |
-| 555 | [Chadraque François](https://github.com/francoishadrac) <sub>&#64;francoishadrac</sub> | **0** | 1 | <sub>Portel, 4eme Cayes, Haiti.</sub> |
-| 556 | [Detlef Alexandre](https://github.com/FUAR07) <sub>&#64;FUAR07</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 557 | [Saintilma Derna](https://github.com/gntc12) <sub>&#64;gntc12</sub> | **0** | 1 | <sub>Port-au-Prince Haïti, annexe Ca…</sub> |
-| 558 | [Groupe d&#39;action integree et solidaire p…](https://github.com/Graisodd24) <sub>&#64;Graisodd24</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 559 | [Gregory Henderson Lefruit](https://github.com/gregoryhendersonlefruit9-netizen) <sub>&#64;gregoryhendersonlefruit9-netizen</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 560 | [InnovAction](https://github.com/groupe-innovaction) <sub>&#64;groupe-innovaction</sub> | **0** | 1 | <sub>port-au-prince,haiti</sub> |
-| 561 | [Hans Francois](https://github.com/hansfrancois70) <sub>&#64;hansfrancois70</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 562 | [Harold](https://github.com/hnarcisse2) <sub>&#64;hnarcisse2</sub> | **0** | 1 | <sub>Port au Prince, Haiti</sub> |
-| 563 | [Horley Houssenda Marc](https://github.com/Horley07) <sub>&#64;Horley07</sub> | **0** | 1 | <sub>Port au Prince / Port au Prince</sub> |
-| 564 | [Michée DAUDIER](https://github.com/IngDaudier) <sub>&#64;IngDaudier</sub> | **0** | 1 | <sub>Port-au-prince, HT</sub> |
-| 565 | [James Arbaugh](https://github.com/jarbaugh) <sub>&#64;jarbaugh</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 566 | [Jay](https://github.com/jaydesignhaiti) <sub>&#64;jaydesignhaiti</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 567 | [Jean francois joubert](https://github.com/Jeanfrancoisjoubert) <sub>&#64;Jeanfrancoisjoubert</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 568 | [affection](https://github.com/jimputer) <sub>&#64;jimputer</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 569 | [joacoxz24](https://github.com/joacoxz24) <sub>&#64;joacoxz24</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 570 | [Yves](https://github.com/jogady) <sub>&#64;jogady</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
-| 571 | [Josias Raphael](https://github.com/josirap) <sub>&#64;josirap</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 572 | [Josue Louissaint](https://github.com/josuelouissaint) <sub>&#64;josuelouissaint</sub> | **0** | 1 | <sub>Port-au-Prince, HAITI</sub> |
-| 573 | [Junior BAPTISTE](https://github.com/Juniorbaptiste4856) <sub>&#64;Juniorbaptiste4856</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 574 | [JW Apple Store](https://github.com/JW-250-Cell) <sub>&#64;JW-250-Cell</sub> | **0** | 1 | <sub>14 Rue Saint Joseph Arcahaie Ha…</sub> |
-| 575 | [Kapwa](https://github.com/Kapwa05) <sub>&#64;Kapwa05</sub> | **0** | 1 | <sub>CAP-HAITIEN HAITI</sub> |
-| 576 | [Kouzen](https://github.com/kouzen-sikse) <sub>&#64;kouzen-sikse</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 577 | [Frederique Luigie](https://github.com/luigiefrede) <sub>&#64;luigiefrede</sub> | **0** | 1 | <sub>haiti port au prince</sub> |
-| 578 | [Mardoche](https://github.com/mardochedev) <sub>&#64;mardochedev</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 579 | [Mackendy Cerizier](https://github.com/mcerizier) <sub>&#64;mcerizier</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 580 | [medroityoukenson](https://github.com/medroityoukenson) <sub>&#64;medroityoukenson</sub> | **0** | 1 | <sub>Aquin sud Haïti</sub> |
-| 581 | [Mega Truslee](https://github.com/MEGATRUSLEE) <sub>&#64;MEGATRUSLEE</sub> | **0** | 1 | <sub>haiti</sub> |
-| 582 | [Mike](https://github.com/mike1234423) <sub>&#64;mike1234423</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 583 | [Cesar Christian](https://github.com/mistemist) <sub>&#64;mistemist</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 584 | [Macceau Marcelin](https://github.com/mmarcelin) <sub>&#64;mmarcelin</sub> | **0** | 1 | <sub>Delmas 66, Banj Port-au-prince…</sub> |
-| 585 | [Eberson Jean](https://github.com/mrcode1-sys) <sub>&#64;mrcode1-sys</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 586 | [Descollines Henry](https://github.com/Mrhenrytech) <sub>&#64;Mrhenrytech</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 587 | [Mr Ken](https://github.com/MrKen271997) <sub>&#64;MrKen271997</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 588 | [Yaroslav Grigoriev](https://github.com/MsYfik2D) <sub>&#64;MsYfik2D</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 589 | [Othniel Etienne](https://github.com/mxothniel) <sub>&#64;mxothniel</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 590 | [Cineusneyeddjy](https://github.com/neyeddjycineus) <sub>&#64;neyeddjycineus</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 591 | [Amstyl Polycarpe](https://github.com/polycar-pe) <sub>&#64;polycar-pe</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 592 | [Dios&#95;querer](https://github.com/Quoridon) <sub>&#64;Quoridon</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 593 | [Radio Caraibes](https://github.com/radiocaraibes) <sub>&#64;radiocaraibes</sub> | **0** | 1 | <sub>Port Au Prince</sub> |
-| 594 | [rapadds](https://github.com/rapadds) <sub>&#64;rapadds</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 595 | [Freédéric Florville](https://github.com/Rikymarley) <sub>&#64;Rikymarley</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 596 | [Roderson](https://github.com/Roderson) <sub>&#64;Roderson</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 597 | [SABAB509](https://github.com/SABAB509) <sub>&#64;SABAB509</sub> | **0** | 1 | <sub>Port-au-Prince</sub> |
-| 598 | [Schnieder Odius Culceus](https://github.com/schniederodiusculceus) <sub>&#64;schniederodiusculceus</sub> | **0** | 1 | <sub>Artibonite</sub> |
-| 599 | [Sean Dave](https://github.com/seandave89) <sub>&#64;seandave89</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 600 | [Sebastien Wood Etienne](https://github.com/Sebyht) <sub>&#64;Sebyht</sub> | **0** | 1 | <sub>Carrefour, Port-Au-Prince, Haiti</sub> |
-| 601 | [Shekinah CHEVALIER](https://github.com/shekinahchevalier-web) <sub>&#64;shekinahchevalier-web</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 602 | [Sky-digital](https://github.com/Sky-digitalht) <sub>&#64;Sky-digitalht</sub> | **0** | 1 | <sub>Cap-Haïtien, Haïti</sub> |
-| 603 | [Marcelin Espayder](https://github.com/spayke) <sub>&#64;spayke</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 604 | [Sylmène Jean ANICET](https://github.com/sylmene-ai) <sub>&#64;sylmene-ai</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 605 | [Geffrard Lovenson](https://github.com/Tekno-G) <sub>&#64;Tekno-G</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 606 | [Thomas Gabrielle](https://github.com/tgabrielle) <sub>&#64;tgabrielle</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 607 | [THERA Carl-Hens](https://github.com/thca) <sub>&#64;thca</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
-| 608 | [TIMOTHEE Emmanuel Schneider Fansito](https://github.com/timocode76) <sub>&#64;timocode76</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 609 | [Tom Marc Edouard Sampeur](https://github.com/tommmy-pngAI) <sub>&#64;tommmy-pngAI</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 610 | [LyTechno](https://github.com/Tracky-beatz) <sub>&#64;Tracky-beatz</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 611 | [Trofort Mardochée](https://github.com/trofort509) <sub>&#64;trofort509</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 612 | [Vladimir Grothendieck](https://github.com/vladimirgrothendieck) <sub>&#64;vladimirgrothendieck</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 613 | [joseph wesley](https://github.com/Wesley-joseph) <sub>&#64;Wesley-joseph</sub> | **0** | 1 | <sub>haiti</sub> |
-| 614 | [Wildy Jean](https://github.com/wildyjean) <sub>&#64;wildyjean</sub> | **0** | 1 | <sub>Fort-Liberte, Haiti</sub> |
-| 615 | [Woodjamesly](https://github.com/Woodjamesly) <sub>&#64;Woodjamesly</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 616 | [Abdi](https://github.com/Yadah-Yahweh) <sub>&#64;Yadah-Yahweh</sub> | **0** | 1 | <sub>Haiti</sub> |
-| 617 | [Yvon PIERRE](https://github.com/Yvon57) <sub>&#64;Yvon57</sub> | **0** | 1 | <sub>Lascahobas, Haiti</sub> |
-| 618 | [Jude](https://github.com/9jg6nc94c9-wq) <sub>&#64;9jg6nc94c9-wq</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 619 | [Adelson DESIR](https://github.com/adelrich) <sub>&#64;adelrich</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 620 | [Ann-lite](https://github.com/Ann-Lite-Platform) <sub>&#64;Ann-Lite-Platform</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 621 | [aptechtechnologie](https://github.com/aptechtechnologie) <sub>&#64;aptechtechnologie</sub> | **0** | 0 | <sub>haiti/rue25F:8h:AM/10h:PM</sub> |
-| 622 | [noxarmin](https://github.com/armintheg) <sub>&#64;armintheg</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 623 | [Mayard valdy Vital](https://github.com/astarstrike) <sub>&#64;astarstrike</sub> | **0** | 0 | <sub>Simon 0, Port-au-prince, ouest,…</sub> |
-| 624 | [ATHANAS ROGENE ROMY](https://github.com/Athanas111) <sub>&#64;Athanas111</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 625 | [JosA](https://github.com/Audeva) <sub>&#64;Audeva</sub> | **0** | 0 | <sub>Port au prince</sub> |
-| 626 | [Belsab lodge](https://github.com/belsablodge) <sub>&#64;belsablodge</sub> | **0** | 0 | <sub>Cacor Sud Haiti</sub> |
-| 627 | [Benoît Robenson](https://github.com/BenoitRb) <sub>&#64;BenoitRb</sub> | **0** | 0 | <sub>Cap-Haïtien</sub> |
-| 628 | [Benjaminel Scaide](https://github.com/BenSkyd) <sub>&#64;BenSkyd</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 629 | [Berkens](https://github.com/berkendorestant) <sub>&#64;berkendorestant</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 630 | [Hans Be](https://github.com/bhansmichel) <sub>&#64;bhansmichel</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 631 | [Ben-Jacques](https://github.com/bjpetithomme) <sub>&#64;bjpetithomme</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 632 | [Zig Investment](https://github.com/bousanm) <sub>&#64;bousanm</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 633 | [Livenson-NICOLAS](https://github.com/Build-IA) <sub>&#64;Build-IA</sub> | **0** | 0 | <sub>Port-au-Prince, Haïti</sub> |
-| 634 | [Becker PIERRE-LOUIS](https://github.com/CallMeBeckz) <sub>&#64;CallMeBeckz</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 635 | [Carel Pedre](https://github.com/carelam) <sub>&#64;carelam</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 636 | [Carl Lafontant Anapronet](https://github.com/CarlLafontant) <sub>&#64;CarlLafontant</sub> | **0** | 0 | <sub>HAITI</sub> |
-| 637 | [Clasher](https://github.com/Charles-re) <sub>&#64;Charles-re</sub> | **0** | 0 | <sub>#13ruelle Nazareth, Gonaïves, H…</sub> |
-| 638 | [Anne-Christine Lacombe](https://github.com/Christine-lacombe) <sub>&#64;Christine-lacombe</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 639 | [creforgehaiti-cloud](https://github.com/creforgehaiti-cloud) <sub>&#64;creforgehaiti-cloud</sub> | **0** | 0 | <sub>Cap-Haitien, Haiti</sub> |
-| 640 | [Croimet](https://github.com/Croimet) <sub>&#64;Croimet</sub> | **0** | 0 | <sub>Delmas, Port-au-Prince, Haiti</sub> |
-| 641 | [Danhack](https://github.com/Danprog99) <sub>&#64;Danprog99</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 642 | [David Bissainthe](https://github.com/dbissainthe) <sub>&#64;dbissainthe</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 643 | [DeepXLab](https://github.com/deepxlab) <sub>&#64;deepxlab</sub> | **0** | 0 | <sub>Port au Prince Haiti</sub> |
-| 644 | [Guilnet Danjour](https://github.com/dguilnet509) <sub>&#64;dguilnet509</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 645 | [Jacksony Jean-noel](https://github.com/DJMLops) <sub>&#64;DJMLops</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 646 | [dlouisjeune](https://github.com/dlouisjeune) <sub>&#64;dlouisjeune</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 647 | [Dophs](https://github.com/Dophs) <sub>&#64;Dophs</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 648 | [Dubr509](https://github.com/dubr509-sys0916) <sub>&#64;dubr509-sys0916</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 649 | [dxdiag007](https://github.com/dxdiag007) <sub>&#64;dxdiag007</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 650 | [Ezechias Caillot](https://github.com/Ecaillot) <sub>&#64;Ecaillot</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 651 | [Elaine](https://github.com/elaineHaiti) <sub>&#64;elaineHaiti</sub> | **0** | 0 | <sub>Port au Prince, Haiti</sub> |
-| 652 | [Saint-Jean Marc-Evenort](https://github.com/Evenort12) <sub>&#64;Evenort12</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 653 | [FAST &amp; MORE](https://github.com/fastnmore) <sub>&#64;fastnmore</sub> | **0** | 0 | <sub>Petion-ville, Haiti</sub> |
-| 654 | [Rezo Mapou](https://github.com/fatraselo) <sub>&#64;fatraselo</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 655 | [Felix Duvelson](https://github.com/fduvelson) <sub>&#64;fduvelson</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 656 | [Frantz-Lee Jean-Pierre](https://github.com/frantzlee44-dev) <sub>&#64;frantzlee44-dev</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 657 | [Gérald Cassis](https://github.com/gaade) <sub>&#64;gaade</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 658 | [LAURORE Gascov](https://github.com/gaslau) <sub>&#64;gaslau</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 659 | [Gerlin](https://github.com/Gerlin007) <sub>&#64;Gerlin007</sub> | **0** | 0 | <sub>Les Cayes, Haiti</sub> |
-| 660 | [Fortune Gregory](https://github.com/gfortune) <sub>&#64;gfortune</sub> | **0** | 0 | <sub>HAITI</sub> |
-| 661 | [данила](https://github.com/gh-heret1c) <sub>&#64;gh-heret1c</sub> | **0** | 0 | <sub>Гаити</sub> |
-| 662 | [Jeff Blanc](https://github.com/globalpromohaiti) <sub>&#64;globalpromohaiti</sub> | **0** | 0 | <sub>Haiti/Delmas</sub> |
-| 663 | [Genel MILEROSE](https://github.com/gmilerose) <sub>&#64;gmilerose</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 664 | [Henderson CONSTANT](https://github.com/hendersonconstant) <sub>&#64;hendersonconstant</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 665 | [Harry Lindor](https://github.com/hlindor-sys) <sub>&#64;hlindor-sys</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 666 | [Hyperscoder](https://github.com/Hyperscoder) <sub>&#64;Hyperscoder</sub> | **0** | 0 | <sub>Liancourt , Artibonite,Haiti</sub> |
-| 667 | [IBC Express Shipping](https://github.com/ibcexpress) <sub>&#64;ibcexpress</sub> | **0** | 0 | <sub>PaP, Haiti</sub> |
-| 668 | [ing-Lewis](https://github.com/ing-Lewis) <sub>&#64;ing-Lewis</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 669 | [Insidenss Group](https://github.com/InsidenssGroup) <sub>&#64;InsidenssGroup</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 670 | [Peterson](https://github.com/jeanlouispeterson72-code) <sub>&#64;jeanlouispeterson72-code</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 671 | [Jefferson Jean-Claude](https://github.com/JeffDev20) <sub>&#64;JeffDev20</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 672 | [Jephte Cadet](https://github.com/jephtecadet) <sub>&#64;jephtecadet</sub> | **0** | 0 | <sub>Cap-Haïtien, Haïti</sub> |
-| 673 | [Judelyn EUGENE](https://github.com/jeugene04) <sub>&#64;jeugene04</sub> | **0** | 0 | <sub>Cap-haitien, Haiti</sub> |
-| 674 | [Julien Madanessa Noldine Jezeka](https://github.com/JMadanessa) <sub>&#64;JMadanessa</sub> | **0** | 0 | <sub>Port au Prince</sub> |
-| 675 | [Jones Reginald](https://github.com/jonesrejinald-afk) <sub>&#64;jonesrejinald-afk</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 676 | [Jordan Esdras Guillaume](https://github.com/jordarocky) <sub>&#64;jordarocky</sub> | **0** | 0 | <sub>Port-au-Prince, Haïti.</sub> |
-| 677 | [jouly-joseph](https://github.com/jouly-joseph) <sub>&#64;jouly-joseph</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 678 | [Reginal JEAN](https://github.com/jreginal090) <sub>&#64;jreginal090</sub> | **0** | 0 | <sub>Delmas 83, HAITI</sub> |
-| 679 | [Uriel Kavadasky Marseille](https://github.com/K21r9e12MKavadasky123) <sub>&#64;K21r9e12MKavadasky123</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 680 | [Kendy Skivenlo Jean Mary](https://github.com/KendyCrush) <sub>&#64;KendyCrush</sub> | **0** | 0 | <sub>Port-au-Prince (haiti)</sub> |
-| 681 | [Kens Chery](https://github.com/Kenschery) <sub>&#64;Kenschery</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 682 | [kensitho](https://github.com/kensitho) <sub>&#64;kensitho</sub> | **0** | 0 | <sub>Port- de-Paix, Haïti</sub> |
-| 683 | [Herve Lerouge](https://github.com/Kiskeya5) <sub>&#64;Kiskeya5</sub> | **0** | 0 | <sub>8 Rue Gabart Pétion Ville Haiti</sub> |
-| 684 | [Kyky leh varye](https://github.com/kykylehvarye509) <sub>&#64;kykylehvarye509</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 685 | [ladhaiti](https://github.com/ladhaiti) <sub>&#64;ladhaiti</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 686 | [Lajan&#39;m](https://github.com/lajanm) <sub>&#64;lajanm</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 687 | [Le Pra](https://github.com/Lepra-23) <sub>&#64;Lepra-23</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 688 | [Amitie Ashley](https://github.com/linvincible) <sub>&#64;linvincible</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 689 | [kiki](https://github.com/lolalive) <sub>&#64;lolalive</sub> | **0** | 0 | <sub>haiti</sub> |
-| 690 | [Luckenley Borelus](https://github.com/luckenleyborelus-dev) <sub>&#64;luckenleyborelus-dev</sub> | **0** | 0 | <sub>HAITI</sub> |
-| 691 | [Lydigital Media &amp; Tech](https://github.com/Lydigital-Media-Tech) <sub>&#64;Lydigital-Media-Tech</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 692 | [Machannkay](https://github.com/Machannkay) <sub>&#64;Machannkay</sub> | **0** | 0 | <sub>Port-au prince, Haiti</sub> |
-| 693 | [ACADY TECH](https://github.com/makenleyachile018-hue) <sub>&#64;makenleyachile018-hue</sub> | **0** | 0 | <sub>Haiti, Ouanaminthe, Cité La lum…</sub> |
-| 694 | [Max Antoine Jean Baptiste](https://github.com/maxjeanbaptiste) <sub>&#64;maxjeanbaptiste</sub> | **0** | 0 | <sub>Petion-Ville,Haiti</sub> |
-| 695 | [Mazen](https://github.com/MazenAlAli) <sub>&#64;MazenAlAli</sub> | **0** | 0 | <sub>PAP - HAITI</sub> |
-| 696 | [MBDS HAITI](https://github.com/mbdshaiti) <sub>&#64;mbdshaiti</sub> | **0** | 0 | <sub>Port-au-Prince, HAITI</sub> |
-| 697 | [Claudel O. Jean Baptiste](https://github.com/MrClaudel) <sub>&#64;MrClaudel</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 698 | [MythShop](https://github.com/MythShop-Turnup) <sub>&#64;MythShop-Turnup</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 699 | [Neat](https://github.com/NeatApp5) <sub>&#64;NeatApp5</sub> | **0** | 0 | <sub>Route du village Marien #12, Li…</sub> |
-| 700 | [Ansito Nestor](https://github.com/nesansi47-oss) <sub>&#64;nesansi47-oss</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 701 | [Noukode](https://github.com/noukode509) <sub>&#64;noukode509</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 702 | [Okapyen](https://github.com/Okapyen) <sub>&#64;Okapyen</sub> | **0** | 0 | <sub>haiti</sub> |
-| 703 | [olivierslgb](https://github.com/olivierslgb) <sub>&#64;olivierslgb</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 704 | [anervil](https://github.com/otcloggroup-stack) <sub>&#64;otcloggroup-stack</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 705 | [papanou](https://github.com/papanou) <sub>&#64;papanou</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 706 | [Sunrise Dev](https://github.com/patriceroc) <sub>&#64;patriceroc</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 707 | [Paul-Robert Menager](https://github.com/paul-robert-menager) <sub>&#64;paul-robert-menager</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 708 | [Jean Pelard Edouard](https://github.com/Pelard) <sub>&#64;Pelard</sub> | **0** | 0 | <sub>Haiti (Port-au-Prince)</sub> |
-| 709 | [Joël Nozé](https://github.com/phajo-noel) <sub>&#64;phajo-noel</sub> | **0** | 0 | <sub>Port-au-Prince prince, Haiti</sub> |
-| 710 | [Pierre Thierry Estellon](https://github.com/PierreThierryEstellon) <sub>&#64;PierreThierryEstellon</sub> | **0** | 0 | <sub>Haiti Port-au-Prince</sub> |
-| 711 | [pointfort5](https://github.com/pointfort25) <sub>&#64;pointfort25</sub> | **0** | 0 | <sub>64 cite macena,cayemites,lahoye…</sub> |
-| 712 | [Kendly Paul](https://github.com/polohai) <sub>&#64;polohai</sub> | **0** | 0 | <sub>petion-ville, haiti</sub> |
-| 713 | [aulas](https://github.com/procritique-undiscernable) <sub>&#64;procritique-undiscernable</sub> | **0** | 0 | <sub>Ti Port-de-Paix</sub> |
-| 714 | [DEJERVIL EDNER JUNIOR](https://github.com/psychodeje34-oss) <sub>&#64;psychodeje34-oss</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 715 | [Drunkxx](https://github.com/rmarucchil-prog) <sub>&#64;rmarucchil-prog</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 716 | [Lou’Rich](https://github.com/rudenfordrucherauxlouis-code) <sub>&#64;rudenfordrucherauxlouis-code</sub> | **0** | 0 | <sub>Verrettes artibonite</sub> |
-| 717 | [Saint-Louis Ronaldo](https://github.com/Saint-Louis) <sub>&#64;Saint-Louis</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 718 | [dwayne samy](https://github.com/samsonstlouis96) <sub>&#64;samsonstlouis96</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 719 | [wilson](https://github.com/savilson) <sub>&#64;savilson</sub> | **0** | 0 | <sub>Haiti port au prince</sub> |
-| 720 | [ShaFam](https://github.com/ShalomFamily) <sub>&#64;ShalomFamily</sub> | **0** | 0 | <sub>#8, rue Shalom, Delmas 33, Port…</sub> |
-| 721 | [Sni Tech](https://github.com/sidant-bibli) <sub>&#64;sidant-bibli</sub> | **0** | 0 | <sub>P-A-P Haiti, Tabarre 23#3</sub> |
-| 722 | [Sir Kell](https://github.com/SirKell) <sub>&#64;SirKell</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 723 | [SAFARI Voyant](https://github.com/smupe) <sub>&#64;smupe</sub> | **0** | 0 | <sub>Port-au-Prince</sub> |
-| 724 | [Stanley Saint Louis](https://github.com/ssaintlouis) <sub>&#64;ssaintlouis</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 725 | [Stephano Petit-Jeune](https://github.com/StephanoPJ) <sub>&#64;StephanoPJ</sub> | **0** | 0 | <sub>Anse-a-pitres , Haiti</sub> |
-| 726 | [Steve Rosembert](https://github.com/steverosembert) <sub>&#64;steverosembert</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 727 | [Duverseau Stevenson](https://github.com/stevex07) <sub>&#64;stevex07</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 728 | [TarzanN1](https://github.com/TarzanN1) <sub>&#64;TarzanN1</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 729 | [Mackenson Alcimé](https://github.com/teachermacken-lgtm) <sub>&#64;teachermacken-lgtm</sub> | **0** | 0 | <sub>Haiti, Port au prince, Carrefou…</sub> |
-| 730 | [theAswadi](https://github.com/theAswadi) <sub>&#64;theAswadi</sub> | **0** | 0 | <sub>Port au Prince Haiti</sub> |
-| 731 | [Theocali Oscar](https://github.com/theocali) <sub>&#64;theocali</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 732 | [Sid](https://github.com/TheSid0) <sub>&#64;TheSid0</sub> | **0** | 0 | <sub>Port-au-prince</sub> |
-| 733 | [team-TID-MIC](https://github.com/TID-MIC-TEAM-2025) <sub>&#64;TID-MIC-TEAM-2025</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 734 | [Ti Kwen Pam](https://github.com/tikwenpam) <sub>&#64;tikwenpam</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 735 | [Turene Jimmy](https://github.com/TJimmycode) <sub>&#64;TJimmycode</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 736 | [Toni Charlot](https://github.com/tonicharlot) <sub>&#64;tonicharlot</sub> | **0** | 0 | <sub>Port-au-Prince, Haïti</sub> |
-| 737 | [toupremache](https://github.com/toupremache) <sub>&#64;toupremache</sub> | **0** | 0 | <sub>HAITI</sub> |
-| 738 | [Tuan Bic](https://github.com/tuanbicai) <sub>&#64;tuanbicai</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 739 | [twbarlow](https://github.com/twbarlow) <sub>&#64;twbarlow</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 740 | [UCE MTPTC](https://github.com/ucemtptc) <sub>&#64;ucemtptc</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 741 | [Wilker Dorvelus](https://github.com/ueh04) <sub>&#64;ueh04</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 742 | [Clinton Dely](https://github.com/UFAHSANTE) <sub>&#64;UFAHSANTE</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 743 | [Unkcharly](https://github.com/Unkcharly) <sub>&#64;Unkcharly</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 744 | [VaryusNoOne](https://github.com/VaryusNoOne) <sub>&#64;VaryusNoOne</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 745 | [MR SMITH](https://github.com/victormerline7-hub) <sub>&#64;victormerline7-hub</sub> | **0** | 0 | <sub>PORT-AU-PRINCE...Haiti</sub> |
-| 746 | [Anglade Ludovic](https://github.com/Virhakk) <sub>&#64;Virhakk</sub> | **0** | 0 | <sub>Port-au-Prince</sub> |
-| 747 | [Vladimyr MATHIEU](https://github.com/vmathieu) <sub>&#64;vmathieu</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
-| 748 | [watascharles](https://github.com/watascharles) <sub>&#64;watascharles</sub> | **0** | 0 | <sub>Haiti-Trou-Du-Nord</sub> |
-| 749 | [Wednand Stevens Saintil](https://github.com/Wednand) <sub>&#64;Wednand</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 750 | [SAINTYL Wiska](https://github.com/wsaintyl) <sub>&#64;wsaintyl</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 501 | [Simon Karly](https://github.com/KarlySIMON) <sub>&#64;KarlySIMON</sub> | **0** | 2 | <sub>Cap-Haitien, Haiti</sub> |
+| 502 | [Kendly Paul](https://github.com/kendly) <sub>&#64;kendly</sub> | **0** | 2 | <sub>petion-ville, haiti</sub> |
+| 503 | [JEAN BAPTISTE Mackendy](https://github.com/kendy7) <sub>&#64;kendy7</sub> | **0** | 2 | <sub>Port-au-Prince/ Haiti</sub> |
+| 504 | [John Rubens Similien](https://github.com/kingbens2007-bot) <sub>&#64;kingbens2007-bot</sub> | **0** | 2 | <sub>Port au Prince Haïti</sub> |
+| 505 | [Ralph Bathelemy](https://github.com/kliftong) <sub>&#64;kliftong</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 506 | [Ing,KMJ](https://github.com/kmj109) <sub>&#64;kmj109</sub> | **0** | 2 | <sub>Ouanaminthe, Nord-Est, Haiti</sub> |
+| 507 | [Dajilique Wesley](https://github.com/LilBooda) <sub>&#64;LilBooda</sub> | **0** | 2 | <sub>Hinche</sub> |
+| 508 | [Louis Jacques Lebrun](https://github.com/lojale) <sub>&#64;lojale</sub> | **0** | 2 | <sub>Port-au-Prince, Haiti</sub> |
+| 509 | [Mais Saúde Conecta](https://github.com/maissaudecadu) <sub>&#64;maissaudecadu</sub> | **0** | 2 | <sub>Av. Haiti, 450, Jardim das Amér…</sub> |
+| 510 | [max F.](https://github.com/maxilvient) <sub>&#64;maxilvient</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 511 | [MELSE NAYTHER](https://github.com/MelseDigitalShop) <sub>&#64;MelseDigitalShop</sub> | **0** | 2 | <sub>Port au prince, haiti</sub> |
+| 512 | [MrI&#95;Phone.Repair](https://github.com/MrICode509) <sub>&#64;MrICode509</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 513 | [Jonathan Dorcelus](https://github.com/nathanDor) <sub>&#64;nathanDor</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 514 | [Nebin CIVIL](https://github.com/ncivil) <sub>&#64;ncivil</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 515 | [Nerdwar3](https://github.com/Nerdwar3) <sub>&#64;Nerdwar3</sub> | **0** | 2 | <sub>haiti</sub> |
+| 516 | [Nicolas Braun](https://github.com/nicobraun) <sub>&#64;nicobraun</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 517 | [Oliver Apollon](https://github.com/oliver509) <sub>&#64;oliver509</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 518 | [Love Randy Bonnet](https://github.com/RandyTech360) <sub>&#64;RandyTech360</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 519 | [Chokadze](https://github.com/rekeon) <sub>&#64;rekeon</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 520 | [Roosvelt Montiney](https://github.com/roosevelt85) <sub>&#64;roosevelt85</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 521 | [Samuel JULES](https://github.com/samyy121104) <sub>&#64;samyy121104</sub> | **0** | 2 | <sub>Jacmel,Haiti</sub> |
+| 522 | [Suprespirimus](https://github.com/suprespirimusunblocking) <sub>&#64;suprespirimusunblocking</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 523 | [Rachou](https://github.com/SuyRach) <sub>&#64;SuyRach</sub> | **0** | 2 | <sub>Haiti</sub> |
+| 524 | [TchenleySD06](https://github.com/TchenleySD06) <sub>&#64;TchenleySD06</sub> | **0** | 2 | <sub>Jacmel, Haiti</sub> |
+| 525 | [Thompson Emmaus Georges](https://github.com/thompsonemmaus) <sub>&#64;thompsonemmaus</sub> | **0** | 2 | <sub>Port-au-Prince</sub> |
+| 526 | [Wawensky99](https://github.com/Wawensky99) <sub>&#64;Wawensky99</sub> | **0** | 2 | <sub>Delmas 83, Haiti</sub> |
+| 527 | [WILLEMS NOEL](https://github.com/willemsnoel21) <sub>&#64;willemsnoel21</sub> | **0** | 2 | <sub>HAITI</sub> |
+| 528 | [Oulbadam Jean](https://github.com/adamjblaise) <sub>&#64;adamjblaise</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 529 | [Alain Mercius](https://github.com/alainmercius) <sub>&#64;alainmercius</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 530 | [Samuel Paul ALCE](https://github.com/alcesamuelpaul) <sub>&#64;alcesamuelpaul</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 531 | [Alexandre jonas](https://github.com/alexandrecharles-cyber) <sub>&#64;alexandrecharles-cyber</sub> | **0** | 1 | <sub>Port au Prince, Haïti</sub> |
+| 532 | [AWOBAZ LLC](https://github.com/awobazllc) <sub>&#64;awobazllc</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 533 | [Ayititech](https://github.com/ayititech-droid) <sub>&#64;ayititech-droid</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 534 | [Louis Benson Pierrot](https://github.com/B-f-ma) <sub>&#64;B-f-ma</sub> | **0** | 1 | <sub>Haiti 🇭🇹</sub> |
+| 535 | [Bayneri Louis](https://github.com/bayneri-zz) <sub>&#64;bayneri-zz</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
+| 536 | [MEFHaiti](https://github.com/beauharnais77) <sub>&#64;beauharnais77</sub> | **0** | 1 | <sub>5 ave charles sumner Port au Pr…</sub> |
+| 537 | [bekervincent](https://github.com/bekervincent) <sub>&#64;bekervincent</sub> | **0** | 1 | <sub>64 cite macena,cayemites,lahoye…</sub> |
+| 538 | [Chrisling Bijoux](https://github.com/bijouxchrisling63-sudo) <sub>&#64;bijouxchrisling63-sudo</sub> | **0** | 1 | <sub>sud,cayes,Haiti</sub> |
+| 539 | [Bouyon Teknolojik](https://github.com/Bouyonteknolojik) <sub>&#64;Bouyonteknolojik</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 540 | [BoyerEdrice](https://github.com/BoyerEdrice) <sub>&#64;BoyerEdrice</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 541 | [Honey.bee](https://github.com/cardenioedson57-coder) <sub>&#64;cardenioedson57-coder</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 542 | [Nicolas Carl C. J.](https://github.com/Carl-Ken) <sub>&#64;Carl-Ken</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 543 | [Georges Andy RENÉ](https://github.com/casena76) <sub>&#64;casena76</sub> | **0** | 1 | <sub>Port-au-Prince Haiti</sub> |
+| 544 | [Chris Chérubin](https://github.com/cncherubin) <sub>&#64;cncherubin</sub> | **0** | 1 | <sub>Port-au-Prince</sub> |
+| 545 | [Kadhaffi MacArthur DELINOIS](https://github.com/Cobrapacedel) <sub>&#64;Cobrapacedel</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 546 | [COMPETENCE](https://github.com/CSSHaiti) <sub>&#64;CSSHaiti</sub> | **0** | 1 | <sub>1, rue Vilaire, Bicentenaire, P…</sub> |
+| 547 | [Davidson Aurestyl](https://github.com/davee509) <sub>&#64;davee509</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 548 | [Deb](https://github.com/deboratemma) <sub>&#64;deboratemma</sub> | **0** | 1 | <sub>port-au-prince Haiti</sub> |
+| 549 | [Didier Ambroise](https://github.com/didier2309) <sub>&#64;didier2309</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
+| 550 | [Djeena](https://github.com/Djeena) <sub>&#64;Djeena</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 551 | [École Évangélique Baptiste Des Orangers](https://github.com/ecolebaptistedesorangers-design) <sub>&#64;ecolebaptistedesorangers-design</sub> | **0** | 1 | <sub>Jacmel-Haiti</sub> |
+| 552 | [Benson Junior François](https://github.com/erwin509) <sub>&#64;erwin509</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 553 | [Evens Emmanuel](https://github.com/Evens-Emmanuel) <sub>&#64;Evens-Emmanuel</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 554 | [deja voo](https://github.com/famous77) <sub>&#64;famous77</sub> | **0** | 1 | <sub>port au prince</sub> |
+| 555 | [Fito Damour](https://github.com/fdstrategy) <sub>&#64;fdstrategy</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 556 | [fernandothomas776-a11y](https://github.com/fernandothomas776-a11y) <sub>&#64;fernandothomas776-a11y</sub> | **0** | 1 | <sub>Port au prince</sub> |
+| 557 | [Chadraque François](https://github.com/francoishadrac) <sub>&#64;francoishadrac</sub> | **0** | 1 | <sub>Portel, 4eme Cayes, Haiti.</sub> |
+| 558 | [Detlef Alexandre](https://github.com/FUAR07) <sub>&#64;FUAR07</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 559 | [Saintilma Derna](https://github.com/gntc12) <sub>&#64;gntc12</sub> | **0** | 1 | <sub>Port-au-Prince Haïti, annexe Ca…</sub> |
+| 560 | [Groupe d&#39;action integree et solidaire p…](https://github.com/Graisodd24) <sub>&#64;Graisodd24</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 561 | [Gregory Henderson Lefruit](https://github.com/gregoryhendersonlefruit9-netizen) <sub>&#64;gregoryhendersonlefruit9-netizen</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 562 | [InnovAction](https://github.com/groupe-innovaction) <sub>&#64;groupe-innovaction</sub> | **0** | 1 | <sub>port-au-prince,haiti</sub> |
+| 563 | [Hans Francois](https://github.com/hansfrancois70) <sub>&#64;hansfrancois70</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 564 | [Harold](https://github.com/hnarcisse2) <sub>&#64;hnarcisse2</sub> | **0** | 1 | <sub>Port au Prince, Haiti</sub> |
+| 565 | [Horley Houssenda Marc](https://github.com/Horley07) <sub>&#64;Horley07</sub> | **0** | 1 | <sub>Port au Prince / Port au Prince</sub> |
+| 566 | [Michée DAUDIER](https://github.com/IngDaudier) <sub>&#64;IngDaudier</sub> | **0** | 1 | <sub>Port-au-prince, HT</sub> |
+| 567 | [James Arbaugh](https://github.com/jarbaugh) <sub>&#64;jarbaugh</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 568 | [Jay](https://github.com/jaydesignhaiti) <sub>&#64;jaydesignhaiti</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 569 | [Jean francois joubert](https://github.com/Jeanfrancoisjoubert) <sub>&#64;Jeanfrancoisjoubert</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 570 | [affection](https://github.com/jimputer) <sub>&#64;jimputer</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 571 | [joacoxz24](https://github.com/joacoxz24) <sub>&#64;joacoxz24</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 572 | [Yves](https://github.com/jogady) <sub>&#64;jogady</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
+| 573 | [Josias Raphael](https://github.com/josirap) <sub>&#64;josirap</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 574 | [Josue Louissaint](https://github.com/josuelouissaint) <sub>&#64;josuelouissaint</sub> | **0** | 1 | <sub>Port-au-Prince, HAITI</sub> |
+| 575 | [Junior BAPTISTE](https://github.com/Juniorbaptiste4856) <sub>&#64;Juniorbaptiste4856</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 576 | [JW Apple Store](https://github.com/JW-250-Cell) <sub>&#64;JW-250-Cell</sub> | **0** | 1 | <sub>14 Rue Saint Joseph Arcahaie Ha…</sub> |
+| 577 | [Kapwa](https://github.com/Kapwa05) <sub>&#64;Kapwa05</sub> | **0** | 1 | <sub>CAP-HAITIEN HAITI</sub> |
+| 578 | [Kouzen](https://github.com/kouzen-sikse) <sub>&#64;kouzen-sikse</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 579 | [Frederique Luigie](https://github.com/luigiefrede) <sub>&#64;luigiefrede</sub> | **0** | 1 | <sub>haiti port au prince</sub> |
+| 580 | [Mardoche](https://github.com/mardochedev) <sub>&#64;mardochedev</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 581 | [Mackendy Cerizier](https://github.com/mcerizier) <sub>&#64;mcerizier</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 582 | [medroityoukenson](https://github.com/medroityoukenson) <sub>&#64;medroityoukenson</sub> | **0** | 1 | <sub>Aquin sud Haïti</sub> |
+| 583 | [Mega Truslee](https://github.com/MEGATRUSLEE) <sub>&#64;MEGATRUSLEE</sub> | **0** | 1 | <sub>haiti</sub> |
+| 584 | [Mike](https://github.com/mike1234423) <sub>&#64;mike1234423</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 585 | [Cesar Christian](https://github.com/mistemist) <sub>&#64;mistemist</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 586 | [Macceau Marcelin](https://github.com/mmarcelin) <sub>&#64;mmarcelin</sub> | **0** | 1 | <sub>Delmas 66, Banj Port-au-prince…</sub> |
+| 587 | [Eberson Jean](https://github.com/mrcode1-sys) <sub>&#64;mrcode1-sys</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 588 | [Descollines Henry](https://github.com/Mrhenrytech) <sub>&#64;Mrhenrytech</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 589 | [Mr Ken](https://github.com/MrKen271997) <sub>&#64;MrKen271997</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 590 | [Yaroslav Grigoriev](https://github.com/MsYfik2D) <sub>&#64;MsYfik2D</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 591 | [Othniel Etienne](https://github.com/mxothniel) <sub>&#64;mxothniel</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 592 | [Cineusneyeddjy](https://github.com/neyeddjycineus) <sub>&#64;neyeddjycineus</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 593 | [Amstyl Polycarpe](https://github.com/polycar-pe) <sub>&#64;polycar-pe</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 594 | [Dios&#95;querer](https://github.com/Quoridon) <sub>&#64;Quoridon</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 595 | [Radio Caraibes](https://github.com/radiocaraibes) <sub>&#64;radiocaraibes</sub> | **0** | 1 | <sub>Port Au Prince</sub> |
+| 596 | [rapadds](https://github.com/rapadds) <sub>&#64;rapadds</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 597 | [Freédéric Florville](https://github.com/Rikymarley) <sub>&#64;Rikymarley</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 598 | [Roderson](https://github.com/Roderson) <sub>&#64;Roderson</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 599 | [SABAB509](https://github.com/SABAB509) <sub>&#64;SABAB509</sub> | **0** | 1 | <sub>Port-au-Prince</sub> |
+| 600 | [Schnieder Odius Culceus](https://github.com/schniederodiusculceus) <sub>&#64;schniederodiusculceus</sub> | **0** | 1 | <sub>Artibonite</sub> |
+| 601 | [Sean Dave](https://github.com/seandave89) <sub>&#64;seandave89</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 602 | [Sebastien Wood Etienne](https://github.com/Sebyht) <sub>&#64;Sebyht</sub> | **0** | 1 | <sub>Carrefour, Port-Au-Prince, Haiti</sub> |
+| 603 | [Shekinah CHEVALIER](https://github.com/shekinahchevalier-web) <sub>&#64;shekinahchevalier-web</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 604 | [Sky-digital](https://github.com/Sky-digitalht) <sub>&#64;Sky-digitalht</sub> | **0** | 1 | <sub>Cap-Haïtien, Haïti</sub> |
+| 605 | [Marcelin Espayder](https://github.com/spayke) <sub>&#64;spayke</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 606 | [Sylmène Jean ANICET](https://github.com/sylmene-ai) <sub>&#64;sylmene-ai</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 607 | [Geffrard Lovenson](https://github.com/Tekno-G) <sub>&#64;Tekno-G</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 608 | [Thomas Gabrielle](https://github.com/tgabrielle) <sub>&#64;tgabrielle</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 609 | [THERA Carl-Hens](https://github.com/thca) <sub>&#64;thca</sub> | **0** | 1 | <sub>Port-au-Prince, Haiti</sub> |
+| 610 | [TIMOTHEE Emmanuel Schneider Fansito](https://github.com/timocode76) <sub>&#64;timocode76</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 611 | [Tom Marc Edouard Sampeur](https://github.com/tommmy-pngAI) <sub>&#64;tommmy-pngAI</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 612 | [LyTechno](https://github.com/Tracky-beatz) <sub>&#64;Tracky-beatz</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 613 | [Trofort Mardochée](https://github.com/trofort509) <sub>&#64;trofort509</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 614 | [Vladimir Grothendieck](https://github.com/vladimirgrothendieck) <sub>&#64;vladimirgrothendieck</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 615 | [joseph wesley](https://github.com/Wesley-joseph) <sub>&#64;Wesley-joseph</sub> | **0** | 1 | <sub>haiti</sub> |
+| 616 | [Wildy Jean](https://github.com/wildyjean) <sub>&#64;wildyjean</sub> | **0** | 1 | <sub>Fort-Liberte, Haiti</sub> |
+| 617 | [Woodjamesly](https://github.com/Woodjamesly) <sub>&#64;Woodjamesly</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 618 | [Abdi](https://github.com/Yadah-Yahweh) <sub>&#64;Yadah-Yahweh</sub> | **0** | 1 | <sub>Haiti</sub> |
+| 619 | [Yvon PIERRE](https://github.com/Yvon57) <sub>&#64;Yvon57</sub> | **0** | 1 | <sub>Lascahobas, Haiti</sub> |
+| 620 | [Jude](https://github.com/9jg6nc94c9-wq) <sub>&#64;9jg6nc94c9-wq</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 621 | [Adelson DESIR](https://github.com/adelrich) <sub>&#64;adelrich</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 622 | [Ann-lite](https://github.com/Ann-Lite-Platform) <sub>&#64;Ann-Lite-Platform</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 623 | [aptechtechnologie](https://github.com/aptechtechnologie) <sub>&#64;aptechtechnologie</sub> | **0** | 0 | <sub>haiti/rue25F:8h:AM/10h:PM</sub> |
+| 624 | [noxarmin](https://github.com/armintheg) <sub>&#64;armintheg</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 625 | [Mayard valdy Vital](https://github.com/astarstrike) <sub>&#64;astarstrike</sub> | **0** | 0 | <sub>Simon 0, Port-au-prince, ouest,…</sub> |
+| 626 | [ATHANAS ROGENE ROMY](https://github.com/Athanas111) <sub>&#64;Athanas111</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 627 | [JosA](https://github.com/Audeva) <sub>&#64;Audeva</sub> | **0** | 0 | <sub>Port au prince</sub> |
+| 628 | [Belsab lodge](https://github.com/belsablodge) <sub>&#64;belsablodge</sub> | **0** | 0 | <sub>Cacor Sud Haiti</sub> |
+| 629 | [Benoît Robenson](https://github.com/BenoitRb) <sub>&#64;BenoitRb</sub> | **0** | 0 | <sub>Cap-Haïtien</sub> |
+| 630 | [Benjaminel Scaide](https://github.com/BenSkyd) <sub>&#64;BenSkyd</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 631 | [Berkens](https://github.com/berkendorestant) <sub>&#64;berkendorestant</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 632 | [Hans Be](https://github.com/bhansmichel) <sub>&#64;bhansmichel</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 633 | [Ben-Jacques](https://github.com/bjpetithomme) <sub>&#64;bjpetithomme</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 634 | [Zig Investment](https://github.com/bousanm) <sub>&#64;bousanm</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 635 | [Livenson-NICOLAS](https://github.com/Build-IA) <sub>&#64;Build-IA</sub> | **0** | 0 | <sub>Port-au-Prince, Haïti</sub> |
+| 636 | [Becker PIERRE-LOUIS](https://github.com/CallMeBeckz) <sub>&#64;CallMeBeckz</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 637 | [Carel Pedre](https://github.com/carelam) <sub>&#64;carelam</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 638 | [Carl Lafontant Anapronet](https://github.com/CarlLafontant) <sub>&#64;CarlLafontant</sub> | **0** | 0 | <sub>HAITI</sub> |
+| 639 | [Clasher](https://github.com/Charles-re) <sub>&#64;Charles-re</sub> | **0** | 0 | <sub>#13ruelle Nazareth, Gonaïves, H…</sub> |
+| 640 | [Anne-Christine Lacombe](https://github.com/Christine-lacombe) <sub>&#64;Christine-lacombe</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 641 | [creforgehaiti-cloud](https://github.com/creforgehaiti-cloud) <sub>&#64;creforgehaiti-cloud</sub> | **0** | 0 | <sub>Cap-Haitien, Haiti</sub> |
+| 642 | [Croimet](https://github.com/Croimet) <sub>&#64;Croimet</sub> | **0** | 0 | <sub>Delmas, Port-au-Prince, Haiti</sub> |
+| 643 | [Danhack](https://github.com/Danprog99) <sub>&#64;Danprog99</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 644 | [David Bissainthe](https://github.com/dbissainthe) <sub>&#64;dbissainthe</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 645 | [DeepXLab](https://github.com/deepxlab) <sub>&#64;deepxlab</sub> | **0** | 0 | <sub>Port au Prince Haiti</sub> |
+| 646 | [Guilnet Danjour](https://github.com/dguilnet509) <sub>&#64;dguilnet509</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 647 | [Jacksony Jean-noel](https://github.com/DJMLops) <sub>&#64;DJMLops</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 648 | [dlouisjeune](https://github.com/dlouisjeune) <sub>&#64;dlouisjeune</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 649 | [Dophs](https://github.com/Dophs) <sub>&#64;Dophs</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 650 | [Dubr509](https://github.com/dubr509-sys0916) <sub>&#64;dubr509-sys0916</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 651 | [dxdiag007](https://github.com/dxdiag007) <sub>&#64;dxdiag007</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 652 | [Ezechias Caillot](https://github.com/Ecaillot) <sub>&#64;Ecaillot</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 653 | [Elaine](https://github.com/elaineHaiti) <sub>&#64;elaineHaiti</sub> | **0** | 0 | <sub>Port au Prince, Haiti</sub> |
+| 654 | [Saint-Jean Marc-Evenort](https://github.com/Evenort12) <sub>&#64;Evenort12</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 655 | [FAST &amp; MORE](https://github.com/fastnmore) <sub>&#64;fastnmore</sub> | **0** | 0 | <sub>Petion-ville, Haiti</sub> |
+| 656 | [Rezo Mapou](https://github.com/fatraselo) <sub>&#64;fatraselo</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 657 | [Felix Duvelson](https://github.com/fduvelson) <sub>&#64;fduvelson</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 658 | [Frantz-Lee Jean-Pierre](https://github.com/frantzlee44-dev) <sub>&#64;frantzlee44-dev</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 659 | [Gérald Cassis](https://github.com/gaade) <sub>&#64;gaade</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 660 | [LAURORE Gascov](https://github.com/gaslau) <sub>&#64;gaslau</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 661 | [Gerlin](https://github.com/Gerlin007) <sub>&#64;Gerlin007</sub> | **0** | 0 | <sub>Les Cayes, Haiti</sub> |
+| 662 | [Fortune Gregory](https://github.com/gfortune) <sub>&#64;gfortune</sub> | **0** | 0 | <sub>HAITI</sub> |
+| 663 | [данила](https://github.com/gh-heret1c) <sub>&#64;gh-heret1c</sub> | **0** | 0 | <sub>Гаити</sub> |
+| 664 | [Jeff Blanc](https://github.com/globalpromohaiti) <sub>&#64;globalpromohaiti</sub> | **0** | 0 | <sub>Haiti/Delmas</sub> |
+| 665 | [Genel MILEROSE](https://github.com/gmilerose) <sub>&#64;gmilerose</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 666 | [Henderson CONSTANT](https://github.com/hendersonconstant) <sub>&#64;hendersonconstant</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 667 | [Harry Lindor](https://github.com/hlindor-sys) <sub>&#64;hlindor-sys</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 668 | [Hyperscoder](https://github.com/Hyperscoder) <sub>&#64;Hyperscoder</sub> | **0** | 0 | <sub>Liancourt , Artibonite,Haiti</sub> |
+| 669 | [IBC Express Shipping](https://github.com/ibcexpress) <sub>&#64;ibcexpress</sub> | **0** | 0 | <sub>PaP, Haiti</sub> |
+| 670 | [ing-Lewis](https://github.com/ing-Lewis) <sub>&#64;ing-Lewis</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 671 | [Insidenss Group](https://github.com/InsidenssGroup) <sub>&#64;InsidenssGroup</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 672 | [Peterson](https://github.com/jeanlouispeterson72-code) <sub>&#64;jeanlouispeterson72-code</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 673 | [Jefferson Jean-Claude](https://github.com/JeffDev20) <sub>&#64;JeffDev20</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 674 | [Jephte Cadet](https://github.com/jephtecadet) <sub>&#64;jephtecadet</sub> | **0** | 0 | <sub>Cap-Haïtien, Haïti</sub> |
+| 675 | [Judelyn EUGENE](https://github.com/jeugene04) <sub>&#64;jeugene04</sub> | **0** | 0 | <sub>Cap-haitien, Haiti</sub> |
+| 676 | [Julien Madanessa Noldine Jezeka](https://github.com/JMadanessa) <sub>&#64;JMadanessa</sub> | **0** | 0 | <sub>Port au Prince</sub> |
+| 677 | [Jones Reginald](https://github.com/jonesrejinald-afk) <sub>&#64;jonesrejinald-afk</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 678 | [Jordan Esdras Guillaume](https://github.com/jordarocky) <sub>&#64;jordarocky</sub> | **0** | 0 | <sub>Port-au-Prince, Haïti.</sub> |
+| 679 | [jouly-joseph](https://github.com/jouly-joseph) <sub>&#64;jouly-joseph</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 680 | [Reginal JEAN](https://github.com/jreginal090) <sub>&#64;jreginal090</sub> | **0** | 0 | <sub>Delmas 83, HAITI</sub> |
+| 681 | [Uriel Kavadasky Marseille](https://github.com/K21r9e12MKavadasky123) <sub>&#64;K21r9e12MKavadasky123</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 682 | [Kendy Skivenlo Jean Mary](https://github.com/KendyCrush) <sub>&#64;KendyCrush</sub> | **0** | 0 | <sub>Port-au-Prince (haiti)</sub> |
+| 683 | [Kens Chery](https://github.com/Kenschery) <sub>&#64;Kenschery</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 684 | [kensitho](https://github.com/kensitho) <sub>&#64;kensitho</sub> | **0** | 0 | <sub>Port- de-Paix, Haïti</sub> |
+| 685 | [Herve Lerouge](https://github.com/Kiskeya5) <sub>&#64;Kiskeya5</sub> | **0** | 0 | <sub>8 Rue Gabart Pétion Ville Haiti</sub> |
+| 686 | [Kyky leh varye](https://github.com/kykylehvarye509) <sub>&#64;kykylehvarye509</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 687 | [ladhaiti](https://github.com/ladhaiti) <sub>&#64;ladhaiti</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 688 | [Lajan&#39;m](https://github.com/lajanm) <sub>&#64;lajanm</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 689 | [Le Pra](https://github.com/Lepra-23) <sub>&#64;Lepra-23</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 690 | [Amitie Ashley](https://github.com/linvincible) <sub>&#64;linvincible</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 691 | [kiki](https://github.com/lolalive) <sub>&#64;lolalive</sub> | **0** | 0 | <sub>haiti</sub> |
+| 692 | [Luckenley Borelus](https://github.com/luckenleyborelus-dev) <sub>&#64;luckenleyborelus-dev</sub> | **0** | 0 | <sub>HAITI</sub> |
+| 693 | [Lydigital Media &amp; Tech](https://github.com/Lydigital-Media-Tech) <sub>&#64;Lydigital-Media-Tech</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 694 | [Machannkay](https://github.com/Machannkay) <sub>&#64;Machannkay</sub> | **0** | 0 | <sub>Port-au prince, Haiti</sub> |
+| 695 | [ACADY TECH](https://github.com/makenleyachile018-hue) <sub>&#64;makenleyachile018-hue</sub> | **0** | 0 | <sub>Haiti, Ouanaminthe, Cité La lum…</sub> |
+| 696 | [Max Antoine Jean Baptiste](https://github.com/maxjeanbaptiste) <sub>&#64;maxjeanbaptiste</sub> | **0** | 0 | <sub>Petion-Ville,Haiti</sub> |
+| 697 | [Mazen](https://github.com/MazenAlAli) <sub>&#64;MazenAlAli</sub> | **0** | 0 | <sub>PAP - HAITI</sub> |
+| 698 | [MBDS HAITI](https://github.com/mbdshaiti) <sub>&#64;mbdshaiti</sub> | **0** | 0 | <sub>Port-au-Prince, HAITI</sub> |
+| 699 | [Claudel O. Jean Baptiste](https://github.com/MrClaudel) <sub>&#64;MrClaudel</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 700 | [MythShop](https://github.com/MythShop-Turnup) <sub>&#64;MythShop-Turnup</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 701 | [Neat](https://github.com/NeatApp5) <sub>&#64;NeatApp5</sub> | **0** | 0 | <sub>Route du village Marien #12, Li…</sub> |
+| 702 | [Ansito Nestor](https://github.com/nesansi47-oss) <sub>&#64;nesansi47-oss</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 703 | [Noukode](https://github.com/noukode509) <sub>&#64;noukode509</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 704 | [Okapyen](https://github.com/Okapyen) <sub>&#64;Okapyen</sub> | **0** | 0 | <sub>haiti</sub> |
+| 705 | [olivierslgb](https://github.com/olivierslgb) <sub>&#64;olivierslgb</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 706 | [anervil](https://github.com/otcloggroup-stack) <sub>&#64;otcloggroup-stack</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 707 | [papanou](https://github.com/papanou) <sub>&#64;papanou</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 708 | [Sunrise Dev](https://github.com/patriceroc) <sub>&#64;patriceroc</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 709 | [Paul-Robert Menager](https://github.com/paul-robert-menager) <sub>&#64;paul-robert-menager</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 710 | [Jean Pelard Edouard](https://github.com/Pelard) <sub>&#64;Pelard</sub> | **0** | 0 | <sub>Haiti (Port-au-Prince)</sub> |
+| 711 | [Joël Nozé](https://github.com/phajo-noel) <sub>&#64;phajo-noel</sub> | **0** | 0 | <sub>Port-au-Prince prince, Haiti</sub> |
+| 712 | [Pierre Thierry Estellon](https://github.com/PierreThierryEstellon) <sub>&#64;PierreThierryEstellon</sub> | **0** | 0 | <sub>Haiti Port-au-Prince</sub> |
+| 713 | [pointfort5](https://github.com/pointfort25) <sub>&#64;pointfort25</sub> | **0** | 0 | <sub>64 cite macena,cayemites,lahoye…</sub> |
+| 714 | [Kendly Paul](https://github.com/polohai) <sub>&#64;polohai</sub> | **0** | 0 | <sub>petion-ville, haiti</sub> |
+| 715 | [aulas](https://github.com/procritique-undiscernable) <sub>&#64;procritique-undiscernable</sub> | **0** | 0 | <sub>Ti Port-de-Paix</sub> |
+| 716 | [DEJERVIL EDNER JUNIOR](https://github.com/psychodeje34-oss) <sub>&#64;psychodeje34-oss</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 717 | [Drunkxx](https://github.com/rmarucchil-prog) <sub>&#64;rmarucchil-prog</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 718 | [Lou’Rich](https://github.com/rudenfordrucherauxlouis-code) <sub>&#64;rudenfordrucherauxlouis-code</sub> | **0** | 0 | <sub>Verrettes artibonite</sub> |
+| 719 | [Saint-Louis Ronaldo](https://github.com/Saint-Louis) <sub>&#64;Saint-Louis</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 720 | [dwayne samy](https://github.com/samsonstlouis96) <sub>&#64;samsonstlouis96</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 721 | [wilson](https://github.com/savilson) <sub>&#64;savilson</sub> | **0** | 0 | <sub>Haiti port au prince</sub> |
+| 722 | [ShaFam](https://github.com/ShalomFamily) <sub>&#64;ShalomFamily</sub> | **0** | 0 | <sub>#8, rue Shalom, Delmas 33, Port…</sub> |
+| 723 | [Sni Tech](https://github.com/sidant-bibli) <sub>&#64;sidant-bibli</sub> | **0** | 0 | <sub>P-A-P Haiti, Tabarre 23#3</sub> |
+| 724 | [Sir Kell](https://github.com/SirKell) <sub>&#64;SirKell</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 725 | [SAFARI Voyant](https://github.com/smupe) <sub>&#64;smupe</sub> | **0** | 0 | <sub>Port-au-Prince</sub> |
+| 726 | [Stanley Saint Louis](https://github.com/ssaintlouis) <sub>&#64;ssaintlouis</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 727 | [Stephano Petit-Jeune](https://github.com/StephanoPJ) <sub>&#64;StephanoPJ</sub> | **0** | 0 | <sub>Anse-a-pitres , Haiti</sub> |
+| 728 | [Steve Rosembert](https://github.com/steverosembert) <sub>&#64;steverosembert</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 729 | [Duverseau Stevenson](https://github.com/stevex07) <sub>&#64;stevex07</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 730 | [TarzanN1](https://github.com/TarzanN1) <sub>&#64;TarzanN1</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 731 | [Mackenson Alcimé](https://github.com/teachermacken-lgtm) <sub>&#64;teachermacken-lgtm</sub> | **0** | 0 | <sub>Haiti, Port au prince, Carrefou…</sub> |
+| 732 | [theAswadi](https://github.com/theAswadi) <sub>&#64;theAswadi</sub> | **0** | 0 | <sub>Port au Prince Haiti</sub> |
+| 733 | [Theocali Oscar](https://github.com/theocali) <sub>&#64;theocali</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 734 | [Sid](https://github.com/TheSid0) <sub>&#64;TheSid0</sub> | **0** | 0 | <sub>Port-au-prince</sub> |
+| 735 | [team-TID-MIC](https://github.com/TID-MIC-TEAM-2025) <sub>&#64;TID-MIC-TEAM-2025</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 736 | [Ti Kwen Pam](https://github.com/tikwenpam) <sub>&#64;tikwenpam</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 737 | [Turene Jimmy](https://github.com/TJimmycode) <sub>&#64;TJimmycode</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 738 | [Toni Charlot](https://github.com/tonicharlot) <sub>&#64;tonicharlot</sub> | **0** | 0 | <sub>Port-au-Prince, Haïti</sub> |
+| 739 | [toupremache](https://github.com/toupremache) <sub>&#64;toupremache</sub> | **0** | 0 | <sub>HAITI</sub> |
+| 740 | [Tuan Bic](https://github.com/tuanbicai) <sub>&#64;tuanbicai</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 741 | [twbarlow](https://github.com/twbarlow) <sub>&#64;twbarlow</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 742 | [UCE MTPTC](https://github.com/ucemtptc) <sub>&#64;ucemtptc</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 743 | [Wilker Dorvelus](https://github.com/ueh04) <sub>&#64;ueh04</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 744 | [Clinton Dely](https://github.com/UFAHSANTE) <sub>&#64;UFAHSANTE</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 745 | [Unkcharly](https://github.com/Unkcharly) <sub>&#64;Unkcharly</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 746 | [VaryusNoOne](https://github.com/VaryusNoOne) <sub>&#64;VaryusNoOne</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 747 | [MR SMITH](https://github.com/victormerline7-hub) <sub>&#64;victormerline7-hub</sub> | **0** | 0 | <sub>PORT-AU-PRINCE...Haiti</sub> |
+| 748 | [Anglade Ludovic](https://github.com/Virhakk) <sub>&#64;Virhakk</sub> | **0** | 0 | <sub>Port-au-Prince</sub> |
+| 749 | [Vladimyr MATHIEU](https://github.com/vmathieu) <sub>&#64;vmathieu</sub> | **0** | 0 | <sub>Port-au-Prince, Haiti</sub> |
+| 750 | [watascharles](https://github.com/watascharles) <sub>&#64;watascharles</sub> | **0** | 0 | <sub>Haiti-Trou-Du-Nord</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 751–755</b></summary>
+<summary><b>Ranks 751–757</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Dorteluswidley](https://github.com/Wwidleydortelus) <sub>&#64;Wwidleydortelus</sub> | **0** | 0 | <sub>Gonaïves</sub> |
-| 752 | [Elifenne Eliasin](https://github.com/Y13231) <sub>&#64;Y13231</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 753 | [Yvenock Alcide](https://github.com/yvenockalcide) <sub>&#64;yvenockalcide</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 754 | [zacketi](https://github.com/zacketi) <sub>&#64;zacketi</sub> | **0** | 0 | <sub>Haiti</sub> |
-| 755 | [Zylotechno](https://github.com/Zylotechno) <sub>&#64;Zylotechno</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 751 | [Wednand Stevens Saintil](https://github.com/Wednand) <sub>&#64;Wednand</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 752 | [SAINTYL Wiska](https://github.com/wsaintyl) <sub>&#64;wsaintyl</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 753 | [Dorteluswidley](https://github.com/Wwidleydortelus) <sub>&#64;Wwidleydortelus</sub> | **0** | 0 | <sub>Gonaïves</sub> |
+| 754 | [Elifenne Eliasin](https://github.com/Y13231) <sub>&#64;Y13231</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 755 | [Yvenock Alcide](https://github.com/yvenockalcide) <sub>&#64;yvenockalcide</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 756 | [zacketi](https://github.com/zacketi) <sub>&#64;zacketi</sub> | **0** | 0 | <sub>Haiti</sub> |
+| 757 | [Zylotechno](https://github.com/Zylotechno) <sub>&#64;Zylotechno</sub> | **0** | 0 | <sub>Haiti</sub> |
 
 </details>
 
@@ -1435,7 +1437,7 @@
 | Gonaïves | 3 | ▎ | #48 <a href="https://github.com/midjens">&#64;midjens</a> |
 | Carrefour | 3 | ▎ | #329 <a href="https://github.com/Rithlerlaguerre">&#64;Rithlerlaguerre</a> |
 | Port au Prince Haiti | 3 | ▎ | #362 <a href="https://github.com/pharmart">&#64;pharmart</a> |
-| 64 cite macena | 3 | ▎ | #428 <a href="https://github.com/pointfort5">&#64;pointfort5</a> |
+| 64 cite macena | 3 | ▎ | #429 <a href="https://github.com/pointfort5">&#64;pointfort5</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1446,8 +1448,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 755 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 33 of 92 in round 1.
+- Organizations are excluded. 757 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 36 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

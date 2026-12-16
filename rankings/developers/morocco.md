@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -794,20 +794,20 @@
 | 160 | [Amilemia](https://github.com/amilemia) <sub>&#64;amilemia</sub> | **188** | 27 | <sub>Kenitra</sub> |
 | 161 | [Hadar Asmaa](https://github.com/H-Asmaa) <sub>&#64;H-Asmaa</sub> | **187** | 31 | <sub>Morocco</sub> |
 | 162 | [Soufian](https://github.com/soufianboukir) <sub>&#64;soufianboukir</sub> | **185** | 16 | <sub>Tiznit, Morocco</sub> |
-| 163 | [SAIF003](https://github.com/saifeddineelhanoune) <sub>&#64;saifeddineelhanoune</sub> | **184** | 37 | <sub>CASABLANCA, MA</sub> |
-| 164 | [Mustapha Ben Daoud Barki](https://github.com/barkinet) <sub>&#64;barkinet</sub> | **183** | 1,266 | <sub>Morocco</sub> |
+| 163 | [Mustapha Ben Daoud Barki](https://github.com/barkinet) <sub>&#64;barkinet</sub> | **183** | 1,266 | <sub>Morocco</sub> |
+| 164 | [SAIF003](https://github.com/saifeddineelhanoune) <sub>&#64;saifeddineelhanoune</sub> | **183** | 37 | <sub>CASABLANCA, MA</sub> |
 | 165 | [Sami Alaoui](https://github.com/thedroidgeek) <sub>&#64;thedroidgeek</sub> | **183** | 15 | <sub>Morocco</sub> |
-| 166 | [Yassine Janane](https://github.com/yassine-20042004) <sub>&#64;yassine-20042004</sub> | **181** | 37 | <sub>Morocco</sub> |
-| 167 | [MTRX](https://github.com/whoismtrx) <sub>&#64;whoismtrx</sub> | **181** | 20 | <sub>Sale, Morocco</sub> |
-| 168 | [Akram Ibnelyazyd](https://github.com/Akrambl01) <sub>&#64;Akrambl01</sub> | **180** | 13 | <sub>Casablanca</sub> |
-| 169 | [EL AYADI Mohamed](https://github.com/incepter) <sub>&#64;incepter</sub> | **179** | 57 | <sub>Morocco</sub> |
-| 170 | [ZAKARIA](https://github.com/ZAk-27) <sub>&#64;ZAk-27</sub> | **178** | 21 | <sub>Morocco</sub> |
-| 171 | [FETHI Abderrahmane](https://github.com/A-fethi) <sub>&#64;A-fethi</sub> | **177** | 71 | <sub>Morocco</sub> |
+| 166 | [MTRX](https://github.com/whoismtrx) <sub>&#64;whoismtrx</sub> | **181** | 20 | <sub>Sale, Morocco</sub> |
+| 167 | [Akram Ibnelyazyd](https://github.com/Akrambl01) <sub>&#64;Akrambl01</sub> | **181** | 13 | <sub>Casablanca</sub> |
+| 168 | [EL AYADI Mohamed](https://github.com/incepter) <sub>&#64;incepter</sub> | **179** | 57 | <sub>Morocco</sub> |
+| 169 | [Yassine Janane](https://github.com/yassine-20042004) <sub>&#64;yassine-20042004</sub> | **179** | 38 | <sub>Morocco</sub> |
+| 170 | [ZAKARIA](https://github.com/ZAk-27) <sub>&#64;ZAk-27</sub> | **179** | 21 | <sub>Morocco</sub> |
+| 171 | [FETHI Abderrahmane](https://github.com/A-fethi) <sub>&#64;A-fethi</sub> | **178** | 71 | <sub>Morocco</sub> |
 | 172 | [Ayoub](https://github.com/ayoub0x1) <sub>&#64;ayoub0x1</sub> | **176** | 39 | <sub>Morocco</sub> |
-| 173 | [Meriem Zaid](https://github.com/iMeriem) <sub>&#64;iMeriem</sub> | **175** | 71 | <sub>Morocco</sub> |
-| 174 | [Sara](https://github.com/sara-be) <sub>&#64;sara-be</sub> | **175** | 22 | <sub>Morocco</sub> |
+| 173 | [Sara](https://github.com/sara-be) <sub>&#64;sara-be</sub> | **176** | 22 | <sub>Morocco</sub> |
+| 174 | [Meriem Zaid](https://github.com/iMeriem) <sub>&#64;iMeriem</sub> | **175** | 71 | <sub>Morocco</sub> |
 | 175 | [Nadia](https://github.com/LaasriNadia) <sub>&#64;LaasriNadia</sub> | **175** | 21 | <sub>Rabat, Morocco</sub> |
-| 176 | [Mahmoud Zakaria](https://github.com/ZakariaMahmoud) <sub>&#64;ZakariaMahmoud</sub> | **174** | 36 | <sub>Morocco, Ben Guerir</sub> |
+| 176 | [Mahmoud Zakaria](https://github.com/ZakariaMahmoud) <sub>&#64;ZakariaMahmoud</sub> | **173** | 36 | <sub>Morocco, Ben Guerir</sub> |
 | 177 | [Ⱥɴαs](https://github.com/Anas-Qadil) <sub>&#64;Anas-Qadil</sub> | **173** | 25 | <sub>Morocco</sub> |
 | 178 | [Fayssal Chokri](https://github.com/yezzfusl) <sub>&#64;yezzfusl</sub> | **173** | 20 | <sub>Morocco</sub> |
 | 179 | [Said ibnerradi](https://github.com/saidibnerradi603) <sub>&#64;saidibnerradi603</sub> | **172** | 18 | <sub>Casablanca, Morocco</sub> |
@@ -1594,7 +1594,7 @@
 | 936 | [Hajar Diyaa](https://github.com/Hajardiyaa) <sub>&#64;Hajardiyaa</sub> | **44** | 7 | <sub>Fez, Morocco</sub> |
 | 937 | [Oo1](https://github.com/redaezziani) <sub>&#64;redaezziani</sub> | **43** | 124 | <sub>morocco</sub> |
 | 938 | [Muhammed Machrouh](https://github.com/medmac01) <sub>&#64;medmac01</sub> | **43** | 113 | <sub>Casablanca, Morocco</sub> |
-| 939 | [SIMO](https://github.com/Admiral-Simo) <sub>&#64;Admiral-Simo</sub> | **43** | 93 | <sub>Morocco, Beni-Mellal</sub> |
+| 939 | [SIMO](https://github.com/Admiral-Simo) <sub>&#64;Admiral-Simo</sub> | **43** | 94 | <sub>Morocco, Beni-Mellal</sub> |
 | 940 | [GNUTUX](https://github.com/SalehGNUTUX) <sub>&#64;SalehGNUTUX</sub> | **43** | 64 | <sub>morocco</sub> |
 | 941 | [Simo Oumaandi](https://github.com/simo-oumaandi) <sub>&#64;simo-oumaandi</sub> | **43** | 63 | <sub>Morocco</sub> |
 | 942 | [Zineb Belassiri](https://github.com/Zineb112) <sub>&#64;Zineb112</sub> | **43** | 56 | <sub>Morocco</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,553 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 1,552 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

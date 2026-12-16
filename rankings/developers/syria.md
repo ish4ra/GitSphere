@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/safadeiri856"><img src="https://avatars.githubusercontent.com/u/255178042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safadeiri856"><b>SAFA DEIRI</b></a><br><sub>&#64;safadeiri856</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">44</td>
+<td><sub>Aleppo,Syria</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/AmrBenshi"><img src="https://avatars.githubusercontent.com/u/117478783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmrBenshi"><b>AmrBenshi</b></a><br><sub>&#64;AmrBenshi</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">15</td>
 <td><sub>Syria-Idlib</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/safadeiri856"><img src="https://avatars.githubusercontent.com/u/255178042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safadeiri856"><b>SAFA DEIRI</b></a><br><sub>&#64;safadeiri856</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">44</td>
-<td><sub>Aleppo,Syria</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>

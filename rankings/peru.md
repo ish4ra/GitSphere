@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/elbereth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elbereth/DragonUnPACKer"><b>elbereth/DragonUnPACKer</b></a><br><sub>Free/Open source game file resource explorer/unpacking tool made easy!</sub></td>
 <td align="right"><b>264</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>Pascal</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Pablituuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pablituuu/react-video-editor"><b>Pablituuu/react-video-editor</b></a><br><sub>Online video editor alternative to canva and capcut. React video editor.</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">60</td>
 <td>TypeScript</td>
 </tr>

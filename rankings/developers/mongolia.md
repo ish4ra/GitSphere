@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -816,7 +816,7 @@
 | 182 | [E.Bolorshagai](https://github.com/bolorshagai94) <sub>&#64;bolorshagai94</sub> | **9** | 13 | <sub>Mongolia Ulaanbaatar</sub> |
 | 183 | [Batmunkh Erdenesaikhan](https://github.com/Batmunkh) <sub>&#64;Batmunkh</sub> | **9** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 184 | [etuka](https://github.com/theTulgaa) <sub>&#64;theTulgaa</sub> | **9** | 2 | <sub>mongolia</sub> |
-| 185 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **8** | 33 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 185 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **8** | 34 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 186 | [Altangerel Ganbaatar](https://github.com/AltangerelG) <sub>&#64;AltangerelG</sub> | **8** | 25 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 187 | [Tuvshinbat Gansukh](https://github.com/tuvshinbatgeru) <sub>&#64;tuvshinbatgeru</sub> | **8** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 188 | [Tergel Enkhtur](https://github.com/TergelEnkhtur) <sub>&#64;TergelEnkhtur</sub> | **8** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | <a href="./contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 103</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | <a href="./contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

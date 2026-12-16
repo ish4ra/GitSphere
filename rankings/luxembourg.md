@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/eurostat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eurostat/searoute"><b>eurostat/searoute</b></a><br><sub>Compute shortest maritime routes between ports</sub></td>
+<td align="right"><b>256</b></td>
+<td align="right">47</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/righel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/righel/gitlab-version-nse"><b>righel/gitlab-version-nse</b></a><br><sub>Nmap script to guess&#42; a GitLab version.</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">41</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/eurostat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eurostat/searoute"><b>eurostat/searoute</b></a><br><sub>Compute shortest maritime routes between ports</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">47</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -742,7 +742,7 @@
 | JavaScript | 4 | █▌ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
-| HTML | 4 | █▌ | 803 | #60 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
+| HTML | 4 | █▌ | 805 | #59 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
 | CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
