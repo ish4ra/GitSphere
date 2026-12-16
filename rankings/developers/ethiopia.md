@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/dawitterefe"><img src="https://avatars.githubusercontent.com/u/118431181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawitterefe"><b>Dawit Terefe</b></a><br><sub>&#64;dawitterefe</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">10</td>
 <td><sub>Addis Abeba, Ethiopia</sub></td>
 </tr>
@@ -607,56 +607,56 @@
 <td align="right">84</td>
 <td><a href="https://github.com/dagimg-dot"><img src="https://avatars.githubusercontent.com/u/106905365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagimg-dot"><b>Dagim G. Astatkie</b></a><br><sub>&#64;dagimg-dot</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><sub>Addis Ababa, Ethiopiia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/mntc3434"><img src="https://avatars.githubusercontent.com/u/148215622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mntc3434"><b>Mintesinot getu</b></a><br><sub>&#64;mntc3434</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">46</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikilezen"><b>Mikiyas Zenebe</b></a><br><sub>&#64;mikilezen</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">61</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/amxson"><img src="https://avatars.githubusercontent.com/u/91834366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amxson"><b>Amar Asfaw</b></a><br><sub>&#64;amxson</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">33</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikilezen"><b>Mikiyas Zenebe</b></a><br><sub>&#64;mikilezen</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">60</td>
-<td><sub>Addis Ababa</sub></td>
+<td align="right">88</td>
+<td><a href="https://github.com/bezawitassaye"><img src="https://avatars.githubusercontent.com/u/119955274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezawitassaye"><b>Bezawit Assaye</b></a><br><sub>&#64;bezawitassaye</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">43</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/naolaboma"><img src="https://avatars.githubusercontent.com/u/153062988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naolaboma"><b>Naol Aboma</b></a><br><sub>&#64;naolaboma</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">34</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Eyobs-droid"><img src="https://avatars.githubusercontent.com/u/109045880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eyobs-droid"><b>Eyob</b></a><br><sub>&#64;Eyobs-droid</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">26</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/yabebalFantaye"><img src="https://avatars.githubusercontent.com/u/9449439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yabebalFantaye"><b>yabebal</b></a><br><sub>&#64;yabebalFantaye</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">89</td>
-<td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/bezawitassaye"><img src="https://avatars.githubusercontent.com/u/119955274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezawitassaye"><b>Bezawit Assaye</b></a><br><sub>&#64;bezawitassaye</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">43</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 670</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 174</sub> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 670</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 176</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;300k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>176</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;300k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder · 143 followers</sub></td>
+<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder · 148 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">244</td>
 <td align="right">30</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani · 144 followers</sub></td>
+<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani · 143 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–174
+### Ranks 101–176
 
 <details>
-<summary><b>Ranks 101–174</b></summary>
+<summary><b>Ranks 101–176</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1005,9 +1005,11 @@
 | 169 | [Md. Shadman Abid](https://github.com/A01bidShad37man99455) <sub>&#64;A01bidShad37man99455</sub> | **2** | 2 | 0 | 0 | 0 |
 | 170 | [Sausan Al Suti](https://github.com/SausanAlsuti) <sub>&#64;SausanAlsuti</sub> | **2** | 1 | 0 | 0 | 0 |
 | 171 | [Fahad AL Khusaibi](https://github.com/fmsaibi) <sub>&#64;fmsaibi</sub> | **2** | 1 | 0 | 0 | 0 |
-| 172 | [Mr Abdulrazzaq Mohammed](https://github.com/BXA21) <sub>&#64;BXA21</sub> | **2** | 0 | 0 | 0 | 0 |
-| 173 | [Fatima Hussein](https://github.com/FatimaHu) <sub>&#64;FatimaHu</sub> | **1** | 1 | 0 | 0 | 0 |
-| 174 | [Suly](https://github.com/Suly98) <sub>&#64;Suly98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Ammar Poursadegh](https://github.com/Poursadegh) <sub>&#64;Poursadegh</sub> | **2** | 0 | 0 | 0 | 0 |
+| 173 | [Mr Abdulrazzaq Mohammed](https://github.com/BXA21) <sub>&#64;BXA21</sub> | **2** | 0 | 0 | 0 | 0 |
+| 174 | [Charafeddine Cheraa](https://github.com/ccheraa) <sub>&#64;ccheraa</sub> | **1** | 1 | 0 | 0 | 0 |
+| 175 | [Fatima Hussein](https://github.com/FatimaHu) <sub>&#64;FatimaHu</sub> | **1** | 1 | 0 | 0 | 0 |
+| 176 | [Suly](https://github.com/Suly98) <sub>&#64;Suly98</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1071,7 +1073,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 235 of 670 discovered developers (435 awaiting measurement).
+- **Measured:** 239 of 670 discovered developers (431 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 46 in round 2.

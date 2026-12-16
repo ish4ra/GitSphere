@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
 
 </div>
 
@@ -542,24 +542,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ElisaCapololo"><img src="https://avatars.githubusercontent.com/u/34274087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElisaCapololo"><b>Elisa Capololo</b></a><br><sub>&#64;ElisaCapololo</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">37</td>
-<td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/josymarss"><img src="https://avatars.githubusercontent.com/u/15615782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josymarss"><b>Josemar da Silva</b></a><br><sub>&#64;josymarss</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">19</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/anastaciopaulino"><img src="https://avatars.githubusercontent.com/u/53993371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anastaciopaulino"><b>Anastácio Paulino</b></a><br><sub>&#64;anastaciopaulino</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/ElisaCapololo"><img src="https://avatars.githubusercontent.com/u/34274087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElisaCapololo"><b>Elisa Capololo</b></a><br><sub>&#64;ElisaCapololo</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">37</td>
+<td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,559 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,605 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

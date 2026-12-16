@@ -598,52 +598,52 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/BraianPerez97"><img src="https://avatars.githubusercontent.com/u/124713168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BraianPerez97"><b>Braian Perez</b></a><br><sub>&#64;BraianPerez97</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">42</td>
-<td><sub>San Juan, Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/cottoknoah"><img src="https://avatars.githubusercontent.com/u/62570510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cottoknoah"><b>Knoah Cotto</b></a><br><sub>&#64;cottoknoah</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">32</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/makobi"><img src="https://avatars.githubusercontent.com/u/2586448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makobi"><b>Alex Santos Sosa</b></a><br><sub>&#64;makobi</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">26</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/gabriel337"><img src="https://avatars.githubusercontent.com/u/58984320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel337"><b>Gabriel D. Lopez Ruiz</b></a><br><sub>&#64;gabriel337</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/torlanco"><img src="https://avatars.githubusercontent.com/u/203118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torlanco"><b>Francisco Tirado</b></a><br><sub>&#64;torlanco</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td><sub>San juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/agmm"><img src="https://avatars.githubusercontent.com/u/5076526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agmm"><b>Arnaldo Gabriel</b></a><br><sub>&#64;agmm</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">106</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/omaromp2"><img src="https://avatars.githubusercontent.com/u/3978597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omaromp2"><b>Omar Ponce</b></a><br><sub>&#64;omaromp2</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">44</td>
 <td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/BraianPerez97"><img src="https://avatars.githubusercontent.com/u/124713168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BraianPerez97"><b>Braian Perez</b></a><br><sub>&#64;BraianPerez97</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">42</td>
+<td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1204,9 +1204,9 @@
 | 554 | [Pedro Augusto Laguna](https://github.com/laguna03) <sub>&#64;laguna03</sub> | **3** | 32 | <sub>San Juan, Puerto Rico</sub> |
 | 555 | [GenesisMetaWorks](https://github.com/GENEZUX) <sub>&#64;GENEZUX</sub> | **3** | 26 | <sub>Bayamon,Puerto Rico</sub> |
 | 556 | [Eduardo Velez](https://github.com/edupr90) <sub>&#64;edupr90</sub> | **3** | 25 | <sub>Puerto Rico</sub> |
-| 557 | [Jorge Rivera](https://github.com/bogxi) <sub>&#64;bogxi</sub> | **3** | 23 | <sub>Puerto Rico</sub> |
-| 558 | [Denny S Fernandez](https://github.com/dsfernandez) <sub>&#64;dsfernandez</sub> | **3** | 23 | <sub>San Juan, Puerto Rico</sub> |
-| 559 | [José F. Reyes-Santana](https://github.com/prsws) <sub>&#64;prsws</sub> | **3** | 23 | <sub>San Juan, Puerto Rico</sub> |
+| 557 | [José F. Reyes-Santana](https://github.com/prsws) <sub>&#64;prsws</sub> | **3** | 24 | <sub>San Juan, Puerto Rico</sub> |
+| 558 | [Jorge Rivera](https://github.com/bogxi) <sub>&#64;bogxi</sub> | **3** | 23 | <sub>Puerto Rico</sub> |
+| 559 | [Denny S Fernandez](https://github.com/dsfernandez) <sub>&#64;dsfernandez</sub> | **3** | 23 | <sub>San Juan, Puerto Rico</sub> |
 | 560 | [Celso](https://github.com/CXLSX) <sub>&#64;CXLSX</sub> | **3** | 22 | <sub>Puerto Rico</sub> |
 | 561 | [Lilliana Ramos](https://github.com/lilliana1) <sub>&#64;lilliana1</sub> | **3** | 22 | <sub>San Juan, Puerto Rico</sub> |
 | 562 | [Xavier](https://github.com/XV1R) <sub>&#64;XV1R</sub> | **3** | 22 | <sub>Puerto Rico</sub> |

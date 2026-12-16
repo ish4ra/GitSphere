@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">41</td>
 <td><sub>Yaounde</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">80</td>
 <td><sub>Bangante, Cameroon</sub></td>
 </tr>
@@ -444,16 +444,16 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/MaitreWaff"><img src="https://avatars.githubusercontent.com/u/8455859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaitreWaff"><b>MaitreWaff</b></a><br><sub>&#64;MaitreWaff</sub></td>
+<td><a href="https://github.com/tnga"><img src="https://avatars.githubusercontent.com/u/12436411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnga"><b>Tindo Arsel</b></a><br><sub>&#64;tnga</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">72</td>
+<td align="right">77</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/tnga"><img src="https://avatars.githubusercontent.com/u/12436411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnga"><b>Tindo Arsel</b></a><br><sub>&#64;tnga</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">77</td>
+<td><a href="https://github.com/MaitreWaff"><img src="https://avatars.githubusercontent.com/u/8455859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaitreWaff"><b>MaitreWaff</b></a><br><sub>&#64;MaitreWaff</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">72</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>

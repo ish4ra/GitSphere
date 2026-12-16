@@ -5,7 +5,7 @@
 "country": {"code":"WS","name":"Samoa","slug":"samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":41,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQDqdHw","name":"Reactor70","nameWithOwner":"njustup70/Reactor70","url":"https://github.com/njustup70/Reactor70","description":"南京理工大学 ROBOCON-Up70 机器人队 嵌入式电控框架仓库 REACTOR70框架","stars":8,"forks":14,"primaryLanguage":"C++","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-10-16T13:00:01Z","pushedAt":"2026-11-22T11:47:51Z","archived":false,"owner":{"login":"njustup70","name":"NJUST_UP70","type":"Organization","url":"https://github.com/njustup70","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOJJ2o8Q","name":"sita-membership","nameWithOwner":"sita-samoa/sita-membership","url":"https://github.com/sita-samoa/sita-membership","description":"VILT (Vue.js, Inertia.js, Laravel, Tailwind CSS) repo for SITA Membership Database","stars":7,"forks":22,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2023-03-15T10:35:35Z","pushedAt":"2026-12-11T08:36:46Z","archived":false,"owner":{"login":"sita-samoa","name":"Samoa Information Technology Association","type":"Organization","url":"https://github.com/sita-samoa","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOR76rCg","name":"fischer","nameWithOwner":"duchonic/fischer","url":"https://github.com/duchonic/fischer","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2026-04-07T09:08:08Z","pushedAt":"2026-05-18T12:24:16Z","archived":false,"owner":{"login":"duchonic","name":"duchonic","type":"User","url":"https://github.com/duchonic","location":"samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOKvppuw","name":"fit","nameWithOwner":"duchonic/fit","url":"https://github.com/duchonic/fit","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-11-20T09:09:47Z","pushedAt":"2023-11-20T09:17:36Z","archived":false,"owner":{"login":"duchonic","name":"duchonic","type":"User","url":"https://github.com/duchonic","location":"samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "5b8e151f5118e9c3",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "86cbae45973ae037",
+"updatedAt": "2026-12-16T17:50:16.713Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T17:50:16.713Z"
 }

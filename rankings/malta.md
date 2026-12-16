@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;169k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;169k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
 
 </div>
 
@@ -244,13 +244,13 @@
 <td><img src="https://github.com/jonathan-vella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathan-vella/apex"><b>jonathan-vella/apex</b></a><br><sub>APEX: Agentic Platform Engineering eXperience for Azure — Agent Plugins 1.0.0 workflow for GitHub Copilot with real-tim…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">77</td>
-<td>JavaScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/jeremyscalpello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeremyscalpello/node-2fa"><b>jeremyscalpello/node-2fa</b></a><br><sub>Easy 2-Factor Integration For Node.JS</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">28</td>
+<td align="right">27</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (16 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 5.3k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
-| JavaScript | 16 | ████████ | 2.7k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
-| Ruby | 10 | █████ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
-| C++ | 8 | ████ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
-| No language detected | 8 | ████ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
-| TypeScript | 7 | ███▌ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
-| Shell | 6 | ███ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
-| C | 5 | ██▌ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
-| HTML | 3 | █▌ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| Rust | 3 | █▌ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
-| Java | 3 | █▌ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
+| Python | 17 | ████████ | 5.5k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
+| JavaScript | 15 | ███████ | 2.5k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
+| Ruby | 10 | ████▊ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
+| C++ | 8 | ███▊ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
+| No language detected | 8 | ███▊ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
+| TypeScript | 7 | ███▎ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
+| Shell | 6 | ██▉ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
+| C | 5 | ██▍ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
+| HTML | 3 | █▍ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
+| Rust | 3 | █▍ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
+| Java | 3 | █▍ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
 | Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
 | C# | 2 | █ | 457 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
 | Go | 2 | █ | 252 | #49 <a href="https://github.com/scalytics/kafSIEM">scalytics/kafSIEM</a> |

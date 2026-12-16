@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/snrazavi"><img src="https://avatars.githubusercontent.com/u/10772188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snrazavi"><b>Seyed Naser RAZAVI</b></a><br><sub>&#64;snrazavi</sub></td>
-<td align="right"><b>1,276</b></td>
+<td align="right"><b>1,275</b></td>
 <td align="right">12</td>
 <td><sub>Optum, Dublin, Ireland</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Akshay Katyal](https://github.com/MrDHat) <sub>&#64;MrDHat</sub> | **147** | 59 | <sub>Dublin, Ireland</sub> |
 | 248 | [Le-Nam Tran](https://github.com/tranlenam) <sub>&#64;tranlenam</sub> | **147** | 34 | <sub>Dublin Ireland</sub> |
 | 249 | [Andressa Cabistani](https://github.com/andressadotpy) <sub>&#64;andressadotpy</sub> | **146** | 44 | <sub>Waterford, Ireland</sub> |
-| 250 | [Walther Lalk](https://github.com/dakota) <sub>&#64;dakota</sub> | **145** | 174 | <sub>Wexford, Ireland</sub> |
+| 250 | [Weeb Labs](https://github.com/WeebLabs) <sub>&#64;WeebLabs</sub> | **146** | 38 | <sub>Ireland</sub> |
 
 </details>
 
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Joe Desbonnet](https://github.com/jdesbonnet) <sub>&#64;jdesbonnet</sub> | **145** | 112 | <sub>Galway, Ireland</sub> |
-| 252 | [Weeb Labs](https://github.com/WeebLabs) <sub>&#64;WeebLabs</sub> | **145** | 38 | <sub>Ireland</sub> |
+| 251 | [Walther Lalk](https://github.com/dakota) <sub>&#64;dakota</sub> | **145** | 174 | <sub>Wexford, Ireland</sub> |
+| 252 | [Joe Desbonnet](https://github.com/jdesbonnet) <sub>&#64;jdesbonnet</sub> | **145** | 112 | <sub>Galway, Ireland</sub> |
 | 253 | [Yuan](https://github.com/zhouyuan) <sub>&#64;zhouyuan</sub> | **143** | 130 | <sub>Dublin</sub> |
 | 254 | [Thomas May](https://github.com/WamWooWam) <sub>&#64;WamWooWam</sub> | **143** | 100 | <sub>Ireland</sub> |
 | 255 | [Conor](https://github.com/conorluddy) <sub>&#64;conorluddy</sub> | **143** | 93 | <sub>Dublin, Ireland</sub> |
@@ -1158,17 +1158,17 @@
 | 508 | [Léo Chaumartin](https://github.com/lchaumartin) <sub>&#64;lchaumartin</sub> | **81** | 9 | <sub>Dublin, Ireland</sub> |
 | 509 | [Enda Mullally](https://github.com/enda-mullally) <sub>&#64;enda-mullally</sub> | **81** | 7 | <sub>Ireland</sub> |
 | 510 | [Ismael Gomez](https://github.com/ismagom) <sub>&#64;ismagom</sub> | **81** | 7 | <sub>Dublin, Ireland</sub> |
-| 511 | [Gaurab](https://github.com/MKGAURAB) <sub>&#64;MKGAURAB</sub> | **80** | 83 | <sub>Dublin, Ireland</sub> |
-| 512 | [Ayrat Hudaygulov](https://github.com/Szer) <sub>&#64;Szer</sub> | **80** | 72 | <sub>Dublin, Ireland</sub> |
-| 513 | [Regis David Souza Mesquita](https://github.com/regismesquita) <sub>&#64;regismesquita</sub> | **80** | 66 | <sub>Dublin, Ireland</sub> |
-| 514 | [Maciej Goszczycki](https://github.com/nsmaciej) <sub>&#64;nsmaciej</sub> | **80** | 44 | <sub>Dublin, Ireland</sub> |
-| 515 | [Hemanth Harikrishnan](https://github.com/hemanthh17) <sub>&#64;hemanthh17</sub> | **80** | 40 | <sub>Cork, Ireland</sub> |
-| 516 | [Pedro Henrique Kopper](https://github.com/phckopper) <sub>&#64;phckopper</sub> | **80** | 37 | <sub>Cork, Ireland</sub> |
-| 517 | [Dmitry Matveev](https://github.com/dmatveev) <sub>&#64;dmatveev</sub> | **80** | 36 | <sub>Dubin, Ireland</sub> |
-| 518 | [Cate](https://github.com/catehstn) <sub>&#64;catehstn</sub> | **80** | 17 | <sub>Cork, Ireland</sub> |
-| 519 | [Devesh Narkhede](https://github.com/codemaestro25) <sub>&#64;codemaestro25</sub> | **80** | 17 | <sub>Dublin, Ireland</sub> |
-| 520 | [Jack Sheehy](https://github.com/sheeehy) <sub>&#64;sheeehy</sub> | **80** | 0 | <sub>Dublin, Ireland</sub> |
-| 521 | [Stan Ulbrych](https://github.com/StanFromIreland) <sub>&#64;StanFromIreland</sub> | **79** | 126 | <sub>Ireland</sub> |
+| 511 | [Stan Ulbrych](https://github.com/StanFromIreland) <sub>&#64;StanFromIreland</sub> | **80** | 126 | <sub>Ireland</sub> |
+| 512 | [Gaurab](https://github.com/MKGAURAB) <sub>&#64;MKGAURAB</sub> | **80** | 83 | <sub>Dublin, Ireland</sub> |
+| 513 | [Ayrat Hudaygulov](https://github.com/Szer) <sub>&#64;Szer</sub> | **80** | 72 | <sub>Dublin, Ireland</sub> |
+| 514 | [Regis David Souza Mesquita](https://github.com/regismesquita) <sub>&#64;regismesquita</sub> | **80** | 66 | <sub>Dublin, Ireland</sub> |
+| 515 | [Maciej Goszczycki](https://github.com/nsmaciej) <sub>&#64;nsmaciej</sub> | **80** | 44 | <sub>Dublin, Ireland</sub> |
+| 516 | [Hemanth Harikrishnan](https://github.com/hemanthh17) <sub>&#64;hemanthh17</sub> | **80** | 40 | <sub>Cork, Ireland</sub> |
+| 517 | [Pedro Henrique Kopper](https://github.com/phckopper) <sub>&#64;phckopper</sub> | **80** | 37 | <sub>Cork, Ireland</sub> |
+| 518 | [Dmitry Matveev](https://github.com/dmatveev) <sub>&#64;dmatveev</sub> | **80** | 36 | <sub>Dubin, Ireland</sub> |
+| 519 | [Cate](https://github.com/catehstn) <sub>&#64;catehstn</sub> | **80** | 17 | <sub>Cork, Ireland</sub> |
+| 520 | [Devesh Narkhede](https://github.com/codemaestro25) <sub>&#64;codemaestro25</sub> | **80** | 17 | <sub>Dublin, Ireland</sub> |
+| 521 | [Jack Sheehy](https://github.com/sheeehy) <sub>&#64;sheeehy</sub> | **80** | 0 | <sub>Dublin, Ireland</sub> |
 | 522 | [Henrique Leal](https://github.com/hmleal) <sub>&#64;hmleal</sub> | **79** | 60 | <sub>Dublin - Ireland</sub> |
 | 523 | [Waleed Gazia](https://github.com/WaleedYaser) <sub>&#64;WaleedYaser</sub> | **79** | 57 | <sub>Cork, Ireland</sub> |
 | 524 | [Evan](https://github.com/TheJokersThief) <sub>&#64;TheJokersThief</sub> | **79** | 52 | <sub>Cork, Ireland</sub> |

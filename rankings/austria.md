@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/MauriceNino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauriceNino/dashdot"><b>MauriceNino/dashdot</b></a><br><sub>A simple, modern server dashboard, primarily used by smaller private servers</sub></td>
-<td align="right"><b>3,758</b></td>
+<td align="right"><b>3,757</b></td>
 <td align="right">154</td>
 <td>TypeScript</td>
 </tr>
@@ -543,8 +543,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/tkem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkem/cachetools"><b>tkem/cachetools</b></a><br><sub>Extensible memoizing collections and decorators</sub></td>
-<td align="right"><b>2,798</b></td>
-<td align="right">258</td>
+<td align="right"><b>2,799</b></td>
+<td align="right">259</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,052 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>516</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>516</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GE.json">JSON</a>
 
 </div>
 
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkomyno"><b>Alberto Schiabel</b></a><br><sub>&#64;jkomyno</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">211</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Olegbobokhidze"><img src="https://avatars.githubusercontent.com/u/105369627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Olegbobokhidze"><b>Oleg Bobokhidze</b></a><br><sub>&#64;Olegbobokhidze</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">9</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -748,8 +748,8 @@
 | 114 | [Oleg Veschin](https://github.com/veschin) <sub>&#64;veschin</sub> | **48** | 0 | <sub>Georgia, Tbilisi</sub> |
 | 115 | [Georgy](https://github.com/thecmdguy) <sub>&#64;thecmdguy</sub> | **47** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 116 | [Denis Iskandarov](https://github.com/den-is) <sub>&#64;den-is</sub> | **43** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 117 | [Luka Giorgadze](https://github.com/LukaGiorgadze) <sub>&#64;LukaGiorgadze</sub> | **42** | 21 | <sub>Georgia, Tbilisi</sub> |
-| 118 | [Tigran Saluev](https://github.com/Saluev) <sub>&#64;Saluev</sub> | **42** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 117 | [Tigran Saluev](https://github.com/Saluev) <sub>&#64;Saluev</sub> | **42** | 33 | <sub>Tbilisi, Georgia</sub> |
+| 118 | [Luka Giorgadze](https://github.com/LukaGiorgadze) <sub>&#64;LukaGiorgadze</sub> | **42** | 21 | <sub>Georgia, Tbilisi</sub> |
 | 119 | [Mikhael Sokolov](https://github.com/sokomishalov) <sub>&#64;sokomishalov</sub> | **42** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 120 | [Vakho](https://github.com/vakho10) <sub>&#64;vakho10</sub> | **42** | 0 | <sub>Georgia/Tbilisi</sub> |
 | 121 | [Sandro Takaishvili](https://github.com/UnryzeC) <sub>&#64;UnryzeC</sub> | **41** | 11 | <sub>Georgia, Tbilisi</sub> |
@@ -789,9 +789,9 @@
 | 155 | [Nikita](https://github.com/evansvl) <sub>&#64;evansvl</sub> | **24** | 0 | <sub>Georgia, Kutaisi</sub> |
 | 156 | [Leri Gogsadze](https://github.com/Lg0gs) <sub>&#64;Lg0gs</sub> | **24** | 0 | <sub>Tbilisi</sub> |
 | 157 | [Nika](https://github.com/nika-begiashvili) <sub>&#64;nika-begiashvili</sub> | **24** | 0 | <sub>Tbilisi,Georgia</sub> |
-| 158 | [Pataridze Givi](https://github.com/givip) <sub>&#64;givip</sub> | **23** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 159 | [Radik](https://github.com/H2xDev) <sub>&#64;H2xDev</sub> | **23** | 0 | <sub>Batumi, Georgia</sub> |
-| 160 | [Vadim Lopatiuk](https://github.com/qnub) <sub>&#64;qnub</sub> | **23** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 158 | [Vadim Lopatiuk](https://github.com/qnub) <sub>&#64;qnub</sub> | **23** | 48 | <sub>Tbilisi, Georgia</sub> |
+| 159 | [Pataridze Givi](https://github.com/givip) <sub>&#64;givip</sub> | **23** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 160 | [Radik](https://github.com/H2xDev) <sub>&#64;H2xDev</sub> | **23** | 0 | <sub>Batumi, Georgia</sub> |
 | 161 | [Giorgi Megrelishvili](https://github.com/GiorgioMegrelli) <sub>&#64;GiorgioMegrelli</sub> | **22** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 162 | [Danila Nikolaev](https://github.com/dartungar) <sub>&#64;dartungar</sub> | **21** | 0 | <sub>Tbilisi</sub> |
 | 163 | [Giorgi Tskhondia](https://github.com/gigatskhondia) <sub>&#64;gigatskhondia</sub> | **21** | 0 | <sub>Tbilisi, Georgia</sub> |
@@ -850,9 +850,9 @@
 | 216 | [Jeko abuladze](https://github.com/Mrleani) <sub>&#64;Mrleani</sub> | **2** | 33 | <sub>საქართველო</sub> |
 | 217 | [Undefined](https://github.com/KIKN4) <sub>&#64;KIKN4</sub> | **2** | 25 | <sub>Georgia (საქართველო)</sub> |
 | 218 | [George Pogosyan](https://github.com/george-pogosyan) <sub>&#64;george-pogosyan</sub> | **2** | 15 | <sub>Sukhum, Abkhazia</sub> |
-| 219 | [Rubo Vermishayn](https://github.com/RuVerr) <sub>&#64;RuVerr</sub> | **2** | 12 | <sub>Грузия</sub> |
-| 220 | [mastermaker](https://github.com/mastermaker) <sub>&#64;mastermaker</sub> | **2** | 2 | <sub>Abkhazia</sub> |
-| 221 | [Aleksander Moiseenko](https://github.com/brainsam) <sub>&#64;brainsam</sub> | **2** | 0 | <sub>Tbilisi</sub> |
+| 219 | [Aleksander Moiseenko](https://github.com/brainsam) <sub>&#64;brainsam</sub> | **2** | 13 | <sub>Tbilisi</sub> |
+| 220 | [Rubo Vermishayn](https://github.com/RuVerr) <sub>&#64;RuVerr</sub> | **2** | 12 | <sub>Грузия</sub> |
+| 221 | [mastermaker](https://github.com/mastermaker) <sub>&#64;mastermaker</sub> | **2** | 2 | <sub>Abkhazia</sub> |
 | 222 | [Платон](https://github.com/Platon61633) <sub>&#64;Platon61633</sub> | **1** | 42 | <sub>Грузия, Тбилиси</sub> |
 | 223 | [Nikita Morozov](https://github.com/JackieWeckie) <sub>&#64;JackieWeckie</sub> | **1** | 27 | <sub>თბილისი, საქართველო</sub> |
 | 224 | [Soso Beriashvili](https://github.com/SousouBer) <sub>&#64;SousouBer</sub> | **1** | 27 | <sub>Kakheti</sub> |

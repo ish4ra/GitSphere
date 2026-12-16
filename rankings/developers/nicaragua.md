@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Elmnik"><img src="https://avatars.githubusercontent.com/u/33378750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elmnik"><b>Elmer Aguilar</b></a><br><sub>&#64;Elmnik</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">10</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/soyjimmysaenz"><img src="https://avatars.githubusercontent.com/u/1390475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soyjimmysaenz"><b>Jimmy Sáenz Rizo</b></a><br><sub>&#64;soyjimmysaenz</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">14</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/l3onte"><img src="https://avatars.githubusercontent.com/u/125931324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3onte"><b>Leonte</b></a><br><sub>&#64;l3onte</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">6</td>
 <td><sub>Nicaragua</sub></td>
 </tr>

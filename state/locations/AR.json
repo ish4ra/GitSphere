@@ -6,9 +6,9 @@
 "terms": {"count":109,"fingerprint":"109:4770c0ea"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Argentina","kind":"users","queue":[{"metric":[24,29],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:26.276Z","stats":{"splits":24,"leaves":23,"pages":66}},
+"active": {"term":"Argentina","kind":"users","queue":[{"metric":[24,29],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:26.276Z","stats":{"splits":24,"leaves":23,"pages":72}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":66,"accounts":2329},
+"stats": {"requests":96,"pages":72,"accounts":2629},
 "updatedAt": "2026-11-22T10:48:26.276Z"
 }

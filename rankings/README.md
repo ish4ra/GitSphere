@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,226** repositories ranked
+**250** countries and territories · **24,227** repositories ranked
 
 <sub>🟢 131 published · 🟡 119 provisional</sub>
 
@@ -84,7 +84,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 31 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.7k | <sub>edouard-claude/snip · ★ 492</sub> |
 | 32 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.6k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 867</sub> |
 | 33 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.5k | <sub>HACKER2025998/cvedeck · ★ 410</sub> |
-| 34 | 🇧🇼 [Botswana](./botswana.md) | 🟡 100 | 2.0k | <sub>darula-hpp/shimmer-from-structure · ★ 1.1k</sub> |
+| 34 | 🇧🇼 [Botswana](./botswana.md) | 🟡 100 | 2.1k | <sub>darula-hpp/shimmer-from-structure · ★ 1.1k</sub> |
 | 35 | 🇲🇼 [Malawi](./malawi.md) | 🟡 100 | 1.9k | <sub>ngomile/anigrab · ★ 135</sub> |
 | 36 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 100 | 1.8k | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> |
 | 37 | 🇸🇨 [Seychelles](./seychelles.md) | 🟡 100 | 1.8k | <sub>BitMEX/api-connectors · ★ 906</sub> |
@@ -272,7 +272,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 36 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 85 | 62 | <sub>datahaven-net/epp-python-client · ★ 20</sub> |
 | 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 51 | 31 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
 | 38 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 86 | 23 | <sub>bluepnwage/yalography-website · ★ 1</sub> |
-| 39 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 23 | 18 | <sub>Hackteam-Red/redteam-ai-benchmark · ★ 4</sub> |
+| 39 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 24 | 19 | <sub>Hackteam-Red/redteam-ai-benchmark · ★ 4</sub> |
 | 40 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 87 | 16 | <sub>CousinRicky/POV-BrightStar5 · ★ 2</sub> |
 | 41 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 41 | — | <sub>Biscuiterie975/Biscuiterie · ★ 0</sub> |
 

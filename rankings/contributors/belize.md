@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟡 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 106</sub> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟡 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -620,9 +620,9 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/amirihoare"><img src="https://avatars.githubusercontent.com/u/205456600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirihoare"><b>Amiri Hoare</b></a><br><sub>&#64;amirihoare · 3 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/amirihoare"><img src="https://avatars.githubusercontent.com/u/205456600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirihoare"><b>Amiri Hoare</b></a><br><sub>&#64;amirihoare · 4 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/calle284"><img src="https://avatars.githubusercontent.com/u/6089768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calle284"><b>Christian Allen</b></a><br><sub>&#64;calle284 · 0 followers</sub></td>
+<td><a href="https://github.com/BelizePanamaInvest"><img src="https://avatars.githubusercontent.com/u/317932590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BelizePanamaInvest"><b>Belize Panama Invest</b></a><br><sub>&#64;BelizePanamaInvest · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/cjnich"><img src="https://avatars.githubusercontent.com/u/106997882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjnich"><b>CJ Nicholas</b></a><br><sub>&#64;cjnich · 0 followers</sub></td>
+<td><a href="https://github.com/calle284"><img src="https://avatars.githubusercontent.com/u/6089768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calle284"><b>Christian Allen</b></a><br><sub>&#64;calle284 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,19 +927,20 @@
 </tbody>
 </table>
 
-### Ranks 101–106
+### Ranks 101–107
 
 <details>
-<summary><b>Ranks 101–106</b></summary>
+<summary><b>Ranks 101–107</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Daren Wade](https://github.com/dsolutiontech) <sub>&#64;dsolutiontech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 102 | [fernando-lukx](https://github.com/fernando856) <sub>&#64;fernando856</sub> | **1** | 0 | 1 | 0 | 0 |
-| 103 | [Manolo Lizarraga](https://github.com/ManoloBelize) <sub>&#64;ManoloBelize</sub> | **1** | 0 | 0 | 0 | 0 |
-| 104 | [Michael Bardalez](https://github.com/MichaelBardalez) <sub>&#64;MichaelBardalez</sub> | **1** | 0 | 0 | 0 | 0 |
-| 105 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 106 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [CJ Nicholas](https://github.com/cjnich) <sub>&#64;cjnich</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [Daren Wade](https://github.com/dsolutiontech) <sub>&#64;dsolutiontech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [fernando-lukx](https://github.com/fernando856) <sub>&#64;fernando856</sub> | **1** | 0 | 1 | 0 | 0 |
+| 104 | [Manolo Lizarraga](https://github.com/ManoloBelize) <sub>&#64;ManoloBelize</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Michael Bardalez](https://github.com/MichaelBardalez) <sub>&#64;MichaelBardalez</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -999,10 +1000,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 273 of 374 discovered developers (101 awaiting measurement).
+- **Measured:** 278 of 374 discovered developers (96 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 41 of 48 in round 1.
+- **Location discovery:** term 44 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

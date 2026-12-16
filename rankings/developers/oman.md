@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 670</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 670</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>670</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>670</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
 
 </div>
 
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew</sub></td>
+<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">30</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">138</td>
-<td><sub>Salalah, Oman</sub></td>
+<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">30</td>
+<td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -164,10 +164,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder</sub></td>
+<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
 <td align="right"><b>143</b></td>
-<td align="right">30</td>
-<td><sub>Muscat, Oman</sub></td>
+<td align="right">138</td>
+<td><sub>Salalah, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1333,7 +1333,7 @@
 | Muscat Oman | 7 | ▎ | #23 <a href="https://github.com/byteab">&#64;byteab</a> |
 | Oman Muscat | 7 | ▎ | #103 <a href="https://github.com/SultanMuqimi">&#64;SultanMuqimi</a> |
 | Muscat - Oman | 6 | ▎ | #109 <a href="https://github.com/Raqiya-AlMoqbali">&#64;Raqiya-AlMoqbali</a> |
-| Salalah | 4 | ▏ | #19 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
+| Salalah | 4 | ▏ | #21 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
 | Sohar | 4 | ▏ | #147 <a href="https://github.com/Monther-Abu-Abedalla">&#64;Monther-Abu-Abedalla</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -6,9 +6,9 @@
 "terms": {"count":131,"fingerprint":"131:b1d33c80"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Yemen","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-03T12:44:54Z","2026-11-24T21:25:34Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2022-02-10T04:04:12Z","2024-07-03T12:44:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:42:48Z","2022-02-10T04:04:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:47Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:34.815Z","stats":{"splits":30,"leaves":27,"pages":54}},
+"active": {"term":"Yemen","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-03T12:44:54Z","2026-11-24T21:25:34Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2022-02-10T04:04:12Z","2024-07-03T12:44:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:42:48Z","2022-02-10T04:04:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:47Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:34.815Z","stats":{"splits":30,"leaves":27,"pages":60}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":54,"accounts":1577},
+"stats": {"requests":90,"pages":60,"accounts":1877},
 "updatedAt": "2026-11-24T21:25:34.814Z"
 }

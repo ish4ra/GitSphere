@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JO.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Adel-Nasim"><img src="https://avatars.githubusercontent.com/u/47911085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adel-Nasim"><b>Adel Nasim Adel Suleiman</b></a><br><sub>&#64;Adel-Nasim</sub></td>
-<td align="right"><b>717</b></td>
+<td align="right"><b>718</b></td>
 <td align="right">4</td>
 <td><sub>Amman - Jordan</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/mohammed-b-hassan"><img src="https://avatars.githubusercontent.com/u/49347700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-b-hassan"><b>Mohammed Hassan</b></a><br><sub>&#64;mohammed-b-hassan</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">28</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Anas-M-Ardah"><img src="https://avatars.githubusercontent.com/u/127131278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anas-M-Ardah"><b>Anas Ardah</b></a><br><sub>&#64;Anas-M-Ardah</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">71</td>
-<td><sub>Amman, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/yamanalrfai"><img src="https://avatars.githubusercontent.com/u/155045988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamanalrfai"><b>Yaman Alrifai</b></a><br><sub>&#64;yamanalrfai</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">13</td>
 <td><sub>Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/Anas-M-Ardah"><img src="https://avatars.githubusercontent.com/u/127131278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anas-M-Ardah"><b>Anas Ardah</b></a><br><sub>&#64;Anas-M-Ardah</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">71</td>
+<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
 
 </div>
 
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/mikroskeem"><img src="https://avatars.githubusercontent.com/u/3490861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikroskeem"><b>Mark Vainomaa</b></a><br><sub>&#64;mikroskeem</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">207</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/EricMujjona"><img src="https://avatars.githubusercontent.com/u/130629472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricMujjona"><b>Eric Mujjona</b></a><br><sub>&#64;EricMujjona</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">11</td>
 <td><sub>Tallinn, Estonia.</sub></td>
 </tr>
@@ -770,10 +770,10 @@
 | 136 | [Roman Nuritdinov](https://github.com/Ky6uk) <sub>&#64;Ky6uk</sub> | **76** | 18 | <sub>Tallinn, Estonia</sub> |
 | 137 | [Dav Hojt](https://github.com/davhojt) <sub>&#64;davhojt</sub> | **76** | 1 | <sub>Tartu, Estonia</sub> |
 | 138 | [Carl Rannaberg](https://github.com/carlrannaberg) <sub>&#64;carlrannaberg</sub> | **76** | 0 | <sub>Tallinn</sub> |
-| 139 | [Sander Saares](https://github.com/sandersaares) <sub>&#64;sandersaares</sub> | **75** | 89 | <sub>Estonia</sub> |
-| 140 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **75** | 87 | <sub>Estonia</sub> |
-| 141 | [Ümit KARAÇİVİ](https://github.com/ukaracivio) <sub>&#64;ukaracivio</sub> | **75** | 0 | <sub>Tallinn / Estonia</sub> |
-| 142 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **74** | 113 | <sub>Tallinn, Estonia</sub> |
+| 139 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **75** | 87 | <sub>Estonia</sub> |
+| 140 | [Ümit KARAÇİVİ](https://github.com/ukaracivio) <sub>&#64;ukaracivio</sub> | **75** | 0 | <sub>Tallinn / Estonia</sub> |
+| 141 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **74** | 113 | <sub>Tallinn, Estonia</sub> |
+| 142 | [Sander Saares](https://github.com/sandersaares) <sub>&#64;sandersaares</sub> | **74** | 89 | <sub>Estonia</sub> |
 | 143 | [Godwin Asuquo](https://github.com/godilite) <sub>&#64;godilite</sub> | **73** | 59 | <sub>Tallinn, Estonia</sub> |
 | 144 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **73** | 46 | <sub>Tallinn, Estonia</sub> |
 | 145 | [Romet Tagobert](https://github.com/amPerl) <sub>&#64;amPerl</sub> | **73** | 39 | <sub>Estonia</sub> |

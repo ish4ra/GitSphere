@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:51:30.735Z",
 "terms": {"count":86,"fingerprint":"86:2f9cacc1"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Benin","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T08:13:55.904Z","stats":{"pages":3}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":62,"accounts":1948},
-"updatedAt": "2026-12-16T08:13:55.904Z"
+"stats": {"requests":96,"pages":68,"accounts":2121},
+"updatedAt": "2026-12-16T17:29:22.914Z"
 }

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BJ.json">JSON</a>
 
 </div>
 
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/nair0lf32"><img src="https://avatars.githubusercontent.com/u/35136136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nair0lf32"><b>EDEMESSI Florian</b></a><br><sub>&#64;nair0lf32</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">15</td>
 <td><sub>Benin, Cotonou</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Augustino127"><img src="https://avatars.githubusercontent.com/u/126991891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustino127"><b>Augustino Comlangan</b></a><br><sub>&#64;Augustino127</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">23</td>
 <td><sub>Benin, Cotonou</sub></td>
 </tr>
@@ -192,24 +192,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/awarris"><img src="https://avatars.githubusercontent.com/u/128860642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarris"><b>Warris AGBANNONDE</b></a><br><sub>&#64;awarris</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">11</td>
-<td><sub>Benin, Cotonou Ganhi</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/dehboris"><img src="https://avatars.githubusercontent.com/u/8873836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dehboris"><b>Boris DEHOUMON</b></a><br><sub>&#64;dehboris</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">182</td>
 <td><sub>Cotonou, BENIN</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/romeokakpo"><img src="https://avatars.githubusercontent.com/u/72196829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romeokakpo"><b>Roméo KAKPO</b></a><br><sub>&#64;romeokakpo</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">43</td>
 <td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/awarris"><img src="https://avatars.githubusercontent.com/u/128860642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarris"><b>Warris AGBANNONDE</b></a><br><sub>&#64;awarris</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">11</td>
+<td><sub>Benin, Cotonou Ganhi</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,065 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 86 in round 1.
+- **Location discovery:** term 2 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

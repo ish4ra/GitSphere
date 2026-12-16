@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 781</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 781</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>781</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>781</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KZ.json">JSON</a>
 
 </div>
 
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/uroboros-st36"><img src="https://avatars.githubusercontent.com/u/230621597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uroboros-st36"><b>Serjik Akhmetov</b></a><br><sub>&#64;uroboros-st36</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">25</td>
 <td><sub>Poperechnoye, Kazakhstan</sub></td>
 </tr>
@@ -763,9 +763,9 @@
 | 129 | [Alua Kinzhebayeva](https://github.com/Alua-Kinzhebayeva) <sub>&#64;Alua-Kinzhebayeva</sub> | **63** | 0 | <sub>Almaty</sub> |
 | 130 | [Adilyam Tilegenova](https://github.com/Adilyam) <sub>&#64;Adilyam</sub> | **61** | 12 | <sub>Astana/Kazakhstan</sub> |
 | 131 | [Amanbek Faizolla](https://github.com/Rahugg) <sub>&#64;Rahugg</sub> | **61** | 0 | <sub>Almaty</sub> |
-| 132 | [Olzhas ADIYATOV](https://github.com/olzhas) <sub>&#64;olzhas</sub> | **60** | 115 | <sub>Astana, Kazakhstan</sub> |
-| 133 | [Nano](https://github.com/nanoqsh) <sub>&#64;nanoqsh</sub> | **60** | 82 | <sub>Kazakhstan</sub> |
-| 134 | [Dmitrii Kuvaiskii](https://github.com/dimakuv) <sub>&#64;dimakuv</sub> | **60** | 15 | <sub>Almaty, Kazakhstan</sub> |
+| 132 | [Nano](https://github.com/nanoqsh) <sub>&#64;nanoqsh</sub> | **60** | 82 | <sub>Kazakhstan</sub> |
+| 133 | [Dmitrii Kuvaiskii](https://github.com/dimakuv) <sub>&#64;dimakuv</sub> | **60** | 15 | <sub>Almaty, Kazakhstan</sub> |
+| 134 | [Olzhas ADIYATOV](https://github.com/olzhas) <sub>&#64;olzhas</sub> | **59** | 115 | <sub>Astana, Kazakhstan</sub> |
 | 135 | [Galymzhan Abdugalimov](https://github.com/naffiq) <sub>&#64;naffiq</sub> | **59** | 92 | <sub>Almaty, Kazakhstan</sub> |
 | 136 | [Adil Zhapar](https://github.com/adilzhapar) <sub>&#64;adilzhapar</sub> | **59** | 59 | <sub>Almaty, Kazakhstan</sub> |
 | 137 | [Vadim Pashaev](https://github.com/reactcoder-it) <sub>&#64;reactcoder-it</sub> | **58** | 118 | <sub>Almaty, Kazakhstan</sub> |

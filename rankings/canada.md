@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/gizak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gizak/termui"><b>gizak/termui</b></a><br><sub>Golang terminal dashboard</sub></td>
-<td align="right"><b>13,593</b></td>
-<td align="right">819</td>
+<td align="right"><b>13,594</b></td>
+<td align="right">820</td>
 <td>Go</td>
 </tr>
 <tr>

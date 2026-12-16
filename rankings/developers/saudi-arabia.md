@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/mal7othify"><img src="https://avatars.githubusercontent.com/u/35968097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mal7othify"><b>Maryam - مريم ✨</b></a><br><sub>&#64;mal7othify</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">34</td>
+<td><sub>Riyadh, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/X7md"><img src="https://avatars.githubusercontent.com/u/54203033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/X7md"><b>Hamad Binqali</b></a><br><sub>&#64;X7md</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">11</td>
 <td><sub>Mecca - Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/mal7othify"><img src="https://avatars.githubusercontent.com/u/35968097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mal7othify"><b>Maryam - مريم ✨</b></a><br><sub>&#64;mal7othify</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">34</td>
-<td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -627,28 +627,28 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/farisc0de"><img src="https://avatars.githubusercontent.com/u/76238196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farisc0de"><b>Faris AL-Otaibi</b></a><br><sub>&#64;farisc0de</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">78</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/ALLIA12"><img src="https://avatars.githubusercontent.com/u/64721459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALLIA12"><b>Ali Habibullah</b></a><br><sub>&#64;ALLIA12</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">29</td>
+<td><sub>Jeddah</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/Axrorxoja"><img src="https://avatars.githubusercontent.com/u/5182036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axrorxoja"><b>Axrorxoja</b></a><br><sub>&#64;Axrorxoja</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">58</td>
 <td><sub>Ar-Riyadh</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><a href="https://github.com/ALLIA12"><img src="https://avatars.githubusercontent.com/u/64721459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALLIA12"><b>Ali Habibullah</b></a><br><sub>&#64;ALLIA12</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">29</td>
-<td><sub>Jeddah</sub></td>
-</tr>
-<tr>
 <td align="right">90</td>
 <td><a href="https://github.com/Hamozoni"><img src="https://avatars.githubusercontent.com/u/96196089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamozoni"><b>Mohamed Yahia</b></a><br><sub>&#64;Hamozoni</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">19</td>
 <td><sub>Eastern Province Khobar</sub></td>
 </tr>
@@ -781,9 +781,9 @@
 | 147 | [Feras Aloudah](https://github.com/FerasAloudah) <sub>&#64;FerasAloudah</sub> | **92** | 23 | <sub>Saudi Arabia, Riyadh</sub> |
 | 148 | [Khalid77](https://github.com/KhalidAlEssa) <sub>&#64;KhalidAlEssa</sub> | **92** | 7 | <sub>Saudi Arabia</sub> |
 | 149 | [Marco Canini](https://github.com/mcanini) <sub>&#64;mcanini</sub> | **92** | 0 | <sub>KSA</sub> |
-| 150 | [Ramadan Essam](https://github.com/RamadanEssam) <sub>&#64;RamadanEssam</sub> | **91** | 92 | <sub>Riyadh, Saudi Arabia</sub> |
-| 151 | [abdulrahman](https://github.com/abdumu) <sub>&#64;abdumu</sub> | **91** | 24 | <sub>Dammam, Saudi Arabia</sub> |
-| 152 | [Ehsan Zumrut](https://github.com/EhsanZ) <sub>&#64;EhsanZ</sub> | **91** | 24 | <sub>Riyadh, Saudi Arabia</sub> |
+| 150 | [abdulrahman](https://github.com/abdumu) <sub>&#64;abdumu</sub> | **91** | 24 | <sub>Dammam, Saudi Arabia</sub> |
+| 151 | [Ehsan Zumrut](https://github.com/EhsanZ) <sub>&#64;EhsanZ</sub> | **91** | 24 | <sub>Riyadh, Saudi Arabia</sub> |
+| 152 | [Ramadan Essam](https://github.com/RamadanEssam) <sub>&#64;RamadanEssam</sub> | **90** | 92 | <sub>Riyadh, Saudi Arabia</sub> |
 | 153 | [Ali Alohali](https://github.com/alioh) <sub>&#64;alioh</sub> | **90** | 60 | <sub>Al Khobar, Saudi Arabia</sub> |
 | 154 | [Omar AlFares](https://github.com/andiwibowow) <sub>&#64;andiwibowow</sub> | **90** | 15 | <sub>Riyadh, Saudi Arabia</sub> |
 | 155 | [Umair bin Waheed](https://github.com/umairbinwaheed) <sub>&#64;umairbinwaheed</sub> | **90** | 12 | <sub>Saudi Arabia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,23 +689,23 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/TheArtifulProgrammer"><img src="https://avatars.githubusercontent.com/u/92015947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheArtifulProgrammer"><b>TheArtfulProgrammer</b></a><br><sub>&#64;TheArtifulProgrammer</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">63</td>
-<td><sub>Harare, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/omryzw"><img src="https://avatars.githubusercontent.com/u/25418677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omryzw"><b>Omri</b></a><br><sub>&#64;omryzw</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">47</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Ngonie-x"><img src="https://avatars.githubusercontent.com/u/28601809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngonie-x"><b>Ngonidzashe Nzenze</b></a><br><sub>&#64;Ngonie-x</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">46</td>
+<td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/TheArtifulProgrammer"><img src="https://avatars.githubusercontent.com/u/92015947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheArtifulProgrammer"><b>TheArtfulProgrammer</b></a><br><sub>&#64;TheArtifulProgrammer</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">63</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
@@ -764,11 +764,11 @@
 | 130 | [Sean Riley Hawkins](https://github.com/rileyhawk1417) <sub>&#64;rileyhawk1417</sub> | **26** | 97 | <sub>Victoria Falls, Zimbabwe</sub> |
 | 131 | [Mqondisi](https://github.com/mqoey) <sub>&#64;mqoey</sub> | **26** | 73 | <sub>Harare, Zimbabwe</sub> |
 | 132 | [Trust Musikiri](https://github.com/trustwebmaster) <sub>&#64;trustwebmaster</sub> | **26** | 68 | <sub>Harare, Zimbabwe</sub> |
-| 133 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **26** | 64 | <sub>Zimbabwe</sub> |
-| 134 | [Rufaro Madamombe](https://github.com/Rayhatron) <sub>&#64;Rayhatron</sub> | **26** | 36 | <sub>Zimbabwe</sub> |
-| 135 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
-| 136 | [Charmaine Kay](https://github.com/ceekaymats) <sub>&#64;ceekaymats</sub> | **26** | 14 | <sub>Harare Zimbabwe</sub> |
-| 137 | [Faraimunashe](https://github.com/Faraimunashe) <sub>&#64;Faraimunashe</sub> | **25** | 113 | <sub>Zimbabwe</sub> |
+| 133 | [Rufaro Madamombe](https://github.com/Rayhatron) <sub>&#64;Rayhatron</sub> | **26** | 36 | <sub>Zimbabwe</sub> |
+| 134 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
+| 135 | [Charmaine Kay](https://github.com/ceekaymats) <sub>&#64;ceekaymats</sub> | **26** | 14 | <sub>Harare Zimbabwe</sub> |
+| 136 | [Faraimunashe](https://github.com/Faraimunashe) <sub>&#64;Faraimunashe</sub> | **25** | 113 | <sub>Zimbabwe</sub> |
+| 137 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **25** | 64 | <sub>Zimbabwe</sub> |
 | 138 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
 | 139 | [Achim Munene](https://github.com/Kayt) <sub>&#64;Kayt</sub> | **25** | 45 | <sub>Harare, Zimbabwe</sub> |
 | 140 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **25** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,426 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,457 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

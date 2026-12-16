@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/iZaL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iZaL/real-estate-app-ui"><b>iZaL/real-estate-app-ui</b></a><br><sub>Real Estate Property Listing App Built With React Native</sub></td>
 <td align="right"><b>210</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td>JavaScript</td>
 </tr>
 <tr>

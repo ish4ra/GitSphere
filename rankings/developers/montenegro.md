@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ME.json">JSON</a>
 
 </div>
 
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/astansler"><img src="https://avatars.githubusercontent.com/u/29913247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astansler"><b>Anatoly Stansler</b></a><br><sub>&#64;astansler</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Montenegro (open to relocation)</sub></td>
 </tr>
 <tr>
@@ -221,23 +221,23 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/aidakhubaeva"><img src="https://avatars.githubusercontent.com/u/142896886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aidakhubaeva"><b>Aid Kho</b></a><br><sub>&#64;aidakhubaeva</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">12</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/miktaba"><img src="https://avatars.githubusercontent.com/u/108785209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miktaba"><b>Mikhail Tabakaev</b></a><br><sub>&#64;miktaba</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">10</td>
-<td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/alekspetrov"><img src="https://avatars.githubusercontent.com/u/5360806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekspetrov"><b>Aleks Petrov</b></a><br><sub>&#64;alekspetrov</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">7</td>
 <td><sub>Montenegro, Podgorica</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/miktaba"><img src="https://avatars.githubusercontent.com/u/108785209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miktaba"><b>Mikhail Tabakaev</b></a><br><sub>&#64;miktaba</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">10</td>
+<td><sub>Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/annavilnid"><img src="https://avatars.githubusercontent.com/u/94680152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annavilnid"><b>Anna Vilnid</b></a><br><sub>&#64;annavilnid</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">33</td>
 <td><sub>Montenegro</sub></td>
 </tr>

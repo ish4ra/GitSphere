@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch</sub></td>
-<td align="right"><b>1,276</b></td>
+<td align="right"><b>1,275</b></td>
 <td align="right">172</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
@@ -549,37 +549,37 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/anthuanvasquez"><img src="https://avatars.githubusercontent.com/u/1563625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthuanvasquez"><b>Anthuan Vásquez</b></a><br><sub>&#64;anthuanvasquez</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">36</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/peopleworks"><img src="https://avatars.githubusercontent.com/u/13633911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peopleworks"><b>Pedro Hernández</b></a><br><sub>&#64;peopleworks</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">115</td>
 <td><sub>Santiago, Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ecreeth"><img src="https://avatars.githubusercontent.com/u/20761166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecreeth"><b>Luis Canario</b></a><br><sub>&#64;ecreeth</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">80</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/xpostudio4"><img src="https://avatars.githubusercontent.com/u/755375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xpostudio4"><b>Leonardo</b></a><br><sub>&#64;xpostudio4</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">64</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/edgaragr"><img src="https://avatars.githubusercontent.com/u/664215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgaragr"><b>Edgar Garcia</b></a><br><sub>&#64;edgaragr</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">13</td>
+<td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/anthuanvasquez"><img src="https://avatars.githubusercontent.com/u/1563625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthuanvasquez"><b>Anthuan Vásquez</b></a><br><sub>&#64;anthuanvasquez</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">36</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>

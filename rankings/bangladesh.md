@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
-<td align="right"><b>1,161</b></td>
-<td align="right">239</td>
+<td align="right"><b>1,162</b></td>
+<td align="right">240</td>
 <td>—</td>
 </tr>
 <tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/rajucs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajucs/shiporix-ai-engineering-toolkit"><b>rajucs/shiporix-ai-engineering-toolkit</b></a><br><sub>Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusable prompts, agentic workflows,…</sub></td>
 <td align="right"><b>755</b></td>
-<td align="right">205</td>
+<td align="right">206</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
+<td align="right"><b>654</b></td>
+<td align="right">55</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/mrhm-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrhm-dev/full-stack-army"><b>mrhm-dev/full-stack-army</b></a></td>
 <td align="right"><b>652</b></td>
 <td align="right">354</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
-<td align="right"><b>652</b></td>
-<td align="right">56</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -759,7 +759,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 585 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- 97 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

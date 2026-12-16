@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">84</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/andris-silis"><img src="https://avatars.githubusercontent.com/u/473871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris-silis"><b>Andris Sīlis</b></a><br><sub>&#64;andris-silis</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">50</td>
-<td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/RobzLegz"><img src="https://avatars.githubusercontent.com/u/62758448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobzLegz"><b>Robert</b></a><br><sub>&#64;RobzLegz</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">85</td>
 <td><sub>Riga Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/andris-silis"><img src="https://avatars.githubusercontent.com/u/473871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris-silis"><b>Andris Sīlis</b></a><br><sub>&#64;andris-silis</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">50</td>
+<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -593,36 +593,36 @@
 <td align="right">82</td>
 <td><a href="https://github.com/victory-sokolov"><img src="https://avatars.githubusercontent.com/u/11943459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victory-sokolov"><b>Viktor Sokolov</b></a><br><sub>&#64;victory-sokolov</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">22</td>
+<td align="right">20</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/ElmurodovJavohir"><img src="https://avatars.githubusercontent.com/u/49311773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElmurodovJavohir"><b>Javohir Elmurodov</b></a><br><sub>&#64;ElmurodovJavohir</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">18</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/dedalik"><img src="https://avatars.githubusercontent.com/u/5513495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dedalik"><b>Radiks Alijevs</b></a><br><sub>&#64;dedalik</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">10</td>
+<td><sub>Rīga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/kondors1995"><img src="https://avatars.githubusercontent.com/u/7190697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondors1995"><b>Ronalds</b></a><br><sub>&#64;kondors1995</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">139</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/rihardsgravis"><img src="https://avatars.githubusercontent.com/u/31288628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihardsgravis"><b>Rihards Gravis</b></a><br><sub>&#64;rihardsgravis</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">18</td>
 <td><sub>Cesis, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/dedalik"><img src="https://avatars.githubusercontent.com/u/5513495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dedalik"><b>Radiks Alijevs</b></a><br><sub>&#64;dedalik</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">10</td>
-<td><sub>Rīga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **52** | 53 | <sub>Latvia</sub> |
-| 102 | [Arturs Jansons](https://github.com/iegik) <sub>&#64;iegik</sub> | **51** | 154 | <sub>Riga, Latvia</sub> |
+| 101 | [Arturs Jansons](https://github.com/iegik) <sub>&#64;iegik</sub> | **52** | 154 | <sub>Riga, Latvia</sub> |
+| 102 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **52** | 53 | <sub>Latvia</sub> |
 | 103 | [Verners](https://github.com/grzibovskis) <sub>&#64;grzibovskis</sub> | **51** | 22 | <sub>Riga, Latvia</sub> |
 | 104 | [Jurijs Fadejevs](https://github.com/groovy-sky) <sub>&#64;groovy-sky</sub> | **50** | 98 | <sub>Latvia</sub> |
 | 105 | [Hiruna Gayashan](https://github.com/Hirunagrad) <sub>&#64;Hirunagrad</sub> | **50** | 91 | <sub>Riga, Latvia</sub> |
@@ -901,7 +901,7 @@
 | 259 | [Andrey Vihrov](https://github.com/andreyv) <sub>&#64;andreyv</sub> | **25** | 4 | <sub>Latvia</sub> |
 | 260 | [Arturs Girons](https://github.com/artursgirons) <sub>&#64;artursgirons</sub> | **25** | 0 | <sub>Riga, Latvia</sub> |
 | 261 | [mohammadamer](https://github.com/mohammadamer) <sub>&#64;mohammadamer</sub> | **24** | 110 | <sub>Latvia</sub> |
-| 262 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 63 | <sub>Latvia, Riga</sub> |
+| 262 | [GreenComfyTea](https://github.com/GreenComfyTea) <sub>&#64;GreenComfyTea</sub> | **24** | 62 | <sub>Latvia, Riga</sub> |
 | 263 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
 | 264 | [Ali Güngör](https://github.com/aligungor) <sub>&#64;aligungor</sub> | **24** | 33 | <sub>Riga, Latvia</sub> |
 | 265 | [Jurijs I](https://github.com/os11k) <sub>&#64;os11k</sub> | **24** | 33 | <sub>Latvia</sub> |
@@ -1179,7 +1179,7 @@
 | 529 | [Jefims Bistrovs](https://github.com/efimBistrov) <sub>&#64;efimBistrov</sub> | **12** | 0 | <sub>Daugavpils, Latvia</sub> |
 | 530 | [Alex Poltarjonok](https://github.com/Codenator81) <sub>&#64;Codenator81</sub> | **11** | 83 | <sub>Latvia</sub> |
 | 531 | [Raimonds Ūdris](https://github.com/raimis001) <sub>&#64;raimis001</sub> | **11** | 83 | <sub>Riga, Latvia</sub> |
-| 532 | [Alex Ozerov](https://github.com/BOTKooper) <sub>&#64;BOTKooper</sub> | **11** | 64 | <sub>Riga, Latvia</sub> |
+| 532 | [Alex Ozerov](https://github.com/BOTKooper) <sub>&#64;BOTKooper</sub> | **11** | 65 | <sub>Riga, Latvia</sub> |
 | 533 | [Albert Garuda](https://github.com/devjutsu) <sub>&#64;devjutsu</sub> | **11** | 61 | <sub>Riga, Latvia</sub> |
 | 534 | [Rei Starks](https://github.com/stark-bit) <sub>&#64;stark-bit</sub> | **11** | 58 | <sub>Riga, Latvia</sub> |
 | 535 | [Aleksejs Sergejevs](https://github.com/Quickz) <sub>&#64;Quickz</sub> | **11** | 53 | <sub>Latvia</sub> |
@@ -1670,10 +1670,10 @@
 | Rīga | 20 | ▍ | #46 <a href="https://github.com/martinsbalodis">&#64;martinsbalodis</a> |
 | Daugavpils | 6 | ▏ | #171 <a href="https://github.com/defo89">&#64;defo89</a> |
 | Jelgava | 5 | ▏ | #55 <a href="https://github.com/aivarsk">&#64;aivarsk</a> |
-| Riga Latvia | 4 | ▏ | #77 <a href="https://github.com/RobzLegz">&#64;RobzLegz</a> |
+| Riga Latvia | 4 | ▏ | #76 <a href="https://github.com/RobzLegz">&#64;RobzLegz</a> |
 | Liepaja | 4 | ▏ | #279 <a href="https://github.com/FaZeRs">&#64;FaZeRs</a> |
 | Sigulda | 4 | ▏ | #426 <a href="https://github.com/darbinieks">&#64;darbinieks</a> |
-| Cesis | 3 | ▏ | #85 <a href="https://github.com/rihardsgravis">&#64;rihardsgravis</a> |
+| Cesis | 3 | ▏ | #86 <a href="https://github.com/rihardsgravis">&#64;rihardsgravis</a> |
 | Ventspils | 3 | ▏ | #148 <a href="https://github.com/DeveloperMaris">&#64;DeveloperMaris</a> |
 | Latvija | 3 | ▏ | #332 <a href="https://github.com/polarikus">&#64;polarikus</a> |
 

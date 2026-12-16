@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/ISONIC0788"><img src="https://avatars.githubusercontent.com/u/134501684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ISONIC0788"><b>ITUZE Agacyo Ebed Meleck</b></a><br><sub>&#64;ISONIC0788</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">78</td>
+<td><sub>Kigali Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Krasivaya"><img src="https://avatars.githubusercontent.com/u/51264308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Krasivaya"><b>Carine SEMWAGA</b></a><br><sub>&#64;Krasivaya</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">123</td>
 <td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/ISONIC0788"><img src="https://avatars.githubusercontent.com/u/134501684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ISONIC0788"><b>ITUZE Agacyo Ebed Meleck</b></a><br><sub>&#64;ISONIC0788</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">78</td>
-<td><sub>Kigali Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

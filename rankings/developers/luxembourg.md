@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
 
 </div>
 
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/barnumbirr"><img src="https://avatars.githubusercontent.com/u/2029239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barnumbirr"><b>Martin Simon</b></a><br><sub>&#64;barnumbirr</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/tales1982"><img src="https://avatars.githubusercontent.com/u/102876696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tales1982"><b>Tales Lima</b></a><br><sub>&#64;tales1982</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">18</td>
 <td><sub>luxembourg</sub></td>
 </tr>
@@ -362,20 +362,20 @@
 <td align="right">49</td>
 <td><a href="https://github.com/yank555-lu"><img src="https://avatars.githubusercontent.com/u/1834622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yank555-lu"><b>Jean-Pierre Rasquin</b></a><br><sub>&#64;yank555-lu</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><sub>Luxembourg, Europe</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/jcabot"><img src="https://avatars.githubusercontent.com/u/1058925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcabot"><b>Jordi Cabot</b></a><br><sub>&#64;jcabot</sub></td>
 <td align="right"><b>95</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/chrisweb"><img src="https://avatars.githubusercontent.com/u/297978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisweb"><b>Chris Weber</b></a><br><sub>&#64;chrisweb</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">46</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/garghub"><img src="https://avatars.githubusercontent.com/u/45979759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garghub"><b>Aayush Garg, PhD</b></a><br><sub>&#64;garghub</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">56</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/schymane"><img src="https://avatars.githubusercontent.com/u/4070141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schymane"><b>Emma Schymanski</b></a><br><sub>&#64;schymane</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">21</td>
 <td><sub>Belval, Luxembourg</sub></td>
 </tr>
@@ -577,9 +577,9 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/travisfont"><img src="https://avatars.githubusercontent.com/u/2539998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/travisfont"><b>Travis Fontenko</b></a><br><sub>&#64;travisfont</sub></td>
+<td><a href="https://github.com/jstoja"><img src="https://avatars.githubusercontent.com/u/1444415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jstoja"><b>Julien</b></a><br><sub>&#64;jstoja</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">48</td>
+<td align="right">138</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -591,30 +591,30 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/jstoja"><img src="https://avatars.githubusercontent.com/u/1444415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jstoja"><b>Julien</b></a><br><sub>&#64;jstoja</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">138</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/alexsoft"><img src="https://avatars.githubusercontent.com/u/1451894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsoft"><b>Alex Plekhanov</b></a><br><sub>&#64;alexsoft</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">32</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><a href="https://github.com/bennythejudge"><img src="https://avatars.githubusercontent.com/u/7428118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennythejudge"><b>Benedetto Lo Giudice</b></a><br><sub>&#64;bennythejudge</sub></td>
+<td align="right">83</td>
+<td><a href="https://github.com/bredah"><img src="https://avatars.githubusercontent.com/u/12446750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bredah"><b>Henrique Breda</b></a><br><sub>&#64;bredah</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">223</td>
+<td align="right">67</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/travisfont"><img src="https://avatars.githubusercontent.com/u/2539998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/travisfont"><b>Travis Fontenko</b></a><br><sub>&#64;travisfont</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">48</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/bredah"><img src="https://avatars.githubusercontent.com/u/12446750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bredah"><b>Henrique Breda</b></a><br><sub>&#64;bredah</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">67</td>
+<td><a href="https://github.com/bennythejudge"><img src="https://avatars.githubusercontent.com/u/7428118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennythejudge"><b>Benedetto Lo Giudice</b></a><br><sub>&#64;bennythejudge</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">223</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -647,23 +647,23 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/mahzoun99"><img src="https://avatars.githubusercontent.com/u/44778598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahzoun99"><b>Ali Mahzoun</b></a><br><sub>&#64;mahzoun99</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">25</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/AtaxyaNetwork"><img src="https://avatars.githubusercontent.com/u/58917141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtaxyaNetwork"><b>Cécile Morange</b></a><br><sub>&#64;AtaxyaNetwork</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">12</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/geopanag"><img src="https://avatars.githubusercontent.com/u/4355813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geopanag"><b>George Panagopoulos</b></a><br><sub>&#64;geopanag</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">27</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/mahzoun99"><img src="https://avatars.githubusercontent.com/u/44778598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahzoun99"><b>Ali Mahzoun</b></a><br><sub>&#64;mahzoun99</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">25</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>

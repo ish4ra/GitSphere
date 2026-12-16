@@ -5,7 +5,7 @@
 "country": {"code":"ZM","name":"Zambia","slug":"zambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":83,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":83,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTUzOTA4NzY=","name":"CommunityWriterPrograms","nameWithOwner":"malgamves/CommunityWriterPrograms","url":"https://github.com/malgamves/CommunityWriterPrograms","description":"A list of Developer Community Writer Programs","stars":4214,"forks":747,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2019-10-15T20:30:34Z","pushedAt":"2026-07-31T10:02:13Z","archived":false,"owner":{"login":"malgamves","name":"Daniel Madalitso Phiri","type":"User","url":"https://github.com/malgamves","location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOMSrmPQ","name":"ui","nameWithOwner":"kampsy/ui","url":"https://github.com/kampsy/ui","description":"A Svelte 5 UI component library, inspired by Vercel's Geist, thoughtfully designed to deliver consistent and cohesive web experiences.","stars":292,"forks":8,"primaryLanguage":"Svelte","license":{"spdxId":"MIT"},"createdAt":"2024-07-06T08:43:45Z","pushedAt":"2026-12-11T02:42:49Z","archived":false,"owner":{"login":"kampsy","name":"kampsy","type":"User","url":"https://github.com/kampsy","location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzODk4OTY3MDg=","name":"msal-next-auth","nameWithOwner":"daryllukas/msal-next-auth","url":"https://github.com/daryllukas/msal-next-auth","description":null,"stars":9,"forks":4,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-07-27T07:58:14Z","pushedAt":"2021-07-27T09:10:55Z","archived":false,"owner":{"login":"daryllukas","name":"Daryl Lukas","type":"User","url":"https://github.com/daryllukas","location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOGranuw","name":"Mwapsam","nameWithOwner":"Mwapsam/Mwapsam","url":"https://github.com/Mwapsam/Mwapsam","description":null,"stars":9,"forks":2,"primaryLanguage":null,"license":null,"createdAt":"2022-01-15T04:13:36Z","pushedAt":"2026-10-09T02:48:43Z","archived":false,"owner":{"login":"Mwapsam","name":"Samuel Chimfwembe","type":"User","url":"https://github.com/Mwapsam","location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "fa4d9f5169e2fdb2",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "d9b36c31e82f1e92",
+"updatedAt": "2026-12-16T17:50:16.713Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T17:50:16.713Z"
 }

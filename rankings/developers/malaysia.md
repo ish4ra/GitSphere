@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MY.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluwy"><b>Bjorn Lu</b></a><br><sub>&#64;bluwy</sub></td>
-<td align="right"><b>1,671</b></td>
+<td align="right"><b>1,673</b></td>
 <td align="right">84</td>
 <td><sub>Kuching, Sarawak, Malaysia</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/zernonia"><img src="https://avatars.githubusercontent.com/u/59365435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zernonia"><b>zernonia</b></a><br><sub>&#64;zernonia</sub></td>
-<td align="right"><b>958</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">74</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadLuqman-99"><b>Muhammad Luqman</b></a><br><sub>&#64;MuhammadLuqman-99</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">67</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/k11q"><img src="https://avatars.githubusercontent.com/u/101852870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k11q"><b>kerol</b></a><br><sub>&#64;k11q</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">38</td>
 <td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/hanshazairi"><img src="https://avatars.githubusercontent.com/u/19166401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanshazairi"><b>Hans Hazairi</b></a><br><sub>&#64;hanshazairi</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">18</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,17 +732,17 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Hans Hazairi](https://github.com/hanshazairi) <sub>&#64;hanshazairi</sub> | **149** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 101 | [Muhammad Luqman](https://github.com/MuhammadLuqman-99) <sub>&#64;MuhammadLuqman-99</sub> | **148** | 67 | <sub>Malaysia</sub> |
 | 102 | [Muhammad Rahiman (Ray)](https://github.com/mdrhmn) <sub>&#64;mdrhmn</sub> | **148** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 103 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **148** | 44 | <sub>Kuala Lumpur</sub> |
-| 104 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
+| 103 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
+| 104 | [Ridhwan Razali](https://github.com/ridhwanrazaliwork) <sub>&#64;ridhwanrazaliwork</sub> | **146** | 44 | <sub>Kuala Lumpur</sub> |
 | 105 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 301 | <sub>Kuala Lumpur</sub> |
 | 106 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **142** | 71 | <sub>Malaysia</sub> |
-| 107 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **141** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 107 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **140** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 108 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **140** | 180 | <sub>Malaysia</sub> |
 | 109 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **140** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 110 | [Leonardo Losoviz](https://github.com/leoloso) <sub>&#64;leoloso</sub> | **140** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 111 | [Tan Yu Xuan](https://github.com/weareblahs) <sub>&#64;weareblahs</sub> | **140** | 34 | <sub>Penang / Kuala Lumpur, Malaysia</sub> |
+| 111 | [Tan Yu Xuan](https://github.com/weareblahs) <sub>&#64;weareblahs</sub> | **140** | 35 | <sub>Penang / Kuala Lumpur, Malaysia</sub> |
 | 112 | [Subba Rayudu](https://github.com/subbarayudu-j) <sub>&#64;subbarayudu-j</sub> | **140** | 11 | <sub>Malaysia</sub> |
 | 113 | [Mr Hery](https://github.com/mrhery) <sub>&#64;mrhery</sub> | **139** | 61 | <sub>Johor, Malaysia</sub> |
 | 114 | [Zulh](https://github.com/zulh-civo) <sub>&#64;zulh-civo</sub> | **139** | 17 | <sub>Kuala Lumpur</sub> |
@@ -833,10 +833,10 @@
 | 199 | [Aisha K.](https://github.com/ahassanjiqx) <sub>&#64;ahassanjiqx</sub> | **101** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 200 | [Muaz Hazali](https://github.com/muazhazali) <sub>&#64;muazhazali</sub> | **100** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 201 | [Zi Nean Teoh](https://github.com/zineanteoh) <sub>&#64;zineanteoh</sub> | **100** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 202 | [Tian Fengshou](https://github.com/TianFengshou) <sub>&#64;TianFengshou</sub> | **99** | 55 | <sub>Johor Bahru, Johor, Malaysia</sub> |
-| 203 | [wolfyxbt](https://github.com/wolfyxbt) <sub>&#64;wolfyxbt</sub> | **99** | 28 | <sub>Malaysia</sub> |
-| 204 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 80 | <sub>Penang, Malaysia</sub> |
-| 205 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **98** | 70 | <sub>Malaysia</sub> |
+| 202 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **99** | 70 | <sub>Malaysia</sub> |
+| 203 | [Tian Fengshou](https://github.com/TianFengshou) <sub>&#64;TianFengshou</sub> | **99** | 55 | <sub>Johor Bahru, Johor, Malaysia</sub> |
+| 204 | [wolfyxbt](https://github.com/wolfyxbt) <sub>&#64;wolfyxbt</sub> | **99** | 28 | <sub>Malaysia</sub> |
+| 205 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 80 | <sub>Penang, Malaysia</sub> |
 | 206 | [dark-warlord14](https://github.com/dark-warlord14) <sub>&#64;dark-warlord14</sub> | **98** | 33 | <sub>Malaysia</sub> |
 | 207 | [Clarence K](https://github.com/clarencelol) <sub>&#64;clarencelol</sub> | **97** | 75 | <sub>UniMAP, Malaysia</sub> |
 | 208 | [Dabi](https://github.com/g3nj1z) <sub>&#64;g3nj1z</sub> | **97** | 4 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,585 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 1,586 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

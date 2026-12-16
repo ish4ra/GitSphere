@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -768,12 +768,12 @@
 | 134 | [Jean Hakiza](https://github.com/Jhakiz) <sub>&#64;Jhakiz</sub> | **13** | 20 | <sub>Goma, DRC</sub> |
 | 135 | [Hams Kuveluka](https://github.com/hamswaldenkv) <sub>&#64;hamswaldenkv</sub> | **12** | 99 | <sub>Congo Kinshasa</sub> |
 | 136 | [Junior Kaningini](https://github.com/Junior-081) <sub>&#64;Junior-081</sub> | **12** | 80 | <sub>DR CONGO</sub> |
-| 137 | [Antoine de Padoue Sabiduria](https://github.com/sabiduria) <sub>&#64;sabiduria</sub> | **12** | 59 | <sub>Lubumbashi - DR Congo</sub> |
-| 138 | [Guerchom &quot;Gigi&quot; kubaluka](https://github.com/Gigiledixneuf) <sub>&#64;Gigiledixneuf</sub> | **12** | 54 | <sub>Drc, Kinshasa</sub> |
-| 139 | [Chris SALUMU](https://github.com/CHRISLeGURU) <sub>&#64;CHRISLeGURU</sub> | **12** | 45 | <sub>DRC</sub> |
-| 140 | [Daniel RAMAZANI](https://github.com/KUROYUKIHIME333) <sub>&#64;KUROYUKIHIME333</sub> | **12** | 33 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 141 | [Lazare Mburusakc](https://github.com/Mburusakc) <sub>&#64;Mburusakc</sub> | **12** | 3 | <sub>kinshasa - Republique Democrati…</sub> |
-| 142 | [assurance mbula](https://github.com/assu-2000) <sub>&#64;assu-2000</sub> | **11** | 65 | <sub>Congo Kinshasa</sub> |
+| 137 | [assurance mbula](https://github.com/assu-2000) <sub>&#64;assu-2000</sub> | **12** | 65 | <sub>Congo Kinshasa</sub> |
+| 138 | [Antoine de Padoue Sabiduria](https://github.com/sabiduria) <sub>&#64;sabiduria</sub> | **12** | 59 | <sub>Lubumbashi - DR Congo</sub> |
+| 139 | [Guerchom &quot;Gigi&quot; kubaluka](https://github.com/Gigiledixneuf) <sub>&#64;Gigiledixneuf</sub> | **12** | 54 | <sub>Drc, Kinshasa</sub> |
+| 140 | [Chris SALUMU](https://github.com/CHRISLeGURU) <sub>&#64;CHRISLeGURU</sub> | **12** | 45 | <sub>DRC</sub> |
+| 141 | [Daniel RAMAZANI](https://github.com/KUROYUKIHIME333) <sub>&#64;KUROYUKIHIME333</sub> | **12** | 33 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 142 | [Lazare Mburusakc](https://github.com/Mburusakc) <sub>&#64;Mburusakc</sub> | **12** | 3 | <sub>kinshasa - Republique Democrati…</sub> |
 | 143 | [Israel CHIZUNGU](https://github.com/chiztechnology) <sub>&#64;chiztechnology</sub> | **11** | 61 | <sub>Kinshasa (DRC)</sub> |
 | 144 | [Méshak Ahoka](https://github.com/Meshak-okonda) <sub>&#64;Meshak-okonda</sub> | **11** | 51 | <sub>KINSHASA, DRC.</sub> |
 | 145 | [Claude Ben Kayumba (Systo)](https://github.com/claudeKayumba) <sub>&#64;claudeKayumba</sub> | **11** | 48 | <sub>Lubumbashi, DR Congo</sub> |
@@ -959,9 +959,9 @@
 | 317 | [Christian](https://github.com/Aganzemc) <sub>&#64;Aganzemc</sub> | **3** | 21 | <sub>RD Congo</sub> |
 | 318 | [Shekinah Nzinga](https://github.com/FunnyKode) <sub>&#64;FunnyKode</sub> | **3** | 21 | <sub>DRC(Kinshasa)</sub> |
 | 319 | [AKIDA MWINYI SHABANI](https://github.com/shabano01) <sub>&#64;shabano01</sub> | **3** | 21 | <sub>DRC,Prov. Nord-Kivu, Q. Mabanga…</sub> |
-| 320 | [Salem Kalunga](https://github.com/SalemKalunga) <sub>&#64;SalemKalunga</sub> | **3** | 19 | <sub>RD Congo/Lubumbashi</sub> |
-| 321 | [Elie Ruhamya](https://github.com/ElieRu) <sub>&#64;ElieRu</sub> | **3** | 18 | <sub>Bukavu, DR Congo</sub> |
-| 322 | [nohack1212](https://github.com/nohack1212) <sub>&#64;nohack1212</sub> | **3** | 18 | <sub>Kinshasa, DRC</sub> |
+| 320 | [nohack1212](https://github.com/nohack1212) <sub>&#64;nohack1212</sub> | **3** | 19 | <sub>Kinshasa, DRC</sub> |
+| 321 | [Salem Kalunga](https://github.com/SalemKalunga) <sub>&#64;SalemKalunga</sub> | **3** | 19 | <sub>RD Congo/Lubumbashi</sub> |
+| 322 | [Elie Ruhamya](https://github.com/ElieRu) <sub>&#64;ElieRu</sub> | **3** | 18 | <sub>Bukavu, DR Congo</sub> |
 | 323 | [DannyK1703](https://github.com/DannyK1703) <sub>&#64;DannyK1703</sub> | **3** | 17 | <sub>Lubumbashi DRC</sub> |
 | 324 | [Floribert mendje weegen](https://github.com/floribertmendje) <sub>&#64;floribertmendje</sub> | **3** | 17 | <sub>Drc Lubumbashi</sub> |
 | 325 | [Henry Lepa Malomalo](https://github.com/hlajax) <sub>&#64;hlajax</sub> | **3** | 17 | <sub>Kinshasa, DRC.</sub> |
@@ -1103,43 +1103,43 @@
 | 461 | [Jessy Kalanga](https://github.com/jess-tech-dev) <sub>&#64;jess-tech-dev</sub> | **1** | 20 | <sub>🇨🇩 Kinshasa, Democratic Repub…</sub> |
 | 462 | [David lusenge](https://github.com/Dav3333333) <sub>&#64;Dav3333333</sub> | **1** | 18 | <sub>BENI DRC</sub> |
 | 463 | [musafiri jean jacques](https://github.com/musta-boys) <sub>&#64;musta-boys</sub> | **1** | 18 | <sub>BUKAVU</sub> |
-| 464 | [Nathan CIRHUZA](https://github.com/Nathan5-dev) <sub>&#64;Nathan5-dev</sub> | **1** | 18 | <sub>Bukavu</sub> |
-| 465 | [Andrelegrand](https://github.com/Andrelegrand) <sub>&#64;Andrelegrand</sub> | **1** | 16 | <sub>DRC/GOMA</sub> |
-| 466 | [Michel Badibanga](https://github.com/badibm01) <sub>&#64;badibm01</sub> | **1** | 16 | <sub>Kinshasa, République Démocratiq…</sub> |
-| 467 | [Elisee BULABULA](https://github.com/Elisee2020) <sub>&#64;Elisee2020</sub> | **1** | 16 | <sub>Goma, RD Congo</sub> |
-| 468 | [joel kandja](https://github.com/joelkandja) <sub>&#64;joelkandja</sub> | **1** | 15 | <sub>RD Congo / Kinshasa</sub> |
-| 469 | [Neville Makoyi](https://github.com/nevillemakoyi) <sub>&#64;nevillemakoyi</sub> | **1** | 14 | <sub>DR Congo</sub> |
-| 470 | [MERVEILLE BALUME KAYIBWAMI](https://github.com/merveillebalume2-boop) <sub>&#64;merveillebalume2-boop</sub> | **1** | 13 | <sub>GOMA/DRC</sub> |
-| 471 | [Nick A.](https://github.com/the-genius-man) <sub>&#64;the-genius-man</sub> | **1** | 13 | <sub>DRC</sub> |
-| 472 | [Kanda Geedoo](https://github.com/Geedoo-Kanda) <sub>&#64;Geedoo-Kanda</sub> | **1** | 12 | <sub>République démocratique du Congo</sub> |
-| 473 | [Jacques Mapenzi Masuruku](https://github.com/JacquesMasuruku) <sub>&#64;JacquesMasuruku</sub> | **1** | 12 | <sub>Goma, DRC</sub> |
-| 474 | [Eric MEYI NZAJI](https://github.com/Eureka1960) <sub>&#64;Eureka1960</sub> | **1** | 11 | <sub>Haut-Katanga DRC</sub> |
-| 475 | [K&#95;B&#95;L](https://github.com/lbudji) <sub>&#64;lbudji</sub> | **1** | 11 | <sub>Lubumbashi, Republique democrat…</sub> |
-| 476 | [Ishara Mudahama](https://github.com/Mudahama7) <sub>&#64;Mudahama7</sub> | **1** | 11 | <sub>Goma, DR Congo</sub> |
-| 477 | [Sam Mutombo](https://github.com/sammbinda) <sub>&#64;sammbinda</sub> | **1** | 11 | <sub>Lubumbashi, DRC</sub> |
-| 478 | [Ivan Edivap](https://github.com/Ivan-Edivap) <sub>&#64;Ivan-Edivap</sub> | **1** | 10 | <sub>République Démocratique du Congo</sub> |
-| 479 | [Arsene](https://github.com/arsewizz) <sub>&#64;arsewizz</sub> | **1** | 9 | <sub>Drc</sub> |
-| 480 | [Bienfait GITA](https://github.com/bienfaitgita) <sub>&#64;bienfaitgita</sub> | **1** | 9 | <sub>Goma/DRC</sub> |
-| 481 | [Jehdai Jehd](https://github.com/JehdaiJehd) <sub>&#64;JehdaiJehd</sub> | **1** | 9 | <sub>DRC</sub> |
-| 482 | [jeremie Muyela](https://github.com/Jeremiemuyela) <sub>&#64;Jeremiemuyela</sub> | **1** | 9 | <sub>République Démocratique du Cong…</sub> |
-| 483 | [Laurent Tibasima](https://github.com/Laurent-JSON) <sub>&#64;Laurent-JSON</sub> | **1** | 9 | <sub>Bunia, Ituri, DR Congo</sub> |
-| 484 | [Lucius Amani](https://github.com/lucien-amani) <sub>&#64;lucien-amani</sub> | **1** | 9 | <sub>Bukavu</sub> |
-| 485 | [Lumbeto Axel](https://github.com/Satoro243) <sub>&#64;Satoro243</sub> | **1** | 9 | <sub>République Démocratique du Cong…</sub> |
-| 486 | [Egide](https://github.com/Thegoate18) <sub>&#64;Thegoate18</sub> | **1** | 9 | <sub>DRC</sub> |
-| 487 | [David Mwehu Munde](https://github.com/dave-mwehu) <sub>&#64;dave-mwehu</sub> | **1** | 8 | <sub>Lubumbashi, DR Congo</sub> |
-| 488 | [Faden Sibamtaki](https://github.com/fadev8) <sub>&#64;fadev8</sub> | **1** | 8 | <sub>Beni - DRC</sub> |
-| 489 | [MarcksDev](https://github.com/Marcks2103) <sub>&#64;Marcks2103</sub> | **1** | 8 | <sub>DRC</sub> |
-| 490 | [Moise CHIRUSHA](https://github.com/MOSEPROD) <sub>&#64;MOSEPROD</sub> | **1** | 8 | <sub>Goma, Democratic Republic Of th…</sub> |
-| 491 | [pascal-ik](https://github.com/Pascalkasongo) <sub>&#64;Pascalkasongo</sub> | **1** | 8 | <sub>republique democratique du congo</sub> |
-| 492 | [Sedrick Bosomi Emeka](https://github.com/sedrickbosomi-data-analyst) <sub>&#64;sedrickbosomi-data-analyst</sub> | **1** | 8 | <sub>Kinshasa, République Démocratiq…</sub> |
-| 493 | [Jonathan Tshombe JS](https://github.com/tshombe01) <sub>&#64;tshombe01</sub> | **1** | 8 | <sub>République Démocratique du Congo</sub> |
-| 494 | [Diego Manzueto](https://github.com/DiegoManzueto1320) <sub>&#64;DiegoManzueto1320</sub> | **1** | 7 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 495 | [Isaac Bumizi](https://github.com/isaacbumizi-dev) <sub>&#64;isaacbumizi-dev</sub> | **1** | 7 | <sub>Bukavu/DRC</sub> |
-| 496 | [Jonathan Ilunga](https://github.com/jonathanilunga298-bot) <sub>&#64;jonathanilunga298-bot</sub> | **1** | 7 | <sub>Congo Kinshasa</sub> |
-| 497 | [NAMI INDUSTRIES](https://github.com/nami9090) <sub>&#64;nami9090</sub> | **1** | 7 | <sub>DRC</sub> |
-| 498 | [Padona Matabaro jason](https://github.com/padona) <sub>&#64;padona</sub> | **1** | 7 | <sub>Republique Democratique du Congo</sub> |
-| 499 | [AhadiBirindwa](https://github.com/AhadiBirindwa) <sub>&#64;AhadiBirindwa</sub> | **1** | 6 | <sub>Bukavu, DRCongo</sub> |
-| 500 | [Bashiya](https://github.com/Gersogni1) <sub>&#64;Gersogni1</sub> | **1** | 6 | <sub>République Démocratique du Congo</sub> |
+| 464 | [Andrelegrand](https://github.com/Andrelegrand) <sub>&#64;Andrelegrand</sub> | **1** | 16 | <sub>DRC/GOMA</sub> |
+| 465 | [Michel Badibanga](https://github.com/badibm01) <sub>&#64;badibm01</sub> | **1** | 16 | <sub>Kinshasa, République Démocratiq…</sub> |
+| 466 | [Elisee BULABULA](https://github.com/Elisee2020) <sub>&#64;Elisee2020</sub> | **1** | 16 | <sub>Goma, RD Congo</sub> |
+| 467 | [joel kandja](https://github.com/joelkandja) <sub>&#64;joelkandja</sub> | **1** | 15 | <sub>RD Congo / Kinshasa</sub> |
+| 468 | [Neville Makoyi](https://github.com/nevillemakoyi) <sub>&#64;nevillemakoyi</sub> | **1** | 14 | <sub>DR Congo</sub> |
+| 469 | [MERVEILLE BALUME KAYIBWAMI](https://github.com/merveillebalume2-boop) <sub>&#64;merveillebalume2-boop</sub> | **1** | 13 | <sub>GOMA/DRC</sub> |
+| 470 | [Nick A.](https://github.com/the-genius-man) <sub>&#64;the-genius-man</sub> | **1** | 13 | <sub>DRC</sub> |
+| 471 | [Kanda Geedoo](https://github.com/Geedoo-Kanda) <sub>&#64;Geedoo-Kanda</sub> | **1** | 12 | <sub>République démocratique du Congo</sub> |
+| 472 | [Jacques Mapenzi Masuruku](https://github.com/JacquesMasuruku) <sub>&#64;JacquesMasuruku</sub> | **1** | 12 | <sub>Goma, DRC</sub> |
+| 473 | [Eric MEYI NZAJI](https://github.com/Eureka1960) <sub>&#64;Eureka1960</sub> | **1** | 11 | <sub>Haut-Katanga DRC</sub> |
+| 474 | [K&#95;B&#95;L](https://github.com/lbudji) <sub>&#64;lbudji</sub> | **1** | 11 | <sub>Lubumbashi, Republique democrat…</sub> |
+| 475 | [Ishara Mudahama](https://github.com/Mudahama7) <sub>&#64;Mudahama7</sub> | **1** | 11 | <sub>Goma, DR Congo</sub> |
+| 476 | [Sam Mutombo](https://github.com/sammbinda) <sub>&#64;sammbinda</sub> | **1** | 11 | <sub>Lubumbashi, DRC</sub> |
+| 477 | [Ivan Edivap](https://github.com/Ivan-Edivap) <sub>&#64;Ivan-Edivap</sub> | **1** | 10 | <sub>République Démocratique du Congo</sub> |
+| 478 | [Arsene](https://github.com/arsewizz) <sub>&#64;arsewizz</sub> | **1** | 9 | <sub>Drc</sub> |
+| 479 | [Bienfait GITA](https://github.com/bienfaitgita) <sub>&#64;bienfaitgita</sub> | **1** | 9 | <sub>Goma/DRC</sub> |
+| 480 | [Jehdai Jehd](https://github.com/JehdaiJehd) <sub>&#64;JehdaiJehd</sub> | **1** | 9 | <sub>DRC</sub> |
+| 481 | [jeremie Muyela](https://github.com/Jeremiemuyela) <sub>&#64;Jeremiemuyela</sub> | **1** | 9 | <sub>République Démocratique du Cong…</sub> |
+| 482 | [Laurent Tibasima](https://github.com/Laurent-JSON) <sub>&#64;Laurent-JSON</sub> | **1** | 9 | <sub>Bunia, Ituri, DR Congo</sub> |
+| 483 | [Lucius Amani](https://github.com/lucien-amani) <sub>&#64;lucien-amani</sub> | **1** | 9 | <sub>Bukavu</sub> |
+| 484 | [Lumbeto Axel](https://github.com/Satoro243) <sub>&#64;Satoro243</sub> | **1** | 9 | <sub>République Démocratique du Cong…</sub> |
+| 485 | [Egide](https://github.com/Thegoate18) <sub>&#64;Thegoate18</sub> | **1** | 9 | <sub>DRC</sub> |
+| 486 | [David Mwehu Munde](https://github.com/dave-mwehu) <sub>&#64;dave-mwehu</sub> | **1** | 8 | <sub>Lubumbashi, DR Congo</sub> |
+| 487 | [Faden Sibamtaki](https://github.com/fadev8) <sub>&#64;fadev8</sub> | **1** | 8 | <sub>Beni - DRC</sub> |
+| 488 | [MarcksDev](https://github.com/Marcks2103) <sub>&#64;Marcks2103</sub> | **1** | 8 | <sub>DRC</sub> |
+| 489 | [Moise CHIRUSHA](https://github.com/MOSEPROD) <sub>&#64;MOSEPROD</sub> | **1** | 8 | <sub>Goma, Democratic Republic Of th…</sub> |
+| 490 | [pascal-ik](https://github.com/Pascalkasongo) <sub>&#64;Pascalkasongo</sub> | **1** | 8 | <sub>republique democratique du congo</sub> |
+| 491 | [Sedrick Bosomi Emeka](https://github.com/sedrickbosomi-data-analyst) <sub>&#64;sedrickbosomi-data-analyst</sub> | **1** | 8 | <sub>Kinshasa, République Démocratiq…</sub> |
+| 492 | [Jonathan Tshombe JS](https://github.com/tshombe01) <sub>&#64;tshombe01</sub> | **1** | 8 | <sub>République Démocratique du Congo</sub> |
+| 493 | [Diego Manzueto](https://github.com/DiegoManzueto1320) <sub>&#64;DiegoManzueto1320</sub> | **1** | 7 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 494 | [Isaac Bumizi](https://github.com/isaacbumizi-dev) <sub>&#64;isaacbumizi-dev</sub> | **1** | 7 | <sub>Bukavu/DRC</sub> |
+| 495 | [Jonathan Ilunga](https://github.com/jonathanilunga298-bot) <sub>&#64;jonathanilunga298-bot</sub> | **1** | 7 | <sub>Congo Kinshasa</sub> |
+| 496 | [NAMI INDUSTRIES](https://github.com/nami9090) <sub>&#64;nami9090</sub> | **1** | 7 | <sub>DRC</sub> |
+| 497 | [Padona Matabaro jason](https://github.com/padona) <sub>&#64;padona</sub> | **1** | 7 | <sub>Republique Democratique du Congo</sub> |
+| 498 | [AhadiBirindwa](https://github.com/AhadiBirindwa) <sub>&#64;AhadiBirindwa</sub> | **1** | 6 | <sub>Bukavu, DRCongo</sub> |
+| 499 | [Bashiya](https://github.com/Gersogni1) <sub>&#64;Gersogni1</sub> | **1** | 6 | <sub>République Démocratique du Congo</sub> |
+| 500 | [GloireMukoma](https://github.com/GloireMukoma) <sub>&#64;GloireMukoma</sub> | **1** | 6 | <sub>Lubumbashi, haut-katanga, RDC</sub> |
 
 </details>
 
@@ -1148,137 +1148,137 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [GloireMukoma](https://github.com/GloireMukoma) <sub>&#64;GloireMukoma</sub> | **1** | 6 | <sub>Lubumbashi, haut-katanga, RDC</sub> |
-| 502 | [Aboubakar Kayumba](https://github.com/TreeH3) <sub>&#64;TreeH3</sub> | **1** | 6 | <sub>Kinshasa, RD Congo</sub> |
-| 503 | [Ariwalda Premier](https://github.com/conordata) <sub>&#64;conordata</sub> | **1** | 5 | <sub>lubumbashi, DRC</sub> |
-| 504 | [Dan Nevermore](https://github.com/dannevermore) <sub>&#64;dannevermore</sub> | **1** | 5 | <sub>DRC, Kinshasa</sub> |
-| 505 | [Dova](https://github.com/Dovakabengelq) <sub>&#64;Dovakabengelq</sub> | **1** | 5 | <sub>Mbujimayi, DR Congo</sub> |
-| 506 | [Sanat](https://github.com/kumarahs) <sub>&#64;kumarahs</sub> | **1** | 5 | <sub>Lubumbashi/Haut-Katanga/DRC</sub> |
-| 507 | [matthieu bolia](https://github.com/Matthew-bolia) <sub>&#64;Matthew-bolia</sub> | **1** | 5 | <sub>Kinshasa (DR Congo)</sub> |
-| 508 | [richard bashale](https://github.com/richardbashale-web) <sub>&#64;richardbashale-web</sub> | **1** | 5 | <sub>kinshasa, dr congo</sub> |
-| 509 | [GRACIEUX SEBA](https://github.com/SEBAGRATIEN) <sub>&#64;SEBAGRATIEN</sub> | **1** | 5 | <sub>République démocratique du cong…</sub> |
-| 510 | [Yan MBALANGA](https://github.com/ymbalanga) <sub>&#64;ymbalanga</sub> | **1** | 5 | <sub>Democratic Republic of the Congo</sub> |
-| 511 | [Sept-neuf](https://github.com/amanimoses886-stack) <sub>&#64;amanimoses886-stack</sub> | **1** | 4 | <sub>DRC/Kolwezi/manika/kazembe</sub> |
-| 512 | [Beraph Mwana Mwamba](https://github.com/beraph) <sub>&#64;beraph</sub> | **1** | 4 | <sub>Lubumbashi, DR Congo</sub> |
-| 513 | [Elonga asumani Grace](https://github.com/elonga-asumani-grace) <sub>&#64;elonga-asumani-grace</sub> | **1** | 4 | <sub>DRC/Tanganyika/kalemie/Lukuga/A…</sub> |
-| 514 | [Ngamuna Glodi](https://github.com/GlodiNgamuna) <sub>&#64;GlodiNgamuna</sub> | **1** | 4 | <sub>Kinshasa - DR Congo</sub> |
-| 515 | [Gloire Ilunga](https://github.com/gloireilunga) <sub>&#64;gloireilunga</sub> | **1** | 4 | <sub>Lubumbashi, DRC</sub> |
-| 516 | [Olivier Bisimwa](https://github.com/OlivierBisimwa) <sub>&#64;OlivierBisimwa</sub> | **1** | 4 | <sub>Bukavu</sub> |
-| 517 | [Panea-Tech](https://github.com/Panea-tech) <sub>&#64;Panea-tech</sub> | **1** | 4 | <sub>Kinshasa, DRC</sub> |
-| 518 | [KOKO Landry C.](https://github.com/66koko) <sub>&#64;66koko</sub> | **1** | 3 | <sub>DR CONGO</sub> |
-| 519 | [Ansel Makomo](https://github.com/anselmk4) <sub>&#64;anselmk4</sub> | **1** | 3 | <sub>Bukavu</sub> |
-| 520 | [Alfredo Chagas Pereira](https://github.com/ChagasElliee) <sub>&#64;ChagasElliee</sub> | **1** | 3 | <sub>DRC</sub> |
-| 521 | [Estherkalonji8](https://github.com/Estherkalonji8) <sub>&#64;Estherkalonji8</sub> | **1** | 3 | <sub>DRC-Lubumbashi</sub> |
-| 522 | [Kosmos](https://github.com/Floriberto) <sub>&#64;Floriberto</sub> | **1** | 3 | <sub>RD. Congo</sub> |
-| 523 | [Leproprio](https://github.com/gilbertbooto) <sub>&#64;gilbertbooto</sub> | **1** | 3 | <sub>DR. Congo</sub> |
-| 524 | [hejlolio](https://github.com/hejlolio) <sub>&#64;hejlolio</sub> | **1** | 3 | <sub>Basankusu, Democratic Republic…</sub> |
-| 525 | [Jason Philippe](https://github.com/JasonPhilippe) <sub>&#64;JasonPhilippe</sub> | **1** | 3 | <sub>Congo-Kinshasa</sub> |
-| 526 | [Josué Koko](https://github.com/Josue-Koko-projects) <sub>&#64;Josue-Koko-projects</sub> | **1** | 3 | <sub>Kinshasa/ DRC</sub> |
-| 527 | [Julien PRINCE KITUMAINI](https://github.com/julienprince6) <sub>&#64;julienprince6</sub> | **1** | 3 | <sub>Goma, DR Congo</sub> |
-| 528 | [Lionel Faraja](https://github.com/Lionelfj02) <sub>&#64;Lionelfj02</sub> | **1** | 3 | <sub>Congo Drc, Goma</sub> |
-| 529 | [LouisThedev](https://github.com/louisnkanga8-ux) <sub>&#64;louisnkanga8-ux</sub> | **1** | 3 | <sub>République démocratique du Cong…</sub> |
-| 530 | [Mirco Rubambura](https://github.com/MiRCoRub) <sub>&#64;MiRCoRub</sub> | **1** | 3 | <sub>Bukavu</sub> |
-| 531 | [Oscar kanangila](https://github.com/Oscar-kanangila) <sub>&#64;Oscar-kanangila</sub> | **1** | 3 | <sub>lubumbashi DRC</sub> |
-| 532 | [Pluchevic Panu Ngoyi](https://github.com/PanuNgoyi) <sub>&#64;PanuNgoyi</sub> | **1** | 3 | <sub>DRC / Kinshasa</sub> |
-| 533 | [Tuedeleye mazembe](https://github.com/papiglori) <sub>&#64;papiglori</sub> | **1** | 3 | <sub>Lubumbashi, 347, Mobutu, haut k…</sub> |
-| 534 | [Rémy Mbuley](https://github.com/Remsonthebeat) <sub>&#64;Remsonthebeat</sub> | **1** | 3 | <sub>kinshasa DRC</sub> |
-| 535 | [Jean Rostand Kahasha](https://github.com/Storm-Shadow243) <sub>&#64;Storm-Shadow243</sub> | **1** | 3 | <sub>Bukavu, South Kivu, DR Congo</sub> |
-| 536 | [sylvain](https://github.com/sylvain223) <sub>&#64;sylvain223</sub> | **1** | 3 | <sub>congo-kinshasa</sub> |
-| 537 | [Théophile Bita](https://github.com/theo-2-3) <sub>&#64;theo-2-3</sub> | **1** | 3 | <sub>DRC Goma</sub> |
-| 538 | [oscar tshimanga](https://github.com/tshimanga-200) <sub>&#64;tshimanga-200</sub> | **1** | 3 | <sub>drc-Kinshasa</sub> |
-| 539 | [Antonio Martin Alonso](https://github.com/antonio73martin) <sub>&#64;antonio73martin</sub> | **1** | 2 | <sub>Madrid (DRC)</sub> |
-| 540 | [Cubaka Bengehya Arsène](https://github.com/ArseneBengehya) <sub>&#64;ArseneBengehya</sub> | **1** | 2 | <sub>République démocratique du Congo</sub> |
-| 541 | [Blaise Bhg](https://github.com/Blaise22) <sub>&#64;Blaise22</sub> | **1** | 2 | <sub>Butembo, DRC</sub> |
-| 542 | [David Kandi](https://github.com/bourdak7) <sub>&#64;bourdak7</sub> | **1** | 2 | <sub>République démocratique du Congo</sub> |
-| 543 | [Ir exode falashi](https://github.com/exodefalashi) <sub>&#64;exodefalashi</sub> | **1** | 2 | <sub>Lubumbashi, DRC</sub> |
-| 544 | [Bill](https://github.com/FrankxMwiru) <sub>&#64;FrankxMwiru</sub> | **1** | 2 | <sub>DRC / Nord-Kivu / Butembo</sub> |
-| 545 | [DanKal](https://github.com/GraceKal) <sub>&#64;GraceKal</sub> | **1** | 2 | <sub>Kinshasa/DRC</sub> |
-| 546 | [Hervé Kapuya](https://github.com/HerveKapuya) <sub>&#64;HerveKapuya</sub> | **1** | 2 | <sub>DRC</sub> |
-| 547 | [Jean Luc](https://github.com/JeanLucZibika) <sub>&#64;JeanLucZibika</sub> | **1** | 2 | <sub>Goma, DRC</sub> |
-| 548 | [Jerry Tchaz](https://github.com/Jerry-Tchaz) <sub>&#64;Jerry-Tchaz</sub> | **1** | 2 | <sub>Kinshasa, DR Congo</sub> |
-| 549 | [Elie Ilunga](https://github.com/JulioIlunga) <sub>&#64;JulioIlunga</sub> | **1** | 2 | <sub>kinshasa, DRC</sub> |
-| 550 | [Messager Kasereka](https://github.com/KasWas04) <sub>&#64;KasWas04</sub> | **1** | 2 | <sub>Kinshasa, D.R.C</sub> |
-| 551 | [Matteo Senga](https://github.com/macbaszler) <sub>&#64;macbaszler</sub> | **1** | 2 | <sub>Lubumbashi, DRC</sub> |
-| 552 | [Kevin Mukendi](https://github.com/Mister-Dark) <sub>&#64;Mister-Dark</sub> | **1** | 2 | <sub>Congo-Kinshasa</sub> |
-| 553 | [rory collins](https://github.com/ruacol) <sub>&#64;ruacol</sub> | **1** | 2 | <sub>DRC</sub> |
-| 554 | [Stany Bibwangu](https://github.com/stany-bns) <sub>&#64;stany-bns</sub> | **1** | 2 | <sub>Kinshasa, DRC</sub> |
-| 555 | [Trésor Vakekya](https://github.com/tresorvakekya-ux) <sub>&#64;tresorvakekya-ux</sub> | **1** | 2 | <sub>DR Congo</sub> |
-| 556 | [Vogel K.](https://github.com/vogelPaul) <sub>&#64;vogelPaul</sub> | **1** | 2 | <sub>DR Congo/ Kinshasa/ Lemba Towns…</sub> |
-| 557 | [Bertin NGONGO](https://github.com/0bandev) <sub>&#64;0bandev</sub> | **1** | 1 | <sub>RD Congo</sub> |
-| 558 | [Armand Sikiri Nakabiri](https://github.com/armandnakabiri) <sub>&#64;armandnakabiri</sub> | **1** | 1 | <sub>Bukavu, DR Congo</sub> |
-| 559 | [Axeljules06](https://github.com/Axeljules06) <sub>&#64;Axeljules06</sub> | **1** | 1 | <sub>Kinshasa, République Démocratiq…</sub> |
-| 560 | [BAHATI SALOMON](https://github.com/BAHATI44) <sub>&#64;BAHATI44</sub> | **1** | 1 | <sub>Bukavu</sub> |
-| 561 | [Chtistian Aruna](https://github.com/ChrisarunaDev) <sub>&#64;ChrisarunaDev</sub> | **1** | 1 | <sub>Goma Drc</sub> |
-| 562 | [deogratias](https://github.com/deogratiasbd) <sub>&#64;deogratiasbd</sub> | **1** | 1 | <sub>drc, haut-katanga, lubumbashi</sub> |
-| 563 | [BAHATI HODARI DAVID](https://github.com/dhodari956-sketch) <sub>&#64;dhodari956-sketch</sub> | **1** | 1 | <sub>RD Congo</sub> |
-| 564 | [talembe.mahdi](https://github.com/Droid23) <sub>&#64;Droid23</sub> | **1** | 1 | <sub>DRC, Lubumbashi</sub> |
-| 565 | [jordan makasi](https://github.com/Edel-amj) <sub>&#64;Edel-amj</sub> | **1** | 1 | <sub>DRC, Goma</sub> |
-| 566 | [Luzolo Mavinga](https://github.com/Francis-Luzolo) <sub>&#64;Francis-Luzolo</sub> | **1** | 1 | <sub>Kinshasa - DRC</sub> |
-| 567 | [Gédéon NZUIKI Bright Man](https://github.com/Gedeonbrightman) <sub>&#64;Gedeonbrightman</sub> | **1** | 1 | <sub>DRC</sub> |
-| 568 | [George Millan](https://github.com/Georgemillanofficial) <sub>&#64;Georgemillanofficial</sub> | **1** | 1 | <sub>Lubumbashi/Haut-Katanga</sub> |
-| 569 | [GerardMulumba](https://github.com/GerardMulumba) <sub>&#64;GerardMulumba</sub> | **1** | 1 | <sub>Kinshasa, DR Congo</sub> |
-| 570 | [Gradikbg24](https://github.com/Gradikbg24) <sub>&#64;Gradikbg24</sub> | **1** | 1 | <sub>Congo Kinshasa</sub> |
-| 571 | [Moise Kadesi](https://github.com/KmMan) <sub>&#64;KmMan</sub> | **1** | 1 | <sub>DRC - SudKivu - Bukavu</sub> |
-| 572 | [André La parole](https://github.com/laparoleandre-sys) <sub>&#64;laparoleandre-sys</sub> | **1** | 1 | <sub>Congo-Kinshasa</sub> |
-| 573 | [James](https://github.com/littlebytej) <sub>&#64;littlebytej</sub> | **1** | 1 | <sub>Avenue Patrice Emery Lumumba, B…</sub> |
-| 574 | [Justin Micah](https://github.com/Micah-dev1000) <sub>&#64;Micah-dev1000</sub> | **1** | 1 | <sub>Goma, DRC</sub> |
-| 575 | [Polycarpe MAKOMBO](https://github.com/Polycarpe) <sub>&#64;Polycarpe</sub> | **1** | 1 | <sub>RD Congo, Ville de Kisangani</sub> |
-| 576 | [rossy Ditutala](https://github.com/rossy-D) <sub>&#64;rossy-D</sub> | **1** | 1 | <sub>Congo Kinshasa 🇨🇩</sub> |
-| 577 | [soc](https://github.com/socMugisho) <sub>&#64;socMugisho</sub> | **1** | 1 | <sub>Bukavu/DRC</sub> |
-| 578 | [Immaculée kiviti](https://github.com/Viraimma) <sub>&#64;Viraimma</sub> | **1** | 1 | <sub>Butembo, DRC</sub> |
-| 579 | [Lyn Mujerwa](https://github.com/xlyn-mj) <sub>&#64;xlyn-mj</sub> | **1** | 1 | <sub>Goma, DRC</sub> |
-| 580 | [Alfred Mukoloka](https://github.com/Alfredmukoloka) <sub>&#64;Alfredmukoloka</sub> | **1** | 0 | <sub>GOMA DRC, north-kivu province</sub> |
-| 581 | [Beatrice M.](https://github.com/BeatriceMpunga) <sub>&#64;BeatriceMpunga</sub> | **1** | 0 | <sub>Kolwezi, DRC</sub> |
-| 582 | [Best IT Dev of DRC](https://github.com/bestitdev) <sub>&#64;bestitdev</sub> | **1** | 0 | <sub>République Démocratique du Congo</sub> |
-| 583 | [bgita](https://github.com/bgitads) <sub>&#64;bgitads</sub> | **1** | 0 | <sub>Goma/DRC</sub> |
-| 584 | [BladeSecDev](https://github.com/bl1de27) <sub>&#64;bl1de27</sub> | **1** | 0 | <sub>République démocratique du Congo</sub> |
-| 585 | [Dan Lewies](https://github.com/DanLewies) <sub>&#64;DanLewies</sub> | **1** | 0 | <sub>Lubumbashi, DRC</sub> |
-| 586 | [ELEGANCE NZENGELE](https://github.com/euniceelegance) <sub>&#64;euniceelegance</sub> | **1** | 0 | <sub>Kinshasa DRC</sub> |
-| 587 | [FabLab Ecodéchets/UEA](https://github.com/FabLabEcodechets) <sub>&#64;FabLabEcodechets</sub> | **1** | 0 | <sub>Bukavu?DRC</sub> |
-| 588 | [Franck HAB](https://github.com/franckhabamungu) <sub>&#64;franckhabamungu</sub> | **1** | 0 | <sub>République Démocratique du Congo</sub> |
-| 589 | [GRADY MISSENGE](https://github.com/gradymissenge) <sub>&#64;gradymissenge</sub> | **1** | 0 | <sub>Congo Kinshasa</sub> |
-| 590 | [Danlord](https://github.com/JordanLulebo) <sub>&#64;JordanLulebo</sub> | **1** | 0 | <sub>Kinshasa (DRC)</sub> |
-| 591 | [Josue Munganga](https://github.com/joshmung) <sub>&#64;joshmung</sub> | **1** | 0 | <sub>Bukavu, DR Congo</sub> |
-| 592 | [Friendy MULWALA](https://github.com/kind26) <sub>&#64;kind26</sub> | **1** | 0 | <sub>Kinshasa, DRC</sub> |
-| 593 | [Kevin Kab](https://github.com/kk7kab) <sub>&#64;kk7kab</sub> | **1** | 0 | <sub>DRC</sub> |
-| 594 | [MUSAU Martin](https://github.com/Martinez-Musau) <sub>&#64;Martinez-Musau</sub> | **1** | 0 | <sub>Kinshasa, République Démocratiq…</sub> |
-| 595 | [Bukabau](https://github.com/Mickymicheengonzas2021) <sub>&#64;Mickymicheengonzas2021</sub> | **1** | 0 | <sub>Kinshasa (DRC)</sub> |
-| 596 | [Modernic Inc.](https://github.com/Modernic) <sub>&#64;Modernic</sub> | **1** | 0 | <sub>DRC, North-Kivu Butembo</sub> |
-| 597 | [msdevpacome](https://github.com/msdepacome) <sub>&#64;msdepacome</sub> | **1** | 0 | <sub>Bukavu, DRC.</sub> |
-| 598 | [Sylvain mukama kabuya](https://github.com/Mukama-kabuya) <sub>&#64;Mukama-kabuya</sub> | **1** | 0 | <sub>Kinshasa, DR Congo</sub> |
-| 599 | [Mwebuntu](https://github.com/Mwebuntu) <sub>&#64;Mwebuntu</sub> | **1** | 0 | <sub>Kinshasa, RD Congo</sub> |
-| 600 | [Ngoie Nkulu ismael](https://github.com/nikartKreatore) <sub>&#64;nikartKreatore</sub> | **1** | 0 | <sub>Lubumbashi/DRC</sub> |
-| 601 | [Onyx-Innovation](https://github.com/Onyx-Innovation) <sub>&#64;Onyx-Innovation</sub> | **1** | 0 | <sub>Dr congo</sub> |
-| 602 | [Richy Ngombo](https://github.com/Richyngombo) <sub>&#64;Richyngombo</sub> | **1** | 0 | <sub>Kinshasa/ DR Congo</sub> |
-| 603 | [sophoni243](https://github.com/sophoni243) <sub>&#64;sophoni243</sub> | **1** | 0 | <sub>DRC</sub> |
-| 604 | [Stephane mabwa](https://github.com/stephane-mabwa) <sub>&#64;stephane-mabwa</sub> | **1** | 0 | <sub>RD Congo</sub> |
-| 605 | [Terrvio Technologies](https://github.com/Terrvio) <sub>&#64;Terrvio</sub> | **1** | 0 | <sub>Goma DRC</sub> |
-| 606 | [VinodKumar BITTIWAR](https://github.com/vinod-ccl) <sub>&#64;vinod-ccl</sub> | **1** | 0 | <sub>Kinshasa, DRC</sub> |
-| 607 | [Yannick Shabani YnK](https://github.com/YannickNickKing) <sub>&#64;YannickNickKing</sub> | **1** | 0 | <sub>DRC</sub> |
-| 608 | [Kevin Kena](https://github.com/ZeroK123) <sub>&#64;ZeroK123</sub> | **1** | 0 | <sub>DR Congo</sub> |
-| 609 | [Zigzotech](https://github.com/zigzotech) <sub>&#64;zigzotech</sub> | **1** | 0 | <sub>Drc</sub> |
-| 610 | [Pacifique BISIMWA MUGISHO](https://github.com/bmpacifique) <sub>&#64;bmpacifique</sub> | **0** | 87 | <sub>Democratic Republic of the Congo</sub> |
-| 611 | [Kevin MASSONGO](https://github.com/kevinmassongo) <sub>&#64;kevinmassongo</sub> | **0** | 69 | <sub>Kinshasa DRC</sub> |
-| 612 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
-| 613 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 41 | <sub>Kinshasa DRC</sub> |
-| 614 | [Luc Mwansa](https://github.com/lucdotdev) <sub>&#64;lucdotdev</sub> | **0** | 35 | <sub>lubumbashi, DR CONGO</sub> |
-| 615 | [Patrick kayemba](https://github.com/PATRICKKAYEMB) <sub>&#64;PATRICKKAYEMB</sub> | **0** | 35 | <sub>Lubumbashi, Democratic Republic…</sub> |
-| 616 | [Roger Mushagalusa Biringanine](https://github.com/rogerTheophile2000) <sub>&#64;rogerTheophile2000</sub> | **0** | 35 | <sub>Goma, DRC</sub> |
-| 617 | [Russel Musasa](https://github.com/RusselMusas) <sub>&#64;RusselMusas</sub> | **0** | 33 | <sub>DRC (Kinshasa)</sub> |
-| 618 | [Omega Mputu](https://github.com/omegamputu) <sub>&#64;omegamputu</sub> | **0** | 31 | <sub>Kinshasa, Congo DRC</sub> |
-| 619 | [ARNOLD NZAMA MWIMBI](https://github.com/arnoldnzama) <sub>&#64;arnoldnzama</sub> | **0** | 30 | <sub>République Démocratique du Congo</sub> |
-| 620 | [THIELCY BENDELO](https://github.com/ThielcyBendelo) <sub>&#64;ThielcyBendelo</sub> | **0** | 30 | <sub>kinshasa, DR Congo</sub> |
-| 621 | [&lt;h1&gt;Gradi MWAMBA&lt;/h1&gt;](https://github.com/Gradimwamba) <sub>&#64;Gradimwamba</sub> | **0** | 28 | <sub>République Démocratique du Cong…</sub> |
-| 622 | [PadithCoding](https://github.com/Padith-code) <sub>&#64;Padith-code</sub> | **0** | 28 | <sub>Kinshasa, DR Congo</sub> |
-| 623 | [Baraka Ntwali Baba](https://github.com/baraka-cmd) <sub>&#64;baraka-cmd</sub> | **0** | 25 | <sub>Goma, Democratic Republic of th…</sub> |
-| 624 | [morisho nyembo](https://github.com/nyembo24) <sub>&#64;nyembo24</sub> | **0** | 24 | <sub>Butembo, DR Congo</sub> |
-| 625 | [Victorien Ilunga](https://github.com/VictorienIlunga) <sub>&#64;VictorienIlunga</sub> | **0** | 23 | <sub>Goma DRC</sub> |
-| 626 | [Anthony Mulumba](https://github.com/anthony-Mulumba) <sub>&#64;anthony-Mulumba</sub> | **0** | 22 | <sub>DRC</sub> |
-| 627 | [Darcin Kwamiso](https://github.com/NickeNicrad) <sub>&#64;NickeNicrad</sub> | **0** | 22 | <sub>Goma/DRC</sub> |
-| 628 | [prince-kab](https://github.com/prince601) <sub>&#64;prince601</sub> | **0** | 22 | <sub>Goma, DR Congo</sub> |
-| 629 | [yankande](https://github.com/Yankande) <sub>&#64;Yankande</sub> | **0** | 21 | <sub>DRC</sub> |
-| 630 | [Elie BULAKALI](https://github.com/ElieBulakali) <sub>&#64;ElieBulakali</sub> | **0** | 20 | <sub>Bukavu, DRC</sub> |
-| 631 | [Jordan Nsadisi](https://github.com/Jordan-Nsadisi) <sub>&#64;Jordan-Nsadisi</sub> | **0** | 18 | <sub>kinshasa - RD Congo</sub> |
+| 501 | [Aboubakar Kayumba](https://github.com/TreeH3) <sub>&#64;TreeH3</sub> | **1** | 6 | <sub>Kinshasa, RD Congo</sub> |
+| 502 | [Ariwalda Premier](https://github.com/conordata) <sub>&#64;conordata</sub> | **1** | 5 | <sub>lubumbashi, DRC</sub> |
+| 503 | [Dan Nevermore](https://github.com/dannevermore) <sub>&#64;dannevermore</sub> | **1** | 5 | <sub>DRC, Kinshasa</sub> |
+| 504 | [Dova](https://github.com/Dovakabengelq) <sub>&#64;Dovakabengelq</sub> | **1** | 5 | <sub>Mbujimayi, DR Congo</sub> |
+| 505 | [Sanat](https://github.com/kumarahs) <sub>&#64;kumarahs</sub> | **1** | 5 | <sub>Lubumbashi/Haut-Katanga/DRC</sub> |
+| 506 | [matthieu bolia](https://github.com/Matthew-bolia) <sub>&#64;Matthew-bolia</sub> | **1** | 5 | <sub>Kinshasa (DR Congo)</sub> |
+| 507 | [richard bashale](https://github.com/richardbashale-web) <sub>&#64;richardbashale-web</sub> | **1** | 5 | <sub>kinshasa, dr congo</sub> |
+| 508 | [GRACIEUX SEBA](https://github.com/SEBAGRATIEN) <sub>&#64;SEBAGRATIEN</sub> | **1** | 5 | <sub>République démocratique du cong…</sub> |
+| 509 | [Yan MBALANGA](https://github.com/ymbalanga) <sub>&#64;ymbalanga</sub> | **1** | 5 | <sub>Democratic Republic of the Congo</sub> |
+| 510 | [Sept-neuf](https://github.com/amanimoses886-stack) <sub>&#64;amanimoses886-stack</sub> | **1** | 4 | <sub>DRC/Kolwezi/manika/kazembe</sub> |
+| 511 | [Beraph Mwana Mwamba](https://github.com/beraph) <sub>&#64;beraph</sub> | **1** | 4 | <sub>Lubumbashi, DR Congo</sub> |
+| 512 | [Elonga asumani Grace](https://github.com/elonga-asumani-grace) <sub>&#64;elonga-asumani-grace</sub> | **1** | 4 | <sub>DRC/Tanganyika/kalemie/Lukuga/A…</sub> |
+| 513 | [Ngamuna Glodi](https://github.com/GlodiNgamuna) <sub>&#64;GlodiNgamuna</sub> | **1** | 4 | <sub>Kinshasa - DR Congo</sub> |
+| 514 | [Gloire Ilunga](https://github.com/gloireilunga) <sub>&#64;gloireilunga</sub> | **1** | 4 | <sub>Lubumbashi, DRC</sub> |
+| 515 | [Olivier Bisimwa](https://github.com/OlivierBisimwa) <sub>&#64;OlivierBisimwa</sub> | **1** | 4 | <sub>Bukavu</sub> |
+| 516 | [Panea-Tech](https://github.com/Panea-tech) <sub>&#64;Panea-tech</sub> | **1** | 4 | <sub>Kinshasa, DRC</sub> |
+| 517 | [KOKO Landry C.](https://github.com/66koko) <sub>&#64;66koko</sub> | **1** | 3 | <sub>DR CONGO</sub> |
+| 518 | [Ansel Makomo](https://github.com/anselmk4) <sub>&#64;anselmk4</sub> | **1** | 3 | <sub>Bukavu</sub> |
+| 519 | [Alfredo Chagas Pereira](https://github.com/ChagasElliee) <sub>&#64;ChagasElliee</sub> | **1** | 3 | <sub>DRC</sub> |
+| 520 | [Estherkalonji8](https://github.com/Estherkalonji8) <sub>&#64;Estherkalonji8</sub> | **1** | 3 | <sub>DRC-Lubumbashi</sub> |
+| 521 | [Kosmos](https://github.com/Floriberto) <sub>&#64;Floriberto</sub> | **1** | 3 | <sub>RD. Congo</sub> |
+| 522 | [Leproprio](https://github.com/gilbertbooto) <sub>&#64;gilbertbooto</sub> | **1** | 3 | <sub>DR. Congo</sub> |
+| 523 | [hejlolio](https://github.com/hejlolio) <sub>&#64;hejlolio</sub> | **1** | 3 | <sub>Basankusu, Democratic Republic…</sub> |
+| 524 | [Jason Philippe](https://github.com/JasonPhilippe) <sub>&#64;JasonPhilippe</sub> | **1** | 3 | <sub>Congo-Kinshasa</sub> |
+| 525 | [Josué Koko](https://github.com/Josue-Koko-projects) <sub>&#64;Josue-Koko-projects</sub> | **1** | 3 | <sub>Kinshasa/ DRC</sub> |
+| 526 | [Julien PRINCE KITUMAINI](https://github.com/julienprince6) <sub>&#64;julienprince6</sub> | **1** | 3 | <sub>Goma, DR Congo</sub> |
+| 527 | [Lionel Faraja](https://github.com/Lionelfj02) <sub>&#64;Lionelfj02</sub> | **1** | 3 | <sub>Congo Drc, Goma</sub> |
+| 528 | [LouisThedev](https://github.com/louisnkanga8-ux) <sub>&#64;louisnkanga8-ux</sub> | **1** | 3 | <sub>République démocratique du Cong…</sub> |
+| 529 | [Mirco Rubambura](https://github.com/MiRCoRub) <sub>&#64;MiRCoRub</sub> | **1** | 3 | <sub>Bukavu</sub> |
+| 530 | [Oscar kanangila](https://github.com/Oscar-kanangila) <sub>&#64;Oscar-kanangila</sub> | **1** | 3 | <sub>lubumbashi DRC</sub> |
+| 531 | [Pluchevic Panu Ngoyi](https://github.com/PanuNgoyi) <sub>&#64;PanuNgoyi</sub> | **1** | 3 | <sub>DRC / Kinshasa</sub> |
+| 532 | [Tuedeleye mazembe](https://github.com/papiglori) <sub>&#64;papiglori</sub> | **1** | 3 | <sub>Lubumbashi, 347, Mobutu, haut k…</sub> |
+| 533 | [Rémy Mbuley](https://github.com/Remsonthebeat) <sub>&#64;Remsonthebeat</sub> | **1** | 3 | <sub>kinshasa DRC</sub> |
+| 534 | [Jean Rostand Kahasha](https://github.com/Storm-Shadow243) <sub>&#64;Storm-Shadow243</sub> | **1** | 3 | <sub>Bukavu, South Kivu, DR Congo</sub> |
+| 535 | [sylvain](https://github.com/sylvain223) <sub>&#64;sylvain223</sub> | **1** | 3 | <sub>congo-kinshasa</sub> |
+| 536 | [Théophile Bita](https://github.com/theo-2-3) <sub>&#64;theo-2-3</sub> | **1** | 3 | <sub>DRC Goma</sub> |
+| 537 | [oscar tshimanga](https://github.com/tshimanga-200) <sub>&#64;tshimanga-200</sub> | **1** | 3 | <sub>drc-Kinshasa</sub> |
+| 538 | [Antonio Martin Alonso](https://github.com/antonio73martin) <sub>&#64;antonio73martin</sub> | **1** | 2 | <sub>Madrid (DRC)</sub> |
+| 539 | [Cubaka Bengehya Arsène](https://github.com/ArseneBengehya) <sub>&#64;ArseneBengehya</sub> | **1** | 2 | <sub>République démocratique du Congo</sub> |
+| 540 | [Blaise Bhg](https://github.com/Blaise22) <sub>&#64;Blaise22</sub> | **1** | 2 | <sub>Butembo, DRC</sub> |
+| 541 | [David Kandi](https://github.com/bourdak7) <sub>&#64;bourdak7</sub> | **1** | 2 | <sub>République démocratique du Congo</sub> |
+| 542 | [Ir exode falashi](https://github.com/exodefalashi) <sub>&#64;exodefalashi</sub> | **1** | 2 | <sub>Lubumbashi, DRC</sub> |
+| 543 | [Bill](https://github.com/FrankxMwiru) <sub>&#64;FrankxMwiru</sub> | **1** | 2 | <sub>DRC / Nord-Kivu / Butembo</sub> |
+| 544 | [DanKal](https://github.com/GraceKal) <sub>&#64;GraceKal</sub> | **1** | 2 | <sub>Kinshasa/DRC</sub> |
+| 545 | [Hervé Kapuya](https://github.com/HerveKapuya) <sub>&#64;HerveKapuya</sub> | **1** | 2 | <sub>DRC</sub> |
+| 546 | [Jean Luc](https://github.com/JeanLucZibika) <sub>&#64;JeanLucZibika</sub> | **1** | 2 | <sub>Goma, DRC</sub> |
+| 547 | [Jerry Tchaz](https://github.com/Jerry-Tchaz) <sub>&#64;Jerry-Tchaz</sub> | **1** | 2 | <sub>Kinshasa, DR Congo</sub> |
+| 548 | [Elie Ilunga](https://github.com/JulioIlunga) <sub>&#64;JulioIlunga</sub> | **1** | 2 | <sub>kinshasa, DRC</sub> |
+| 549 | [Messager Kasereka](https://github.com/KasWas04) <sub>&#64;KasWas04</sub> | **1** | 2 | <sub>Kinshasa, D.R.C</sub> |
+| 550 | [Matteo Senga](https://github.com/macbaszler) <sub>&#64;macbaszler</sub> | **1** | 2 | <sub>Lubumbashi, DRC</sub> |
+| 551 | [Kevin Mukendi](https://github.com/Mister-Dark) <sub>&#64;Mister-Dark</sub> | **1** | 2 | <sub>Congo-Kinshasa</sub> |
+| 552 | [rory collins](https://github.com/ruacol) <sub>&#64;ruacol</sub> | **1** | 2 | <sub>DRC</sub> |
+| 553 | [Stany Bibwangu](https://github.com/stany-bns) <sub>&#64;stany-bns</sub> | **1** | 2 | <sub>Kinshasa, DRC</sub> |
+| 554 | [Trésor Vakekya](https://github.com/tresorvakekya-ux) <sub>&#64;tresorvakekya-ux</sub> | **1** | 2 | <sub>DR Congo</sub> |
+| 555 | [Vogel K.](https://github.com/vogelPaul) <sub>&#64;vogelPaul</sub> | **1** | 2 | <sub>DR Congo/ Kinshasa/ Lemba Towns…</sub> |
+| 556 | [Bertin NGONGO](https://github.com/0bandev) <sub>&#64;0bandev</sub> | **1** | 1 | <sub>RD Congo</sub> |
+| 557 | [Armand Sikiri Nakabiri](https://github.com/armandnakabiri) <sub>&#64;armandnakabiri</sub> | **1** | 1 | <sub>Bukavu, DR Congo</sub> |
+| 558 | [Axeljules06](https://github.com/Axeljules06) <sub>&#64;Axeljules06</sub> | **1** | 1 | <sub>Kinshasa, République Démocratiq…</sub> |
+| 559 | [BAHATI SALOMON](https://github.com/BAHATI44) <sub>&#64;BAHATI44</sub> | **1** | 1 | <sub>Bukavu</sub> |
+| 560 | [Chtistian Aruna](https://github.com/ChrisarunaDev) <sub>&#64;ChrisarunaDev</sub> | **1** | 1 | <sub>Goma Drc</sub> |
+| 561 | [deogratias](https://github.com/deogratiasbd) <sub>&#64;deogratiasbd</sub> | **1** | 1 | <sub>drc, haut-katanga, lubumbashi</sub> |
+| 562 | [BAHATI HODARI DAVID](https://github.com/dhodari956-sketch) <sub>&#64;dhodari956-sketch</sub> | **1** | 1 | <sub>RD Congo</sub> |
+| 563 | [talembe.mahdi](https://github.com/Droid23) <sub>&#64;Droid23</sub> | **1** | 1 | <sub>DRC, Lubumbashi</sub> |
+| 564 | [jordan makasi](https://github.com/Edel-amj) <sub>&#64;Edel-amj</sub> | **1** | 1 | <sub>DRC, Goma</sub> |
+| 565 | [Luzolo Mavinga](https://github.com/Francis-Luzolo) <sub>&#64;Francis-Luzolo</sub> | **1** | 1 | <sub>Kinshasa - DRC</sub> |
+| 566 | [Gédéon NZUIKI Bright Man](https://github.com/Gedeonbrightman) <sub>&#64;Gedeonbrightman</sub> | **1** | 1 | <sub>DRC</sub> |
+| 567 | [George Millan](https://github.com/Georgemillanofficial) <sub>&#64;Georgemillanofficial</sub> | **1** | 1 | <sub>Lubumbashi/Haut-Katanga</sub> |
+| 568 | [GerardMulumba](https://github.com/GerardMulumba) <sub>&#64;GerardMulumba</sub> | **1** | 1 | <sub>Kinshasa, DR Congo</sub> |
+| 569 | [Gradikbg24](https://github.com/Gradikbg24) <sub>&#64;Gradikbg24</sub> | **1** | 1 | <sub>Congo Kinshasa</sub> |
+| 570 | [Moise Kadesi](https://github.com/KmMan) <sub>&#64;KmMan</sub> | **1** | 1 | <sub>DRC - SudKivu - Bukavu</sub> |
+| 571 | [André La parole](https://github.com/laparoleandre-sys) <sub>&#64;laparoleandre-sys</sub> | **1** | 1 | <sub>Congo-Kinshasa</sub> |
+| 572 | [James](https://github.com/littlebytej) <sub>&#64;littlebytej</sub> | **1** | 1 | <sub>Avenue Patrice Emery Lumumba, B…</sub> |
+| 573 | [Justin Micah](https://github.com/Micah-dev1000) <sub>&#64;Micah-dev1000</sub> | **1** | 1 | <sub>Goma, DRC</sub> |
+| 574 | [Polycarpe MAKOMBO](https://github.com/Polycarpe) <sub>&#64;Polycarpe</sub> | **1** | 1 | <sub>RD Congo, Ville de Kisangani</sub> |
+| 575 | [rossy Ditutala](https://github.com/rossy-D) <sub>&#64;rossy-D</sub> | **1** | 1 | <sub>Congo Kinshasa 🇨🇩</sub> |
+| 576 | [soc](https://github.com/socMugisho) <sub>&#64;socMugisho</sub> | **1** | 1 | <sub>Bukavu/DRC</sub> |
+| 577 | [Immaculée kiviti](https://github.com/Viraimma) <sub>&#64;Viraimma</sub> | **1** | 1 | <sub>Butembo, DRC</sub> |
+| 578 | [Lyn Mujerwa](https://github.com/xlyn-mj) <sub>&#64;xlyn-mj</sub> | **1** | 1 | <sub>Goma, DRC</sub> |
+| 579 | [Alfred Mukoloka](https://github.com/Alfredmukoloka) <sub>&#64;Alfredmukoloka</sub> | **1** | 0 | <sub>GOMA DRC, north-kivu province</sub> |
+| 580 | [Beatrice M.](https://github.com/BeatriceMpunga) <sub>&#64;BeatriceMpunga</sub> | **1** | 0 | <sub>Kolwezi, DRC</sub> |
+| 581 | [Best IT Dev of DRC](https://github.com/bestitdev) <sub>&#64;bestitdev</sub> | **1** | 0 | <sub>République Démocratique du Congo</sub> |
+| 582 | [bgita](https://github.com/bgitads) <sub>&#64;bgitads</sub> | **1** | 0 | <sub>Goma/DRC</sub> |
+| 583 | [BladeSecDev](https://github.com/bl1de27) <sub>&#64;bl1de27</sub> | **1** | 0 | <sub>République démocratique du Congo</sub> |
+| 584 | [Dan Lewies](https://github.com/DanLewies) <sub>&#64;DanLewies</sub> | **1** | 0 | <sub>Lubumbashi, DRC</sub> |
+| 585 | [ELEGANCE NZENGELE](https://github.com/euniceelegance) <sub>&#64;euniceelegance</sub> | **1** | 0 | <sub>Kinshasa DRC</sub> |
+| 586 | [FabLab Ecodéchets/UEA](https://github.com/FabLabEcodechets) <sub>&#64;FabLabEcodechets</sub> | **1** | 0 | <sub>Bukavu?DRC</sub> |
+| 587 | [Franck HAB](https://github.com/franckhabamungu) <sub>&#64;franckhabamungu</sub> | **1** | 0 | <sub>République Démocratique du Congo</sub> |
+| 588 | [GRADY MISSENGE](https://github.com/gradymissenge) <sub>&#64;gradymissenge</sub> | **1** | 0 | <sub>Congo Kinshasa</sub> |
+| 589 | [Danlord](https://github.com/JordanLulebo) <sub>&#64;JordanLulebo</sub> | **1** | 0 | <sub>Kinshasa (DRC)</sub> |
+| 590 | [Josue Munganga](https://github.com/joshmung) <sub>&#64;joshmung</sub> | **1** | 0 | <sub>Bukavu, DR Congo</sub> |
+| 591 | [Friendy MULWALA](https://github.com/kind26) <sub>&#64;kind26</sub> | **1** | 0 | <sub>Kinshasa, DRC</sub> |
+| 592 | [Kevin Kab](https://github.com/kk7kab) <sub>&#64;kk7kab</sub> | **1** | 0 | <sub>DRC</sub> |
+| 593 | [MUSAU Martin](https://github.com/Martinez-Musau) <sub>&#64;Martinez-Musau</sub> | **1** | 0 | <sub>Kinshasa, République Démocratiq…</sub> |
+| 594 | [Bukabau](https://github.com/Mickymicheengonzas2021) <sub>&#64;Mickymicheengonzas2021</sub> | **1** | 0 | <sub>Kinshasa (DRC)</sub> |
+| 595 | [Modernic Inc.](https://github.com/Modernic) <sub>&#64;Modernic</sub> | **1** | 0 | <sub>DRC, North-Kivu Butembo</sub> |
+| 596 | [msdevpacome](https://github.com/msdepacome) <sub>&#64;msdepacome</sub> | **1** | 0 | <sub>Bukavu, DRC.</sub> |
+| 597 | [Sylvain mukama kabuya](https://github.com/Mukama-kabuya) <sub>&#64;Mukama-kabuya</sub> | **1** | 0 | <sub>Kinshasa, DR Congo</sub> |
+| 598 | [Mwebuntu](https://github.com/Mwebuntu) <sub>&#64;Mwebuntu</sub> | **1** | 0 | <sub>Kinshasa, RD Congo</sub> |
+| 599 | [Ngoie Nkulu ismael](https://github.com/nikartKreatore) <sub>&#64;nikartKreatore</sub> | **1** | 0 | <sub>Lubumbashi/DRC</sub> |
+| 600 | [Onyx-Innovation](https://github.com/Onyx-Innovation) <sub>&#64;Onyx-Innovation</sub> | **1** | 0 | <sub>Dr congo</sub> |
+| 601 | [Richy Ngombo](https://github.com/Richyngombo) <sub>&#64;Richyngombo</sub> | **1** | 0 | <sub>Kinshasa/ DR Congo</sub> |
+| 602 | [sophoni243](https://github.com/sophoni243) <sub>&#64;sophoni243</sub> | **1** | 0 | <sub>DRC</sub> |
+| 603 | [Stephane mabwa](https://github.com/stephane-mabwa) <sub>&#64;stephane-mabwa</sub> | **1** | 0 | <sub>RD Congo</sub> |
+| 604 | [Terrvio Technologies](https://github.com/Terrvio) <sub>&#64;Terrvio</sub> | **1** | 0 | <sub>Goma DRC</sub> |
+| 605 | [VinodKumar BITTIWAR](https://github.com/vinod-ccl) <sub>&#64;vinod-ccl</sub> | **1** | 0 | <sub>Kinshasa, DRC</sub> |
+| 606 | [Yannick Shabani YnK](https://github.com/YannickNickKing) <sub>&#64;YannickNickKing</sub> | **1** | 0 | <sub>DRC</sub> |
+| 607 | [Kevin Kena](https://github.com/ZeroK123) <sub>&#64;ZeroK123</sub> | **1** | 0 | <sub>DR Congo</sub> |
+| 608 | [Zigzotech](https://github.com/zigzotech) <sub>&#64;zigzotech</sub> | **1** | 0 | <sub>Drc</sub> |
+| 609 | [Pacifique BISIMWA MUGISHO](https://github.com/bmpacifique) <sub>&#64;bmpacifique</sub> | **0** | 87 | <sub>Democratic Republic of the Congo</sub> |
+| 610 | [Kevin MASSONGO](https://github.com/kevinmassongo) <sub>&#64;kevinmassongo</sub> | **0** | 69 | <sub>Kinshasa DRC</sub> |
+| 611 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
+| 612 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 41 | <sub>Kinshasa DRC</sub> |
+| 613 | [Luc Mwansa](https://github.com/lucdotdev) <sub>&#64;lucdotdev</sub> | **0** | 35 | <sub>lubumbashi, DR CONGO</sub> |
+| 614 | [Patrick kayemba](https://github.com/PATRICKKAYEMB) <sub>&#64;PATRICKKAYEMB</sub> | **0** | 35 | <sub>Lubumbashi, Democratic Republic…</sub> |
+| 615 | [Roger Mushagalusa Biringanine](https://github.com/rogerTheophile2000) <sub>&#64;rogerTheophile2000</sub> | **0** | 35 | <sub>Goma, DRC</sub> |
+| 616 | [Russel Musasa](https://github.com/RusselMusas) <sub>&#64;RusselMusas</sub> | **0** | 33 | <sub>DRC (Kinshasa)</sub> |
+| 617 | [Omega Mputu](https://github.com/omegamputu) <sub>&#64;omegamputu</sub> | **0** | 31 | <sub>Kinshasa, Congo DRC</sub> |
+| 618 | [ARNOLD NZAMA MWIMBI](https://github.com/arnoldnzama) <sub>&#64;arnoldnzama</sub> | **0** | 30 | <sub>République Démocratique du Congo</sub> |
+| 619 | [THIELCY BENDELO](https://github.com/ThielcyBendelo) <sub>&#64;ThielcyBendelo</sub> | **0** | 30 | <sub>kinshasa, DR Congo</sub> |
+| 620 | [&lt;h1&gt;Gradi MWAMBA&lt;/h1&gt;](https://github.com/Gradimwamba) <sub>&#64;Gradimwamba</sub> | **0** | 28 | <sub>République Démocratique du Cong…</sub> |
+| 621 | [PadithCoding](https://github.com/Padith-code) <sub>&#64;Padith-code</sub> | **0** | 28 | <sub>Kinshasa, DR Congo</sub> |
+| 622 | [Baraka Ntwali Baba](https://github.com/baraka-cmd) <sub>&#64;baraka-cmd</sub> | **0** | 25 | <sub>Goma, Democratic Republic of th…</sub> |
+| 623 | [morisho nyembo](https://github.com/nyembo24) <sub>&#64;nyembo24</sub> | **0** | 24 | <sub>Butembo, DR Congo</sub> |
+| 624 | [Victorien Ilunga](https://github.com/VictorienIlunga) <sub>&#64;VictorienIlunga</sub> | **0** | 23 | <sub>Goma DRC</sub> |
+| 625 | [Anthony Mulumba](https://github.com/anthony-Mulumba) <sub>&#64;anthony-Mulumba</sub> | **0** | 22 | <sub>DRC</sub> |
+| 626 | [Darcin Kwamiso](https://github.com/NickeNicrad) <sub>&#64;NickeNicrad</sub> | **0** | 22 | <sub>Goma/DRC</sub> |
+| 627 | [prince-kab](https://github.com/prince601) <sub>&#64;prince601</sub> | **0** | 22 | <sub>Goma, DR Congo</sub> |
+| 628 | [yankande](https://github.com/Yankande) <sub>&#64;Yankande</sub> | **0** | 21 | <sub>DRC</sub> |
+| 629 | [Elie BULAKALI](https://github.com/ElieBulakali) <sub>&#64;ElieBulakali</sub> | **0** | 20 | <sub>Bukavu, DRC</sub> |
+| 630 | [Jordan Nsadisi](https://github.com/Jordan-Nsadisi) <sub>&#64;Jordan-Nsadisi</sub> | **0** | 18 | <sub>kinshasa - RD Congo</sub> |
+| 631 | [Nathan CIRHUZA](https://github.com/Nathan5-dev) <sub>&#64;Nathan5-dev</sub> | **0** | 18 | <sub>Bukavu</sub> |
 | 632 | [monkey-boy17](https://github.com/monkey-boy17) <sub>&#64;monkey-boy17</sub> | **0** | 17 | <sub>Lubumbashi (DRC)</sub> |
 | 633 | [Baudouin Muvunga](https://github.com/BaudouinMuv) <sub>&#64;BaudouinMuv</sub> | **0** | 16 | <sub>DRC</sub> |
 | 634 | [NIM TCHOQ LUYEYE Bedi](https://github.com/bediluyeye) <sub>&#64;bediluyeye</sub> | **0** | 16 | <sub>Kinshasa, RD Congo</sub> |
@@ -1556,106 +1556,106 @@
 | 898 | [BAKEBAANITSA KALIBANYA Altesse](https://github.com/altessekalibanya) <sub>&#64;altessekalibanya</sub> | **0** | 1 | <sub>Goma, Democratic Republic of th…</sub> |
 | 899 | [KUTHUNG ALOMB ANACLET](https://github.com/ANACLET-DATA) <sub>&#64;ANACLET-DATA</sub> | **0** | 1 | <sub>Democratic Republic of the Congo</sub> |
 | 900 | [anarhian96731](https://github.com/anarhian96731) <sub>&#64;anarhian96731</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 901 | [Arcade mugisho](https://github.com/Arcade-mugisho) <sub>&#64;Arcade-mugisho</sub> | **0** | 1 | <sub>Bukavu</sub> |
-| 902 | [ARETN](https://github.com/aretndev) <sub>&#64;aretndev</sub> | **0** | 1 | <sub>Bukavu, DR Congo</sub> |
-| 903 | [Dayrisphones](https://github.com/aristotekambua97-web) <sub>&#64;aristotekambua97-web</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 904 | [Audry Kitoko](https://github.com/Aukimvisuel) <sub>&#64;Aukimvisuel</sub> | **0** | 1 | <sub>42 Rue De Faradje, Kinshasa, Ré…</sub> |
-| 905 | [rbadibanga](https://github.com/Badibanga) <sub>&#64;Badibanga</sub> | **0** | 1 | <sub>congo kinshasa</sub> |
-| 906 | [Banda Contractor](https://github.com/Bandacontractor01) <sub>&#64;Bandacontractor01</sub> | **0** | 1 | <sub>DR Congo (Kinshasa)</sub> |
-| 907 | [Béni bagishe mapatano](https://github.com/benibagishemapatano-hash) <sub>&#64;benibagishemapatano-hash</sub> | **0** | 1 | <sub>Bukavu</sub> |
-| 908 | [Mavungu](https://github.com/benmav) <sub>&#64;benmav</sub> | **0** | 1 | <sub>kinshasa, DRC</sub> |
-| 909 | [Biggun](https://github.com/biggunbertin) <sub>&#64;biggunbertin</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 910 | [Bob LUYEYE](https://github.com/BobLUYEYE-BL) <sub>&#64;BobLUYEYE-BL</sub> | **0** | 1 | <sub>KINSHASA-DRC</sub> |
-| 911 | [BOMILONGO](https://github.com/bomilongo) <sub>&#64;bomilongo</sub> | **0** | 1 | <sub>DRC</sub> |
-| 912 | [Black Knight](https://github.com/brucembayo) <sub>&#64;brucembayo</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 913 | [Mamba](https://github.com/BrunoMamba) <sub>&#64;BrunoMamba</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 914 | [Belairs](https://github.com/BSHOP-RDC) <sub>&#64;BSHOP-RDC</sub> | **0** | 1 | <sub>Kinshasa, République démocratiq…</sub> |
-| 915 | [Marie-Jeanne BULONZA](https://github.com/bulonzamarhegane-ops) <sub>&#64;bulonzamarhegane-ops</sub> | **0** | 1 | <sub>BUKAVU, DRC</sub> |
-| 916 | [Cesruis](https://github.com/BUNIABUSNESS) <sub>&#64;BUNIABUSNESS</sub> | **0** | 1 | <sub>Congo kinshasa</sub> |
-| 917 | [BURUME BYUMANINE FIDELE](https://github.com/BYUMANINE) <sub>&#64;BYUMANINE</sub> | **0** | 1 | <sub>SUD-KIVU/ DRC</sub> |
-| 918 | [BALIAHAMWABO BASHIMBE CEDRICK](https://github.com/CedroConnect) <sub>&#64;CedroConnect</sub> | **0** | 1 | <sub>Bukavu/DRC</sub> |
-| 919 | [Chrispin Baruti](https://github.com/ChrispinBarutiLabs) <sub>&#64;ChrispinBarutiLabs</sub> | **0** | 1 | <sub>Lubumbashi, DRC</sub> |
-| 920 | [Chris Mfuka](https://github.com/christianfuka-rgb) <sub>&#64;christianfuka-rgb</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 921 | [Moonlight Digital 243](https://github.com/christtawamba-cp) <sub>&#64;christtawamba-cp</sub> | **0** | 1 | <sub>Kinshasa, démocratic républic o…</sub> |
-| 922 | [Congo Software](https://github.com/Congo-Software) <sub>&#64;Congo-Software</sub> | **0** | 1 | <sub>DRC/LWALABA/KOLWEZI</sub> |
-| 923 | [Daniella Lupepele](https://github.com/daniellalupepele-bit) <sub>&#64;daniellalupepele-bit</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 924 | [dannykambaja](https://github.com/dannykambaja) <sub>&#64;dannykambaja</sub> | **0** | 1 | <sub>DRC</sub> |
-| 925 | [David A. Carroll](https://github.com/davidcarroll88) <sub>&#64;davidcarroll88</sub> | **0** | 1 | <sub>Tshikapa, Democratic Republic o…</sub> |
-| 926 | [Mastermind](https://github.com/Denis-Mastermind) <sub>&#64;Denis-Mastermind</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 927 | [Muhindokihande](https://github.com/Dieu-aime7494) <sub>&#64;Dieu-aime7494</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 928 | [Dr.Jospin](https://github.com/DrJospin) <sub>&#64;DrJospin</sub> | **0** | 1 | <sub>Drc</sub> |
-| 929 | [nabiru daniel](https://github.com/Droma12) <sub>&#64;Droma12</sub> | **0** | 1 | <sub>DRC/ Goma</sub> |
-| 930 | [Jade Dunia](https://github.com/duniajade) <sub>&#64;duniajade</sub> | **0** | 1 | <sub>Kinshasa &#124; DRC</sub> |
-| 931 | [EDOUARDO1996](https://github.com/EDOUARDO1996) <sub>&#64;EDOUARDO1996</sub> | **0** | 1 | <sub>République Démocratique du Congo</sub> |
-| 932 | [Elie Bisimwa](https://github.com/Elie-Bin-Bisimwa) <sub>&#64;Elie-Bin-Bisimwa</sub> | **0** | 1 | <sub>Bukavu , South-kivu , DRC</sub> |
-| 933 | [EL](https://github.com/elofficiel) <sub>&#64;elofficiel</sub> | **0** | 1 | <sub>République démocratique du Cong…</sub> |
-| 934 | [Eric Solla](https://github.com/Ericsolla) <sub>&#64;Ericsolla</sub> | **0** | 1 | <sub>Lubumbashi, DR Congo</sub> |
-| 935 | [erikakemani](https://github.com/erikakemani) <sub>&#64;erikakemani</sub> | **0** | 1 | <sub>Goma, DRC</sub> |
-| 936 | [ExauceMK](https://github.com/ExauceMK) <sub>&#64;ExauceMK</sub> | **0** | 1 | <sub>Kinshasa-DRC</sub> |
-| 937 | [feyofficial](https://github.com/feyofficial) <sub>&#64;feyofficial</sub> | **0** | 1 | <sub>DRC, BENI</sub> |
-| 938 | [Fidele Kipasa](https://github.com/fidelekipasa) <sub>&#64;fidelekipasa</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 939 | [Cikuru Muzuka Floribert](https://github.com/Floribert-Eliora-Dorcas) <sub>&#64;Floribert-Eliora-Dorcas</sub> | **0** | 1 | <sub>Democratic Republic of the Cong…</sub> |
-| 940 | [Fn Schad](https://github.com/Fn-Schad) <sub>&#64;Fn-Schad</sub> | **0** | 1 | <sub>Lubumbashi, République démocrat…</sub> |
-| 941 | [Francky Sabiti](https://github.com/Franchesquo) <sub>&#64;Franchesquo</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 942 | [Frederic Kanane](https://github.com/Fredy-kanane19) <sub>&#64;Fredy-kanane19</sub> | **0** | 1 | <sub>Goma DRC</sub> |
-| 943 | [Gaethan Mukamate](https://github.com/Gaethanmk13) <sub>&#64;Gaethanmk13</sub> | **0** | 1 | <sub>DRC, Goma</sub> |
-| 944 | [GaspardTech](https://github.com/Gaspardtech) <sub>&#64;Gaspardtech</sub> | **0** | 1 | <sub>Kolwezi, Democratic Republic of…</sub> |
-| 945 | [Gedeonkbng](https://github.com/Gedeonkbng) <sub>&#64;Gedeonkbng</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
-| 946 | [Glory Ruvamwabo](https://github.com/GloryRuvamwabo) <sub>&#64;GloryRuvamwabo</sub> | **0** | 1 | <sub>Goma, DRC</sub> |
-| 947 | [Gracias-Trio-officiel](https://github.com/graciastrio) <sub>&#64;graciastrio</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
-| 948 | [Guy David](https://github.com/guydavid31) <sub>&#64;guydavid31</sub> | **0** | 1 | <sub>RD Congo</sub> |
-| 949 | [Guylain Boly](https://github.com/guylain120) <sub>&#64;guylain120</sub> | **0** | 1 | <sub>RD CONGO</sub> |
-| 950 | [Saied Abdelaziz](https://github.com/happyhappywow) <sub>&#64;happyhappywow</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 951 | [Tresor Bandala](https://github.com/hengervil) <sub>&#64;hengervil</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
-| 952 | [henocknyembokabamba](https://github.com/henocknyembokabamba) <sub>&#64;henocknyembokabamba</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
-| 953 | [Henock Ami](https://github.com/henockspeech-hash) <sub>&#64;henockspeech-hash</sub> | **0** | 1 | <sub>Drc/Kolwezi</sub> |
-| 954 | [Hommel](https://github.com/hkabeya) <sub>&#64;hkabeya</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 955 | [Enoch KABILA](https://github.com/Hnk180699) <sub>&#64;Hnk180699</sub> | **0** | 1 | <sub>Congo DRC</sub> |
-| 956 | [Idi Esperant](https://github.com/idi-tech) <sub>&#64;idi-tech</sub> | **0** | 1 | <sub>DR Congo (Remote)</sub> |
-| 957 | [RUBEN IMONA KARIM](https://github.com/imonavig243) <sub>&#64;imonavig243</sub> | **0** | 1 | <sub>Goma, République Démocratique d…</sub> |
-| 958 | [Ir justinn](https://github.com/irjustinbaidi-commits) <sub>&#64;irjustinbaidi-commits</sub> | **0** | 1 | <sub>Kindu/République démocratique d…</sub> |
-| 959 | [Vincent Ishayakoy](https://github.com/ishayakoy-arch) <sub>&#64;ishayakoy-arch</sub> | **0** | 1 | <sub>RD CONGO</sub> |
-| 960 | [Israel Tsongo](https://github.com/Israel-Tsongo) <sub>&#64;Israel-Tsongo</sub> | **0** | 1 | <sub>Beni, DRC</sub> |
-| 961 | [Iya Nahesi](https://github.com/Iya-13ir) <sub>&#64;Iya-13ir</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 962 | [Nokele Jacques](https://github.com/JacquesNokele) <sub>&#64;JacquesNokele</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 963 | [Jeancy Kabengele Mudimbe](https://github.com/Jeancykm08) <sub>&#64;Jeancykm08</sub> | **0** | 1 | <sub>Kinshasa/ RD Congo</sub> |
-| 964 | [Jean-Luc Ishimwe Ndabahimye](https://github.com/jeanlucishimwendabahimye-a11y) <sub>&#64;jeanlucishimwendabahimye-a11y</sub> | **0** | 1 | <sub>DRC/Goma</sub> |
-| 965 | [Jholy](https://github.com/jholykambasu) <sub>&#64;jholykambasu</sub> | **0** | 1 | <sub>Goma/DRC</sub> |
-| 966 | [Neurons](https://github.com/jmaheshe56) <sub>&#64;jmaheshe56</sub> | **0** | 1 | <sub>Congo-Kinshasa</sub> |
-| 967 | [Joel K. Biola](https://github.com/joelbiola) <sub>&#64;joelbiola</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 968 | [jonathan lukoji](https://github.com/joflammelk) <sub>&#64;joflammelk</sub> | **0** | 1 | <sub>RD Congo</sub> |
-| 969 | [John Bidwaya](https://github.com/johnbidwayasouci-lgtm) <sub>&#64;johnbidwayasouci-lgtm</sub> | **0** | 1 | <sub>Lubumbashi, République Démocrat…</sub> |
-| 970 | [Johnson Bateye](https://github.com/Johnson-777) <sub>&#64;Johnson-777</sub> | **0** | 1 | <sub>Goma,DR Congo</sub> |
-| 971 | [Jojo](https://github.com/jojomachine67) <sub>&#64;jojomachine67</sub> | **0** | 1 | <sub>Lubumbashi, RDC Haut-Katanga, D…</sub> |
-| 972 | [Jonathan Ikongho](https://github.com/JonathanIk) <sub>&#64;JonathanIk</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
-| 973 | [joykavundakapend29](https://github.com/joykavundakapend29) <sub>&#64;joykavundakapend29</sub> | **0** | 1 | <sub>DRC</sub> |
-| 974 | [KIBWE RWASSA Jules](https://github.com/jules-dev640) <sub>&#64;jules-dev640</sub> | **0** | 1 | <sub>DR Congo</sub> |
-| 975 | [Junior Bireo](https://github.com/juniorbireo) <sub>&#64;juniorbireo</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
-| 976 | [Julio Vásquez](https://github.com/Jvasquez23-prog) <sub>&#64;Jvasquez23-prog</sub> | **0** | 1 | <sub>República Democrática del Congo</sub> |
-| 977 | [Kabanda Henoc Bin-caleb](https://github.com/KabandaHenocBinCaleb) <sub>&#64;KabandaHenocBinCaleb</sub> | **0** | 1 | <sub>GOMA, DR CONGO</sub> |
-| 978 | [Isidore kashala](https://github.com/kaskashala) <sub>&#64;kaskashala</sub> | **0** | 1 | <sub>Drc, kinshasa</sub> |
-| 979 | [Christian Kalengera KAZA](https://github.com/KazaChristian) <sub>&#64;KazaChristian</sub> | **0** | 1 | <sub>Goma DRC</sub> |
-| 980 | [Christian M. Mathe](https://github.com/khrismathe) <sub>&#64;khrismathe</sub> | **0** | 1 | <sub>DRC</sub> |
-| 981 | [Ir. DANNY KITHOLU](https://github.com/kitholu-danniel) <sub>&#64;kitholu-danniel</sub> | **0** | 1 | <sub>DRC, NORD-KIVU, BUTEMBO, KIMEMI…</sub> |
-| 982 | [dieubon245](https://github.com/kkiboutique86-cloud) <sub>&#64;kkiboutique86-cloud</sub> | **0** | 1 | <sub>beni, DRC</sub> |
-| 983 | [lamine-keita](https://github.com/lamine-keita) <sub>&#64;lamine-keita</sub> | **0** | 1 | <sub>RD Congo</sub> |
-| 984 | [Le Congolais ONGD](https://github.com/lecongolais1960-ops) <sub>&#64;lecongolais1960-ops</sub> | **0** | 1 | <sub>Democratic Republic of the Congo</sub> |
-| 985 | [lengendecode01-creator](https://github.com/lengendecode01-creator) <sub>&#64;lengendecode01-creator</sub> | **0** | 1 | <sub>Lubumbashi / Dr Congo</sub> |
-| 986 | [Liévin ZENG](https://github.com/Lieving) <sub>&#64;Lieving</sub> | **0** | 1 | <sub>DRC, Lubumbashi</sub> |
-| 987 | [Louis Musole Wa Musole](https://github.com/lmw386) <sub>&#64;lmw386</sub> | **0** | 1 | <sub>DRC</sub> |
-| 988 | [Louis Musole Wa Musole](https://github.com/louismusole1) <sub>&#64;louismusole1</sub> | **0** | 1 | <sub>DRC</sub> |
-| 989 | [Manasse-dev](https://github.com/manasse-tshims) <sub>&#64;manasse-tshims</sub> | **0** | 1 | <sub>Lubumbashi, DRC</sub> |
-| 990 | [Mrman01](https://github.com/Mankatumba) <sub>&#64;Mankatumba</sub> | **0** | 1 | <sub>Lubumbashi, DR Congo</sub> |
-| 991 | [Christian Djo Mbangala](https://github.com/MasterMbg) <sub>&#64;MasterMbg</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 992 | [Elbert&#95;Matetu](https://github.com/Mathys818) <sub>&#64;Mathys818</sub> | **0** | 1 | <sub>Drc</sub> |
-| 993 | [Matina Muyisa](https://github.com/Matina75) <sub>&#64;Matina75</sub> | **0** | 1 | <sub>Goma, DRC</sub> |
-| 994 | [Mbusa wavirire gauthier](https://github.com/mbusawavirie) <sub>&#64;mbusawavirie</sub> | **0** | 1 | <sub>Butembo, North Kivu, DRC - 100%…</sub> |
-| 995 | [Mechack Kikomba](https://github.com/MechackKikomba) <sub>&#64;MechackKikomba</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 996 | [Merdi Kuakala](https://github.com/merdikuakala01-sys) <sub>&#64;merdikuakala01-sys</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
-| 997 | [jonathan](https://github.com/Mkjonathan) <sub>&#64;Mkjonathan</sub> | **0** | 1 | <sub>Kinshasa DRC</sub> |
-| 998 | [MMS-SiteOfficiel](https://github.com/MMSERVICESH24) <sub>&#64;MMSERVICESH24</sub> | **0** | 1 | <sub>Congo Kinshasa</sub> |
-| 999 | [MOISE AGANZE NDAGANO](https://github.com/MOCICK) <sub>&#64;MOCICK</sub> | **0** | 1 | <sub>BUKAVU TOWN, DRC</sub> |
-| 1000 | [rubenmbaya](https://github.com/mrx-creative) <sub>&#64;mrx-creative</sub> | **0** | 1 | <sub>Lubumbashi, DRC 🇨🇩</sub> |
+| 901 | [Ir Carol KAPENGA NDJIBU](https://github.com/andrienndjibu-dev) <sub>&#64;andrienndjibu-dev</sub> | **0** | 1 | <sub>RDC/Kasai-Oriental/Mbuji-Mayi</sub> |
+| 902 | [Arcade mugisho](https://github.com/Arcade-mugisho) <sub>&#64;Arcade-mugisho</sub> | **0** | 1 | <sub>Bukavu</sub> |
+| 903 | [ARETN](https://github.com/aretndev) <sub>&#64;aretndev</sub> | **0** | 1 | <sub>Bukavu, DR Congo</sub> |
+| 904 | [Dayrisphones](https://github.com/aristotekambua97-web) <sub>&#64;aristotekambua97-web</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 905 | [Audry Kitoko](https://github.com/Aukimvisuel) <sub>&#64;Aukimvisuel</sub> | **0** | 1 | <sub>42 Rue De Faradje, Kinshasa, Ré…</sub> |
+| 906 | [rbadibanga](https://github.com/Badibanga) <sub>&#64;Badibanga</sub> | **0** | 1 | <sub>congo kinshasa</sub> |
+| 907 | [Banda Contractor](https://github.com/Bandacontractor01) <sub>&#64;Bandacontractor01</sub> | **0** | 1 | <sub>DR Congo (Kinshasa)</sub> |
+| 908 | [Béni bagishe mapatano](https://github.com/benibagishemapatano-hash) <sub>&#64;benibagishemapatano-hash</sub> | **0** | 1 | <sub>Bukavu</sub> |
+| 909 | [Mavungu](https://github.com/benmav) <sub>&#64;benmav</sub> | **0** | 1 | <sub>kinshasa, DRC</sub> |
+| 910 | [Biggun](https://github.com/biggunbertin) <sub>&#64;biggunbertin</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 911 | [Bob LUYEYE](https://github.com/BobLUYEYE-BL) <sub>&#64;BobLUYEYE-BL</sub> | **0** | 1 | <sub>KINSHASA-DRC</sub> |
+| 912 | [BOMILONGO](https://github.com/bomilongo) <sub>&#64;bomilongo</sub> | **0** | 1 | <sub>DRC</sub> |
+| 913 | [Black Knight](https://github.com/brucembayo) <sub>&#64;brucembayo</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 914 | [Mamba](https://github.com/BrunoMamba) <sub>&#64;BrunoMamba</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 915 | [Belairs](https://github.com/BSHOP-RDC) <sub>&#64;BSHOP-RDC</sub> | **0** | 1 | <sub>Kinshasa, République démocratiq…</sub> |
+| 916 | [Marie-Jeanne BULONZA](https://github.com/bulonzamarhegane-ops) <sub>&#64;bulonzamarhegane-ops</sub> | **0** | 1 | <sub>BUKAVU, DRC</sub> |
+| 917 | [Cesruis](https://github.com/BUNIABUSNESS) <sub>&#64;BUNIABUSNESS</sub> | **0** | 1 | <sub>Congo kinshasa</sub> |
+| 918 | [BURUME BYUMANINE FIDELE](https://github.com/BYUMANINE) <sub>&#64;BYUMANINE</sub> | **0** | 1 | <sub>SUD-KIVU/ DRC</sub> |
+| 919 | [BALIAHAMWABO BASHIMBE CEDRICK](https://github.com/CedroConnect) <sub>&#64;CedroConnect</sub> | **0** | 1 | <sub>Bukavu/DRC</sub> |
+| 920 | [Chrispin Baruti](https://github.com/ChrispinBarutiLabs) <sub>&#64;ChrispinBarutiLabs</sub> | **0** | 1 | <sub>Lubumbashi, DRC</sub> |
+| 921 | [Chris Mfuka](https://github.com/christianfuka-rgb) <sub>&#64;christianfuka-rgb</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 922 | [Moonlight Digital 243](https://github.com/christtawamba-cp) <sub>&#64;christtawamba-cp</sub> | **0** | 1 | <sub>Kinshasa, démocratic républic o…</sub> |
+| 923 | [Congo Software](https://github.com/Congo-Software) <sub>&#64;Congo-Software</sub> | **0** | 1 | <sub>DRC/LWALABA/KOLWEZI</sub> |
+| 924 | [Daniella Lupepele](https://github.com/daniellalupepele-bit) <sub>&#64;daniellalupepele-bit</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 925 | [dannykambaja](https://github.com/dannykambaja) <sub>&#64;dannykambaja</sub> | **0** | 1 | <sub>DRC</sub> |
+| 926 | [David A. Carroll](https://github.com/davidcarroll88) <sub>&#64;davidcarroll88</sub> | **0** | 1 | <sub>Tshikapa, Democratic Republic o…</sub> |
+| 927 | [Mastermind](https://github.com/Denis-Mastermind) <sub>&#64;Denis-Mastermind</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 928 | [Muhindokihande](https://github.com/Dieu-aime7494) <sub>&#64;Dieu-aime7494</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 929 | [Dr.Jospin](https://github.com/DrJospin) <sub>&#64;DrJospin</sub> | **0** | 1 | <sub>Drc</sub> |
+| 930 | [nabiru daniel](https://github.com/Droma12) <sub>&#64;Droma12</sub> | **0** | 1 | <sub>DRC/ Goma</sub> |
+| 931 | [Jade Dunia](https://github.com/duniajade) <sub>&#64;duniajade</sub> | **0** | 1 | <sub>Kinshasa &#124; DRC</sub> |
+| 932 | [EDOUARDO1996](https://github.com/EDOUARDO1996) <sub>&#64;EDOUARDO1996</sub> | **0** | 1 | <sub>République Démocratique du Congo</sub> |
+| 933 | [Elie Bisimwa](https://github.com/Elie-Bin-Bisimwa) <sub>&#64;Elie-Bin-Bisimwa</sub> | **0** | 1 | <sub>Bukavu , South-kivu , DRC</sub> |
+| 934 | [EL](https://github.com/elofficiel) <sub>&#64;elofficiel</sub> | **0** | 1 | <sub>République démocratique du Cong…</sub> |
+| 935 | [Eric Solla](https://github.com/Ericsolla) <sub>&#64;Ericsolla</sub> | **0** | 1 | <sub>Lubumbashi, DR Congo</sub> |
+| 936 | [erikakemani](https://github.com/erikakemani) <sub>&#64;erikakemani</sub> | **0** | 1 | <sub>Goma, DRC</sub> |
+| 937 | [ExauceMK](https://github.com/ExauceMK) <sub>&#64;ExauceMK</sub> | **0** | 1 | <sub>Kinshasa-DRC</sub> |
+| 938 | [feyofficial](https://github.com/feyofficial) <sub>&#64;feyofficial</sub> | **0** | 1 | <sub>DRC, BENI</sub> |
+| 939 | [Fidele Kipasa](https://github.com/fidelekipasa) <sub>&#64;fidelekipasa</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 940 | [Cikuru Muzuka Floribert](https://github.com/Floribert-Eliora-Dorcas) <sub>&#64;Floribert-Eliora-Dorcas</sub> | **0** | 1 | <sub>Democratic Republic of the Cong…</sub> |
+| 941 | [Fn Schad](https://github.com/Fn-Schad) <sub>&#64;Fn-Schad</sub> | **0** | 1 | <sub>Lubumbashi, République démocrat…</sub> |
+| 942 | [Francky Sabiti](https://github.com/Franchesquo) <sub>&#64;Franchesquo</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 943 | [Frederic Kanane](https://github.com/Fredy-kanane19) <sub>&#64;Fredy-kanane19</sub> | **0** | 1 | <sub>Goma DRC</sub> |
+| 944 | [Gaethan Mukamate](https://github.com/Gaethanmk13) <sub>&#64;Gaethanmk13</sub> | **0** | 1 | <sub>DRC, Goma</sub> |
+| 945 | [GaspardTech](https://github.com/Gaspardtech) <sub>&#64;Gaspardtech</sub> | **0** | 1 | <sub>Kolwezi, Democratic Republic of…</sub> |
+| 946 | [Gedeonkbng](https://github.com/Gedeonkbng) <sub>&#64;Gedeonkbng</sub> | **0** | 1 | <sub>République démocratique du Congo</sub> |
+| 947 | [Glory Ruvamwabo](https://github.com/GloryRuvamwabo) <sub>&#64;GloryRuvamwabo</sub> | **0** | 1 | <sub>Goma, DRC</sub> |
+| 948 | [Gracias-Trio-officiel](https://github.com/graciastrio) <sub>&#64;graciastrio</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
+| 949 | [Guy David](https://github.com/guydavid31) <sub>&#64;guydavid31</sub> | **0** | 1 | <sub>RD Congo</sub> |
+| 950 | [Guylain Boly](https://github.com/guylain120) <sub>&#64;guylain120</sub> | **0** | 1 | <sub>RD CONGO</sub> |
+| 951 | [Saied Abdelaziz](https://github.com/happyhappywow) <sub>&#64;happyhappywow</sub> | **0** | 1 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 952 | [Tresor Bandala](https://github.com/hengervil) <sub>&#64;hengervil</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
+| 953 | [henocknyembokabamba](https://github.com/henocknyembokabamba) <sub>&#64;henocknyembokabamba</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
+| 954 | [Henock Ami](https://github.com/henockspeech-hash) <sub>&#64;henockspeech-hash</sub> | **0** | 1 | <sub>Drc/Kolwezi</sub> |
+| 955 | [Hommel](https://github.com/hkabeya) <sub>&#64;hkabeya</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 956 | [Enoch KABILA](https://github.com/Hnk180699) <sub>&#64;Hnk180699</sub> | **0** | 1 | <sub>Congo DRC</sub> |
+| 957 | [Idi Esperant](https://github.com/idi-tech) <sub>&#64;idi-tech</sub> | **0** | 1 | <sub>DR Congo (Remote)</sub> |
+| 958 | [RUBEN IMONA KARIM](https://github.com/imonavig243) <sub>&#64;imonavig243</sub> | **0** | 1 | <sub>Goma, République Démocratique d…</sub> |
+| 959 | [Ir justinn](https://github.com/irjustinbaidi-commits) <sub>&#64;irjustinbaidi-commits</sub> | **0** | 1 | <sub>Kindu/République démocratique d…</sub> |
+| 960 | [Vincent Ishayakoy](https://github.com/ishayakoy-arch) <sub>&#64;ishayakoy-arch</sub> | **0** | 1 | <sub>RD CONGO</sub> |
+| 961 | [Israel Tsongo](https://github.com/Israel-Tsongo) <sub>&#64;Israel-Tsongo</sub> | **0** | 1 | <sub>Beni, DRC</sub> |
+| 962 | [Iya Nahesi](https://github.com/Iya-13ir) <sub>&#64;Iya-13ir</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 963 | [Nokele Jacques](https://github.com/JacquesNokele) <sub>&#64;JacquesNokele</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 964 | [Jeancy Kabengele Mudimbe](https://github.com/Jeancykm08) <sub>&#64;Jeancykm08</sub> | **0** | 1 | <sub>Kinshasa/ RD Congo</sub> |
+| 965 | [Jean-Luc Ishimwe Ndabahimye](https://github.com/jeanlucishimwendabahimye-a11y) <sub>&#64;jeanlucishimwendabahimye-a11y</sub> | **0** | 1 | <sub>DRC/Goma</sub> |
+| 966 | [Jholy](https://github.com/jholykambasu) <sub>&#64;jholykambasu</sub> | **0** | 1 | <sub>Goma/DRC</sub> |
+| 967 | [Neurons](https://github.com/jmaheshe56) <sub>&#64;jmaheshe56</sub> | **0** | 1 | <sub>Congo-Kinshasa</sub> |
+| 968 | [Joel K. Biola](https://github.com/joelbiola) <sub>&#64;joelbiola</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 969 | [jonathan lukoji](https://github.com/joflammelk) <sub>&#64;joflammelk</sub> | **0** | 1 | <sub>RD Congo</sub> |
+| 970 | [John Bidwaya](https://github.com/johnbidwayasouci-lgtm) <sub>&#64;johnbidwayasouci-lgtm</sub> | **0** | 1 | <sub>Lubumbashi, République Démocrat…</sub> |
+| 971 | [Johnson Bateye](https://github.com/Johnson-777) <sub>&#64;Johnson-777</sub> | **0** | 1 | <sub>Goma,DR Congo</sub> |
+| 972 | [Jojo](https://github.com/jojomachine67) <sub>&#64;jojomachine67</sub> | **0** | 1 | <sub>Lubumbashi, RDC Haut-Katanga, D…</sub> |
+| 973 | [Jonathan Ikongho](https://github.com/JonathanIk) <sub>&#64;JonathanIk</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
+| 974 | [joykavundakapend29](https://github.com/joykavundakapend29) <sub>&#64;joykavundakapend29</sub> | **0** | 1 | <sub>DRC</sub> |
+| 975 | [KIBWE RWASSA Jules](https://github.com/jules-dev640) <sub>&#64;jules-dev640</sub> | **0** | 1 | <sub>DR Congo</sub> |
+| 976 | [Junior Bireo](https://github.com/juniorbireo) <sub>&#64;juniorbireo</sub> | **0** | 1 | <sub>Kinshasa, DR Congo</sub> |
+| 977 | [Julio Vásquez](https://github.com/Jvasquez23-prog) <sub>&#64;Jvasquez23-prog</sub> | **0** | 1 | <sub>República Democrática del Congo</sub> |
+| 978 | [Kabanda Henoc Bin-caleb](https://github.com/KabandaHenocBinCaleb) <sub>&#64;KabandaHenocBinCaleb</sub> | **0** | 1 | <sub>GOMA, DR CONGO</sub> |
+| 979 | [Isidore kashala](https://github.com/kaskashala) <sub>&#64;kaskashala</sub> | **0** | 1 | <sub>Drc, kinshasa</sub> |
+| 980 | [Christian Kalengera KAZA](https://github.com/KazaChristian) <sub>&#64;KazaChristian</sub> | **0** | 1 | <sub>Goma DRC</sub> |
+| 981 | [Christian M. Mathe](https://github.com/khrismathe) <sub>&#64;khrismathe</sub> | **0** | 1 | <sub>DRC</sub> |
+| 982 | [Ir. DANNY KITHOLU](https://github.com/kitholu-danniel) <sub>&#64;kitholu-danniel</sub> | **0** | 1 | <sub>DRC, NORD-KIVU, BUTEMBO, KIMEMI…</sub> |
+| 983 | [dieubon245](https://github.com/kkiboutique86-cloud) <sub>&#64;kkiboutique86-cloud</sub> | **0** | 1 | <sub>beni, DRC</sub> |
+| 984 | [lamine-keita](https://github.com/lamine-keita) <sub>&#64;lamine-keita</sub> | **0** | 1 | <sub>RD Congo</sub> |
+| 985 | [Le Congolais ONGD](https://github.com/lecongolais1960-ops) <sub>&#64;lecongolais1960-ops</sub> | **0** | 1 | <sub>Democratic Republic of the Congo</sub> |
+| 986 | [lengendecode01-creator](https://github.com/lengendecode01-creator) <sub>&#64;lengendecode01-creator</sub> | **0** | 1 | <sub>Lubumbashi / Dr Congo</sub> |
+| 987 | [Liévin ZENG](https://github.com/Lieving) <sub>&#64;Lieving</sub> | **0** | 1 | <sub>DRC, Lubumbashi</sub> |
+| 988 | [Louis Musole Wa Musole](https://github.com/lmw386) <sub>&#64;lmw386</sub> | **0** | 1 | <sub>DRC</sub> |
+| 989 | [Louis Musole Wa Musole](https://github.com/louismusole1) <sub>&#64;louismusole1</sub> | **0** | 1 | <sub>DRC</sub> |
+| 990 | [Manasse-dev](https://github.com/manasse-tshims) <sub>&#64;manasse-tshims</sub> | **0** | 1 | <sub>Lubumbashi, DRC</sub> |
+| 991 | [Mrman01](https://github.com/Mankatumba) <sub>&#64;Mankatumba</sub> | **0** | 1 | <sub>Lubumbashi, DR Congo</sub> |
+| 992 | [Christian Djo Mbangala](https://github.com/MasterMbg) <sub>&#64;MasterMbg</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 993 | [Elbert&#95;Matetu](https://github.com/Mathys818) <sub>&#64;Mathys818</sub> | **0** | 1 | <sub>Drc</sub> |
+| 994 | [Matina Muyisa](https://github.com/Matina75) <sub>&#64;Matina75</sub> | **0** | 1 | <sub>Goma, DRC</sub> |
+| 995 | [Mbusa wavirire gauthier](https://github.com/mbusawavirie) <sub>&#64;mbusawavirie</sub> | **0** | 1 | <sub>Butembo, North Kivu, DRC - 100%…</sub> |
+| 996 | [Mechack Kikomba](https://github.com/MechackKikomba) <sub>&#64;MechackKikomba</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 997 | [Merdi Kuakala](https://github.com/merdikuakala01-sys) <sub>&#64;merdikuakala01-sys</sub> | **0** | 1 | <sub>Kinshasa, DRC</sub> |
+| 998 | [jonathan](https://github.com/Mkjonathan) <sub>&#64;Mkjonathan</sub> | **0** | 1 | <sub>Kinshasa DRC</sub> |
+| 999 | [MMS-SiteOfficiel](https://github.com/MMSERVICESH24) <sub>&#64;MMSERVICESH24</sub> | **0** | 1 | <sub>Congo Kinshasa</sub> |
+| 1000 | [MOISE AGANZE NDAGANO](https://github.com/MOCICK) <sub>&#64;MOCICK</sub> | **0** | 1 | <sub>BUKAVU TOWN, DRC</sub> |
 
 </details>
 
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Kinshasa | 163 | ████████ | #1 <a href="https://github.com/Mardo-k12">&#64;Mardo-k12</a> |
 | Goma | 81 | ████ | #29 <a href="https://github.com/GedeonTS">&#64;GedeonTS</a> |
-| Lubumbashi | 78 | ███▉ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
+| Lubumbashi | 77 | ███▊ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
 | Bukavu | 66 | ███▎ | #16 <a href="https://github.com/marcellintacite">&#64;marcellintacite</a> |
 | République Démocratique du Congo | 51 | ██▌ | #65 <a href="https://github.com/Mahi2">&#64;Mahi2</a> |
 | RD Congo | 35 | █▊ | #22 <a href="https://github.com/valamandar">&#64;valamandar</a> |
@@ -1678,7 +1678,7 @@
 | Goma DRC | 15 | ▊ | #111 <a href="https://github.com/alvinBM">&#64;alvinBM</a> |
 | Kolwezi | 10 | ▌ | #44 <a href="https://github.com/frida-magola">&#64;frida-magola</a> |
 | Kinshasa - DRC | 10 | ▌ | #50 <a href="https://github.com/Joelfioti">&#64;Joelfioti</a> |
-| RDC | 8 | ▍ | #31 <a href="https://github.com/vanotis720">&#64;vanotis720</a> |
+| RDC | 9 | ▌ | #31 <a href="https://github.com/vanotis720">&#64;vanotis720</a> |
 | Congo DRC | 8 | ▍ | #98 <a href="https://github.com/chrinoreEsambu">&#64;chrinoreEsambu</a> |
 | lubumbashi DRC | 7 | ▍ | #28 <a href="https://github.com/Johnkat-Mj">&#64;Johnkat-Mj</a> |
 
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,259 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 26 of 112 in round 1.
+- Organizations are excluded. 1,261 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

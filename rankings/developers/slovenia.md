@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
 
 </div>
 
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/OBattler"><img src="https://avatars.githubusercontent.com/u/10365853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OBattler"><b>Miran Grča</b></a><br><sub>&#64;OBattler</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">9</td>
 <td><sub>Koper, Slovenia</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Legoless"><img src="https://avatars.githubusercontent.com/u/1434530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Legoless"><b>Dal Rupnik</b></a><br><sub>&#64;Legoless</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">36</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/jankoslavic"><img src="https://avatars.githubusercontent.com/u/5072664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jankoslavic"><b>Janko Slavič</b></a><br><sub>&#64;jankoslavic</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">24</td>
+<td><sub>Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/matjaz"><img src="https://avatars.githubusercontent.com/u/10425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matjaz"><b>Matjaž Lipuš</b></a><br><sub>&#64;matjaz</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">138</td>
 <td><sub>Slovenia, EU</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/jankoslavic"><img src="https://avatars.githubusercontent.com/u/5072664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jankoslavic"><b>Janko Slavič</b></a><br><sub>&#64;jankoslavic</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">24</td>
-<td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -747,13 +747,13 @@
 | 113 | [saptashwab](https://github.com/suvoooo) <sub>&#64;suvoooo</sub> | **61** | 21 | <sub>Vipava</sub> |
 | 114 | [Miha Skalic](https://github.com/miha-skalic) <sub>&#64;miha-skalic</sub> | **61** | 18 | <sub>Ljubljana</sub> |
 | 115 | [Marko Engelman](https://github.com/markoengelman) <sub>&#64;markoengelman</sub> | **61** | 8 | <sub>Slovenia</sub> |
-| 116 | [Gašper Spagnolo](https://github.com/spagnoloG) <sub>&#64;spagnoloG</sub> | **60** | 48 | <sub>Slovenia</sub> |
-| 117 | [Ziga Zajc](https://github.com/zigazajc007) <sub>&#64;zigazajc007</sub> | **60** | 43 | <sub>Slovenia</sub> |
-| 118 | [Alja Isakovic](https://github.com/ialja) <sub>&#64;ialja</sub> | **60** | 23 | <sub>Ljubljana, Slovenia</sub> |
-| 119 | [Bojan Jurca](https://github.com/BojanJurca) <sub>&#64;BojanJurca</sub> | **60** | 18 | <sub>Slovenia</sub> |
-| 120 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **59** | 199 | <sub>Slovenia</sub> |
-| 121 | [Miha Markič](https://github.com/MihaMarkic) <sub>&#64;MihaMarkic</sub> | **59** | 69 | <sub>Nova Gorica, Slovenia</sub> |
-| 122 | [Rok Mandeljc](https://github.com/rokm) <sub>&#64;rokm</sub> | **59** | 69 | <sub>Ljubljana, Slovenia</sub> |
+| 116 | [Rok Mandeljc](https://github.com/rokm) <sub>&#64;rokm</sub> | **60** | 69 | <sub>Ljubljana, Slovenia</sub> |
+| 117 | [Gašper Spagnolo](https://github.com/spagnoloG) <sub>&#64;spagnoloG</sub> | **60** | 48 | <sub>Slovenia</sub> |
+| 118 | [Ziga Zajc](https://github.com/zigazajc007) <sub>&#64;zigazajc007</sub> | **60** | 43 | <sub>Slovenia</sub> |
+| 119 | [Alja Isakovic](https://github.com/ialja) <sub>&#64;ialja</sub> | **60** | 23 | <sub>Ljubljana, Slovenia</sub> |
+| 120 | [Bojan Jurca](https://github.com/BojanJurca) <sub>&#64;BojanJurca</sub> | **60** | 18 | <sub>Slovenia</sub> |
+| 121 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **59** | 199 | <sub>Slovenia</sub> |
+| 122 | [Miha Markič](https://github.com/MihaMarkic) <sub>&#64;MihaMarkic</sub> | **58** | 69 | <sub>Nova Gorica, Slovenia</sub> |
 | 123 | [Rok Češnovar](https://github.com/rok-cesnovar) <sub>&#64;rok-cesnovar</sub> | **58** | 18 | <sub>Cerknica, Slovenia</sub> |
 | 124 | [Peter Us](https://github.com/ptrus) <sub>&#64;ptrus</sub> | **57** | 44 | <sub>Slovenia</sub> |
 | 125 | [Matjaž Bravc](https://github.com/matjaz-bravc-ctg) <sub>&#64;matjaz-bravc-ctg</sub> | **57** | 33 | <sub>Maribor, Slovenia</sub> |
@@ -1672,7 +1672,7 @@
 | Kranj | 10 | ▎ | #59 <a href="https://github.com/zmilan">&#64;zmilan</a> |
 | Celje | 7 | ▎ | #379 <a href="https://github.com/DejanL">&#64;DejanL</a> |
 | Novo mesto | 5 | ▏ | #108 <a href="https://github.com/craftbyte">&#64;craftbyte</a> |
-| Nova Gorica | 3 | ▏ | #121 <a href="https://github.com/MihaMarkic">&#64;MihaMarkic</a> |
+| Nova Gorica | 3 | ▏ | #122 <a href="https://github.com/MihaMarkic">&#64;MihaMarkic</a> |
 | Tolmin | 3 | ▏ | #616 <a href="https://github.com/matejk">&#64;matejk</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 472</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 472</sub> | <a href="../contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>472</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>472</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
 
 </div>
 
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/medsalime66-dev"><img src="https://avatars.githubusercontent.com/u/242865094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsalime66-dev"><b>medsalime</b></a><br><sub>&#64;medsalime66-dev</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>mauritanie</sub></td>
 </tr>
 <tr>
@@ -863,8 +863,8 @@
 | 229 | [mariem teslem housseynou ebeid](https://github.com/23068577) <sub>&#64;23068577</sub> | **1** | 26 | <sub>mauritanie</sub> |
 | 230 | [Mohamed Salem](https://github.com/MohamedSalemsidi) <sub>&#64;MohamedSalemsidi</sub> | **1** | 23 | <sub>Mauritania</sub> |
 | 231 | [Mohamed El Moctar Aloueimine](https://github.com/medsidatt) <sub>&#64;medsidatt</sub> | **1** | 21 | <sub>Home No. 236, Lazo Route, Dar N…</sub> |
-| 232 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | 20 | <sub>Muaritania, Nouakchott</sub> |
-| 233 | [Alibyh](https://github.com/alibyh) <sub>&#64;alibyh</sub> | **1** | 19 | <sub>Nouakchott-Mauritania</sub> |
+| 232 | [Alibyh](https://github.com/alibyh) <sub>&#64;alibyh</sub> | **1** | 20 | <sub>Nouakchott-Mauritania</sub> |
+| 233 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | 20 | <sub>Muaritania, Nouakchott</sub> |
 | 234 | [Ahmed Amar](https://github.com/Amar161995) <sub>&#64;Amar161995</sub> | **1** | 19 | <sub>Nouakchott</sub> |
 | 235 | [Mohamed Mahmoud](https://github.com/m-mahmoud-dev) <sub>&#64;m-mahmoud-dev</sub> | **1** | 19 | <sub>Nouakchott</sub> |
 | 236 | [meymed](https://github.com/MeymedAly) <sub>&#64;MeymedAly</sub> | **1** | 18 | <sub>Nouakchott</sub> |
@@ -901,12 +901,12 @@
 | 259 | [Emine CHEIKH](https://github.com/Kassatay) <sub>&#64;Kassatay</sub> | **1** | 5 | <sub>Mauritania</sub> |
 | 260 | [mahvoud-kebrou](https://github.com/mahtech149) <sub>&#64;mahtech149</sub> | **1** | 5 | <sub>mauritania</sub> |
 | 261 | [NBMprogramminG](https://github.com/NBMprogrammin) <sub>&#64;NBMprogrammin</sub> | **1** | 5 | <sub>Mauritania/Nouakchott</sub> |
-| 262 | [Emama Mohamed Moctar](https://github.com/Emama160) <sub>&#64;Emama160</sub> | **1** | 4 | <sub>Nouakchott ,Mauriatnie</sub> |
-| 263 | [Lemrabett Chareck Mahy](https://github.com/lemrabett) <sub>&#64;lemrabett</sub> | **1** | 4 | <sub>Mauritania</sub> |
-| 264 | [Mahfoudh Abderrahmane](https://github.com/mahfoudha091) <sub>&#64;mahfoudha091</sub> | **1** | 4 | <sub>Mauritania</sub> |
-| 265 | [Mohameden Saadna](https://github.com/mohamedensaadna) <sub>&#64;mohamedensaadna</sub> | **1** | 4 | <sub>Nouakchott-Mauritanie</sub> |
-| 266 | [Mouhamed lehbib bal](https://github.com/mohbb7) <sub>&#64;mohbb7</sub> | **1** | 4 | <sub>Nouakchott</sub> |
-| 267 | [scripts sniper](https://github.com/scriptssniper) <sub>&#64;scriptssniper</sub> | **1** | 4 | <sub>mauritania</sub> |
+| 262 | [scripts sniper](https://github.com/scriptssniper) <sub>&#64;scriptssniper</sub> | **1** | 5 | <sub>mauritania</sub> |
+| 263 | [Emama Mohamed Moctar](https://github.com/Emama160) <sub>&#64;Emama160</sub> | **1** | 4 | <sub>Nouakchott ,Mauriatnie</sub> |
+| 264 | [Lemrabett Chareck Mahy](https://github.com/lemrabett) <sub>&#64;lemrabett</sub> | **1** | 4 | <sub>Mauritania</sub> |
+| 265 | [Mahfoudh Abderrahmane](https://github.com/mahfoudha091) <sub>&#64;mahfoudha091</sub> | **1** | 4 | <sub>Mauritania</sub> |
+| 266 | [Mohameden Saadna](https://github.com/mohamedensaadna) <sub>&#64;mohamedensaadna</sub> | **1** | 4 | <sub>Nouakchott-Mauritanie</sub> |
+| 267 | [Mouhamed lehbib bal](https://github.com/mohbb7) <sub>&#64;mohbb7</sub> | **1** | 4 | <sub>Nouakchott</sub> |
 | 268 | [Brahim Abdel jelil](https://github.com/Babdeljelil) <sub>&#64;Babdeljelil</sub> | **1** | 3 | <sub>mauritania</sub> |
 | 269 | [Abderahman Hamed](https://github.com/demanhamed) <sub>&#64;demanhamed</sub> | **1** | 3 | <sub>Nouakchott, Mauritanina</sub> |
 | 270 | [YAHYA TFEIL](https://github.com/drtfeil) <sub>&#64;drtfeil</sub> | **1** | 3 | <sub>Nouakchott - Mauritania</sub> |
@@ -1038,66 +1038,66 @@
 | 396 | [Lalla Mahaman](https://github.com/lmahaman) <sub>&#64;lmahaman</sub> | **0** | 2 | <sub>Mauritania</sub> |
 | 397 | [Mohamed Boubacar](https://github.com/mcboubacar) <sub>&#64;mcboubacar</sub> | **0** | 2 | <sub>Nouakchott, Mauritanie</sub> |
 | 398 | [MOHAMED ABDELLAHI EL KHALIL](https://github.com/mdom8309-png) <sub>&#64;mdom8309-png</sub> | **0** | 2 | <sub>NOUAKCHOTT</sub> |
-| 399 | [oum-elmouminine](https://github.com/oumelmouminine39-sys) <sub>&#64;oumelmouminine39-sys</sub> | **0** | 2 | <sub>Nouakchott , Mauritanie</sub> |
-| 400 | [Abdullah Bouka](https://github.com/abdullahmedvallbouka) <sub>&#64;abdullahmedvallbouka</sub> | **0** | 1 | <sub>Mauritania</sub> |
-| 401 | [Ahmed Mohamed Meouloud](https://github.com/ahmdme) <sub>&#64;ahmdme</sub> | **0** | 1 | <sub>Nouakchott - Mauritania</sub> |
-| 402 | [Med Arguiene](https://github.com/arguienemed-crypto) <sub>&#64;arguienemed-crypto</sub> | **0** | 1 | <sub>MAURITANIE</sub> |
-| 403 | [Cheikhne Seyidi](https://github.com/cheikhne-01) <sub>&#64;cheikhne-01</sub> | **0** | 1 | <sub>Nouakchott-Mauritania</sub> |
-| 404 | [Dépan-App Sarl](https://github.com/Depanapp) <sub>&#64;Depanapp</sub> | **0** | 1 | <sub>Nouakchott</sub> |
-| 405 | [Eness](https://github.com/eness0009-maker) <sub>&#64;eness0009-maker</sub> | **0** | 1 | <sub>Mauritania</sub> |
-| 406 | [Hamza Seidou](https://github.com/HamzaSeidous) <sub>&#64;HamzaSeidous</sub> | **0** | 1 | <sub>Nouakchott</sub> |
-| 407 | [Hindou Taleb](https://github.com/hmed70734-byte) <sub>&#64;hmed70734-byte</sub> | **0** | 1 | <sub>Nouakchott-Mauritania</sub> |
-| 408 | [Idriss](https://github.com/idrissba33-afk) <sub>&#64;idrissba33-afk</sub> | **0** | 1 | <sub>Nouakchott</sub> |
-| 409 | [isselmou mohamed lemine mohameda](https://github.com/isselmo) <sub>&#64;isselmo</sub> | **0** | 1 | <sub>Nouakchott, Mauritania</sub> |
-| 410 | [Mohamed Sy](https://github.com/lamedsy-rgb) <sub>&#64;lamedsy-rgb</sub> | **0** | 1 | <sub>Nouakchott, Mauritania</sub> |
-| 411 | [Mohamed Abderrahmane Taleb Mohamed](https://github.com/Mantaleb) <sub>&#64;Mantaleb</sub> | **0** | 1 | <sub>Nouakchott-Mauritanie</sub> |
-| 412 | [Mhady Ould Sidi](https://github.com/mhady222) <sub>&#64;mhady222</sub> | **0** | 1 | <sub>Nouakchott</sub> |
-| 413 | [MO49730](https://github.com/MO49730) <sub>&#64;MO49730</sub> | **0** | 1 | <sub>موريتانيا</sub> |
-| 414 | [Mohamed Mokhtar](https://github.com/mohamed47112) <sub>&#64;mohamed47112</sub> | **0** | 1 | <sub>Mauritanie-Nouakchott</sub> |
-| 415 | [mrjaavar](https://github.com/mrjaavar) <sub>&#64;mrjaavar</sub> | **0** | 1 | <sub>Mauritania</sub> |
-| 416 | [MWiML](https://github.com/mwimlmauritania-byte) <sub>&#64;mwimlmauritania-byte</sub> | **0** | 1 | <sub>Mauritania</sub> |
-| 417 | [Niane](https://github.com/niane473-ctrl) <sub>&#64;niane473-ctrl</sub> | **0** | 1 | <sub>Nouadhibou</sub> |
-| 418 | [Adama Niang](https://github.com/pendag35-netizen) <sub>&#64;pendag35-netizen</sub> | **0** | 1 | <sub>Mauritanie</sub> |
-| 419 | [Sabah Abdel Haye](https://github.com/sabahIUstudy) <sub>&#64;sabahIUstudy</sub> | **0** | 1 | <sub>Mauritania</sub> |
-| 420 | [Sidi Sarr](https://github.com/Sidi04) <sub>&#64;Sidi04</sub> | **0** | 1 | <sub>Mauritanie</sub> |
-| 421 | [STI](https://github.com/Solutionstechinnovantes) <sub>&#64;Solutionstechinnovantes</sub> | **0** | 1 | <sub>Nouakchott, mauritania</sub> |
-| 422 | [Tahir](https://github.com/tahirmed2003) <sub>&#64;tahirmed2003</sub> | **0** | 1 | <sub>mauritania</sub> |
-| 423 | [Taleb Mohamed Tolba](https://github.com/talebtolba) <sub>&#64;talebtolba</sub> | **0** | 1 | <sub>Nouakchott</sub> |
-| 424 | [Tidjani NGAIDE](https://github.com/Tidjani1) <sub>&#64;Tidjani1</sub> | **0** | 1 | <sub>Mauritania Nouakchott</sub> |
-| 425 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **0** | 1 | <sub>Nouadhibou, Mauritania</sub> |
-| 426 | [TB&#95;7](https://github.com/Welsidina) <sub>&#64;Welsidina</sub> | **0** | 1 | <sub>Mauritanie</sub> |
-| 427 | [Abdine Mohamed Abdallahi El Mounir](https://github.com/Abidine6280) <sub>&#64;Abidine6280</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 428 | [Abidine Vall](https://github.com/abidine95) <sub>&#64;abidine95</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
-| 429 | [ABOUBEKRINE SIDIGH ABDALLAHI](https://github.com/ABOUBEKRINE-SIDIGH-ABDALLAHI) <sub>&#64;ABOUBEKRINE-SIDIGH-ABDALLAHI</sub> | **0** | 0 | <sub>Mauritanie</sub> |
-| 430 | [Ahmed Abd El Maleck](https://github.com/ahmedabdelmaleck222) <sub>&#64;ahmedabdelmaleck222</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 431 | [Ahmedhmety](https://github.com/Ahmedhmety) <sub>&#64;Ahmedhmety</sub> | **0** | 0 | <sub>Nouakchott, Mauritanie</sub> |
-| 432 | [AISN Mauritania](https://github.com/aisnmauritania) <sub>&#64;aisnmauritania</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
-| 433 | [Ali mohamed](https://github.com/alimoftah) <sub>&#64;alimoftah</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 434 | [Alpha omar jallow](https://github.com/aomarj) <sub>&#64;aomarj</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 435 | [private user](https://github.com/Arzh1t3ct) <sub>&#64;Arzh1t3ct</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 436 | [K’clean service de nettoyage profession…](https://github.com/Aziz861-bit) <sub>&#64;Aziz861-bit</sub> | **0** | 0 | <sub>Nouadhibou</sub> |
-| 437 | [Tijane](https://github.com/btijane-rgb) <sub>&#64;btijane-rgb</sub> | **0** | 0 | <sub>Mauritanie</sub> |
-| 438 | [DdSA](https://github.com/DedeAhmedou) <sub>&#64;DedeAhmedou</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 439 | [Dadou](https://github.com/DedouEhtmani) <sub>&#64;DedouEhtmani</sub> | **0** | 0 | <sub>223R+G39، نواكشوط، موريتانيا</sub> |
-| 440 | [Mohamed Abdellahi AMAH](https://github.com/Dexter-crypto-cpu) <sub>&#64;Dexter-crypto-cpu</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 441 | [SIDI MOHAMED DAHOUD](https://github.com/dhddidi357-lab) <sub>&#64;dhddidi357-lab</sub> | **0** | 0 | <sub>Nouakchott</sub> |
-| 442 | [Orbit](https://github.com/Dr-47) <sub>&#64;Dr-47</sub> | **0** | 0 | <sub>Nouakchott,Mauritania</sub> |
-| 443 | [Khairy Mohamed Ahmed kheiry](https://github.com/elhajekhery-collab) <sub>&#64;elhajekhery-collab</sub> | **0** | 0 | <sub>nouakchot,mauritania</sub> |
-| 444 | [Ets-Sadigh PCG for Import &amp; Export](https://github.com/ets-sadighpcg) <sub>&#64;ets-sadighpcg</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
-| 445 | [factira](https://github.com/factira) <sub>&#64;factira</sub> | **0** | 0 | <sub>Nouakchott</sub> |
-| 446 | [Fatimetou Abdellahi](https://github.com/ftm04) <sub>&#64;ftm04</sub> | **0** | 0 | <sub>Nouakchott</sub> |
-| 447 | [Hussain Mehdi](https://github.com/Hussain02-mhd) <sub>&#64;Hussain02-mhd</sub> | **0** | 0 | <sub>Mauritanie</sub> |
-| 448 | [JetBlackBlaster](https://github.com/JetBlackBlaster) <sub>&#64;JetBlackBlaster</sub> | **0** | 0 | <sub>Mauritanie</sub> |
-| 449 | [Kamel](https://github.com/kamel-mr) <sub>&#64;kamel-mr</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
-| 450 | [Eminoullah Youba HAWBETT](https://github.com/kerpotay) <sub>&#64;kerpotay</sub> | **0** | 0 | <sub>Nouakchott, Mauritania.</sub> |
-| 451 | [electro](https://github.com/leminhub) <sub>&#64;leminhub</sub> | **0** | 0 | <sub>Mauritania 🇲🇷</sub> |
-| 452 | [LIBJAWI](https://github.com/libjawi) <sub>&#64;libjawi</sub> | **0** | 0 | <sub>Nouakchott</sub> |
-| 453 | [Alioun](https://github.com/mleiwih) <sub>&#64;mleiwih</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 454 | [Mohamed Ahmed Saleh](https://github.com/MOBABIYE) <sub>&#64;MOBABIYE</sub> | **0** | 0 | <sub>Mauritania</sub> |
-| 455 | [Jibli](https://github.com/moha0405) <sub>&#64;moha0405</sub> | **0** | 0 | <sub>Kiffa</sub> |
-| 456 | [Mohamed El Moctar Mohamed vall](https://github.com/MohamedElMoctare) <sub>&#64;MohamedElMoctare</sub> | **0** | 0 | <sub>Nouakchott, Mauritanie.</sub> |
-| 457 | [Mohamedou Dade](https://github.com/mohamedou-dade) <sub>&#64;mohamedou-dade</sub> | **0** | 0 | <sub>Nouakchott, Mauritanie</sub> |
-| 458 | [Moulayzein Sidi Ali](https://github.com/moulayzeinsidiali) <sub>&#64;moulayzeinsidiali</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 399 | [Moulayzein Sidi Ali](https://github.com/moulayzeinsidiali) <sub>&#64;moulayzeinsidiali</sub> | **0** | 2 | <sub>Mauritania</sub> |
+| 400 | [oum-elmouminine](https://github.com/oumelmouminine39-sys) <sub>&#64;oumelmouminine39-sys</sub> | **0** | 2 | <sub>Nouakchott , Mauritanie</sub> |
+| 401 | [Abdullah Bouka](https://github.com/abdullahmedvallbouka) <sub>&#64;abdullahmedvallbouka</sub> | **0** | 1 | <sub>Mauritania</sub> |
+| 402 | [Ahmed Mohamed Meouloud](https://github.com/ahmdme) <sub>&#64;ahmdme</sub> | **0** | 1 | <sub>Nouakchott - Mauritania</sub> |
+| 403 | [Med Arguiene](https://github.com/arguienemed-crypto) <sub>&#64;arguienemed-crypto</sub> | **0** | 1 | <sub>MAURITANIE</sub> |
+| 404 | [Cheikhne Seyidi](https://github.com/cheikhne-01) <sub>&#64;cheikhne-01</sub> | **0** | 1 | <sub>Nouakchott-Mauritania</sub> |
+| 405 | [Dépan-App Sarl](https://github.com/Depanapp) <sub>&#64;Depanapp</sub> | **0** | 1 | <sub>Nouakchott</sub> |
+| 406 | [Eness](https://github.com/eness0009-maker) <sub>&#64;eness0009-maker</sub> | **0** | 1 | <sub>Mauritania</sub> |
+| 407 | [Hamza Seidou](https://github.com/HamzaSeidous) <sub>&#64;HamzaSeidous</sub> | **0** | 1 | <sub>Nouakchott</sub> |
+| 408 | [Hindou Taleb](https://github.com/hmed70734-byte) <sub>&#64;hmed70734-byte</sub> | **0** | 1 | <sub>Nouakchott-Mauritania</sub> |
+| 409 | [Idriss](https://github.com/idrissba33-afk) <sub>&#64;idrissba33-afk</sub> | **0** | 1 | <sub>Nouakchott</sub> |
+| 410 | [isselmou mohamed lemine mohameda](https://github.com/isselmo) <sub>&#64;isselmo</sub> | **0** | 1 | <sub>Nouakchott, Mauritania</sub> |
+| 411 | [Mohamed Sy](https://github.com/lamedsy-rgb) <sub>&#64;lamedsy-rgb</sub> | **0** | 1 | <sub>Nouakchott, Mauritania</sub> |
+| 412 | [Mohamed Abderrahmane Taleb Mohamed](https://github.com/Mantaleb) <sub>&#64;Mantaleb</sub> | **0** | 1 | <sub>Nouakchott-Mauritanie</sub> |
+| 413 | [Mhady Ould Sidi](https://github.com/mhady222) <sub>&#64;mhady222</sub> | **0** | 1 | <sub>Nouakchott</sub> |
+| 414 | [MO49730](https://github.com/MO49730) <sub>&#64;MO49730</sub> | **0** | 1 | <sub>موريتانيا</sub> |
+| 415 | [Mohamed Mokhtar](https://github.com/mohamed47112) <sub>&#64;mohamed47112</sub> | **0** | 1 | <sub>Mauritanie-Nouakchott</sub> |
+| 416 | [mrjaavar](https://github.com/mrjaavar) <sub>&#64;mrjaavar</sub> | **0** | 1 | <sub>Mauritania</sub> |
+| 417 | [MWiML](https://github.com/mwimlmauritania-byte) <sub>&#64;mwimlmauritania-byte</sub> | **0** | 1 | <sub>Mauritania</sub> |
+| 418 | [Niane](https://github.com/niane473-ctrl) <sub>&#64;niane473-ctrl</sub> | **0** | 1 | <sub>Nouadhibou</sub> |
+| 419 | [Adama Niang](https://github.com/pendag35-netizen) <sub>&#64;pendag35-netizen</sub> | **0** | 1 | <sub>Mauritanie</sub> |
+| 420 | [Sabah Abdel Haye](https://github.com/sabahIUstudy) <sub>&#64;sabahIUstudy</sub> | **0** | 1 | <sub>Mauritania</sub> |
+| 421 | [Sidi Sarr](https://github.com/Sidi04) <sub>&#64;Sidi04</sub> | **0** | 1 | <sub>Mauritanie</sub> |
+| 422 | [STI](https://github.com/Solutionstechinnovantes) <sub>&#64;Solutionstechinnovantes</sub> | **0** | 1 | <sub>Nouakchott, mauritania</sub> |
+| 423 | [Tahir](https://github.com/tahirmed2003) <sub>&#64;tahirmed2003</sub> | **0** | 1 | <sub>mauritania</sub> |
+| 424 | [Taleb Mohamed Tolba](https://github.com/talebtolba) <sub>&#64;talebtolba</sub> | **0** | 1 | <sub>Nouakchott</sub> |
+| 425 | [Tidjani NGAIDE](https://github.com/Tidjani1) <sub>&#64;Tidjani1</sub> | **0** | 1 | <sub>Mauritania Nouakchott</sub> |
+| 426 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **0** | 1 | <sub>Nouadhibou, Mauritania</sub> |
+| 427 | [TB&#95;7](https://github.com/Welsidina) <sub>&#64;Welsidina</sub> | **0** | 1 | <sub>Mauritanie</sub> |
+| 428 | [Abdine Mohamed Abdallahi El Mounir](https://github.com/Abidine6280) <sub>&#64;Abidine6280</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 429 | [Abidine Vall](https://github.com/abidine95) <sub>&#64;abidine95</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
+| 430 | [ABOUBEKRINE SIDIGH ABDALLAHI](https://github.com/ABOUBEKRINE-SIDIGH-ABDALLAHI) <sub>&#64;ABOUBEKRINE-SIDIGH-ABDALLAHI</sub> | **0** | 0 | <sub>Mauritanie</sub> |
+| 431 | [Ahmed Abd El Maleck](https://github.com/ahmedabdelmaleck222) <sub>&#64;ahmedabdelmaleck222</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 432 | [Ahmedhmety](https://github.com/Ahmedhmety) <sub>&#64;Ahmedhmety</sub> | **0** | 0 | <sub>Nouakchott, Mauritanie</sub> |
+| 433 | [AISN Mauritania](https://github.com/aisnmauritania) <sub>&#64;aisnmauritania</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
+| 434 | [Ali mohamed](https://github.com/alimoftah) <sub>&#64;alimoftah</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 435 | [Alpha omar jallow](https://github.com/aomarj) <sub>&#64;aomarj</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 436 | [private user](https://github.com/Arzh1t3ct) <sub>&#64;Arzh1t3ct</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 437 | [K’clean service de nettoyage profession…](https://github.com/Aziz861-bit) <sub>&#64;Aziz861-bit</sub> | **0** | 0 | <sub>Nouadhibou</sub> |
+| 438 | [Tijane](https://github.com/btijane-rgb) <sub>&#64;btijane-rgb</sub> | **0** | 0 | <sub>Mauritanie</sub> |
+| 439 | [DdSA](https://github.com/DedeAhmedou) <sub>&#64;DedeAhmedou</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 440 | [Dadou](https://github.com/DedouEhtmani) <sub>&#64;DedouEhtmani</sub> | **0** | 0 | <sub>223R+G39، نواكشوط، موريتانيا</sub> |
+| 441 | [Mohamed Abdellahi AMAH](https://github.com/Dexter-crypto-cpu) <sub>&#64;Dexter-crypto-cpu</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 442 | [SIDI MOHAMED DAHOUD](https://github.com/dhddidi357-lab) <sub>&#64;dhddidi357-lab</sub> | **0** | 0 | <sub>Nouakchott</sub> |
+| 443 | [Orbit](https://github.com/Dr-47) <sub>&#64;Dr-47</sub> | **0** | 0 | <sub>Nouakchott,Mauritania</sub> |
+| 444 | [Khairy Mohamed Ahmed kheiry](https://github.com/elhajekhery-collab) <sub>&#64;elhajekhery-collab</sub> | **0** | 0 | <sub>nouakchot,mauritania</sub> |
+| 445 | [Ets-Sadigh PCG for Import &amp; Export](https://github.com/ets-sadighpcg) <sub>&#64;ets-sadighpcg</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
+| 446 | [factira](https://github.com/factira) <sub>&#64;factira</sub> | **0** | 0 | <sub>Nouakchott</sub> |
+| 447 | [Fatimetou Abdellahi](https://github.com/ftm04) <sub>&#64;ftm04</sub> | **0** | 0 | <sub>Nouakchott</sub> |
+| 448 | [Hussain Mehdi](https://github.com/Hussain02-mhd) <sub>&#64;Hussain02-mhd</sub> | **0** | 0 | <sub>Mauritanie</sub> |
+| 449 | [JetBlackBlaster](https://github.com/JetBlackBlaster) <sub>&#64;JetBlackBlaster</sub> | **0** | 0 | <sub>Mauritanie</sub> |
+| 450 | [Kamel](https://github.com/kamel-mr) <sub>&#64;kamel-mr</sub> | **0** | 0 | <sub>Nouakchott, Mauritania</sub> |
+| 451 | [Eminoullah Youba HAWBETT](https://github.com/kerpotay) <sub>&#64;kerpotay</sub> | **0** | 0 | <sub>Nouakchott, Mauritania.</sub> |
+| 452 | [electro](https://github.com/leminhub) <sub>&#64;leminhub</sub> | **0** | 0 | <sub>Mauritania 🇲🇷</sub> |
+| 453 | [LIBJAWI](https://github.com/libjawi) <sub>&#64;libjawi</sub> | **0** | 0 | <sub>Nouakchott</sub> |
+| 454 | [Alioun](https://github.com/mleiwih) <sub>&#64;mleiwih</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 455 | [Mohamed Ahmed Saleh](https://github.com/MOBABIYE) <sub>&#64;MOBABIYE</sub> | **0** | 0 | <sub>Mauritania</sub> |
+| 456 | [Jibli](https://github.com/moha0405) <sub>&#64;moha0405</sub> | **0** | 0 | <sub>Kiffa</sub> |
+| 457 | [Mohamed El Moctar Mohamed vall](https://github.com/MohamedElMoctare) <sub>&#64;MohamedElMoctare</sub> | **0** | 0 | <sub>Nouakchott, Mauritanie.</sub> |
+| 458 | [Mohamedou Dade](https://github.com/mohamedou-dade) <sub>&#64;mohamedou-dade</sub> | **0** | 0 | <sub>Nouakchott, Mauritanie</sub> |
 | 459 | [Mohamed Yahya El Hacen](https://github.com/muhammadyahyahc12-ai) <sub>&#64;muhammadyahyahc12-ai</sub> | **0** | 0 | <sub>Nouadhibou-Mauritanie</sub> |
 | 460 | [ONG SEED](https://github.com/ongseed69-netizen) <sub>&#64;ongseed69-netizen</sub> | **0** | 0 | <sub>Arafat, Nouakchott Mauritanie</sub> |
 | 461 | [OpenService](https://github.com/openservice2003-afk) <sub>&#64;openservice2003-afk</sub> | **0** | 0 | <sub>Mauritania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/itaybre"><img src="https://avatars.githubusercontent.com/u/860036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itaybre"><b>Itay Brenner</b></a><br><sub>&#64;itaybre</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">57</td>
+<td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Miguel22247"><img src="https://avatars.githubusercontent.com/u/66649043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel22247"><b>Miguel Pacheco</b></a><br><sub>&#64;Miguel22247</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">57</td>
 <td><sub>Florida, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/itaybre"><img src="https://avatars.githubusercontent.com/u/860036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itaybre"><b>Itay Brenner</b></a><br><sub>&#64;itaybre</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">56</td>
-<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -755,12 +755,12 @@
 | 121 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **57** | 48 | <sub>Montevideo, Uruguay.</sub> |
 | 122 | [Luis Felipe Dominguez Vega](https://github.com/lfdominguez) <sub>&#64;lfdominguez</sub> | **56** | 122 | <sub>Uruguay</sub> |
 | 123 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 75 | <sub>Montevideo, Uruguay</sub> |
-| 124 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
-| 125 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
-| 126 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **55** | 86 | <sub>Montevideo, Uruguay</sub> |
-| 127 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 83 | <sub>Uruguay</sub> |
-| 128 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
-| 129 | [Gabriel Roldán](https://github.com/luisgabrielroldan) <sub>&#64;luisgabrielroldan</sub> | **55** | 68 | <sub>Uruguay</sub> |
+| 124 | [Gabriel Roldán](https://github.com/luisgabrielroldan) <sub>&#64;luisgabrielroldan</sub> | **56** | 68 | <sub>Uruguay</sub> |
+| 125 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
+| 126 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
+| 127 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **55** | 86 | <sub>Montevideo, Uruguay</sub> |
+| 128 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 83 | <sub>Uruguay</sub> |
+| 129 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
 | 130 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
 | 131 | [Romina Suarez](https://github.com/rowasc) <sub>&#64;rowasc</sub> | **54** | 54 | <sub>Montevideo,Uruguay</sub> |
 | 132 | [Leti Esperón](https://github.com/letiesperon) <sub>&#64;letiesperon</sub> | **54** | 19 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,589 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,653 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 135</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/Zeishy"><img src="https://avatars.githubusercontent.com/u/72006000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeishy"><b>Hoarau de Boisvilliers Cédric</b></a><br><sub>&#64;Zeishy · 0 followers</sub></td>
+<td align="right"><b>363</b></td>
+<td align="right">82</td>
+<td align="right">48</td>
+<td align="right">48</td>
+<td align="right">183</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/michaelwautier"><img src="https://avatars.githubusercontent.com/u/13393121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelwautier"><b>Michael</b></a><br><sub>&#64;michaelwautier · 18 followers</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">218</td>
@@ -178,7 +187,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/John361"><img src="https://avatars.githubusercontent.com/u/20155208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John361"><b>John</b></a><br><sub>&#64;John361 · 4 followers</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">261</td>
@@ -187,22 +196,13 @@
 <td align="right">29</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/SOYOO974"><img src="https://avatars.githubusercontent.com/u/74067140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOYOO974"><b>SOYOO</b></a><br><sub>&#64;SOYOO974 · 1 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">319</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Zeishy"><img src="https://avatars.githubusercontent.com/u/72006000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeishy"><b>Hoarau de Boisvilliers Cédric</b></a><br><sub>&#64;Zeishy · 0 followers</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">60</td>
-<td align="right">31</td>
-<td align="right">41</td>
-<td align="right">179</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–133
+### Ranks 101–135
 
 <details>
-<summary><b>Ranks 101–133</b></summary>
+<summary><b>Ranks 101–135</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -947,26 +947,28 @@
 | 111 | [Raphaël BAPTISTE](https://github.com/777-fr) <sub>&#64;777-fr</sub> | **7** | 7 | 0 | 0 | 0 |
 | 112 | [Fabien Cartron](https://github.com/fabienctr) <sub>&#64;fabienctr</sub> | **7** | 6 | 0 | 0 | 0 |
 | 113 | [Idriss Bret](https://github.com/IdrissSaid) <sub>&#64;IdrissSaid</sub> | **6** | 5 | 0 | 0 | 1 |
-| 114 | [LESSEGUINCE LAURENT](https://github.com/alliancedes4) <sub>&#64;alliancedes4</sub> | **6** | 0 | 0 | 0 | 6 |
-| 115 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **5** | 5 | 0 | 0 | 0 |
-| 116 | [Ludovic PELTIER](https://github.com/ludovicplt) <sub>&#64;ludovicplt</sub> | **5** | 4 | 0 | 0 | 0 |
-| 117 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **5** | 4 | 0 | 0 | 0 |
-| 118 | [JeroCod](https://github.com/JeroCod) <sub>&#64;JeroCod</sub> | **5** | 2 | 0 | 0 | 0 |
-| 119 | [Alexis FONTAINE](https://github.com/FAlexisDev) <sub>&#64;FAlexisDev</sub> | **4** | 3 | 0 | 0 | 0 |
-| 120 | [Denis](https://github.com/D3nX) <sub>&#64;D3nX</sub> | **4** | 2 | 1 | 0 | 0 |
-| 121 | [Evan RALLU](https://github.com/evanrallu) <sub>&#64;evanrallu</sub> | **4** | 2 | 0 | 0 | 0 |
-| 122 | [Marc VADIER](https://github.com/MVAD974) <sub>&#64;MVAD974</sub> | **4** | 2 | 0 | 0 | 0 |
-| 123 | [Mathieu Delsaut](https://github.com/bilbaoba) <sub>&#64;bilbaoba</sub> | **4** | 0 | 0 | 0 | 1 |
-| 124 | [Thomas Craipeau](https://github.com/aboire) <sub>&#64;aboire</sub> | **4** | 0 | 2 | 0 | 2 |
-| 125 | [Benoit Ferrere](https://github.com/Stirito) <sub>&#64;Stirito</sub> | **3** | 3 | 0 | 0 | 0 |
-| 126 | [FLOW](https://github.com/FlorentRVE) <sub>&#64;FlorentRVE</sub> | **3** | 3 | 0 | 0 | 0 |
-| 127 | [Mickael](https://github.com/Billybob) <sub>&#64;Billybob</sub> | **3** | 0 | 0 | 0 | 2 |
-| 128 | [Spartan Systems](https://github.com/spartan-systems-ai) <sub>&#64;spartan-systems-ai</sub> | **2** | 2 | 0 | 0 | 0 |
-| 129 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
-| 130 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
-| 132 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 114 | [Jeremy Butin](https://github.com/jeremayb) <sub>&#64;jeremayb</sub> | **6** | 5 | 0 | 0 | 0 |
+| 115 | [LESSEGUINCE LAURENT](https://github.com/alliancedes4) <sub>&#64;alliancedes4</sub> | **6** | 0 | 0 | 0 | 6 |
+| 116 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **5** | 5 | 0 | 0 | 0 |
+| 117 | [Ludovic PELTIER](https://github.com/ludovicplt) <sub>&#64;ludovicplt</sub> | **5** | 4 | 0 | 0 | 0 |
+| 118 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **5** | 4 | 0 | 0 | 0 |
+| 119 | [JeroCod](https://github.com/JeroCod) <sub>&#64;JeroCod</sub> | **5** | 2 | 0 | 0 | 0 |
+| 120 | [Alexis FONTAINE](https://github.com/FAlexisDev) <sub>&#64;FAlexisDev</sub> | **4** | 3 | 0 | 0 | 0 |
+| 121 | [Denis](https://github.com/D3nX) <sub>&#64;D3nX</sub> | **4** | 2 | 1 | 0 | 0 |
+| 122 | [Evan RALLU](https://github.com/evanrallu) <sub>&#64;evanrallu</sub> | **4** | 2 | 0 | 0 | 0 |
+| 123 | [Marc VADIER](https://github.com/MVAD974) <sub>&#64;MVAD974</sub> | **4** | 2 | 0 | 0 | 0 |
+| 124 | [Mathieu Delsaut](https://github.com/bilbaoba) <sub>&#64;bilbaoba</sub> | **4** | 0 | 0 | 0 | 1 |
+| 125 | [Thomas Craipeau](https://github.com/aboire) <sub>&#64;aboire</sub> | **4** | 0 | 2 | 0 | 2 |
+| 126 | [Benoit Ferrere](https://github.com/Stirito) <sub>&#64;Stirito</sub> | **3** | 3 | 0 | 0 | 0 |
+| 127 | [FLOW](https://github.com/FlorentRVE) <sub>&#64;FlorentRVE</sub> | **3** | 3 | 0 | 0 | 0 |
+| 128 | [Bletrazer](https://github.com/bletrazer) <sub>&#64;bletrazer</sub> | **3** | 2 | 0 | 0 | 0 |
+| 129 | [Mickael](https://github.com/Billybob) <sub>&#64;Billybob</sub> | **3** | 0 | 0 | 0 | 2 |
+| 130 | [Spartan Systems](https://github.com/spartan-systems-ai) <sub>&#64;spartan-systems-ai</sub> | **2** | 2 | 0 | 0 | 0 |
+| 131 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
+| 132 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
+| 134 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -982,7 +984,7 @@
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **266** | #2 |
 | 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **188** | #11 |
 | 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #8 |
-| 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #17 |
+| 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #18 |
 | 7 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
 | 8 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **106** | #9 |
 | 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **76** | #4 |
@@ -997,7 +999,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **272** | #11 |
 | 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **113** | #24 |
-| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **41** | #20 |
+| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **48** | #17 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **40** | #1 |
 | 5 | [Yochann](https://github.com/YFPM) <sub>&#64;YFPM</sub> | **28** | #38 |
 | 6 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **20** | #2 |
@@ -1015,13 +1017,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **994** | #1 |
 | 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **373** | #2 |
-| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **179** | #20 |
+| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **183** | #17 |
 | 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #30 |
 | 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #52 |
 | 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #22 |
 | 7 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **33** | #28 |
 | 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #35 |
-| 9 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **29** | #18 |
+| 9 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **29** | #19 |
 | 10 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **22** | #24 |
 
 </details>
@@ -1030,7 +1032,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 233 of 436 discovered developers (203 awaiting measurement).
+- **Measured:** 237 of 436 discovered developers (199 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

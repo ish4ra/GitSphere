@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Bruce Li](https://github.com/applejuice0605) <sub>&#64;applejuice0605</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 252 | [dong-ys](https://github.com/dong-ys) <sub>&#64;dong-ys</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 251 | [dong-ys](https://github.com/dong-ys) <sub>&#64;dong-ys</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 252 | [Bruce Li](https://github.com/luffify) <sub>&#64;luffify</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 253 | [Xiangyu Group](https://github.com/maixiangyu666) <sub>&#64;maixiangyu666</sub> | **1** | 8 | <sub>0589 ,Emelia Rest ,Marcelenepor…</sub> |
 | 254 | [Oliver Thompson](https://github.com/notEatOranges) <sub>&#64;notEatOranges</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 255 | [Lueilwitz Group](https://github.com/w854155226) <sub>&#64;w854155226</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |

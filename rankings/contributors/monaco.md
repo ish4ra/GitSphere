@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 110</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>110</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -908,6 +908,15 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/beosiris"><img src="https://avatars.githubusercontent.com/u/1056334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beosiris"><b>Ben</b></a><br><sub>&#64;beosiris · 5 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/alexmattelon"><img src="https://avatars.githubusercontent.com/u/10141451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmattelon"><b>Alex Mattelon</b></a><br><sub>&#64;alexmattelon · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -915,35 +924,27 @@
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/malcolmmontag-create"><img src="https://avatars.githubusercontent.com/u/340586641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malcolmmontag-create"><b>Malcoder</b></a><br><sub>&#64;malcolmmontag-create · 1 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–110
+### Ranks 101–111
 
 <details>
-<summary><b>Ranks 101–110</b></summary>
+<summary><b>Ranks 101–111</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [fedeinmc](https://github.com/fedeinmc) <sub>&#64;fedeinmc</sub> | **2** | 0 | 0 | 0 | 0 |
-| 102 | [MergedWithoutTests](https://github.com/Shanttxs) <sub>&#64;Shanttxs</sub> | **2** | 0 | 0 | 0 | 0 |
-| 103 | [Timo Zimmermann](https://github.com/jz222) <sub>&#64;jz222</sub> | **1** | 1 | 0 | 0 | 0 |
-| 104 | [Jean-Christophe BURNOT](https://github.com/zertawz) <sub>&#64;zertawz</sub> | **1** | 0 | 0 | 0 | 1 |
-| 105 | [francky06l](https://github.com/francky06l) <sub>&#64;francky06l</sub> | **1** | 0 | 0 | 0 | 0 |
-| 106 | [Julien Corsini](https://github.com/juliencorsini) <sub>&#64;juliencorsini</sub> | **1** | 0 | 0 | 0 | 1 |
-| 107 | [Hugo NALLET](https://github.com/hugonallet) <sub>&#64;hugonallet</sub> | **1** | 0 | 0 | 0 | 1 |
-| 108 | [mishaqwerly](https://github.com/mishaqwerly) <sub>&#64;mishaqwerly</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [Peter98000](https://github.com/Peter98000) <sub>&#64;Peter98000</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Malcoder](https://github.com/malcolmmontag-create) <sub>&#64;malcolmmontag-create</sub> | **2** | 0 | 0 | 0 | 0 |
+| 102 | [fedeinmc](https://github.com/fedeinmc) <sub>&#64;fedeinmc</sub> | **2** | 0 | 0 | 0 | 0 |
+| 103 | [MergedWithoutTests](https://github.com/Shanttxs) <sub>&#64;Shanttxs</sub> | **2** | 0 | 0 | 0 | 0 |
+| 104 | [Timo Zimmermann](https://github.com/jz222) <sub>&#64;jz222</sub> | **1** | 1 | 0 | 0 | 0 |
+| 105 | [Jean-Christophe BURNOT](https://github.com/zertawz) <sub>&#64;zertawz</sub> | **1** | 0 | 0 | 0 | 1 |
+| 106 | [francky06l](https://github.com/francky06l) <sub>&#64;francky06l</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [Julien Corsini](https://github.com/juliencorsini) <sub>&#64;juliencorsini</sub> | **1** | 0 | 0 | 0 | 1 |
+| 108 | [Hugo NALLET](https://github.com/hugonallet) <sub>&#64;hugonallet</sub> | **1** | 0 | 0 | 0 | 1 |
+| 109 | [mishaqwerly](https://github.com/mishaqwerly) <sub>&#64;mishaqwerly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [Peter98000](https://github.com/Peter98000) <sub>&#64;Peter98000</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1006,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 240 of 383 discovered developers (143 awaiting measurement).
+- **Measured:** 244 of 383 discovered developers (139 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

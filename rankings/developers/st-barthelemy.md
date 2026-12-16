@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 23</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
+| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 24</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BL.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/cadiou"><img src="https://avatars.githubusercontent.com/u/3447272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cadiou"><b>Baptiste Cadiou</b></a><br><sub>&#64;cadiou</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>Saint-Barthélemy</sub></td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 499</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 499</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>499</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>499</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
 
 </div>
 
@@ -290,23 +290,23 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/unique-cjx"><img src="https://avatars.githubusercontent.com/u/29885866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unique-cjx"><b>Allen</b></a><br><sub>&#64;unique-cjx</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">6</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/sergiorodenas"><img src="https://avatars.githubusercontent.com/u/2689890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiorodenas"><b>Sergio Ródenas</b></a><br><sub>&#64;sergiorodenas</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">25</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/ColColty"><img src="https://avatars.githubusercontent.com/u/45457264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColColty"><b>Tomàs Forné Cappeau</b></a><br><sub>&#64;ColColty</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">22</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/unique-cjx"><img src="https://avatars.githubusercontent.com/u/29885866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unique-cjx"><b>Allen</b></a><br><sub>&#64;unique-cjx</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">6</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EC.json">JSON</a>
 
 </div>
 
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/israteneda"><img src="https://avatars.githubusercontent.com/u/20668624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israteneda"><b>Israel Teneda</b></a><br><sub>&#64;israteneda</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">83</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">94</td>
-<td><sub>Quito - Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Eddycrack864"><img src="https://avatars.githubusercontent.com/u/89285504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddycrack864"><b>Eddycrack 864</b></a><br><sub>&#64;Eddycrack864</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">27</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">97</td>
+<td><sub>Quito - Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/IngDavidTM"><img src="https://avatars.githubusercontent.com/u/105117832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IngDavidTM"><b>David A. Tamayo</b></a><br><sub>&#64;IngDavidTM</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">80</td>
-<td><sub>Quito, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/Wilo"><img src="https://avatars.githubusercontent.com/u/1874853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilo"><b>William Méndez</b></a><br><sub>&#64;Wilo</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">174</td>
 <td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/IngDavidTM"><img src="https://avatars.githubusercontent.com/u/105117832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IngDavidTM"><b>David A. Tamayo</b></a><br><sub>&#64;IngDavidTM</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">80</td>
+<td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1025,28 +1025,28 @@
 | 383 | [Ronald Vélez](https://github.com/RVelez97) <sub>&#64;RVelez97</sub> | **20** | 6 | <sub>Ecuador</sub> |
 | 384 | [Estefano Sánchez](https://github.com/edsrodriguez99) <sub>&#64;edsrodriguez99</sub> | **20** | 1 | <sub>Ecuador, Guayaquil</sub> |
 | 385 | [Igor](https://github.com/j-tap) <sub>&#64;j-tap</sub> | **19** | 135 | <sub>Ecuador</sub> |
-| 386 | [Armando Tapia](https://github.com/Armando115Tapia) <sub>&#64;Armando115Tapia</sub> | **19** | 101 | <sub>Quito-Ecuador</sub> |
-| 387 | [Edisson Reinozo](https://github.com/edzzn) <sub>&#64;edzzn</sub> | **19** | 85 | <sub>Cuenca - Ecuador</sub> |
-| 388 | [Ricardo Arrobo](https://github.com/krarrobo1) <sub>&#64;krarrobo1</sub> | **19** | 77 | <sub>Cuenca, Ecuador</sub> |
-| 389 | [Paúl](https://github.com/Parterdev) <sub>&#64;Parterdev</sub> | **19** | 74 | <sub>Quito, Ecuador</sub> |
-| 390 | [Max Awad](https://github.com/maxawad) <sub>&#64;maxawad</sub> | **19** | 73 | <sub>Ecuador</sub> |
-| 391 | [Darwinpz](https://github.com/Darwinpz) <sub>&#64;Darwinpz</sub> | **19** | 53 | <sub>Ecuador, El Oro, Machala</sub> |
-| 392 | [jreyesr](https://github.com/jreyesr) <sub>&#64;jreyesr</sub> | **19** | 46 | <sub>Guayaquil, Ecuador</sub> |
-| 393 | [Bryan Velastegui](https://github.com/bvelastegui) <sub>&#64;bvelastegui</sub> | **19** | 43 | <sub>Quito, Ecuador</sub> |
-| 394 | [Rostan Soriano Borja](https://github.com/Rostanxd) <sub>&#64;Rostanxd</sub> | **19** | 43 | <sub>Ecuador</sub> |
-| 395 | [Roberto Paredes](https://github.com/rdparedes) <sub>&#64;rdparedes</sub> | **19** | 34 | <sub>Quito, Ecuador</sub> |
-| 396 | [Priscila Alvarado](https://github.com/prisalvarado18) <sub>&#64;prisalvarado18</sub> | **19** | 32 | <sub>Ambato, Ecuador</sub> |
-| 397 | [Jork Lucas](https://github.com/C0qUX) <sub>&#64;C0qUX</sub> | **19** | 25 | <sub>Manta-Ecuador</sub> |
-| 398 | [Natalia Macias Mera](https://github.com/Rapthalia31-01) <sub>&#64;Rapthalia31-01</sub> | **19** | 22 | <sub>Manta-Ecuador</sub> |
-| 399 | [春木 &#124; 𝕳𝖆𝖗𝖚𝖐𝖎](https://github.com/ABsatomiGamerYT) <sub>&#64;ABsatomiGamerYT</sub> | **19** | 17 | <sub>Ecuador</sub> |
-| 400 | [Niurka Yupanqui](https://github.com/NiurkaVane11) <sub>&#64;NiurkaVane11</sub> | **19** | 17 | <sub>Ecuador</sub> |
-| 401 | [Andrés Guano](https://github.com/andresguanov) <sub>&#64;andresguanov</sub> | **19** | 16 | <sub>Quito, Ecuador</sub> |
-| 402 | [Jordy Andrade](https://github.com/jors2007) <sub>&#64;jors2007</sub> | **19** | 15 | <sub>Ecuador</sub> |
-| 403 | [Gustavo Decker](https://github.com/gustavdz) <sub>&#64;gustavdz</sub> | **19** | 11 | <sub>Guayaquil, Ecuador</sub> |
-| 404 | [Kevin Cárdenas](https://github.com/r4vendev) <sub>&#64;r4vendev</sub> | **19** | 6 | <sub>Quito - Ecuador</sub> |
-| 405 | [JloorDev](https://github.com/JloorDev) <sub>&#64;JloorDev</sub> | **19** | 5 | <sub>Ecuador</sub> |
-| 406 | [Steve](https://github.com/steevened) <sub>&#64;steevened</sub> | **18** | 120 | <sub>Ecuador</sub> |
-| 407 | [Velfin Velasquez](https://github.com/velfin13) <sub>&#64;velfin13</sub> | **18** | 112 | <sub>Portoviejo - Ecuador</sub> |
+| 386 | [Edisson Reinozo](https://github.com/edzzn) <sub>&#64;edzzn</sub> | **19** | 85 | <sub>Cuenca - Ecuador</sub> |
+| 387 | [Ricardo Arrobo](https://github.com/krarrobo1) <sub>&#64;krarrobo1</sub> | **19** | 77 | <sub>Cuenca, Ecuador</sub> |
+| 388 | [Paúl](https://github.com/Parterdev) <sub>&#64;Parterdev</sub> | **19** | 74 | <sub>Quito, Ecuador</sub> |
+| 389 | [Max Awad](https://github.com/maxawad) <sub>&#64;maxawad</sub> | **19** | 73 | <sub>Ecuador</sub> |
+| 390 | [Darwinpz](https://github.com/Darwinpz) <sub>&#64;Darwinpz</sub> | **19** | 53 | <sub>Ecuador, El Oro, Machala</sub> |
+| 391 | [jreyesr](https://github.com/jreyesr) <sub>&#64;jreyesr</sub> | **19** | 46 | <sub>Guayaquil, Ecuador</sub> |
+| 392 | [Bryan Velastegui](https://github.com/bvelastegui) <sub>&#64;bvelastegui</sub> | **19** | 43 | <sub>Quito, Ecuador</sub> |
+| 393 | [Rostan Soriano Borja](https://github.com/Rostanxd) <sub>&#64;Rostanxd</sub> | **19** | 43 | <sub>Ecuador</sub> |
+| 394 | [Roberto Paredes](https://github.com/rdparedes) <sub>&#64;rdparedes</sub> | **19** | 34 | <sub>Quito, Ecuador</sub> |
+| 395 | [Priscila Alvarado](https://github.com/prisalvarado18) <sub>&#64;prisalvarado18</sub> | **19** | 32 | <sub>Ambato, Ecuador</sub> |
+| 396 | [Jork Lucas](https://github.com/C0qUX) <sub>&#64;C0qUX</sub> | **19** | 25 | <sub>Manta-Ecuador</sub> |
+| 397 | [Natalia Macias Mera](https://github.com/Rapthalia31-01) <sub>&#64;Rapthalia31-01</sub> | **19** | 22 | <sub>Manta-Ecuador</sub> |
+| 398 | [春木 &#124; 𝕳𝖆𝖗𝖚𝖐𝖎](https://github.com/ABsatomiGamerYT) <sub>&#64;ABsatomiGamerYT</sub> | **19** | 17 | <sub>Ecuador</sub> |
+| 399 | [Niurka Yupanqui](https://github.com/NiurkaVane11) <sub>&#64;NiurkaVane11</sub> | **19** | 17 | <sub>Ecuador</sub> |
+| 400 | [Andrés Guano](https://github.com/andresguanov) <sub>&#64;andresguanov</sub> | **19** | 16 | <sub>Quito, Ecuador</sub> |
+| 401 | [Jordy Andrade](https://github.com/jors2007) <sub>&#64;jors2007</sub> | **19** | 15 | <sub>Ecuador</sub> |
+| 402 | [Gustavo Decker](https://github.com/gustavdz) <sub>&#64;gustavdz</sub> | **19** | 11 | <sub>Guayaquil, Ecuador</sub> |
+| 403 | [Kevin Cárdenas](https://github.com/r4vendev) <sub>&#64;r4vendev</sub> | **19** | 6 | <sub>Quito - Ecuador</sub> |
+| 404 | [JloorDev](https://github.com/JloorDev) <sub>&#64;JloorDev</sub> | **19** | 5 | <sub>Ecuador</sub> |
+| 405 | [Steve](https://github.com/steevened) <sub>&#64;steevened</sub> | **18** | 120 | <sub>Ecuador</sub> |
+| 406 | [Velfin Velasquez](https://github.com/velfin13) <sub>&#64;velfin13</sub> | **18** | 112 | <sub>Portoviejo - Ecuador</sub> |
+| 407 | [Armando Tapia](https://github.com/Armando115Tapia) <sub>&#64;Armando115Tapia</sub> | **18** | 101 | <sub>Quito-Ecuador</sub> |
 | 408 | [Jean Paul Mosquera](https://github.com/JeanM1996) <sub>&#64;JeanM1996</sub> | **18** | 89 | <sub>Loja-Ecuador</sub> |
 | 409 | [Diego Reyes](https://github.com/yeyodev1) <sub>&#64;yeyodev1</sub> | **18** | 74 | <sub>Guayaquil, Ecuador</sub> |
 | 410 | [Jorge López Vargas](https://github.com/jorgaf) <sub>&#64;jorgaf</sub> | **18** | 59 | <sub>Loja, Ecuador</sub> |
@@ -1669,7 +1669,7 @@
 | Quito | 159 | ████████ | #4 <a href="https://github.com/olabini">&#64;olabini</a> |
 | Guayaquil | 97 | ████▉ | #7 <a href="https://github.com/asantibanez">&#64;asantibanez</a> |
 | Cuenca | 39 | ██ | #2 <a href="https://github.com/mikehardy">&#64;mikehardy</a> |
-| Quito - Ecuador | 38 | █▉ | #68 <a href="https://github.com/quemasandy">&#64;quemasandy</a> |
+| Quito - Ecuador | 38 | █▉ | #69 <a href="https://github.com/quemasandy">&#64;quemasandy</a> |
 | Quito-Ecuador | 22 | █▏ | #99 <a href="https://github.com/fherrerao">&#64;fherrerao</a> |
 | Loja | 21 | █ | #47 <a href="https://github.com/statick88">&#64;statick88</a> |
 | Guayaquil - Ecuador | 9 | ▌ | #3 <a href="https://github.com/monster555">&#64;monster555</a> |

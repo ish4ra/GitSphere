@@ -5,7 +5,7 @@
 "country": {"code":"WS","name":"Samoa","slug":"samoa"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":45,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":45,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":41,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM5MjA5NTU3","login":"Green-Ranger11","name":"Alesana Eteuati Jr","url":"https://github.com/Green-Ranger11","avatarUrl":"https://avatars.githubusercontent.com/u/39209557?s=80&v=4","followers":33,"publicRepos":26,"location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDQ6VXNlcjExNjYyMzk5","login":"ainsofs","name":"Ainsof So'o","url":"https://github.com/ainsofs","avatarUrl":"https://avatars.githubusercontent.com/u/11662399?s=80&v=4","followers":13,"publicRepos":73,"location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -53,8 +53,8 @@
   {"rank":44,"id":"U_kgDOBgfYgA","login":"renont","name":"Renon Tautiaga","url":"https://github.com/renont","avatarUrl":"https://avatars.githubusercontent.com/u/101177472?s=80&v=4","followers":0,"publicRepos":0,"location":"Apia, Samoa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":45,"id":"U_kgDOCy7wTA","login":"tracycline","name":"tracy cline","url":"https://github.com/tracycline","avatarUrl":"https://avatars.githubusercontent.com/u/187625548?s=80&v=4","followers":0,"publicRepos":0,"location":"america samoa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "2d138a0ea6e84f73",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "afed2a46037f4643",
+"updatedAt": "2026-12-16T17:50:16.713Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T17:50:16.713Z"
 }

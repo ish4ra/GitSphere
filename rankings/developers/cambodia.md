@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 629</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 629</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>629</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>629</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KH.json">JSON</a>
 
 </div>
 
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/rohKane"><img src="https://avatars.githubusercontent.com/u/47999933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohKane"><b>Rith Leanghor</b></a><br><sub>&#64;rohKane</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -930,7 +930,7 @@
 | 288 | [sotheareth](https://github.com/sotheareth) <sub>&#64;sotheareth</sub> | **4** | 56 | <sub>Cambodia</sub> |
 | 289 | [Chheng Lydiya](https://github.com/c-lydia) <sub>&#64;c-lydia</sub> | **4** | 34 | <sub>Cambodia</sub> |
 | 290 | [Caivy](https://github.com/Caivy) <sub>&#64;Caivy</sub> | **4** | 26 | <sub>Cambodia</sub> |
-| 291 | [DEVIT](https://github.com/DEVIT-009) <sub>&#64;DEVIT-009</sub> | **4** | 24 | <sub>St-2004, Phnom Penh Cambodia</sub> |
+| 291 | [DEVIT](https://github.com/DEVIT-009) <sub>&#64;DEVIT-009</sub> | **4** | 25 | <sub>St-2004, Phnom Penh Cambodia</sub> |
 | 292 | [Adolf D&#39;silva](https://github.com/adolfdsilva) <sub>&#64;adolfdsilva</sub> | **4** | 22 | <sub>Phnom Penh, Cambodia</sub> |
 | 293 | [Man Math](https://github.com/manmath) <sub>&#64;manmath</sub> | **4** | 22 | <sub>Phnom Penh, Cambodia</sub> |
 | 294 | [Chad](https://github.com/degero) <sub>&#64;degero</sub> | **4** | 15 | <sub>Phnom Penh, Cambodia</sub> |

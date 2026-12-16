@@ -5,7 +5,7 @@
 "country": {"code":"BJ","name":"Benin","slug":"benin"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":12,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":86,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":12,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":86,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzMwNTY1ODU=","name":"FlutterEbookApp","nameWithOwner":"JideGuru/FlutterEbookApp","url":"https://github.com/JideGuru/FlutterEbookApp","description":"A simple Flutter app to Read and Download eBooks.","stars":3332,"forks":917,"primaryLanguage":"Dart","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-01-10T13:50:02Z","pushedAt":"2024-08-07T16:11:09Z","archived":false,"owner":{"login":"JideGuru","name":"Festus Olusegun","type":"User","url":"https://github.com/JideGuru","location":"Cotonou, Benin.","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTY4NTgzNTc=","name":"FlutterSocialAppUIKit","nameWithOwner":"JideGuru/FlutterSocialAppUIKit","url":"https://github.com/JideGuru/FlutterSocialAppUIKit","description":"Flutter representation of a Social App Concept.","stars":1977,"forks":501,"primaryLanguage":"Dart","license":{"spdxId":"WTFPL"},"createdAt":"2019-07-14T16:20:04Z","pushedAt":"2024-03-22T21:59:49Z","archived":false,"owner":{"login":"JideGuru","name":"Festus Olusegun","type":"User","url":"https://github.com/JideGuru","location":"Cotonou, Benin.","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLWd0GQ","name":"tool-backup-emails","nameWithOwner":"ludndev/tool-backup-emails","url":"https://github.com/ludndev/tool-backup-emails","description":"Automate your email backups effortlessly","stars":12,"forks":2,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-02-22T12:35:08Z","pushedAt":"2024-02-25T10:24:31Z","archived":false,"owner":{"login":"ludndev","name":"Judicaël AHYI","type":"User","url":"https://github.com/ludndev","location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOMuex5Q","name":"shango-deploy","nameWithOwner":"devalade/shango-deploy","url":"https://github.com/devalade/shango-deploy","description":"📦 Shango Deploy | Modern deployment automation tool that simplifies deploying web applications with zero configuration. Supports multiple frameworks, automate…","stars":12,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-09-08T09:00:17Z","pushedAt":"2025-02-26T22:04:07Z","archived":false,"owner":{"login":"devalade","name":"Alade YESSOUFOU","type":"User","url":"https://github.com/devalade","location":"Cotonou,Littoral, Benin","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "02775de240f817cf",
-"updatedAt": "2026-12-16T08:39:44.620Z",
+"contentHash": "f39a5d7c701085eb",
+"updatedAt": "2026-12-16T17:50:16.713Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-16T08:39:44.620Z"
+"generatedAt": "2026-12-16T17:50:16.713Z"
 }

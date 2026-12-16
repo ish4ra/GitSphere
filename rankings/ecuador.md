@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,24 +262,24 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">9</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">221</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">17</td>
 <td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">9</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -747,8 +747,8 @@
 | Elixir | 2 | █▏ | 556 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
 | Ruby | 2 | █▏ | 281 | #38 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
 | Jupyter Notebook | 2 | █▏ | 192 | #73 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
-| Objective-C | 1 | ▌ | 209 | #35 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
-| Vim Script | 1 | ▌ | 209 | #36 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
+| Objective-C | 1 | ▌ | 209 | #36 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
+| Vim Script | 1 | ▌ | 209 | #37 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | TeX | 1 | ▌ | 139 | #58 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
 | Lua | 1 | ▌ | 87 | #85 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
 | HTML | 1 | ▌ | 80 | #90 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |

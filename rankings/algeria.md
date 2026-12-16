@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/CharafeddineMechalikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharafeddineMechalikh/PureEdgeSim"><b>CharafeddineMechalikh/PureEdgeSim</b></a><br><sub>PureEdgeSim: A simulation framework for performance evaluation of cloud, fog, and pure edge computing environments.</sub></td>
 <td align="right"><b>221</b></td>
-<td align="right">89</td>
+<td align="right">88</td>
 <td>Java</td>
 </tr>
 <tr>

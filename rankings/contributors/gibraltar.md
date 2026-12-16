@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 75</sub> |
+| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 76</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>75</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>76</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/Vinnetou"><img src="https://avatars.githubusercontent.com/u/50320746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vinnetou"><b>Lukas Kloucek</b></a><br><sub>&#64;Vinnetou · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/0xJB-dev"><img src="https://avatars.githubusercontent.com/u/304675799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xJB-dev"><b>JB</b></a><br><sub>&#64;0xJB-dev · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -313,13 +304,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/marcoscholz"><img src="https://avatars.githubusercontent.com/u/46316366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoscholz"><b>Marco Scholz</b></a><br><sub>&#64;marcoscholz · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -699,6 +699,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/thatsitmedia"><img src="https://avatars.githubusercontent.com/u/273838358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatsitmedia"><b>Thats It Media</b></a><br><sub>&#64;thatsitmedia · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -748,7 +757,7 @@
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
 | 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #17 |
 | 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **5** | #9 |
-| 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #33 |
+| 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #32 |
 | 10 | [Simon](https://github.com/nutmix) <sub>&#64;nutmix</sub> | **4** | #34 |
 
 </details>
@@ -757,7 +766,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 253 of 272 discovered developers (19 awaiting measurement).
+- **Measured:** 258 of 272 discovered developers (14 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 09 Dec 2026.

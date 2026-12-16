@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 374</sub> | <a href="../contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 374</sub> | <a href="../contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;644 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;645 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
 
 </div>
 
@@ -297,65 +297,65 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/amirihoare"><img src="https://avatars.githubusercontent.com/u/205456600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirihoare"><b>Amiri Hoare</b></a><br><sub>&#64;amirihoare</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">6</td>
+<td><sub>Belize</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/Energy-Ledger"><img src="https://avatars.githubusercontent.com/u/104467199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Energy-Ledger"><b>Energy Ledger</b></a><br><sub>&#64;Energy-Ledger</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/RushlandFR"><img src="https://avatars.githubusercontent.com/u/7242741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RushlandFR"><b>RushlandFR</b></a><br><sub>&#64;RushlandFR</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/wondergrandma"><img src="https://avatars.githubusercontent.com/u/92173340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wondergrandma"><b>Oliver</b></a><br><sub>&#64;wondergrandma</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/DavidAMcIntosh"><img src="https://avatars.githubusercontent.com/u/12865225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAMcIntosh"><b>David McIntosh</b></a><br><sub>&#64;DavidAMcIntosh</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">33</td>
 <td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/JevonMckenzie"><img src="https://avatars.githubusercontent.com/u/8775265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JevonMckenzie"><b>Jevon Marvell Mckenzie</b></a><br><sub>&#64;JevonMckenzie</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">32</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ezlosswm"><img src="https://avatars.githubusercontent.com/u/80317213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezlosswm"><b>Carlos Gomez</b></a><br><sub>&#64;ezlosswm</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">20</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Anivia1337"><img src="https://avatars.githubusercontent.com/u/102522579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anivia1337"><b>Me</b></a><br><sub>&#64;Anivia1337</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">17</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/hellcat443"><img src="https://avatars.githubusercontent.com/u/215393494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellcat443"><b>hellcat</b></a><br><sub>&#64;hellcat443</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
-<td><sub>Belize</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/amirihoare"><img src="https://avatars.githubusercontent.com/u/205456600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirihoare"><b>Amiri Hoare</b></a><br><sub>&#64;amirihoare</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">6</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
@@ -1042,7 +1042,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 374 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 41 of 48 in round 1.
+- **Location discovery:** term 44 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,31 +402,31 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/omar-ao"><img src="https://avatars.githubusercontent.com/u/115378583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-ao"><b>Omar Ahmed O</b></a><br><sub>&#64;omar-ao</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">34</td>
-<td><sub>Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/AmiinYuusuf87"><img src="https://avatars.githubusercontent.com/u/284099361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmiinYuusuf87"><b>Amiin Yuusuf</b></a><br><sub>&#64;AmiinYuusuf87</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td><sub>mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/rgranadino"><img src="https://avatars.githubusercontent.com/u/327608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgranadino"><b>beeplogic</b></a><br><sub>&#64;rgranadino</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>So. Cal</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/imNaasir"><img src="https://avatars.githubusercontent.com/u/126061344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imNaasir"><b>Abdinasir Yasin Bashir</b></a><br><sub>&#64;imNaasir</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">35</td>
 <td><sub>somalia</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/omar-ao"><img src="https://avatars.githubusercontent.com/u/115378583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-ao"><b>Omar Ahmed O</b></a><br><sub>&#64;omar-ao</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">34</td>
+<td><sub>Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

@@ -13,34 +13,34 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni · 219 followers</sub></td>
+<td align="right"><b>1,796</b></td>
+<td align="right">737</td>
+<td align="right">573</td>
+<td align="right">1</td>
+<td align="right">482</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/andreafabbri97"><img src="https://avatars.githubusercontent.com/u/209250101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreafabbri97"><b>Andrea Fabbri</b></a><br><sub>&#64;andreafabbri97 · 1 followers</sub></td>
 <td align="right"><b>1,408</b></td>
 <td align="right">1,399</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni · 219 followers</sub></td>
-<td align="right"><b>1,324</b></td>
-<td align="right">575</td>
-<td align="right">426</td>
-<td align="right">1</td>
-<td align="right">319</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/samuele-mrapps"><img src="https://avatars.githubusercontent.com/u/3425734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuele-mrapps"><b>Samuele Mazza</b></a><br><sub>&#64;samuele-mrapps · 4 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">34</td>
+<td align="right"><b>37</b></td>
+<td align="right">36</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -556,7 +556,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **426** | #2 |
+| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **573** | #1 |
 | 🥈 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **23** | #3 |
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #11 |
 | 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
@@ -577,7 +577,7 @@
 | 🥇 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **37** | #11 |
 | 🥈 | [Mattia Mularoni](https://github.com/Matt2309) <sub>&#64;Matt2309</sub> | **2** | #7 |
 | 🥉 | [Chris](https://github.com/CastFX) <sub>&#64;CastFX</sub> | **2** | #23 |
-| 4 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **1** | #2 |
+| 4 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **1** | #1 |
 
 </details>
 
@@ -586,14 +586,14 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **319** | #2 |
+| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **482** | #1 |
 | 🥈 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **8** | #26 |
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
 | 4 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **4** | #3 |
 | 5 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **2** | #36 |
 | 6 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #42 |
 | 7 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #44 |
-| 8 | [Andrea Fabbri](https://github.com/andreafabbri97) <sub>&#64;andreafabbri97</sub> | **1** | #1 |
+| 8 | [Andrea Fabbri](https://github.com/andreafabbri97) <sub>&#64;andreafabbri97</sub> | **1** | #2 |
 | 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **1** | #5 |
 | 10 | [dodo](https://github.com/damiandominella) <sub>&#64;damiandominella</sub> | **1** | #14 |
 

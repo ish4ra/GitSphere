@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/BlendArifaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlendArifaj/POO-26-27"><b>BlendArifaj/POO-26-27</b></a></td>
+<td align="right"><b>13</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/edongashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edongashi/ShipScript"><b>edongashi/ShipScript</b></a><br><sub>ClearScript based runtime with Node-style require for .NET</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/SeparateDMAndPmWithTracking"><b>ledjon-behluli/SeparateDMAndPmWithTracking</b></a><br><sub>Example application on how to do DDD with separate domain &amp; persistence model while still keeping highly wanted feature…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/EmirXK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmirXK/bad_apple"><b>EmirXK/bad&#95;apple</b></a><br><sub>Bad Apple but it&#39;s rendered in ASCII</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/SOLID-Wash-Tunnel"><b>ledjon-behluli/SOLID-Wash-Tunnel</b></a><br><sub>Educational programming series on how to model an automatic wash tunnel with SOLID principles &amp; various design patterns.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/omermaksutii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omermaksutii/RugProof"><b>omermaksutii/RugProof</b></a><br><sub>Smart contract security auditor for Claude Code — vuln detection, exploit PoCs, mainnet-fork simulation, audit cards, o…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 1.2k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
-| JavaScript | 10 | ████▌ | 502 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 10 | ████▌ | 322 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | PHP | 9 | ████ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | TypeScript | 9 | ████ | 522 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
+| JavaScript | 9 | ████ | 489 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| Java | 6 | ██▋ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | Swift | 6 | ██▋ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | Go | 5 | ██▎ | 983 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
-| Java | 5 | ██▎ | 229 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | CSS | 5 | ██▎ | 136 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | No language detected | 4 | █▊ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Vue | 4 | █▊ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
@@ -761,8 +761,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 1 of 54 in round 1.
+- 99 multi-repository owners are queued for expansion.
+- **Location discovery:** term 4 of 54 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

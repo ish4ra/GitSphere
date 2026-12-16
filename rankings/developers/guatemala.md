@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
 
 </div>
 
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/MynorCifuentes"><img src="https://avatars.githubusercontent.com/u/8316030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MynorCifuentes"><b>Mynor Cifuentes</b></a><br><sub>&#64;MynorCifuentes</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -486,16 +486,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoelfme"><b>Yoel</b></a><br><sub>&#64;yoelfme</sub></td>
+<td><a href="https://github.com/Tortolala"><img src="https://avatars.githubusercontent.com/u/18350909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tortolala"><b>L. Angel Tórtola</b></a><br><sub>&#64;Tortolala</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">149</td>
+<td align="right">28</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Tortolala"><img src="https://avatars.githubusercontent.com/u/18350909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tortolala"><b>L. Angel Tórtola</b></a><br><sub>&#64;Tortolala</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/yoelfme"><img src="https://avatars.githubusercontent.com/u/4493680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoelfme"><b>Yoel</b></a><br><sub>&#64;yoelfme</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">150</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>

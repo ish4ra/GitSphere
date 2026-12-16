@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -827,23 +827,23 @@
 | 193 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 28 | <sub>Aklan, Philippines</sub> |
 | 194 | [Kristian Quirapas](https://github.com/kquirapas) <sub>&#64;kquirapas</sub> | **146** | 210 | <sub>Philippines</sub> |
 | 195 | [Wilfred V. Pine](https://github.com/wilfredpine) <sub>&#64;wilfredpine</sub> | **146** | 33 | <sub>Calapan City, Oriental Mindoro,…</sub> |
-| 196 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **145** | 63 | <sub>Philippines</sub> |
-| 197 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **145** | 39 | <sub>Philippines</sub> |
-| 198 | [Julius Leonardo](https://github.com/leonardojulius) <sub>&#64;leonardojulius</sub> | **145** | 20 | <sub>localhost/Philippines</sub> |
-| 199 | [Sofhia Asilo](https://github.com/asilo-sofhia) <sub>&#64;asilo-sofhia</sub> | **145** | 4 | <sub>Philippines</sub> |
+| 196 | [Sofhia Asilo](https://github.com/asilo-sofhia) <sub>&#64;asilo-sofhia</sub> | **146** | 4 | <sub>Philippines</sub> |
+| 197 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **145** | 63 | <sub>Philippines</sub> |
+| 198 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **145** | 39 | <sub>Philippines</sub> |
+| 199 | [Julius Leonardo](https://github.com/leonardojulius) <sub>&#64;leonardojulius</sub> | **144** | 20 | <sub>localhost/Philippines</sub> |
 | 200 | [zyx](https://github.com/nyebe) <sub>&#64;nyebe</sub> | **144** | 13 | <sub>Manila, Manila</sub> |
 | 201 | [Steven Ferrer](https://github.com/stevenferrer) <sub>&#64;stevenferrer</sub> | **142** | 144 | <sub>Manila</sub> |
 | 202 | [Rix Mape](https://github.com/rixmape) <sub>&#64;rixmape</sub> | **142** | 27 | <sub>Philippines</sub> |
-| 203 | [roy cyril dosado](https://github.com/rcdosado) <sub>&#64;rcdosado</sub> | **141** | 81 | <sub>puerto princesa city, palawan</sub> |
-| 204 | [Myawmyaw](https://github.com/ecoknows) <sub>&#64;ecoknows</sub> | **141** | 37 | <sub>Philippines</sub> |
-| 205 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |
-| 206 | [Cliff Amadeus F. Evangelio](https://github.com/cliffamadeus) <sub>&#64;cliffamadeus</sub> | **139** | 57 | <sub>Bukidnon, Philippines</sub> |
+| 203 | [Myawmyaw](https://github.com/ecoknows) <sub>&#64;ecoknows</sub> | **140** | 37 | <sub>Philippines</sub> |
+| 204 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |
+| 205 | [roy cyril dosado](https://github.com/rcdosado) <sub>&#64;rcdosado</sub> | **139** | 81 | <sub>puerto princesa city, palawan</sub> |
+| 206 | [Cliff Amadeus F. Evangelio](https://github.com/cliffamadeus) <sub>&#64;cliffamadeus</sub> | **139** | 36 | <sub>Bukidnon, Philippines</sub> |
 | 207 | [Dale Moncayo](https://github.com/dalemoncayo) <sub>&#64;dalemoncayo</sub> | **139** | 17 | <sub>Philippines</sub> |
-| 208 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **138** | 100 | <sub>Philippines</sub> |
-| 209 | [Ronald Laz](https://github.com/lexus654) <sub>&#64;lexus654</sub> | **138** | 51 | <sub>Philippines</sub> |
-| 210 | [Glenn Raya](https://github.com/glennraya) <sub>&#64;glennraya</sub> | **138** | 42 | <sub>Philippines</sub> |
-| 211 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
-| 212 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **138** | 5 | <sub>PH, LAG</sub> |
+| 208 | [Ronald Laz](https://github.com/lexus654) <sub>&#64;lexus654</sub> | **138** | 51 | <sub>Philippines</sub> |
+| 209 | [Glenn Raya](https://github.com/glennraya) <sub>&#64;glennraya</sub> | **138** | 42 | <sub>Philippines</sub> |
+| 210 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
+| 211 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **138** | 5 | <sub>PH, LAG</sub> |
+| 212 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **137** | 101 | <sub>Philippines</sub> |
 | 213 | [Mark Edzel Potane](https://github.com/mpotane) <sub>&#64;mpotane</sub> | **137** | 66 | <sub>Philippines</sub> |
 | 214 | [Jasper C](https://github.com/japzio) <sub>&#64;japzio</sub> | **137** | 19 | <sub>Cebu, Philippines</sub> |
 | 215 | [CATHIO](https://github.com/saintofdecay) <sub>&#64;saintofdecay</sub> | **137** | 1 | <sub>in the Philippines</sub> |
@@ -971,8 +971,8 @@
 | 329 | [Lord Norlan Mumar](https://github.com/lmumar) <sub>&#64;lmumar</sub> | **98** | 361 | <sub>Philippines</sub> |
 | 330 | [icedman](https://github.com/icedman) <sub>&#64;icedman</sub> | **98** | 115 | <sub>Cebu, Philippines</sub> |
 | 331 | [Elmar Chavez](https://github.com/CodingWithJiro) <sub>&#64;CodingWithJiro</sub> | **98** | 98 | <sub>Philippines</sub> |
-| 332 | [Conquerors &amp; Coheirs of Christ](https://github.com/conquerorscoheirs-ag) <sub>&#64;conquerorscoheirs-ag</sub> | **98** | 20 | <sub>MQ38+RH4, Kalilangan, Bukidnon,…</sub> |
-| 333 | [EIRMON JOHN PACULAN](https://github.com/riecodes) <sub>&#64;riecodes</sub> | **97** | 66 | <sub>Philippines</sub> |
+| 332 | [EIRMON JOHN PACULAN](https://github.com/riecodes) <sub>&#64;riecodes</sub> | **98** | 66 | <sub>Philippines</sub> |
+| 333 | [Conquerors &amp; Coheirs of Christ](https://github.com/conquerorscoheirs-ag) <sub>&#64;conquerorscoheirs-ag</sub> | **98** | 20 | <sub>MQ38+RH4, Kalilangan, Bukidnon,…</sub> |
 | 334 | [Zeus D. Elderfield](https://github.com/elderfieldzeus) <sub>&#64;elderfieldzeus</sub> | **97** | 53 | <sub>Philippines</sub> |
 | 335 | [hellmerey](https://github.com/reyxdz) <sub>&#64;reyxdz</sub> | **97** | 24 | <sub>Biliran, Philippines</sub> |
 | 336 | [John Paul Caigas](https://github.com/Mra1k3r0) <sub>&#64;Mra1k3r0</sub> | **96** | 63 | <sub>Philippines</sub> |
