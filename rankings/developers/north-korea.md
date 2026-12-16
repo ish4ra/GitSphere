@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 567</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 567</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -784,29 +784,29 @@
 | 150 | [X1r0s](https://github.com/X1r0s) <sub>&#64;X1r0s</sub> | **1** | 5 | <sub>Pyongyang</sub> |
 | 151 | [Akhila](https://github.com/akhilaapspt) <sub>&#64;akhilaapspt</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
 | 152 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 4 | <sub>North Korea</sub> |
-| 153 | [HuohuoPlaysBSD](https://github.com/HuohuoPlaysOpenBSD) <sub>&#64;HuohuoPlaysOpenBSD</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
-| 154 | [toastminer](https://github.com/toastminer) <sub>&#64;toastminer</sub> | **1** | 4 | <sub>Pyongyang General Hospital, 2QH…</sub> |
-| 155 | [Chotipat&#95;Srisawangpanyakul](https://github.com/chotipats2092002) <sub>&#64;chotipats2092002</sub> | **1** | 3 | <sub>North Korea</sub> |
-| 156 | [Tpghost](https://github.com/Geistica) <sub>&#64;Geistica</sub> | **1** | 3 | <sub>North Korea</sub> |
-| 157 | [comegitsom](https://github.com/GROGNAKR33) <sub>&#64;GROGNAKR33</sub> | **1** | 3 | <sub>North Korea</sub> |
-| 158 | [ley](https://github.com/leyisherebabe) <sub>&#64;leyisherebabe</sub> | **1** | 3 | <sub>North Korea</sub> |
-| 159 | [Nyehcrozma DCCCVII](https://github.com/Nyehcrozma807) <sub>&#64;Nyehcrozma807</sub> | **1** | 3 | <sub>North Korea</sub> |
-| 160 | [RedsGits](https://github.com/RedsGits) <sub>&#64;RedsGits</sub> | **1** | 3 | <sub>DPRK, Pyongyang (fr fr)</sub> |
-| 161 | [羽](https://github.com/T0nyY4ng) <sub>&#64;T0nyY4ng</sub> | **1** | 3 | <sub>Pyongyang</sub> |
-| 162 | [Adorsa08](https://github.com/adorsa-png) <sub>&#64;adorsa-png</sub> | **1** | 2 | <sub>North Korea</sub> |
-| 163 | [Christian](https://github.com/chr-asdfgh) <sub>&#64;chr-asdfgh</sub> | **1** | 2 | <sub>North Korea</sub> |
-| 164 | [yyWwwWJy](https://github.com/Ember-Chen) <sub>&#64;Ember-Chen</sub> | **1** | 2 | <sub>North Korea</sub> |
-| 165 | [FOLDW8](https://github.com/FOLDW8-4) <sub>&#64;FOLDW8-4</sub> | **1** | 2 | <sub>North Korea</sub> |
-| 166 | [furious664654](https://github.com/furious664654) <sub>&#64;furious664654</sub> | **1** | 2 | <sub>Pyongyang, North Korea</sub> |
-| 167 | [Shrimp](https://github.com/gEwfalMt) <sub>&#64;gEwfalMt</sub> | **1** | 2 | <sub>Pyongyang</sub> |
-| 168 | [Giovanni Seabra](https://github.com/Giv-aSS) <sub>&#64;Giv-aSS</sub> | **1** | 2 | <sub>pyongyang</sub> |
-| 169 | [pandas](https://github.com/therealrealpandas) <sub>&#64;therealrealpandas</sub> | **1** | 2 | <sub>north korea</sub> |
-| 170 | [here come dat boi!](https://github.com/UnicycleFrog) <sub>&#64;UnicycleFrog</sub> | **1** | 2 | <sub>Pyongyang</sub> |
-| 171 | [witch](https://github.com/witchbIade) <sub>&#64;witchbIade</sub> | **1** | 2 | <sub>pyongyang</sub> |
-| 172 | [Arma 3 Life France](https://github.com/A3LifeFrance) <sub>&#64;A3LifeFrance</sub> | **1** | 1 | <sub>North Korea</sub> |
-| 173 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **1** | 1 | <sub>📍Coreia do Norte/interior da f…</sub> |
-| 174 | [Baerito](https://github.com/Baerito) <sub>&#64;Baerito</sub> | **1** | 1 | <sub>North Korea</sub> |
-| 175 | [DetectiveCat777](https://github.com/DetectiveCat777) <sub>&#64;DetectiveCat777</sub> | **1** | 1 | <sub>Corea del norte</sub> |
+| 153 | [Christian](https://github.com/chr-asdfgh) <sub>&#64;chr-asdfgh</sub> | **1** | 4 | <sub>North Korea</sub> |
+| 154 | [HuohuoPlaysBSD](https://github.com/HuohuoPlaysOpenBSD) <sub>&#64;HuohuoPlaysOpenBSD</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 155 | [toastminer](https://github.com/toastminer) <sub>&#64;toastminer</sub> | **1** | 4 | <sub>Pyongyang General Hospital, 2QH…</sub> |
+| 156 | [Adorsa08](https://github.com/adorsa-png) <sub>&#64;adorsa-png</sub> | **1** | 3 | <sub>North Korea</sub> |
+| 157 | [Chotipat&#95;Srisawangpanyakul](https://github.com/chotipats2092002) <sub>&#64;chotipats2092002</sub> | **1** | 3 | <sub>North Korea</sub> |
+| 158 | [Tpghost](https://github.com/Geistica) <sub>&#64;Geistica</sub> | **1** | 3 | <sub>North Korea</sub> |
+| 159 | [comegitsom](https://github.com/GROGNAKR33) <sub>&#64;GROGNAKR33</sub> | **1** | 3 | <sub>North Korea</sub> |
+| 160 | [ley](https://github.com/leyisherebabe) <sub>&#64;leyisherebabe</sub> | **1** | 3 | <sub>North Korea</sub> |
+| 161 | [Nyehcrozma DCCCVII](https://github.com/Nyehcrozma807) <sub>&#64;Nyehcrozma807</sub> | **1** | 3 | <sub>North Korea</sub> |
+| 162 | [RedsGits](https://github.com/RedsGits) <sub>&#64;RedsGits</sub> | **1** | 3 | <sub>DPRK, Pyongyang (fr fr)</sub> |
+| 163 | [羽](https://github.com/T0nyY4ng) <sub>&#64;T0nyY4ng</sub> | **1** | 3 | <sub>Pyongyang</sub> |
+| 164 | [FOLDW8](https://github.com/FOLDW8-4) <sub>&#64;FOLDW8-4</sub> | **1** | 2 | <sub>North Korea</sub> |
+| 165 | [furious664654](https://github.com/furious664654) <sub>&#64;furious664654</sub> | **1** | 2 | <sub>Pyongyang, North Korea</sub> |
+| 166 | [Shrimp](https://github.com/gEwfalMt) <sub>&#64;gEwfalMt</sub> | **1** | 2 | <sub>Pyongyang</sub> |
+| 167 | [Giovanni Seabra](https://github.com/Giv-aSS) <sub>&#64;Giv-aSS</sub> | **1** | 2 | <sub>pyongyang</sub> |
+| 168 | [pandas](https://github.com/therealrealpandas) <sub>&#64;therealrealpandas</sub> | **1** | 2 | <sub>north korea</sub> |
+| 169 | [here come dat boi!](https://github.com/UnicycleFrog) <sub>&#64;UnicycleFrog</sub> | **1** | 2 | <sub>Pyongyang</sub> |
+| 170 | [witch](https://github.com/witchbIade) <sub>&#64;witchbIade</sub> | **1** | 2 | <sub>pyongyang</sub> |
+| 171 | [Arma 3 Life France](https://github.com/A3LifeFrance) <sub>&#64;A3LifeFrance</sub> | **1** | 1 | <sub>North Korea</sub> |
+| 172 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **1** | 1 | <sub>📍Coreia do Norte/interior da f…</sub> |
+| 173 | [Baerito](https://github.com/Baerito) <sub>&#64;Baerito</sub> | **1** | 1 | <sub>North Korea</sub> |
+| 174 | [DetectiveCat777](https://github.com/DetectiveCat777) <sub>&#64;DetectiveCat777</sub> | **1** | 1 | <sub>Corea del norte</sub> |
+| 175 | [yyWwwWJy](https://github.com/Ember-Chen) <sub>&#64;Ember-Chen</sub> | **1** | 1 | <sub>North Korea</sub> |
 | 176 | [IAmNotPr0](https://github.com/IAmNotPr0) <sub>&#64;IAmNotPr0</sub> | **1** | 1 | <sub>north korea</sub> |
 | 177 | [Kim Il Sung](https://github.com/ilsungkim) <sub>&#64;ilsungkim</sub> | **1** | 1 | <sub>North Korea</sub> |
 | 178 | [Gen. Kim Chaek](https://github.com/kim-hong-gye) <sub>&#64;kim-hong-gye</sub> | **1** | 1 | <sub>Pyongyang</sub> |
@@ -1228,7 +1228,7 @@
 | Pyongyang | 208 | ████████ | #3 <a href="https://github.com/x1hy9">&#64;x1hy9</a> |
 | Guang Dong | 4 | ▏ | #4 <a href="https://github.com/EwingYangs">&#64;EwingYangs</a> |
 | Seoul | 4 | ▏ | #69 <a href="https://github.com/donghn">&#64;donghn</a> |
-| Corea del norte | 3 | ▏ | #175 <a href="https://github.com/DetectiveCat777">&#64;DetectiveCat777</a> |
+| Corea del norte | 3 | ▏ | #174 <a href="https://github.com/DetectiveCat777">&#64;DetectiveCat777</a> |
 | North-Korea | 3 | ▏ | #306 <a href="https://github.com/SunWorldDev">&#64;SunWorldDev</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">263</td>
+<td align="right"><b>331</b></td>
+<td align="right">266</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | Java | 4 | █▎ | 117 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
 | CSS | 3 | █ | 82 | #25 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | Dart | 3 | █ | 56 | #48 <a href="https://github.com/yeikel16/tele_web_app">yeikel16/tele&#95;web&#95;app</a> |
-| HTML | 2 | ▋ | 345 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| HTML | 2 | ▋ | 347 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 2 | ▋ | 86 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | TeX | 2 | ▋ | 80 | #22 <a href="https://github.com/matcom/dm">matcom/dm</a> |
 | Kotlin | 2 | ▋ | 57 | #29 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |

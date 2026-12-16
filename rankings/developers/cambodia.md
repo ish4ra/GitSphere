@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">34</td>
 <td><sub>phnom penh</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/TimidRobot"><img src="https://avatars.githubusercontent.com/u/691322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimidRobot"><b>Timid Robot Zehta</b></a><br><sub>&#64;TimidRobot</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">31</td>
 <td><sub>San Ġwann, Malta 🇲🇹</sub></td>
 </tr>
@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/frg"><img src="https://avatars.githubusercontent.com/u/1245426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frg"><b>Jean Farrugia</b></a><br><sub>&#64;frg</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">61</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/GefMar"><img src="https://avatars.githubusercontent.com/u/30639918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GefMar"><b>Sergei Romanchuk</b></a><br><sub>&#64;GefMar</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">27</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/segsalerty2013"><img src="https://avatars.githubusercontent.com/u/5175923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/segsalerty2013"><b>Segun Mustafa</b></a><br><sub>&#64;segsalerty2013</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">27</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/louayyahyaoui"><img src="https://avatars.githubusercontent.com/u/49155930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louayyahyaoui"><b>Louay Yahyaoui</b></a><br><sub>&#64;louayyahyaoui</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">67</td>
 <td><sub>Il-Mosta, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/frg"><img src="https://avatars.githubusercontent.com/u/1245426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frg"><b>Jean Farrugia</b></a><br><sub>&#64;frg</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">61</td>
+<td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

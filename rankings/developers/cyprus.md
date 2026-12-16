@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,16 +206,16 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/kstep"><img src="https://avatars.githubusercontent.com/u/28537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kstep"><b>Konstantin Stepanov</b></a><br><sub>&#64;kstep</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">153</td>
+<td><a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polterguy"><b>Thomas Hansen</b></a><br><sub>&#64;polterguy</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">92</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/polterguy"><img src="https://avatars.githubusercontent.com/u/8466933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polterguy"><b>Thomas Hansen</b></a><br><sub>&#64;polterguy</sub></td>
+<td><a href="https://github.com/kstep"><img src="https://avatars.githubusercontent.com/u/28537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kstep"><b>Konstantin Stepanov</b></a><br><sub>&#64;kstep</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">91</td>
+<td align="right">153</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>

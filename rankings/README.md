@@ -11,7 +11,7 @@ Discover the most-starred GitHub repositories by country.
 
 **250** countries and territories · **24,226** repositories ranked
 
-<sub>🟢 129 published · 🟡 121 provisional</sub>
+<sub>🟢 130 published · 🟡 120 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -127,7 +127,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 8 | 🇮🇱 [Israel](./israel.md) | 🟢 100 | 821k | <sub>goldbergyoni/nodebestpractices · ★ 106k</sub> |
 | 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 698k | <sub>f/prompts.chat · ★ 180k</sub> |
 | 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 492k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 164k</sub> |
-| 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 387k | <sub>shanraisshan/claude-code-best-pract… · ★ 70k</sub> |
+| 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 388k | <sub>shanraisshan/claude-code-best-pract… · ★ 70k</sub> |
 | 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 286k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
 | 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 257k | <sub>vxcontrol/pentagi · ★ 36k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 199k | <sub>elysiajs/elysia · ★ 20k</sub> |
@@ -299,7 +299,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌏 Oceania
 
-<sub>28 countries and territories · 28 with results · 🟢 18 published · 🟡 10 provisional · <a href="./regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>28 countries and territories · 28 with results · 🟢 19 published · 🟡 9 provisional · <a href="./regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -323,7 +323,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 18 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟢 100 | 61 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> |
 | 19 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 96 | 56 | <sub>maid-zone/soundcloak · ★ 27</sub> |
 | 20 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟡 100 | 54 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |
-| 21 | 🇵🇼 [Palau](./palau.md) | 🟡 79 | 36 | <sub>tekinged/missing · ★ 8</sub> |
+| 21 | 🇵🇼 [Palau](./palau.md) | 🟢 79 | 36 | <sub>tekinged/missing · ★ 8</sub> |
 | 22 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 66 | 33 | <sub>rohwid/auto-nvidia-cuda-driver · ★ 6</sub> |
 | 23 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟢 100 | 27 | <sub>raipay/chronik · ★ 5</sub> |
 | 24 | 🇳🇷 [Nauru](./nauru.md) | 🟢 77 | 23 | <sub>Melonbwead/lucky-zsh-theme · ★ 11</sub> |

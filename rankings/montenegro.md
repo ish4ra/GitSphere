@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/raycastly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raycastly/texture-ripper"><b>raycastly/texture-ripper</b></a><br><sub>Extract and flatten textures from perspective images.</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">22</td>
+<td align="right"><b>331</b></td>
+<td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/skyviewwatersports"><img src="https://avatars.githubusercontent.com/u/309352334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyviewwatersports"><b>Parasailing by Skyview Watersports Aruba</b></a><br><sub>&#64;skyviewwatersports · 0 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">42</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/hfsyung"><img src="https://avatars.githubusercontent.com/u/25619002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfsyung"><b>hfsyung</b></a><br><sub>&#64;hfsyung · 3 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/flacle"><img src="https://avatars.githubusercontent.com/u/4205424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flacle"><b>Francis Laclé</b></a><br><sub>&#64;flacle · 8 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">36</td>
@@ -124,19 +133,10 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/skyviewwatersports"><img src="https://avatars.githubusercontent.com/u/309352334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyviewwatersports"><b>Parasailing by Skyview Watersports Aruba</b></a><br><sub>&#64;skyviewwatersports · 0 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><a href="https://github.com/heavenaruba"><img src="https://avatars.githubusercontent.com/u/163279880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heavenaruba"><b>Heaven Massage Aruba</b></a><br><sub>&#64;heavenaruba · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">25</td>
+<td align="right"><b>27</b></td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -511,7 +511,7 @@
 | 5 | [Stephan Zaat](https://github.com/StephanZaat) <sub>&#64;StephanZaat</sub> | **3** | #30 |
 | 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #31 |
 | 7 | [Gabriel Arturo Machado Sanchez](https://github.com/gams007) <sub>&#64;gams007</sub> | **3** | #32 |
-| 8 | [Francis Laclé](https://github.com/flacle) <sub>&#64;flacle</sub> | **2** | #11 |
+| 8 | [Francis Laclé](https://github.com/flacle) <sub>&#64;flacle</sub> | **2** | #12 |
 | 9 | [f3sa](https://github.com/f3sa) <sub>&#64;f3sa</sub> | **2** | #36 |
 | 10 | [Rendell de Kort](https://github.com/rendell) <sub>&#64;rendell</sub> | **1** | #2 |
 

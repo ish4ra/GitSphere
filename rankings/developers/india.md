@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a><br><sub>&#64;hiteshchoudhary</sub></td>
-<td align="right"><b>61,964</b></td>
+<td align="right"><b>61,965</b></td>
 <td align="right">130</td>
 <td><sub>India</sub></td>
 </tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/noob-hackers"><img src="https://avatars.githubusercontent.com/u/49580304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noob-hackers"><b>N17R0</b></a><br><sub>&#64;noob-hackers</sub></td>
-<td align="right"><b>11,667</b></td>
+<td align="right"><b>11,669</b></td>
 <td align="right">19</td>
 <td><sub>india</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/iampawan"><img src="https://avatars.githubusercontent.com/u/12619420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iampawan"><b>Pawan Kumar</b></a><br><sub>&#64;iampawan</sub></td>
-<td align="right"><b>11,538</b></td>
+<td align="right"><b>11,539</b></td>
 <td align="right">266</td>
 <td><sub>Faridabad, India</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/chandansgowda"><img src="https://avatars.githubusercontent.com/u/41890434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chandansgowda"><b>Chandan Gowda</b></a><br><sub>&#64;chandansgowda</sub></td>
-<td align="right"><b>3,973</b></td>
+<td align="right"><b>3,977</b></td>
 <td align="right">115</td>
 <td><sub>Mysuru, Karnataka, India</sub></td>
 </tr>
@@ -745,7 +745,7 @@
 | 111 | [Ishan Sharma](https://github.com/Ishan7390) <sub>&#64;Ishan7390</sub> | **2,058** | 62 | <sub>Goa, India</sub> |
 | 112 | [Promode](https://github.com/PramodDutta) <sub>&#64;PramodDutta</sub> | **2,043** | 327 | <sub>India</sub> |
 | 113 | [Saurabh](https://github.com/saurabhdaware) <sub>&#64;saurabhdaware</sub> | **2,041** | 128 | <sub>India</sub> |
-| 114 | [Eazy Bytes](https://github.com/eazybytes) <sub>&#64;eazybytes</sub> | **2,004** | 19 | <sub>India</sub> |
+| 114 | [Eazy Bytes](https://github.com/eazybytes) <sub>&#64;eazybytes</sub> | **2,006** | 19 | <sub>India</sub> |
 | 115 | [Laxmi Kant](https://github.com/laxmimerit) <sub>&#64;laxmimerit</sub> | **2,001** | 126 | <sub>Mumbai</sub> |
 | 116 | [Anitaa Murthy](https://github.com/anitaa1990) <sub>&#64;anitaa1990</sub> | **1,999** | 42 | <sub>Chennai</sub> |
 | 117 | [Savio Martin](https://github.com/saviomartin) <sub>&#64;saviomartin</sub> | **1,999** | 6 | <sub>Kerala, India</sub> |
@@ -817,7 +817,7 @@
 | 183 | [Avi Aryan](https://github.com/aviaryan) <sub>&#64;aviaryan</sub> | **1,424** | 145 | <sub>New Delhi, India</sub> |
 | 184 | [Kanav Bansal](https://github.com/bansalkanav) <sub>&#64;bansalkanav</sub> | **1,422** | 48 | <sub>India</sub> |
 | 185 | [Kunal Verma](https://github.com/verma-kunal) <sub>&#64;verma-kunal</sub> | **1,420** | 109 | <sub>India</sub> |
-| 186 | [Vishwa Gaurav](https://github.com/VishwaGauravIn) <sub>&#64;VishwaGauravIn</sub> | **1,418** | 58 | <sub>India</sub> |
+| 186 | [Vishwa Gaurav](https://github.com/VishwaGauravIn) <sub>&#64;VishwaGauravIn</sub> | **1,417** | 58 | <sub>India</sub> |
 | 187 | [Kushal Shingote](https://github.com/Kushal334) <sub>&#64;Kushal334</sub> | **1,415** | 334 | <sub>Mumbai, Maharashtra</sub> |
 | 188 | [Parixit Sutariya](https://github.com/Bhai4You) <sub>&#64;Bhai4You</sub> | **1,414** | 57 | <sub>Gujarat</sub> |
 | 189 | [suraj ✨](https://github.com/uchiha-suraj) <sub>&#64;uchiha-suraj</sub> | **1,404** | 74 | <sub>Hyderabad, India</sub> |
@@ -1243,7 +1243,7 @@
 | 593 | [TestLeafPages](https://github.com/TestLeafPages) <sub>&#64;TestLeafPages</sub> | **589** | 219 | <sub>Chennai</sub> |
 | 594 | [Telegram Bot](https://github.com/navaneethrkrishna) <sub>&#64;navaneethrkrishna</sub> | **589** | 137 | <sub>Kerala,Alappuzha</sub> |
 | 595 | [Anoop M D](https://github.com/helloanoop) <sub>&#64;helloanoop</sub> | **588** | 150 | <sub>Bangalore, India</sub> |
-| 596 | [Jalaj Thanaki](https://github.com/jalajthanaki) <sub>&#64;jalajthanaki</sub> | **588** | 94 | <sub>Mumbai, India</sub> |
+| 596 | [Jalaj Thanaki](https://github.com/jalajthanaki) <sub>&#64;jalajthanaki</sub> | **587** | 94 | <sub>Mumbai, India</sub> |
 | 597 | [Amit Kapoor](https://github.com/amitkaps) <sub>&#64;amitkaps</sub> | **587** | 86 | <sub>Bangalore, India</sub> |
 | 598 | [Vipul Vaibhaw](https://github.com/vaibhawvipul) <sub>&#64;vaibhawvipul</sub> | **587** | 19 | <sub>Bengaluru, India</sub> |
 | 599 | [Mrinal Bhattacharya](https://github.com/mrinal1224) <sub>&#64;mrinal1224</sub> | **586** | 240 | <sub>Bengaluru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,062 attributed developers are tracked; the cutoff is 404 followers.
+- Organizations are excluded. 2,067 attributed developers are tracked; the cutoff is 404 followers.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

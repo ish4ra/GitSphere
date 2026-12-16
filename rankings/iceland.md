@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,14 +410,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/swlkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swlkr/ryde"><b>swlkr/ryde</b></a><br><sub>ryde is a single person, single file web framework for rust</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/LLaMafia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LLaMafia/llamafia.github"><b>LLaMafia/llamafia.github</b></a></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/OpenClaw-PwnKit"><b>imbue-bit/OpenClaw-PwnKit</b></a><br><sub>Get shell to almost any OpenClaw host machine.</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/no_JIT"><b>imbue-bit/no&#95;JIT</b></a><br><sub>Leverage the novel features and advanced financial mathematics introduced in Uniswap V4 to effectively mitigate just-in…</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">159</td>
 <td>Solidity</td>
 </tr>
@@ -744,7 +744,7 @@
 | C++ | 4 | █▉ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
 | Clojure | 3 | █▍ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
 | HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
-| Rust | 3 | █▍ | 720 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
+| Rust | 3 | █▍ | 722 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
 | Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.9k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
 | Java | 2 | █ | 426 | #79 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
@@ -754,7 +754,7 @@
 | Mathematica | 1 | ▌ | 403 | #48 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
 | C# | 1 | ▌ | 371 | #50 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
 | Shell | 1 | ▌ | 330 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
-| Solidity | 1 | ▌ | 242 | #76 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
+| Solidity | 1 | ▌ | 243 | #76 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
 | Jupyter Notebook | 1 | ▌ | 223 | #82 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #88 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
 | Perl | 1 | ▌ | 201 | #94 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |

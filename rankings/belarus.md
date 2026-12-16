@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">46</td>
 <td>Assembly</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/github-contributions"><b>BEPb/github-contributions</b></a><br><sub>If you want to beautify your GitHub activity history</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">34</td>
 <td>HTML</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/srceng-android"><b>nillerusr/srceng-android</b></a><br><sub>Android launcher for source engine</sub></td>
 <td align="right"><b>246</b></td>
-<td align="right">79</td>
+<td align="right">78</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/image_to_ascii"><b>BEPb/image&#95;to&#95;ascii</b></a><br><sub>Everything is very simple: you either download a picture file or specify its link when running a python script, and out…</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
@@ -742,7 +742,7 @@
 | Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
 | Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
 | TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
-| HTML | 4 | ██▋ | 751 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
+| HTML | 4 | ██▋ | 752 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
 | Java | 3 | ██ | 1.0k | #32 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
 | Rust | 2 | █▍ | 2.6k | #6 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
@@ -751,7 +751,7 @@
 | 1C Enterprise | 1 | ▋ | 704 | #25 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #43 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
 | Erlang | 1 | ▋ | 329 | #44 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
-| Assembly | 1 | ▋ | 321 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
+| Assembly | 1 | ▋ | 322 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
 | C | 1 | ▋ | 254 | #55 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
 | Pawn | 1 | ▋ | 248 | #57 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
 | Objective-C | 1 | ▋ | 242 | #60 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |

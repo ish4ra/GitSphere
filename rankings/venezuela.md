@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/samuelmarina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelmarina/is-odd"><b>samuelmarina/is-odd</b></a><br><sub>Is a number odd?</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>

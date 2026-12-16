@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,29 +290,29 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">35</td>
-<td><sub>Addis Ababa</sub></td>
+<td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
+<td align="right"><b>255</b></td>
+<td align="right">4</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">36</td>
+<td><sub>Addis Ababa</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/ethiopique"><img src="https://avatars.githubusercontent.com/u/115791260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethiopique"><b>techdude</b></a><br><sub>&#64;ethiopique</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">13</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">4</td>
-<td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Dagic-zewdu"><img src="https://avatars.githubusercontent.com/u/68595873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dagic-zewdu"><b>Dagmawi zewdu</b></a><br><sub>&#64;Dagic-zewdu</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">89</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
@@ -325,36 +325,36 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/getahunabr"><img src="https://avatars.githubusercontent.com/u/147873183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getahunabr"><b>Getahun Lakachew</b></a><br><sub>&#64;getahunabr</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">121</td>
-<td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/SamAsEnd"><img src="https://avatars.githubusercontent.com/u/9657132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamAsEnd"><b>Samson Endale</b></a><br><sub>&#64;SamAsEnd</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">51</td>
 <td><sub>Addis Abeba, Ethiopia</sub></td>
 </tr>
 <tr>
+<td align="right">45</td>
+<td><a href="https://github.com/getahunabr"><img src="https://avatars.githubusercontent.com/u/147873183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getahunabr"><b>Getahun Lakachew</b></a><br><sub>&#64;getahunabr</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">121</td>
+<td><sub>Ethiopia</sub></td>
+</tr>
+<tr>
 <td align="right">46</td>
 <td><a href="https://github.com/endale-dev"><img src="https://avatars.githubusercontent.com/u/77967123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/endale-dev"><b>Endale</b></a><br><sub>&#64;endale-dev</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">35</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/DemisoDaba"><img src="https://avatars.githubusercontent.com/u/125874545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DemisoDaba"><b>Demiso Daba</b></a><br><sub>&#64;DemisoDaba</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">78</td>
 <td><sub>Nekemt , Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/tewa0121"><img src="https://avatars.githubusercontent.com/u/245376859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tewa0121"><b>tewachew melaku</b></a><br><sub>&#64;tewa0121</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">12</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Addis Ababa | 489 | ████████ | #1 <a href="https://github.com/Ambesawi">&#64;Ambesawi</a> |
-| Addis Abeba | 23 | ▍ | #45 <a href="https://github.com/SamAsEnd">&#64;SamAsEnd</a> |
+| Addis Abeba | 23 | ▍ | #44 <a href="https://github.com/SamAsEnd">&#64;SamAsEnd</a> |
 | Adama | 18 | ▎ | #68 <a href="https://github.com/noble-ch">&#64;noble-ch</a> |
 | Bahir Dar | 12 | ▎ | #103 <a href="https://github.com/jenberu">&#64;jenberu</a> |
 | Addis Ababa Ethiopia | 9 | ▏ | #9 <a href="https://github.com/bayisagit">&#64;bayisagit</a> |

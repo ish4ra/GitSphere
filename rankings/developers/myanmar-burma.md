@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,14 +780,14 @@
 | 146 | [Han Moe Htet](https://github.com/HanMoeHtet) <sub>&#64;HanMoeHtet</sub> | **37** | 24 | <sub>Mandalay, Myanmar</sub> |
 | 147 | [H3inHt3t](https://github.com/DeevD) <sub>&#64;DeevD</sub> | **36** | 160 | <sub>Yangon, Myanmar</sub> |
 | 148 | [Ye Htet Aung](https://github.com/yellhtetaung) <sub>&#64;yellhtetaung</sub> | **36** | 154 | <sub>Yangon, Myanmar</sub> |
-| 149 | [Peter](https://github.com/peterlianpi) <sub>&#64;peterlianpi</sub> | **36** | 91 | <sub>Myanmar</sub> |
-| 150 | [Min Thu Kha](https://github.com/minthukha-coding) <sub>&#64;minthukha-coding</sub> | **36** | 81 | <sub>Yangon,Myanmar</sub> |
-| 151 | [DevD](https://github.com/HeinXtet) <sub>&#64;HeinXtet</sub> | **36** | 73 | <sub>Yangon,Myanmar</sub> |
-| 152 | [Pyaesone Khant](https://github.com/Pyaesone-Khant) <sub>&#64;Pyaesone-Khant</sub> | **36** | 51 | <sub>Myanmar</sub> |
-| 153 | [khunzohn](https://github.com/khunzohn) <sub>&#64;khunzohn</sub> | **36** | 41 | <sub>Myanmar</sub> |
-| 154 | [Pmk](https://github.com/adpmk112) <sub>&#64;adpmk112</sub> | **36** | 13 | <sub>Yangon, Myanmar</sub> |
-| 155 | [Khun Aung Paing](https://github.com/khunaungpaing) <sub>&#64;khunaungpaing</sub> | **36** | 13 | <sub>Myanmar</sub> |
-| 156 | [Sithu Paing](https://github.com/sithupaing) <sub>&#64;sithupaing</sub> | **36** | 10 | <sub>Myanmar</sub> |
+| 149 | [Min Thu Kha](https://github.com/minthukha-coding) <sub>&#64;minthukha-coding</sub> | **36** | 81 | <sub>Yangon,Myanmar</sub> |
+| 150 | [DevD](https://github.com/HeinXtet) <sub>&#64;HeinXtet</sub> | **36** | 73 | <sub>Yangon,Myanmar</sub> |
+| 151 | [Pyaesone Khant](https://github.com/Pyaesone-Khant) <sub>&#64;Pyaesone-Khant</sub> | **36** | 51 | <sub>Myanmar</sub> |
+| 152 | [khunzohn](https://github.com/khunzohn) <sub>&#64;khunzohn</sub> | **36** | 41 | <sub>Myanmar</sub> |
+| 153 | [Pmk](https://github.com/adpmk112) <sub>&#64;adpmk112</sub> | **36** | 13 | <sub>Yangon, Myanmar</sub> |
+| 154 | [Khun Aung Paing](https://github.com/khunaungpaing) <sub>&#64;khunaungpaing</sub> | **36** | 13 | <sub>Myanmar</sub> |
+| 155 | [Sithu Paing](https://github.com/sithupaing) <sub>&#64;sithupaing</sub> | **36** | 10 | <sub>Myanmar</sub> |
+| 156 | [Peter](https://github.com/peterlianpi) <sub>&#64;peterlianpi</sub> | **35** | 91 | <sub>Myanmar</sub> |
 | 157 | [Quincy Nyan](https://github.com/quincynyan) <sub>&#64;quincynyan</sub> | **35** | 90 | <sub>Myanmar</sub> |
 | 158 | [Kaung Thant](https://github.com/CraziiIvan) <sub>&#64;CraziiIvan</sub> | **35** | 15 | <sub>Mandalay, Myanmar</sub> |
 | 159 | [ZALKO](https://github.com/mmktw07) <sub>&#64;mmktw07</sub> | **35** | 4 | <sub>Myanmar</sub> |

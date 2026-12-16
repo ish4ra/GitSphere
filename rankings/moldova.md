@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 431</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 431</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/imodeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imodeveloper/dskit"><b>imodeveloper/dskit</b></a><br><sub>A design system with a collection of reusable components, guided by clear standards, that can be assembled together to…</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">24</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/alisnic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alisnic/stackprof-webnav"><b>alisnic/stackprof-webnav</b></a><br><sub>Web UI for viewing stackprof dumps</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">8</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/go-cache-benchmark"><b>vmihailenco/go-cache-benchmark</b></a><br><sub>Cache benchmark for Golang</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>Go</td>
 </tr>
 <tr>

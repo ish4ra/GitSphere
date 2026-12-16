@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 88</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 95</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/LoginPage"><b>JideGuru/LoginPage</b></a><br><sub>A Simple Login page made with flutter web</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">48</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><img src="https://github.com/BOCOVO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BOCOVO/db-schema-visualizer"><b>BOCOVO/db-schema-visualizer</b></a><br><sub>A Visual Studio Code extension to visualize database schemas as Entity Relationship Diagrams (ERD) from DBML or Prisma…</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/LoginPage"><b>JideGuru/LoginPage</b></a><br><sub>A Simple Login page made with flutter web</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">49</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">18</td>

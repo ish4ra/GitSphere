@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 384</sub> | <a href="../contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 386</sub> | <a href="../contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>384</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>386</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SS.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–384
+### Ranks 101–386
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -757,8 +757,8 @@
 | 123 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | <sub>جنوب السودان</sub> |
 | 124 | [Ronjo Technologies](https://github.com/ronjotechnologies) <sub>&#64;ronjotechnologies</sub> | **1** | 0 | <sub>South Sudan</sub> |
 | 125 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **0** | 33 | <sub>Juba, South Sudan</sub> |
-| 126 | [Mach Deng Mach](https://github.com/Prototype20204) <sub>&#64;Prototype20204</sub> | **0** | 31 | <sub>South Sudan</sub> |
-| 127 | [Joshua Justin](https://github.com/Joshua2108-dev) <sub>&#64;Joshua2108-dev</sub> | **0** | 30 | <sub>South Sudan</sub> |
+| 126 | [Joshua Justin](https://github.com/Joshua2108-dev) <sub>&#64;Joshua2108-dev</sub> | **0** | 31 | <sub>South Sudan</sub> |
+| 127 | [Mach Deng Mach](https://github.com/Prototype20204) <sub>&#64;Prototype20204</sub> | **0** | 31 | <sub>South Sudan</sub> |
 | 128 | [gopher student](https://github.com/gopherstud) <sub>&#64;gopherstud</sub> | **0** | 17 | <sub>Kafia Kingi</sub> |
 | 129 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **0** | 16 | <sub>South Sudan</sub> |
 | 130 | [TUT JAL DIENG](https://github.com/TUTJAL) <sub>&#64;TUTJAL</sub> | **0** | 16 | <sub>SOUTH SUDAN</sub> |
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–384</b></summary>
+<summary><b>Ranks 251–386</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1020,10 +1020,12 @@
 | 378 | [South Sudanese Developers](https://github.com/southsudandev) <sub>&#64;southsudandev</sub> | **0** | 0 | <sub>South Sudan</sub> |
 | 379 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
 | 380 | [tommypeter](https://github.com/tommypeter) <sub>&#64;tommypeter</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 381 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 382 | [Zamba](https://github.com/xamba211) <sub>&#64;xamba211</sub> | **0** | 0 | <sub>south sudan</sub> |
-| 383 | [Jonatan Miazga](https://github.com/xgaldik) <sub>&#64;xgaldik</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 384 | [Xtion Jerry](https://github.com/XtionJerry405) <sub>&#64;XtionJerry405</sub> | **0** | 0 | <sub>South sudan</sub> |
+| 381 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 382 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 383 | [Wogayehu](https://github.com/Wogayehu) <sub>&#64;Wogayehu</sub> | **0** | 0 | <sub>Malakal</sub> |
+| 384 | [Zamba](https://github.com/xamba211) <sub>&#64;xamba211</sub> | **0** | 0 | <sub>south sudan</sub> |
+| 385 | [Jonatan Miazga](https://github.com/xgaldik) <sub>&#64;xgaldik</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 386 | [Xtion Jerry](https://github.com/XtionJerry405) <sub>&#64;XtionJerry405</sub> | **0** | 0 | <sub>South sudan</sub> |
 
 </details>
 
@@ -1034,7 +1036,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Juba | 147 | ████████ | #2 <a href="https://github.com/Maiz27">&#64;Maiz27</a> |
+| Juba | 148 | ████████ | #2 <a href="https://github.com/Maiz27">&#64;Maiz27</a> |
 | Unity | 6 | ▍ | #5 <a href="https://github.com/cmd2001">&#64;cmd2001</a> |
 | South Sudan juba | 4 | ▎ | #70 <a href="https://github.com/dakdiu">&#64;dakdiu</a> |
 
@@ -1047,8 +1049,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 384 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 30 of 47 in round 1.
+- Organizations are excluded. 386 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 33 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

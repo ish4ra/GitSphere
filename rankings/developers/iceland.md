@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/imbue-bit"><img src="https://avatars.githubusercontent.com/u/219517514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imbue-bit"><b>栀染</b></a><br><sub>&#64;imbue-bit</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">21</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/MIK4GE-RE0"><img src="https://avatars.githubusercontent.com/u/228300541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MIK4GE-RE0"><b>ReoReo</b></a><br><sub>&#64;MIK4GE-RE0</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">1</td>
 <td><sub>bllk/ Pjsk/ Hsr/ Bakery/ Island/ moots +tied up…</sub></td>
 </tr>

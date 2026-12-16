@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1287,8 +1287,8 @@
 | 637 | [ZaZa](https://github.com/zazatj) <sub>&#64;zazatj</sub> | **1** | 0 | <sub>Dushanbe, Tajikistan</sub> |
 | 638 | [Karimzoda Mustafo](https://github.com/karimzade4444) <sub>&#64;karimzade4444</sub> | **0** | 35 | <sub>st. Ayni 48, Dushanbe, Tajikist…</sub> |
 | 639 | [Muhammadsaid Vosidov](https://github.com/VosidovMuhammadsaid) <sub>&#64;VosidovMuhammadsaid</sub> | **0** | 35 | <sub>Tajikistan</sub> |
-| 640 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 26 | <sub>Tajikistan</sub> |
-| 641 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 26 | <sub>Tajikistan, Dushanbe</sub> |
+| 640 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 27 | <sub>Tajikistan, Dushanbe</sub> |
+| 641 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 26 | <sub>Tajikistan</sub> |
 | 642 | [vvewrix](https://github.com/Magasah) <sub>&#64;Magasah</sub> | **0** | 25 | <sub>Tajikistan</sub> |
 | 643 | [yahyokhoja](https://github.com/yahyokhoja) <sub>&#64;yahyokhoja</sub> | **0** | 25 | <sub>tajikistan</sub> |
 | 644 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **0** | 21 | <sub>Tajikistan</sub> |

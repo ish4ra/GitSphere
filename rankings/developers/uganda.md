@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -880,7 +880,7 @@
 | 246 | [Travis](https://github.com/Humble689) <sub>&#64;Humble689</sub> | **36** | 70 | <sub>kampala Uganda</sub> |
 | 247 | [Amka](https://github.com/mke2111) <sub>&#64;mke2111</sub> | **36** | 36 | <sub>Uganda</sub> |
 | 248 | [Matthew Asiimwe](https://github.com/Matt-707) <sub>&#64;Matt-707</sub> | **36** | 12 | <sub>Uganda</sub> |
-| 249 | [WENAREEBA INNOCENT](https://github.com/wandieinnocents) <sub>&#64;wandieinnocents</sub> | **35** | 169 | <sub>Uganda ,Kampala, East Africa</sub> |
+| 249 | [WENAREEBA INNOCENT](https://github.com/wandieinnocents) <sub>&#64;wandieinnocents</sub> | **35** | 170 | <sub>Uganda ,Kampala, East Africa</sub> |
 | 250 | [Have Samuel Kabareebe](https://github.com/Have-Samuel) <sub>&#64;Have-Samuel</sub> | **35** | 166 | <sub>Kampala, Uganda</sub> |
 
 </details>

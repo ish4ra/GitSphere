@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 89</sub> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 91</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>91</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/FurryMAO"><img src="https://avatars.githubusercontent.com/u/115504808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurryMAO"><b>毛毛怪</b></a><br><sub>&#64;FurryMAO · 0 followers</sub></td>
+<td><a href="https://github.com/ChristophBaeck"><img src="https://avatars.githubusercontent.com/u/361078794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristophBaeck"><b>Christoph Baeck</b></a><br><sub>&#64;ChristophBaeck · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/insolutionat"><img src="https://avatars.githubusercontent.com/u/22842317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insolutionat"><b>Elrico Tschann</b></a><br><sub>&#64;insolutionat · 0 followers</sub></td>
+<td><a href="https://github.com/deonberishaa"><img src="https://avatars.githubusercontent.com/u/332982623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deonberishaa"><b>Deon</b></a><br><sub>&#64;deonberishaa · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/RedBlueCrown"><img src="https://avatars.githubusercontent.com/u/174655627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedBlueCrown"><b>MaGra</b></a><br><sub>&#64;RedBlueCrown · 0 followers</sub></td>
+<td><a href="https://github.com/FurryMAO"><img src="https://avatars.githubusercontent.com/u/115504808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurryMAO"><b>毛毛怪</b></a><br><sub>&#64;FurryMAO · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -818,6 +818,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/insolutionat"><img src="https://avatars.githubusercontent.com/u/22842317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insolutionat"><b>Elrico Tschann</b></a><br><sub>&#64;insolutionat · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/RedBlueCrown"><img src="https://avatars.githubusercontent.com/u/174655627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedBlueCrown"><b>MaGra</b></a><br><sub>&#64;RedBlueCrown · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/ThunderBiltz"><img src="https://avatars.githubusercontent.com/u/226541576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThunderBiltz"><b>雷喵嗷呜</b></a><br><sub>&#64;ThunderBiltz · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -888,7 +906,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 209 of 288 discovered developers (79 awaiting measurement).
+- **Measured:** 216 of 288 discovered developers (72 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

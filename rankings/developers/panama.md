@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -821,7 +821,7 @@
 | 187 | [José Navarro](https://github.com/Gr3yCoffee) <sub>&#64;Gr3yCoffee</sub> | **10** | 2 | <sub>Panama</sub> |
 | 188 | [Camilo Arango](https://github.com/CamiloArango) <sub>&#64;CamiloArango</sub> | **10** | 0 | <sub>Panama City, Panamá</sub> |
 | 189 | [Karolayn Morales](https://github.com/karolaynmc) <sub>&#64;karolaynmc</sub> | **10** | 0 | <sub>Panama</sub> |
-| 190 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **9** | 49 | <sub>panama</sub> |
+| 190 | [jesus berrio](https://github.com/bueno12223) <sub>&#64;bueno12223</sub> | **9** | 50 | <sub>panama</sub> |
 | 191 | [joelkrriyo25](https://github.com/joelkrriyo25) <sub>&#64;joelkrriyo25</sub> | **9** | 41 | <sub>Panama, City of Panama</sub> |
 | 192 | [Anthony Salvattore Cardoze A.](https://github.com/507cardoze) <sub>&#64;507cardoze</sub> | **9** | 37 | <sub>Panama</sub> |
 | 193 | [Claudio de los Reyes](https://github.com/Claurt07) <sub>&#64;Claurt07</sub> | **9** | 26 | <sub>Panama City, Panama</sub> |

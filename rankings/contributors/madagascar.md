@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 183</sub> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 190</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>183</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;83k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>190</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
 
 </div>
 
@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Tiavina-Andriamamivony"><img src="https://avatars.githubusercontent.com/u/178705999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiavina-Andriamamivony"><b>ANDRIAMAMIVONY Tiavintsoa Ulrich</b></a><br><sub>&#64;Tiavina-Andriamamivony · 19 followers</sub></td>
+<td align="right"><b>882</b></td>
+<td align="right">625</td>
+<td align="right">187</td>
+<td align="right">4</td>
+<td align="right">39</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/donovan-ratefison"><img src="https://avatars.githubusercontent.com/u/23360410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donovan-ratefison"><b>Donovan Ratefison</b></a><br><sub>&#64;donovan-ratefison · 5 followers</sub></td>
 <td align="right"><b>830</b></td>
 <td align="right">781</td>
@@ -223,7 +232,7 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/RDH36"><img src="https://avatars.githubusercontent.com/u/60923484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDH36"><b>Raymond Dzery Hago</b></a><br><sub>&#64;RDH36 · 4 followers</sub></td>
 <td align="right"><b>810</b></td>
 <td align="right">788</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NajoroRabiaza"><b>Amboara RAJAONARILALA</b></a><br><sub>&#64;NajoroRabiaza · 202 followers</sub></td>
 <td align="right"><b>784</b></td>
 <td align="right">745</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lubain"><b>fadhel</b></a><br><sub>&#64;lubain · 113 followers</sub></td>
 <td align="right"><b>781</b></td>
 <td align="right">717</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/j03-dev"><img src="https://avatars.githubusercontent.com/u/63072781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j03-dev"><b>FITAHIANA Nomeniavo joe</b></a><br><sub>&#64;j03-dev · 37 followers</sub></td>
 <td align="right"><b>686</b></td>
 <td align="right">596</td>
@@ -259,7 +268,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/mandaniainarandriambinintsoa"><img src="https://avatars.githubusercontent.com/u/249709709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandaniainarandriambinintsoa"><b>mandaniainarandriambinintsoa</b></a><br><sub>&#64;mandaniainarandriambinintsoa · 3 followers</sub></td>
 <td align="right"><b>673</b></td>
 <td align="right">636</td>
@@ -268,7 +277,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/luckasRanarison"><img src="https://avatars.githubusercontent.com/u/101930730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckasRanarison"><b>Luckas</b></a><br><sub>&#64;luckasRanarison · 141 followers</sub></td>
 <td align="right"><b>626</b></td>
 <td align="right">573</td>
@@ -277,7 +286,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ThierryRakotomanana"><img src="https://avatars.githubusercontent.com/u/105288252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryRakotomanana"><b>ThierryRakt</b></a><br><sub>&#64;ThierryRakotomanana · 344 followers</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">497</td>
@@ -286,7 +295,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhosTHaise"><b>Fitiavana Sambatra</b></a><br><sub>&#64;GhosTHaise · 212 followers</sub></td>
 <td align="right"><b>588</b></td>
 <td align="right">430</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/fetrarij"><img src="https://avatars.githubusercontent.com/u/5467852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fetrarij"><b>Fetrarijaona R.</b></a><br><sub>&#64;fetrarij · 52 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">323</td>
@@ -304,7 +313,7 @@
 <td align="right">72</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Voninkazo"><img src="https://avatars.githubusercontent.com/u/60210204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voninkazo"><b>Sandy Raveloarisoa</b></a><br><sub>&#64;Voninkazo · 8 followers</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">452</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/thierry1804"><img src="https://avatars.githubusercontent.com/u/3461595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thierry1804"><b>Thierry</b></a><br><sub>&#64;thierry1804 · 1 followers</sub></td>
 <td align="right"><b>532</b></td>
 <td align="right">481</td>
@@ -322,7 +331,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/HenintsoaPaul"><img src="https://avatars.githubusercontent.com/u/123288914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenintsoaPaul"><b>Henintsoa Paul</b></a><br><sub>&#64;HenintsoaPaul · 47 followers</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">314</td>
@@ -331,7 +340,7 @@
 <td align="right">85</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/rakotomandimby"><img src="https://avatars.githubusercontent.com/u/488088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakotomandimby"><b>Mihamina Rakotomandimby</b></a><br><sub>&#64;rakotomandimby · 41 followers</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">384</td>
@@ -340,7 +349,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Kevin-rm"><img src="https://avatars.githubusercontent.com/u/142253215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevin-rm"><b>Kevin Ramarozatovo</b></a><br><sub>&#64;Kevin-rm · 82 followers</sub></td>
 <td align="right"><b>435</b></td>
 <td align="right">426</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/manasseh-randriamitsiry"><img src="https://avatars.githubusercontent.com/u/70688966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manasseh-randriamitsiry"><b>Manasseh Randriamitsiry</b></a><br><sub>&#64;manasseh-randriamitsiry · 4 followers</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">337</td>
@@ -358,7 +367,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/krishna2206"><img src="https://avatars.githubusercontent.com/u/86867653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishna2206"><b>ANHY Krishna Narayana Fitiavana</b></a><br><sub>&#64;krishna2206 · 63 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">317</td>
@@ -367,7 +376,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Ericko444"><img src="https://avatars.githubusercontent.com/u/60751096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ericko444"><b>Ericko Andriamanarivo</b></a><br><sub>&#64;Ericko444 · 0 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">341</td>
@@ -376,7 +385,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
+<td><a href="https://github.com/Sullivan1301"><img src="https://avatars.githubusercontent.com/u/119728329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sullivan1301"><b>Sullivan Joro RAKOTONIAINA</b></a><br><sub>&#64;Sullivan1301 · 11 followers</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">302</td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/Herimamy12"><img src="https://avatars.githubusercontent.com/u/129002393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Herimamy12"><b>Herimamy Naval</b></a><br><sub>&#64;Herimamy12 · 4 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">302</td>
@@ -385,7 +403,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><a href="https://github.com/kenny516"><img src="https://avatars.githubusercontent.com/u/126701465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenny516"><b>Chan Kenny</b></a><br><sub>&#64;kenny516 · 74 followers</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">234</td>
@@ -394,7 +412,16 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
+<td><a href="https://github.com/safidison"><img src="https://avatars.githubusercontent.com/u/7491752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safidison"><b>RAKOTOVAO Safidison Jean</b></a><br><sub>&#64;safidison · 3 followers</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">292</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina · 111 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">227</td>
@@ -403,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">46</td>
 <td><a href="https://github.com/HeryTal"><img src="https://avatars.githubusercontent.com/u/142089902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeryTal"><b>RAHERINIRINA Jocelyn</b></a><br><sub>&#64;HeryTal · 79 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">264</td>
@@ -412,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">47</td>
 <td><a href="https://github.com/N1A1voIt"><img src="https://avatars.githubusercontent.com/u/120253454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1A1voIt"><b>RANDRIANARISOA Ny Avohasina Mampandry</b></a><br><sub>&#64;N1A1voIt · 51 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">181</td>
@@ -421,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">48</td>
 <td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut · 102 followers</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">160</td>
@@ -430,7 +457,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen · 1,172 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">197</td>
@@ -439,7 +466,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">50</td>
 <td><a href="https://github.com/KiritoEM"><img src="https://avatars.githubusercontent.com/u/146085343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiritoEM"><b>Loick Emadisson</b></a><br><sub>&#64;KiritoEM · 86 followers</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">220</td>
@@ -448,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">51</td>
 <td><a href="https://github.com/LizkaRyan"><img src="https://avatars.githubusercontent.com/u/168926850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizkaRyan"><b>Ryan</b></a><br><sub>&#64;LizkaRyan · 141 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">185</td>
@@ -457,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><a href="https://github.com/sanrandry"><img src="https://avatars.githubusercontent.com/u/34058231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanrandry"><b>sanrandry</b></a><br><sub>&#64;sanrandry · 11 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">225</td>
@@ -466,7 +493,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Nandrianinaraobelina"><img src="https://avatars.githubusercontent.com/u/196411582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianinaraobelina"><b>&#64;Nandrianina</b></a><br><sub>&#64;Nandrianinaraobelina · 55 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">192</td>
@@ -475,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><a href="https://github.com/fab0verflow"><img src="https://avatars.githubusercontent.com/u/146536609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fab0verflow"><b>itzfab</b></a><br><sub>&#64;fab0verflow · 1 followers</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">183</td>
@@ -484,7 +511,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><a href="https://github.com/adh-studio"><img src="https://avatars.githubusercontent.com/u/270907014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adh-studio"><b>ADH Studio</b></a><br><sub>&#64;adh-studio · 0 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">181</td>
@@ -493,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Diary-Di"><img src="https://avatars.githubusercontent.com/u/160383397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diary-Di"><b>Diary</b></a><br><sub>&#64;Diary-Di · 6 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">196</td>
@@ -502,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
 <td><a href="https://github.com/TsilaAllaoui"><img src="https://avatars.githubusercontent.com/u/24911207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsilaAllaoui"><b>TsilaAllaoui</b></a><br><sub>&#64;TsilaAllaoui · 24 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">81</td>
@@ -511,7 +538,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><a href="https://github.com/alain-nambi"><img src="https://avatars.githubusercontent.com/u/82823217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-nambi"><b>Alain Nambi</b></a><br><sub>&#64;alain-nambi · 64 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">194</td>
@@ -520,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><a href="https://github.com/josoa-ramaroson"><img src="https://avatars.githubusercontent.com/u/108058896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoa-ramaroson"><b>RAMAROSON Josoa</b></a><br><sub>&#64;josoa-ramaroson · 17 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">171</td>
@@ -529,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><a href="https://github.com/tokyramarozaka"><img src="https://avatars.githubusercontent.com/u/101268219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokyramarozaka"><b>Tokimahery</b></a><br><sub>&#64;tokyramarozaka · 142 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">109</td>
@@ -538,7 +565,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><a href="https://github.com/mgcodeur"><img src="https://avatars.githubusercontent.com/u/91603608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgcodeur"><b>Jimmy Raphaël (Iharena)</b></a><br><sub>&#64;mgcodeur · 52 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">186</td>
@@ -547,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ANDRIANALISOA-sylvere"><img src="https://avatars.githubusercontent.com/u/119260104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANDRIANALISOA-sylvere"><b>Joséphin Sylvère</b></a><br><sub>&#64;ANDRIANALISOA-sylvere · 118 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">179</td>
@@ -556,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><a href="https://github.com/hbeanjarah"><img src="https://avatars.githubusercontent.com/u/55980797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbeanjarah"><b>Be Anjara Houssen</b></a><br><sub>&#64;hbeanjarah · 4 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">120</td>
@@ -565,7 +592,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><a href="https://github.com/YumeT023"><img src="https://avatars.githubusercontent.com/u/96466759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YumeT023"><b>Yumii</b></a><br><sub>&#64;YumeT023 · 47 followers</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">150</td>
@@ -574,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><a href="https://github.com/damadanyna"><img src="https://avatars.githubusercontent.com/u/60171474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damadanyna"><b>Dany DAMA</b></a><br><sub>&#64;damadanyna · 3 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">179</td>
@@ -583,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><a href="https://github.com/andrianarivo"><img src="https://avatars.githubusercontent.com/u/32914511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrianarivo"><b>David Andrianarivo</b></a><br><sub>&#64;andrianarivo · 53 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">178</td>
@@ -592,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Stephan30206"><img src="https://avatars.githubusercontent.com/u/184386435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephan30206"><b>Stéphan ANDRIAMITANTSOA</b></a><br><sub>&#64;Stephan30206 · 148 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">144</td>
@@ -601,7 +628,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><a href="https://github.com/FunnyVazoniaina"><img src="https://avatars.githubusercontent.com/u/144912456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FunnyVazoniaina"><b>Funny VAZONIAINA</b></a><br><sub>&#64;FunnyVazoniaina · 134 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">167</td>
@@ -610,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><a href="https://github.com/AmigosKazz"><img src="https://avatars.githubusercontent.com/u/127631298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmigosKazz"><b>Kaznarah Andrinarivo</b></a><br><sub>&#64;AmigosKazz · 128 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">144</td>
@@ -619,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins · 107 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">150</td>
@@ -628,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><a href="https://github.com/tiavina-mika"><img src="https://avatars.githubusercontent.com/u/42656064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiavina-mika"><b>Tiavina Michael Ralainirina</b></a><br><sub>&#64;tiavina-mika · 57 followers</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">116</td>
@@ -637,7 +664,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Muirama"><img src="https://avatars.githubusercontent.com/u/136170639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muirama"><b>RAMANDIMBINIRINA Mandresy Michel</b></a><br><sub>&#64;Muirama · 3 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">137</td>
@@ -646,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><a href="https://github.com/RajaRakoto"><img src="https://avatars.githubusercontent.com/u/50679389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RajaRakoto"><b>Raja Rakotonirina</b></a><br><sub>&#64;RajaRakoto · 165 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">156</td>
@@ -655,7 +682,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><a href="https://github.com/MandrindraEsperant"><img src="https://avatars.githubusercontent.com/u/115451297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MandrindraEsperant"><b>Mandrindra Espérant RANDRIAMAHASOA</b></a><br><sub>&#64;MandrindraEsperant · 3 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">145</td>
@@ -664,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><a href="https://github.com/LegendaryGhost"><img src="https://avatars.githubusercontent.com/u/108069670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LegendaryGhost"><b>Rihantiana Mbolatsiory</b></a><br><sub>&#64;LegendaryGhost · 55 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">126</td>
@@ -673,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><a href="https://github.com/soniarimamy"><img src="https://avatars.githubusercontent.com/u/24413442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soniarimamy"><b>Rochel SONIARIMAMY</b></a><br><sub>&#64;soniarimamy · 14 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">109</td>
@@ -682,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><a href="https://github.com/zfJudicael"><img src="https://avatars.githubusercontent.com/u/165357652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zfJudicael"><b>Fanny Judicaël ZAFIMAROROKA</b></a><br><sub>&#64;zfJudicael · 2 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">142</td>
@@ -691,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><a href="https://github.com/gaetan1903"><img src="https://avatars.githubusercontent.com/u/43904633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaetan1903"><b>Gaetan Jonathan BAKARY</b></a><br><sub>&#64;gaetan1903 · 164 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">124</td>
@@ -700,7 +727,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Miarotianastephan"><img src="https://avatars.githubusercontent.com/u/98122429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miarotianastephan"><b>Miarotiana Stephan</b></a><br><sub>&#64;Miarotianastephan · 0 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">135</td>
@@ -709,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><a href="https://github.com/RaveloMevaSoavina"><img src="https://avatars.githubusercontent.com/u/39854735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaveloMevaSoavina"><b>Meva Soavina RAVELO</b></a><br><sub>&#64;RaveloMevaSoavina · 25 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">131</td>
@@ -718,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><a href="https://github.com/MaryRatiary"><img src="https://avatars.githubusercontent.com/u/126563850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaryRatiary"><b>Mario Ratiarivony</b></a><br><sub>&#64;MaryRatiary · 0 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">118</td>
@@ -727,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Niainarisoa01"><img src="https://avatars.githubusercontent.com/u/62775477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Niainarisoa01"><b>NOMENJANAHARY Niainarisoa Aime</b></a><br><sub>&#64;Niainarisoa01 · 0 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">119</td>
@@ -736,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Ezdev2"><img src="https://avatars.githubusercontent.com/u/87571240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ezdev2"><b>Ezra</b></a><br><sub>&#64;Ezdev2 · 11 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">115</td>
@@ -745,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><a href="https://github.com/thonymg"><img src="https://avatars.githubusercontent.com/u/8509486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thonymg"><b>Thony M</b></a><br><sub>&#64;thonymg · 42 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">123</td>
@@ -754,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><a href="https://github.com/mqbaka02"><img src="https://avatars.githubusercontent.com/u/10446730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mqbaka02"><b>Ratsimandresy Michael</b></a><br><sub>&#64;mqbaka02 · 1 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">120</td>
@@ -763,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Ramarosandratan"><img src="https://avatars.githubusercontent.com/u/92719510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramarosandratan"><b>Mampionona Rinasoa Ramarosandratana</b></a><br><sub>&#64;Ramarosandratan · 5 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">93</td>
@@ -772,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Dorisranjaratiana"><img src="https://avatars.githubusercontent.com/u/112467150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dorisranjaratiana"><b>Doris RANJARATIANA</b></a><br><sub>&#64;Dorisranjaratiana · 0 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">98</td>
@@ -781,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><a href="https://github.com/JenniferTantely"><img src="https://avatars.githubusercontent.com/u/152529982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JenniferTantely"><b>JenniferTantely</b></a><br><sub>&#64;JenniferTantely · 4 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">88</td>
@@ -790,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Andrandra1na"><img src="https://avatars.githubusercontent.com/u/106886158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrandra1na"><b>LionelAndrandraina</b></a><br><sub>&#64;Andrandra1na · 4 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">101</td>
@@ -799,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><a href="https://github.com/mianala"><img src="https://avatars.githubusercontent.com/u/14846491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mianala"><b>Matt L.</b></a><br><sub>&#64;mianala · 6 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">72</td>
@@ -808,7 +835,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><a href="https://github.com/rindrajosia"><img src="https://avatars.githubusercontent.com/u/58552748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rindrajosia"><b>Rakotonarivo Rindra Josia</b></a><br><sub>&#64;rindrajosia · 17 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">104</td>
@@ -817,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><a href="https://github.com/mitia-anah"><img src="https://avatars.githubusercontent.com/u/60210333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitia-anah"><b>Rosny Ratsianompo</b></a><br><sub>&#64;mitia-anah · 7 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">61</td>
@@ -826,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Alanqwd"><img src="https://avatars.githubusercontent.com/u/162671963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alanqwd"><b>Alanqwd</b></a><br><sub>&#64;Alanqwd · 1 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">64</td>
@@ -835,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Nick-Kevin"><img src="https://avatars.githubusercontent.com/u/105573289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-Kevin"><b>Nick Kevin RAZAFINIRINA</b></a><br><sub>&#64;Nick-Kevin · 110 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">92</td>
@@ -844,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><a href="https://github.com/mandreshope"><img src="https://avatars.githubusercontent.com/u/46576627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandreshope"><b>Randrianarinjaka Mandresy</b></a><br><sub>&#64;mandreshope · 6 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">89</td>
@@ -853,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><a href="https://github.com/MandaHarou"><img src="https://avatars.githubusercontent.com/u/176880586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MandaHarou"><b>Andrainiony Manda Aroniaina</b></a><br><sub>&#64;MandaHarou · 57 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">80</td>
@@ -862,7 +889,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><a href="https://github.com/dario208"><img src="https://avatars.githubusercontent.com/u/124611899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario208"><b>TSIAHOUA Feno Dario Dasylva</b></a><br><sub>&#64;dario208 · 160 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">79</td>
@@ -871,7 +898,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
+<td><a href="https://github.com/fabien-ss"><img src="https://avatars.githubusercontent.com/u/118507618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabien-ss"><b>Andriniaina Fabien Rakotomanana</b></a><br><sub>&#64;fabien-ss · 19 followers</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">82</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/plinsy"><img src="https://avatars.githubusercontent.com/u/46311066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plinsy"><b>A.N.Tsimanarson</b></a><br><sub>&#64;plinsy · 13 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">81</td>
@@ -880,7 +916,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><a href="https://github.com/TsitouhRanjafy"><img src="https://avatars.githubusercontent.com/u/133124263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsitouhRanjafy"><b>Tsitohaina</b></a><br><sub>&#64;TsitouhRanjafy · 326 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">90</td>
@@ -888,135 +924,106 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/valdoth"><img src="https://avatars.githubusercontent.com/u/50540492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valdoth"><b>NDIMBIARISOA Valdo Tsiaro Hasina</b></a><br><sub>&#64;valdoth · 59 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">88</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/Ainalawrena"><img src="https://avatars.githubusercontent.com/u/167605889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ainalawrena"><b>Tahiry Ny Aina Lawrena ANDRIANARIMINO</b></a><br><sub>&#64;Ainalawrena · 4 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">82</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/ravinalamada"><img src="https://avatars.githubusercontent.com/u/60210128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravinalamada"><b>Prisca Roseline</b></a><br><sub>&#64;ravinalamada · 8 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">57</td>
-<td align="right">29</td>
-<td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/YannickMariano"><img src="https://avatars.githubusercontent.com/u/110835236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YannickMariano"><b>Yannick Mariano</b></a><br><sub>&#64;YannickMariano · 2 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">74</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–183
+### Ranks 101–190
 
 <details>
-<summary><b>Ranks 101–183</b></summary>
+<summary><b>Ranks 101–190</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Fotsykely](https://github.com/Fotsykely) <sub>&#64;Fotsykely</sub> | **83** | 62 | 0 | 0 | 0 |
-| 102 | [Tsiory Ny Rina](https://github.com/TNyRina) <sub>&#64;TNyRina</sub> | **82** | 75 | 0 | 0 | 0 |
-| 103 | [Lahatra Anjara RAVELONARIVO](https://github.com/lahatra3) <sub>&#64;lahatra3</sub> | **82** | 62 | 8 | 0 | 0 |
-| 104 | [Tantely Andrianarivola](https://github.com/starjardin) <sub>&#64;starjardin</sub> | **77** | 71 | 3 | 0 | 0 |
-| 105 | [Harivony RATEFIARISON](https://github.com/harivonyR) <sub>&#64;harivonyR</sub> | **77** | 66 | 0 | 0 | 0 |
-| 106 | [MOISE Rajesearison](https://github.com/ramoRJ96) <sub>&#64;ramoRJ96</sub> | **72** | 52 | 13 | 0 | 1 |
-| 107 | [Andrianina](https://github.com/AndrianinaBA) <sub>&#64;AndrianinaBA</sub> | **68** | 60 | 0 | 0 | 0 |
-| 108 | [Tchi](https://github.com/TchiRubick) <sub>&#64;TchiRubick</sub> | **68** | 57 | 0 | 9 | 0 |
-| 109 | [Tianamanantsoa](https://github.com/rmanantsoa) <sub>&#64;rmanantsoa</sub> | **61** | 58 | 0 | 0 | 0 |
-| 110 | [J.Claritot](https://github.com/jrabenah) <sub>&#64;jrabenah</sub> | **60** | 0 | 3 | 0 | 0 |
-| 111 | [Afenomamy](https://github.com/anjaniacatus) <sub>&#64;anjaniacatus</sub> | **59** | 51 | 4 | 0 | 1 |
-| 112 | [AlainRah](https://github.com/AlainRah) <sub>&#64;AlainRah</sub> | **59** | 0 | 0 | 0 | 0 |
-| 113 | [Hari](https://github.com/Manjaka13) <sub>&#64;Manjaka13</sub> | **58** | 55 | 0 | 0 | 0 |
-| 114 | [Sébastien Randriamanana](https://github.com/Ainasebastien56) <sub>&#64;Ainasebastien56</sub> | **58** | 49 | 2 | 0 | 0 |
-| 115 | [Patrick Miharisoa](https://github.com/bleak-and-bare) <sub>&#64;bleak-and-bare</sub> | **53** | 44 | 1 | 0 | 3 |
-| 116 | [nyvoahary](https://github.com/nyvoahary) <sub>&#64;nyvoahary</sub> | **52** | 48 | 0 | 0 | 1 |
-| 117 | [Rija Cloud](https://github.com/RijaCloud) <sub>&#64;RijaCloud</sub> | **46** | 38 | 0 | 0 | 0 |
-| 118 | [Rojo Tiana Andriamitsara](https://github.com/Artiana01) <sub>&#64;Artiana01</sub> | **44** | 37 | 5 | 0 | 0 |
-| 119 | [gaetanTECH](https://github.com/GaetanTECH) <sub>&#64;GaetanTECH</sub> | **44** | 21 | 1 | 0 | 0 |
-| 120 | [Sarobidy RAKOTOARISOA](https://github.com/SarobidyyRAKOTOARISOA) <sub>&#64;SarobidyyRAKOTOARISOA</sub> | **43** | 39 | 2 | 0 | 0 |
-| 121 | [Lee Andriamaholison](https://github.com/leeandri) <sub>&#64;leeandri</sub> | **41** | 34 | 3 | 0 | 0 |
-| 122 | [Lovanirina](https://github.com/Ryuka25) <sub>&#64;Ryuka25</sub> | **39** | 27 | 1 | 0 | 9 |
-| 123 | [bocquelin eddy juveno](https://github.com/juven0) <sub>&#64;juven0</sub> | **36** | 32 | 0 | 0 | 0 |
-| 124 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **32** | 16 | 0 | 0 | 0 |
-| 125 | [mcrai laydam](https://github.com/mcrai-dev) <sub>&#64;mcrai-dev</sub> | **31** | 23 | 0 | 0 | 0 |
-| 126 | [Thomas Ayih-Akakpo](https://github.com/drowolath) <sub>&#64;drowolath</sub> | **30** | 26 | 0 | 0 | 0 |
-| 127 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **30** | 26 | 0 | 0 | 0 |
-| 128 | [Marc RAZANAJATOVO](https://github.com/MarcHerilala) <sub>&#64;MarcHerilala</sub> | **29** | 25 | 2 | 0 | 0 |
-| 129 | [Limbi](https://github.com/Limbi32) <sub>&#64;Limbi32</sub> | **28** | 13 | 0 | 0 | 0 |
-| 130 | [Tojonirina Hasiniaina](https://github.com/has6niaina) <sub>&#64;has6niaina</sub> | **27** | 0 | 27 | 0 | 0 |
-| 131 | [Thierry Dev](https://github.com/thierryKeller-1) <sub>&#64;thierryKeller-1</sub> | **25** | 20 | 0 | 0 | 0 |
-| 132 | [jessymihaja](https://github.com/jessymihaja) <sub>&#64;jessymihaja</sub> | **24** | 11 | 1 | 0 | 0 |
-| 133 | [Horacio Soldman](https://github.com/HoracioSoldman) <sub>&#64;HoracioSoldman</sub> | **22** | 19 | 0 | 0 | 0 |
-| 134 | [Jaurès RATSIMBAZAFIHARIVOLA](https://github.com/matrix11061991) <sub>&#64;matrix11061991</sub> | **21** | 20 | 0 | 0 | 0 |
-| 135 | [Zo Andrianambinina](https://github.com/Andrianambinina) <sub>&#64;Andrianambinina</sub> | **21** | 16 | 4 | 0 | 0 |
-| 136 | [kenny-antonio](https://github.com/kenny-antonio) <sub>&#64;kenny-antonio</sub> | **21** | 16 | 0 | 0 | 0 |
-| 137 | [Jean Michel Andrianantenaina](https://github.com/andryfotsiny) <sub>&#64;andryfotsiny</sub> | **21** | 6 | 7 | 0 | 0 |
-| 138 | [Autrioly](https://github.com/autrioly) <sub>&#64;autrioly</sub> | **21** | 5 | 3 | 0 | 5 |
-| 139 | [Jhonson Harilaza](https://github.com/lazarm520) <sub>&#64;lazarm520</sub> | **20** | 15 | 2 | 0 | 1 |
-| 140 | [Nix Ra](https://github.com/mattnix4) <sub>&#64;mattnix4</sub> | **20** | 14 | 0 | 0 | 0 |
-| 141 | [MrUser-404](https://github.com/MrUser-404) <sub>&#64;MrUser-404</sub> | **19** | 17 | 0 | 0 | 0 |
-| 142 | [RAMIHAJARIMANANA Herijaona Mampionona](https://github.com/HAJA-M) <sub>&#64;HAJA-M</sub> | **19** | 11 | 0 | 0 | 0 |
-| 143 | [DjangoBona](https://github.com/Andohenri) <sub>&#64;Andohenri</sub> | **18** | 9 | 4 | 0 | 0 |
-| 144 | [Andrin&#39;Ny Aina RAZAFINJATO](https://github.com/AinaRazafinjato) <sub>&#64;AinaRazafinjato</sub> | **17** | 15 | 0 | 0 | 0 |
-| 145 | [Jean Narivelo](https://github.com/jnandritsilavo) <sub>&#64;jnandritsilavo</sub> | **17** | 11 | 0 | 0 | 0 |
-| 146 | [0xIsha27](https://github.com/fabienrak) <sub>&#64;fabienrak</sub> | **16** | 13 | 1 | 0 | 0 |
-| 147 | [MONJA Rabefinoana Fahasoavana](https://github.com/MONJA-Faso) <sub>&#64;MONJA-Faso</sub> | **16** | 13 | 0 | 0 | 0 |
-| 148 | [Annicet](https://github.com/r-annicet) <sub>&#64;r-annicet</sub> | **16** | 10 | 0 | 0 | 0 |
-| 149 | [Rjvfelix](https://github.com/Rjvfelix) <sub>&#64;Rjvfelix</sub> | **15** | 7 | 0 | 0 | 0 |
-| 150 | [Mahefa Abel](https://github.com/MahefaAbel) <sub>&#64;MahefaAbel</sub> | **14** | 14 | 0 | 0 | 0 |
-| 151 | [Julien Rajerison](https://github.com/julkwel) <sub>&#64;julkwel</sub> | **14** | 12 | 0 | 0 | 0 |
-| 152 | [Danni Alphonse](https://github.com/dannidotcom) <sub>&#64;dannidotcom</sub> | **14** | 6 | 1 | 0 | 0 |
-| 153 | [Eugène RALAIVAO](https://github.com/ratife) <sub>&#64;ratife</sub> | **13** | 4 | 4 | 0 | 0 |
-| 154 | [Toky](https://github.com/tokiniaina9) <sub>&#64;tokiniaina9</sub> | **13** | 2 | 2 | 0 | 0 |
-| 155 | [Daniel Mikaia](https://github.com/DMikaia) <sub>&#64;DMikaia</sub> | **12** | 12 | 0 | 0 | 0 |
-| 156 | [Tojosoa](https://github.com/rabenjason) <sub>&#64;rabenjason</sub> | **12** | 8 | 0 | 0 | 0 |
-| 157 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **12** | 1 | 0 | 0 | 0 |
-| 158 | [roOt-andry](https://github.com/root-andry) <sub>&#64;root-andry</sub> | **10** | 8 | 0 | 0 | 0 |
-| 159 | [Tantelinirina RAVOSON](https://github.com/TANTELY00) <sub>&#64;TANTELY00</sub> | **10** | 8 | 0 | 0 | 0 |
-| 160 | [Natacha Maminirina](https://github.com/Nath-1204) <sub>&#64;Nath-1204</sub> | **9** | 3 | 0 | 0 | 0 |
-| 161 | [Rindra Mijoro](https://github.com/rindramijoro) <sub>&#64;rindramijoro</sub> | **7** | 5 | 0 | 0 | 0 |
-| 162 | [Judicael](https://github.com/judicaelandria) <sub>&#64;judicaelandria</sub> | **7** | 4 | 0 | 0 | 1 |
-| 163 | [Ramanoarisoa Miranto Fitahina](https://github.com/MiiJack) <sub>&#64;MiiJack</sub> | **6** | 5 | 0 | 0 | 0 |
-| 164 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **6** | 3 | 2 | 0 | 0 |
-| 165 | [henintsoa98](https://github.com/henintsoa98) <sub>&#64;henintsoa98</sub> | **5** | 4 | 0 | 0 | 0 |
-| 166 | [ANJARANOTOAVINA Harentsoa Mahery](https://github.com/HarentsoaNOTOAVINA) <sub>&#64;HarentsoaNOTOAVINA</sub> | **5** | 2 | 0 | 0 | 0 |
-| 167 | [R Paulin Franco](https://github.com/pafraha) <sub>&#64;pafraha</sub> | **5** | 2 | 0 | 0 | 0 |
-| 168 | [ToNy RANDRIAMANANTSOA](https://github.com/ToNyRANDRIAMANANTSOA) <sub>&#64;ToNyRANDRIAMANANTSOA</sub> | **5** | 0 | 1 | 0 | 2 |
-| 169 | [Anita Rasoa](https://github.com/Betsimisaraka) <sub>&#64;Betsimisaraka</sub> | **4** | 3 | 0 | 0 | 0 |
-| 170 | [Soooophicc](https://github.com/SophieKodomome) <sub>&#64;SophieKodomome</sub> | **4** | 3 | 0 | 0 | 0 |
-| 171 | [Joharisoa RATSIRARSON](https://github.com/Junx2001) <sub>&#64;Junx2001</sub> | **4** | 2 | 1 | 0 | 0 |
-| 172 | [Jerome Emilien](https://github.com/Fodilahy-mena) <sub>&#64;Fodilahy-mena</sub> | **4** | 1 | 1 | 0 | 0 |
-| 173 | [Olivier](https://github.com/NambinintsoaOlivier) <sub>&#64;NambinintsoaOlivier</sub> | **4** | 0 | 0 | 0 | 0 |
-| 174 | [Andry Herizo RAJOELISON](https://github.com/finalherizo) <sub>&#64;finalherizo</sub> | **4** | 0 | 1 | 0 | 0 |
-| 175 | [Nantenaina Ramanatombosoa](https://github.com/Tombosoa) <sub>&#64;Tombosoa</sub> | **3** | 2 | 0 | 0 | 0 |
-| 176 | [Synthia Hanitriniaina](https://github.com/bakozetra) <sub>&#64;bakozetra</sub> | **3** | 2 | 1 | 0 | 0 |
-| 177 | [s4r14k](https://github.com/s4r14k) <sub>&#64;s4r14k</sub> | **3** | 2 | 0 | 0 | 0 |
-| 178 | [marion](https://github.com/marion586) <sub>&#64;marion586</sub> | **3** | 1 | 0 | 0 | 0 |
-| 179 | [rjcreluda](https://github.com/rjcreluda) <sub>&#64;rjcreluda</sub> | **3** | 0 | 0 | 0 | 0 |
-| 180 | [ra-nick](https://github.com/NickSteven) <sub>&#64;NickSteven</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [Fenitriniaina](https://github.com/fandrianarisataGithub) <sub>&#64;fandrianarisataGithub</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [Edouardo Stevano](https://github.com/EdouardoStevano) <sub>&#64;EdouardoStevano</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [Andriamisaina Radimison](https://github.com/InsideBull) <sub>&#64;InsideBull</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [NDIMBIARISOA Valdo Tsiaro Hasina](https://github.com/valdoth) <sub>&#64;valdoth</sub> | **94** | 88 | 3 | 0 | 0 |
+| 102 | [Tahiry Ny Aina Lawrena ANDRIANARIMINO](https://github.com/Ainalawrena) <sub>&#64;Ainalawrena</sub> | **91** | 82 | 1 | 0 | 0 |
+| 103 | [Prisca Roseline](https://github.com/ravinalamada) <sub>&#64;ravinalamada</sub> | **89** | 57 | 29 | 3 | 0 |
+| 104 | [Yannick Mariano](https://github.com/YannickMariano) <sub>&#64;YannickMariano</sub> | **85** | 74 | 0 | 0 | 0 |
+| 105 | [Fotsykely](https://github.com/Fotsykely) <sub>&#64;Fotsykely</sub> | **83** | 62 | 0 | 0 | 0 |
+| 106 | [Tsiory Ny Rina](https://github.com/TNyRina) <sub>&#64;TNyRina</sub> | **82** | 75 | 0 | 0 | 0 |
+| 107 | [Lahatra Anjara RAVELONARIVO](https://github.com/lahatra3) <sub>&#64;lahatra3</sub> | **82** | 62 | 8 | 0 | 0 |
+| 108 | [Tantely Andrianarivola](https://github.com/starjardin) <sub>&#64;starjardin</sub> | **77** | 71 | 3 | 0 | 0 |
+| 109 | [Harivony RATEFIARISON](https://github.com/harivonyR) <sub>&#64;harivonyR</sub> | **77** | 66 | 0 | 0 | 0 |
+| 110 | [MOISE Rajesearison](https://github.com/ramoRJ96) <sub>&#64;ramoRJ96</sub> | **72** | 52 | 13 | 0 | 1 |
+| 111 | [Andrianina](https://github.com/AndrianinaBA) <sub>&#64;AndrianinaBA</sub> | **68** | 60 | 0 | 0 | 0 |
+| 112 | [Tchi](https://github.com/TchiRubick) <sub>&#64;TchiRubick</sub> | **68** | 57 | 0 | 9 | 0 |
+| 113 | [Tianamanantsoa](https://github.com/rmanantsoa) <sub>&#64;rmanantsoa</sub> | **61** | 58 | 0 | 0 | 0 |
+| 114 | [J.Claritot](https://github.com/jrabenah) <sub>&#64;jrabenah</sub> | **60** | 0 | 3 | 0 | 0 |
+| 115 | [Afenomamy](https://github.com/anjaniacatus) <sub>&#64;anjaniacatus</sub> | **59** | 51 | 4 | 0 | 1 |
+| 116 | [AlainRah](https://github.com/AlainRah) <sub>&#64;AlainRah</sub> | **59** | 0 | 0 | 0 | 0 |
+| 117 | [Hari](https://github.com/Manjaka13) <sub>&#64;Manjaka13</sub> | **58** | 55 | 0 | 0 | 0 |
+| 118 | [Sébastien Randriamanana](https://github.com/Ainasebastien56) <sub>&#64;Ainasebastien56</sub> | **58** | 49 | 2 | 0 | 0 |
+| 119 | [Patrick Miharisoa](https://github.com/bleak-and-bare) <sub>&#64;bleak-and-bare</sub> | **53** | 44 | 1 | 0 | 3 |
+| 120 | [nyvoahary](https://github.com/nyvoahary) <sub>&#64;nyvoahary</sub> | **52** | 48 | 0 | 0 | 1 |
+| 121 | [Rija Cloud](https://github.com/RijaCloud) <sub>&#64;RijaCloud</sub> | **46** | 38 | 0 | 0 | 0 |
+| 122 | [Rojo Tiana Andriamitsara](https://github.com/Artiana01) <sub>&#64;Artiana01</sub> | **44** | 37 | 5 | 0 | 0 |
+| 123 | [gaetanTECH](https://github.com/GaetanTECH) <sub>&#64;GaetanTECH</sub> | **44** | 21 | 1 | 0 | 0 |
+| 124 | [Sarobidy RAKOTOARISOA](https://github.com/SarobidyyRAKOTOARISOA) <sub>&#64;SarobidyyRAKOTOARISOA</sub> | **43** | 39 | 2 | 0 | 0 |
+| 125 | [Lee Andriamaholison](https://github.com/leeandri) <sub>&#64;leeandri</sub> | **41** | 34 | 3 | 0 | 0 |
+| 126 | [Lovanirina](https://github.com/Ryuka25) <sub>&#64;Ryuka25</sub> | **39** | 27 | 1 | 0 | 9 |
+| 127 | [bocquelin eddy juveno](https://github.com/juven0) <sub>&#64;juven0</sub> | **36** | 32 | 0 | 0 | 0 |
+| 128 | [Nao Julius](https://github.com/naojulius) <sub>&#64;naojulius</sub> | **32** | 16 | 0 | 0 | 0 |
+| 129 | [mcrai laydam](https://github.com/mcrai-dev) <sub>&#64;mcrai-dev</sub> | **31** | 23 | 0 | 0 | 0 |
+| 130 | [Thomas Ayih-Akakpo](https://github.com/drowolath) <sub>&#64;drowolath</sub> | **30** | 26 | 0 | 0 | 0 |
+| 131 | [MANAMPISOA Mamitiana Landry](https://github.com/Manampisoalandry) <sub>&#64;Manampisoalandry</sub> | **30** | 26 | 0 | 0 | 0 |
+| 132 | [Marc RAZANAJATOVO](https://github.com/MarcHerilala) <sub>&#64;MarcHerilala</sub> | **29** | 25 | 2 | 0 | 0 |
+| 133 | [Limbi](https://github.com/Limbi32) <sub>&#64;Limbi32</sub> | **28** | 13 | 0 | 0 | 0 |
+| 134 | [Tojonirina Hasiniaina](https://github.com/has6niaina) <sub>&#64;has6niaina</sub> | **27** | 0 | 27 | 0 | 0 |
+| 135 | [Thierry Dev](https://github.com/thierryKeller-1) <sub>&#64;thierryKeller-1</sub> | **25** | 20 | 0 | 0 | 0 |
+| 136 | [Jean Lucien Randrianantenaina](https://github.com/Fahazavana) <sub>&#64;Fahazavana</sub> | **24** | 16 | 0 | 0 | 0 |
+| 137 | [jessymihaja](https://github.com/jessymihaja) <sub>&#64;jessymihaja</sub> | **24** | 11 | 1 | 0 | 0 |
+| 138 | [Horacio Soldman](https://github.com/HoracioSoldman) <sub>&#64;HoracioSoldman</sub> | **22** | 19 | 0 | 0 | 0 |
+| 139 | [Jaurès RATSIMBAZAFIHARIVOLA](https://github.com/matrix11061991) <sub>&#64;matrix11061991</sub> | **21** | 20 | 0 | 0 | 0 |
+| 140 | [Zo Andrianambinina](https://github.com/Andrianambinina) <sub>&#64;Andrianambinina</sub> | **21** | 16 | 4 | 0 | 0 |
+| 141 | [kenny-antonio](https://github.com/kenny-antonio) <sub>&#64;kenny-antonio</sub> | **21** | 16 | 0 | 0 | 0 |
+| 142 | [Jean Michel Andrianantenaina](https://github.com/andryfotsiny) <sub>&#64;andryfotsiny</sub> | **21** | 6 | 7 | 0 | 0 |
+| 143 | [Autrioly](https://github.com/autrioly) <sub>&#64;autrioly</sub> | **21** | 5 | 3 | 0 | 5 |
+| 144 | [Jhonson Harilaza](https://github.com/lazarm520) <sub>&#64;lazarm520</sub> | **20** | 15 | 2 | 0 | 1 |
+| 145 | [Nix Ra](https://github.com/mattnix4) <sub>&#64;mattnix4</sub> | **20** | 14 | 0 | 0 | 0 |
+| 146 | [MrUser-404](https://github.com/MrUser-404) <sub>&#64;MrUser-404</sub> | **19** | 17 | 0 | 0 | 0 |
+| 147 | [RAMIHAJARIMANANA Herijaona Mampionona](https://github.com/HAJA-M) <sub>&#64;HAJA-M</sub> | **19** | 11 | 0 | 0 | 0 |
+| 148 | [CHAN Vonjy Tahina](https://github.com/vonjytahina) <sub>&#64;vonjytahina</sub> | **18** | 13 | 0 | 0 | 0 |
+| 149 | [DjangoBona](https://github.com/Andohenri) <sub>&#64;Andohenri</sub> | **18** | 9 | 4 | 0 | 0 |
+| 150 | [Andrin&#39;Ny Aina RAZAFINJATO](https://github.com/AinaRazafinjato) <sub>&#64;AinaRazafinjato</sub> | **17** | 15 | 0 | 0 | 0 |
+| 151 | [Jean Narivelo](https://github.com/jnandritsilavo) <sub>&#64;jnandritsilavo</sub> | **17** | 11 | 0 | 0 | 0 |
+| 152 | [0xIsha27](https://github.com/fabienrak) <sub>&#64;fabienrak</sub> | **16** | 13 | 1 | 0 | 0 |
+| 153 | [MONJA Rabefinoana Fahasoavana](https://github.com/MONJA-Faso) <sub>&#64;MONJA-Faso</sub> | **16** | 13 | 0 | 0 | 0 |
+| 154 | [Annicet](https://github.com/r-annicet) <sub>&#64;r-annicet</sub> | **16** | 10 | 0 | 0 | 0 |
+| 155 | [Rjvfelix](https://github.com/Rjvfelix) <sub>&#64;Rjvfelix</sub> | **15** | 7 | 0 | 0 | 0 |
+| 156 | [Mahefa Abel](https://github.com/MahefaAbel) <sub>&#64;MahefaAbel</sub> | **14** | 14 | 0 | 0 | 0 |
+| 157 | [Julien Rajerison](https://github.com/julkwel) <sub>&#64;julkwel</sub> | **14** | 12 | 0 | 0 | 0 |
+| 158 | [Danni Alphonse](https://github.com/dannidotcom) <sub>&#64;dannidotcom</sub> | **14** | 6 | 1 | 0 | 0 |
+| 159 | [Eugène RALAIVAO](https://github.com/ratife) <sub>&#64;ratife</sub> | **13** | 4 | 4 | 0 | 0 |
+| 160 | [Toky](https://github.com/tokiniaina9) <sub>&#64;tokiniaina9</sub> | **13** | 2 | 2 | 0 | 0 |
+| 161 | [Daniel Mikaia](https://github.com/DMikaia) <sub>&#64;DMikaia</sub> | **12** | 12 | 0 | 0 | 0 |
+| 162 | [Tojosoa](https://github.com/rabenjason) <sub>&#64;rabenjason</sub> | **12** | 8 | 0 | 0 | 0 |
+| 163 | [Andry Narson](https://github.com/rbd3) <sub>&#64;rbd3</sub> | **12** | 1 | 0 | 0 | 0 |
+| 164 | [roOt-andry](https://github.com/root-andry) <sub>&#64;root-andry</sub> | **10** | 8 | 0 | 0 | 0 |
+| 165 | [Tantelinirina RAVOSON](https://github.com/TANTELY00) <sub>&#64;TANTELY00</sub> | **10** | 8 | 0 | 0 | 0 |
+| 166 | [Natacha Maminirina](https://github.com/Nath-1204) <sub>&#64;Nath-1204</sub> | **9** | 3 | 0 | 0 | 0 |
+| 167 | [Rindra Mijoro](https://github.com/rindramijoro) <sub>&#64;rindramijoro</sub> | **7** | 5 | 0 | 0 | 0 |
+| 168 | [Judicael](https://github.com/judicaelandria) <sub>&#64;judicaelandria</sub> | **7** | 4 | 0 | 0 | 1 |
+| 169 | [Ramanoarisoa Miranto Fitahina](https://github.com/MiiJack) <sub>&#64;MiiJack</sub> | **6** | 5 | 0 | 0 | 0 |
+| 170 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **6** | 3 | 2 | 0 | 0 |
+| 171 | [henintsoa98](https://github.com/henintsoa98) <sub>&#64;henintsoa98</sub> | **5** | 4 | 0 | 0 | 0 |
+| 172 | [ANJARANOTOAVINA Harentsoa Mahery](https://github.com/HarentsoaNOTOAVINA) <sub>&#64;HarentsoaNOTOAVINA</sub> | **5** | 2 | 0 | 0 | 0 |
+| 173 | [R Paulin Franco](https://github.com/pafraha) <sub>&#64;pafraha</sub> | **5** | 2 | 0 | 0 | 0 |
+| 174 | [ToNy RANDRIAMANANTSOA](https://github.com/ToNyRANDRIAMANANTSOA) <sub>&#64;ToNyRANDRIAMANANTSOA</sub> | **5** | 0 | 1 | 0 | 2 |
+| 175 | [Anita Rasoa](https://github.com/Betsimisaraka) <sub>&#64;Betsimisaraka</sub> | **4** | 3 | 0 | 0 | 0 |
+| 176 | [Soooophicc](https://github.com/SophieKodomome) <sub>&#64;SophieKodomome</sub> | **4** | 3 | 0 | 0 | 0 |
+| 177 | [Joharisoa RATSIRARSON](https://github.com/Junx2001) <sub>&#64;Junx2001</sub> | **4** | 2 | 1 | 0 | 0 |
+| 178 | [Jerome Emilien](https://github.com/Fodilahy-mena) <sub>&#64;Fodilahy-mena</sub> | **4** | 1 | 1 | 0 | 0 |
+| 179 | [Olivier](https://github.com/NambinintsoaOlivier) <sub>&#64;NambinintsoaOlivier</sub> | **4** | 0 | 0 | 0 | 0 |
+| 180 | [Andry Herizo RAJOELISON](https://github.com/finalherizo) <sub>&#64;finalherizo</sub> | **4** | 0 | 1 | 0 | 0 |
+| 181 | [Nantenaina Ramanatombosoa](https://github.com/Tombosoa) <sub>&#64;Tombosoa</sub> | **3** | 2 | 0 | 0 | 0 |
+| 182 | [Synthia Hanitriniaina](https://github.com/bakozetra) <sub>&#64;bakozetra</sub> | **3** | 2 | 1 | 0 | 0 |
+| 183 | [s4r14k](https://github.com/s4r14k) <sub>&#64;s4r14k</sub> | **3** | 2 | 0 | 0 | 0 |
+| 184 | [marion](https://github.com/marion586) <sub>&#64;marion586</sub> | **3** | 1 | 0 | 0 | 0 |
+| 185 | [rjcreluda](https://github.com/rjcreluda) <sub>&#64;rjcreluda</sub> | **3** | 0 | 0 | 0 | 0 |
+| 186 | [Fanilo](https://github.com/lightme-fan) <sub>&#64;lightme-fan</sub> | **2** | 0 | 1 | 0 | 0 |
+| 187 | [ra-nick](https://github.com/NickSteven) <sub>&#64;NickSteven</sub> | **1** | 0 | 0 | 0 | 0 |
+| 188 | [Fenitriniaina](https://github.com/fandrianarisataGithub) <sub>&#64;fandrianarisataGithub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 189 | [Edouardo Stevano](https://github.com/EdouardoStevano) <sub>&#64;EdouardoStevano</sub> | **1** | 0 | 0 | 0 | 0 |
+| 190 | [Andriamisaina Radimison](https://github.com/InsideBull) <sub>&#64;InsideBull</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1046,15 +1053,15 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Tafita Mathieu](https://github.com/Mathieu-bot) <sub>&#64;Mathieu-bot</sub> | **216** | #8 |
-| 🥈 | [Fetrarijaona R.](https://github.com/fetrarij) <sub>&#64;fetrarij</sub> | **62** | #31 |
+| 🥈 | [Fetrarijaona R.](https://github.com/fetrarij) <sub>&#64;fetrarij</sub> | **62** | #32 |
 | 🥉 | [Rivo Link](https://github.com/RivoLink) <sub>&#64;RivoLink</sub> | **29** | #21 |
 | 4 | [RAFANOMEZANTSOA Ny Fatratra](https://github.com/fatratra-png) <sub>&#64;fatratra-png</sub> | **24** | #5 |
 | 5 | [Antonio](https://github.com/MamitianaAntonio) <sub>&#64;MamitianaAntonio</sub> | **21** | #15 |
 | 6 | [Tsiry Sandratraina](https://github.com/tsirysndr) <sub>&#64;tsirysndr</sub> | **20** | #2 |
-| 7 | [Yumii](https://github.com/YumeT023) <sub>&#64;YumeT023</sub> | **17** | #61 |
+| 7 | [Yumii](https://github.com/YumeT023) <sub>&#64;YumeT023</sub> | **17** | #64 |
 | 8 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **14** | #6 |
 | 9 | [Josoa Vonjiniaina](https://github.com/josoavj) <sub>&#64;josoavj</sub> | **11** | #1 |
-| 10 | [Henintsoa Paul](https://github.com/HenintsoaPaul) <sub>&#64;HenintsoaPaul</sub> | **10** | #34 |
+| 10 | [Henintsoa Paul](https://github.com/HenintsoaPaul) <sub>&#64;HenintsoaPaul</sub> | **10** | #35 |
 
 </details>
 
@@ -1066,13 +1073,13 @@
 | 🥇 | [Andrianarisoa Daniel](https://github.com/radandevist) <sub>&#64;radandevist</sub> | **1,462** | #4 |
 | 🥈 | [RAFANOMEZANTSOA Ny Fatratra](https://github.com/fatratra-png) <sub>&#64;fatratra-png</sub> | **205** | #5 |
 | 🥉 | [Dirk Tony](https://github.com/tonymushah) <sub>&#64;tonymushah</sub> | **153** | #3 |
-| 4 | [Henintsoa Paul](https://github.com/HenintsoaPaul) <sub>&#64;HenintsoaPaul</sub> | **85** | #34 |
-| 5 | [Fetrarijaona R.](https://github.com/fetrarij) <sub>&#64;fetrarij</sub> | **72** | #31 |
-| 6 | [Luckas](https://github.com/luckasRanarison) <sub>&#64;luckasRanarison</sub> | **30** | #28 |
-| 7 | [Donovan Ratefison](https://github.com/donovan-ratefison) <sub>&#64;donovan-ratefison</sub> | **27** | #22 |
-| 8 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **25** | #6 |
-| 9 | [Mihamina Rakotomandimby](https://github.com/rakotomandimby) <sub>&#64;rakotomandimby</sub> | **19** | #35 |
-| 10 | [Herimamy Naval](https://github.com/Herimamy12) <sub>&#64;Herimamy12</sub> | **16** | #40 |
+| 4 | [Henintsoa Paul](https://github.com/HenintsoaPaul) <sub>&#64;HenintsoaPaul</sub> | **85** | #35 |
+| 5 | [Fetrarijaona R.](https://github.com/fetrarij) <sub>&#64;fetrarij</sub> | **72** | #32 |
+| 6 | [ANDRIAMAMIVONY Tiavintsoa Ulrich](https://github.com/Tiavina-Andriamamivony) <sub>&#64;Tiavina-Andriamamivony</sub> | **39** | #22 |
+| 7 | [Luckas](https://github.com/luckasRanarison) <sub>&#64;luckasRanarison</sub> | **30** | #29 |
+| 8 | [Donovan Ratefison](https://github.com/donovan-ratefison) <sub>&#64;donovan-ratefison</sub> | **27** | #23 |
+| 9 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **25** | #6 |
+| 10 | [Mihamina Rakotomandimby](https://github.com/rakotomandimby) <sub>&#64;rakotomandimby</sub> | **19** | #36 |
 
 </details>
 
@@ -1080,7 +1087,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 206 of 1,501 discovered developers (1,295 awaiting measurement).
+- **Measured:** 213 of 1,501 discovered developers (1,288 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 1.

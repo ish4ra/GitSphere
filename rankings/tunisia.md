@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -751,7 +751,7 @@
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
 | CSS | 1 | ▋ | 349 | #37 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
-| C++ | 1 | ▋ | 312 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
+| C++ | 1 | ▋ | 315 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #59 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 152 | #72 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 122 | #90 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |

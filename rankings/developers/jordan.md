@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/mbanyamer"><img src="https://avatars.githubusercontent.com/u/213306745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbanyamer"><b>Mohammed Idrees Banyamer</b></a><br><sub>&#64;mbanyamer</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">0</td>
 <td><sub>AMMAN</sub></td>
 </tr>
@@ -751,7 +751,7 @@
 | 117 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **56** | 21 | <sub>Amman, Jordan</sub> |
 | 118 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **55** | 46 | <sub>Amman, Jordan</sub> |
 | 119 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **54** | 125 | <sub>Amman Jordan</sub> |
-| 120 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **54** | 93 | <sub>Amman, Jordan</sub> |
+| 120 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **54** | 95 | <sub>Amman, Jordan</sub> |
 | 121 | [Samir Sabri](https://github.com/hopewise) <sub>&#64;hopewise</sub> | **54** | 48 | <sub>Jordan</sub> |
 | 122 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |
 | 123 | [Salam Mustafa](https://github.com/salammustafa728) <sub>&#64;salammustafa728</sub> | **53** | 68 | <sub>Amman, Jordan</sub> |

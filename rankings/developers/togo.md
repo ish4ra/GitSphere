@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -842,7 +842,7 @@
 | 208 | [John KATIN](https://github.com/JOHN-gif1224) <sub>&#64;JOHN-gif1224</sub> | **7** | 43 | <sub>Kara, Togo</sub> |
 | 209 | [Florentin Kybaloo](https://github.com/kybaloo) <sub>&#64;kybaloo</sub> | **7** | 39 | <sub>Lome, TOGO</sub> |
 | 210 | [Marcus](https://github.com/marcusholloway17) <sub>&#64;marcusholloway17</sub> | **7** | 35 | <sub>Togo, Lomé</sub> |
-| 211 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **7** | 32 | <sub>Lomé, TOGO</sub> |
+| 211 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **7** | 34 | <sub>Lomé, TOGO</sub> |
 | 212 | [Didier Mahaux](https://github.com/dmao) <sub>&#64;dmao</sub> | **7** | 28 | <sub>Lomé, Togo</sub> |
 | 213 | [GOUNTANTE yendoukoa](https://github.com/GYFX35) <sub>&#64;GYFX35</sub> | **7** | 26 | <sub>Togo</sub> |
 | 214 | [Prince Nafis TOURE](https://github.com/nafis589) <sub>&#64;nafis589</sub> | **7** | 26 | <sub>Lome, TOGO</sub> |

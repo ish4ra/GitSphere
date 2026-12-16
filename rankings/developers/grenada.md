@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 842</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 80</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 842</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 87</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Daniel Torres-Salinas](https://github.com/torressalinas) <sub>&#64;torressalinas</sub> | **22** | 1 | <sub>Granada</sub> |
-| 102 | [Sofía Minaya](https://github.com/s-minaya) <sub>&#64;s-minaya</sub> | **21** | 41 | <sub>Granada</sub> |
+| 102 | [Sofía Minaya](https://github.com/s-minaya) <sub>&#64;s-minaya</sub> | **21** | 42 | <sub>Granada</sub> |
 | 103 | [Jesús Yesares García](https://github.com/jesusyesares) <sub>&#64;jesusyesares</sub> | **21** | 28 | <sub>Granada</sub> |
 | 104 | [diagmatrix](https://github.com/diagmatrix) <sub>&#64;diagmatrix</sub> | **21** | 27 | <sub>Granada</sub> |
 | 105 | [Celia Ramírez](https://github.com/celsrami) <sub>&#64;celsrami</sub> | **21** | 16 | <sub>Granada</sub> |

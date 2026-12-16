@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/olsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olsh/Feedly-Notifier"><b>olsh/Feedly-Notifier</b></a><br><sub>Google Chrome, Firefox, Opera and Microsoft Edge extension for reading news from RSS aggregator Feedly</sub></td>
 <td align="right"><b>314</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -557,8 +557,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/xdpw"><b>vtereshkov/xdpw</b></a><br><sub>XD Pascal: A small embeddable self-hosting Pascal compiler for Windows. Supports Go-style methods and interfaces</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">40</td>
+<td align="right"><b>297</b></td>
+<td align="right">41</td>
 <td>Pascal</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 | Vala | 1 | ▌ | 399 | #54 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
 | Vim Script | 1 | ▌ | 397 | #57 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
 | Haxe | 1 | ▌ | 338 | #67 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
-| Pascal | 1 | ▌ | 296 | #77 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
+| Pascal | 1 | ▌ | 297 | #77 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
 | PLpgSQL | 1 | ▌ | 250 | #89 <a href="https://github.com/EngineerSpock/postgres-course-ru">EngineerSpock/postgres-course-ru</a> |
 | Rust | 1 | ▌ | 236 | #96 <a href="https://github.com/armgabrielyan/deadbranch">armgabrielyan/deadbranch</a> |
 

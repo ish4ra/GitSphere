@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/grugq"><img src="https://avatars.githubusercontent.com/u/67157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grugq"><b>thaddeus t. grugq</b></a><br><sub>&#64;grugq</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,215</b></td>
 <td align="right">25</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/citizen428"><img src="https://avatars.githubusercontent.com/u/47985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/citizen428"><b>Michael Kohl</b></a><br><sub>&#64;citizen428</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">143</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -642,21 +642,21 @@
 <td align="right">89</td>
 <td><a href="https://github.com/iamsamitdev"><img src="https://avatars.githubusercontent.com/u/10924924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamsamitdev"><b>Samit Koyom</b></a><br><sub>&#64;iamsamitdev</sub></td>
 <td align="right"><b>246</b></td>
-<td align="right">1,365</td>
+<td align="right">1,366</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/lifeiscontent"><img src="https://avatars.githubusercontent.com/u/180963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifeiscontent"><b>Aaron Reisman</b></a><br><sub>&#64;lifeiscontent</sub></td>
+<td><a href="https://github.com/AbhiAgarwal"><img src="https://avatars.githubusercontent.com/u/2313562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbhiAgarwal"><b>Abhi Agarwal</b></a><br><sub>&#64;AbhiAgarwal</sub></td>
 <td align="right"><b>242</b></td>
-<td align="right">161</td>
+<td align="right">107</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/AbhiAgarwal"><img src="https://avatars.githubusercontent.com/u/2313562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbhiAgarwal"><b>Abhi Agarwal</b></a><br><sub>&#64;AbhiAgarwal</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">107</td>
+<td><a href="https://github.com/lifeiscontent"><img src="https://avatars.githubusercontent.com/u/180963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifeiscontent"><b>Aaron Reisman</b></a><br><sub>&#64;lifeiscontent</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">161</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">197</td>
 <td><sub>296/9 Ban Aram Mongkhon, Yang Talat Subdistrict…</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/mattkanwisher"><img src="https://avatars.githubusercontent.com/u/3032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattkanwisher"><b>Matthew Campbell</b></a><br><sub>&#64;mattkanwisher</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">93</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>

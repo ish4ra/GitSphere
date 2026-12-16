@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,135 +437,135 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/Dio77799"><img src="https://avatars.githubusercontent.com/u/118329763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dio77799"><b>James V</b></a><br><sub>&#64;Dio77799</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">71</td>
+<td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/anuark"><img src="https://avatars.githubusercontent.com/u/1624006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuark"><b>Anuar Kilgore</b></a><br><sub>&#64;anuark</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ns819114"><img src="https://avatars.githubusercontent.com/u/271377536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ns819114"><b>Natoshi Sakamoto</b></a><br><sub>&#64;ns819114</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">12</td>
 <td><sub>Roatán, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/lesterpaz99"><img src="https://avatars.githubusercontent.com/u/62860279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesterpaz99"><b>Obed Paz</b></a><br><sub>&#64;lesterpaz99</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">75</td>
 <td><sub>SPS, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/fabricioism"><img src="https://avatars.githubusercontent.com/u/19640183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabricioism"><b>Fabricio Ismael Murillo Urbina</b></a><br><sub>&#64;fabricioism</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">52</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/AEMatamoros"><img src="https://avatars.githubusercontent.com/u/49670332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AEMatamoros"><b>Alexis Matamoros</b></a><br><sub>&#64;AEMatamoros</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">35</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/MegaBedder"><img src="https://avatars.githubusercontent.com/u/9820748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MegaBedder"><b>Bedder</b></a><br><sub>&#64;MegaBedder</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">146</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/serpel"><img src="https://avatars.githubusercontent.com/u/1657443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serpel"><b>Sergio Peralta</b></a><br><sub>&#64;serpel</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">73</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/JoshuaMc1"><img src="https://avatars.githubusercontent.com/u/86990609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaMc1"><b>Joshua David Mclean Escaleras</b></a><br><sub>&#64;JoshuaMc1</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">52</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/jufergom"><img src="https://avatars.githubusercontent.com/u/25398656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufergom"><b>Julio Gomez</b></a><br><sub>&#64;jufergom</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">31</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/edygg"><img src="https://avatars.githubusercontent.com/u/1943459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edygg"><b>Edilson Fernando Gonzalez</b></a><br><sub>&#64;edygg</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">88</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Svetjana666"><img src="https://avatars.githubusercontent.com/u/262493645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Svetjana666"><b>JK (Frau KuchenTV)</b></a><br><sub>&#64;Svetjana666</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">55</td>
 <td><sub>Próspera, Roatán, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/SevenDogsNTwoCats"><img src="https://avatars.githubusercontent.com/u/78670212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevenDogsNTwoCats"><b>AE9</b></a><br><sub>&#64;SevenDogsNTwoCats</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">39</td>
 <td><sub>M.D.C, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/flynn1411"><img src="https://avatars.githubusercontent.com/u/41033043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flynn1411"><b>Josué Izaguirre</b></a><br><sub>&#64;flynn1411</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">36</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Cafortinl"><img src="https://avatars.githubusercontent.com/u/56704235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cafortinl"><b>Carlos Fortín</b></a><br><sub>&#64;Cafortinl</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">34</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafadev"><b>Christopher A. Flores</b></a><br><sub>&#64;cafadev</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">33</td>
 <td><sub>Tegucigalpa, Francisco Morazán, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/tommysvs"><img src="https://avatars.githubusercontent.com/u/13562412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommysvs"><b>Tommy Vega</b></a><br><sub>&#64;tommysvs</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">28</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/LuisValladaresC"><img src="https://avatars.githubusercontent.com/u/46798812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisValladaresC"><b>Luis Valladares</b></a><br><sub>&#64;LuisValladaresC</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/jamc96"><img src="https://avatars.githubusercontent.com/u/6460557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamc96"><b>Jose Mejia</b></a><br><sub>&#64;jamc96</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">99</td>
-<td><sub>Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/Dio77799"><img src="https://avatars.githubusercontent.com/u/118329763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dio77799"><b>James V</b></a><br><sub>&#64;Dio77799</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">68</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

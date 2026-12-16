@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PF.json">JSON</a>
 
 </div>
 
@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/chinmayrelkar"><img src="https://avatars.githubusercontent.com/u/78363244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinmayrelkar"><b>Chinmay Relkar</b></a><br><sub>&#64;chinmayrelkar · 27 followers</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">190</td>
 <td align="right">71</td>
 <td align="right">15</td>
-<td align="right">4</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ArnaudZeh"><img src="https://avatars.githubusercontent.com/u/271862511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnaudZeh"><b>Arnaud Seven</b></a><br><sub>&#64;ArnaudZeh · 0 followers</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">224</td>
+<td align="right"><b>229</b></td>
+<td align="right">225</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -600,7 +600,7 @@
 | 7 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **13** | #10 |
 | 8 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **12** | #19 |
 | 9 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **8** | #6 |
-| 10 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **4** | #11 |
+| 10 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **5** | #11 |
 
 </details>
 
@@ -611,7 +611,7 @@
 - **Measured:** 173 of 173 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 38 of 55 in round 1.
+- **Location discovery:** term 41 of 55 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

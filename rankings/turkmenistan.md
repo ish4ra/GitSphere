@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
 
 </div>
 
@@ -45,7 +45,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/getparty"><b>vbauerster/getparty</b></a><br><sub>HTTP Download Manager with multi-parts</sub></td>
+<td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/getparty"><b>vbauerster/getparty</b></a><br><sub>Multi-part HTTP download manager</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">17</td>
 <td>Go</td>

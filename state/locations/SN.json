@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T11:09:47.231Z",
 "terms": {"count":124,"fingerprint":"124:2341c09e"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Senegal","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:47.231Z","stats":{"splits":26,"leaves":26,"pages":52}},
+"specIndex": 1,
+"active": {"term":"Senegal","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T06:59:36.992Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":52,"accounts":1475},
-"updatedAt": "2026-11-24T11:09:47.231Z"
+"stats": {"requests":84,"pages":58,"accounts":1735},
+"updatedAt": "2026-12-16T06:59:36.992Z"
 }

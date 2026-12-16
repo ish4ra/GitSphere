@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 81</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 82</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/beacon-kit"><b>berachain/beacon-kit</b></a><br><sub>A modular framework for building EVM consensus clients ⛵️✨</sub></td>
 <td align="right"><b>324</b></td>
-<td align="right">286</td>
+<td align="right">287</td>
 <td>Go</td>
 </tr>
 <tr>

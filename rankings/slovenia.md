@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,14 +445,14 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ArnesSI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnesSI/netbox-inventory"><b>ArnesSI/netbox-inventory</b></a><br><sub>Manage your hardware inventory in NetBox</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/vicoslab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vicoslab/mixed-segdec-net-comind2021"><b>vicoslab/mixed-segdec-net-comind2021</b></a><br><sub>Official PyTorch implementation for &quot;Mixed supervision for surface-defect detection: from weakly to fully supervised le…</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 499</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 499</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -766,10 +766,10 @@
 | 132 | [alvarofraguas](https://github.com/alvarofraguas) <sub>&#64;alvarofraguas</sub> | **3** | 11 | <sub>Andorra</sub> |
 | 133 | [Dylan Da Costa](https://github.com/DylanDaCosta23) <sub>&#64;DylanDaCosta23</sub> | **3** | 8 | <sub>Andorra la Vella, Andorra</sub> |
 | 134 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **3** | 6 | <sub>Ordino, Andorra</sub> |
-| 135 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **3** | 5 | <sub>Andorra</sub> |
-| 136 | [alex-pauer](https://github.com/alex-pauer) <sub>&#64;alex-pauer</sub> | **3** | 4 | <sub>andorra</sub> |
-| 137 | [grxnd3r](https://github.com/grxnd3r) <sub>&#64;grxnd3r</sub> | **3** | 2 | <sub>Andorra la Vella</sub> |
-| 138 | [Manu Valle](https://github.com/manustik) <sub>&#64;manustik</sub> | **3** | 2 | <sub>Andorra</sub> |
+| 135 | [Manu Valle](https://github.com/manustik) <sub>&#64;manustik</sub> | **3** | 5 | <sub>Andorra</sub> |
+| 136 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **3** | 5 | <sub>Andorra</sub> |
+| 137 | [alex-pauer](https://github.com/alex-pauer) <sub>&#64;alex-pauer</sub> | **3** | 4 | <sub>andorra</sub> |
+| 138 | [grxnd3r](https://github.com/grxnd3r) <sub>&#64;grxnd3r</sub> | **3** | 2 | <sub>Andorra la Vella</sub> |
 | 139 | [Miguel Cuervo](https://github.com/mcuervoe) <sub>&#64;mcuervoe</sub> | **3** | 1 | <sub>Andorra</sub> |
 | 140 | [Max.](https://github.com/MaxIsDumbLoL) <sub>&#64;MaxIsDumbLoL</sub> | **3** | 0 | <sub>Andorra</sub> |
 | 141 | [Igor Kokorev](https://github.com/IgorKokorev) <sub>&#64;IgorKokorev</sub> | **2** | 66 | <sub>Andorra</sub> |

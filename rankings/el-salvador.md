@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/jellyfin-plugin-lastfm"><b>jesseward/jellyfin-plugin-lastfm</b></a> <sub>archived</sub><br><sub>LastFM plugin for the Jellyfin media system. Fork of the Emby Last.FM plug-in</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
@@ -743,7 +743,7 @@
 | Swift | 5 | ███▍ | 1.9k | #21 <a href="https://github.com/honghaoz/Ji">honghaoz/Ji</a> |
 | C | 3 | ██ | 4.8k | #8 <a href="https://github.com/mvp/uhubctl">mvp/uhubctl</a> |
 | HTML | 3 | ██ | 1.4k | #19 <a href="https://github.com/mars/heroku-cra-node">mars/heroku-cra-node</a> |
-| C# | 3 | ██ | 768 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
+| C# | 3 | ██ | 767 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
 | Shell | 2 | █▍ | 3.4k | #6 <a href="https://github.com/mars/create-react-app-buildpack">mars/create-react-app-buildpack</a> |
 | Liquid | 2 | █▍ | 722 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
 | Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |

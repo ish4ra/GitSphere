@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 384</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 386</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/RshaCuDeVidro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RshaCuDeVidro/larperCord"><b>RshaCuDeVidro/larperCord</b></a><br><sub>A native Discord client of about 100~ MB RAM, whose entire interface is a theme file.</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">29</td>
 <td>Zig</td>
 </tr>
@@ -741,7 +741,7 @@
 | Shell | 5 | ██▏ | 130 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
 | HTML | 5 | ██▏ | 18 | #42 <a href="https://github.com/cmd2001/market.sjtu.edu.cn">cmd2001/market.sjtu.edu.cn</a> |
 | CSS | 4 | █▋ | 10 | #55 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |
-| Zig | 3 | █▎ | 370 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
+| Zig | 3 | █▎ | 373 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
 | C++ | 3 | █▎ | 10 | #46 <a href="https://github.com/cmd2001/TicketSystem-2020">cmd2001/TicketSystem-2020</a> |
 | Rust | 2 | ▉ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
 | Dart | 2 | ▉ | 25 | #27 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 30 of 47 in round 1.
+- **Location discovery:** term 33 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

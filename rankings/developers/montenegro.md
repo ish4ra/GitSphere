@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -971,7 +971,7 @@
 | 329 | [Predrag](https://github.com/Predrag777) <sub>&#64;Predrag777</sub> | **4** | 42 | <sub>Montenegro</sub> |
 | 330 | [Kirill Shevchenko](https://github.com/Vimpil) <sub>&#64;Vimpil</sub> | **4** | 39 | <sub>Montenegro</sub> |
 | 331 | [Valentin K](https://github.com/ValDagon) <sub>&#64;ValDagon</sub> | **4** | 33 | <sub>Montenegro</sub> |
-| 332 | [Jaksa Vlahovic](https://github.com/jaksa-v) <sub>&#64;jaksa-v</sub> | **4** | 31 | <sub>Montenegro</sub> |
+| 332 | [Jaksa Vlahovic](https://github.com/jaksa-v) <sub>&#64;jaksa-v</sub> | **4** | 32 | <sub>Montenegro</sub> |
 | 333 | [Alexander Shekhovtsov](https://github.com/Xandir150) <sub>&#64;Xandir150</sub> | **4** | 30 | <sub>Montenegro</sub> |
 | 334 | [Edgard Novak](https://github.com/Ednokia777) <sub>&#64;Ednokia777</sub> | **4** | 29 | <sub>Montenegro, Budva</sub> |
 | 335 | [Luka Jovanovic](https://github.com/LukaJovanovic357) <sub>&#64;LukaJovanovic357</sub> | **4** | 25 | <sub>Cetinje, Montenegro</sub> |

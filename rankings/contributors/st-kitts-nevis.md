@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br><sub>Developers</sub><br><sub>🟡 61</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 21</sub> |
+| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br><sub>Developers</sub><br><sub>🟡 61</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 22</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>22</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
 
 </div>
 
@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/goronmikejones"><img src="https://avatars.githubusercontent.com/u/367099117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goronmikejones"><b>Goron MikeJones</b></a><br><sub>&#64;goronmikejones · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/michaelcantrell23"><img src="https://avatars.githubusercontent.com/u/336490107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelcantrell23"><b>michaelcantrell23</b></a><br><sub>&#64;michaelcantrell23 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -260,7 +269,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 60 of 61 discovered developers (1 awaiting measurement).
+- **Measured:** 61 of 61 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 41 of 47 in round 1.

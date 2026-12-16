@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 11</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

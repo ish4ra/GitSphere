@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/ketch"><img src="https://avatars.githubusercontent.com/u/697763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ketch"><b>David Ketcheson</b></a><br><sub>&#64;ketch</sub></td>
 <td align="right"><b>239</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td><sub>Thuwal, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -1023,19 +1023,19 @@
 | 381 | [Carlos Hinojosa](https://github.com/carlosh93) <sub>&#64;carlosh93</sub> | **37** | 31 | <sub>Saudi Arabia</sub> |
 | 382 | [Ahmed Rezk](https://github.com/arezk84) <sub>&#64;arezk84</sub> | **37** | 16 | <sub>Saudi Arabia</sub> |
 | 383 | [Ziyad Almalki](https://github.com/TR4IS) <sub>&#64;TR4IS</sub> | **37** | 16 | <sub>Riyadh, Saudi Arabia</sub> |
-| 384 | [Othman A. Abahussein](https://github.com/OthmanAba) <sub>&#64;OthmanAba</sub> | **37** | 12 | <sub>Riyadh, Saudi Arabia</sub> |
-| 385 | [Khalid A. Khalil](https://github.com/khesayed) <sub>&#64;khesayed</sub> | **37** | 7 | <sub>Riyadh, Saudi Arabia</sub> |
-| 386 | [Rakan Shalal](https://github.com/rakanshalal-wq) <sub>&#64;rakanshalal-wq</sub> | **37** | 2 | <sub>Riyadh, Saudi Arabia</sub> |
-| 387 | [Rohit Satyam](https://github.com/Rohit-Satyam) <sub>&#64;Rohit-Satyam</sub> | **36** | 116 | <sub>Saudi Arabia</sub> |
-| 388 | [aalbaharnah](https://github.com/aalbaharnah) <sub>&#64;aalbaharnah</sub> | **36** | 42 | <sub>Saudi Arabia</sub> |
-| 389 | [Sultan](https://github.com/SulRash) <sub>&#64;SulRash</sub> | **36** | 42 | <sub>Saudi Arabia</sub> |
-| 390 | [MOHAMMED MOTAHHER](https://github.com/mohdmot) <sub>&#64;mohdmot</sub> | **36** | 37 | <sub>Saudi Arabia</sub> |
-| 391 | [Mohammed Adel Seirafi](https://github.com/MahamdSirafi) <sub>&#64;MahamdSirafi</sub> | **36** | 36 | <sub>Riyadh / Saudi Arabia</sub> |
-| 392 | [Alaa Alkhater](https://github.com/alkhatera) <sub>&#64;alkhatera</sub> | **36** | 29 | <sub>Saudi Arabia</sub> |
-| 393 | [Th3Carpenter](https://github.com/securecurebt5) <sub>&#64;securecurebt5</sub> | **36** | 23 | <sub>Saudi Arabia</sub> |
-| 394 | [Hamad Al-Absi](https://github.com/HamadAlAbsi) <sub>&#64;HamadAlAbsi</sub> | **36** | 14 | <sub>Jeddah Saudi Arabia</sub> |
-| 395 | [Youssef Hussein](https://github.com/devqik) <sub>&#64;devqik</sub> | **36** | 13 | <sub>Jeddah, Saudi Arabia</sub> |
-| 396 | [Jaber Alsalamah](https://github.com/SWEJaber) <sub>&#64;SWEJaber</sub> | **36** | 13 | <sub>Riyadh, Kingdom of Saudi Arabia</sub> |
+| 384 | [Khalid A. Khalil](https://github.com/khesayed) <sub>&#64;khesayed</sub> | **37** | 7 | <sub>Riyadh, Saudi Arabia</sub> |
+| 385 | [Rakan Shalal](https://github.com/rakanshalal-wq) <sub>&#64;rakanshalal-wq</sub> | **37** | 2 | <sub>Riyadh, Saudi Arabia</sub> |
+| 386 | [Rohit Satyam](https://github.com/Rohit-Satyam) <sub>&#64;Rohit-Satyam</sub> | **36** | 116 | <sub>Saudi Arabia</sub> |
+| 387 | [aalbaharnah](https://github.com/aalbaharnah) <sub>&#64;aalbaharnah</sub> | **36** | 42 | <sub>Saudi Arabia</sub> |
+| 388 | [Sultan](https://github.com/SulRash) <sub>&#64;SulRash</sub> | **36** | 42 | <sub>Saudi Arabia</sub> |
+| 389 | [MOHAMMED MOTAHHER](https://github.com/mohdmot) <sub>&#64;mohdmot</sub> | **36** | 37 | <sub>Saudi Arabia</sub> |
+| 390 | [Mohammed Adel Seirafi](https://github.com/MahamdSirafi) <sub>&#64;MahamdSirafi</sub> | **36** | 36 | <sub>Riyadh / Saudi Arabia</sub> |
+| 391 | [Alaa Alkhater](https://github.com/alkhatera) <sub>&#64;alkhatera</sub> | **36** | 29 | <sub>Saudi Arabia</sub> |
+| 392 | [Th3Carpenter](https://github.com/securecurebt5) <sub>&#64;securecurebt5</sub> | **36** | 23 | <sub>Saudi Arabia</sub> |
+| 393 | [Hamad Al-Absi](https://github.com/HamadAlAbsi) <sub>&#64;HamadAlAbsi</sub> | **36** | 14 | <sub>Jeddah Saudi Arabia</sub> |
+| 394 | [Youssef Hussein](https://github.com/devqik) <sub>&#64;devqik</sub> | **36** | 13 | <sub>Jeddah, Saudi Arabia</sub> |
+| 395 | [Jaber Alsalamah](https://github.com/SWEJaber) <sub>&#64;SWEJaber</sub> | **36** | 13 | <sub>Riyadh, Kingdom of Saudi Arabia</sub> |
+| 396 | [Othman A. Abahussein](https://github.com/OthmanAba) <sub>&#64;OthmanAba</sub> | **36** | 12 | <sub>Riyadh, Saudi Arabia</sub> |
 | 397 | [Abdullah Al Abbas](https://github.com/AbdullahAlabbas) <sub>&#64;AbdullahAlabbas</sub> | **36** | 9 | <sub>Riyadh, Saudi Arabia</sub> |
 | 398 | [Mahmut Uludag](https://github.com/uludag) <sub>&#64;uludag</sub> | **36** | 5 | <sub>Thuwal, Saudi Arabia</sub> |
 | 399 | [Shahad](https://github.com/itshahad) <sub>&#64;itshahad</sub> | **36** | 4 | <sub>Jeddah, Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,466 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,560 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

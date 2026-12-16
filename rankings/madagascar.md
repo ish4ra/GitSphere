@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/Aruco-Android"><b>RivoLink/Aruco-Android</b></a><br><sub>OpenCV Aruco for Android</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">26</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/Toukoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toukoms/anime-dl"><b>Toukoms/anime-dl</b></a><br><sub>Download animes from voiranime</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">7</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/Aruco-Android"><b>RivoLink/Aruco-Android</b></a><br><sub>OpenCV Aruco for Android</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">26</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -739,7 +739,7 @@
 | PHP | 6 | ██▍ | 308 | #16 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | JavaScript | 5 | ██ | 174 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | Lua | 4 | █▋ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
-| Java | 3 | █▎ | 96 | #33 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
+| Java | 3 | █▎ | 95 | #34 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | C | 3 | █▎ | 74 | #56 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | PureScript | 2 | ▊ | 163 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Dart | 2 | ▊ | 41 | #75 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |

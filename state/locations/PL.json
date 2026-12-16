@@ -6,9 +6,9 @@
 "terms": {"count":170,"fingerprint":"170:711736f6"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Poland","kind":"users","queue":[{"metric":[36,47],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:00.494Z","stats":{"splits":23,"leaves":21,"pages":55}},
+"active": {"term":"Poland","kind":"users","queue":[{"metric":[36,47],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:00.494Z","stats":{"splits":23,"leaves":21,"pages":61}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":55,"accounts":1832},
+"stats": {"requests":84,"pages":61,"accounts":2132},
 "updatedAt": "2026-11-24T01:07:00.494Z"
 }

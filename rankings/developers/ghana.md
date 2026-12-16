@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 564</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 564</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,22 +221,22 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/adjeibernardmarfo"><img src="https://avatars.githubusercontent.com/u/141770969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adjeibernardmarfo"><b>Bernard Marfo Adjei</b></a><br><sub>&#64;adjeibernardmarfo</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">9</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/KenBroTech"><img src="https://avatars.githubusercontent.com/u/80349696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenBroTech"><b>Kenneth Broni</b></a><br><sub>&#64;KenBroTech</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">69</td>
+<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">44</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
+<td><a href="https://github.com/KenBroTech"><img src="https://avatars.githubusercontent.com/u/80349696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenBroTech"><b>Kenneth Broni</b></a><br><sub>&#64;KenBroTech</sub></td>
 <td align="right"><b>233</b></td>
-<td align="right">44</td>
+<td align="right">69</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>

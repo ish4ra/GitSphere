@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,23 +402,23 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/GansukhB"><img src="https://avatars.githubusercontent.com/u/232450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GansukhB"><b>GansukhB</b></a><br><sub>&#64;GansukhB</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">38</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/javkhaanj7"><img src="https://avatars.githubusercontent.com/u/3781718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javkhaanj7"><b>Javkhlantugs Nyamdorj</b></a><br><sub>&#64;javkhaanj7</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Gilimbek"><img src="https://avatars.githubusercontent.com/u/24714950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilimbek"><b>Gilimbek</b></a><br><sub>&#64;Gilimbek</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/GansukhB"><img src="https://avatars.githubusercontent.com/u/232450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GansukhB"><b>GansukhB</b></a><br><sub>&#64;GansukhB</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">38</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>

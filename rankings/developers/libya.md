@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -917,29 +917,29 @@
 | 275 | [Soma&#95;Ftees](https://github.com/somaftees) <sub>&#64;somaftees</sub> | **7** | 41 | <sub>Libya</sub> |
 | 276 | [Alaa Yacoub](https://github.com/alaaelbarasi) <sub>&#64;alaaelbarasi</sub> | **7** | 31 | <sub>benghazi libya</sub> |
 | 277 | [Nabel](https://github.com/Elkharbash) <sub>&#64;Elkharbash</sub> | **7** | 31 | <sub>Tripoli, Libya</sub> |
-| 278 | [Muhammad El Hesnaoui](https://github.com/MuhaHesnaoui) <sub>&#64;MuhaHesnaoui</sub> | **7** | 20 | <sub>Benghazi, Libya</sub> |
-| 279 | [rdn91](https://github.com/rdn91) <sub>&#64;rdn91</sub> | **7** | 20 | <sub>Tripoli, Libya</sub> |
-| 280 | [𝓩𝓐𝓚𝓡𝓘𝓐 𝓩𝓐𝓚𝓡𝓨](https://github.com/zakriazakry) <sub>&#64;zakriazakry</sub> | **7** | 20 | <sub>Libya - Az Zawiyah</sub> |
-| 281 | [Abdulhamid Zoubi](https://github.com/debuglore) <sub>&#64;debuglore</sub> | **7** | 19 | <sub>Misrata, Libya</sub> |
-| 282 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **7** | 14 | <sub>Libya</sub> |
-| 283 | [bingus8bit](https://github.com/bingussssbaldcat) <sub>&#64;bingussssbaldcat</sub> | **7** | 13 | <sub>Libya, Benghazi</sub> |
-| 284 | [Monsef Eledrisse](https://github.com/monsefrock) <sub>&#64;monsefrock</sub> | **7** | 13 | <sub>Libya</sub> |
-| 285 | [Mustafa Abar](https://github.com/M3bar-crypto) <sub>&#64;M3bar-crypto</sub> | **7** | 9 | <sub>Libya</sub> |
-| 286 | [Mohamed ALbaaja](https://github.com/medobaja) <sub>&#64;medobaja</sub> | **7** | 9 | <sub>Benghazi, Libya</sub> |
-| 287 | [AlZahra Saed ALQUOUD](https://github.com/Zahra-E) <sub>&#64;Zahra-E</sub> | **7** | 7 | <sub>Libya</sub> |
-| 288 | [Hisham Elghaoud](https://github.com/Hisham-Elghaoud) <sub>&#64;Hisham-Elghaoud</sub> | **7** | 6 | <sub>Libya</sub> |
-| 289 | [Ahmed Alkaloush](https://github.com/kaloosh08) <sub>&#64;kaloosh08</sub> | **7** | 6 | <sub>Libya</sub> |
-| 290 | [Mohamed Bay](https://github.com/mohamedkbay) <sub>&#64;mohamedkbay</sub> | **7** | 6 | <sub>Libya</sub> |
-| 291 | [Goma Najah](https://github.com/gomanajah) <sub>&#64;gomanajah</sub> | **7** | 5 | <sub>Libya</sub> |
-| 292 | [Radwan Elhaj](https://github.com/radwanbj) <sub>&#64;radwanbj</sub> | **7** | 4 | <sub>Tripoli, Libya</sub> |
-| 293 | [Taimur Aziz](https://github.com/Taimurian) <sub>&#64;Taimurian</sub> | **7** | 3 | <sub>Libya</sub> |
-| 294 | [﮼احمد الترهوني](https://github.com/xzxa) <sub>&#64;xzxa</sub> | **7** | 3 | <sub>Tripoli,libya</sub> |
-| 295 | [Abdussalam Almajdoob](https://github.com/Tearfy) <sub>&#64;Tearfy</sub> | **7** | 0 | <sub>Tripoli, Libya</sub> |
-| 296 | [Asmaa Nasr](https://github.com/Asma-Nasr) <sub>&#64;Asma-Nasr</sub> | **6** | 55 | <sub>Libya</sub> |
-| 297 | [Fooz Barakat](https://github.com/FoozBarakat) <sub>&#64;FoozBarakat</sub> | **6** | 48 | <sub>Libya</sub> |
-| 298 | [Abdulrahman Kablan](https://github.com/joker-ly) <sub>&#64;joker-ly</sub> | **6** | 34 | <sub>Libya</sub> |
-| 299 | [Mourad Sleem](https://github.com/msbzti02) <sub>&#64;msbzti02</sub> | **6** | 31 | <sub>zliten,libya</sub> |
-| 300 | [Ahd libya](https://github.com/AhdLibya) <sub>&#64;AhdLibya</sub> | **6** | 23 | <sub>Libya / Tripoli</sub> |
+| 278 | [rdn91](https://github.com/rdn91) <sub>&#64;rdn91</sub> | **7** | 20 | <sub>Tripoli, Libya</sub> |
+| 279 | [𝓩𝓐𝓚𝓡𝓘𝓐 𝓩𝓐𝓚𝓡𝓨](https://github.com/zakriazakry) <sub>&#64;zakriazakry</sub> | **7** | 20 | <sub>Libya - Az Zawiyah</sub> |
+| 280 | [Abdulhamid Zoubi](https://github.com/debuglore) <sub>&#64;debuglore</sub> | **7** | 19 | <sub>Misrata, Libya</sub> |
+| 281 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **7** | 14 | <sub>Libya</sub> |
+| 282 | [bingus8bit](https://github.com/bingussssbaldcat) <sub>&#64;bingussssbaldcat</sub> | **7** | 13 | <sub>Libya, Benghazi</sub> |
+| 283 | [Monsef Eledrisse](https://github.com/monsefrock) <sub>&#64;monsefrock</sub> | **7** | 13 | <sub>Libya</sub> |
+| 284 | [Mustafa Abar](https://github.com/M3bar-crypto) <sub>&#64;M3bar-crypto</sub> | **7** | 9 | <sub>Libya</sub> |
+| 285 | [Mohamed ALbaaja](https://github.com/medobaja) <sub>&#64;medobaja</sub> | **7** | 9 | <sub>Benghazi, Libya</sub> |
+| 286 | [AlZahra Saed ALQUOUD](https://github.com/Zahra-E) <sub>&#64;Zahra-E</sub> | **7** | 7 | <sub>Libya</sub> |
+| 287 | [Hisham Elghaoud](https://github.com/Hisham-Elghaoud) <sub>&#64;Hisham-Elghaoud</sub> | **7** | 6 | <sub>Libya</sub> |
+| 288 | [Ahmed Alkaloush](https://github.com/kaloosh08) <sub>&#64;kaloosh08</sub> | **7** | 6 | <sub>Libya</sub> |
+| 289 | [Mohamed Bay](https://github.com/mohamedkbay) <sub>&#64;mohamedkbay</sub> | **7** | 6 | <sub>Libya</sub> |
+| 290 | [Goma Najah](https://github.com/gomanajah) <sub>&#64;gomanajah</sub> | **7** | 5 | <sub>Libya</sub> |
+| 291 | [Radwan Elhaj](https://github.com/radwanbj) <sub>&#64;radwanbj</sub> | **7** | 4 | <sub>Tripoli, Libya</sub> |
+| 292 | [Taimur Aziz](https://github.com/Taimurian) <sub>&#64;Taimurian</sub> | **7** | 3 | <sub>Libya</sub> |
+| 293 | [﮼احمد الترهوني](https://github.com/xzxa) <sub>&#64;xzxa</sub> | **7** | 3 | <sub>Tripoli,libya</sub> |
+| 294 | [Abdussalam Almajdoob](https://github.com/Tearfy) <sub>&#64;Tearfy</sub> | **7** | 0 | <sub>Tripoli, Libya</sub> |
+| 295 | [Asmaa Nasr](https://github.com/Asma-Nasr) <sub>&#64;Asma-Nasr</sub> | **6** | 55 | <sub>Libya</sub> |
+| 296 | [Fooz Barakat](https://github.com/FoozBarakat) <sub>&#64;FoozBarakat</sub> | **6** | 48 | <sub>Libya</sub> |
+| 297 | [Abdulrahman Kablan](https://github.com/joker-ly) <sub>&#64;joker-ly</sub> | **6** | 34 | <sub>Libya</sub> |
+| 298 | [Mourad Sleem](https://github.com/msbzti02) <sub>&#64;msbzti02</sub> | **6** | 31 | <sub>zliten,libya</sub> |
+| 299 | [Ahd libya](https://github.com/AhdLibya) <sub>&#64;AhdLibya</sub> | **6** | 23 | <sub>Libya / Tripoli</sub> |
+| 300 | [Muhammad El Hesnaoui](https://github.com/MuhaHesnaoui) <sub>&#64;MuhaHesnaoui</sub> | **6** | 20 | <sub>Benghazi, Libya</sub> |
 | 301 | [Eiad Oumer](https://github.com/eiadoumer) <sub>&#64;eiadoumer</sub> | **6** | 19 | <sub>Tripoli/Libya</sub> |
 | 302 | [Ghaith Gammar](https://github.com/Saharaifs) <sub>&#64;Saharaifs</sub> | **6** | 18 | <sub>Tripoli Libya</sub> |
 | 303 | [Elferjani](https://github.com/s8kun) <sub>&#64;s8kun</sub> | **6** | 17 | <sub>Benghazi,Libya</sub> |

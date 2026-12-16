@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>15,992</b></td>
+<td align="right"><b>15,993</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/cubedro"><img src="https://avatars.githubusercontent.com/u/6094026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cubedro"><b>Marian OANCΞA</b></a><br><sub>&#64;cubedro</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">106</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/sebuzdugan"><img src="https://avatars.githubusercontent.com/u/81054605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebuzdugan"><b>Sebastian Buzdugan</b></a><br><sub>&#64;sebuzdugan</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">76</td>
 <td><sub>Cluj-Napoca</sub></td>
 </tr>
@@ -584,22 +584,22 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/NYOGamesCOM"><img src="https://avatars.githubusercontent.com/u/3257915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYOGamesCOM"><b>13Thomas</b></a><br><sub>&#64;NYOGamesCOM</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">102</td>
-<td><sub>Romania</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/andreiverse"><img src="https://avatars.githubusercontent.com/u/35298550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreiverse"><b>Andrei Sonea</b></a><br><sub>&#64;andreiverse</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">140</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
+<td align="right">82</td>
+<td><a href="https://github.com/NYOGamesCOM"><img src="https://avatars.githubusercontent.com/u/3257915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYOGamesCOM"><b>13Thomas</b></a><br><sub>&#64;NYOGamesCOM</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">102</td>
+<td><sub>Romania</sub></td>
+</tr>
+<tr>
 <td align="right">83</td>
 <td><a href="https://github.com/alinaduca"><img src="https://avatars.githubusercontent.com/u/94075775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinaduca"><b>Alina Duca</b></a><br><sub>&#64;alinaduca</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">32</td>
 <td><sub>Iași, România</sub></td>
 </tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/mgax"><img src="https://avatars.githubusercontent.com/u/27617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgax"><b>Alex Morega</b></a><br><sub>&#64;mgax</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">193</td>
+<td><sub>Bucharest, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/razvancir96"><img src="https://avatars.githubusercontent.com/u/40989335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razvancir96"><b>Răzvan Cîrlugea</b></a><br><sub>&#64;razvancir96</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">65</td>
 <td><sub>Bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/mgax"><img src="https://avatars.githubusercontent.com/u/27617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgax"><b>Alex Morega</b></a><br><sub>&#64;mgax</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">193</td>
-<td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,566 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 1,633 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

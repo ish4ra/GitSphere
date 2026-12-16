@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../antigua-barbuda.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/antigua-barbuda.md">🔥<br><sub>Contributors</sub><br><sub>🟢 24</sub></a> |
+| <a href="../antigua-barbuda.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/antigua-barbuda.md">🔥<br><sub>Contributors</sub><br><sub>🟢 25</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/SkB1RD"><img src="https://avatars.githubusercontent.com/u/143463598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkB1RD"><b>Joshua E. Langford</b></a><br><sub>&#64;SkB1RD</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Antigua &amp; Barbuda</sub></td>
 </tr>
 <tr>

@@ -45,20 +45,20 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mh0lt"><img src="https://avatars.githubusercontent.com/u/135143369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mh0lt"><b>Mark Holt</b></a><br><sub>&#64;mh0lt · 7 followers</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">201</td>
-<td align="right">251</td>
-<td align="right">136</td>
-<td align="right">96</td>
+<td align="right"><b>694</b></td>
+<td align="right">205</td>
+<td align="right">253</td>
+<td align="right">138</td>
+<td align="right">97</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tris203"><img src="https://avatars.githubusercontent.com/u/18444302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tris203"><b>Tristan Knight</b></a><br><sub>&#64;tris203 · 45 followers</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">253</td>
-<td align="right">197</td>
-<td align="right">23</td>
-<td align="right">47</td>
+<td align="right"><b>528</b></td>
+<td align="right">249</td>
+<td align="right">196</td>
+<td align="right">20</td>
+<td align="right">49</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -485,9 +485,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **293** | #2 |
-| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **251** | #3 |
+| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **253** | #3 |
 | 🥉 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **229** | #1 |
-| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **197** | #4 |
+| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **196** | #4 |
 | 5 | [Aimee Taylor](https://github.com/AimeeJATDev) <sub>&#64;AimeeJATDev</sub> | **73** | #6 |
 | 6 | [Ric Le Poidevin](https://github.com/RicLeP) <sub>&#64;RicLeP</sub> | **33** | #7 |
 | 7 | [Ormer Modular](https://github.com/ormermodular) <sub>&#64;ormermodular</sub> | **21** | #5 |
@@ -502,9 +502,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **136** | #3 |
+| 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **138** | #3 |
 | 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **114** | #1 |
-| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **23** | #4 |
+| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **20** | #4 |
 | 4 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **13** | #2 |
 | 5 | [Barry Pitfield](https://github.com/bkp7) <sub>&#64;bkp7</sub> | **3** | #26 |
 
@@ -516,8 +516,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **274** | #2 |
-| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **96** | #3 |
-| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **47** | #4 |
+| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **97** | #3 |
+| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **49** | #4 |
 | 4 | [Tom Upson](https://github.com/tomupson) <sub>&#64;tomupson</sub> | **7** | #22 |
 | 5 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **6** | #1 |
 | 6 | [Daniel Lake](https://github.com/laked0601) <sub>&#64;laked0601</sub> | **3** | #14 |

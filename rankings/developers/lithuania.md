@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">47</td>
 <td><sub>Kaunas</sub></td>
 </tr>
@@ -944,7 +944,7 @@
 | 302 | [Ieva Jakšaitytė](https://github.com/kaunas163) <sub>&#64;kaunas163</sub> | **29** | 6 | <sub>Kaunas, Lithuania</sub> |
 | 303 | [Rolandas](https://github.com/rolka) <sub>&#64;rolka</sub> | **28** | 512 | <sub>Klaipeda, Lithuania</sub> |
 | 304 | [Aleksas Pielikis](https://github.com/aleksas) <sub>&#64;aleksas</sub> | **28** | 136 | <sub>Vilnius, Lithuania</sub> |
-| 305 | [Artiom Tretjakovas](https://github.com/ArtiomTr) <sub>&#64;ArtiomTr</sub> | **28** | 85 | <sub>Vilnius, Lithuania</sub> |
+| 305 | [Artiom Tretjakovas](https://github.com/ArtiomTr) <sub>&#64;ArtiomTr</sub> | **28** | 84 | <sub>Vilnius, Lithuania</sub> |
 | 306 | [Martynas Žilinskas](https://github.com/MartynasZilinskas) <sub>&#64;MartynasZilinskas</sub> | **28** | 71 | <sub>Kaunas, Lithuania</sub> |
 | 307 | [Vilius Luneckas](https://github.com/ViliusLuneckas) <sub>&#64;ViliusLuneckas</sub> | **28** | 46 | <sub>Vilnius, Lithuania</sub> |
 | 308 | [Pijus](https://github.com/pijusp) <sub>&#64;pijusp</sub> | **28** | 21 | <sub>Lithuania</sub> |
@@ -1218,7 +1218,7 @@
 | 568 | [Povilas Poderskis](https://github.com/povilasp) <sub>&#64;povilasp</sub> | **16** | 2 | <sub>Kaunas, Lithuania</sub> |
 | 569 | [Urust Global](https://github.com/UrustGlobal) <sub>&#64;UrustGlobal</sub> | **16** | 1 | <sub>Lithuania</sub> |
 | 570 | [Rimantas Liubertas](https://github.com/imcat) <sub>&#64;imcat</sub> | **16** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 571 | [🦊](https://github.com/ZomkaDEV) <sub>&#64;ZomkaDEV</sub> | **15** | 88 | <sub>Lithuania</sub> |
+| 571 | [🦊](https://github.com/ZomkaDEV) <sub>&#64;ZomkaDEV</sub> | **15** | 89 | <sub>Lithuania</sub> |
 | 572 | [Simonas Gildutis](https://github.com/simonasdev) <sub>&#64;simonasdev</sub> | **15** | 69 | <sub>Vilnius, Lithuania</sub> |
 | 573 | [owenn](https://github.com/Companion) <sub>&#64;Companion</sub> | **15** | 64 | <sub>Lithuania, Vilnius</sub> |
 | 574 | [Rishan Dilruk](https://github.com/DilrukR) <sub>&#64;DilrukR</sub> | **15** | 62 | <sub>Lithuania</sub> |

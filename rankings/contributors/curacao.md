@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 5 followers</sub></td>
-<td align="right"><b>721</b></td>
-<td align="right">619</td>
-<td align="right">78</td>
+<td align="right"><b>748</b></td>
+<td align="right">636</td>
+<td align="right">88</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -369,7 +369,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **628** | #1 |
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **136** | #2 |
-| 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **78** | #3 |
+| 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **88** | #3 |
 | 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #13 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
 | 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **5** | #9 |

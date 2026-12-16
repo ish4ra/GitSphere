@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,22 +334,22 @@
 <td align="right">45</td>
 <td><img src="https://github.com/Frave07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frave07/Flutter-Delivery-App"><b>Frave07/Flutter-Delivery-App</b></a><br><sub>Delivery APP - Flutter</sub></td>
 <td align="right"><b>337</b></td>
-<td align="right">179</td>
+<td align="right">178</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">31</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><img src="https://github.com/continuum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/continuum/active_importer"><b>continuum/active&#95;importer</b></a> <sub>archived</sub><br><sub>Define importers that load tabular data from spreadsheets or CSV files into any ActiveRecord-like ORM.</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">31</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -753,7 +753,7 @@
 | Blade | 1 | ▌ | 377 | #41 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
 | Lua | 1 | ▌ | 375 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #43 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
-| Ruby | 1 | ▌ | 326 | #47 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
+| Ruby | 1 | ▌ | 326 | #46 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
 | Pascal | 1 | ▌ | 264 | #54 <a href="https://github.com/elbereth/DragonUnPACKer">elbereth/DragonUnPACKer</a> |
 | RAML | 1 | ▌ | 233 | #60 <a href="https://github.com/jdiegodcp/ramlfications">jdiegodcp/ramlfications</a> |
 | Smali | 1 | ▌ | 184 | #77 <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900">mriscoc/Sparrow-Extended-UI-for-RIGOL-D…</a> |

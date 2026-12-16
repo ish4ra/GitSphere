@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 218</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 72</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 218</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 73</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

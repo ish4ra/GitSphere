@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/YTTechiePress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YTTechiePress/custom-woocommerce-payment-gateway"><b>YTTechiePress/custom-woocommerce-payment-gateway</b></a><br><sub>Youtube video code for Series on custom woocommerce payment gateway</sub></td>
 <td align="right"><b>68</b></td>
-<td align="right">85</td>
+<td align="right">84</td>
 <td>PHP</td>
 </tr>
 <tr>

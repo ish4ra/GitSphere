@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/BDROID"><b>BotolMehedi/BDROID</b></a><br><sub>ANDROID BOTNET &#124; ANDROID RAT &#124; EASY TO USE &#124; EASY TO CONTROL &#124; WITHOUT ROOT &#124; REMOTELY CONTROL ANDROID 2022</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/company-website"><b>HossamGouda/company-website</b></a></td>
+<td align="right"><b>165</b></td>
+<td align="right">2</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/Discord-Bots-Hack"><b>REVENGE977/Discord-Bots-Hack</b></a><br><sub>Discord Bots Hacking</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/control-panel"><b>HossamGouda/control-panel</b></a></td>
+<td align="right"><b>164</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/ecommerce"><b>HossamGouda/ecommerce</b></a><br><sub>ecommerce</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/Movies-Api"><b>HossamGouda/Movies-Api</b></a></td>
+<td align="right"><b>164</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/aniskoubaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aniskoubaa/ros_essentials_cpp"><b>aniskoubaa/ros&#95;essentials&#95;cpp</b></a></td>
 <td align="right"><b>163</b></td>
 <td align="right">149</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">74</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Almo7aya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almo7aya/openingh.nvim"><b>Almo7aya/openingh.nvim</b></a><br><sub>Open file or project in GitHub for neovim written in lua</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">29</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/FarisHijazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarisHijazi/localCopilot"><b>FarisHijazi/localCopilot</b></a><br><sub>A self-hosted github copilot guide using oobabooga webui</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">12</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/MohOulabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohOulabi/react-brackets"><b>MohOulabi/react-brackets</b></a><br><sub>Tournament brackets for React and React Native. Single and double elimination, round robin and Swiss: headless on the w…</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">66</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/akaifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akaifi/MultiObjectTrackingBasedOnColor"><b>akaifi/MultiObjectTrackingBasedOnColor</b></a><br><sub>Track multiple objects based on their color using OpenCV</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">61</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Dev-Salem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Salem/dribbble_recipe_challenge"><b>Dev-Salem/dribbble&#95;recipe&#95;challenge</b></a><br><sub>A Flutter app that demonstrates Flutter&#39;s ability to create a beautiful UI with complex animations.</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">39</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/reflective-ui-kmm"><b>SEAbdulbasit/reflective-ui-kmm</b></a><br><sub>This is to create a reflective UI in Compose Multiplatform</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">17</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/my-news"><b>HossamGouda/my-news</b></a></td>
+<td align="right"><b>163</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/awssat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awssat/laravel-arabic-files"><b>awssat/laravel-arabic-files</b></a><br><sub>🇸🇦 Arabic Translations/Config for Laravel 📿</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">75</td>
-<td>PHP</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/brand-banner"><b>HossamGouda/brand-banner</b></a></td>
+<td align="right"><b>162</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,34 +728,35 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (18 repositories)</summary>
+<summary><b>25 languages</b> — led by Python (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 18 | ████████ | 8.3k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| No language detected | 9 | ████ | 5.7k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
-| TypeScript | 9 | ████ | 3.0k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
-| JavaScript | 8 | ███▌ | 2.3k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
-| Jupyter Notebook | 7 | ███▏ | 3.4k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
-| Kotlin | 7 | ███▏ | 3.2k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
-| PHP | 5 | ██▎ | 2.6k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
-| Java | 4 | █▊ | 1.4k | #21 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
-| Rust | 4 | █▊ | 1.4k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
-| Dart | 4 | █▊ | 1.0k | #28 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
-| C++ | 4 | █▊ | 982 | #44 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
+| Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
+| No language detected | 9 | ████▎ | 5.7k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
+| JavaScript | 9 | ████▎ | 2.5k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
+| TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
+| Jupyter Notebook | 7 | ███▎ | 3.4k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
+| Kotlin | 6 | ██▉ | 3.0k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
+| HTML | 5 | ██▍ | 818 | #91 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
+| PHP | 4 | █▉ | 2.4k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
+| Java | 4 | █▉ | 1.4k | #21 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
+| Rust | 4 | █▉ | 1.4k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
 | C | 3 | █▍ | 3.2k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
 | Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #25 <a href="https://github.com/orangci/walls">orangci/walls</a> |
-| Objective-C | 2 | ▉ | 933 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
-| Swift | 2 | ▉ | 750 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
+| Dart | 3 | █▍ | 849 | #28 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
+| C++ | 3 | █▍ | 823 | #44 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
+| Objective-C | 2 | █ | 933 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
+| Swift | 2 | █ | 750 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
 | Ruby | 1 | ▌ | 503 | #22 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 420 | #31 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
 | Astro | 1 | ▌ | 344 | #41 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #64 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #81 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
 | C# | 1 | ▌ | 167 | #88 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
-| Lua | 1 | ▌ | 163 | #94 <a href="https://github.com/Almo7aya/openingh.nvim">Almo7aya/openingh.nvim</a> |
-| SCSS | 1 | ▌ | 163 | #93 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
+| Lua | 1 | ▌ | 163 | #98 <a href="https://github.com/Almo7aya/openingh.nvim">Almo7aya/openingh.nvim</a> |
+| SCSS | 1 | ▌ | 163 | #97 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
 
 </details>
 
@@ -764,8 +765,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 162 stars; 150 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
