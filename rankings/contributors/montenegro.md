@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -458,15 +458,6 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/JadeRemi"><img src="https://avatars.githubusercontent.com/u/85193527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadeRemi"><b>JadeRemi</b></a><br><sub>&#64;JadeRemi · 0 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">156</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/Disorrder"><img src="https://avatars.githubusercontent.com/u/2883539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Disorrder"><b>Disorder AA</b></a><br><sub>&#64;Disorrder · 10 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">166</td>
@@ -475,7 +466,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/npetyaeva"><img src="https://avatars.githubusercontent.com/u/36761623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/npetyaeva"><b>npetyaeva</b></a><br><sub>&#64;npetyaeva · 3 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">175</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/3x6dll9ff"><img src="https://avatars.githubusercontent.com/u/103842703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3x6dll9ff"><b>Danila</b></a><br><sub>&#64;3x6dll9ff · 15 followers</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">148</td>
@@ -493,13 +484,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Romkalis"><img src="https://avatars.githubusercontent.com/u/117698032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Romkalis"><b>Roman Bondachuk</b></a><br><sub>&#64;Romkalis · 2 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">90</td>
 <td align="right">25</td>
 <td align="right">12</td>
 <td align="right">17</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/JadeRemi"><img src="https://avatars.githubusercontent.com/u/85193527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadeRemi"><b>JadeRemi</b></a><br><sub>&#64;JadeRemi · 0 followers</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">142</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -957,9 +957,9 @@
 | 121 | [Zachary Blakley](https://github.com/zblakley) <sub>&#64;zblakley</sub> | **14** | 7 | 0 | 0 | 0 |
 | 122 | [Mladen Rakonjac](https://github.com/mladenrakonjac) <sub>&#64;mladenrakonjac</sub> | **13** | 12 | 0 | 0 | 0 |
 | 123 | [Aleksa Doderović](https://github.com/Doder) <sub>&#64;Doder</sub> | **13** | 9 | 4 | 0 | 0 |
-| 124 | [Siarhei Naralenkau](https://github.com/narach) <sub>&#64;narach</sub> | **13** | 3 | 6 | 0 | 0 |
-| 125 | [Djordje Lacmanovic](https://github.com/djordjelacmanovic) <sub>&#64;djordjelacmanovic</sub> | **12** | 2 | 0 | 9 | 0 |
-| 126 | [Dragan Jovanov](https://github.com/GakunGak) <sub>&#64;GakunGak</sub> | **11** | 6 | 0 | 0 | 1 |
+| 124 | [Djordje Lacmanovic](https://github.com/djordjelacmanovic) <sub>&#64;djordjelacmanovic</sub> | **12** | 2 | 0 | 9 | 0 |
+| 125 | [Dragan Jovanov](https://github.com/GakunGak) <sub>&#64;GakunGak</sub> | **11** | 6 | 0 | 0 | 1 |
+| 126 | [Siarhei Naralenkau](https://github.com/narach) <sub>&#64;narach</sub> | **11** | 3 | 6 | 0 | 0 |
 | 127 | [Uroš Radunović](https://github.com/UrkeNzY) <sub>&#64;UrkeNzY</sub> | **10** | 9 | 0 | 0 | 0 |
 | 128 | [Ivan Radunovic](https://github.com/ivanderbu2) <sub>&#64;ivanderbu2</sub> | **9** | 9 | 0 | 0 | 0 |
 | 129 | [Evgeny](https://github.com/wastemaster) <sub>&#64;wastemaster</sub> | **9** | 8 | 0 | 0 | 0 |
@@ -1055,7 +1055,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 202 of 1,300 discovered developers (1,098 awaiting measurement).
+- **Measured:** 204 of 1,300 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 44 in round 1.

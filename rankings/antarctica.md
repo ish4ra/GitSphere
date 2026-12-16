@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/boxkit"><b>ublue-os/boxkit</b></a><br><sub>Build your own custom OCI distrobox container</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -676,8 +676,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">88</td>
+<td align="right"><b>112</b></td>
+<td align="right">89</td>
 <td>Shell</td>
 </tr>
 <tr>

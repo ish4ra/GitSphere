@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 156</sub> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 157</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>157</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
 
 </div>
 
@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Gotman08"><img src="https://avatars.githubusercontent.com/u/52129064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gotman08"><b>Nyko</b></a><br><sub>&#64;Gotman08 · 6 followers</sub></td>
+<td align="right"><b>629</b></td>
+<td align="right">477</td>
+<td align="right">92</td>
+<td align="right">0</td>
+<td align="right">44</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/zakariahere"><img src="https://avatars.githubusercontent.com/u/54307711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakariahere"><b>Zak</b></a><br><sub>&#64;zakariahere · 12 followers</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">467</td>
@@ -295,7 +304,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/hameerabbasi"><img src="https://avatars.githubusercontent.com/u/2190658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hameerabbasi"><b>Hameer Abbasi</b></a><br><sub>&#64;hameerabbasi · 90 followers</sub></td>
 <td align="right"><b>530</b></td>
 <td align="right">139</td>
@@ -304,7 +313,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/theorm"><img src="https://avatars.githubusercontent.com/u/89853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theorm"><b>Roman Kalyakin</b></a><br><sub>&#64;theorm · 43 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">362</td>
@@ -313,22 +322,13 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/umitkaanusta"><img src="https://avatars.githubusercontent.com/u/53405015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umitkaanusta"><b>Ümit Kaan Usta</b></a><br><sub>&#64;umitkaanusta · 126 followers</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">371</td>
 <td align="right">58</td>
 <td align="right">0</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Gotman08"><img src="https://avatars.githubusercontent.com/u/52129064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gotman08"><b>Nyko</b></a><br><sub>&#64;Gotman08 · 6 followers</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">317</td>
-<td align="right">47</td>
-<td align="right">0</td>
-<td align="right">36</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–156
+### Ranks 101–157
 
 <details>
-<summary><b>Ranks 101–156</b></summary>
+<summary><b>Ranks 101–157</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -986,10 +986,11 @@
 | 150 | [Ahmet Ipkin](https://github.com/ahmetipkin) <sub>&#64;ahmetipkin</sub> | **2** | 0 | 1 | 0 | 0 |
 | 151 | [Xavier A](https://github.com/xvrdm) <sub>&#64;xvrdm</sub> | **1** | 0 | 0 | 0 | 0 |
 | 152 | [KollyJ](https://github.com/collawolley) <sub>&#64;collawolley</sub> | **1** | 0 | 0 | 0 | 1 |
-| 153 | [Sergei Fadeev](https://github.com/barte1by) <sub>&#64;barte1by</sub> | **1** | 0 | 0 | 1 | 0 |
-| 154 | [Bharath Krishna](https://github.com/bratjay01) <sub>&#64;bratjay01</sub> | **1** | 0 | 0 | 0 | 0 |
-| 155 | [Leslie Gayard](https://github.com/LesGayard) <sub>&#64;LesGayard</sub> | **1** | 0 | 0 | 0 | 0 |
-| 156 | [Rodrigo Nascimento](https://github.com/rodrigocmn) <sub>&#64;rodrigocmn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [Abraiek](https://github.com/aymenbraiek) <sub>&#64;aymenbraiek</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [Sergei Fadeev](https://github.com/barte1by) <sub>&#64;barte1by</sub> | **1** | 0 | 0 | 1 | 0 |
+| 155 | [Bharath Krishna](https://github.com/bratjay01) <sub>&#64;bratjay01</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [Leslie Gayard](https://github.com/LesGayard) <sub>&#64;LesGayard</sub> | **1** | 0 | 0 | 0 | 0 |
+| 157 | [Rodrigo Nascimento](https://github.com/rodrigocmn) <sub>&#64;rodrigocmn</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1007,7 +1008,7 @@
 | 5 | [Bob Weinand](https://github.com/bwoebi) <sub>&#64;bwoebi</sub> | **253** | #18 |
 | 6 | [Geoffrey Crofte](https://github.com/geoffreycrofte) <sub>&#64;geoffreycrofte</sub> | **232** | #17 |
 | 7 | [Quentin JEROME](https://github.com/qjerome) <sub>&#64;qjerome</sub> | **180** | #22 |
-| 8 | [Roman Kalyakin](https://github.com/theorm) <sub>&#64;theorm</sub> | **125** | #32 |
+| 8 | [Roman Kalyakin](https://github.com/theorm) <sub>&#64;theorm</sub> | **125** | #33 |
 | 9 | [Médéric Hurier (Fmind)](https://github.com/fmind) <sub>&#64;fmind</sub> | **110** | #3 |
 | 10 | [Michel Albert](https://github.com/exhuma) <sub>&#64;exhuma</sub> | **92** | #9 |
 
@@ -1019,7 +1020,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Bob Weinand](https://github.com/bwoebi) <sub>&#64;bwoebi</sub> | **516** | #18 |
-| 🥈 | [Hameer Abbasi](https://github.com/hameerabbasi) <sub>&#64;hameerabbasi</sub> | **261** | #31 |
+| 🥈 | [Hameer Abbasi](https://github.com/hameerabbasi) <sub>&#64;hameerabbasi</sub> | **261** | #32 |
 | 🥉 | [Quentin McGaw](https://github.com/qdm12) <sub>&#64;qdm12</sub> | **130** | #21 |
 | 4 | [Jack S. Hale](https://github.com/jhale) <sub>&#64;jhale</sub> | **116** | #11 |
 | 5 | [Guillaume](https://github.com/255kb) <sub>&#64;255kb</sub> | **87** | #29 |
@@ -1042,8 +1043,8 @@
 | 4 | [Médéric Hurier (Fmind)](https://github.com/fmind) <sub>&#64;fmind</sub> | **143** | #3 |
 | 5 | [Morteza Ansarinia](https://github.com/morteza) <sub>&#64;morteza</sub> | **49** | #12 |
 | 6 | [Andy Frantz](https://github.com/andyfrantz) <sub>&#64;andyfrantz</sub> | **45** | #87 |
-| 7 | [Bruno Rodrigues](https://github.com/b-rodrigues) <sub>&#64;b-rodrigues</sub> | **40** | #1 |
-| 8 | [Nyko](https://github.com/Gotman08) <sub>&#64;Gotman08</sub> | **36** | #34 |
+| 7 | [Nyko](https://github.com/Gotman08) <sub>&#64;Gotman08</sub> | **44** | #30 |
+| 8 | [Bruno Rodrigues](https://github.com/b-rodrigues) <sub>&#64;b-rodrigues</sub> | **40** | #1 |
 | 9 | [Jack S. Hale](https://github.com/jhale) <sub>&#64;jhale</sub> | **33** | #11 |
 | 10 | [Guillaume](https://github.com/255kb) <sub>&#64;255kb</sub> | **32** | #29 |
 
@@ -1053,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 205 of 1,419 discovered developers (1,214 awaiting measurement).
+- **Measured:** 207 of 1,484 discovered developers (1,277 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

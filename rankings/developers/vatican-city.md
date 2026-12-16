@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;329 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;328 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
 
 </div>
 
@@ -136,45 +136,45 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/shapihelps-meta"><img src="https://avatars.githubusercontent.com/u/250450243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shapihelps-meta"><b>Shapi</b></a><br><sub>&#64;shapihelps-meta</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Vatican</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/fisgix"><img src="https://avatars.githubusercontent.com/u/111667497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fisgix"><b>fisgix</b></a><br><sub>&#64;fisgix</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/arturoregueira"><img src="https://avatars.githubusercontent.com/u/153575836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturoregueira"><b>Arturo Regueira</b></a><br><sub>&#64;arturoregueira</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>the vatican</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/meereuk"><img src="https://avatars.githubusercontent.com/u/86495699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meereuk"><b>KKUL</b></a><br><sub>&#64;meereuk</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/madladprankstr"><img src="https://avatars.githubusercontent.com/u/93329775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madladprankstr"><b>madrian lardprunk</b></a><br><sub>&#64;madladprankstr</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>the vatican City</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/BigFatHat"><img src="https://avatars.githubusercontent.com/u/119966105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigFatHat"><b>Ryan Zhou</b></a><br><sub>&#64;BigFatHat</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Vatican City State (Holy See)</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/shapihelps-meta"><img src="https://avatars.githubusercontent.com/u/250450243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shapihelps-meta"><b>Shapi</b></a><br><sub>&#64;shapihelps-meta</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td><sub>Vatican</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | :-- |
 | Vatican City State | 8 | ████████ | #4 <a href="https://github.com/LBreda">&#64;LBreda</a> |
 | Vatican City State (Holy See) | 4 | ████ | #5 <a href="https://github.com/NOPR9D">&#64;NOPR9D</a> |
-| The Vatican | 3 | ███ | #19 <a href="https://github.com/arturoregueira">&#64;arturoregueira</a> |
+| The Vatican | 3 | ███ | #18 <a href="https://github.com/arturoregueira">&#64;arturoregueira</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

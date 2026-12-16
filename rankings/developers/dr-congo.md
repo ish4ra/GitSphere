@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">22</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/verlaine-muhungu"><img src="https://avatars.githubusercontent.com/u/39829558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/verlaine-muhungu"><b>Verlaine&#95;Devnet</b></a><br><sub>&#64;verlaine-muhungu</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">0</td>
 <td><sub>Lubumbashi</sub></td>
 </tr>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ChengenH"><img src="https://avatars.githubusercontent.com/u/36215014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChengenH"><b>Andi</b></a><br><sub>&#64;ChengenH</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>CD</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/jdodds"><img src="https://avatars.githubusercontent.com/u/126290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdodds"><b>HUMANS</b></a><br><sub>&#64;jdodds</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td><sub>Megas-tu</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/ChengenH"><img src="https://avatars.githubusercontent.com/u/36215014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChengenH"><b>Andi</b></a><br><sub>&#64;ChengenH</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">0</td>
+<td><sub>CD</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

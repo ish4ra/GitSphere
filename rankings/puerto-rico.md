@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">446</td>
+<td align="right"><b>366</b></td>
+<td align="right">447</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/clippy"><b>EsotericSoftware/clippy</b></a><br><sub>Multifunctional Windows productivity tool for programmers and other power users</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">15</td>
 <td>C</td>
 </tr>
@@ -751,7 +751,7 @@
 | QML | 1 | ▌ | 629 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
 | Objective-C | 1 | ▌ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
 | Vim Script | 1 | ▌ | 330 | #28 <a href="https://github.com/FrenzyExists/aquarium-vim">FrenzyExists/aquarium-vim</a> |
-| C | 1 | ▌ | 144 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
+| C | 1 | ▌ | 145 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
 | CSS | 1 | ▌ | 140 | #53 <a href="https://github.com/FrenzyExists/dotfiles">FrenzyExists/dotfiles</a> |
 | Haxe | 1 | ▌ | 73 | #71 <a href="https://github.com/jegoyalu/jarisplayer">jegoyalu/jarisplayer</a> |
 | Groovy | 1 | ▌ | 59 | #86 <a href="https://github.com/mozart-analytics/sqsd">mozart-analytics/sqsd</a> |

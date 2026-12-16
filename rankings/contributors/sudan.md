@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 139</sub> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 140</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafa-online"><b>Mustafa Online</b></a><br><sub>&#64;mustafa-online · 38 followers</sub></td>
+<td><a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafa-online"><b>Mustafa Online</b></a><br><sub>&#64;mustafa-online · 37 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td align="right">4</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–139
+### Ranks 101–140
 
 <details>
-<summary><b>Ranks 101–139</b></summary>
+<summary><b>Ranks 101–140</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -951,28 +951,29 @@
 | 115 | [Moohy&#95;Omda](https://github.com/Omda090) <sub>&#64;Omda090</sub> | **7** | 3 | 0 | 0 | 0 |
 | 116 | [Ameer Ishag](https://github.com/AmeerIsacc) <sub>&#64;AmeerIsacc</sub> | **6** | 5 | 0 | 0 | 0 |
 | 117 | [Almontaser Hussien](https://github.com/kakao-bits) <sub>&#64;kakao-bits</sub> | **6** | 4 | 0 | 0 | 0 |
-| 118 | [HalaElsadig](https://github.com/Hala149) <sub>&#64;Hala149</sub> | **5** | 4 | 0 | 0 | 0 |
-| 119 | [HudaOmer](https://github.com/HudaOmer) <sub>&#64;HudaOmer</sub> | **4** | 3 | 0 | 0 | 0 |
-| 120 | [Mustafa.Esmael.Mustafa](https://github.com/mustafa12121) <sub>&#64;mustafa12121</sub> | **4** | 3 | 0 | 0 | 0 |
-| 121 | [ahmed elboshi](https://github.com/ahmedelboshi) <sub>&#64;ahmedelboshi</sub> | **4** | 2 | 0 | 0 | 0 |
-| 122 | [Ahmed Abd Elrhman](https://github.com/almaystroOo) <sub>&#64;almaystroOo</sub> | **4** | 0 | 0 | 0 | 0 |
-| 123 | [HOZAIFA](https://github.com/HOZAIFA69) <sub>&#64;HOZAIFA69</sub> | **3** | 2 | 0 | 0 | 0 |
-| 124 | [Almuez&#95;Abd&#95;Allah](https://github.com/Almuez-Azrg) <sub>&#64;Almuez-Azrg</sub> | **3** | 2 | 0 | 0 | 0 |
-| 125 | [Moe-Baker](https://github.com/Moe-Baker) <sub>&#64;Moe-Baker</sub> | **2** | 1 | 0 | 0 | 1 |
-| 126 | [Yassin Hussein](https://github.com/TheYass1n) <sub>&#64;TheYass1n</sub> | **2** | 1 | 1 | 0 | 0 |
-| 127 | [Ismail Rabie](https://github.com/esmail830) <sub>&#64;esmail830</sub> | **2** | 1 | 0 | 0 | 0 |
-| 128 | [fadail](https://github.com/fadaile) <sub>&#64;fadaile</sub> | **2** | 1 | 0 | 0 | 0 |
-| 129 | [Antar Sidgi](https://github.com/AntarSidgi) <sub>&#64;AntarSidgi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 130 | [Yasin Ahmed Mohamed Alhadi](https://github.com/YasinAlhadi) <sub>&#64;YasinAlhadi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 131 | [7assin0x1](https://github.com/0xlong-sd) <sub>&#64;0xlong-sd</sub> | **2** | 0 | 0 | 0 | 0 |
-| 132 | [abuzar ALkhateeb](https://github.com/AbuzarAlkhateeb) <sub>&#64;AbuzarAlkhateeb</sub> | **2** | 0 | 0 | 0 | 0 |
-| 133 | [Khalid Mohammed](https://github.com/kldMohammed) <sub>&#64;kldMohammed</sub> | **1** | 0 | 1 | 0 | 0 |
-| 134 | [mahamed ebraheem](https://github.com/moho4141) <sub>&#64;moho4141</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Hassan Adel Hassan Gobara](https://github.com/Hassan-gobara) <sub>&#64;Hassan-gobara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 136 | [MarioX](https://github.com/aziz-cpu) <sub>&#64;aziz-cpu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [MohamedMujtaba](https://github.com/MohamedMujtaba) <sub>&#64;MohamedMujtaba</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [AMJAD ABDULRAHMAN ADAM](https://github.com/Amjadadam1) <sub>&#64;Amjadadam1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 139 | [Deng Jelvado](https://github.com/RainRahma) <sub>&#64;RainRahma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [Mohamed Moniem](https://github.com/MoniemDev) <sub>&#64;MoniemDev</sub> | **6** | 0 | 0 | 0 | 0 |
+| 119 | [HalaElsadig](https://github.com/Hala149) <sub>&#64;Hala149</sub> | **5** | 4 | 0 | 0 | 0 |
+| 120 | [HudaOmer](https://github.com/HudaOmer) <sub>&#64;HudaOmer</sub> | **4** | 3 | 0 | 0 | 0 |
+| 121 | [Mustafa.Esmael.Mustafa](https://github.com/mustafa12121) <sub>&#64;mustafa12121</sub> | **4** | 3 | 0 | 0 | 0 |
+| 122 | [ahmed elboshi](https://github.com/ahmedelboshi) <sub>&#64;ahmedelboshi</sub> | **4** | 2 | 0 | 0 | 0 |
+| 123 | [Ahmed Abd Elrhman](https://github.com/almaystroOo) <sub>&#64;almaystroOo</sub> | **4** | 0 | 0 | 0 | 0 |
+| 124 | [HOZAIFA](https://github.com/HOZAIFA69) <sub>&#64;HOZAIFA69</sub> | **3** | 2 | 0 | 0 | 0 |
+| 125 | [Almuez&#95;Abd&#95;Allah](https://github.com/Almuez-Azrg) <sub>&#64;Almuez-Azrg</sub> | **3** | 2 | 0 | 0 | 0 |
+| 126 | [Moe-Baker](https://github.com/Moe-Baker) <sub>&#64;Moe-Baker</sub> | **2** | 1 | 0 | 0 | 1 |
+| 127 | [Yassin Hussein](https://github.com/TheYass1n) <sub>&#64;TheYass1n</sub> | **2** | 1 | 1 | 0 | 0 |
+| 128 | [Ismail Rabie](https://github.com/esmail830) <sub>&#64;esmail830</sub> | **2** | 1 | 0 | 0 | 0 |
+| 129 | [fadail](https://github.com/fadaile) <sub>&#64;fadaile</sub> | **2** | 1 | 0 | 0 | 0 |
+| 130 | [Antar Sidgi](https://github.com/AntarSidgi) <sub>&#64;AntarSidgi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 131 | [Yasin Ahmed Mohamed Alhadi](https://github.com/YasinAlhadi) <sub>&#64;YasinAlhadi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 132 | [7assin0x1](https://github.com/0xlong-sd) <sub>&#64;0xlong-sd</sub> | **2** | 0 | 0 | 0 | 0 |
+| 133 | [abuzar ALkhateeb](https://github.com/AbuzarAlkhateeb) <sub>&#64;AbuzarAlkhateeb</sub> | **2** | 0 | 0 | 0 | 0 |
+| 134 | [Khalid Mohammed](https://github.com/kldMohammed) <sub>&#64;kldMohammed</sub> | **1** | 0 | 1 | 0 | 0 |
+| 135 | [mahamed ebraheem](https://github.com/moho4141) <sub>&#64;moho4141</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Hassan Adel Hassan Gobara](https://github.com/Hassan-gobara) <sub>&#64;Hassan-gobara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [MarioX](https://github.com/aziz-cpu) <sub>&#64;aziz-cpu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [MohamedMujtaba](https://github.com/MohamedMujtaba) <sub>&#64;MohamedMujtaba</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [AMJAD ABDULRAHMAN ADAM](https://github.com/Amjadadam1) <sub>&#64;Amjadadam1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [Deng Jelvado](https://github.com/RainRahma) <sub>&#64;RainRahma</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1036,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 192 of 1,153 discovered developers (961 awaiting measurement).
+- **Measured:** 193 of 1,153 discovered developers (960 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 106 in round 1.

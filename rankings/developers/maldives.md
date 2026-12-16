@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 885</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 886</sub> | <a href="../contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>885</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>886</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–885
+### Ranks 101–886
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -753,7 +753,7 @@
 | 119 | [Mohamed Sameen Firaq](https://github.com/samynmhd) <sub>&#64;samynmhd</sub> | **9** | 6 | <sub>Maldives</sub> |
 | 120 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **9** | 1 | <sub>Maldives</sub> |
 | 121 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **9** | 1 | <sub>Maldives</sub> |
-| 122 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **8** | 30 | <sub>Maldives</sub> |
+| 122 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **8** | 31 | <sub>Maldives</sub> |
 | 123 | [Nahil](https://github.com/nahil1) <sub>&#64;nahil1</sub> | **8** | 27 | <sub>Male&#39;, Maldives</sub> |
 | 124 | [adhham](https://github.com/adhhamofficial) <sub>&#64;adhhamofficial</sub> | **8** | 24 | <sub>Maldives</sub> |
 | 125 | [Sammu Mufeed](https://github.com/shamoonis) <sub>&#64;shamoonis</sub> | **8** | 21 | <sub>Maldives</sub> |
@@ -1402,7 +1402,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–885</b></summary>
+<summary><b>Ranks 751–886</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1499,48 +1499,49 @@
 | 841 | [Sami](https://github.com/scypher019) <sub>&#64;scypher019</sub> | **0** | 0 | <sub>Maldives</sub> |
 | 842 | [IT Service Manager](https://github.com/seaplanemv) <sub>&#64;seaplanemv</sub> | **0** | 0 | <sub>Maldives</sub> |
 | 843 | [Shaam](https://github.com/Shaamo) <sub>&#64;Shaamo</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 844 | [Shagor2020](https://github.com/Shagor2020) <sub>&#64;Shagor2020</sub> | **0** | 0 | <sub>maldives</sub> |
-| 845 | [Sha Group Pvt Ltd](https://github.com/shagrouppvtltd) <sub>&#64;shagrouppvtltd</sub> | **0** | 0 | <sub>Male&#39;, Maldives</sub> |
-| 846 | [Shaif Hassan](https://github.com/ShaifHTM) <sub>&#64;ShaifHTM</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 847 | [Shimaz](https://github.com/shimaz1) <sub>&#64;shimaz1</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 848 | [Sami Shafeeq](https://github.com/Shinzokuma) <sub>&#64;Shinzokuma</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 849 | [Aly Shiphaw](https://github.com/sifaroth) <sub>&#64;sifaroth</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 850 | [Rajesh Singh Kushwaha](https://github.com/singhraaz) <sub>&#64;singhraaz</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 851 | [Siraj Ibrahim](https://github.com/SirajIbrahim) <sub>&#64;SirajIbrahim</sub> | **0** | 0 | <sub>maldives</sub> |
-| 852 | [Stephen Charlie](https://github.com/stephencarlile0) <sub>&#64;stephencarlile0</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 853 | [SumonMiah](https://github.com/sumonmiahcml4-hub) <sub>&#64;sumonmiahcml4-hub</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 854 | [Wzhurex32](https://github.com/SuSystem32) <sub>&#64;SuSystem32</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 855 | [svalov-bss](https://github.com/svalov-bss) <sub>&#64;svalov-bss</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 856 | [Techsha Maldives](https://github.com/techshamaldives) <sub>&#64;techshamaldives</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 857 | [Thompey](https://github.com/thompey) <sub>&#64;thompey</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 858 | [Ibrahim Asad](https://github.com/thundi) <sub>&#64;thundi</sub> | **0** | 0 | <sub>Male, Maldives</sub> |
-| 859 | [tonmoyi](https://github.com/tonmoyi) <sub>&#64;tonmoyi</sub> | **0** | 0 | <sub>Male Maldives</sub> |
-| 860 | [TradeNet DevOps](https://github.com/tradenetdev) <sub>&#64;tradenetdev</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 861 | [uhm](https://github.com/uumh) <sub>&#64;uumh</sub> | **0** | 0 | <sub>maldives</sub> |
-| 862 | [VARU By Atmosphere](https://github.com/varubyatmosphere) <sub>&#64;varubyatmosphere</sub> | **0** | 0 | <sub>Madivaru Island North Male Atol…</sub> |
-| 863 | [veo-devs](https://github.com/veo-devs) <sub>&#64;veo-devs</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 864 | [Visit Shop](https://github.com/visitshopmv) <sub>&#64;visitshopmv</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 865 | [Jawad](https://github.com/vizfront) <sub>&#64;vizfront</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 866 | [WAMCOIT](https://github.com/WAMCOIT) <sub>&#64;WAMCOIT</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 867 | [VICE](https://github.com/Weezzyy) <sub>&#64;Weezzyy</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 868 | [Mohamed Hathib](https://github.com/winterRuse) <sub>&#64;winterRuse</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 869 | [moon](https://github.com/x9vie) <sub>&#64;x9vie</sub> | **0** | 0 | <sub>Maldive</sub> |
-| 870 | [Mohamed Faseeh](https://github.com/xxxRoyKingxxx) <sub>&#64;xxxRoyKingxxx</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 871 | [Yamin Musthafa](https://github.com/yamin21) <sub>&#64;yamin21</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 872 | [Ahmed Adam](https://github.com/yellofintunamv) <sub>&#64;yellofintunamv</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 873 | [PANDA](https://github.com/yokajinn1021) <sub>&#64;yokajinn1021</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 874 | [DawudAviationYT](https://github.com/yourcasualaviator) <sub>&#64;yourcasualaviator</sub> | **0** | 0 | <sub>Addu, Maldives</sub> |
-| 875 | [Youth Policy Advisory Group](https://github.com/youthpolicymv) <sub>&#64;youthpolicymv</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 876 | [Ahmed](https://github.com/zaamu) <sub>&#64;zaamu</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 877 | [Ahmed Jinah Ibrahim](https://github.com/Zaarajinah) <sub>&#64;Zaarajinah</sub> | **0** | 0 | <sub>Hulhumale&#39; Maldives</sub> |
-| 878 | [Ibrahim Zaayidh](https://github.com/zaayidh) <sub>&#64;zaayidh</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 879 | [Zakworldmanpower](https://github.com/Zakworldmompower) <sub>&#64;Zakworldmompower</sub> | **0** | 0 | <sub>Ma.Mialani Aage K.Male,Maldives</sub> |
-| 880 | [Ahmed Mauroof](https://github.com/zamaanmv) <sub>&#64;zamaanmv</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 881 | [ziamrettop](https://github.com/ziamrettop) <sub>&#64;ziamrettop</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 882 | [Zonique Holdings Pvt. Ltd.](https://github.com/ZoniqueHoldings) <sub>&#64;ZoniqueHoldings</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 883 | [zulkifl2277](https://github.com/zulkifl2277) <sub>&#64;zulkifl2277</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 884 | [Zunain Shareef](https://github.com/zunain) <sub>&#64;zunain</sub> | **0** | 0 | <sub>Maldives</sub> |
-| 885 | [Zunain Shareef](https://github.com/ZunainShareef) <sub>&#64;ZunainShareef</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 844 | [Ahmed Ayaan Ashraf](https://github.com/ShadowNightmare72) <sub>&#64;ShadowNightmare72</sub> | **0** | 0 | <sub>Kaafu Male&#39;</sub> |
+| 845 | [Shagor2020](https://github.com/Shagor2020) <sub>&#64;Shagor2020</sub> | **0** | 0 | <sub>maldives</sub> |
+| 846 | [Sha Group Pvt Ltd](https://github.com/shagrouppvtltd) <sub>&#64;shagrouppvtltd</sub> | **0** | 0 | <sub>Male&#39;, Maldives</sub> |
+| 847 | [Shaif Hassan](https://github.com/ShaifHTM) <sub>&#64;ShaifHTM</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 848 | [Shimaz](https://github.com/shimaz1) <sub>&#64;shimaz1</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 849 | [Sami Shafeeq](https://github.com/Shinzokuma) <sub>&#64;Shinzokuma</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 850 | [Aly Shiphaw](https://github.com/sifaroth) <sub>&#64;sifaroth</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 851 | [Rajesh Singh Kushwaha](https://github.com/singhraaz) <sub>&#64;singhraaz</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 852 | [Siraj Ibrahim](https://github.com/SirajIbrahim) <sub>&#64;SirajIbrahim</sub> | **0** | 0 | <sub>maldives</sub> |
+| 853 | [Stephen Charlie](https://github.com/stephencarlile0) <sub>&#64;stephencarlile0</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 854 | [SumonMiah](https://github.com/sumonmiahcml4-hub) <sub>&#64;sumonmiahcml4-hub</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 855 | [Wzhurex32](https://github.com/SuSystem32) <sub>&#64;SuSystem32</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 856 | [svalov-bss](https://github.com/svalov-bss) <sub>&#64;svalov-bss</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 857 | [Techsha Maldives](https://github.com/techshamaldives) <sub>&#64;techshamaldives</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 858 | [Thompey](https://github.com/thompey) <sub>&#64;thompey</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 859 | [Ibrahim Asad](https://github.com/thundi) <sub>&#64;thundi</sub> | **0** | 0 | <sub>Male, Maldives</sub> |
+| 860 | [tonmoyi](https://github.com/tonmoyi) <sub>&#64;tonmoyi</sub> | **0** | 0 | <sub>Male Maldives</sub> |
+| 861 | [TradeNet DevOps](https://github.com/tradenetdev) <sub>&#64;tradenetdev</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 862 | [uhm](https://github.com/uumh) <sub>&#64;uumh</sub> | **0** | 0 | <sub>maldives</sub> |
+| 863 | [VARU By Atmosphere](https://github.com/varubyatmosphere) <sub>&#64;varubyatmosphere</sub> | **0** | 0 | <sub>Madivaru Island North Male Atol…</sub> |
+| 864 | [veo-devs](https://github.com/veo-devs) <sub>&#64;veo-devs</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 865 | [Visit Shop](https://github.com/visitshopmv) <sub>&#64;visitshopmv</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 866 | [Jawad](https://github.com/vizfront) <sub>&#64;vizfront</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 867 | [WAMCOIT](https://github.com/WAMCOIT) <sub>&#64;WAMCOIT</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 868 | [VICE](https://github.com/Weezzyy) <sub>&#64;Weezzyy</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 869 | [Mohamed Hathib](https://github.com/winterRuse) <sub>&#64;winterRuse</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 870 | [moon](https://github.com/x9vie) <sub>&#64;x9vie</sub> | **0** | 0 | <sub>Maldive</sub> |
+| 871 | [Mohamed Faseeh](https://github.com/xxxRoyKingxxx) <sub>&#64;xxxRoyKingxxx</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 872 | [Yamin Musthafa](https://github.com/yamin21) <sub>&#64;yamin21</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 873 | [Ahmed Adam](https://github.com/yellofintunamv) <sub>&#64;yellofintunamv</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 874 | [PANDA](https://github.com/yokajinn1021) <sub>&#64;yokajinn1021</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 875 | [DawudAviationYT](https://github.com/yourcasualaviator) <sub>&#64;yourcasualaviator</sub> | **0** | 0 | <sub>Addu, Maldives</sub> |
+| 876 | [Youth Policy Advisory Group](https://github.com/youthpolicymv) <sub>&#64;youthpolicymv</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 877 | [Ahmed](https://github.com/zaamu) <sub>&#64;zaamu</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 878 | [Ahmed Jinah Ibrahim](https://github.com/Zaarajinah) <sub>&#64;Zaarajinah</sub> | **0** | 0 | <sub>Hulhumale&#39; Maldives</sub> |
+| 879 | [Ibrahim Zaayidh](https://github.com/zaayidh) <sub>&#64;zaayidh</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 880 | [Zakworldmanpower](https://github.com/Zakworldmompower) <sub>&#64;Zakworldmompower</sub> | **0** | 0 | <sub>Ma.Mialani Aage K.Male,Maldives</sub> |
+| 881 | [Ahmed Mauroof](https://github.com/zamaanmv) <sub>&#64;zamaanmv</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 882 | [ziamrettop](https://github.com/ziamrettop) <sub>&#64;ziamrettop</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 883 | [Zonique Holdings Pvt. Ltd.](https://github.com/ZoniqueHoldings) <sub>&#64;ZoniqueHoldings</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 884 | [zulkifl2277](https://github.com/zulkifl2277) <sub>&#64;zulkifl2277</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 885 | [Zunain Shareef](https://github.com/zunain) <sub>&#64;zunain</sub> | **0** | 0 | <sub>Maldives</sub> |
+| 886 | [Zunain Shareef](https://github.com/ZunainShareef) <sub>&#64;ZunainShareef</sub> | **0** | 0 | <sub>Maldives</sub> |
 
 </details>
 
@@ -1573,8 +1574,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 885 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 28 of 68 in round 1.
+- Organizations are excluded. 886 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 31 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

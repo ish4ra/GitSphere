@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/libpopcnt"><b>kimwalisch/libpopcnt</b></a><br><sub>🚀 Fast C/C++ bit population count library</sub></td>
 <td align="right"><b>371</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>C++</td>
 </tr>
 <tr>

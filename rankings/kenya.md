@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/akurgat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akurgat/automating-technical-analysis"><b>akurgat/automating-technical-analysis</b></a><br><sub>Using data analytics alongside popular trading strategies and indicators, to identify best trading actions based solely…</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tunapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tunapanda/h5p-standalone"><b>tunapanda/h5p-standalone</b></a><br><sub>Display H5P content without the need for an H5P server</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
 <td align="right"><b>221</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/danvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danvick/flutter_boilerplate"><b>danvick/flutter&#95;boilerplate</b></a><br><sub>My starter template for Flutter Android and iOS apps.</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">42</td>
 <td>Dart</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

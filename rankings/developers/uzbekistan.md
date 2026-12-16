@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,16 +220,16 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/dotnetgoo"><img src="https://avatars.githubusercontent.com/u/75162831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dotnetgoo"><b>Mukhammadkarim Tukhtaboev</b></a><br><sub>&#64;dotnetgoo</sub></td>
+<td><a href="https://github.com/OybekKayumov"><img src="https://avatars.githubusercontent.com/u/85465559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OybekKayumov"><b>Oybek Kayumov</b></a><br><sub>&#64;OybekKayumov</sub></td>
 <td align="right"><b>282</b></td>
-<td align="right">15</td>
+<td align="right">121</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/OybekKayumov"><img src="https://avatars.githubusercontent.com/u/85465559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OybekKayumov"><b>Oybek Kayumov</b></a><br><sub>&#64;OybekKayumov</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">121</td>
+<td><a href="https://github.com/dotnetgoo"><img src="https://avatars.githubusercontent.com/u/75162831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dotnetgoo"><b>Mukhammadkarim Tukhtaboev</b></a><br><sub>&#64;dotnetgoo</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">15</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -863,12 +863,12 @@
 | 229 | [Sherzod Artikbayev](https://github.com/sherzodartikbayev) <sub>&#64;sherzodartikbayev</sub> | **57** | 46 | <sub>Uzbekistan, Tashkent</sub> |
 | 230 | [Sardor Dushamov](https://github.com/SardorOga) <sub>&#64;SardorOga</sub> | **57** | 27 | <sub>Uzbekistan</sub> |
 | 231 | [Temurbek Farkhodovich](https://github.com/Temurprogram77) <sub>&#64;Temurprogram77</sub> | **57** | 11 | <sub>Qarshi, Uzbekistan</sub> |
-| 232 | [Muslimbek](https://github.com/muslimbek77) <sub>&#64;muslimbek77</sub> | **56** | 120 | <sub>Uzbekistan</sub> |
-| 233 | [Alisherova Madinabonu](https://github.com/MadinaBonuAlisherova) <sub>&#64;MadinaBonuAlisherova</sub> | **56** | 85 | <sub>Tashkent,Uzbekistan</sub> |
-| 234 | [Jahongir Sobirov](https://github.com/Jahongir2007) <sub>&#64;Jahongir2007</sub> | **56** | 58 | <sub>Navoi Uzbekistan</sub> |
-| 235 | [Shohruhmirzo Usmonov](https://github.com/usmonovshohruxmirzo) <sub>&#64;usmonovshohruxmirzo</sub> | **56** | 58 | <sub>Uzbekistan, Navoiy</sub> |
-| 236 | [Mehroj Norboyev](https://github.com/N-Mehroj) <sub>&#64;N-Mehroj</sub> | **56** | 22 | <sub>Uzbekistan</sub> |
-| 237 | [Jaloliddin Mamarasulov](https://github.com/CodeAcademic) <sub>&#64;CodeAcademic</sub> | **56** | 0 | <sub>Tashkent</sub> |
+| 232 | [Jaloliddin Mamarasulov](https://github.com/CodeAcademic) <sub>&#64;CodeAcademic</sub> | **57** | 0 | <sub>Tashkent</sub> |
+| 233 | [Muslimbek](https://github.com/muslimbek77) <sub>&#64;muslimbek77</sub> | **56** | 120 | <sub>Uzbekistan</sub> |
+| 234 | [Alisherova Madinabonu](https://github.com/MadinaBonuAlisherova) <sub>&#64;MadinaBonuAlisherova</sub> | **56** | 85 | <sub>Tashkent,Uzbekistan</sub> |
+| 235 | [Jahongir Sobirov](https://github.com/Jahongir2007) <sub>&#64;Jahongir2007</sub> | **56** | 58 | <sub>Navoi Uzbekistan</sub> |
+| 236 | [Shohruhmirzo Usmonov](https://github.com/usmonovshohruxmirzo) <sub>&#64;usmonovshohruxmirzo</sub> | **56** | 58 | <sub>Uzbekistan, Navoiy</sub> |
+| 237 | [Mehroj Norboyev](https://github.com/N-Mehroj) <sub>&#64;N-Mehroj</sub> | **56** | 22 | <sub>Uzbekistan</sub> |
 | 238 | [Temur Alisherov](https://github.com/TemurbekCode) <sub>&#64;TemurbekCode</sub> | **55** | 12 | <sub>Samarkand, Uzbekistan</sub> |
 | 239 | [Javlonbek Xaitboyev](https://github.com/Javlonbek1233) <sub>&#64;Javlonbek1233</sub> | **54** | 227 | <sub>99P7+R36, Khiva, Xorazm Region,…</sub> |
 | 240 | [Jamshid R](https://github.com/nek1987) <sub>&#64;nek1987</sub> | **54** | 106 | <sub>Uzbekistan</sub> |

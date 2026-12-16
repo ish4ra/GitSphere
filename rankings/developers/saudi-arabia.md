@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/zaidalyafeai"><img src="https://avatars.githubusercontent.com/u/15667714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaidalyafeai"><b>Zaid Alyafeai</b></a><br><sub>&#64;zaidalyafeai</sub></td>
-<td align="right"><b>641</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">118</td>
 <td><sub>Dhahran</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/mznmel"><img src="https://avatars.githubusercontent.com/u/41561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mznmel"><b>Mazen Abdullah</b></a><br><sub>&#64;mznmel</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">12</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>

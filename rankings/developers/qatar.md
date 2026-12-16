@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1027,8 +1027,8 @@
 | 385 | [Laviel](https://github.com/fafansin) <sub>&#64;fafansin</sub> | **4** | 39 | <sub>Qatar</sub> |
 | 386 | [Awais Nasir](https://github.com/awaism551) <sub>&#64;awaism551</sub> | **4** | 38 | <sub>Doha, Qatar</sub> |
 | 387 | [Muhammed Shafeek](https://github.com/shafiiiq) <sub>&#64;shafiiiq</sub> | **4** | 38 | <sub>Qatar</sub> |
-| 388 | [Muhammad Talha Khalid](https://github.com/muhammad-talha-khalid-1024) <sub>&#64;muhammad-talha-khalid-1024</sub> | **4** | 29 | <sub>Doha Tower, Doha, Qatar</sub> |
-| 389 | [Yassir Hiroli](https://github.com/yasssir04) <sub>&#64;yasssir04</sub> | **4** | 29 | <sub>Doha, Qatar</sub> |
+| 388 | [Yassir Hiroli](https://github.com/yasssir04) <sub>&#64;yasssir04</sub> | **4** | 30 | <sub>Doha, Qatar</sub> |
+| 389 | [Muhammad Talha Khalid](https://github.com/muhammad-talha-khalid-1024) <sub>&#64;muhammad-talha-khalid-1024</sub> | **4** | 29 | <sub>Doha Tower, Doha, Qatar</sub> |
 | 390 | [Adel](https://github.com/ADEL-tec) <sub>&#64;ADEL-tec</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
 | 391 | [sabriboulahia2011](https://github.com/sabriboulahia2011) <sub>&#64;sabriboulahia2011</sub> | **4** | 27 | <sub>Qatar</sub> |
 | 392 | [ALIU SANUSI](https://github.com/sanusi-droid) <sub>&#64;sanusi-droid</sub> | **4** | 27 | <sub>Qatar</sub> |

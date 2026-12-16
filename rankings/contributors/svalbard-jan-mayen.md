@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>28</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>28</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank · 108 followers</sub></td>
-<td align="right"><b>1,370</b></td>
-<td align="right">824</td>
-<td align="right">446</td>
-<td align="right">47</td>
-<td align="right">33</td>
+<td align="right"><b>1,485</b></td>
+<td align="right">883</td>
+<td align="right">502</td>
+<td align="right">46</td>
+<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -286,7 +286,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **446** | #1 |
+| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **502** | #1 |
 | 🥈 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **303** | #2 |
 | 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **187** | #3 |
 | 4 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **14** | #7 |
@@ -304,7 +304,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **47** | #1 |
+| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **46** | #1 |
 | 🥈 | [Jakub Cech](https://github.com/jakubcech) <sub>&#64;jakubcech</sub> | **8** | #16 |
 | 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **5** | #2 |
 | 4 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **5** | #3 |
@@ -316,7 +316,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **33** | #1 |
+| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **34** | #1 |
 | 🥈 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **7** | #7 |
 | 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **2** | #2 |
 | 4 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **2** | #4 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">77</td>
+<td align="right"><b>360</b></td>
+<td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/unix3dgforce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unix3dgforce/lpunpack"><b>unix3dgforce/lpunpack</b></a><br><sub>command-line tool for extracting partition images from super</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django and SQLAlchemy (Alembic) — VS Code, CLI an…</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">77</td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>

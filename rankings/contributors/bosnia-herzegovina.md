@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>175</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;55k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>175</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;55k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
 
 </div>
 
@@ -252,11 +252,11 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstijak"><b>Marko Stijak</b></a><br><sub>&#64;mstijak · 39 followers</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">394</td>
-<td align="right">49</td>
+<td align="right"><b>473</b></td>
+<td align="right">392</td>
+<td align="right">52</td>
 <td align="right">1</td>
-<td align="right">23</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -997,14 +997,14 @@
 | 161 | [omchiii](https://github.com/omchiii) <sub>&#64;omchiii</sub> | **3** | 2 | 0 | 0 | 0 |
 | 162 | [Nenad Golubovic](https://github.com/nenadg) <sub>&#64;nenadg</sub> | **2** | 1 | 0 | 0 | 0 |
 | 163 | [Enis Hrnjić](https://github.com/ehrnjic) <sub>&#64;ehrnjic</sub> | **2** | 1 | 0 | 0 | 0 |
-| 164 | [Denis-Tojaga](https://github.com/Denis-Tojaga) <sub>&#64;Denis-Tojaga</sub> | **1** | 1 | 0 | 0 | 0 |
-| 165 | [Almir Kopic](https://github.com/almirkopic) <sub>&#64;almirkopic</sub> | **1** | 1 | 0 | 0 | 0 |
-| 166 | [Adnan Kičin](https://github.com/TheAdnan) <sub>&#64;TheAdnan</sub> | **1** | 0 | 1 | 0 | 0 |
-| 167 | [Dzenan Dzevlan](https://github.com/sqlheisenberg) <sub>&#64;sqlheisenberg</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [Ibrahim Okić](https://github.com/kaizerpwn) <sub>&#64;kaizerpwn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Edin Jašarević](https://github.com/jasarsoft) <sub>&#64;jasarsoft</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Amir Hadzic](https://github.com/amir-hadzic) <sub>&#64;amir-hadzic</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Trax](https://github.com/elektronika-ba) <sub>&#64;elektronika-ba</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Trax](https://github.com/elektronika-ba) <sub>&#64;elektronika-ba</sub> | **2** | 0 | 0 | 0 | 1 |
+| 165 | [Denis-Tojaga](https://github.com/Denis-Tojaga) <sub>&#64;Denis-Tojaga</sub> | **1** | 1 | 0 | 0 | 0 |
+| 166 | [Almir Kopic](https://github.com/almirkopic) <sub>&#64;almirkopic</sub> | **1** | 1 | 0 | 0 | 0 |
+| 167 | [Adnan Kičin](https://github.com/TheAdnan) <sub>&#64;TheAdnan</sub> | **1** | 0 | 1 | 0 | 0 |
+| 168 | [Dzenan Dzevlan](https://github.com/sqlheisenberg) <sub>&#64;sqlheisenberg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Ibrahim Okić](https://github.com/kaizerpwn) <sub>&#64;kaizerpwn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Edin Jašarević](https://github.com/jasarsoft) <sub>&#64;jasarsoft</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Amir Hadzic](https://github.com/amir-hadzic) <sub>&#64;amir-hadzic</sub> | **1** | 0 | 0 | 0 | 0 |
 | 172 | [Amar-Omerika](https://github.com/Amar-Omerika) <sub>&#64;Amar-Omerika</sub> | **1** | 0 | 0 | 0 | 0 |
 | 173 | [Dražen Tenžera](https://github.com/Tenga) <sub>&#64;Tenga</sub> | **1** | 0 | 0 | 0 | 1 |
 | 174 | [Sead Smailagic](https://github.com/SSead) <sub>&#64;SSead</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1063,7 +1063,7 @@
 | 6 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **42** | #35 |
 | 7 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **35** | #25 |
 | 8 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **30** | #3 |
-| 9 | [Marko Stijak](https://github.com/mstijak) <sub>&#64;mstijak</sub> | **23** | #26 |
+| 9 | [Marko Stijak](https://github.com/mstijak) <sub>&#64;mstijak</sub> | **24** | #26 |
 | 10 | [Ernad Husremović](https://github.com/hernad) <sub>&#64;hernad</sub> | **20** | #14 |
 
 </details>
@@ -1072,7 +1072,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 230 of 1,417 discovered developers (1,187 awaiting measurement).
+- **Measured:** 232 of 1,417 discovered developers (1,185 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,31 +262,31 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafa-online"><b>Mustafa Online</b></a><br><sub>&#64;mustafa-online</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">30</td>
-<td><sub>Khartoum, Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/Moe-Baker"><img src="https://avatars.githubusercontent.com/u/16836634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moe-Baker"><b>Moe-Baker</b></a><br><sub>&#64;Moe-Baker</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">13</td>
 <td><sub>Sudan-Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/noor-tg"><img src="https://avatars.githubusercontent.com/u/60521739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noor-tg"><b>noor aldeen</b></a><br><sub>&#64;noor-tg</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">55</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
 <td><sub>Juba-South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/mustafa-online"><img src="https://avatars.githubusercontent.com/u/5323832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafa-online"><b>Mustafa Online</b></a><br><sub>&#64;mustafa-online</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">30</td>
+<td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1671,10 +1671,10 @@
 | Khartoum - Sudan | 21 | █▏ | #47 <a href="https://github.com/OxSama">&#64;OxSama</a> |
 | Khartoum Sudan | 20 | █▏ | #185 <a href="https://github.com/abualshosh">&#64;abualshosh</a> |
 | Khartoum-Sudan | 16 | ▉ | #43 <a href="https://github.com/munzir1996">&#64;munzir1996</a> |
-| Sudan-Khartoum | 14 | ▊ | #36 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
+| Sudan-Khartoum | 14 | ▊ | #35 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
 | Sudan Khartoum | 12 | ▋ | #61 <a href="https://github.com/Noor600">&#64;Noor600</a> |
 | Sudan - Khartoum | 11 | ▋ | #15 <a href="https://github.com/MohdMuslim92">&#64;MohdMuslim92</a> |
-| Juba-South Sudan | 5 | ▎ | #38 <a href="https://github.com/JohnMarit">&#64;JohnMarit</a> |
+| Juba-South Sudan | 5 | ▎ | #37 <a href="https://github.com/JohnMarit">&#64;JohnMarit</a> |
 | Omdurman | 5 | ▎ | #68 <a href="https://github.com/mohammed-elhaj">&#64;mohammed-elhaj</a> |
 | dw | 3 | ▏ | #1 <a href="https://github.com/sealsoro">&#64;sealsoro</a> |
 | Kassala | 3 | ▏ | #114 <a href="https://github.com/mndsalim">&#64;mndsalim</a> |

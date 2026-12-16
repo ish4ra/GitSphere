@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/base-stack"><b>code-forge-io/base-stack</b></a><br><sub>The best way to start your react-router v7 project</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ATLANTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ATLANTBH/jmeter-components"><b>ATLANTBH/jmeter-components</b></a><br><sub>Apache jMeter components</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
@@ -742,7 +742,7 @@
 | PHP | 4 | █▋ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
 | No language detected | 3 | █▎ | 9.2k | #2 <a href="https://github.com/inputsh/awesome-linux">inputsh/awesome-linux</a> |
 | Python | 3 | █▎ | 390 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
-| HTML | 3 | █▎ | 353 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
+| HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
 | Rust | 2 | ▊ | 916 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 572 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |

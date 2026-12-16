@@ -764,10 +764,10 @@
 | 130 | [Jeremiah M. Faries](https://github.com/jmf3d3d) <sub>&#64;jmf3d3d</sub> | **0** | 8 | <sub>Bermuda</sub> |
 | 131 | [Michael](https://github.com/Mikey212) <sub>&#64;Mikey212</sub> | **0** | 8 | <sub>Bermuda Triangle</sub> |
 | 132 | [-=W3IrD&#95;M&#64;&#64;N=-](https://github.com/Mongol18fg) <sub>&#64;Mongol18fg</sub> | **0** | 8 | <sub>Bermuda Triangle (25°N, 71°W)</sub> |
-| 133 | [Berty](https://github.com/BertyBermuda) <sub>&#64;BertyBermuda</sub> | **0** | 7 | <sub>Bermuda</sub> |
-| 134 | [Cameron L Moulder](https://github.com/cameronmoulder) <sub>&#64;cameronmoulder</sub> | **0** | 7 | <sub>Bermuda</sub> |
-| 135 | [Jariel Miral Dawa](https://github.com/jdsmooth2j) <sub>&#64;jdsmooth2j</sub> | **0** | 7 | <sub>Bermuda</sub> |
-| 136 | [Full-Stack Scientist](https://github.com/Polymath2603) <sub>&#64;Polymath2603</sub> | **0** | 7 | <sub>Bermuda Triangle</sub> |
+| 133 | [Full-Stack Scientist](https://github.com/Polymath2603) <sub>&#64;Polymath2603</sub> | **0** | 8 | <sub>Bermuda Triangle</sub> |
+| 134 | [Berty](https://github.com/BertyBermuda) <sub>&#64;BertyBermuda</sub> | **0** | 7 | <sub>Bermuda</sub> |
+| 135 | [Cameron L Moulder](https://github.com/cameronmoulder) <sub>&#64;cameronmoulder</sub> | **0** | 7 | <sub>Bermuda</sub> |
+| 136 | [Jariel Miral Dawa](https://github.com/jdsmooth2j) <sub>&#64;jdsmooth2j</sub> | **0** | 7 | <sub>Bermuda</sub> |
 | 137 | [Qfoundation](https://github.com/qqfoundation) <sub>&#64;qqfoundation</sub> | **0** | 7 | <sub>Bermuda Triangle</sub> |
 | 138 | [Jason Whittenburg](https://github.com/jaydubya) <sub>&#64;jaydubya</sub> | **0** | 6 | <sub>Hamilton, Bermuda</sub> |
 | 139 | [AndrewE](https://github.com/prncae) <sub>&#64;prncae</sub> | **0** | 6 | <sub>Bermuda</sub> |

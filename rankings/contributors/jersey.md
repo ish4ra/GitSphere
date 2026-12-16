@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 152</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 51</sub> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 152</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 52</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
 
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Lee-Carre"><img src="https://avatars.githubusercontent.com/u/83581502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lee-Carre"><b>Lee Carré</b></a><br><sub>&#64;Lee-Carre · 7 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/digitalbuddha"><img src="https://avatars.githubusercontent.com/u/4528092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalbuddha"><b>Mike Nakhimovich</b></a><br><sub>&#64;digitalbuddha · 791 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/dgautsch"><img src="https://avatars.githubusercontent.com/u/165664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgautsch"><b>Dan Gautsch</b></a><br><sub>&#64;dgautsch · 40 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -448,7 +457,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/MikeColes"><img src="https://avatars.githubusercontent.com/u/11658633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeColes"><b>Mike Coles</b></a><br><sub>&#64;MikeColes · 16 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -457,7 +466,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/cwallenpoole"><img src="https://avatars.githubusercontent.com/u/159607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwallenpoole"><b>Christopher Allen-Poole</b></a><br><sub>&#64;cwallenpoole · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ablanco24"><img src="https://avatars.githubusercontent.com/u/22401037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ablanco24"><b>Andrew Blanco</b></a><br><sub>&#64;ablanco24 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/joshraslowsky"><img src="https://avatars.githubusercontent.com/u/43376272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshraslowsky"><b>Joshua Raslowksy</b></a><br><sub>&#64;joshraslowsky · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -546,7 +555,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 110 of 152 discovered developers (42 awaiting measurement).
+- **Measured:** 112 of 152 discovered developers (40 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

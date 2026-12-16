@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rafaballerini"><img src="https://avatars.githubusercontent.com/u/54322854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a><br><sub>&#64;rafaballerini</sub></td>
-<td align="right"><b>60,160</b></td>
+<td align="right"><b>60,161</b></td>
 <td align="right">62</td>
 <td><sub>Santa Catarina, Brasil</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/diego3g"><img src="https://avatars.githubusercontent.com/u/2254731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diego3g"><b>Diego Fernandes</b></a><br><sub>&#64;diego3g</sub></td>
-<td align="right"><b>32,773</b></td>
+<td align="right"><b>32,774</b></td>
 <td align="right">78</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,639</b></td>
+<td align="right"><b>23,652</b></td>
 <td align="right">222</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/matheusbattisti"><img src="https://avatars.githubusercontent.com/u/11837941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a><br><sub>&#64;matheusbattisti</sub></td>
-<td align="right"><b>15,429</b></td>
+<td align="right"><b>15,430</b></td>
 <td align="right">199</td>
 <td><sub>Floripa, Brasil</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,415</b></td>
+<td align="right"><b>11,416</b></td>
 <td align="right">356</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/cami-la"><img src="https://avatars.githubusercontent.com/u/64323124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cami-la"><b>Camila Cavalcante</b></a><br><sub>&#64;cami-la</sub></td>
-<td align="right"><b>8,094</b></td>
+<td align="right"><b>8,095</b></td>
 <td align="right">163</td>
 <td><sub>Pernambuco, Brazil</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/felipefialho"><img src="https://avatars.githubusercontent.com/u/3603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipefialho"><b>Felipe Fialho</b></a><br><sub>&#64;felipefialho</sub></td>
-<td align="right"><b>7,860</b></td>
+<td align="right"><b>7,863</b></td>
 <td align="right">32</td>
 <td><sub>Sao Paulo - Brazil</sub></td>
 </tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caarlos0"><b>Carlos Alexandro Becker</b></a><br><sub>&#64;caarlos0</sub></td>
-<td align="right"><b>4,734</b></td>
+<td align="right"><b>4,735</b></td>
 <td align="right">101</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/lucasrmagalhaes"><img src="https://avatars.githubusercontent.com/u/43296467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasrmagalhaes"><b>Lucas Magalhães</b></a><br><sub>&#64;lucasrmagalhaes</sub></td>
-<td align="right"><b>4,731</b></td>
+<td align="right"><b>4,733</b></td>
 <td align="right">212</td>
 <td><sub>Esteio, RS - Brazil</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/orodrigogo"><img src="https://avatars.githubusercontent.com/u/49030804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orodrigogo"><b>Rodrigo Gonçalves</b></a><br><sub>&#64;orodrigogo</sub></td>
-<td align="right"><b>4,507</b></td>
+<td align="right"><b>4,508</b></td>
 <td align="right">213</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/sandeco"><img src="https://avatars.githubusercontent.com/u/3765602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandeco"><b>Sandeco</b></a><br><sub>&#64;sandeco</sub></td>
-<td align="right"><b>2,642</b></td>
+<td align="right"><b>2,643</b></td>
 <td align="right">80</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -834,7 +834,7 @@
 | 200 | [Mclaren Senna mp4/6](https://github.com/GuilhermeNobrega) <sub>&#64;GuilhermeNobrega</sub> | **1,236** | 48 | <sub>Brasil</sub> |
 | 201 | [José Malcher Jr.](https://github.com/josemalcher) <sub>&#64;josemalcher</sub> | **1,232** | 677 | <sub>Brazil</sub> |
 | 202 | [Isadora Stangarlin](https://github.com/isadorastan) <sub>&#64;isadorastan</sub> | **1,231** | 46 | <sub>Rio Grande do Sul</sub> |
-| 203 | [Oler](https://github.com/rodrigooler) <sub>&#64;rodrigooler</sub> | **1,224** | 235 | <sub>Remote, São Paulo</sub> |
+| 203 | [Oler](https://github.com/rodrigooler) <sub>&#64;rodrigooler</sub> | **1,226** | 235 | <sub>Remote, São Paulo</sub> |
 | 204 | [Felippe Regazio](https://github.com/felippe-regazio) <sub>&#64;felippe-regazio</sub> | **1,212** | 168 | <sub>São Paulo, Brasil</sub> |
 | 205 | [Cássio Botaro](https://github.com/cassiobotaro) <sub>&#64;cassiobotaro</sub> | **1,206** | 77 | <sub>São Paulo</sub> |
 | 206 | [Karol Attekita](https://github.com/Bullas) <sub>&#64;Bullas</sub> | **1,203** | 14 | <sub>Brasil</sub> |
@@ -924,8 +924,8 @@
 | 282 | [Mateus V. Farias](https://github.com/fariasmateuss) <sub>&#64;fariasmateuss</sub> | **963** | 50 | <sub>São Paulo, SP, Brazil</sub> |
 | 283 | [Vinícius Thiengo](https://github.com/viniciusthiengo) <sub>&#64;viniciusthiengo</sub> | **953** | 135 | <sub>Serra, ES</sub> |
 | 284 | [Luiz Carlos Faria](https://github.com/luizcarlosfaria) <sub>&#64;luizcarlosfaria</sub> | **953** | 52 | <sub>Rio de Janeiro, RJ, Brazil</sub> |
-| 285 | [Gabrielle Ribeiro](https://github.com/Gabrielle-Ribeiro) <sub>&#64;Gabrielle-Ribeiro</sub> | **949** | 81 | <sub>Brasília - DF, Brasil</sub> |
-| 286 | [Bruno Brito](https://github.com/brunobritodev) <sub>&#64;brunobritodev</sub> | **949** | 78 | <sub>São Paulo - Brazil</sub> |
+| 285 | [Bruno Brito](https://github.com/brunobritodev) <sub>&#64;brunobritodev</sub> | **950** | 78 | <sub>São Paulo - Brazil</sub> |
+| 286 | [Gabrielle Ribeiro](https://github.com/Gabrielle-Ribeiro) <sub>&#64;Gabrielle-Ribeiro</sub> | **949** | 81 | <sub>Brasília - DF, Brasil</sub> |
 | 287 | [Kelvin S. do Prado](https://github.com/kelvins) <sub>&#64;kelvins</sub> | **940** | 44 | <sub>Santa Catarina, Brazil</sub> |
 | 288 | [Jessica Felix](https://github.com/jessilyneh) <sub>&#64;jessilyneh</sub> | **937** | 19 | <sub>São Paulo, Brasil</sub> |
 | 289 | [Valdir Cezar](https://github.com/ValdirCezar) <sub>&#64;ValdirCezar</sub> | **934** | 88 | <sub>Londrina - PR</sub> |
@@ -992,7 +992,7 @@
 | 350 | [Jeniffer Bittencourt](https://github.com/jeniblodev) <sub>&#64;jeniblodev</sub> | **804** | 53 | <sub>MG &#124; PR</sub> |
 | 351 | [Bruno Oliveira](https://github.com/nicoddemus) <sub>&#64;nicoddemus</sub> | **800** | 330 | <sub>Florianopolis, Brazil</sub> |
 | 352 | [Vinicius Sanchez](https://github.com/viniciussanchez) <sub>&#64;viniciussanchez</sub> | **799** | 25 | <sub>Fernandópolis / SP</sub> |
-| 353 | [George Guimarães](https://github.com/georgeguimaraes) <sub>&#64;georgeguimaraes</sub> | **798** | 107 | <sub>São Paulo, Brazil</sub> |
+| 353 | [George Guimarães](https://github.com/georgeguimaraes) <sub>&#64;georgeguimaraes</sub> | **797** | 107 | <sub>São Paulo, Brazil</sub> |
 | 354 | [Marco Ollivier](https://github.com/marcopollivier) <sub>&#64;marcopollivier</sub> | **796** | 61 | <sub>São Paulo - SP - Brasil</sub> |
 | 355 | [Nicke Manarin](https://github.com/NickeManarin) <sub>&#64;NickeManarin</sub> | **792** | 12 | <sub>Rio Grande do Sul, Brazil</sub> |
 | 356 | [Gabul - GDE Flutter &amp; Dart](https://github.com/gabuldev) <sub>&#64;gabuldev</sub> | **791** | 146 | <sub>Brazil</sub> |
@@ -1600,9 +1600,9 @@
 | 942 | [Beatriz Miranda](https://github.com/beatrizadm) <sub>&#64;beatrizadm</sub> | **396** | 26 | <sub>PB, Brazil</sub> |
 | 943 | [Augusto Herrmann](https://github.com/augusto-herrmann) <sub>&#64;augusto-herrmann</sub> | **395** | 74 | <sub>Brasília, DF, Brazil</sub> |
 | 944 | [Weverton](https://github.com/Unix-User) <sub>&#64;Unix-User</sub> | **395** | 34 | <sub>Uberlândia-MG</sub> |
-| 945 | [Adriano Santos](https://github.com/sleipnir) <sub>&#64;sleipnir</sub> | **394** | 350 | <sub>Milky Way, Solar System, Earth,…</sub> |
-| 946 | [Vitor Emanuel](https://github.com/VitorEmanuelDev) <sub>&#64;VitorEmanuelDev</sub> | **394** | 119 | <sub>Brazil</sub> |
-| 947 | [Christiano Milfont](https://github.com/cmilfont) <sub>&#64;cmilfont</sub> | **394** | 89 | <sub>Sâo Caetano do Sul, SP, Brazil</sub> |
+| 945 | [Vitor Emanuel](https://github.com/VitorEmanuelDev) <sub>&#64;VitorEmanuelDev</sub> | **394** | 119 | <sub>Brazil</sub> |
+| 946 | [Christiano Milfont](https://github.com/cmilfont) <sub>&#64;cmilfont</sub> | **394** | 89 | <sub>Sâo Caetano do Sul, SP, Brazil</sub> |
+| 947 | [Adriano Santos](https://github.com/sleipnir) <sub>&#64;sleipnir</sub> | **393** | 350 | <sub>Milky Way, Solar System, Earth,…</sub> |
 | 948 | [Marcos Shirafuchi](https://github.com/marcosfshirafuchi) <sub>&#64;marcosfshirafuchi</sub> | **393** | 179 | <sub>Brazil</sub> |
 | 949 | [Jessica Lopes](https://github.com/JeskaLopesT) <sub>&#64;JeskaLopesT</sub> | **393** | 105 | <sub>São Paulo</sub> |
 | 950 | [Tiago Aguiar](https://github.com/tiago-aguiar) <sub>&#64;tiago-aguiar</sub> | **393** | 11 | <sub>Sao Paulo, Brazil</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,053 attributed developers are tracked; the cutoff is 378 followers.
+- Organizations are excluded. 2,061 attributed developers are tracked; the cutoff is 378 followers.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

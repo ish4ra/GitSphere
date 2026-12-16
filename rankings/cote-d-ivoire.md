@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/sidevesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidevesh/quark-carlo"><b>sidevesh/quark-carlo</b></a> <sub>archived</sub><br><sub>Convert any web app into native app, without electron, using carlo by GoogleChromeLabs</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/agazinakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agazinakou/AngularPos"><b>agazinakou/AngularPos</b></a><br><sub>A real-time, simple web Point of Sale system written with Angular 12, Firebase (Cloud Firestore), Bootstrap 4 and Prime…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">49</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/sidevesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidevesh/quark-carlo"><b>sidevesh/quark-carlo</b></a> <sub>archived</sub><br><sub>Convert any web app into native app, without electron, using carlo by GoogleChromeLabs</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 21 | ████████ | 744 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| TypeScript | 13 | █████ | 263 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| TypeScript | 13 | █████ | 264 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
 | JavaScript | 11 | ████▎ | 466 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | Python | 8 | ███ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
 | PHP | 7 | ██▋ | 271 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
-| CSS | 7 | ██▋ | 134 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
+| CSS | 7 | ██▋ | 134 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
 | Java | 5 | █▉ | 560 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | HTML | 5 | █▉ | 38 | #45 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
 | Go | 4 | █▌ | 76 | #16 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 435</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 435</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>132</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–132
+### Ranks 101–134
 
 <details>
-<summary><b>Ranks 101–132</b></summary>
+<summary><b>Ranks 101–134</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -945,27 +945,29 @@
 | 109 | [Abubacarr Sinera](https://github.com/abubacarrsinera) <sub>&#64;abubacarrsinera</sub> | **8** | 4 | 0 | 0 | 0 |
 | 110 | [Omar Jasseh](https://github.com/jassehomar) <sub>&#64;jassehomar</sub> | **7** | 6 | 0 | 0 | 0 |
 | 111 | [Muhammed](https://github.com/Agent957) <sub>&#64;Agent957</sub> | **7** | 5 | 0 | 0 | 0 |
-| 112 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **6** | 5 | 0 | 0 | 0 |
-| 113 | [Amadou Barry](https://github.com/gambarry) <sub>&#64;gambarry</sub> | **6** | 0 | 0 | 0 | 0 |
-| 114 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
-| 115 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **5** | 3 | 0 | 0 | 0 |
-| 116 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
-| 117 | [Yankuba Camara](https://github.com/Yankuba-debug) <sub>&#64;Yankuba-debug</sub> | **4** | 3 | 1 | 0 | 0 |
-| 118 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
-| 119 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
-| 120 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
-| 121 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
-| 122 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
-| 123 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
-| 124 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
-| 125 | [Lax](https://github.com/laxtechs) <sub>&#64;laxtechs</sub> | **2** | 1 | 0 | 0 | 0 |
-| 126 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **2** | 1 | 0 | 0 | 0 |
-| 127 | [Saidy Barry](https://github.com/saidybarry) <sub>&#64;saidybarry</sub> | **2** | 0 | 1 | 0 | 0 |
-| 128 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
-| 132 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Amie Camara](https://github.com/amiecamara) <sub>&#64;amiecamara</sub> | **7** | 3 | 0 | 0 | 0 |
+| 113 | [Haruna Kongiz](https://github.com/kongiz) <sub>&#64;kongiz</sub> | **6** | 5 | 0 | 0 | 0 |
+| 114 | [Demba](https://github.com/dembandow9-wq) <sub>&#64;dembandow9-wq</sub> | **6** | 2 | 0 | 0 | 0 |
+| 115 | [Amadou Barry](https://github.com/gambarry) <sub>&#64;gambarry</sub> | **6** | 0 | 0 | 0 | 0 |
+| 116 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
+| 117 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **5** | 3 | 0 | 0 | 0 |
+| 118 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
+| 119 | [Yankuba Camara](https://github.com/Yankuba-debug) <sub>&#64;Yankuba-debug</sub> | **4** | 3 | 1 | 0 | 0 |
+| 120 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
+| 121 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
+| 122 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
+| 123 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
+| 124 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
+| 125 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
+| 126 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
+| 127 | [Lax](https://github.com/laxtechs) <sub>&#64;laxtechs</sub> | **2** | 1 | 0 | 0 | 0 |
+| 128 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **2** | 1 | 0 | 0 | 0 |
+| 129 | [Saidy Barry](https://github.com/saidybarry) <sub>&#64;saidybarry</sub> | **2** | 0 | 1 | 0 | 0 |
+| 130 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1029,7 +1031,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 217 of 435 discovered developers (218 awaiting measurement).
+- **Measured:** 219 of 435 discovered developers (216 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 37 of 108 in round 1.

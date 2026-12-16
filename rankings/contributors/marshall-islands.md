@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../marshall-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 40</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 8</sub> |
+| <a href="../marshall-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 10</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MH.json">JSON</a>
 
 </div>
 
@@ -96,6 +96,24 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/rhmaanmalik41-boop"><img src="https://avatars.githubusercontent.com/u/327066564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhmaanmalik41-boop"><b>rhmaanmalik41-boop</b></a><br><sub>&#64;rhmaanmalik41-boop · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/langidrik"><img src="https://avatars.githubusercontent.com/u/208133903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/langidrik"><b>Newton Langidrik</b></a><br><sub>&#64;langidrik · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -120,6 +138,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Zhang](https://github.com/Naville) <sub>&#64;Naville</sub> | **4** | #4 |
 | 🥈 | [Charles](https://github.com/Charles-Hello) <sub>&#64;Charles-Hello</sub> | **2** | #3 |
+| 🥉 | [rhmaanmalik41-boop](https://github.com/rhmaanmalik41-boop) <sub>&#64;rhmaanmalik41-boop</sub> | **1** | #9 |
 
 </details>
 
@@ -127,10 +146,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 40 of 40 discovered developers (0 awaiting measurement).
+- **Measured:** 42 of 45 discovered developers (3 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 39 of 62 in round 1.
+- **Location discovery:** term 42 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

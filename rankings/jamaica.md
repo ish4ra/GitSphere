@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/erskingardner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erskingardner/nostr-how"><b>erskingardner/nostr-how</b></a></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">59</td>
 <td>Svelte</td>
 </tr>
@@ -748,7 +748,7 @@
 | C++ | 2 | ▉ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
 | Java | 2 | ▉ | 159 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
 | Kotlin | 2 | ▉ | 81 | #80 <a href="https://github.com/baaahs/sparklemotion">baaahs/sparklemotion</a> |
-| Svelte | 1 | ▍ | 149 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
+| Svelte | 1 | ▍ | 150 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
 | Rust | 1 | ▍ | 101 | #40 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
 | CSS | 1 | ▍ | 97 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |
 | TSQL | 1 | ▍ | 73 | #56 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |

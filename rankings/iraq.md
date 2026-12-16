@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 470</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 470</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/permadelete"><b>devs-krd/permadelete</b></a><br><sub>Permanently shreds files, easily.</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">38</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/en-inflectors"><b>FinNLP/en-inflectors</b></a><br><sub>📦 English inflection library for noun (plural to singular and singular to plural), verb (gerund, present &amp; past) and a…</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/permadelete"><b>devs-krd/permadelete</b></a><br><sub>Permanently shreds files, easily.</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">38</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/MohamadOday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamadOday/iris-gallery"><b>MohamadOday/iris-gallery</b></a><br><sub>Modern, fluid, 100% offline gallery app for Android built with Material You 3 and Jetpack Compose</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">20</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/vibra-code"><b>sa4hnd/vibra-code</b></a><br><sub>Open-Source AI App Builder for Mobile — Build apps with AI like vibecodeapp, rork, lovable &amp; bolt.new but fully open so…</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">45</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/MohamadOday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamadOday/iris-gallery"><b>MohamadOday/iris-gallery</b></a><br><sub>Modern, fluid, 100% offline gallery app for Android built with Material You 3 and Jetpack Compose</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">21</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/Sakd99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sakd99/llm-price-performance-dataset"><b>Sakd99/llm-price-performance-dataset</b></a><br><sub>Open dataset: specs, API pricing &amp; intelligence scores for 30+ AI models (LLMs). Hand-verified, CC-BY-4.0. Powers convl…</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/NoRecoil-CS2"><b>McDaived/NoRecoil-CS2</b></a><br><sub>A simple script AutoHotKey NoRecoil for CS2 &amp; CSGO</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">7</td>
 <td>AutoHotkey</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">4</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/husseinphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/husseinphp/web-archive"><b>husseinphp/web-archive</b></a></td>
 <td align="right"><b>69</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -735,20 +735,20 @@
 | Python | 20 | ████████ | 5.3k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
 | TypeScript | 13 | █████▎ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
 | JavaScript | 11 | ████▍ | 515 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
-| No language detected | 8 | ███▎ | 612 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| No language detected | 8 | ███▎ | 613 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | PHP | 7 | ██▊ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | Dart | 7 | ██▊ | 883 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | Shell | 6 | ██▍ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
-| C# | 6 | ██▍ | 947 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
+| C# | 6 | ██▍ | 948 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | C++ | 4 | █▋ | 401 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 4 | █▋ | 294 | #24 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| Kotlin | 4 | █▋ | 299 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Objective-C | 2 | ▊ | 738 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Swift | 2 | ▊ | 262 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
-| Java | 2 | ▊ | 169 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Java | 2 | ▊ | 171 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Svelte | 1 | ▍ | 75 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
-| AutoHotkey | 1 | ▍ | 72 | #43 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
+| AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #46 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Blade | 1 | ▍ | 32 | #83 <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard">abdulbasit-dev/laravel-windmill-dashboa…</a> |
 | EJS | 1 | ▍ | 25 | #95 <a href="https://github.com/Aziz-AXG/URL-Shrinker">Aziz-AXG/URL-Shrinker</a> |

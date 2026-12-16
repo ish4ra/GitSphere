@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/biasvariancelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biasvariancelabs/aitlas"><b>biasvariancelabs/aitlas</b></a><br><sub>AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

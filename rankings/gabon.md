@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | <a href="./contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | <a href="./contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

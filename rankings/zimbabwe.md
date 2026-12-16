@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/DevPartner-BR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevPartner-BR/backend-projects-test"><b>DevPartner-BR/backend-projects-test</b></a><br><sub>Teste para Backend na DevPartner</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">40</td>
+<td align="right">39</td>
 <td>JavaScript</td>
 </tr>
 <tr>

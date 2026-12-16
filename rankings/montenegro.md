@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/codingo-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingo-me/dropzoner"><b>codingo-me/dropzoner</b></a> <sub>archived</sub><br><sub>Laravel package for image upload using DropzoneJS</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">15</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/StevanCakic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevanCakic/js-hard-parts"><b>StevanCakic/js-hard-parts</b></a><br><sub>Completed Exercises from http://csbin.io - JS hard parts (frontendmasters)</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/cblp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cblp/crdt"><b>cblp/crdt</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/lockie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lockie/racket-sdl2"><b>lockie/racket-sdl2</b></a><br><sub>Racket language bindings to the Simple DirectMedia Layer 2 library: the full package.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">4</td>
 <td>Racket</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/cblp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cblp/funlangs"><b>cblp/funlangs</b></a><br><sub>Functional languages index</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">3</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/organic-green-theme"><b>kostafey/organic-green-theme</b></a><br><sub>Bright green color theme for Emacs.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Old-Mine-and-Slash"><b>RobertSkalko/Old-Mine-and-Slash</b></a><br><sub>Repo for my minecraft mod</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">30</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pyblake2"><b>dchest/pyblake2</b></a> <sub>archived</sub><br><sub>Python extension module implementing BLAKE2 hash function</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/nacl-stream-js"><b>dchest/nacl-stream-js</b></a><br><sub>Streaming encryption based on TweetNaCl.js</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/lockie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lockie/cookiecutter-lisp-game"><b>lockie/cookiecutter-lisp-game</b></a><br><sub>A cookiecutter template for Common Lisp videogame projects</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">1</td>
 <td>Common Lisp</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/perisicnikola37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perisicnikola37/dev-to-rater"><b>perisicnikola37/dev-to-rater</b></a><br><sub>Dev.to blog post analyzer: readability, SEO and engagement scoring for your articles. Built with React, TypeScript and…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Mine-And-Slash-Rework"><b>RobertSkalko/Mine-And-Slash-Rework</b></a><br><sub>Mine and Slash Minecraft Mod</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">54</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt"><b>dchest/scrypt</b></a><br><sub>Go package scrypt implements the scrypt key derivation function as defined in Colin Percival&#39;s paper &quot;Stronger Key Deri…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/npm2debian"><b>arikon/npm2debian</b></a> <sub>archived</sub><br><sub>Utility to convert npm packages to Debian packages</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Cipher"><b>oykos-development-hub/Cipher</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · Auto-inject &#124; Windows 10/11</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Krnl-loader"><b>oykos-development-hub/Krnl-loader</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · UNC 100% &#124; Windows 10/11</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Vertex-executor"><b>oykos-development-hub/Vertex-executor</b></a><br><sub>Roblox executor &#124; Level 7 · HWID lock · Level 8 &#124; Windows 10/11</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/mocha-istanbul"><b>arikon/mocha-istanbul</b></a> <sub>archived</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">39</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/therustmonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therustmonk/elm-ace"><b>therustmonk/elm-ace</b></a><br><sub>Ace Editor component for Elm</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ak4nv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ak4nv/mkb10"><b>ak4nv/mkb10</b></a><br><sub>Международный классификатор болезней МКБ10</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">5</td>
-<td>Jinja</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -740,12 +740,12 @@
 | TypeScript | 6 | ██▍ | 1.0k | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
 | Lua | 4 | █▋ | 168 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Shell | 3 | █▎ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
+| PHP | 3 | █▎ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▎ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
 | Rust | 3 | █▎ | 279 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
 | C# | 3 | █▎ | 236 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
-| PHP | 2 | ▊ | 493 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | Kotlin | 2 | ▊ | 269 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
-| Haskell | 2 | ▊ | 86 | #81 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
+| Haskell | 2 | ▊ | 86 | #82 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
 | Swift | 1 | ▍ | 144 | #30 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
@@ -753,11 +753,10 @@
 | MQL5 | 1 | ▍ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Objective-C | 1 | ▍ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
 | Rebol | 1 | ▍ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
-| Racket | 1 | ▍ | 43 | #82 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
-| Emacs Lisp | 1 | ▍ | 41 | #84 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
-| Common Lisp | 1 | ▍ | 37 | #88 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
-| Dart | 1 | ▍ | 32 | #94 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
-| Jinja | 1 | ▍ | 30 | #100 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
+| Racket | 1 | ▍ | 43 | #83 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
+| Emacs Lisp | 1 | ▍ | 41 | #85 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
+| Common Lisp | 1 | ▍ | 37 | #89 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
+| Dart | 1 | ▍ | 32 | #95 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
 
 </details>
 
@@ -767,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

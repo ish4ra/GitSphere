@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 499</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 499</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/credence"><b>Cinderella-Man/credence</b></a><br><sub>Credence is a semantic linter for Elixir</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">4</td>
-<td>Elixir</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-brain"><b>ericrisco/rsc-brain</b></a></td>
 <td align="right"><b>85</b></td>
 <td align="right">18</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/credence"><b>Cinderella-Man/credence</b></a><br><sub>Credence is a semantic linter for Elixir</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">4</td>
+<td>Elixir</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/libelf.js"><b>AlexAltea/libelf.js</b></a><br><sub>LibELF port for JavaScript</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Python | 20 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
 | JavaScript | 19 | ███████▋ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
 | TypeScript | 9 | ███▋ | 593 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
-| Elixir | 6 | ██▍ | 430 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
+| Elixir | 6 | ██▍ | 429 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C++ | 5 | ██ | 919 | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
 | PHP | 4 | █▋ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |

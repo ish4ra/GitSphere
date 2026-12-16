@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plydata"><b>has2k1/plydata</b></a><br><sub>A grammar for data manipulation in Python</sub></td>
 <td align="right"><b>280</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/gnuplot_kernel"><b>has2k1/gnuplot&#95;kernel</b></a><br><sub>A Jupyter/IPython kernel for gnuplot</sub></td>
 <td align="right"><b>91</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/mizani"><b>has2k1/mizani</b></a><br><sub>A scales package for python</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">334</td>
+<td align="right"><b>353</b></td>
+<td align="right">339</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/kiaalap"><b>puikinsh/kiaalap</b></a><br><sub>Free admin dashboard template focused on education, online course and school management. Build using Bootstrap 5 and Vi…</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">241</td>
+<td align="right">242</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocSpace"><b>ONLYOFFICE/DocSpace</b></a><br><sub>ONLYOFFICE Apps are modular building blocks that extend ONLYOFFICE Docs: AI agents, Forms, Rooms, and Files. Apps and e…</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/server"><b>ONLYOFFICE/server</b></a><br><sub>The backend server software layer which is the part of ONLYOFFICE Document Server and is the base for all other compone…</sub></td>
 <td align="right"><b>278</b></td>
-<td align="right">371</td>
+<td align="right">374</td>
 <td>JavaScript</td>
 </tr>
 <tr>

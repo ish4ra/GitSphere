@@ -6,9 +6,9 @@
 "terms": {"count":46,"fingerprint":"46:eba3b900"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Malawi","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:38:28Z","2026-11-23T12:51:16Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:25:39Z","2022-02-09T03:38:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:38Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:16.291Z","stats":{"splits":29,"leaves":27,"pages":49}},
+"active": {"term":"Malawi","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:38:28Z","2026-11-23T12:51:16Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:25:39Z","2022-02-09T03:38:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:38Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:16.291Z","stats":{"splits":29,"leaves":27,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":49,"accounts":1282},
+"stats": {"requests":84,"pages":55,"accounts":1582},
 "updatedAt": "2026-11-23T12:51:16.291Z"
 }

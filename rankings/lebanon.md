@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/wiseaidotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiseaidotdev/autogpt"><b>wiseaidotdev/autogpt</b></a><br><sub>🦀 A Pure Rust Framework For Building AGI.</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 6 | ███▍ | 848 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▉ | 334 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▎ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
-| Rust | 4 | ██▎ | 391 | #16 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| Rust | 4 | ██▎ | 392 | #16 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▎ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Jupyter Notebook | 4 | ██▎ | 213 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
 | Swift | 3 | █▊ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |

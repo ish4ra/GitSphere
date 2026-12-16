@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -107,18 +107,18 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/zotz"><img src="https://avatars.githubusercontent.com/u/614926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zotz"><b>drew Roberts</b></a><br><sub>&#64;zotz · 7 followers</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">146</td>
-<td align="right">0</td>
+<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 69 followers</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">173</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 68 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">135</td>
+<td><a href="https://github.com/zotz"><img src="https://avatars.githubusercontent.com/u/614926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zotz"><b>drew Roberts</b></a><br><sub>&#64;zotz · 7 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">146</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -773,7 +773,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 234 of 416 discovered developers (182 awaiting measurement).
+- **Measured:** 236 of 416 discovered developers (180 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 37 of 61 in round 1.

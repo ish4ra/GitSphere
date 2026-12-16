@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
+<td align="right"><b>417</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/Hubertformin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hubertformin/electron-pos-printer"><b>Hubertformin/electron-pos-printer</b></a><br><sub>Electron-pos-printer is a plugin that works to ease paper formatting and printing to thermal printers. it currently sup…</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">118</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/djantche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djantche/site-du-zero-old-pdf"><b>djantche/site-du-zero-old-pdf</b></a><br><sub>La bibliothèque du Site du Zéro : les 431 anciens tutoriels PDF (OpenClassrooms), à rechercher et télécharger en ligne.</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">196</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">66</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/logos-apps"><b>ln-dev7/logos-apps</b></a><br><sub>🎨 A free, open collection of 15,000+ clean SVG logos for apps, tools &amp; tech brands.</sub></td>
 <td align="right"><b>298</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/icons-animated"><b>ln-dev7/icons-animated</b></a><br><sub>Meticulously crafted animated icons - based on lucide-animated.com</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/unique-transition-between-grid-and-list-views"><b>ln-dev7/unique-transition-between-grid-and-list-views</b></a><br><sub>Funny Grid Animation</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">9</td>
 <td>HTML</td>
 </tr>
@@ -732,11 +732,11 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 20 | ████████ | 8.2k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
+| TypeScript | 20 | ████████ | 8.3k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
 | JavaScript | 17 | ██████▊ | 1.2k | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
 | Python | 14 | █████▋ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
 | Dart | 9 | ███▋ | 625 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
-| HTML | 6 | ██▍ | 666 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
+| HTML | 6 | ██▍ | 665 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
 | PHP | 5 | ██ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
 | Java | 4 | █▋ | 380 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
 | No language detected | 4 | █▋ | 153 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
@@ -745,7 +745,7 @@
 | C++ | 2 | ▊ | 549 | #7 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | C# | 2 | ▊ | 98 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
-| CSS | 1 | ▍ | 372 | #9 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
+| CSS | 1 | ▍ | 372 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 246 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
 | HCL | 1 | ▍ | 164 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 149 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |

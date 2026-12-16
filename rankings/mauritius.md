@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/giriss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giriss/comfy-image-saver"><b>giriss/comfy-image-saver</b></a><br><sub>All the tools you need to save images with their generation metadata on ComfyUI. Compatible with Civitai &amp; Prompthero g…</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">81</td>
+<td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>

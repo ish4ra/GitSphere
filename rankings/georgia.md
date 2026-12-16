@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/sokomishalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokomishalov/skraper"><b>sokomishalov/skraper</b></a><br><sub>Kotlin/Java library and cli tool for scraping posts and media from various sources with neither authorization nor full…</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">49</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/dakenf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dakenf/diffusers.js"><b>dakenf/diffusers.js</b></a><br><sub>diffusers implementation for node.js and browser</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with…</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">18</td>
+<td align="right"><b>238</b></td>
+<td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/lobibox"><b>thecodeholic/lobibox</b></a><br><sub>Responsive jQuery notification plugin</sub></td>
 <td align="right"><b>197</b></td>
-<td align="right">88</td>
+<td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>

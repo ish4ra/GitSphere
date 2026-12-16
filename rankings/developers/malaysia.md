@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/IcouldbeJohnLennon"><img src="https://avatars.githubusercontent.com/u/189540924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IcouldbeJohnLennon"><b>⌖</b></a><br><sub>&#64;IcouldbeJohnLennon</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">1</td>
 <td><sub>̣̣ 𓏫 ͜͝ &#124; ྀི ,, &#64; SS2, spawn / bakery, ;; 𓏼✚…</sub></td>
 </tr>
@@ -913,10 +913,10 @@
 | 271 | [Anthony Law](https://github.com/AnthonyLaw) <sub>&#64;AnthonyLaw</sub> | **76** | 84 | <sub>Malaysia</sub> |
 | 272 | [Ugenteraan Manogaran](https://github.com/Ugenteraan) <sub>&#64;Ugenteraan</sub> | **76** | 79 | <sub>Cyberjaya, Malaysia</sub> |
 | 273 | [Charlie Tang Hoong](https://github.com/tanghoong) <sub>&#64;tanghoong</sub> | **76** | 75 | <sub>Malaysia</sub> |
-| 274 | [Waheed Nazir](https://github.com/WaheedNazir) <sub>&#64;WaheedNazir</sub> | **76** | 74 | <sub>Malaysia</sub> |
-| 275 | [Harisfazillah Jamel](https://github.com/linuxmalaysia) <sub>&#64;linuxmalaysia</sub> | **76** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 276 | [Raymai (Chee Boon)](https://github.com/Raymai97) <sub>&#64;Raymai97</sub> | **76** | 37 | <sub>Malaysia</sub> |
-| 277 | [MARChannels](https://github.com/marchannels) <sub>&#64;marchannels</sub> | **76** | 1 | <sub>Malaysia</sub> |
+| 274 | [Harisfazillah Jamel](https://github.com/linuxmalaysia) <sub>&#64;linuxmalaysia</sub> | **76** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 275 | [Raymai (Chee Boon)](https://github.com/Raymai97) <sub>&#64;Raymai97</sub> | **76** | 37 | <sub>Malaysia</sub> |
+| 276 | [MARChannels](https://github.com/marchannels) <sub>&#64;marchannels</sub> | **76** | 1 | <sub>Malaysia</sub> |
+| 277 | [Waheed Nazir](https://github.com/WaheedNazir) <sub>&#64;WaheedNazir</sub> | **75** | 74 | <sub>Malaysia</sub> |
 | 278 | [L33tdawg](https://github.com/l33tdawg) <sub>&#64;l33tdawg</sub> | **75** | 41 | <sub>Malaysia</sub> |
 | 279 | [Emmancipate Takunda Musemwa](https://github.com/eman1000) <sub>&#64;eman1000</sub> | **75** | 38 | <sub>Malaysia</sub> |
 | 280 | [Daniel Abdouroihamane Ibrahim Mhadji](https://github.com/danielabdouroihamane9-gif) <sub>&#64;danielabdouroihamane9-gif</sub> | **75** | 13 | <sub>Alor Setar, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,429 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 1,526 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

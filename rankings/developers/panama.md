@@ -1190,12 +1190,12 @@
 | 540 | [Donnie Ferris](https://github.com/don-ferris) <sub>&#64;don-ferris</sub> | **2** | 38 | <sub>Panama</sub> |
 | 541 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **2** | 32 | <sub>Panama City, Panama, Panama</sub> |
 | 542 | [tedyblood](https://github.com/tedyblood) <sub>&#64;tedyblood</sub> | **2** | 32 | <sub>panama</sub> |
-| 543 | [Julián Cipagauta](https://github.com/JulianC606) <sub>&#64;JulianC606</sub> | **2** | 31 | <sub>Panam City, Panama</sub> |
-| 544 | [Oliver Alexander](https://github.com/roarweb) <sub>&#64;roarweb</sub> | **2** | 29 | <sub>Panama</sub> |
-| 545 | [Alberto Rosas 🇵🇦](https://github.com/arosaspa) <sub>&#64;arosaspa</sub> | **2** | 28 | <sub>Panama Republic</sub> |
-| 546 | [Dr Lolwat](https://github.com/drlolwat) <sub>&#64;drlolwat</sub> | **2** | 28 | <sub>Panama</sub> |
-| 547 | [Helen Quidano](https://github.com/hdquidano28) <sub>&#64;hdquidano28</sub> | **2** | 28 | <sub>Panama</sub> |
-| 548 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **2** | 27 | <sub>Panama</sub> |
+| 543 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **2** | 31 | <sub>Panama</sub> |
+| 544 | [Julián Cipagauta](https://github.com/JulianC606) <sub>&#64;JulianC606</sub> | **2** | 31 | <sub>Panam City, Panama</sub> |
+| 545 | [Oliver Alexander](https://github.com/roarweb) <sub>&#64;roarweb</sub> | **2** | 29 | <sub>Panama</sub> |
+| 546 | [Alberto Rosas 🇵🇦](https://github.com/arosaspa) <sub>&#64;arosaspa</sub> | **2** | 28 | <sub>Panama Republic</sub> |
+| 547 | [Dr Lolwat](https://github.com/drlolwat) <sub>&#64;drlolwat</sub> | **2** | 28 | <sub>Panama</sub> |
+| 548 | [Helen Quidano](https://github.com/hdquidano28) <sub>&#64;hdquidano28</sub> | **2** | 28 | <sub>Panama</sub> |
 | 549 | [Juan R. De Leon O.](https://github.com/juanrdlo) <sub>&#64;juanrdlo</sub> | **2** | 27 | <sub>Panama</sub> |
 | 550 | [Axel Aleman](https://github.com/Axel9994) <sub>&#64;Axel9994</sub> | **2** | 26 | <sub>Ciudad de Panama</sub> |
 | 551 | [Williamns Robles](https://github.com/Raksodia) <sub>&#64;Raksodia</sub> | **2** | 26 | <sub>Panama</sub> |

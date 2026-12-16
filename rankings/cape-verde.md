@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | <a href="./contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | <a href="./contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CV.json">JSON</a>
 
 </div>
 
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/folz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folz/math"><b>folz/math</b></a><br><sub>The missing Math module for Elixir.</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">12</td>
 <td>Elixir</td>
 </tr>
@@ -742,8 +742,8 @@
 | HTML | 4 | █▌ | 24 | #62 <a href="https://github.com/Brocy/sgit">Brocy/sgit</a> |
 | Clojure | 2 | ▊ | 783 | #3 <a href="https://github.com/Gonzih/cljs-electron">Gonzih/cljs-electron</a> |
 | Scala | 2 | ▊ | 304 | #11 <a href="https://github.com/sclasen/akka-kafka">sclasen/akka-kafka</a> |
+| Elixir | 2 | ▊ | 209 | #18 <a href="https://github.com/folz/math">folz/math</a> |
 | OpenSCAD | 2 | ▊ | 209 | #17 <a href="https://github.com/oskitone/scout">oskitone/scout</a> |
-| Elixir | 2 | ▊ | 208 | #18 <a href="https://github.com/folz/math">folz/math</a> |
 | CSS | 2 | ▊ | 193 | #12 <a href="https://github.com/Shipow/searchbox">Shipow/searchbox</a> |
 | Objective-C | 2 | ▊ | 155 | #21 <a href="https://github.com/bdbergeron/BDBOAuth1Manager">bdbergeron/BDBOAuth1Manager</a> |
 | Ruby | 2 | ▊ | 108 | #45 <a href="https://github.com/bmarini/knife-inspect">bmarini/knife-inspect</a> |

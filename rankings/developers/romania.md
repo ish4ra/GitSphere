@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmihalcea"><b>Vlad Mihalcea</b></a><br><sub>&#64;vladmihalcea</sub></td>
-<td align="right"><b>4,247</b></td>
+<td align="right"><b>4,246</b></td>
 <td align="right">48</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/miron-alexandru"><img src="https://avatars.githubusercontent.com/u/54357112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miron-alexandru"><b>Alex</b></a><br><sub>&#64;miron-alexandru</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">8</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -487,22 +487,22 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertnisipeanu"><b>Robert Nisipeanu</b></a><br><sub>&#64;robertnisipeanu</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">31</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/Alexandra2888"><img src="https://avatars.githubusercontent.com/u/76844097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexandra2888"><b>AlexandraM</b></a><br><sub>&#64;Alexandra2888</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">133</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristicretu"><b>Cristian Crețu</b></a><br><sub>&#64;cristicretu</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">187</td>
+<td align="right"><b>287</b></td>
+<td align="right">188</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/dmitoiu"><img src="https://avatars.githubusercontent.com/u/40803897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitoiu"><b>Darie-Dragoș Mitoiu</b></a><br><sub>&#64;dmitoiu</sub></td>
+<td align="right"><b>278</b></td>
+<td align="right">42</td>
+<td><sub>Europa, România, Craiova</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">96</td>
+<td><sub>Romania</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/ExtremeXT"><img src="https://avatars.githubusercontent.com/u/75576145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExtremeXT"><b>ExtremeXT</b></a><br><sub>&#64;ExtremeXT</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">87</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><a href="https://github.com/corsicanu"><img src="https://avatars.githubusercontent.com/u/6254131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corsicanu"><b>Razvan</b></a><br><sub>&#64;corsicanu</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">66</td>
 <td><sub>Bucharest</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><a href="https://github.com/dmitoiu"><img src="https://avatars.githubusercontent.com/u/40803897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitoiu"><b>Darie-Dragoș Mitoiu</b></a><br><sub>&#64;dmitoiu</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">42</td>
-<td><sub>Europa, România, Craiova</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/danburzo"><img src="https://avatars.githubusercontent.com/u/205375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danburzo"><b>Dan Burzo</b></a><br><sub>&#64;danburzo</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">31</td>
 <td><sub>Cluj, Romania</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/mihai209"><img src="https://avatars.githubusercontent.com/u/251850463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai209"><b>Mihai</b></a><br><sub>&#64;mihai209</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">96</td>
-<td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -810,7 +810,7 @@
 | 176 | [Daniel C Nwaeke](https://github.com/danzisky) <sub>&#64;danzisky</sub> | **123** | 39 | <sub>Romania</sub> |
 | 177 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **122** | 190 | <sub>Bucharest, Romania</sub> |
 | 178 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **121** | 166 | <sub>Romania</sub> |
-| 179 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **121** | 76 | <sub>Cluj-Napoca, Romania</sub> |
+| 179 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **121** | 77 | <sub>Cluj-Napoca, Romania</sub> |
 | 180 | [Alexandru Pavaloi](https://github.com/iampava) <sub>&#64;iampava</sub> | **120** | 52 | <sub>Iasi</sub> |
 | 181 | [Mihail Feraru](https://github.com/JustBeYou) <sub>&#64;JustBeYou</sub> | **119** | 90 | <sub>Romania</sub> |
 | 182 | [Maria Sfiraiala](https://github.com/mariasfiraiala) <sub>&#64;mariasfiraiala</sub> | **118** | 77 | <sub>Bucharest, Romania</sub> |
@@ -1673,7 +1673,7 @@
 | Sibiu | 18 | ▌ | #124 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
 | Brasov | 13 | ▍ | #28 <a href="https://github.com/dangeabunea">&#64;dangeabunea</a> |
 | Timișoara | 10 | ▎ | #109 <a href="https://github.com/dragostis">&#64;dragostis</a> |
-| Cluj | 9 | ▎ | #74 <a href="https://github.com/danburzo">&#64;danburzo</a> |
+| Cluj | 9 | ▎ | #75 <a href="https://github.com/danburzo">&#64;danburzo</a> |
 | Iași | 7 | ▏ | #83 <a href="https://github.com/alinaduca">&#64;alinaduca</a> |
 | Oradea | 7 | ▏ | #227 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
 | Cluj Napoca | 6 | ▏ | #84 <a href="https://github.com/alexnm">&#64;alexnm</a> |

@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/N1coc4colA"><img src="https://avatars.githubusercontent.com/u/50690360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1coc4colA"><b>N1coc4colA</b></a><br><sub>&#64;N1coc4colA</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>

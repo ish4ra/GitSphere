@@ -779,7 +779,7 @@
 | 145 | [H O Z I E Q U E L S A B I N O C I R I L…](https://github.com/hoziequelsabinocirilodesousa-cpu) <sub>&#64;hoziequelsabinocirilodesousa-cpu</sub> | **0** | 1 | <sub>Baucau/Venilale/Uma-Ana-Ico/Cau…</sub> |
 | 146 | [Inacio Fernandes Quintao](https://github.com/inaciofquintao) <sub>&#64;inaciofquintao</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
 | 147 | [Jaimito Xavier Guterres da Silva](https://github.com/jaimitoxavierguterresdasilva) <sub>&#64;jaimitoxavierguterresdasilva</sub> | **0** | 1 | <sub>Dili, East Timor</sub> |
-| 148 | [Sergio Soares](https://github.com/jio2021) <sub>&#64;jio2021</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
+| 148 | [Sergio Soares](https://github.com/jio-serca) <sub>&#64;jio-serca</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
 | 149 | [joaoassis](https://github.com/joaoassis15) <sub>&#64;joaoassis15</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
 | 150 | [Joel Gomes](https://github.com/JoelGomesTavares) <sub>&#64;JoelGomesTavares</sub> | **0** | 1 | <sub>Dili, East Timor</sub> |
 | 151 | [Lourenco Freibel&#95;27](https://github.com/Lourenco-Freibel) <sub>&#64;Lourenco-Freibel</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |

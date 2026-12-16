@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/damieng"><img src="https://avatars.githubusercontent.com/u/118951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damieng"><b>Damien Guard</b></a><br><sub>&#64;damieng · 778 followers</sub></td>
-<td align="right"><b>2,936</b></td>
-<td align="right">2,588</td>
-<td align="right">221</td>
-<td align="right">115</td>
+<td align="right"><b>2,944</b></td>
+<td align="right">2,589</td>
+<td align="right">229</td>
+<td align="right">114</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -486,7 +486,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **293** | #2 |
 | 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **251** | #3 |
-| 🥉 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **221** | #1 |
+| 🥉 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **229** | #1 |
 | 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **197** | #4 |
 | 5 | [Aimee Taylor](https://github.com/AimeeJATDev) <sub>&#64;AimeeJATDev</sub> | **73** | #6 |
 | 6 | [Ric Le Poidevin](https://github.com/RicLeP) <sub>&#64;RicLeP</sub> | **33** | #7 |
@@ -503,7 +503,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **136** | #3 |
-| 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **115** | #1 |
+| 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **114** | #1 |
 | 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **23** | #4 |
 | 4 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **13** | #2 |
 | 5 | [Barry Pitfield](https://github.com/bkp7) <sub>&#64;bkp7</sub> | **3** | #26 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 682</sub> | <a href="../contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 682</sub> | <a href="../contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -857,8 +857,8 @@
 | 223 | [Shriver&#64;cyber](https://github.com/CyberShriver) <sub>&#64;CyberShriver</sub> | **2** | 13 | <sub>Bujumbura</sub> |
 | 224 | [heir](https://github.com/Heirbdi) <sub>&#64;Heirbdi</sub> | **2** | 13 | <sub>BUJUMBURA, BURUNDI</sub> |
 | 225 | [Yan Hozanam Mbonyumugisha](https://github.com/Yanhozanam) <sub>&#64;Yanhozanam</sub> | **2** | 12 | <sub>Burundi</sub> |
-| 226 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
-| 227 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 11 | <sub>burundi</sub> |
+| 226 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 12 | <sub>burundi</sub> |
+| 227 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
 | 228 | [Merveu Bitangimana](https://github.com/MerveuBit) <sub>&#64;MerveuBit</sub> | **2** | 10 | <sub>Burundi</sub> |
 | 229 | [Sampras KUBUNTU](https://github.com/samk257) <sub>&#64;samk257</sub> | **2** | 10 | <sub>Bujumbura,Burundi</sub> |
 | 230 | [Benny KAZIMA](https://github.com/bennykazima) <sub>&#64;bennykazima</sub> | **2** | 9 | <sub>Bujumbura, Burundi</sub> |

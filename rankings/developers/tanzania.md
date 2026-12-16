@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwijay12"><b>Mwijay Davie</b></a><br><sub>&#64;mwijay12</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">53</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
@@ -769,8 +769,8 @@
 | 135 | [Oscar Deus](https://github.com/Oscah01) <sub>&#64;Oscah01</sub> | **53** | 46 | <sub>Dar es salaam, Tanzania</sub> |
 | 136 | [Markus Walsh](https://github.com/mgwalsh) <sub>&#64;mgwalsh</sub> | **53** | 38 | <sub>Arusha, Tanzania</sub> |
 | 137 | [danielmwakanema](https://github.com/danielmwakanema) <sub>&#64;danielmwakanema</sub> | **53** | 28 | <sub>Dar es Salaam, Tanzania</sub> |
-| 138 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **51** | 77 | <sub>Tanzania</sub> |
-| 139 | [Abdulbasit Rubeya](https://github.com/ibnsultan) <sub>&#64;ibnsultan</sub> | **51** | 64 | <sub>Dar es Salaam, Tanzania</sub> |
+| 138 | [Abdulbasit Rubeya](https://github.com/ibnsultan) <sub>&#64;ibnsultan</sub> | **52** | 64 | <sub>Dar es Salaam, Tanzania</sub> |
+| 139 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **51** | 77 | <sub>Tanzania</sub> |
 | 140 | [Joctan](https://github.com/intuitiversHQ) <sub>&#64;intuitiversHQ</sub> | **51** | 5 | <sub>Tanzania</sub> |
 | 141 | [Abubakary Kowero](https://github.com/abuyako) <sub>&#64;abuyako</sub> | **50** | 63 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 142 | [Benedict Steven](https://github.com/bmsteven) <sub>&#64;bmsteven</sub> | **50** | 50 | <sub>Tanzania</sub> |

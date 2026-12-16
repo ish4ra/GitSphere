@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Randynot"><img src="https://avatars.githubusercontent.com/u/201289103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Randynot"><b>Caleb Agyemang Prempeh</b></a><br><sub>&#64;Randynot</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">20</td>
 <td><sub>Kumasi,Ghana</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/DavidLivingstoneHini"><img src="https://avatars.githubusercontent.com/u/73464921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidLivingstoneHini"><b>Livingstone David Kwame Hini</b></a><br><sub>&#64;DavidLivingstoneHini</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">50</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -796,8 +796,8 @@
 | 162 | [augustine](https://github.com/augustineayeh) <sub>&#64;augustineayeh</sub> | **97** | 25 | <sub>Tema, Ghana</sub> |
 | 163 | [Kofi Asare-Amankwah](https://github.com/KAsare1) <sub>&#64;KAsare1</sub> | **96** | 55 | <sub>Tema, Ghana</sub> |
 | 164 | [boybenson](https://github.com/boybenson) <sub>&#64;boybenson</sub> | **96** | 16 | <sub>Accra, Ghana</sub> |
-| 165 | [Packet Dismantler](https://github.com/kobbycyber) <sub>&#64;kobbycyber</sub> | **94** | 706 | <sub>Ghana</sub> |
-| 166 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **94** | 0 | <sub>Ghana</sub> |
+| 165 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **95** | 0 | <sub>Ghana</sub> |
+| 166 | [Packet Dismantler](https://github.com/kobbycyber) <sub>&#64;kobbycyber</sub> | **94** | 706 | <sub>Ghana</sub> |
 | 167 | [ernest opoku-kwarteng](https://github.com/ernest19) <sub>&#64;ernest19</sub> | **86** | 0 | <sub>ACCRA GHANA</sub> |
 | 168 | [Shadrack Ankomahene](https://github.com/Ankomahene) <sub>&#64;Ankomahene</sub> | **84** | 0 | <sub>Accra - Ghana</sub> |
 | 169 | [Farhan Y.](https://github.com/doc-han) <sub>&#64;doc-han</sub> | **81** | 0 | <sub>Ghana</sub> |
@@ -806,8 +806,8 @@
 | 172 | [Raymond Akornor](https://github.com/akornor) <sub>&#64;akornor</sub> | **75** | 0 | <sub>Accra, Ghana</sub> |
 | 173 | [Emmanuel Yeboah](https://github.com/noelzappy) <sub>&#64;noelzappy</sub> | **74** | 0 | <sub>Ghana</sub> |
 | 174 | [Yaasiin](https://github.com/yaasiin-ayeva) <sub>&#64;yaasiin-ayeva</sub> | **57** | 0 | <sub>Accra, Ghana</sub> |
-| 175 | [creativeambition](https://github.com/creativeambition) <sub>&#64;creativeambition</sub> | **53** | 0 | <sub>Ghana</sub> |
-| 176 | [Maxwell Cofie](https://github.com/mcofie) <sub>&#64;mcofie</sub> | **53** | 0 | <sub>Accra, Ghana</sub> |
+| 175 | [Maxwell Cofie](https://github.com/mcofie) <sub>&#64;mcofie</sub> | **54** | 0 | <sub>Accra, Ghana</sub> |
+| 176 | [creativeambition](https://github.com/creativeambition) <sub>&#64;creativeambition</sub> | **53** | 0 | <sub>Ghana</sub> |
 | 177 | [James Etu](https://github.com/donjajo) <sub>&#64;donjajo</sub> | **51** | 0 | <sub>Accra, Ghana</sub> |
 | 178 | [Samuel Annin Yeboah](https://github.com/saytoonz) <sub>&#64;saytoonz</sub> | **46** | 0 | <sub>Ghana</sub> |
 | 179 | [Malike St](https://github.com/malike) <sub>&#64;malike</sub> | **44** | 0 | <sub>Accra, Ghana</sub> |

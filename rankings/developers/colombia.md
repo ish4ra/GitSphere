@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">8</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/CarlosMendez1997Col"><img src="https://avatars.githubusercontent.com/u/132113522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosMendez1997Col"><b>Carlos Mendez</b></a><br><sub>&#64;CarlosMendez1997Col</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>292</b></td>
 <td align="right">24</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/AnderssonProgramming"><img src="https://avatars.githubusercontent.com/u/158221956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnderssonProgramming"><b>ander-ECI</b></a><br><sub>&#64;AnderssonProgramming</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">85</td>
 <td><sub>Bogotá</sub></td>
 </tr>
@@ -749,9 +749,9 @@
 | 115 | [Rafael Carrascal Reyes](https://github.com/racar) <sub>&#64;racar</sub> | **181** | 42 | <sub>Colombia</sub> |
 | 116 | [Mayra Alejandra Rodriguez Maldonado](https://github.com/mayrascript) <sub>&#64;mayrascript</sub> | **179** | 75 | <sub>Bogotá, Colombia</sub> |
 | 117 | [Liceth Ovalles](https://github.com/Liceth) <sub>&#64;Liceth</sub> | **179** | 62 | <sub>Bogotá</sub> |
-| 118 | [Jonathan](https://github.com/Jonathan1322) <sub>&#64;Jonathan1322</sub> | **178** | 11 | <sub>Barranquilla</sub> |
-| 119 | [Diego Forero](https://github.com/gollum23) <sub>&#64;gollum23</sub> | **177** | 130 | <sub>Bogotá, Colombia</sub> |
-| 120 | [Camilo Martínez Burgos](https://github.com/camartinezbu) <sub>&#64;camartinezbu</sub> | **177** | 25 | <sub>Bogotá, Colombia</sub> |
+| 118 | [Camilo Martínez Burgos](https://github.com/camartinezbu) <sub>&#64;camartinezbu</sub> | **178** | 25 | <sub>Bogotá, Colombia</sub> |
+| 119 | [Jonathan](https://github.com/Jonathan1322) <sub>&#64;Jonathan1322</sub> | **178** | 11 | <sub>Barranquilla</sub> |
+| 120 | [Diego Forero](https://github.com/gollum23) <sub>&#64;gollum23</sub> | **177** | 130 | <sub>Bogotá, Colombia</sub> |
 | 121 | [Erika Gutiérrez](https://github.com/erikagtierrez) <sub>&#64;erikagtierrez</sub> | **177** | 15 | <sub>Bogota, Colombia</sub> |
 | 122 | [Andres Galvis B](https://github.com/AndresGB1) <sub>&#64;AndresGB1</sub> | **175** | 35 | <sub>Bogota D.C</sub> |
 | 123 | [Mario S. Valdés-Tresanco](https://github.com/Valdes-Tresanco-MS) <sub>&#64;Valdes-Tresanco-MS</sub> | **175** | 21 | <sub>Colombia</sub> |
@@ -800,8 +800,8 @@
 | 166 | [I&#39;am Diego](https://github.com/DevZyxlJs) <sub>&#64;DevZyxlJs</sub> | **147** | 2 | <sub>Colombia</sub> |
 | 167 | [Angel Sanchez Tenjo](https://github.com/AngelSanchezT) <sub>&#64;AngelSanchezT</sub> | **146** | 51 | <sub>Bogota, Colombia</sub> |
 | 168 | [Santiago García](https://github.com/santigarcor) <sub>&#64;santigarcor</sub> | **146** | 10 | <sub>Medellín, Colombia</sub> |
-| 169 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **144** | 145 | <sub>Medellin</sub> |
-| 170 | [Carlos Chaparro](https://github.com/Carchaloneo22) <sub>&#64;Carchaloneo22</sub> | **144** | 88 | <sub>Colombia</sub> |
+| 169 | [Carlos Chaparro](https://github.com/Carchaloneo22) <sub>&#64;Carchaloneo22</sub> | **145** | 88 | <sub>Colombia</sub> |
+| 170 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **144** | 145 | <sub>Medellin</sub> |
 | 171 | [Eduard Fernando Martinez Gonzalez](https://github.com/eduard-martinez) <sub>&#64;eduard-martinez</sub> | **143** | 70 | <sub>Cali, Colombia</sub> |
 | 172 | [Victor Manuel Gonzalez Buitrago](https://github.com/Victorgonbu) <sub>&#64;Victorgonbu</sub> | **143** | 60 | <sub>Colombia</sub> |
 | 173 | [Johlver Jose Pardo](https://github.com/trainingLeader) <sub>&#64;trainingLeader</sub> | **142** | 431 | <sub>Bucaramanga Colombia</sub> |

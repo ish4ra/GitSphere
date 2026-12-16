@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,18 +27,18 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BalusC"><img src="https://avatars.githubusercontent.com/u/173372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalusC"><b>Bauke Scholtz</b></a><br><sub>&#64;BalusC · 447 followers</sub></td>
-<td align="right"><b>4,194</b></td>
-<td align="right">3,296</td>
-<td align="right">618</td>
+<td align="right"><b>4,320</b></td>
+<td align="right">3,396</td>
+<td align="right">628</td>
 <td align="right">38</td>
-<td align="right">227</td>
+<td align="right">241</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw · 2 followers</sub></td>
-<td align="right"><b>960</b></td>
-<td align="right">754</td>
-<td align="right">114</td>
+<td align="right"><b>1,098</b></td>
+<td align="right">869</td>
+<td align="right">136</td>
 <td align="right">1</td>
 <td align="right">79</td>
 </tr>
@@ -367,8 +367,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **618** | #1 |
-| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **114** | #2 |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **628** | #1 |
+| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **136** | #2 |
 | 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **78** | #3 |
 | 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #13 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
@@ -397,7 +397,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **227** | #1 |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **241** | #1 |
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **79** | #2 |
 | 🥉 | [schroef](https://github.com/schroef) <sub>&#64;schroef</sub> | **19** | #8 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **11** | #7 |

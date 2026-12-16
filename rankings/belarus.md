@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyBox"><b>boykopovar/AnyBox</b></a> <sub>archived</sub><br><sub>Compatibility layer for Xbox Series apps on Windows</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">16</td>
-<td>C++</td>
+<td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
+<td align="right"><b>365</b></td>
+<td align="right">10</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">10</td>
-<td>Shell</td>
+<td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyBox"><b>boykopovar/AnyBox</b></a> <sub>archived</sub><br><sub>Compatibility layer for Xbox Series apps on Windows</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">15</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -740,7 +740,7 @@
 | C# | 7 | ████▋ | 3.4k | #13 <a href="https://github.com/ermig1979/AntiDupl">ermig1979/AntiDupl</a> |
 | Go | 5 | ███▍ | 9.4k | #2 <a href="https://github.com/asaskevich/govalidator">asaskevich/govalidator</a> |
 | Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
-| Shell | 4 | ██▋ | 3.9k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
+| Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
 | TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
 | HTML | 4 | ██▋ | 751 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |

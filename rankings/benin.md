@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 88</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">16</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/nazifbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazifbara/repos-timeline"><b>nazifbara/repos-timeline</b></a><br><sub>Generate GitHub repositories timeline using a username</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">1</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">15</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -745,7 +745,7 @@
 | HTML | 2 | ▌ | 81 | #29 <a href="https://github.com/AnalyticAce/myresumo">AnalyticAce/myresumo</a> |
 | QML | 1 | ▎ | 412 | #8 <a href="https://github.com/brexis/qml-bootstrap">brexis/qml-bootstrap</a> |
 | PHP | 1 | ▎ | 81 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
-| Svelte | 1 | ▎ | 75 | #27 <a href="https://github.com/nazifbara/repos-timeline">nazifbara/repos-timeline</a> |
+| Svelte | 1 | ▎ | 75 | #28 <a href="https://github.com/nazifbara/repos-timeline">nazifbara/repos-timeline</a> |
 | Go | 1 | ▎ | 29 | #50 <a href="https://github.com/koladev32/golang-wehook">koladev32/golang-wehook</a> |
 | Perl | 1 | ▎ | 25 | #54 <a href="https://github.com/underscoDe/alx-low_level_programming">underscoDe/alx-low&#95;level&#95;programming</a> |
 | MQL4 | 1 | ▎ | 24 | #57 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |

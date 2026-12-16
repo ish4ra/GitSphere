@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/my-best-resources"><b>Shatlyk1011/my-best-resources</b></a><br><sub>A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend deve…</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>—</td>
 </tr>
 <tr>

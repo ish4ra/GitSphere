@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;100 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;97 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MF.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bluepnwage"><img src="https://avatars.githubusercontent.com/u/91766912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluepnwage"><b>Agis Carty</b></a><br><sub>&#64;bluepnwage · 4 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">8</td>
-<td align="right">1</td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -79,8 +79,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Agis Carty](https://github.com/bluepnwage) <sub>&#64;bluepnwage</sub> | **1** | #3 |
-| 🥈 | [Benoît Hardier](https://github.com/BenoitHardier) <sub>&#64;BenoitHardier</sub> | **1** | #4 |
+| 🥇 | [Benoît Hardier](https://github.com/BenoitHardier) <sub>&#64;BenoitHardier</sub> | **1** | #4 |
 
 </details>
 

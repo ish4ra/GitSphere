@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 407</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 407</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -840,9 +840,9 @@
 | 206 | [Numbers Nebula For Digital Solutions](https://github.com/granada-pride-co) <sub>&#64;granada-pride-co</sub> | **1** | 18 | <sub>Muscat,Oman</sub> |
 | 207 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
 | 208 | [Asif Raza](https://github.com/asif-rabbani) <sub>&#64;asif-rabbani</sub> | **1** | 15 | <sub>Oman</sub> |
-| 209 | [Muhamad Abdul Karim](https://github.com/mhd-abdul-karim) <sub>&#64;mhd-abdul-karim</sub> | **1** | 14 | <sub>Muscat, Oman</sub> |
-| 210 | [Abdulaziz Al-gharbi](https://github.com/Abdulaziz-algharbi) <sub>&#64;Abdulaziz-algharbi</sub> | **1** | 13 | <sub>Oman</sub> |
-| 211 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **1** | 13 | <sub>Oman</sub> |
+| 209 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **1** | 14 | <sub>Oman</sub> |
+| 210 | [Muhamad Abdul Karim](https://github.com/mhd-abdul-karim) <sub>&#64;mhd-abdul-karim</sub> | **1** | 14 | <sub>Muscat, Oman</sub> |
+| 211 | [Abdulaziz Al-gharbi](https://github.com/Abdulaziz-algharbi) <sub>&#64;Abdulaziz-algharbi</sub> | **1** | 13 | <sub>Oman</sub> |
 | 212 | [Marya Al Nadabi](https://github.com/maryanadabi) <sub>&#64;maryanadabi</sub> | **1** | 13 | <sub>Oman</sub> |
 | 213 | [Sampath Raj Pothula](https://github.com/sampathraj007) <sub>&#64;sampathraj007</sub> | **1** | 12 | <sub>Muscat, Oman</sub> |
 | 214 | [AHMED AL-MASKARI](https://github.com/ArabGenius) <sub>&#64;ArabGenius</sub> | **1** | 10 | <sub>Oman</sub> |

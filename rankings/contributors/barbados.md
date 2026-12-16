@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -260,15 +260,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/AzielJust"><img src="https://avatars.githubusercontent.com/u/131375723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzielJust"><b>Aziel Hoyte</b></a><br><sub>&#64;AzielJust · 3 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">55</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/Rayh23"><img src="https://avatars.githubusercontent.com/u/142452690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayh23"><b>Raynel</b></a><br><sub>&#64;Rayh23 · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">60</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/starsden"><img src="https://avatars.githubusercontent.com/u/159563356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starsden"><b>den</b></a><br><sub>&#64;starsden · 4 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">60</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Ogdirdy"><img src="https://avatars.githubusercontent.com/u/105475768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogdirdy"><b>Deron Barker</b></a><br><sub>&#64;Ogdirdy · 0 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">55</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Kevan123"><img src="https://avatars.githubusercontent.com/u/12705871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevan123"><b>Kevan Rajaram</b></a><br><sub>&#64;Kevan123 · 2 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">53</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/intricate"><img src="https://avatars.githubusercontent.com/u/19835357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intricate"><b>Luke</b></a><br><sub>&#64;intricate · 20 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">45</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/DwailanF"><img src="https://avatars.githubusercontent.com/u/292322809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DwailanF"><b>Dwailan Forde</b></a><br><sub>&#64;DwailanF · 0 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">54</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/adefreitas246"><img src="https://avatars.githubusercontent.com/u/222717204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adefreitas246"><b>Adde Defreitas</b></a><br><sub>&#64;adefreitas246 · 3 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">52</td>
@@ -331,11 +322,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/FamineDT246"><img src="https://avatars.githubusercontent.com/u/212951242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FamineDT246"><b>Ceejay C</b></a><br><sub>&#64;FamineDT246 · 1 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">50</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/AzielJust"><img src="https://avatars.githubusercontent.com/u/131375723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzielJust"><b>Aziel Hoyte</b></a><br><sub>&#64;AzielJust · 3 followers</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">35</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -973,12 +973,12 @@
 | 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **163** | #2 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #7 |
 | 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #26 |
-| 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #32 |
+| 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #31 |
 | 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #6 |
 | 6 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #9 |
 | 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #13 |
 | 8 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #19 |
-| 9 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #34 |
+| 9 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #33 |
 | 10 | [Paul Miu](https://github.com/paulmiu) <sub>&#64;paulmiu</sub> | **1** | #36 |
 
 </details>
@@ -1005,7 +1005,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 233 of 368 discovered developers (135 awaiting measurement).
+- **Measured:** 235 of 368 discovered developers (133 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 363</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -134,6 +134,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/EamonMcKiernan05"><img src="https://avatars.githubusercontent.com/u/108346472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EamonMcKiernan05"><b>Eamon McKiernan</b></a><br><sub>&#64;EamonMcKiernan05 · 1 followers</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">275</td>
+<td align="right">33</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/dive"><img src="https://avatars.githubusercontent.com/u/59749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dive"><b>Artem Loenko</b></a><br><sub>&#64;dive · 76 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">288</td>
@@ -142,7 +151,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/mattwilson02"><img src="https://avatars.githubusercontent.com/u/108063830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattwilson02"><b>Matt Wilson</b></a><br><sub>&#64;mattwilson02 · 11 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">212</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/dominichubble"><img src="https://avatars.githubusercontent.com/u/116594030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominichubble"><b>Dominic Hubble</b></a><br><sub>&#64;dominichubble · 3 followers</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">207</td>
@@ -160,7 +169,7 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation · 69 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">236</td>
@@ -169,20 +178,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Johno78"><img src="https://avatars.githubusercontent.com/u/305750201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johno78"><b>Gellings</b></a><br><sub>&#64;Johno78 · 0 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">205</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/EamonMcKiernan05"><img src="https://avatars.githubusercontent.com/u/108346472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EamonMcKiernan05"><b>Eamon McKiernan</b></a><br><sub>&#64;EamonMcKiernan05 · 1 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">190</td>
-<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -956,10 +956,10 @@
 | 🥉 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **154** | #8 |
 | 4 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **84** | #9 |
 | 5 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #23 |
-| 6 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #14 |
+| 6 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #15 |
 | 7 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
-| 8 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **32** | #10 |
-| 9 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **32** | #18 |
+| 8 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **33** | #13 |
+| 9 | [Michael Coyle](https://github.com/coylemichael) <sub>&#64;coylemichael</sub> | **32** | #10 |
 | 10 | [James Harrison](https://github.com/jamesharrison2005) <sub>&#64;jamesharrison2005</sub> | **31** | #12 |
 
 </details>
@@ -974,8 +974,8 @@
 | 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **4** | #9 |
 | 4 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #5 |
 | 5 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #41 |
-| 6 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #13 |
-| 7 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #15 |
+| 6 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #14 |
+| 7 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #16 |
 | 8 | [Stephen Armstrong](https://github.com/industrian) <sub>&#64;industrian</sub> | **1** | #64 |
 | 9 | [Chris Jamieson](https://github.com/chris-jamieson) <sub>&#64;chris-jamieson</sub> | **1** | #92 |
 
@@ -989,7 +989,7 @@
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **307** | #2 |
 | 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #7 |
 | 🥉 | [Shane Wilson](https://github.com/shanewilson02) <sub>&#64;shanewilson02</sub> | **24** | #30 |
-| 4 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #15 |
+| 4 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #16 |
 | 5 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **21** | #20 |
 | 6 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **13** | #8 |
 | 7 | [Paul Williamson](https://github.com/wishypw) <sub>&#64;wishypw</sub> | **10** | #31 |
@@ -1003,7 +1003,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 210 of 364 discovered developers (154 awaiting measurement).
+- **Measured:** 211 of 363 discovered developers (152 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 33 of 39 in round 1.

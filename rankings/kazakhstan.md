@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 580</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 581</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,23 +74,23 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fnc12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fnc12/sqlite_orm"><b>fnc12/sqlite&#95;orm</b></a><br><sub>❤️ SQLite ORM light header only library for modern C++</sub></td>
-<td align="right"><b>2,702</b></td>
-<td align="right">343</td>
+<td align="right"><b>2,703</b></td>
+<td align="right">342</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
+<td align="right"><b>1,965</b></td>
+<td align="right">69</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/go-algorithms"><b>0xAX/go-algorithms</b></a><br><sub>Algorithms and data structures for golang</sub></td>
 <td align="right"><b>1,953</b></td>
 <td align="right">358</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>1,951</b></td>
-<td align="right">68</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,724</b></td>
+<td align="right"><b>1,725</b></td>
 <td align="right">208</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,695</b></td>
+<td align="right"><b>1,697</b></td>
 <td align="right">123</td>
 <td>Shell</td>
 </tr>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/termi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termi/es6-transpiler"><b>termi/es6-transpiler</b></a><br><sub>Tomorrow&#39;s JavaScript syntax today</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/ZhymabekRoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux"><b>ZhymabekRoman/Exagear-For-Termux</b></a><br><sub>Non official modified version of Exagear for Termux and proot based environemnts - Anlinux, AndroNix, UserLand and etc.…</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">17</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/termi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termi/es6-transpiler"><b>termi/es6-transpiler</b></a><br><sub>Tomorrow&#39;s JavaScript syntax today</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">14</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">45</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/unstppbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unstppbl/gowap"><b>unstppbl/gowap</b></a><br><sub>Wappalyzer implementation in Go</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">43</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">45</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -734,13 +734,13 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 41k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
 | No language detected | 12 | ██████▍ | 8.8k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
-| Kotlin | 11 | █████▉ | 7.5k | #10 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
+| Kotlin | 11 | █████▉ | 7.5k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | JavaScript | 11 | █████▉ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
 | C | 6 | ███▎ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
 | Shell | 6 | ███▎ | 8.1k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
 | Swift | 5 | ██▋ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | C++ | 4 | ██▏ | 5.1k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
-| Go | 4 | ██▏ | 2.9k | #9 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
+| Go | 4 | ██▏ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
 | Java | 4 | ██▏ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██▏ | 1.1k | #44 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | Dart | 4 | ██▏ | 1.1k | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |

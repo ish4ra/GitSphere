@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/GraHms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GraHms/govinci"><b>GraHms/govinci</b></a><br><sub>Govinci is a fully idiomatic Go framework for building cross-platform native apps using a declarative, functional DSL.…</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
@@ -748,8 +748,8 @@
 | Shell | 2 | █▏ | 18 | #54 <a href="https://github.com/joseseie/js-script-ubuntu">joseseie/js-script-ubuntu</a> |
 | CSS | 2 | █▏ | 13 | #86 <a href="https://github.com/arnaldo-tomo/Recursos">arnaldo-tomo/Recursos</a> |
 | Adblock Filter List | 1 | ▋ | 2.3k | #1 <a href="https://github.com/DandelionSprout/adfilt">DandelionSprout/adfilt</a> |
+| Go | 1 | ▋ | 74 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
 | Vue | 1 | ▋ | 74 | #9 <a href="https://github.com/isneezy/vue-selectize">isneezy/vue-selectize</a> |
-| Go | 1 | ▋ | 73 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
 | Vala | 1 | ▋ | 18 | #31 <a href="https://github.com/isneezy/wingpanel-indicator-dropbox">isneezy/wingpanel-indicator-dropbox</a> |
 | Emacs Lisp | 1 | ▋ | 9 | #61 <a href="https://github.com/PauloPhagula/persp-project">PauloPhagula/persp-project</a> |
 

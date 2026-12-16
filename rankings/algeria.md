@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/Kind-Unes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kind-Unes/HabitNow"><b>Kind-Unes/HabitNow</b></a><br><sub>Free, open-source Flutter app for Android and iOS that combines a habit tracker, a to-do list, recurring tasks and a fo…</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">40</td>
+<td align="right">42</td>
 <td>Dart</td>
 </tr>
 <tr>

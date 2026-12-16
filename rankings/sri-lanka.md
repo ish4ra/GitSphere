@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">136</td>
 <td>TypeScript</td>
 </tr>
@@ -542,24 +542,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
+<td align="right"><b>303</b></td>
+<td align="right">48</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/harshq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harshq/react-native-mentions"><b>harshq/react-native-mentions</b></a> <sub>archived</sub><br><sub>Mentions textbox for React Native. Works on both ios and android. :whale:</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">80</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/vertical-slice-architecture-template"><b>poorna-soysa/vertical-slice-architecture-template</b></a><br><sub>Vertical Slice Architecture Template for .NET 10</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">135</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">47</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs.github.io"><b>neutralinojs/neutralinojs.github.io</b></a><br><sub>The official website and documentation of Neutralinojs</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">197</td>
+<td align="right"><b>257</b></td>
+<td align="right">198</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 230 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>143</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>143</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/kayumovmuhammad"><img src="https://avatars.githubusercontent.com/u/100771607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayumovmuhammad"><b>Muhammad Kayumov</b></a><br><sub>&#64;kayumovmuhammad · 3 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">63</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/omarcarter"><img src="https://avatars.githubusercontent.com/u/85382915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarcarter"><b>Omar Carter</b></a><br><sub>&#64;omarcarter · 2 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">56</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/iamnoseh"><img src="https://avatars.githubusercontent.com/u/189749801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamnoseh"><b>Noseh Taghaymurodzoda</b></a><br><sub>&#64;iamnoseh · 20 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">59</td>
@@ -565,13 +556,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Valijonzoda"><img src="https://avatars.githubusercontent.com/u/62900179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valijonzoda"><b>Firdavs</b></a><br><sub>&#64;Valijonzoda · 4 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/kayumovmuhammad"><img src="https://avatars.githubusercontent.com/u/100771607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayumovmuhammad"><b>Muhammad Kayumov</b></a><br><sub>&#64;kayumovmuhammad · 3 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">49</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1040,7 +1040,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,067 discovered developers (877 awaiting measurement).
+- **Measured:** 191 of 1,067 discovered developers (876 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 97 in round 1.

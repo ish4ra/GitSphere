@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/blazediff"><b>teimurjan/blazediff</b></a><br><sub>Blazing-fast image diffing for JS, Rust and Python</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -742,7 +742,7 @@
 | Go | 4 | █▎ | 100 | #40 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |
 | Objective-C | 3 | ▉ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
 | Swift | 3 | ▉ | 73 | #53 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
-| Rust | 2 | ▋ | 374 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
+| Rust | 2 | ▋ | 375 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
 | TypeScript | 2 | ▋ | 86 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | Vim Script | 1 | ▎ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |

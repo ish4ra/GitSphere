@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/johndavedecano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johndavedecano/laragym"><b>johndavedecano/laragym</b></a><br><sub>A laravel gym management system</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">195</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/guerzon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guerzon/vaultwarden"><b>guerzon/vaultwarden</b></a><br><sub>Helm chart for Vaultwarden, the (unofficial) Bitwarden-compatible server written in Rust</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">122</td>
 <td>Go Template</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/johndavedecano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johndavedecano/laragym"><b>johndavedecano/laragym</b></a><br><sub>A laravel gym management system</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">195</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -757,7 +757,7 @@
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 520 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #73 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
-| Go Template | 1 | ▌ | 368 | #98 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
+| Go Template | 1 | ▌ | 368 | #99 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
 | SCSS | 1 | ▌ | 363 | #100 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
 
 </details>

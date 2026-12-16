@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/TheBinitGhimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheBinitGhimire/Web-Shells"><b>TheBinitGhimire/Web-Shells</b></a><br><sub>Some of the best web shells that you might need!</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">147</td>
 <td>PHP</td>
 </tr>
@@ -332,31 +332,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/S4NKALP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S4NKALP/Modus"><b>S4NKALP/Modus</b></a><br><sub>A modular and extensible shell for Hyprland, written on Fabric.</sub></td>
+<td align="right"><b>340</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/toggle-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggle-corp/alacritty-colorscheme"><b>toggle-corp/alacritty-colorscheme</b></a><br><sub>Change colorscheme of alacritty with ease.</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/S4NKALP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S4NKALP/Modus"><b>S4NKALP/Modus</b></a><br><sub>A modular and extensible shell for Hyprland, written on Fabric.</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">16</td>
-<td>Python</td>
+<td align="right">47</td>
+<td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_custom_clippers"><b>lohanidamodar/flutter&#95;custom&#95;clippers</b></a><br><sub>Flutter package that provides you custom clippers to help you achieve various custom shapes.</sub></td>
+<td align="right"><b>328</b></td>
+<td align="right">68</td>
+<td>Dart</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/yrojha4ever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yrojha4ever/JavaStud"><b>yrojha4ever/JavaStud</b></a><br><sub>Official, Main: This is Core/Advance java example series project. It help to learn java step by step using pdf tutorial…</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">119</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_custom_clippers"><b>lohanidamodar/flutter&#95;custom&#95;clippers</b></a><br><sub>Flutter package that provides you custom clippers to help you achieve various custom shapes.</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">68</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">30</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/100-DaysOf-Futter"><b>Nabinji/100-DaysOf-Futter</b></a><br><sub>Flutter UI design, API, Animation, Firebase with video on Youtube.</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">143</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">30</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -741,7 +741,7 @@
 | HTML | 4 | █▊ | 1.4k | #25 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #32 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
 | Rust | 3 | █▍ | 1.0k | #34 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
-| PHP | 3 | █▍ | 731 | #42 <a href="https://github.com/TheBinitGhimire/Web-Shells">TheBinitGhimire/Web-Shells</a> |
+| PHP | 3 | █▍ | 732 | #42 <a href="https://github.com/TheBinitGhimire/Web-Shells">TheBinitGhimire/Web-Shells</a> |
 | Go | 2 | ▉ | 967 | #24 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
 | Jupyter Notebook | 2 | ▉ | 899 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -875,13 +875,13 @@
 | 241 | [Chaibou Oumarou](https://github.com/chabou-oumarou) <sub>&#64;chabou-oumarou</sub> | **0** | 6 | <sub>Niamey, Niger</sub> |
 | 242 | [Dodo Omar](https://github.com/Eau-mar) <sub>&#64;Eau-mar</sub> | **0** | 6 | <sub>Niamey</sub> |
 | 243 | [Ibrahim Ahmad](https://github.com/ibrDev) <sub>&#64;ibrDev</sub> | **0** | 6 | <sub>Niamey</sub> |
-| 244 | [manomiagyaouabdoulmagid](https://github.com/manomiagyaouabdoulmagid) <sub>&#64;manomiagyaouabdoulmagid</sub> | **0** | 6 | <sub>Niger/Niamey</sub> |
-| 245 | [parkeralkach](https://github.com/parkeralkach) <sub>&#64;parkeralkach</sub> | **0** | 6 | <sub>Niger (NE)</sub> |
-| 246 | [tomboy](https://github.com/Potato347Potison) <sub>&#64;Potato347Potison</sub> | **0** | 6 | <sub>niger</sub> |
-| 247 | [YARO A](https://github.com/rsbouba) <sub>&#64;rsbouba</sub> | **0** | 6 | <sub>Niger</sub> |
-| 248 | [Precious Ogheneovo](https://github.com/testgithubprecious) <sub>&#64;testgithubprecious</sub> | **0** | 6 | <sub>Niger</sub> |
-| 249 | [Abdoullatif-227](https://github.com/abdoullatif-227) <sub>&#64;abdoullatif-227</sub> | **0** | 5 | <sub>Niger</sub> |
-| 250 | [AMADOU Moussa](https://github.com/amadoumoussa450) <sub>&#64;amadoumoussa450</sub> | **0** | 5 | <sub>Niamey Niger</sub> |
+| 244 | [Roman](https://github.com/ko3lpin) <sub>&#64;ko3lpin</sub> | **0** | 6 | <sub>Niger</sub> |
+| 245 | [manomiagyaouabdoulmagid](https://github.com/manomiagyaouabdoulmagid) <sub>&#64;manomiagyaouabdoulmagid</sub> | **0** | 6 | <sub>Niger/Niamey</sub> |
+| 246 | [parkeralkach](https://github.com/parkeralkach) <sub>&#64;parkeralkach</sub> | **0** | 6 | <sub>Niger (NE)</sub> |
+| 247 | [tomboy](https://github.com/Potato347Potison) <sub>&#64;Potato347Potison</sub> | **0** | 6 | <sub>niger</sub> |
+| 248 | [YARO A](https://github.com/rsbouba) <sub>&#64;rsbouba</sub> | **0** | 6 | <sub>Niger</sub> |
+| 249 | [Precious Ogheneovo](https://github.com/testgithubprecious) <sub>&#64;testgithubprecious</sub> | **0** | 6 | <sub>Niger</sub> |
+| 250 | [Abdoullatif-227](https://github.com/abdoullatif-227) <sub>&#64;abdoullatif-227</sub> | **0** | 5 | <sub>Niger</sub> |
 
 </details>
 
@@ -890,10 +890,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Habib Kizamou](https://github.com/HabibKiz) <sub>&#64;HabibKiz</sub> | **0** | 5 | <sub>Niger</sub> |
-| 252 | [Joie Couture](https://github.com/jeremie-adj) <sub>&#64;jeremie-adj</sub> | **0** | 5 | <sub>Tahoua</sub> |
-| 253 | [JRCNiger](https://github.com/JRCNiger) <sub>&#64;JRCNiger</sub> | **0** | 5 | <sub>Tahoua</sub> |
-| 254 | [Roman](https://github.com/ko3lpin) <sub>&#64;ko3lpin</sub> | **0** | 5 | <sub>Niger</sub> |
+| 251 | [AMADOU Moussa](https://github.com/amadoumoussa450) <sub>&#64;amadoumoussa450</sub> | **0** | 5 | <sub>Niamey Niger</sub> |
+| 252 | [Habib Kizamou](https://github.com/HabibKiz) <sub>&#64;HabibKiz</sub> | **0** | 5 | <sub>Niger</sub> |
+| 253 | [Joie Couture](https://github.com/jeremie-adj) <sub>&#64;jeremie-adj</sub> | **0** | 5 | <sub>Tahoua</sub> |
+| 254 | [JRCNiger](https://github.com/JRCNiger) <sub>&#64;JRCNiger</sub> | **0** | 5 | <sub>Tahoua</sub> |
 | 255 | [Raynovem](https://github.com/makidoo) <sub>&#64;makidoo</sub> | **0** | 5 | <sub>Niamey, NIger</sub> |
 | 256 | [Moubarak&#95;PDM](https://github.com/MoubarakPDM) <sub>&#64;MoubarakPDM</sub> | **0** | 5 | <sub>Niamey</sub> |
 | 257 | [PVI](https://github.com/pvizinder) <sub>&#64;pvizinder</sub> | **0** | 5 | <sub>ZINDER</sub> |
@@ -1192,7 +1192,7 @@
 | Tahoua | 8 | ▍ | #65 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |
 | Maradi | 5 | ▎ | #4 <a href="https://github.com/sabiou">&#64;sabiou</a> |
 | Niamey - Niger | 5 | ▎ | #235 <a href="https://github.com/kylsoft">&#64;kylsoft</a> |
-| Niger (NE) | 4 | ▏ | #245 <a href="https://github.com/parkeralkach">&#64;parkeralkach</a> |
+| Niger (NE) | 4 | ▏ | #246 <a href="https://github.com/parkeralkach">&#64;parkeralkach</a> |
 | Diffa | 4 | ▏ | #278 <a href="https://github.com/barkemk">&#64;barkemk</a> |
 | Zinder niger | 3 | ▏ | #258 <a href="https://github.com/Aaziz14">&#64;Aaziz14</a> |
 

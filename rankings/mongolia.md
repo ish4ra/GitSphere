@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MN.json">JSON</a>
 
 </div>
 
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/kusule1351-hue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kusule1351-hue/thought-desk"><b>kusule1351-hue/thought-desk</b></a><br><sub>A fast, local-first Notion alternative built with Rust + Tauri. Block editor, nested pages, full-text search, black-and…</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">22</td>
+<td align="right"><b>349</b></td>
+<td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/intelligo.store"><b>tortuvshin/intelligo.store</b></a> <sub>archived</sub><br><sub>A headless GraphQL commerce platform offers fast, dynamic, and personalized shopping experiences with customizable onli…</sub></td>
 <td align="right"><b>268</b></td>
-<td align="right">120</td>
+<td align="right">118</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/neuro"><b>tortuvshin/neuro</b></a> <sub>archived</sub><br><sub>🔮 Neuro.js is machine learning library for building AI assistants and chat-bots.</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">32</td>
+<td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -103,14 +103,14 @@
 <td align="right">12</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/intelligo-node"><b>tortuvshin/intelligo-node</b></a> <sub>archived</sub><br><sub>Messenger chatbot builder for Node.js. https://intelligo.js.org</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/boxshop"><b>tortuvshin/boxshop</b></a> <sub>archived</sub><br><sub>Laravel ecommerce platform</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td>PHP</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/kylealibz"><img src="https://avatars.githubusercontent.com/u/321680917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylealibz"><b>Kyle Ali</b></a><br><sub>&#64;kylealibz · 0 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">69</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/jimidle"><img src="https://avatars.githubusercontent.com/u/1309104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimidle"><b>Jim Idle</b></a><br><sub>&#64;jimidle · 21 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">49</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/JerryHamm"><img src="https://avatars.githubusercontent.com/u/106247774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryHamm"><b>Jeremiah Hammond</b></a><br><sub>&#64;JerryHamm · 3 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">38</td>
@@ -223,22 +232,13 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/Rubi3r3"><img src="https://avatars.githubusercontent.com/u/64884499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rubi3r3"><b>Rubiere Ramirez</b></a><br><sub>&#64;Rubi3r3 · 2 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/kylealibz"><img src="https://avatars.githubusercontent.com/u/321680917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylealibz"><b>Kyle Ali</b></a><br><sub>&#64;kylealibz · 0 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">58</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -940,7 +940,7 @@
 | 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **104** | #13 |
 | 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **54** | #4 |
 | 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
-| 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #21 |
+| 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #22 |
 | 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
 | 9 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
 | 10 | [Maurice Rogers](https://github.com/cruzer45) <sub>&#64;cruzer45</sub> | **19** | #30 |
@@ -953,7 +953,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **12** | #8 |
-| 🥈 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **6** | #21 |
+| 🥈 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **6** | #22 |
 | 🥉 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **3** | #2 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **1** | #5 |
 | 5 | [Jennessa Sierra](https://github.com/jennxsierra) <sub>&#64;jennxsierra</sub> | **1** | #10 |
@@ -972,7 +972,7 @@
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **37** | #5 |
 | 5 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **35** | #7 |
 | 6 | [CharliePlett](https://github.com/CharliePlett) <sub>&#64;CharliePlett</sub> | **32** | #29 |
-| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **22** | #22 |
+| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **22** | #23 |
 | 8 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **8** | #2 |
 | 9 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #15 |
 | 10 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **6** | #8 |
@@ -983,7 +983,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 233 of 374 discovered developers (141 awaiting measurement).
+- **Measured:** 235 of 374 discovered developers (139 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 38 of 48 in round 1.

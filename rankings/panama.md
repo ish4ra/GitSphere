@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/florianmattana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florianmattana/sass-king"><b>florianmattana/sass-king</b></a><br><sub>Reverse engineering NVIDIA SASS instruction dictionary, kernel audits and pattern recognition across GPU architectures.</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">20</td>
 <td>Cuda</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/nomore"><b>globalmpc/nomore</b></a><br><sub>Finds the corrections you keep repeating to Claude Code and turns them into evidence-backed CLAUDE.md rules. Local CLI,…</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Swift | 2 | ▊ | 355 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | HTML | 2 | ▊ | 68 | #38 <a href="https://github.com/CMBill/lxgw-wenkai-web">CMBill/lxgw-wenkai-web</a> |
 | Shell | 2 | ▊ | 29 | #80 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
-| Cuda | 1 | ▍ | 365 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
+| Cuda | 1 | ▍ | 367 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
 | Perl | 1 | ▍ | 115 | #14 <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox">Digital-Naturalism-Laboratories/Mothbox</a> |
 | CMake | 1 | ▍ | 96 | #17 <a href="https://github.com/issaiass/realsense2_description">issaiass/realsense2&#95;description</a> |
 | Vue | 1 | ▍ | 75 | #22 <a href="https://github.com/Yizack/mappedlove">Yizack/mappedlove</a> |
@@ -765,7 +765,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 13 stars; 149 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

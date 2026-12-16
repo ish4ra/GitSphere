@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/tommybarden"><img src="https://avatars.githubusercontent.com/u/40164022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommybarden"><b>tommybarden</b></a><br><sub>&#64;tommybarden · 1 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">25</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/joakim-ha"><img src="https://avatars.githubusercontent.com/u/68053006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakim-ha"><b>Joakim Isaksson</b></a><br><sub>&#64;joakim-ha · 18 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/janlindblom"><img src="https://avatars.githubusercontent.com/u/154438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlindblom"><b>Jan Lindblom</b></a><br><sub>&#64;janlindblom · 16 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/MelkerValve"><img src="https://avatars.githubusercontent.com/u/324000143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelkerValve"><b>Edsel</b></a><br><sub>&#64;MelkerValve · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
@@ -277,19 +286,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/tommybarden"><img src="https://avatars.githubusercontent.com/u/40164022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommybarden"><b>tommybarden</b></a><br><sub>&#64;tommybarden · 1 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">16</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">30</td>
 <td><a href="https://github.com/AntonWiklund1"><img src="https://avatars.githubusercontent.com/u/70876919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntonWiklund1"><b>Anton Wiklund</b></a><br><sub>&#64;AntonWiklund1 · 11 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">15</td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

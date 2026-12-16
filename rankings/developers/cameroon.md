@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7</sub></td>
-<td align="right"><b>1,261</b></td>
+<td align="right"><b>1,262</b></td>
 <td align="right">280</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">18</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/revbukola"><img src="https://avatars.githubusercontent.com/u/36508202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revbukola"><b>Bukola Adetayo</b></a><br><sub>&#64;revbukola</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">2</td>
-<td><sub>West</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">82</td>
 <td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/revbukola"><img src="https://avatars.githubusercontent.com/u/36508202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revbukola"><b>Bukola Adetayo</b></a><br><sub>&#64;revbukola</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">2</td>
+<td><sub>West</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -465,31 +465,31 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/RandyKdev"><img src="https://avatars.githubusercontent.com/u/42704349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RandyKdev"><b>Randy Kwalar</b></a><br><sub>&#64;RandyKdev</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">98</td>
+<td><sub>Buea, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/TopsUchiha"><img src="https://avatars.githubusercontent.com/u/211168557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopsUchiha"><b>Tops Uchiha</b></a><br><sub>&#64;TopsUchiha</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">21</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><a href="https://github.com/RandyKdev"><img src="https://avatars.githubusercontent.com/u/42704349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RandyKdev"><b>Randy Kwalar</b></a><br><sub>&#64;RandyKdev</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">98</td>
-<td><sub>Buea, Cameroon</sub></td>
+<td align="right">66</td>
+<td><a href="https://github.com/dascomsoft"><img src="https://avatars.githubusercontent.com/u/145954570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dascomsoft"><b>Dassi Dieudonne</b></a><br><sub>&#64;dascomsoft</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">83</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Zeh237"><img src="https://avatars.githubusercontent.com/u/204841991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeh237"><b>Zeh Brien</b></a><br><sub>&#64;Zeh237</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">11</td>
 <td><sub>Buea, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/dascomsoft"><img src="https://avatars.githubusercontent.com/u/145954570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dascomsoft"><b>Dassi Dieudonne</b></a><br><sub>&#64;dascomsoft</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">83</td>
-<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1679,7 +1679,7 @@
 | Yaoundé - Cameroon | 7 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
 | Buea-Cameroon | 5 | ▍ | #164 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
 | Maroua | 5 | ▍ | #640 <a href="https://github.com/bounyamine">&#64;bounyamine</a> |
-| West | 4 | ▎ | #15 <a href="https://github.com/revbukola">&#64;revbukola</a> |
+| West | 4 | ▎ | #16 <a href="https://github.com/revbukola">&#64;revbukola</a> |
 | Dschang | 4 | ▎ | #139 <a href="https://github.com/Yvan2XEro">&#64;Yvan2XEro</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

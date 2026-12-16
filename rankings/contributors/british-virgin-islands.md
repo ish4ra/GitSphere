@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,15 +27,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AI-Isaiah"><img src="https://avatars.githubusercontent.com/u/117355363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AI-Isaiah"><b>AI-Isaiah</b></a><br><sub>&#64;AI-Isaiah · 4 followers</sub></td>
-<td align="right"><b>4,391</b></td>
-<td align="right">3,004</td>
-<td align="right">1,339</td>
+<td align="right"><b>4,486</b></td>
+<td align="right">3,048</td>
+<td align="right">1,390</td>
 <td align="right">0</td>
 <td align="right">43</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon · 556 followers</sub></td>
+<td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon · 555 followers</sub></td>
 <td align="right"><b>1,851</b></td>
 <td align="right">1,851</td>
 <td align="right">0</td>
@@ -196,7 +196,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [AI-Isaiah](https://github.com/AI-Isaiah) <sub>&#64;AI-Isaiah</sub> | **1,339** | #1 |
+| 🥇 | [AI-Isaiah](https://github.com/AI-Isaiah) <sub>&#64;AI-Isaiah</sub> | **1,390** | #1 |
 | 🥈 | [Melbo](https://github.com/melbo-io) <sub>&#64;melbo-io</sub> | **19** | #6 |
 | 🥉 | [N&#39;Khoy K. R. Stoutt](https://github.com/khaliidrahiim) <sub>&#64;khaliidrahiim</sub> | **5** | #5 |
 | 4 | [Dominick](https://github.com/Domi261) <sub>&#64;Domi261</sub> | **5** | #7 |

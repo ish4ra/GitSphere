@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lemonxah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemonxah/zestbay"><b>lemonxah/zestbay</b></a><br><sub>A PipeWire patchbay for Linux that visualizes your audio graph, hosts LV2, VST2, VST3, LADSPA, and CLAP effects plugins…</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
@@ -741,7 +741,7 @@
 | Dart | 5 | ██▏ | 15 | #45 <a href="https://github.com/DreuDavids/Fade">DreuDavids/Fade</a> |
 | HTML | 4 | █▋ | 16 | #29 <a href="https://github.com/GDSC-BotswanaAccountancyCollege/DSC-BAC-WEBSITE">GDSC-BotswanaAccountancyCollege/DSC-BAC…</a> |
 | Java | 4 | █▋ | 13 | #27 <a href="https://github.com/Mr-Ketlhaetse/MobiWirePrinter">Mr-Ketlhaetse/MobiWirePrinter</a> |
-| Rust | 2 | ▉ | 75 | #5 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
+| Rust | 2 | ▉ | 77 | #5 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
 | Ruby | 2 | ▉ | 6 | #74 <a href="https://github.com/Timbar09/Blogister">Timbar09/Blogister</a> |
 | Shell | 1 | ▍ | 93 | #3 <a href="https://github.com/Fuzzworth/alx_test_suite">Fuzzworth/alx&#95;test&#95;suite</a> |
 | ShaderLab | 1 | ▍ | 8 | #21 <a href="https://github.com/DogFingerStudios/saintaveline">DogFingerStudios/saintaveline</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p</sub></td>
-<td align="right"><b>2,551</b></td>
+<td align="right"><b>2,552</b></td>
 <td align="right">112</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
@@ -94,22 +94,22 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/curse-manipulation"><img src="https://avatars.githubusercontent.com/u/153243731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curse-manipulation"><b>law</b></a><br><sub>&#64;curse-manipulation</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">1</td>
-<td><sub>dei was here ;3 and big pimp daddy zyn (hmu) an…</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/belauzas"><img src="https://avatars.githubusercontent.com/u/7464725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belauzas"><b>Rimantas</b></a><br><sub>&#64;belauzas</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">72</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
+<td align="right">12</td>
+<td><a href="https://github.com/curse-manipulation"><img src="https://avatars.githubusercontent.com/u/153243731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curse-manipulation"><b>law</b></a><br><sub>&#64;curse-manipulation</sub></td>
+<td align="right"><b>302</b></td>
+<td align="right">1</td>
+<td><sub>dei was here ;3 and big pimp daddy zyn (hmu) an…</sub></td>
+</tr>
+<tr>
 <td align="right">13</td>
 <td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">115</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -742,11 +742,11 @@
 | 108 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **67** | 69 | <sub>Kaunas, Lithuania</sub> |
 | 109 | [Julius Vitkauskas](https://github.com/jvitkauskas) <sub>&#64;jvitkauskas</sub> | **66** | 108 | <sub>Lithuania</sub> |
 | 110 | [Jurgis](https://github.com/chemicstry) <sub>&#64;chemicstry</sub> | **66** | 103 | <sub>Lithuania</sub> |
-| 111 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **66** | 30 | <sub>Lithuania, Vilnius</sub> |
-| 112 | [Evaldas L.](https://github.com/piratuks) <sub>&#64;piratuks</sub> | **66** | 0 | <sub>Klaipėda</sub> |
-| 113 | [Artūras Šlajus](https://github.com/arturaz) <sub>&#64;arturaz</sub> | **65** | 127 | <sub>Lithuania</sub> |
-| 114 | [Ömer Fadıl USTA](https://github.com/usta) <sub>&#64;usta</sub> | **65** | 38 | <sub>Lithuania</sub> |
-| 115 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **65** | 33 | <sub>Vilnius, Lithuania</sub> |
+| 111 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **66** | 33 | <sub>Vilnius, Lithuania</sub> |
+| 112 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **66** | 30 | <sub>Lithuania, Vilnius</sub> |
+| 113 | [Evaldas L.](https://github.com/piratuks) <sub>&#64;piratuks</sub> | **66** | 0 | <sub>Klaipėda</sub> |
+| 114 | [Artūras Šlajus](https://github.com/arturaz) <sub>&#64;arturaz</sub> | **65** | 127 | <sub>Lithuania</sub> |
+| 115 | [Ömer Fadıl USTA](https://github.com/usta) <sub>&#64;usta</sub> | **65** | 38 | <sub>Lithuania</sub> |
 | 116 | [Mofesola Banjo](https://github.com/mofesolapaul) <sub>&#64;mofesolapaul</sub> | **65** | 32 | <sub>Lithuania</sub> |
 | 117 | [Saulius Grigaliunas](https://github.com/saulius) <sub>&#64;saulius</sub> | **64** | 85 | <sub>Vilnius, Lithuania</sub> |
 | 118 | [Yevhenii Holubovych](https://github.com/Riksev) <sub>&#64;Riksev</sub> | **64** | 45 | <sub>Lithuania, Vilnius</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,502 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,591 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

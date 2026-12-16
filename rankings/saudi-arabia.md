@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHTikTok"><b>BandarHL/BHTikTok</b></a><br><sub>An awesome tweak for TikTok!</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">196</td>
+<td align="right"><b>366</b></td>
+<td align="right">197</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FatoomRe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FatoomRe/Tech-Books"><b>FatoomRe/Tech-Books</b></a><br><sub>This Repository will contain an updated list of Tech books across various fields</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">109</td>
+<td align="right"><b>356</b></td>
+<td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | C | 3 | █▍ | 3.2k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
 | Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #25 <a href="https://github.com/orangci/walls">orangci/walls</a> |
-| Objective-C | 2 | ▉ | 932 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
+| Objective-C | 2 | ▉ | 933 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
 | Swift | 2 | ▉ | 750 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
 | Ruby | 1 | ▌ | 503 | #22 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 420 | #31 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/opensaludlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensaludlab/ciencia_datos"><b>opensaludlab/ciencia&#95;datos</b></a><br><sub>El curso en español, de acceso abierto y gratuito más grande del mundo sobre Ciencia de Datos en salud.</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">107</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/lopezjurip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezjurip/ReactNativeTS"><b>lopezjurip/ReactNativeTS</b></a> <sub>archived</sub><br><sub>Boilerplate of a React Native project in Typescript.</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">44</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/opensaludlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensaludlab/ciencia_datos"><b>opensaludlab/ciencia&#95;datos</b></a><br><sub>El curso en español, de acceso abierto y gratuito más grande del mundo sobre Ciencia de Datos en salud.</sub></td>
+<td align="right"><b>360</b></td>
+<td align="right">107</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -543,8 +543,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">58</td>
+<td align="right"><b>339</b></td>
+<td align="right">59</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -746,14 +746,14 @@
 | Objective-C | 3 | █▊ | 2.0k | #21 <a href="https://github.com/matmartinez/MMNumberKeyboard">matmartinez/MMNumberKeyboard</a> |
 | Java | 2 | █▏ | 1.2k | #25 <a href="https://github.com/asystat/Final-Android-Resizer">asystat/Final-Android-Resizer</a> |
 | Pascal | 2 | █▏ | 1.1k | #33 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
-| HTML | 2 | █▏ | 622 | #66 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
+| HTML | 2 | █▏ | 621 | #67 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 991 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
 | PowerShell | 1 | ▋ | 568 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Vue | 1 | ▋ | 343 | #72 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
-| Dart | 1 | ▋ | 338 | #75 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Dart | 1 | ▋ | 339 | #75 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
 | Shell | 1 | ▋ | 291 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
 

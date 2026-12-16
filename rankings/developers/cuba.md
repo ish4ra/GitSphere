@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexSanchez-bit"><b>Alex Sánchez</b></a><br><sub>&#64;AlexSanchez-bit</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">41</td>
-<td><sub>Havana Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/gfouz"><img src="https://avatars.githubusercontent.com/u/82347049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gfouz"><b>Giovani Fouz</b></a><br><sub>&#64;gfouz</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">47</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/AlexSanchez-bit"><img src="https://avatars.githubusercontent.com/u/67154693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexSanchez-bit"><b>Alex Sánchez</b></a><br><sub>&#64;AlexSanchez-bit</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">41</td>
+<td><sub>Havana Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/WiseGeorge"><img src="https://avatars.githubusercontent.com/u/65507416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WiseGeorge"><b>Jorge Felix Martínez Pazos</b></a><br><sub>&#64;WiseGeorge</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">37</td>
-<td><sub>Havana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/mariandc18"><img src="https://avatars.githubusercontent.com/u/126645614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariandc18"><b>Marian Aguilar</b></a><br><sub>&#64;mariandc18</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">23</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/rogertm"><img src="https://avatars.githubusercontent.com/u/1044820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogertm"><b>RogerTM</b></a><br><sub>&#64;rogertm</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">19</td>
 <td><sub>Habana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/WiseGeorge"><img src="https://avatars.githubusercontent.com/u/65507416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WiseGeorge"><b>Jorge Felix Martínez Pazos</b></a><br><sub>&#64;WiseGeorge</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">37</td>
+<td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -813,7 +813,7 @@
 | 179 | [Jorge Padron](https://github.com/nerophase) <sub>&#64;nerophase</sub> | **16** | 6 | <sub>Cuba</sub> |
 | 180 | [GloriousTaco](https://github.com/GloriousTacoo) <sub>&#64;GloriousTacoo</sub> | **16** | 0 | <sub>Havana, Cuba</sub> |
 | 181 | [RayManD](https://github.com/raymand211092) <sub>&#64;raymand211092</sub> | **15** | 48 | <sub>Cuba</sub> |
-| 182 | [Dann](https://github.com/drenepiedra) <sub>&#64;drenepiedra</sub> | **15** | 45 | <sub>La Habana,Cuba</sub> |
+| 182 | [Dann](https://github.com/drenepiedra) <sub>&#64;drenepiedra</sub> | **15** | 46 | <sub>La Habana,Cuba</sub> |
 | 183 | [Frank Pérez Fleita](https://github.com/frankperez-github) <sub>&#64;frankperez-github</sub> | **15** | 45 | <sub>Havana, Cuba</sub> |
 | 184 | [Adrian Hernandez](https://github.com/adrianhdez929) <sub>&#64;adrianhdez929</sub> | **15** | 32 | <sub>Havana, Cuba</sub> |
 | 185 | [Dayron Alexis Díaz Rodríguez](https://github.com/daxhoDev) <sub>&#64;daxhoDev</sub> | **15** | 25 | <sub>Holguín, Cuba</sub> |

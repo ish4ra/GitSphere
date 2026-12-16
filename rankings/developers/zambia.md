@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -746,12 +746,12 @@
 | 112 | [Fredrick Mwepu](https://github.com/FreDrickMwepu) <sub>&#64;FreDrickMwepu</sub> | **35** | 66 | <sub>Lusaka, Zambia</sub> |
 | 113 | [Lackson Munthali](https://github.com/lacksonmunthali) <sub>&#64;lacksonmunthali</sub> | **35** | 16 | <sub>Lusaka, Zambia</sub> |
 | 114 | [Mwansa Mwansa](https://github.com/Mwansasquared) <sub>&#64;Mwansasquared</sub> | **35** | 14 | <sub>Zambia</sub> |
-| 115 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **34** | 79 | <sub>Lusaka, Zambia</sub> |
-| 116 | [Aggrey Chinthalima](https://github.com/killian-coder) <sub>&#64;killian-coder</sub> | **34** | 56 | <sub>Lusaka Zambia</sub> |
-| 117 | [Nandila Mulilalila](https://github.com/NandiLov) <sub>&#64;NandiLov</sub> | **34** | 43 | <sub>Zambia</sub> |
-| 118 | [YoramGondwe](https://github.com/YoramGondwe) <sub>&#64;YoramGondwe</sub> | **34** | 25 | <sub>Lusaka,Zambia</sub> |
-| 119 | [Innocent Mugwadi](https://github.com/innocent1105) <sub>&#64;innocent1105</sub> | **33** | 110 | <sub>Lusaka, Zambia</sub> |
-| 120 | [Sonick Mumba](https://github.com/Sonickmumba) <sub>&#64;Sonickmumba</sub> | **33** | 86 | <sub>Lusaka, Zambia</sub> |
+| 115 | [Aggrey Chinthalima](https://github.com/killian-coder) <sub>&#64;killian-coder</sub> | **34** | 56 | <sub>Lusaka Zambia</sub> |
+| 116 | [Nandila Mulilalila](https://github.com/NandiLov) <sub>&#64;NandiLov</sub> | **34** | 43 | <sub>Zambia</sub> |
+| 117 | [YoramGondwe](https://github.com/YoramGondwe) <sub>&#64;YoramGondwe</sub> | **34** | 25 | <sub>Lusaka,Zambia</sub> |
+| 118 | [Innocent Mugwadi](https://github.com/innocent1105) <sub>&#64;innocent1105</sub> | **33** | 110 | <sub>Lusaka, Zambia</sub> |
+| 119 | [Sonick Mumba](https://github.com/Sonickmumba) <sub>&#64;Sonickmumba</sub> | **33** | 86 | <sub>Lusaka, Zambia</sub> |
+| 120 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **33** | 79 | <sub>Lusaka, Zambia</sub> |
 | 121 | [Taonga Nambela](https://github.com/Taonganambela) <sub>&#64;Taonganambela</sub> | **33** | 5 | <sub>Lusaka, Zambia</sub> |
 | 122 | [Chimwemwe Mkandawire](https://github.com/chimwemwe007) <sub>&#64;chimwemwe007</sub> | **32** | 81 | <sub>Zambia, Lusaka.</sub> |
 | 123 | [Kacha Mukabe](https://github.com/kachaMukabe) <sub>&#64;kachaMukabe</sub> | **32** | 42 | <sub>Lusaka, Zambia</sub> |

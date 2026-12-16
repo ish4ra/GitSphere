@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,31 +661,31 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/123-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123-code/Apple-Neural-Engine"><b>123-code/Apple-Neural-Engine</b></a><br><sub>replicating the apple neural engine on a tang nano 20k FPGA</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/Jaywrkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaywrkr/SparkAR"><b>Jaywrkr/SparkAR</b></a><br><sub>Information about SparkAR</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/DentallApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DentallApp/back-end"><b>DentallApp/back-end</b></a><br><sub>A web application that manages appointment scheduling, reminders and cancellation of appointments</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">23</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/alexarevalo9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexarevalo9/ticktick-mcp-server"><b>alexarevalo9/ticktick-mcp-server</b></a><br><sub>A Model Context Protocol (MCP) server designed to integrate with the TickTick task management platform, enabling intell…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/123-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123-code/Apple-Neural-Engine"><b>123-code/Apple-Neural-Engine</b></a><br><sub>replicating the apple neural engine on a tang nano 20k FPGA</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>

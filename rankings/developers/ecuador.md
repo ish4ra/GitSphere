@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/cristofima"><img src="https://avatars.githubusercontent.com/u/19628355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristofima"><b>Cristopher Coronado</b></a><br><sub>&#64;cristofima</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
@@ -749,13 +749,13 @@
 | 115 | [Daniel Morillo](https://github.com/danifromecuador) <sub>&#64;danifromecuador</sub> | **49** | 167 | <sub>Ecuador</sub> |
 | 116 | [Richard Palacios G.](https://github.com/rpalaciosg) <sub>&#64;rpalaciosg</sub> | **49** | 120 | <sub>Cuenca, Ecuador</sub> |
 | 117 | [Melanie Cascante](https://github.com/Maedea9) <sub>&#64;Maedea9</sub> | **48** | 29 | <sub>Ecuador</sub> |
-| 118 | [Jose Ignacio Naranjo](https://github.com/123-code) <sub>&#64;123-code</sub> | **48** | 0 | <sub>Quito</sub> |
-| 119 | [Ing. Marco Antonio Toscano Freire. Msc](https://github.com/martosfre) <sub>&#64;martosfre</sub> | **47** | 26 | <sub>Quito - Ecuador</sub> |
-| 120 | [Renato Johao Balcázar Loaiza](https://github.com/renatojobal) <sub>&#64;renatojobal</sub> | **46** | 125 | <sub>Ecuador - Loja - Loja</sub> |
-| 121 | [Alejandro Moya](https://github.com/Afkerian) <sub>&#64;Afkerian</sub> | **46** | 67 | <sub>Quito - Ecuador</sub> |
-| 122 | [Bruno Esparza](https://github.com/baesparza) <sub>&#64;baesparza</sub> | **46** | 61 | <sub>Ecuador</sub> |
-| 123 | [Ivan A Sanchez V](https://github.com/ivansanchezvera) <sub>&#64;ivansanchezvera</sub> | **46** | 50 | <sub>Salinas, Ecuador</sub> |
-| 124 | [vmoraleso](https://github.com/vmoprojs) <sub>&#64;vmoprojs</sub> | **46** | 27 | <sub>Pelileo, Ecuador</sub> |
+| 118 | [Ing. Marco Antonio Toscano Freire. Msc](https://github.com/martosfre) <sub>&#64;martosfre</sub> | **47** | 26 | <sub>Quito - Ecuador</sub> |
+| 119 | [Renato Johao Balcázar Loaiza](https://github.com/renatojobal) <sub>&#64;renatojobal</sub> | **46** | 125 | <sub>Ecuador - Loja - Loja</sub> |
+| 120 | [Alejandro Moya](https://github.com/Afkerian) <sub>&#64;Afkerian</sub> | **46** | 67 | <sub>Quito - Ecuador</sub> |
+| 121 | [Bruno Esparza](https://github.com/baesparza) <sub>&#64;baesparza</sub> | **46** | 61 | <sub>Ecuador</sub> |
+| 122 | [Ivan A Sanchez V](https://github.com/ivansanchezvera) <sub>&#64;ivansanchezvera</sub> | **46** | 50 | <sub>Salinas, Ecuador</sub> |
+| 123 | [vmoraleso](https://github.com/vmoprojs) <sub>&#64;vmoprojs</sub> | **46** | 27 | <sub>Pelileo, Ecuador</sub> |
+| 124 | [Jose Ignacio Naranjo](https://github.com/123-code) <sub>&#64;123-code</sub> | **46** | 0 | <sub>Quito</sub> |
 | 125 | [Byron Cueva](https://github.com/byron7cueva) <sub>&#64;byron7cueva</sub> | **45** | 120 | <sub>Otavalo - Ecuador</sub> |
 | 126 | [Vladimir Rodríguez](https://github.com/fizzvr) <sub>&#64;fizzvr</sub> | **45** | 109 | <sub>Ecuador</sub> |
 | 127 | [Franz Silva](https://github.com/franzsilva) <sub>&#64;franzsilva</sub> | **45** | 54 | <sub>Cuenca, Ecuador</sub> |

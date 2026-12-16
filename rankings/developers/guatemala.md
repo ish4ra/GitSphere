@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan967132"><b>Bryan Tejaxún</b></a><br><sub>&#64;bryan967132</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">72</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/bryan-ignacio"><img src="https://avatars.githubusercontent.com/u/67883618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan-ignacio"><b>Bryan Ignacio</b></a><br><sub>&#64;bryan-ignacio</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">0</td>
-<td><sub>Guatemala City</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/llealgt"><img src="https://avatars.githubusercontent.com/u/10162801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llealgt"><b>Luis Fernando Leal</b></a><br><sub>&#64;llealgt</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">65</td>
 <td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/bryan-ignacio"><img src="https://avatars.githubusercontent.com/u/67883618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan-ignacio"><b>Bryan Ignacio</b></a><br><sub>&#64;bryan-ignacio</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">0</td>
+<td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -416,38 +416,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/javlm"><img src="https://avatars.githubusercontent.com/u/66536660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javlm"><b>Javier Lima</b></a><br><sub>&#64;javlm</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">11</td>
+<td><sub>Guatemala City, Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/albizures"><img src="https://avatars.githubusercontent.com/u/6843073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albizures"><b>Jose Albizures</b></a><br><sub>&#64;albizures</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">221</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><a href="https://github.com/javlm"><img src="https://avatars.githubusercontent.com/u/66536660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javlm"><b>Javier Lima</b></a><br><sub>&#64;javlm</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">13</td>
-<td><sub>Guatemala City, Guatemala</sub></td>
-</tr>
-<tr>
 <td align="right">59</td>
-<td><a href="https://github.com/EduenSarceno"><img src="https://avatars.githubusercontent.com/u/18363635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduenSarceno"><b>Eduen Sarceño</b></a><br><sub>&#64;EduenSarceno</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">7</td>
-<td><sub>Villa Nueva, Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/samuelchvez"><img src="https://avatars.githubusercontent.com/u/975473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelchvez"><b>Samuel Chávez</b></a><br><sub>&#64;samuelchvez</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">62</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Ranca2609"><img src="https://avatars.githubusercontent.com/u/97321635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ranca2609"><b>Carlos Rangel</b></a><br><sub>&#64;Ranca2609</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">20</td>
 <td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/EduenSarceno"><img src="https://avatars.githubusercontent.com/u/18363635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduenSarceno"><b>Eduen Sarceño</b></a><br><sub>&#64;EduenSarceno</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">7</td>
+<td><sub>Villa Nueva, Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Guatemala City | 87 | ████████ | #25 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
+| Guatemala City | 87 | ████████ | #26 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
 | Quetzaltenango | 24 | ██▎ | #19 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
 | Ciudad de Guatemala | 15 | █▍ | #168 <a href="https://github.com/estuardodev">&#64;estuardodev</a> |
 | Antigua Guatemala | 5 | ▌ | #265 <a href="https://github.com/roboli">&#64;roboli</a> |

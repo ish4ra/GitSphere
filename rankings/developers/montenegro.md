@@ -1451,211 +1451,211 @@
 | 793 | [Vesna Puric](https://github.com/vesna-itbz) <sub>&#64;vesna-itbz</sub> | **1** | 0 | <sub>Montenegro</sub> |
 | 794 | [Vladimir Traigel](https://github.com/vtraigel) <sub>&#64;vtraigel</sub> | **1** | 0 | <sub>Montenegro</sub> |
 | 795 | [Zaksans](https://github.com/zakazaka95) <sub>&#64;zakazaka95</sub> | **0** | 233 | <sub>Podgorica, Montenegro</sub> |
-| 796 | [Andrii Klimenchenko](https://github.com/AndreyKlimenchenko) <sub>&#64;AndreyKlimenchenko</sub> | **0** | 58 | <sub>Montenegro</sub> |
-| 797 | [DKAtlas](https://github.com/danilokujacic) <sub>&#64;danilokujacic</sub> | **0** | 51 | <sub>Montenegro</sub> |
-| 798 | [Edin Feratovic](https://github.com/edyfer12) <sub>&#64;edyfer12</sub> | **0** | 49 | <sub>Montenegro</sub> |
-| 799 | [Nenad Ćosović](https://github.com/nenadmne) <sub>&#64;nenadmne</sub> | **0** | 49 | <sub>Podgorica, Montenegro</sub> |
-| 800 | [Valentin](https://github.com/cheepmanzee) <sub>&#64;cheepmanzee</sub> | **0** | 48 | <sub>Bar, Montenegro</sub> |
-| 801 | [Rinat Salekhov](https://github.com/rsalekhov) <sub>&#64;rsalekhov</sub> | **0** | 45 | <sub>Bar, Montenegro</sub> |
-| 802 | [Aleksandr](https://github.com/agsafronenko) <sub>&#64;agsafronenko</sub> | **0** | 44 | <sub>Montenegro</sub> |
-| 803 | [Kamila Zaeva](https://github.com/Kikamilka) <sub>&#64;Kikamilka</sub> | **0** | 43 | <sub>Montenegro</sub> |
-| 804 | [Zachary Blakley](https://github.com/zblakley) <sub>&#64;zblakley</sub> | **0** | 43 | <sub>Montenegro</sub> |
-| 805 | [Arthur Kuznetsov](https://github.com/Invikto) <sub>&#64;Invikto</sub> | **0** | 42 | <sub>Budva, Montenegro</sub> |
-| 806 | [Anna K.](https://github.com/Anna-grr) <sub>&#64;Anna-grr</sub> | **0** | 41 | <sub>Podgorica, Montenegro</sub> |
-| 807 | [JadeRemi](https://github.com/JadeRemi) <sub>&#64;JadeRemi</sub> | **0** | 39 | <sub>Podgorica, Montenegro</sub> |
-| 808 | [Miroslav Rutesic (Мирослав Рутешић)](https://github.com/miroslavrut) <sub>&#64;miroslavrut</sub> | **0** | 39 | <sub>Podgorica, Montenegro</sub> |
-| 809 | [Konstantin Kobanenko](https://github.com/koba4444) <sub>&#64;koba4444</sub> | **0** | 36 | <sub>Montenegro</sub> |
-| 810 | [Aleks Bogdanov](https://github.com/bogdanovap) <sub>&#64;bogdanovap</sub> | **0** | 34 | <sub>Montenegro</sub> |
-| 811 | [Roman Udodov](https://github.com/udodovrs) <sub>&#64;udodovrs</sub> | **0** | 30 | <sub>Montenegro</sub> |
-| 812 | [gleb-r](https://github.com/gleb-r) <sub>&#64;gleb-r</sub> | **0** | 29 | <sub>Kotor, Montenegro</sub> |
-| 813 | [Artem Eremin](https://github.com/1000001rtem) <sub>&#64;1000001rtem</sub> | **0** | 26 | <sub>Montenegro</sub> |
-| 814 | [Alexander Extim](https://github.com/extimsu) <sub>&#64;extimsu</sub> | **0** | 26 | <sub>Montenegro</sub> |
-| 815 | [Lana](https://github.com/LanaTodorovic93) <sub>&#64;LanaTodorovic93</sub> | **0** | 26 | <sub>Podgorica, Montenegro</sub> |
-| 816 | [Savo Lekovic](https://github.com/savolekovic) <sub>&#64;savolekovic</sub> | **0** | 25 | <sub>Podgorica,Montenegro</sub> |
-| 817 | [Olga Potapova](https://github.com/OlgaPotapova684) <sub>&#64;OlgaPotapova684</sub> | **0** | 24 | <sub>Podgorica, Montenegro</sub> |
-| 818 | [Alen Vitas](https://github.com/Al3377) <sub>&#64;Al3377</sub> | **0** | 23 | <sub>Montenegro</sub> |
-| 819 | [Aleksandr Golubtsov](https://github.com/SoberDriver) <sub>&#64;SoberDriver</sub> | **0** | 23 | <sub>Montenegro</sub> |
-| 820 | [Igor](https://github.com/whitewhitefang) <sub>&#64;whitewhitefang</sub> | **0** | 23 | <sub>Montenegro</sub> |
-| 821 | [Vladimir Djukanovic](https://github.com/vladodjuka) <sub>&#64;vladodjuka</sub> | **0** | 22 | <sub>Montenegro</sub> |
-| 822 | [Mato Martinović](https://github.com/mato-m) <sub>&#64;mato-m</sub> | **0** | 21 | <sub>Montenegro</sub> |
-| 823 | [Vyacheslav Shengur](https://github.com/vshengur) <sub>&#64;vshengur</sub> | **0** | 21 | <sub>Podgorica, Montenegro</sub> |
-| 824 | [larisagonchar](https://github.com/larisagonchar) <sub>&#64;larisagonchar</sub> | **0** | 20 | <sub>Montenegro</sub> |
-| 825 | [Michael](https://github.com/msfs11) <sub>&#64;msfs11</sub> | **0** | 19 | <sub>Montenegro</sub> |
-| 826 | [Anton Mykolaichuk](https://github.com/mykolaj) <sub>&#64;mykolaj</sub> | **0** | 19 | <sub>Montenegro</sub> |
-| 827 | [Vladan](https://github.com/myNameIsVladan) <sub>&#64;myNameIsVladan</sub> | **0** | 19 | <sub>Montenegro</sub> |
-| 828 | [Ilia Kotkov](https://github.com/aurum447) <sub>&#64;aurum447</sub> | **0** | 18 | <sub>Montenegro, Podgorica</sub> |
-| 829 | [Evgeniy Larin](https://github.com/JohnJoy665) <sub>&#64;JohnJoy665</sub> | **0** | 18 | <sub>Montenegro</sub> |
-| 830 | [Юлия](https://github.com/Yuliya-Bryksina) <sub>&#64;Yuliya-Bryksina</sub> | **0** | 17 | <sub>Montenegro</sub> |
-| 831 | [BriksinDima](https://github.com/BriksinDima) <sub>&#64;BriksinDima</sub> | **0** | 16 | <sub>Montenegro</sub> |
-| 832 | [Mihail](https://github.com/Misha08) <sub>&#64;Misha08</sub> | **0** | 16 | <sub>Montenegro</sub> |
-| 833 | [Aleksei Grigorev](https://github.com/AlekseiGrigorev) <sub>&#64;AlekseiGrigorev</sub> | **0** | 15 | <sub>Budva, Montenegro</sub> |
-| 834 | [Balsa Asanovic](https://github.com/balsa-asanovic) <sub>&#64;balsa-asanovic</sub> | **0** | 15 | <sub>Podgorica, Montenegro</sub> |
-| 835 | [Evgeniia Maltseva](https://github.com/evgeniya-maltseva) <sub>&#64;evgeniya-maltseva</sub> | **0** | 15 | <sub>Herceg Novi, Montenegro</sub> |
-| 836 | [Natalie Doroshenko](https://github.com/jestyal) <sub>&#64;jestyal</sub> | **0** | 15 | <sub>Montenegro</sub> |
-| 837 | [Dmitry](https://github.com/kdimtri) <sub>&#64;kdimtri</sub> | **0** | 15 | <sub>Montenegro/Bar</sub> |
-| 838 | [Lazar Šćekić](https://github.com/lazarpmf) <sub>&#64;lazarpmf</sub> | **0** | 15 | <sub>Podgorica, Montenegro</sub> |
-| 839 | [Nila](https://github.com/niilak) <sub>&#64;niilak</sub> | **0** | 15 | <sub>Montenegro</sub> |
-| 840 | [Armin Ramusovic](https://github.com/Amo0802) <sub>&#64;Amo0802</sub> | **0** | 14 | <sub>Montenegro</sub> |
-| 841 | [Aleksandr Churakov](https://github.com/GoodGuyNoone) <sub>&#64;GoodGuyNoone</sub> | **0** | 14 | <sub>Montenegro</sub> |
-| 842 | [Igor Ponomarev](https://github.com/IgorPonomarev) <sub>&#64;IgorPonomarev</sub> | **0** | 14 | <sub>Budva, Montenegro</sub> |
-| 843 | [QooBoo](https://github.com/QooBoo) <sub>&#64;QooBoo</sub> | **0** | 14 | <sub>Montenegro</sub> |
-| 844 | [Alina](https://github.com/AlinaOnly) <sub>&#64;AlinaOnly</sub> | **0** | 13 | <sub>Montenegro</sub> |
-| 845 | [Nordin Nikaj](https://github.com/NordicsSys) <sub>&#64;NordicsSys</sub> | **0** | 13 | <sub>Podgorica, Montenegro</sub> |
-| 846 | [OLSA](https://github.com/OLSA) <sub>&#64;OLSA</sub> | **0** | 13 | <sub>Montenegro</sub> |
-| 847 | [Vaso](https://github.com/VucinicVaso) <sub>&#64;VucinicVaso</sub> | **0** | 13 | <sub>Podgorica,Montenegro</sub> |
-| 848 | [Sergii Korobko](https://github.com/11sergii11) <sub>&#64;11sergii11</sub> | **0** | 12 | <sub>Montenegro</sub> |
-| 849 | [alvglv](https://github.com/alvglv) <sub>&#64;alvglv</sub> | **0** | 12 | <sub>Montenegro</sub> |
-| 850 | [Bergamut](https://github.com/bergamut) <sub>&#64;bergamut</sub> | **0** | 12 | <sub>Montenegro</sub> |
-| 851 | [Dominic](https://github.com/DominicMXT) <sub>&#64;DominicMXT</sub> | **0** | 12 | <sub>Montenegro</sub> |
-| 852 | [Jonathas Martinelli Peralta](https://github.com/manoperalta) <sub>&#64;manoperalta</sub> | **0** | 12 | <sub>Montenegro</sub> |
-| 853 | [Radovan Cipovic](https://github.com/RadovanCipovic) <sub>&#64;RadovanCipovic</sub> | **0** | 12 | <sub>Montenegro - Podgorica</sub> |
-| 854 | [Semyon Tatarinov](https://github.com/stSanta) <sub>&#64;stSanta</sub> | **0** | 12 | <sub>Montenegro</sub> |
-| 855 | [Andrija](https://github.com/barskiii) <sub>&#64;barskiii</sub> | **0** | 11 | <sub>Bar, Montenegro</sub> |
-| 856 | [Nikolai Linkov](https://github.com/niklinkov) <sub>&#64;niklinkov</sub> | **0** | 11 | <sub>Podgorica, Montenegro</sub> |
-| 857 | [Sergei Bliudenov](https://github.com/SABlyu) <sub>&#64;SABlyu</sub> | **0** | 11 | <sub>Montenegro</sub> |
-| 858 | [Yaroslav](https://github.com/Yarosl35) <sub>&#64;Yarosl35</sub> | **0** | 11 | <sub>Montenegro</sub> |
-| 859 | [Aleksandr](https://github.com/aleksandr-shcherbakov) <sub>&#64;aleksandr-shcherbakov</sub> | **0** | 10 | <sub>Bar, Montenegro</sub> |
-| 860 | [Kseniya](https://github.com/Fentezi3) <sub>&#64;Fentezi3</sub> | **0** | 10 | <sub>Montenegro</sub> |
-| 861 | [Petr Rostokin](https://github.com/SubLieDie) <sub>&#64;SubLieDie</sub> | **0** | 10 | <sub>Montenegro</sub> |
-| 862 | [Rafael Lima](https://github.com/Anamolia) <sub>&#64;Anamolia</sub> | **0** | 9 | <sub>Montenegro</sub> |
-| 863 | [Andrey Yarov](https://github.com/AndreyYarov) <sub>&#64;AndreyYarov</sub> | **0** | 9 | <sub>Montenegro</sub> |
-| 864 | [Caleb](https://github.com/CalicoSquid) <sub>&#64;CalicoSquid</sub> | **0** | 9 | <sub>Montenegro</sub> |
-| 865 | [Goran Maksimovic](https://github.com/DevCyborgTerminator) <sub>&#64;DevCyborgTerminator</sub> | **0** | 9 | <sub>Titvat, Montenegro</sub> |
-| 866 | [Ivan Shumilov](https://github.com/ivanshum) <sub>&#64;ivanshum</sub> | **0** | 9 | <sub>Bar, Montenegro</sub> |
-| 867 | [Marko Karadzic](https://github.com/Karagunis) <sub>&#64;Karagunis</sub> | **0** | 9 | <sub>Niksic, Montenegro</sub> |
-| 868 | [Martin Popović](https://github.com/martinp94) <sub>&#64;martinp94</sub> | **0** | 9 | <sub>Kotor, Montenegro</sub> |
-| 869 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **0** | 9 | <sub>Podgorica, Montenegro</sub> |
-| 870 | [Skizy](https://github.com/Skizy) <sub>&#64;Skizy</sub> | **0** | 9 | <sub>Montenegro</sub> |
-| 871 | [Aleksa Abramović](https://github.com/StickyFingaas) <sub>&#64;StickyFingaas</sub> | **0** | 9 | <sub>Nikšić, Montenegro</sub> |
-| 872 | [Maxim Yakovlev](https://github.com/ZoomerDeveloper) <sub>&#64;ZoomerDeveloper</sub> | **0** | 9 | <sub>Montenegro</sub> |
-| 873 | [Артём Астапов](https://github.com/Astapoff) <sub>&#64;Astapoff</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 874 | [Branko Rovcanin](https://github.com/Branjash) <sub>&#64;Branjash</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
-| 875 | [Danilo Dutina](https://github.com/DaniloDut) <sub>&#64;DaniloDut</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
-| 876 | [Denis](https://github.com/dencybb) <sub>&#64;dencybb</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 877 | [Dmitry Kirilovskiy](https://github.com/dikirilov) <sub>&#64;dikirilov</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 878 | [Eugene](https://github.com/EvgenyNikolaevich) <sub>&#64;EvgenyNikolaevich</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 879 | [Sophia A](https://github.com/forgetdomani) <sub>&#64;forgetdomani</sub> | **0** | 8 | <sub>Tivat, Montenegro</sub> |
-| 880 | [Elena Denshchikova](https://github.com/HelenaTennant) <sub>&#64;HelenaTennant</sub> | **0** | 8 | <sub>Rafailovići / Bečići, Montenegro</sub> |
-| 881 | [Max&#95;America](https://github.com/Imadakara) <sub>&#64;Imadakara</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 882 | [Vladimir](https://github.com/itStorm) <sub>&#64;itStorm</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 883 | [Julia Brovko](https://github.com/JuliaBrovko) <sub>&#64;JuliaBrovko</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
-| 884 | [Predrag Rakonjac](https://github.com/rakoza) <sub>&#64;rakoza</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
-| 885 | [Mikle](https://github.com/richik98) <sub>&#64;richik98</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 886 | [SergeiF](https://github.com/SiniePalcy) <sub>&#64;SiniePalcy</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 887 | [Stefan](https://github.com/Sk4rzzy) <sub>&#64;Sk4rzzy</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 888 | [toth3stars](https://github.com/toth3stars) <sub>&#64;toth3stars</sub> | **0** | 8 | <sub>Montenegro</sub> |
-| 889 | [Vladimir Yakushev](https://github.com/VladimirIakushev) <sub>&#64;VladimirIakushev</sub> | **0** | 8 | <sub>Herceg Novi, Montenegro</sub> |
-| 890 | [Valeriya Zotova](https://github.com/ZontikVal) <sub>&#64;ZontikVal</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
-| 891 | [Radovan](https://github.com/4lucard1) <sub>&#64;4lucard1</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 892 | [MayoNese](https://github.com/AyoNade) <sub>&#64;AyoNade</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 893 | [Branko Džakula](https://github.com/brankodzakula) <sub>&#64;brankodzakula</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 894 | [Aleksei Khokhlov](https://github.com/git2akh) <sub>&#64;git2akh</sub> | **0** | 7 | <sub>Podgorica,Montenegro</sub> |
-| 895 | [Oleg Gratilo](https://github.com/gratilo) <sub>&#64;gratilo</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 896 | [Ivan](https://github.com/ivandjukic123) <sub>&#64;ivandjukic123</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 897 | [NenadN22](https://github.com/NikcevicN) <sub>&#64;NikcevicN</sub> | **0** | 7 | <sub>Montenegro Podgorica</sub> |
-| 898 | [Nikita Dubrovin](https://github.com/nikita-d) <sub>&#64;nikita-d</sub> | **0** | 7 | <sub>Budva, Montenegro</sub> |
-| 899 | [Eltsov&#95;NI](https://github.com/Nikolay-Eltsov) <sub>&#64;Nikolay-Eltsov</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 900 | [Ivan Maslov](https://github.com/SHIFT969) <sub>&#64;SHIFT969</sub> | **0** | 7 | <sub>Podgorica, Montenegro</sub> |
-| 901 | [Sviatoslav Tvardovsky](https://github.com/Tvardovsky) <sub>&#64;Tvardovsky</sub> | **0** | 7 | <sub>Tivat, Montenegro</sub> |
-| 902 | [Marat Vataev](https://github.com/VatMart) <sub>&#64;VatMart</sub> | **0** | 7 | <sub>Montenegro</sub> |
-| 903 | [6eh](https://github.com/6eh) <sub>&#64;6eh</sub> | **0** | 6 | <sub>Montenegro</sub> |
-| 904 | [Seleznev Lev](https://github.com/Aligatoree) <sub>&#64;Aligatoree</sub> | **0** | 6 | <sub>Herceg Novi, Montenegro</sub> |
-| 905 | [Andrija Martinovic](https://github.com/andrijamartinovic28-max) <sub>&#64;andrijamartinovic28-max</sub> | **0** | 6 | <sub>Montenegro/Cetinje</sub> |
-| 906 | [Dmytro Hrimov](https://github.com/dhrimov) <sub>&#64;dhrimov</sub> | **0** | 6 | <sub>Tivat, Montenegro</sub> |
-| 907 | [EagleSmart](https://github.com/EagleSmart) <sub>&#64;EagleSmart</sub> | **0** | 6 | <sub>Podgorica, Montenegro</sub> |
-| 908 | [Elena Danilina](https://github.com/elledanili) <sub>&#64;elledanili</sub> | **0** | 6 | <sub>Montenegro, Podgorica</sub> |
-| 909 | [LubovLepekhina](https://github.com/LubovLepekhina) <sub>&#64;LubovLepekhina</sub> | **0** | 6 | <sub>Montenegro</sub> |
-| 910 | [Nikola Celebic](https://github.com/Needza) <sub>&#64;Needza</sub> | **0** | 6 | <sub>Montenegro</sub> |
-| 911 | [Nikola Milović](https://github.com/nikolamilovic1) <sub>&#64;nikolamilovic1</sub> | **0** | 6 | <sub>Montenegro</sub> |
-| 912 | [roulant](https://github.com/roulant) <sub>&#64;roulant</sub> | **0** | 6 | <sub>Montenegro</sub> |
-| 913 | [Aleksandr Strizhenok](https://github.com/Strizh108) <sub>&#64;Strizh108</sub> | **0** | 6 | <sub>Budva, Montenegro</sub> |
-| 914 | [Vanjamne](https://github.com/Vanjamne) <sub>&#64;Vanjamne</sub> | **0** | 6 | <sub>Podgorica, Montenegro</sub> |
-| 915 | [Rubi](https://github.com/4NR0) <sub>&#64;4NR0</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 916 | [Aleksandar Koprivica](https://github.com/akoprivica) <sub>&#64;akoprivica</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 917 | [Andrey Ledkov](https://github.com/aledkov) <sub>&#64;aledkov</sub> | **0** | 5 | <sub>Budva, Montenegro</sub> |
-| 918 | [Svetlana Ageeva](https://github.com/Alphyra) <sub>&#64;Alphyra</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 919 | [Alyasov Yan](https://github.com/alyasovyan) <sub>&#64;alyasovyan</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 920 | [Amar Helic](https://github.com/Ammcooo) <sub>&#64;Ammcooo</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 921 | [Armin Pajević](https://github.com/apajevic) <sub>&#64;apajevic</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 922 | [Božidar Vojinović](https://github.com/Bozii7) <sub>&#64;Bozii7</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 923 | [CDG.Axel](https://github.com/CDG-Axel) <sub>&#64;CDG-Axel</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 924 | [Elena Smirnova](https://github.com/ElenaAnalyst) <sub>&#64;ElenaAnalyst</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 925 | [Roman Stepanov](https://github.com/Fendorka) <sub>&#64;Fendorka</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 926 | [Mykhailo Levytskyi](https://github.com/ilion2221) <sub>&#64;ilion2221</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 927 | [knezivan](https://github.com/knezivan) <sub>&#64;knezivan</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 928 | [Lev Shkatov](https://github.com/levshkatov) <sub>&#64;levshkatov</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 929 | [Maxim Dudich](https://github.com/MDudich) <sub>&#64;MDudich</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 930 | [Nick](https://github.com/NickBadot) <sub>&#64;NickBadot</sub> | **0** | 5 | <sub>Podgorica, Montenegro</sub> |
-| 931 | [Yurii Pasternak](https://github.com/pastrn) <sub>&#64;pastrn</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 932 | [Paulo Garcia](https://github.com/Paulocgarcia) <sub>&#64;Paulocgarcia</sub> | **0** | 5 | <sub>Montenegro R/S</sub> |
-| 933 | [Igor Lerinc](https://github.com/pishiepow) <sub>&#64;pishiepow</sub> | **0** | 5 | <sub>Bar, Montenegro</sub> |
-| 934 | [shumutun](https://github.com/shumutun) <sub>&#64;shumutun</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 935 | [Stanislav Koniaev](https://github.com/stasadeus) <sub>&#64;stasadeus</sub> | **0** | 5 | <sub>Bar, Montenegro</sub> |
-| 936 | [Vitaliy](https://github.com/victorjulyin) <sub>&#64;victorjulyin</sub> | **0** | 5 | <sub>Kotor, Montenegro</sub> |
-| 937 | [Viktor Lakcevic](https://github.com/WiksonCode) <sub>&#64;WiksonCode</sub> | **0** | 5 | <sub>Montenegro</sub> |
-| 938 | [Alter-Victor](https://github.com/alter-victor) <sub>&#64;alter-victor</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 939 | [Andrei Tsupko](https://github.com/andrey962) <sub>&#64;andrey962</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 940 | [Artem Shyianov](https://github.com/artemshyianov) <sub>&#64;artemshyianov</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 941 | [Emir Yılmazer](https://github.com/benemiryilmazer) <sub>&#64;benemiryilmazer</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 942 | [bltzrrr](https://github.com/bltzrrr) <sub>&#64;bltzrrr</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 943 | [Igor Cherlenyak](https://github.com/chewarer) <sub>&#64;chewarer</sub> | **0** | 4 | <sub>Montenegro, Budva</sub> |
-| 944 | [Boris](https://github.com/chmaka) <sub>&#64;chmaka</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 945 | [Igor Razvalov](https://github.com/Cosmosquad) <sub>&#64;Cosmosquad</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 946 | [Dalibor Ranković](https://github.com/d-rankovic-un1) <sub>&#64;d-rankovic-un1</sub> | **0** | 4 | <sub>Herceg-Novi, Montenegro</sub> |
-| 947 | [Dino Hot](https://github.com/d1noHot1) <sub>&#64;d1noHot1</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 948 | [Dragan Doncic](https://github.com/Dado211207) <sub>&#64;Dado211207</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 949 | [Danil](https://github.com/DanilChenikov) <sub>&#64;DanilChenikov</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 950 | [Roman](https://github.com/darkloned) <sub>&#64;darkloned</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 951 | [eksponens](https://github.com/eksponens) <sub>&#64;eksponens</sub> | **0** | 4 | <sub>Herceg Novi, Montenegro</sub> |
-| 952 | [bigfella](https://github.com/goodfella-afk) <sub>&#64;goodfella-afk</sub> | **0** | 4 | <sub>Montenegro, Podgorica</sub> |
-| 953 | [Milos Kankaras](https://github.com/hugohome11) <sub>&#64;hugohome11</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 954 | [api](https://github.com/ibookhotel) <sub>&#64;ibookhotel</sub> | **0** | 4 | <sub>Bar, Montenegro</sub> |
-| 955 | [Juan Pablo Auca Chambi](https://github.com/juancho1510) <sub>&#64;juancho1510</sub> | **0** | 4 | <sub>Calle.Armando Montenegro</sub> |
-| 956 | [Julia Tereshchenko](https://github.com/julia-tereshchenko) <sub>&#64;julia-tereshchenko</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 957 | [Kosta Novosel](https://github.com/kolexxx) <sub>&#64;kolexxx</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 958 | [Alina Galochkina](https://github.com/LiberPolly) <sub>&#64;LiberPolly</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 959 | [ljaponc](https://github.com/ljaponc) <sub>&#64;ljaponc</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 960 | [LysovPaul](https://github.com/LysovPaul) <sub>&#64;LysovPaul</sub> | **0** | 4 | <sub>Budva, Montenegro</sub> |
-| 961 | [Marat](https://github.com/maramaslovQA) <sub>&#64;maramaslovQA</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 962 | [mask](https://github.com/masksshow) <sub>&#64;masksshow</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 963 | [Maksim Volkau](https://github.com/maxred92) <sub>&#64;maxred92</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 964 | [misread](https://github.com/misread) <sub>&#64;misread</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 965 | [Nikita Samokhvalov](https://github.com/nikanikanikaa98-byte) <sub>&#64;nikanikanikaa98-byte</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 966 | [Ognjen](https://github.com/ogi122) <sub>&#64;ogi122</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 967 | [Ognjen Obradovic](https://github.com/OgnjenObradovic) <sub>&#64;OgnjenObradovic</sub> | **0** | 4 | <sub>Montenegro/Podgorica</sub> |
-| 968 | [Kirill Lapchinsky](https://github.com/rumatakira74) <sub>&#64;rumatakira74</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 969 | [Andrei Sokolov](https://github.com/Sokolovs86) <sub>&#64;Sokolovs86</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 970 | [Suco Ferizovic](https://github.com/Sucof777) <sub>&#64;Sucof777</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 971 | [Svetlana Nešković](https://github.com/svetlanauxd28-cpu) <sub>&#64;svetlanauxd28-cpu</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 972 | [Evgenia](https://github.com/Tatuuma) <sub>&#64;Tatuuma</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
-| 973 | [Ivan Diachkov](https://github.com/Ticha888) <sub>&#64;Ticha888</sub> | **0** | 4 | <sub>Montenegro, Podgorica</sub> |
-| 974 | [Alex Ukhov](https://github.com/UkhovAlexey) <sub>&#64;UkhovAlexey</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 975 | [Karim](https://github.com/vlad92011) <sub>&#64;vlad92011</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 976 | [xfnt](https://github.com/xfnt) <sub>&#64;xfnt</sub> | **0** | 4 | <sub>Montenegro</sub> |
-| 977 | [Aljban Đeljević](https://github.com/aljbandeljevic) <sub>&#64;aljbandeljevic</sub> | **0** | 3 | <sub>Podgorica, Montenegro</sub> |
-| 978 | [Burak Gürpınar](https://github.com/Bury72) <sub>&#64;Bury72</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 979 | [IAMComDala](https://github.com/ComDala) <sub>&#64;ComDala</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 980 | [Damir Mustafic](https://github.com/D1111111) <sub>&#64;D1111111</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 981 | [Denis Huric](https://github.com/Denis99H) <sub>&#64;Denis99H</sub> | **0** | 3 | <sub>Budva, Montenegro</sub> |
-| 982 | [Aleksandar](https://github.com/Dutaco) <sub>&#64;Dutaco</sub> | **0** | 3 | <sub>Podgorica, Montenegro</sub> |
-| 983 | [Hitman17egoist](https://github.com/Hitman17egoist) <sub>&#64;Hitman17egoist</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 984 | [I G O R](https://github.com/Igor-Ledok) <sub>&#64;Igor-Ledok</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 985 | [Igor](https://github.com/IgorSleepitch) <sub>&#64;IgorSleepitch</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 986 | [Ivamic](https://github.com/Ivamic) <sub>&#64;Ivamic</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 987 | [Ivan Sosic](https://github.com/ivanosna) <sub>&#64;ivanosna</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 988 | [Borko Djurovic](https://github.com/JBorko) <sub>&#64;JBorko</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 989 | [Kartal Demirer](https://github.com/kartaldemirer) <sub>&#64;kartaldemirer</sub> | **0** | 3 | <sub>Montenegro / Istanbul</sub> |
-| 990 | [Lazar](https://github.com/lazarfemic01) <sub>&#64;lazarfemic01</sub> | **0** | 3 | <sub>Podgorica, Montenegro</sub> |
-| 991 | [zloi](https://github.com/linniksergey) <sub>&#64;linniksergey</sub> | **0** | 3 | <sub>Herceg Novi, Montenegro</sub> |
-| 992 | [Luka Boskovic](https://github.com/luka-zbosch) <sub>&#64;luka-zbosch</sub> | **0** | 3 | <sub>Podgorica, Montenegro</sub> |
-| 993 | [Luka Kastratović](https://github.com/lukakuster) <sub>&#64;lukakuster</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 994 | [milenaplamenac](https://github.com/milenaplamenac) <sub>&#64;milenaplamenac</sub> | **0** | 3 | <sub>Podgorica, Montenegro</sub> |
-| 995 | [Niixi](https://github.com/Niixi) <sub>&#64;Niixi</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 996 | [Nenad Jovanovic](https://github.com/okoboke) <sub>&#64;okoboke</sub> | **0** | 3 | <sub>Herceg Novi, Crna Gora (Montene…</sub> |
-| 997 | [Ana Mihailovic](https://github.com/Pajovicka) <sub>&#64;Pajovicka</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 998 | [ProStudio.me](https://github.com/ProStudioMe) <sub>&#64;ProStudioMe</sub> | **0** | 3 | <sub>Montenegro</sub> |
-| 999 | [Anton Polovnikov](https://github.com/pylovnikov) <sub>&#64;pylovnikov</sub> | **0** | 3 | <sub>Budva, Montenegro</sub> |
-| 1000 | [Radosav Leovac](https://github.com/RadosavLeovac) <sub>&#64;RadosavLeovac</sub> | **0** | 3 | <sub>Montenegro</sub> |
+| 796 | [Ognjen Miletić](https://github.com/ognjenm) <sub>&#64;ognjenm</sub> | **0** | 109 | <sub>Podgorica, Montenegro</sub> |
+| 797 | [Andrii Klimenchenko](https://github.com/AndreyKlimenchenko) <sub>&#64;AndreyKlimenchenko</sub> | **0** | 58 | <sub>Montenegro</sub> |
+| 798 | [AblDm](https://github.com/AblDm) <sub>&#64;AblDm</sub> | **0** | 56 | <sub>Bar, Montenegro</sub> |
+| 799 | [DKAtlas](https://github.com/danilokujacic) <sub>&#64;danilokujacic</sub> | **0** | 51 | <sub>Montenegro</sub> |
+| 800 | [Edin Feratovic](https://github.com/edyfer12) <sub>&#64;edyfer12</sub> | **0** | 49 | <sub>Montenegro</sub> |
+| 801 | [Nenad Ćosović](https://github.com/nenadmne) <sub>&#64;nenadmne</sub> | **0** | 49 | <sub>Podgorica, Montenegro</sub> |
+| 802 | [Valentin](https://github.com/cheepmanzee) <sub>&#64;cheepmanzee</sub> | **0** | 48 | <sub>Bar, Montenegro</sub> |
+| 803 | [Rinat Salekhov](https://github.com/rsalekhov) <sub>&#64;rsalekhov</sub> | **0** | 45 | <sub>Bar, Montenegro</sub> |
+| 804 | [Aleksandr](https://github.com/agsafronenko) <sub>&#64;agsafronenko</sub> | **0** | 44 | <sub>Montenegro</sub> |
+| 805 | [Kamila Zaeva](https://github.com/Kikamilka) <sub>&#64;Kikamilka</sub> | **0** | 43 | <sub>Montenegro</sub> |
+| 806 | [Nikita Egorov (FE)](https://github.com/TochJob) <sub>&#64;TochJob</sub> | **0** | 43 | <sub>Podgorica, Montenegro</sub> |
+| 807 | [Zachary Blakley](https://github.com/zblakley) <sub>&#64;zblakley</sub> | **0** | 43 | <sub>Montenegro</sub> |
+| 808 | [Arthur Kuznetsov](https://github.com/Invikto) <sub>&#64;Invikto</sub> | **0** | 42 | <sub>Budva, Montenegro</sub> |
+| 809 | [Anna K.](https://github.com/Anna-grr) <sub>&#64;Anna-grr</sub> | **0** | 41 | <sub>Podgorica, Montenegro</sub> |
+| 810 | [JadeRemi](https://github.com/JadeRemi) <sub>&#64;JadeRemi</sub> | **0** | 39 | <sub>Podgorica, Montenegro</sub> |
+| 811 | [Miroslav Rutesic (Мирослав Рутешић)](https://github.com/miroslavrut) <sub>&#64;miroslavrut</sub> | **0** | 39 | <sub>Podgorica, Montenegro</sub> |
+| 812 | [Konstantin Kobanenko](https://github.com/koba4444) <sub>&#64;koba4444</sub> | **0** | 36 | <sub>Montenegro</sub> |
+| 813 | [Aleks Bogdanov](https://github.com/bogdanovap) <sub>&#64;bogdanovap</sub> | **0** | 34 | <sub>Montenegro</sub> |
+| 814 | [Katarina Berilazic](https://github.com/KatarinaBerilazic) <sub>&#64;KatarinaBerilazic</sub> | **0** | 31 | <sub>Montenegro</sub> |
+| 815 | [Nonodiko](https://github.com/nonodiko48) <sub>&#64;nonodiko48</sub> | **0** | 31 | <sub>Montenegro</sub> |
+| 816 | [Roman Udodov](https://github.com/udodovrs) <sub>&#64;udodovrs</sub> | **0** | 30 | <sub>Montenegro</sub> |
+| 817 | [gleb-r](https://github.com/gleb-r) <sub>&#64;gleb-r</sub> | **0** | 29 | <sub>Kotor, Montenegro</sub> |
+| 818 | [Artem Eremin](https://github.com/1000001rtem) <sub>&#64;1000001rtem</sub> | **0** | 26 | <sub>Montenegro</sub> |
+| 819 | [Alexander Extim](https://github.com/extimsu) <sub>&#64;extimsu</sub> | **0** | 26 | <sub>Montenegro</sub> |
+| 820 | [Lana](https://github.com/LanaTodorovic93) <sub>&#64;LanaTodorovic93</sub> | **0** | 26 | <sub>Podgorica, Montenegro</sub> |
+| 821 | [Savo Lekovic](https://github.com/savolekovic) <sub>&#64;savolekovic</sub> | **0** | 25 | <sub>Podgorica,Montenegro</sub> |
+| 822 | [Olga Potapova](https://github.com/OlgaPotapova684) <sub>&#64;OlgaPotapova684</sub> | **0** | 24 | <sub>Podgorica, Montenegro</sub> |
+| 823 | [Alen Vitas](https://github.com/Al3377) <sub>&#64;Al3377</sub> | **0** | 23 | <sub>Montenegro</sub> |
+| 824 | [Aleksandr Golubtsov](https://github.com/SoberDriver) <sub>&#64;SoberDriver</sub> | **0** | 23 | <sub>Montenegro</sub> |
+| 825 | [Igor](https://github.com/whitewhitefang) <sub>&#64;whitewhitefang</sub> | **0** | 23 | <sub>Montenegro</sub> |
+| 826 | [Vladimir Djukanovic](https://github.com/vladodjuka) <sub>&#64;vladodjuka</sub> | **0** | 22 | <sub>Montenegro</sub> |
+| 827 | [Mato Martinović](https://github.com/mato-m) <sub>&#64;mato-m</sub> | **0** | 21 | <sub>Montenegro</sub> |
+| 828 | [Vyacheslav Shengur](https://github.com/vshengur) <sub>&#64;vshengur</sub> | **0** | 21 | <sub>Podgorica, Montenegro</sub> |
+| 829 | [larisagonchar](https://github.com/larisagonchar) <sub>&#64;larisagonchar</sub> | **0** | 20 | <sub>Montenegro</sub> |
+| 830 | [Michael](https://github.com/msfs11) <sub>&#64;msfs11</sub> | **0** | 19 | <sub>Montenegro</sub> |
+| 831 | [Anton Mykolaichuk](https://github.com/mykolaj) <sub>&#64;mykolaj</sub> | **0** | 19 | <sub>Montenegro</sub> |
+| 832 | [Vladan](https://github.com/myNameIsVladan) <sub>&#64;myNameIsVladan</sub> | **0** | 19 | <sub>Montenegro</sub> |
+| 833 | [Ilia Kotkov](https://github.com/aurum447) <sub>&#64;aurum447</sub> | **0** | 18 | <sub>Montenegro, Podgorica</sub> |
+| 834 | [Emir Kosuta](https://github.com/emir987) <sub>&#64;emir987</sub> | **0** | 18 | <sub>Podgorica, Montenegro</sub> |
+| 835 | [Evgeniy Larin](https://github.com/JohnJoy665) <sub>&#64;JohnJoy665</sub> | **0** | 18 | <sub>Montenegro</sub> |
+| 836 | [Ivan](https://github.com/Ivan20066) <sub>&#64;Ivan20066</sub> | **0** | 17 | <sub>Montenegro</sub> |
+| 837 | [Юлия](https://github.com/Yuliya-Bryksina) <sub>&#64;Yuliya-Bryksina</sub> | **0** | 17 | <sub>Montenegro</sub> |
+| 838 | [BriksinDima](https://github.com/BriksinDima) <sub>&#64;BriksinDima</sub> | **0** | 16 | <sub>Montenegro</sub> |
+| 839 | [Mihail](https://github.com/Misha08) <sub>&#64;Misha08</sub> | **0** | 16 | <sub>Montenegro</sub> |
+| 840 | [ValeriusCrow](https://github.com/ValeriusCrow) <sub>&#64;ValeriusCrow</sub> | **0** | 16 | <sub>Montenegro</sub> |
+| 841 | [Aleksei Grigorev](https://github.com/AlekseiGrigorev) <sub>&#64;AlekseiGrigorev</sub> | **0** | 15 | <sub>Budva, Montenegro</sub> |
+| 842 | [Balsa Asanovic](https://github.com/balsa-asanovic) <sub>&#64;balsa-asanovic</sub> | **0** | 15 | <sub>Podgorica, Montenegro</sub> |
+| 843 | [Evgeniia Maltseva](https://github.com/evgeniya-maltseva) <sub>&#64;evgeniya-maltseva</sub> | **0** | 15 | <sub>Herceg Novi, Montenegro</sub> |
+| 844 | [Natalie Doroshenko](https://github.com/jestyal) <sub>&#64;jestyal</sub> | **0** | 15 | <sub>Montenegro</sub> |
+| 845 | [Dmitry](https://github.com/kdimtri) <sub>&#64;kdimtri</sub> | **0** | 15 | <sub>Montenegro/Bar</sub> |
+| 846 | [Lazar Šćekić](https://github.com/lazarpmf) <sub>&#64;lazarpmf</sub> | **0** | 15 | <sub>Podgorica, Montenegro</sub> |
+| 847 | [Nila](https://github.com/niilak) <sub>&#64;niilak</sub> | **0** | 15 | <sub>Montenegro</sub> |
+| 848 | [Aleksandrov Aleksander Aleksandrovich](https://github.com/0xaaa) <sub>&#64;0xaaa</sub> | **0** | 14 | <sub>Montenegro, Bar</sub> |
+| 849 | [Armin Ramusovic](https://github.com/Amo0802) <sub>&#64;Amo0802</sub> | **0** | 14 | <sub>Montenegro</sub> |
+| 850 | [Aleksandr Churakov](https://github.com/GoodGuyNoone) <sub>&#64;GoodGuyNoone</sub> | **0** | 14 | <sub>Montenegro</sub> |
+| 851 | [Igor Ponomarev](https://github.com/IgorPonomarev) <sub>&#64;IgorPonomarev</sub> | **0** | 14 | <sub>Budva, Montenegro</sub> |
+| 852 | [Max Stepanov](https://github.com/NewZealandMax) <sub>&#64;NewZealandMax</sub> | **0** | 14 | <sub>Montenegro</sub> |
+| 853 | [QooBoo](https://github.com/QooBoo) <sub>&#64;QooBoo</sub> | **0** | 14 | <sub>Montenegro</sub> |
+| 854 | [Alina](https://github.com/AlinaOnly) <sub>&#64;AlinaOnly</sub> | **0** | 13 | <sub>Montenegro</sub> |
+| 855 | [dmitpopov](https://github.com/dmitpopov) <sub>&#64;dmitpopov</sub> | **0** | 13 | <sub>Herzeg Novi, Montenegro</sub> |
+| 856 | [Dmitry Gridnev](https://github.com/gibiw) <sub>&#64;gibiw</sub> | **0** | 13 | <sub>Montenegro</sub> |
+| 857 | [Klimov Dmitriy](https://github.com/KlimovDima) <sub>&#64;KlimovDima</sub> | **0** | 13 | <sub>Montenegro</sub> |
+| 858 | [Nordin Nikaj](https://github.com/NordicsSys) <sub>&#64;NordicsSys</sub> | **0** | 13 | <sub>Podgorica, Montenegro</sub> |
+| 859 | [OLSA](https://github.com/OLSA) <sub>&#64;OLSA</sub> | **0** | 13 | <sub>Montenegro</sub> |
+| 860 | [Vaso](https://github.com/VucinicVaso) <sub>&#64;VucinicVaso</sub> | **0** | 13 | <sub>Podgorica,Montenegro</sub> |
+| 861 | [Sergii Korobko](https://github.com/11sergii11) <sub>&#64;11sergii11</sub> | **0** | 12 | <sub>Montenegro</sub> |
+| 862 | [alvglv](https://github.com/alvglv) <sub>&#64;alvglv</sub> | **0** | 12 | <sub>Montenegro</sub> |
+| 863 | [Bergamut](https://github.com/bergamut) <sub>&#64;bergamut</sub> | **0** | 12 | <sub>Montenegro</sub> |
+| 864 | [Dominic](https://github.com/DominicMXT) <sub>&#64;DominicMXT</sub> | **0** | 12 | <sub>Montenegro</sub> |
+| 865 | [Jonathas Martinelli Peralta](https://github.com/manoperalta) <sub>&#64;manoperalta</sub> | **0** | 12 | <sub>Montenegro</sub> |
+| 866 | [Radovan Cipovic](https://github.com/RadovanCipovic) <sub>&#64;RadovanCipovic</sub> | **0** | 12 | <sub>Montenegro - Podgorica</sub> |
+| 867 | [Semyon Tatarinov](https://github.com/stSanta) <sub>&#64;stSanta</sub> | **0** | 12 | <sub>Montenegro</sub> |
+| 868 | [Aleksandar Obradovic](https://github.com/AlexAkimbo) <sub>&#64;AlexAkimbo</sub> | **0** | 11 | <sub>Podgorica, Montenegro</sub> |
+| 869 | [Andrija](https://github.com/barskiii) <sub>&#64;barskiii</sub> | **0** | 11 | <sub>Bar, Montenegro</sub> |
+| 870 | [extractor361](https://github.com/extractor361) <sub>&#64;extractor361</sub> | **0** | 11 | <sub>Montenegro</sub> |
+| 871 | [Jovo Karišik](https://github.com/jkarisik) <sub>&#64;jkarisik</sub> | **0** | 11 | <sub>Montenegro</sub> |
+| 872 | [Nikolai Linkov](https://github.com/niklinkov) <sub>&#64;niklinkov</sub> | **0** | 11 | <sub>Podgorica, Montenegro</sub> |
+| 873 | [Sergei Bliudenov](https://github.com/SABlyu) <sub>&#64;SABlyu</sub> | **0** | 11 | <sub>Montenegro</sub> |
+| 874 | [Dmitrii Afanasev](https://github.com/trickle404) <sub>&#64;trickle404</sub> | **0** | 11 | <sub>Montenegro, Bar</sub> |
+| 875 | [Yaroslav](https://github.com/Yarosl35) <sub>&#64;Yarosl35</sub> | **0** | 11 | <sub>Montenegro</sub> |
+| 876 | [Aleksandr](https://github.com/aleksandr-shcherbakov) <sub>&#64;aleksandr-shcherbakov</sub> | **0** | 10 | <sub>Bar, Montenegro</sub> |
+| 877 | [Kseniya](https://github.com/Fentezi3) <sub>&#64;Fentezi3</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 878 | [Milos Lekovic](https://github.com/Mil05h) <sub>&#64;Mil05h</sub> | **0** | 10 | <sub>Podgorica, Montenegro</sub> |
+| 879 | [Sergey](https://github.com/SeregaBB) <sub>&#64;SeregaBB</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 880 | [Maxim Shevchenko](https://github.com/shev3599) <sub>&#64;shev3599</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 881 | [Petr Rostokin](https://github.com/SubLieDie) <sub>&#64;SubLieDie</sub> | **0** | 10 | <sub>Montenegro</sub> |
+| 882 | [Rafael Lima](https://github.com/Anamolia) <sub>&#64;Anamolia</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 883 | [Andrey Yarov](https://github.com/AndreyYarov) <sub>&#64;AndreyYarov</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 884 | [Anna](https://github.com/annet-is-2) <sub>&#64;annet-is-2</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 885 | [Caleb](https://github.com/CalicoSquid) <sub>&#64;CalicoSquid</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 886 | [Daniil Sidorov](https://github.com/daniil-sidorov) <sub>&#64;daniil-sidorov</sub> | **0** | 9 | <sub>Budva, Montenegro</sub> |
+| 887 | [Goran Maksimovic](https://github.com/DevCyborgTerminator) <sub>&#64;DevCyborgTerminator</sub> | **0** | 9 | <sub>Titvat, Montenegro</sub> |
+| 888 | [Ivan Shumilov](https://github.com/ivanshum) <sub>&#64;ivanshum</sub> | **0** | 9 | <sub>Bar, Montenegro</sub> |
+| 889 | [Marko Karadzic](https://github.com/Karagunis) <sub>&#64;Karagunis</sub> | **0** | 9 | <sub>Niksic, Montenegro</sub> |
+| 890 | [Martin Popović](https://github.com/martinp94) <sub>&#64;martinp94</sub> | **0** | 9 | <sub>Kotor, Montenegro</sub> |
+| 891 | [Mihailo Drobnjak](https://github.com/MihailoDrobnjak) <sub>&#64;MihailoDrobnjak</sub> | **0** | 9 | <sub>Podgorica, Montenegro</sub> |
+| 892 | [Skizy](https://github.com/Skizy) <sub>&#64;Skizy</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 893 | [Aleksa Abramović](https://github.com/StickyFingaas) <sub>&#64;StickyFingaas</sub> | **0** | 9 | <sub>Nikšić, Montenegro</sub> |
+| 894 | [Maxim Yakovlev](https://github.com/ZoomerDeveloper) <sub>&#64;ZoomerDeveloper</sub> | **0** | 9 | <sub>Montenegro</sub> |
+| 895 | [Артём Астапов](https://github.com/Astapoff) <sub>&#64;Astapoff</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 896 | [Branko Rovcanin](https://github.com/Branjash) <sub>&#64;Branjash</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
+| 897 | [Danilo Dutina](https://github.com/DaniloDut) <sub>&#64;DaniloDut</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
+| 898 | [Violetta Novikova](https://github.com/Delia-a) <sub>&#64;Delia-a</sub> | **0** | 8 | <sub>Montenegro, Bar</sub> |
+| 899 | [Denis](https://github.com/dencybb) <sub>&#64;dencybb</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 900 | [Dmitry Kirilovskiy](https://github.com/dikirilov) <sub>&#64;dikirilov</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 901 | [Eugene](https://github.com/EvgenyNikolaevich) <sub>&#64;EvgenyNikolaevich</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 902 | [Sophia A](https://github.com/forgetdomani) <sub>&#64;forgetdomani</sub> | **0** | 8 | <sub>Tivat, Montenegro</sub> |
+| 903 | [Oleg Kondakov](https://github.com/HaelgiK) <sub>&#64;HaelgiK</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 904 | [Elena Denshchikova](https://github.com/HelenaTennant) <sub>&#64;HelenaTennant</sub> | **0** | 8 | <sub>Rafailovići / Bečići, Montenegro</sub> |
+| 905 | [Max&#95;America](https://github.com/Imadakara) <sub>&#64;Imadakara</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 906 | [Vladimir](https://github.com/itStorm) <sub>&#64;itStorm</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 907 | [Julia Brovko](https://github.com/JuliaBrovko) <sub>&#64;JuliaBrovko</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
+| 908 | [Predrag Rakonjac](https://github.com/rakoza) <sub>&#64;rakoza</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
+| 909 | [Mikle](https://github.com/richik98) <sub>&#64;richik98</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 910 | [Roman](https://github.com/Romanakiko) <sub>&#64;Romanakiko</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 911 | [SergeiF](https://github.com/SiniePalcy) <sub>&#64;SiniePalcy</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 912 | [Stefan](https://github.com/Sk4rzzy) <sub>&#64;Sk4rzzy</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 913 | [toth3stars](https://github.com/toth3stars) <sub>&#64;toth3stars</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 914 | [Vladimir Yakushev](https://github.com/VladimirIakushev) <sub>&#64;VladimirIakushev</sub> | **0** | 8 | <sub>Herceg Novi, Montenegro</sub> |
+| 915 | [Artem](https://github.com/xydojhuk) <sub>&#64;xydojhuk</sub> | **0** | 8 | <sub>Montenegro</sub> |
+| 916 | [Valeriya Zotova](https://github.com/ZontikVal) <sub>&#64;ZontikVal</sub> | **0** | 8 | <sub>Podgorica, Montenegro</sub> |
+| 917 | [Radovan](https://github.com/4lucard1) <sub>&#64;4lucard1</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 918 | [MayoNese](https://github.com/AyoNade) <sub>&#64;AyoNade</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 919 | [Branko Džakula](https://github.com/brankodzakula) <sub>&#64;brankodzakula</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 920 | [Michael Pirogov](https://github.com/futurecodiu) <sub>&#64;futurecodiu</sub> | **0** | 7 | <sub>Montenegro, Budva</sub> |
+| 921 | [Aleksei Khokhlov](https://github.com/git2akh) <sub>&#64;git2akh</sub> | **0** | 7 | <sub>Podgorica,Montenegro</sub> |
+| 922 | [Oleg Gratilo](https://github.com/gratilo) <sub>&#64;gratilo</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 923 | [Ivan](https://github.com/ivandjukic123) <sub>&#64;ivandjukic123</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 924 | [Luka](https://github.com/Luketto8) <sub>&#64;Luketto8</sub> | **0** | 7 | <sub>Podgorica, Montenegro</sub> |
+| 925 | [NenadN22](https://github.com/NikcevicN) <sub>&#64;NikcevicN</sub> | **0** | 7 | <sub>Montenegro Podgorica</sub> |
+| 926 | [Nikita Dubrovin](https://github.com/nikita-d) <sub>&#64;nikita-d</sub> | **0** | 7 | <sub>Budva, Montenegro</sub> |
+| 927 | [Eltsov&#95;NI](https://github.com/Nikolay-Eltsov) <sub>&#64;Nikolay-Eltsov</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 928 | [Ivan Maslov](https://github.com/SHIFT969) <sub>&#64;SHIFT969</sub> | **0** | 7 | <sub>Podgorica, Montenegro</sub> |
+| 929 | [Sergey](https://github.com/ssvRuby) <sub>&#64;ssvRuby</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 930 | [Sviatoslav Tvardovsky](https://github.com/Tvardovsky) <sub>&#64;Tvardovsky</sub> | **0** | 7 | <sub>Tivat, Montenegro</sub> |
+| 931 | [Marat Vataev](https://github.com/VatMart) <sub>&#64;VatMart</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 932 | [Vladislav Sheid](https://github.com/VladislavSheid) <sub>&#64;VladislavSheid</sub> | **0** | 7 | <sub>Budva, Montenegro</sub> |
+| 933 | [Ivan Borisov - Yomive](https://github.com/YOMIVE) <sub>&#64;YOMIVE</sub> | **0** | 7 | <sub>Montenegro</sub> |
+| 934 | [zakharova-e](https://github.com/zakharova-e) <sub>&#64;zakharova-e</sub> | **0** | 7 | <sub>Podgorica, Montenegro</sub> |
+| 935 | [6eh](https://github.com/6eh) <sub>&#64;6eh</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 936 | [Seleznev Lev](https://github.com/Aligatoree) <sub>&#64;Aligatoree</sub> | **0** | 6 | <sub>Herceg Novi, Montenegro</sub> |
+| 937 | [Andrija Martinovic](https://github.com/andrijamartinovic28-max) <sub>&#64;andrijamartinovic28-max</sub> | **0** | 6 | <sub>Montenegro/Cetinje</sub> |
+| 938 | [Dmytro Hrimov](https://github.com/dhrimov) <sub>&#64;dhrimov</sub> | **0** | 6 | <sub>Tivat, Montenegro</sub> |
+| 939 | [EagleSmart](https://github.com/EagleSmart) <sub>&#64;EagleSmart</sub> | **0** | 6 | <sub>Podgorica, Montenegro</sub> |
+| 940 | [Elena Danilina](https://github.com/elledanili) <sub>&#64;elledanili</sub> | **0** | 6 | <sub>Montenegro, Podgorica</sub> |
+| 941 | [Svetlana Ermakova](https://github.com/ermakovasn) <sub>&#64;ermakovasn</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 942 | [João Vitor](https://github.com/joaovitorpinhomartins) <sub>&#64;joaovitorpinhomartins</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 943 | [Ksenia Safronova](https://github.com/KseniaSafronova5) <sub>&#64;KseniaSafronova5</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 944 | [LubovLepekhina](https://github.com/LubovLepekhina) <sub>&#64;LubovLepekhina</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 945 | [LukaKulusic](https://github.com/LukaKulusic) <sub>&#64;LukaKulusic</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 946 | [Nikola Celebic](https://github.com/Needza) <sub>&#64;Needza</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 947 | [Nikola Milović](https://github.com/nikolamilovic1) <sub>&#64;nikolamilovic1</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 948 | [Stasa Bastrica](https://github.com/Orwellian94) <sub>&#64;Orwellian94</sub> | **0** | 6 | <sub>Podgorica, Montenegro</sub> |
+| 949 | [roulant](https://github.com/roulant) <sub>&#64;roulant</sub> | **0** | 6 | <sub>Montenegro</sub> |
+| 950 | [Aleksandr Strizhenok](https://github.com/Strizh108) <sub>&#64;Strizh108</sub> | **0** | 6 | <sub>Budva, Montenegro</sub> |
+| 951 | [Vanjamne](https://github.com/Vanjamne) <sub>&#64;Vanjamne</sub> | **0** | 6 | <sub>Podgorica, Montenegro</sub> |
+| 952 | [Miljan Marić](https://github.com/WickedM) <sub>&#64;WickedM</sub> | **0** | 6 | <sub>Kotor/Montenegro</sub> |
+| 953 | [Rubi](https://github.com/4NR0) <sub>&#64;4NR0</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 954 | [Aleksandar Koprivica](https://github.com/akoprivica) <sub>&#64;akoprivica</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 955 | [Andrey Ledkov](https://github.com/aledkov) <sub>&#64;aledkov</sub> | **0** | 5 | <sub>Budva, Montenegro</sub> |
+| 956 | [Svetlana Ageeva](https://github.com/Alphyra) <sub>&#64;Alphyra</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 957 | [Alyasov Yan](https://github.com/alyasovyan) <sub>&#64;alyasovyan</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 958 | [Amar Helic](https://github.com/Ammcooo) <sub>&#64;Ammcooo</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 959 | [Andrej Planić](https://github.com/AndrejPlanic) <sub>&#64;AndrejPlanic</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 960 | [Antonije Tadic](https://github.com/antonije123) <sub>&#64;antonije123</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 961 | [Armin Pajević](https://github.com/apajevic) <sub>&#64;apajevic</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 962 | [Božidar Vojinović](https://github.com/Bozii7) <sub>&#64;Bozii7</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 963 | [CDG.Axel](https://github.com/CDG-Axel) <sub>&#64;CDG-Axel</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 964 | [Elena Smirnova](https://github.com/ElenaAnalyst) <sub>&#64;ElenaAnalyst</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 965 | [Roman Stepanov](https://github.com/Fendorka) <sub>&#64;Fendorka</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 966 | [Mykhailo Levytskyi](https://github.com/ilion2221) <sub>&#64;ilion2221</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 967 | [knezivan](https://github.com/knezivan) <sub>&#64;knezivan</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 968 | [Lev Shkatov](https://github.com/levshkatov) <sub>&#64;levshkatov</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 969 | [Maxim Dudich](https://github.com/MDudich) <sub>&#64;MDudich</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 970 | [Nick](https://github.com/NickBadot) <sub>&#64;NickBadot</sub> | **0** | 5 | <sub>Podgorica, Montenegro</sub> |
+| 971 | [Yurii Pasternak](https://github.com/pastrn) <sub>&#64;pastrn</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 972 | [Paulo Garcia](https://github.com/Paulocgarcia) <sub>&#64;Paulocgarcia</sub> | **0** | 5 | <sub>Montenegro R/S</sub> |
+| 973 | [Igor Lerinc](https://github.com/pishiepow) <sub>&#64;pishiepow</sub> | **0** | 5 | <sub>Bar, Montenegro</sub> |
+| 974 | [RwFrame](https://github.com/rwframe1) <sub>&#64;rwframe1</sub> | **0** | 5 | <sub>Montenegro, Lushtica Bay</sub> |
+| 975 | [Sergej Pejovic](https://github.com/sergejpejovic) <sub>&#64;sergejpejovic</sub> | **0** | 5 | <sub>Podgorica, Montenegro</sub> |
+| 976 | [shumutun](https://github.com/shumutun) <sub>&#64;shumutun</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 977 | [Stanislav Koniaev](https://github.com/stasadeus) <sub>&#64;stasadeus</sub> | **0** | 5 | <sub>Bar, Montenegro</sub> |
+| 978 | [Vitaliy](https://github.com/victorjulyin) <sub>&#64;victorjulyin</sub> | **0** | 5 | <sub>Kotor, Montenegro</sub> |
+| 979 | [Viktor Lakcevic](https://github.com/WiksonCode) <sub>&#64;WiksonCode</sub> | **0** | 5 | <sub>Montenegro</sub> |
+| 980 | [Sophia Tupareva](https://github.com/8Sophikoshka8) <sub>&#64;8Sophikoshka8</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 981 | [Alter-Victor](https://github.com/alter-victor) <sub>&#64;alter-victor</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
+| 982 | [Andrei Tsupko](https://github.com/andrey962) <sub>&#64;andrey962</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 983 | [Artem Shyianov](https://github.com/artemshyianov) <sub>&#64;artemshyianov</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 984 | [Emir Yılmazer](https://github.com/benemiryilmazer) <sub>&#64;benemiryilmazer</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
+| 985 | [bltzrrr](https://github.com/bltzrrr) <sub>&#64;bltzrrr</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
+| 986 | [Igor Cherlenyak](https://github.com/chewarer) <sub>&#64;chewarer</sub> | **0** | 4 | <sub>Montenegro, Budva</sub> |
+| 987 | [Chinaev Rustem](https://github.com/chinaevrr) <sub>&#64;chinaevrr</sub> | **0** | 4 | <sub>Montenegro, Herceg-Novi</sub> |
+| 988 | [Boris](https://github.com/chmaka) <sub>&#64;chmaka</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 989 | [Igor Razvalov](https://github.com/Cosmosquad) <sub>&#64;Cosmosquad</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
+| 990 | [Dalibor Ranković](https://github.com/d-rankovic-un1) <sub>&#64;d-rankovic-un1</sub> | **0** | 4 | <sub>Herceg-Novi, Montenegro</sub> |
+| 991 | [Dino Hot](https://github.com/d1noHot1) <sub>&#64;d1noHot1</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
+| 992 | [Dragan Doncic](https://github.com/Dado211207) <sub>&#64;Dado211207</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 993 | [Danil](https://github.com/DanilChenikov) <sub>&#64;DanilChenikov</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 994 | [Roman](https://github.com/darkloned) <sub>&#64;darkloned</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 995 | [DeSource Labs Admin](https://github.com/desourcelabs) <sub>&#64;desourcelabs</sub> | **0** | 4 | <sub>Budva, Montenegro</sub> |
+| 996 | [Dmitry Kuleshov](https://github.com/eczex) <sub>&#64;eczex</sub> | **0** | 4 | <sub>Montenegro</sub> |
+| 997 | [eksponens](https://github.com/eksponens) <sub>&#64;eksponens</sub> | **0** | 4 | <sub>Herceg Novi, Montenegro</sub> |
+| 998 | [bigfella](https://github.com/goodfella-afk) <sub>&#64;goodfella-afk</sub> | **0** | 4 | <sub>Montenegro, Podgorica</sub> |
+| 999 | [Milos Kankaras](https://github.com/hugohome11) <sub>&#64;hugohome11</sub> | **0** | 4 | <sub>Podgorica, Montenegro</sub> |
+| 1000 | [api](https://github.com/ibookhotel) <sub>&#64;ibookhotel</sub> | **0** | 4 | <sub>Bar, Montenegro</sub> |
 
 </details>
 
@@ -1666,12 +1666,12 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Podgorica | 191 | ████████ | #7 <a href="https://github.com/LukaDut7">&#64;LukaDut7</a> |
+| Podgorica | 193 | ████████ | #7 <a href="https://github.com/LukaDut7">&#64;LukaDut7</a> |
 | Budva | 67 | ██▊ | #17 <a href="https://github.com/vovkasm">&#64;vovkasm</a> |
-| Bar | 42 | █▊ | #8 <a href="https://github.com/YuriiMotov">&#64;YuriiMotov</a> |
-| Herceg Novi | 23 | █ | #50 <a href="https://github.com/VoVaVc">&#64;VoVaVc</a> |
+| Bar | 43 | █▊ | #8 <a href="https://github.com/YuriiMotov">&#64;YuriiMotov</a> |
+| Herceg Novi | 21 | ▉ | #50 <a href="https://github.com/VoVaVc">&#64;VoVaVc</a> |
 | Tivat | 16 | ▋ | #4 <a href="https://github.com/Const-me">&#64;Const-me</a> |
-| Kotor | 7 | ▎ | #77 <a href="https://github.com/krstopro">&#64;krstopro</a> |
+| Kotor | 8 | ▍ | #77 <a href="https://github.com/krstopro">&#64;krstopro</a> |
 | Nikšić | 6 | ▎ | #56 <a href="https://github.com/Doder">&#64;Doder</a> |
 | Niksic | 5 | ▎ | #370 <a href="https://github.com/Milos97">&#64;Milos97</a> |
 | Herceg-Novi | 5 | ▎ | #545 <a href="https://github.com/lucic88">&#64;lucic88</a> |

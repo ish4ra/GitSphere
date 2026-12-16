@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Mayrambek21"><img src="https://avatars.githubusercontent.com/u/100143453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mayrambek21"><b>Mayrambek21</b></a><br><sub>&#64;Mayrambek21</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">1</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/hellohelldar"><img src="https://avatars.githubusercontent.com/u/61784200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellohelldar"><b>Eldar Azamatov</b></a><br><sub>&#64;hellohelldar</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">17</td>
+<td><sub>Kyrgyzstan, Bishkek</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soffokl"><b>Dmitry Shihovtsev</b></a><br><sub>&#64;soffokl</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">34</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/hellohelldar"><img src="https://avatars.githubusercontent.com/u/61784200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellohelldar"><b>Eldar Azamatov</b></a><br><sub>&#64;hellohelldar</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">17</td>
-<td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,415 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,500 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

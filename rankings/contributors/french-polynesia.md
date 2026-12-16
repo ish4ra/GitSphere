@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/N1coc4colA"><img src="https://avatars.githubusercontent.com/u/50690360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1coc4colA"><b>N1coc4colA</b></a><br><sub>&#64;N1coc4colA · 20 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">332</td>
+<td align="right"><b>337</b></td>
+<td align="right">313</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">2</td>

@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways-bot"><b>Androz2091/discord-giveaways-bot</b></a><br><sub>🎁Giveways Bot using the discord-giveaways package</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 431</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 431</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/messsimo"><img src="https://avatars.githubusercontent.com/u/163902601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/messsimo"><b>Daniel Mihai</b></a><br><sub>&#64;messsimo</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">33</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/gvvynplaine"><img src="https://avatars.githubusercontent.com/u/42943189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvvynplaine"><b>Roman</b></a><br><sub>&#64;gvvynplaine</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">492</td>
 <td><sub>Moldova, Tiraspol</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ywxig"><b>Ywxig</b></a><br><sub>&#64;Ywxig</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">23</td>
 <td><sub>Moldova Chisinau</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/bearanatolie"><img src="https://avatars.githubusercontent.com/u/87628551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearanatolie"><b>Anatolie Ursu</b></a><br><sub>&#64;bearanatolie</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">69</td>
 <td><sub>ulmu, laloveni, Moldova</sub></td>
 </tr>
@@ -255,59 +255,59 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/dumkaguv"><img src="https://avatars.githubusercontent.com/u/68027431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumkaguv"><b>Dmitrii</b></a><br><sub>&#64;dumkaguv</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">31</td>
-<td><sub>Moldova, Chisinau</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/rurre"><img src="https://avatars.githubusercontent.com/u/16716633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rurre"><b>rurre</b></a><br><sub>&#64;rurre</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">31</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
+<td align="right">35</td>
+<td><a href="https://github.com/dumkaguv"><img src="https://avatars.githubusercontent.com/u/68027431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumkaguv"><b>Dmitrii</b></a><br><sub>&#64;dumkaguv</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">31</td>
+<td><sub>Moldova, Chisinau</sub></td>
+</tr>
+<tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Zyqsempai"><img src="https://avatars.githubusercontent.com/u/6720551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zyqsempai"><b>Boris Popovschi</b></a><br><sub>&#64;Zyqsempai</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">78</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/stefanpopa"><img src="https://avatars.githubusercontent.com/u/2547023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanpopa"><b>Stefan Popa</b></a><br><sub>&#64;stefanpopa</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">1</td>
-<td><sub>Chișinău, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/Grigore147"><img src="https://avatars.githubusercontent.com/u/574469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grigore147"><b>Grigore Dutcovici</b></a><br><sub>&#64;Grigore147</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">71</td>
-<td><sub>Chisinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/abereghici"><img src="https://avatars.githubusercontent.com/u/6989817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abereghici"><b>Alexandru Bereghici</b></a><br><sub>&#64;abereghici</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">17</td>
 <td><sub>Chisinau, Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">38</td>
+<td><a href="https://github.com/stefanpopa"><img src="https://avatars.githubusercontent.com/u/2547023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanpopa"><b>Stefan Popa</b></a><br><sub>&#64;stefanpopa</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">1</td>
+<td><sub>Chișinău, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aragas"><b>Vitalii Mikhailov</b></a><br><sub>&#64;Aragas</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">92</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/maximmasiutin"><img src="https://avatars.githubusercontent.com/u/25011752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximmasiutin"><b>Maxim Masiutin</b></a><br><sub>&#64;maximmasiutin</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">88</td>
 <td><sub>Chisinau, Republic of Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/Grigore147"><img src="https://avatars.githubusercontent.com/u/574469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grigore147"><b>Grigore Dutcovici</b></a><br><sub>&#64;Grigore147</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">71</td>
+<td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

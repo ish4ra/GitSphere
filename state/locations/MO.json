@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:49:32.075Z",
 "terms": {"count":16,"fingerprint":"16:a63d1537"},
-"termIndex": 1,
-"specIndex": 1,
-"active": {"term":"Macau","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T13:44:48.573Z","stats":{"pages":1}},
+"termIndex": 4,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":54,"accounts":1501},
-"updatedAt": "2026-12-15T13:44:48.573Z"
+"stats": {"requests":84,"pages":60,"accounts":1554},
+"updatedAt": "2026-12-16T06:14:38.080Z"
 }
