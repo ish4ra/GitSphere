@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 166</sub> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 167</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>166</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–166
+### Ranks 101–167
 
 <details>
-<summary><b>Ranks 101–166</b></summary>
+<summary><b>Ranks 101–167</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -977,29 +977,30 @@
 | 141 | [Ömer](https://github.com/Sentiax) <sub>&#64;Sentiax</sub> | **5** | 3 | 0 | 0 | 1 |
 | 142 | [Isaac Rabin](https://github.com/Isaac-Rabin) <sub>&#64;Isaac-Rabin</sub> | **5** | 2 | 0 | 0 | 0 |
 | 143 | [Yousuf](https://github.com/yousuf1sg) <sub>&#64;yousuf1sg</sub> | **5** | 0 | 0 | 0 | 0 |
-| 144 | [Mariam AlJamea](https://github.com/Maryom) <sub>&#64;Maryom</sub> | **4** | 2 | 0 | 0 | 0 |
-| 145 | [Hamad AlGhanim](https://github.com/Dreamersoul) <sub>&#64;Dreamersoul</sub> | **4** | 0 | 0 | 0 | 3 |
-| 146 | [catlomao](https://github.com/catlomao) <sub>&#64;catlomao</sub> | **3** | 2 | 0 | 0 | 0 |
-| 147 | [Hesham Al Nukhailan](https://github.com/HeshamALN) <sub>&#64;HeshamALN</sub> | **3** | 1 | 0 | 0 | 0 |
-| 148 | [Hessah Alhamadi](https://github.com/Hessah95) <sub>&#64;Hessah95</sub> | **3** | 0 | 0 | 0 | 3 |
-| 149 | [Abduallah El-Khodary](https://github.com/abdullahcodee) <sub>&#64;abdullahcodee</sub> | **3** | 0 | 0 | 0 | 0 |
-| 150 | [Think Android](https://github.com/Rajnish23) <sub>&#64;Rajnish23</sub> | **2** | 1 | 0 | 0 | 0 |
-| 151 | [Abdullah Ajmal](https://github.com/abwho0) <sub>&#64;abwho0</sub> | **2** | 1 | 0 | 0 | 0 |
-| 152 | [Fawaz Naouchi](https://github.com/FNaouchi) <sub>&#64;FNaouchi</sub> | **2** | 1 | 0 | 0 | 0 |
-| 153 | [Saleh Ghaleb](https://github.com/sghaleb) <sub>&#64;sghaleb</sub> | **2** | 1 | 0 | 0 | 0 |
-| 154 | [Wadih Hannouch](https://github.com/wadihhannouch) <sub>&#64;wadihhannouch</sub> | **2** | 1 | 0 | 0 | 0 |
-| 155 | [Abdullah Al Mashmoum](https://github.com/kuwaitbinary) <sub>&#64;kuwaitbinary</sub> | **2** | 0 | 0 | 0 | 1 |
-| 156 | [Bashar Al-Abdulhadi](https://github.com/Bashar) <sub>&#64;Bashar</sub> | **2** | 0 | 1 | 0 | 0 |
-| 157 | [ahmedAlqasapy](https://github.com/Ahmed-Alqasapy) <sub>&#64;Ahmed-Alqasapy</sub> | **2** | 0 | 0 | 0 | 0 |
-| 158 | [Adnan-Kanakri](https://github.com/Adnan-Kanakri) <sub>&#64;Adnan-Kanakri</sub> | **2** | 0 | 0 | 0 | 0 |
-| 159 | [Mohammad Alfailakawi](https://github.com/m2kio) <sub>&#64;m2kio</sub> | **1** | 1 | 0 | 0 | 0 |
-| 160 | [Hassan Yousuf](https://github.com/hassanyousufx) <sub>&#64;hassanyousufx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [Adnan Ebrahimi](https://github.com/adnanebrahimi) <sub>&#64;adnanebrahimi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [Abdulghaphor Hajjieh](https://github.com/abdulghaphor) <sub>&#64;abdulghaphor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [uzair inshallah](https://github.com/Uzairinshallah) <sub>&#64;Uzairinshallah</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [sangeet bargotra](https://github.com/sanngeet) <sub>&#64;sanngeet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Kareem Elbayaa](https://github.com/kareemelbayaa) <sub>&#64;kareemelbayaa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [Qaiss Dashti](https://github.com/qaissdashti) <sub>&#64;qaissdashti</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Abdulmohsen Alkhamees](https://github.com/vaygeth89) <sub>&#64;vaygeth89</sub> | **4** | 4 | 0 | 0 | 0 |
+| 145 | [Mariam AlJamea](https://github.com/Maryom) <sub>&#64;Maryom</sub> | **4** | 2 | 0 | 0 | 0 |
+| 146 | [Hamad AlGhanim](https://github.com/Dreamersoul) <sub>&#64;Dreamersoul</sub> | **4** | 0 | 0 | 0 | 3 |
+| 147 | [catlomao](https://github.com/catlomao) <sub>&#64;catlomao</sub> | **3** | 2 | 0 | 0 | 0 |
+| 148 | [Hesham Al Nukhailan](https://github.com/HeshamALN) <sub>&#64;HeshamALN</sub> | **3** | 1 | 0 | 0 | 0 |
+| 149 | [Hessah Alhamadi](https://github.com/Hessah95) <sub>&#64;Hessah95</sub> | **3** | 0 | 0 | 0 | 3 |
+| 150 | [Abduallah El-Khodary](https://github.com/abdullahcodee) <sub>&#64;abdullahcodee</sub> | **3** | 0 | 0 | 0 | 0 |
+| 151 | [Think Android](https://github.com/Rajnish23) <sub>&#64;Rajnish23</sub> | **2** | 1 | 0 | 0 | 0 |
+| 152 | [Abdullah Ajmal](https://github.com/abwho0) <sub>&#64;abwho0</sub> | **2** | 1 | 0 | 0 | 0 |
+| 153 | [Fawaz Naouchi](https://github.com/FNaouchi) <sub>&#64;FNaouchi</sub> | **2** | 1 | 0 | 0 | 0 |
+| 154 | [Saleh Ghaleb](https://github.com/sghaleb) <sub>&#64;sghaleb</sub> | **2** | 1 | 0 | 0 | 0 |
+| 155 | [Wadih Hannouch](https://github.com/wadihhannouch) <sub>&#64;wadihhannouch</sub> | **2** | 1 | 0 | 0 | 0 |
+| 156 | [Abdullah Al Mashmoum](https://github.com/kuwaitbinary) <sub>&#64;kuwaitbinary</sub> | **2** | 0 | 0 | 0 | 1 |
+| 157 | [Bashar Al-Abdulhadi](https://github.com/Bashar) <sub>&#64;Bashar</sub> | **2** | 0 | 1 | 0 | 0 |
+| 158 | [ahmedAlqasapy](https://github.com/Ahmed-Alqasapy) <sub>&#64;Ahmed-Alqasapy</sub> | **2** | 0 | 0 | 0 | 0 |
+| 159 | [Adnan-Kanakri](https://github.com/Adnan-Kanakri) <sub>&#64;Adnan-Kanakri</sub> | **2** | 0 | 0 | 0 | 0 |
+| 160 | [Mohammad Alfailakawi](https://github.com/m2kio) <sub>&#64;m2kio</sub> | **1** | 1 | 0 | 0 | 0 |
+| 161 | [Hassan Yousuf](https://github.com/hassanyousufx) <sub>&#64;hassanyousufx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [Adnan Ebrahimi](https://github.com/adnanebrahimi) <sub>&#64;adnanebrahimi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [Abdulghaphor Hajjieh](https://github.com/abdulghaphor) <sub>&#64;abdulghaphor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [uzair inshallah](https://github.com/Uzairinshallah) <sub>&#64;Uzairinshallah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [sangeet bargotra](https://github.com/sanngeet) <sub>&#64;sanngeet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Kareem Elbayaa](https://github.com/kareemelbayaa) <sub>&#64;kareemelbayaa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [Qaiss Dashti](https://github.com/qaissdashti) <sub>&#64;qaissdashti</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1062,7 +1063,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 249 of 1,300 discovered developers (1,051 awaiting measurement).
+- **Measured:** 252 of 1,300 discovered developers (1,048 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

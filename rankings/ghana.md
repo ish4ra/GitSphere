@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 801</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,100 +626,100 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/seths10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seths10/Quotes-Generator"><b>seths10/Quotes-Generator</b></a><br><sub>website for generating random quotes</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">113</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/InventoryDesktopFlutterApp"><b>iamEtornam/InventoryDesktopFlutterApp</b></a><br><sub>Implementation of Flutter Desktop Application</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
+<td><img src="https://github.com/malike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malike/elasticsearch-report-engine"><b>malike/elasticsearch-report-engine</b></a><br><sub>An Elasticsearch plugin to return query results as either PDF,HTML or CSV.</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">9</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/ideabag2"><b>mclintprojects/ideabag2</b></a><br><sub>Idea Bag 2 provides programmers of all proficiency levels ideas for pet projects to work on when they are looking to in…</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/elidotco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elidotco/CONTENT"><b>elidotco/CONTENT</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">13</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
+<td><img src="https://github.com/nodamu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodamu/sign-language-recogntion"><b>nodamu/sign-language-recogntion</b></a><br><sub>Cross platform sign language translation with mediapipe</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">6</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/samora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samora/ng-launchpad"><b>samora/ng-launchpad</b></a><br><sub>Opinionated kickstarter for Angular JS projects. Inspired by ngBoilerplate.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
+<td><img src="https://github.com/philkam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/philkam/AI_Personality-Prediction-System-Through-CV-Analysis"><b>philkam/AI&#95;Personality-Prediction-System-Through-CV-Analysis</b></a><br><sub>Job vacancies come with the need to manually go through numerous applications and CVs. We seek an effective way to shor…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">20</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/joeyboli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeyboli/RadioPlayer"><b>joeyboli/RadioPlayer</b></a><br><sub>HTML5 Internet Radio Web Player.</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">20</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/codeoverdoze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeoverdoze/cs-web-tech-legon"><b>codeoverdoze/cs-web-tech-legon</b></a><br><sub>This repo contains the teaching and study material for the CSCD311 (Web Design and Development) course at the Universit…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/kangah-codes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kangah-codes/bolt-react-native"><b>kangah-codes/bolt-react-native</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/nonydev27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nonydev27/knust-java-hub"><b>nonydev27/knust-java-hub</b></a><br><sub>All assignments, trials and whatsoever past questions and co are here.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Clifftech123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clifftech123/CliffTechYouTube"><b>Clifftech123/CliffTechYouTube</b></a><br><sub>CliffTech YouTube code repository! This is the one-stop destination for all the code snippets, projects, and tutorials…</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">16</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/ProjectMgtTool_Flutter_Desktop"><b>iamEtornam/ProjectMgtTool&#95;Flutter&#95;Desktop</b></a></td>
-<td align="right"><b>39</b></td>
-<td align="right">8</td>
+<td align="right">99</td>
+<td><img src="https://github.com/rexthecoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rexthecoder/Bamboo"><b>rexthecoder/Bamboo</b></a><br><sub>Utilities that make it easy and fast to build adaptive apps for mobile, web, and beyond with Flutter.</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/stylebender"><b>blackmann/stylebender</b></a><br><sub>No code style generator for fast moving indie web developers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/qbentil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qbentil/genuis-weather-app"><b>qbentil/genuis-weather-app</b></a></td>
-<td align="right"><b>38</b></td>
-<td align="right">7</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Folio"><b>thedumbtechguy/Folio</b></a><br><sub>A Page based navigation framework for Android with a simplified lifecycle and easy transition animations.</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">5</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/adzamkomladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adzamkomladev/nest-laze"><b>adzamkomladev/nest-laze</b></a><br><sub>Back-end API for Laze application. Features so far include Live chat, Project management, Profile management, User mana…</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Netcode-Hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Netcode-Hub/DemoMauiHybridJWTAuthenticationAndAuthorization"><b>Netcode-Hub/DemoMauiHybridJWTAuthenticationAndAuthorization</b></a><br><sub>.Net Maui Blazor Hybrid &#124; Role-Based JWT Authentication and Authorization using Web API with SQLite Database</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">9</td>
+<td><img src="https://github.com/Clifftech123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clifftech123/CliffTechYouTube"><b>Clifftech123/CliffTechYouTube</b></a><br><sub>CliffTech YouTube code repository! This is the one-stop destination for all the code snippets, projects, and tutorials…</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">16</td>
 <td>C#</td>
 </tr>
 </tbody>
@@ -728,25 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>18 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 1.7k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
-| Dart | 15 | ███████ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
-| TypeScript | 14 | ██████▋ | 2.6k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
-| PHP | 10 | ████▊ | 1.4k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ███▊ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| Java | 8 | ███▊ | 860 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| Python | 7 | ███▎ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| C# | 4 | █▉ | 256 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
+| JavaScript | 18 | ████████ | 1.8k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| Dart | 15 | ██████▋ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
+| TypeScript | 12 | █████▍ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
+| PHP | 10 | ████▌ | 1.4k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
+| No language detected | 8 | ███▌ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| Java | 8 | ███▌ | 870 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| Python | 7 | ███▏ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
+| C++ | 3 | █▍ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Go | 3 | █▍ | 317 | #28 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| C# | 3 | █▍ | 219 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | CSS | 3 | █▍ | 197 | #43 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
-| C++ | 2 | █ | 351 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| HTML | 2 | █ | 180 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
-| Rust | 2 | █ | 149 | #42 <a href="https://github.com/1mrnewton/cutlass">1mrnewton/cutlass</a> |
+| HTML | 2 | ▉ | 180 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
+| Jupyter Notebook | 2 | ▉ | 149 | #38 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
+| Rust | 2 | ▉ | 149 | #42 <a href="https://github.com/1mrnewton/cutlass">1mrnewton/cutlass</a> |
 | Lua | 1 | ▌ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
-| Jupyter Notebook | 1 | ▌ | 106 | #38 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Shell | 1 | ▌ | 90 | #51 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Crystal | 1 | ▌ | 57 | #72 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
 | HCL | 1 | ▌ | 53 | #80 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |
@@ -758,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 37 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 39 stars; 150 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

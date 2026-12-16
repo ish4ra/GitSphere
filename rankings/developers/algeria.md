@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,21 +747,21 @@
 | 113 | [BAHRI Abdelhak](https://github.com/Abdelhak-Bahri) <sub>&#64;Abdelhak-Bahri</sub> | **142** | 73 | <sub>Algiers</sub> |
 | 114 | [Abderaouf Louggani](https://github.com/rx0f) <sub>&#64;rx0f</sub> | **141** | 22 | <sub>Bouira, Algeria</sub> |
 | 115 | [Boucenna Chiraz](https://github.com/Chiraz-hub) <sub>&#64;Chiraz-hub</sub> | **140** | 13 | <sub>Alger, Algeria</sub> |
-| 116 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **139** | 118 | <sub>Algeria</sub> |
-| 117 | [Mohammed Benotmane](https://github.com/Mohammed-Benotmane) <sub>&#64;Mohammed-Benotmane</sub> | **139** | 52 | <sub>Oran,Algeria</sub> |
-| 118 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
-| 119 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **139** | 5 | <sub>Algeria</sub> |
+| 116 | [Mohammed Benotmane](https://github.com/Mohammed-Benotmane) <sub>&#64;Mohammed-Benotmane</sub> | **139** | 52 | <sub>Oran,Algeria</sub> |
+| 117 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
+| 118 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **139** | 5 | <sub>Algeria</sub> |
+| 119 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **138** | 118 | <sub>Algeria</sub> |
 | 120 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **136** | 43 | <sub>Algeria/Oran</sub> |
-| 121 | [Rafa Houssam](https://github.com/rafa-houssam) <sub>&#64;rafa-houssam</sub> | **135** | 29 | <sub>Algeria</sub> |
-| 122 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
-| 123 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **133** | 60 | <sub>Algeria</sub> |
-| 124 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **133** | 16 | <sub>Algiers, Algeria</sub> |
-| 125 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **133** | 5 | <sub>Bejaia - Algeria</sub> |
-| 126 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **132** | 26 | <sub>algeria</sub> |
-| 127 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **132** | 24 | <sub>Algiers</sub> |
-| 128 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **129** | 84 | <sub>Algiers</sub> |
-| 129 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
-| 130 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
+| 121 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
+| 122 | [Rafa Houssam](https://github.com/rafa-houssam) <sub>&#64;rafa-houssam</sub> | **134** | 29 | <sub>Algeria</sub> |
+| 123 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **134** | 16 | <sub>Algiers, Algeria</sub> |
+| 124 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **133** | 60 | <sub>Algeria</sub> |
+| 125 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **132** | 24 | <sub>Algiers</sub> |
+| 126 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **132** | 5 | <sub>Bejaia - Algeria</sub> |
+| 127 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **131** | 26 | <sub>algeria</sub> |
+| 128 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **130** | 49 | <sub>Algiers, Algeria</sub> |
+| 129 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **129** | 84 | <sub>Algiers</sub> |
+| 130 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
 | 131 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **129** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
 | 132 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **125** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
 | 133 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **125** | 7 | <sub>Algerie</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Algiers | 119 | ████████ | #3 <a href="https://github.com/Manisso">&#64;Manisso</a> |
-| Oran | 37 | ██▌ | #117 <a href="https://github.com/Mohammed-Benotmane">&#64;Mohammed-Benotmane</a> |
+| Oran | 37 | ██▌ | #116 <a href="https://github.com/Mohammed-Benotmane">&#64;Mohammed-Benotmane</a> |
 | Setif | 13 | ▉ | #112 <a href="https://github.com/DinaTaklit">&#64;DinaTaklit</a> |
 | Constantine | 12 | ▊ | #21 <a href="https://github.com/nacerkraa">&#64;nacerkraa</a> |
 | Bejaia | 12 | ▊ | #98 <a href="https://github.com/mondher0">&#64;mondher0</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,643 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,681 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

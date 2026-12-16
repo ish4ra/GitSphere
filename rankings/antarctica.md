@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/cryptostorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptostorm/cryptostorm_client_configuration_files"><b>cryptostorm/cryptostorm&#95;client&#95;configuration&#95;files</b></a><br><sub>cryptostorm client configs</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">55</td>
 <td>—</td>
 </tr>

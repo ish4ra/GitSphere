@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,38 +668,38 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Apakottur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Apakottur/unref"><b>Apakottur/unref</b></a><br><sub>An extremely fast Python dead code finder, written in Rust.</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend-next"><b>penguin-statistics/backend-next</b></a><br><sub>The refactored Penguin Statistics v3 Backend. Built with Go, fiber, bun and go.uber.org/fx. Uses NATS as MQ and Redis a…</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/linenoise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linenoise/asemica"><b>linenoise/asemica</b></a><br><sub>An asemic Markov-chained cipher</sub></td>
 <td align="right"><b>201</b></td>
-<td align="right">16</td>
+<td align="right">15</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
+<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/flother.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flother/spreet"><b>flother/spreet</b></a><br><sub>Create a spritesheet from a set of SVG images</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">13</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Apakottur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Apakottur/unref"><b>Apakottur/unref</b></a><br><sub>An extremely fast Python dead code finder, written in Rust.</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">5</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/thordursk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thordursk/gauge-ui"><b>thordursk/gauge-ui</b></a><br><sub>Composable SVG gauges for React, distributed as a shadcn registry.</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -744,7 +744,7 @@
 | C++ | 4 | █▉ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
 | Clojure | 3 | █▍ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
 | HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
-| Rust | 3 | █▍ | 722 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
+| Rust | 3 | █▍ | 728 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
 | Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.9k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
 | Java | 2 | █ | 426 | #79 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
@@ -757,7 +757,7 @@
 | Solidity | 1 | ▌ | 243 | #76 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
 | Jupyter Notebook | 1 | ▌ | 223 | #82 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #88 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
-| Perl | 1 | ▌ | 201 | #94 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
+| Perl | 1 | ▌ | 201 | #95 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
 
 </details>
 

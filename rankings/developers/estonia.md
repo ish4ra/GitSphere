@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,30 +486,30 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siim"><b>Siim Haugas</b></a><br><sub>&#64;Siim</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">65</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrii-bodnar"><b>Andrii Bodnar</b></a><br><sub>&#64;andrii-bodnar</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">43</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/mrzslr"><img src="https://avatars.githubusercontent.com/u/5070181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrzslr"><b>MohammadReza Salari</b></a><br><sub>&#64;mrzslr</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">32</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/lkraav"><img src="https://avatars.githubusercontent.com/u/147228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lkraav"><b>Leho Kraav</b></a><br><sub>&#64;lkraav</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">106</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/Siim"><img src="https://avatars.githubusercontent.com/u/44247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siim"><b>Siim Haugas</b></a><br><sub>&#64;Siim</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">64</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -785,7 +785,7 @@
 | 151 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
 | 152 | [Kaido Järvemets](https://github.com/Kaidja) <sub>&#64;Kaidja</sub> | **72** | 17 | <sub>Estonia</sub> |
 | 153 | [Mike Hoolehan](https://github.com/ilikerobots) <sub>&#64;ilikerobots</sub> | **71** | 81 | <sub>Tallinn, Estonia</sub> |
-| 154 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **70** | 47 | <sub>Tallinn</sub> |
+| 154 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **71** | 47 | <sub>Tallinn</sub> |
 | 155 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 32 | <sub>Tallinn, Estonia</sub> |
 | 156 | [Priit Kallas](https://github.com/kallaspriit) <sub>&#64;kallaspriit</sub> | **68** | 111 | <sub>Tartu, Estonia</sub> |
 | 157 | [Anton Siniorg](https://github.com/speedupmate) <sub>&#64;speedupmate</sub> | **68** | 67 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,607 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,661 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

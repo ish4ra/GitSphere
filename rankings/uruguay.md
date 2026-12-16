@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/ppazos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppazos/cabolabs-ehrserver"><b>ppazos/cabolabs-ehrserver</b></a><br><sub>Open platform to manage and share standardized clinical data, designed by &#64;ppazos at CaboLabs Health Informatics.</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">113</td>
 <td>Groovy</td>
 </tr>
@@ -751,7 +751,7 @@
 | PHP | 1 | ▍ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
 | Pascal | 1 | ▍ | 476 | #28 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
 | Perl | 1 | ▍ | 257 | #54 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
-| Groovy | 1 | ▍ | 208 | #68 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
+| Groovy | 1 | ▍ | 209 | #68 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
 | Assembly | 1 | ▍ | 192 | #75 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
 | SCSS | 1 | ▍ | 190 | #76 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |
 | Objective-C | 1 | ▍ | 182 | #78 <a href="https://github.com/jeremangnr/JNKeychain">jeremangnr/JNKeychain</a> |

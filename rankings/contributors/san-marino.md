@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/N1K0232"><img src="https://avatars.githubusercontent.com/u/60029977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1K0232"><b>Nico</b></a><br><sub>&#64;N1K0232 · 12 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/mirkoleardini"><img src="https://avatars.githubusercontent.com/u/42940511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirkoleardini"><b>Mirko Leardini</b></a><br><sub>&#64;mirkoleardini · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -304,7 +295,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/sarpatil"><img src="https://avatars.githubusercontent.com/u/296710475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarpatil"><b>sarpatil</b></a><br><sub>&#64;sarpatil · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/GioeEng"><img src="https://avatars.githubusercontent.com/u/87013463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GioeEng"><b>GioeEng</b></a><br><sub>&#64;GioeEng · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Goddari"><img src="https://avatars.githubusercontent.com/u/135111290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goddari"><b>Carlo Martone</b></a><br><sub>&#64;Goddari · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -331,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/thomasrenzini"><img src="https://avatars.githubusercontent.com/u/182883989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasrenzini"><b>Thomas Renzini</b></a><br><sub>&#64;thomasrenzini · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -340,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/gennaris"><img src="https://avatars.githubusercontent.com/u/43071148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gennaris"><b>Simone Gennari</b></a><br><sub>&#64;gennaris · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -349,7 +340,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/AleRiccardi"><img src="https://avatars.githubusercontent.com/u/9944310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleRiccardi"><b>Alessandro Riccardi</b></a><br><sub>&#64;AleRiccardi · 32 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/maximtchmil"><img src="https://avatars.githubusercontent.com/u/94842267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximtchmil"><b>STIMA</b></a><br><sub>&#64;maximtchmil · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/massimo-venturini"><img src="https://avatars.githubusercontent.com/u/76160773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/massimo-venturini"><b>Massimo Venturini</b></a><br><sub>&#64;massimo-venturini · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
@@ -376,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/agavss"><img src="https://avatars.githubusercontent.com/u/9753429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agavss"><b>Andrea Cecchini</b></a><br><sub>&#64;agavss · 4 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/3N37"><img src="https://avatars.githubusercontent.com/u/49634356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3N37"><b>frank</b></a><br><sub>&#64;3N37 · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -394,7 +385,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/simonefalcini"><img src="https://avatars.githubusercontent.com/u/1196854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonefalcini"><b>Simone</b></a><br><sub>&#64;simonefalcini · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -403,7 +394,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/andreaventuri"><img src="https://avatars.githubusercontent.com/u/1456430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreaventuri"><b>Andrea</b></a><br><sub>&#64;andreaventuri · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/maxmonterumisi"><img src="https://avatars.githubusercontent.com/u/19281332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxmonterumisi"><b>Max Monterumisi</b></a><br><sub>&#64;maxmonterumisi · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -421,13 +412,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/nicorsm"><img src="https://avatars.githubusercontent.com/u/2906234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicorsm"><b>Nicola Giancecchi</b></a><br><sub>&#64;nicorsm · 35 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/N1K0232"><img src="https://avatars.githubusercontent.com/u/60029977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1K0232"><b>Nico</b></a><br><sub>&#64;N1K0232 · 12 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -562,8 +562,8 @@
 | 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
 | 5 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #13 |
 | 6 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #18 |
-| 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #31 |
-| 8 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #33 |
+| 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #30 |
+| 8 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #32 |
 | 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **2** | #5 |
 | 10 | [Salugea](https://github.com/salugea) <sub>&#64;salugea</sub> | **2** | #27 |
 
@@ -590,9 +590,9 @@
 | 🥈 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **8** | #26 |
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
 | 4 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **4** | #3 |
-| 5 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **2** | #36 |
-| 6 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #42 |
-| 7 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #44 |
+| 5 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **2** | #35 |
+| 6 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #41 |
+| 7 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #43 |
 | 8 | [Andrea Fabbri](https://github.com/andreafabbri97) <sub>&#64;andreafabbri97</sub> | **1** | #2 |
 | 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **1** | #5 |
 | 10 | [dodo](https://github.com/damiandominella) <sub>&#64;damiandominella</sub> | **1** | #14 |

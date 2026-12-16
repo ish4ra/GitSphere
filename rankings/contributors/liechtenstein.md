@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 97</sub> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 99</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>97</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/RedBlueCrown"><img src="https://avatars.githubusercontent.com/u/174655627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedBlueCrown"><b>MaGra</b></a><br><sub>&#64;RedBlueCrown · 0 followers</sub></td>
+<td><a href="https://github.com/markussprenger-plugin-engineering"><img src="https://avatars.githubusercontent.com/u/357760452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markussprenger-plugin-engineering"><b>Markus Sprenger</b></a><br><sub>&#64;markussprenger-plugin-engineering · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -890,6 +890,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/MikeGubser"><img src="https://avatars.githubusercontent.com/u/322018139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeGubser"><b>Mike</b></a><br><sub>&#64;MikeGubser · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/RedBlueCrown"><img src="https://avatars.githubusercontent.com/u/174655627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedBlueCrown"><b>MaGra</b></a><br><sub>&#64;RedBlueCrown · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/ThunderBiltz"><img src="https://avatars.githubusercontent.com/u/226541576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThunderBiltz"><b>雷喵嗷呜</b></a><br><sub>&#64;ThunderBiltz · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -960,7 +978,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 250 of 288 discovered developers (38 awaiting measurement).
+- **Measured:** 253 of 288 discovered developers (35 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

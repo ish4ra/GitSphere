@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -796,7 +796,7 @@
 | 162 | [Dimitrios Effrosynidis](https://github.com/Deffro) <sub>&#64;Deffro</sub> | **140** | 9 | <sub>Athens, Greece</sub> |
 | 163 | [Stavros Skamagkis](https://github.com/stavrossk) <sub>&#64;stavrossk</sub> | **139** | 311 | <sub>Thessaloniki, Greece</sub> |
 | 164 | [Evangelos Foutras](https://github.com/foutrelis) <sub>&#64;foutrelis</sub> | **138** | 6 | <sub>Athens, Greece</sub> |
-| 165 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **137** | 170 | <sub>Greece</sub> |
+| 165 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **137** | 171 | <sub>Greece</sub> |
 | 166 | [Theodoros Ploumis](https://github.com/theodorosploumis) <sub>&#64;theodorosploumis</sub> | **137** | 127 | <sub>Thessaloniki, Greece</sub> |
 | 167 | [Dimitrios Iracleous](https://github.com/iracleous) <sub>&#64;iracleous</sub> | **136** | 247 | <sub>Greece</sub> |
 | 168 | [Emmanouil Papadeas](https://github.com/OverloadedOrama) <sub>&#64;OverloadedOrama</sub> | **136** | 43 | <sub>Athens, Greece</sub> |
@@ -805,14 +805,14 @@
 | 171 | [George Raptis](https://github.com/georapbox) <sub>&#64;georapbox</sub> | **134** | 225 | <sub>Greece</sub> |
 | 172 | [George Stavrinos](https://github.com/gstavrinos) <sub>&#64;gstavrinos</sub> | **134** | 213 | <sub>Athens, Greece</sub> |
 | 173 | [Nikos Koukis](https://github.com/bergercookie) <sub>&#64;bergercookie</sub> | **134** | 197 | <sub>Thessaloniki, Greece</sub> |
-| 174 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **133** | 154 | <sub>Athens, Greece</sub> |
+| 174 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **134** | 154 | <sub>Athens, Greece</sub> |
 | 175 | [Efstathios Iosifidis, DVM, MSc](https://github.com/iosifidis) <sub>&#64;iosifidis</sub> | **133** | 84 | <sub>Thessaloniki, Greece</sub> |
 | 176 | [Nikolaos Passalis](https://github.com/passalis) <sub>&#64;passalis</sub> | **132** | 39 | <sub>Thessaloniki, Greece</sub> |
-| 177 | [Kleanthis Karamvasis](https://github.com/kleok) <sub>&#64;kleok</sub> | **131** | 23 | <sub>Athens, Greece</sub> |
-| 178 | [Paris Oplopoios](https://github.com/OFFTKP) <sub>&#64;OFFTKP</sub> | **131** | 11 | <sub>Greece</sub> |
-| 179 | [brightio](https://github.com/brightio) <sub>&#64;brightio</sub> | **131** | 6 | <sub>Greece</sub> |
-| 180 | [ΝΤΙΝΚΟΛΛΑΡΙ ΑΝΤΙ](https://github.com/Undisputed00x) <sub>&#64;Undisputed00x</sub> | **131** | 6 | <sub>🇬🇷 Greece</sub> |
-| 181 | [Foteini Savvidou](https://github.com/sfoteini) <sub>&#64;sfoteini</sub> | **130** | 31 | <sub>Greece</sub> |
+| 177 | [Paris Oplopoios](https://github.com/OFFTKP) <sub>&#64;OFFTKP</sub> | **132** | 11 | <sub>Greece</sub> |
+| 178 | [Foteini Savvidou](https://github.com/sfoteini) <sub>&#64;sfoteini</sub> | **131** | 31 | <sub>Greece</sub> |
+| 179 | [Kleanthis Karamvasis](https://github.com/kleok) <sub>&#64;kleok</sub> | **131** | 23 | <sub>Athens, Greece</sub> |
+| 180 | [brightio](https://github.com/brightio) <sub>&#64;brightio</sub> | **131** | 6 | <sub>Greece</sub> |
+| 181 | [Undisputed00x](https://github.com/Undisputed00x) <sub>&#64;Undisputed00x</sub> | **131** | 6 | <sub>🇬🇷 Greece</sub> |
 | 182 | [Angelos Tzotsos](https://github.com/kalxas) <sub>&#64;kalxas</sub> | **128** | 105 | <sub>Athens, Greece</sub> |
 | 183 | [Roi Peker](https://github.com/roipeker) <sub>&#64;roipeker</sub> | **128** | 63 | <sub>Buenos Aires &amp; Athens, Greece</sub> |
 | 184 | [Dimitris](https://github.com/Cranot) <sub>&#64;Cranot</sub> | **128** | 49 | <sub>Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,649 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 1,712 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

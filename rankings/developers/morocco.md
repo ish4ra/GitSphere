@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -871,15 +871,15 @@
 | 237 | [Hamza Mellahi 🇵🇸](https://github.com/hmellahi) <sub>&#64;hmellahi</sub> | **138** | 44 | <sub>Rabat</sub> |
 | 238 | [Mouataz Saadidi](https://github.com/M3ayz00) <sub>&#64;M3ayz00</sub> | **138** | 33 | <sub>Benguerir, Morocco</sub> |
 | 239 | [fatimazahraben-alla](https://github.com/fatimazahraben-alla) <sub>&#64;fatimazahraben-alla</sub> | **138** | 15 | <sub>Rabat, Morocco</sub> |
-| 240 | [KHALID EDAOUDI](https://github.com/khalid21456) <sub>&#64;khalid21456</sub> | **137** | 64 | <sub>Casablanca, Morocco</sub> |
-| 241 | [Mohammed Mehdi Boudir](https://github.com/mohammedmehdio) <sub>&#64;mohammedmehdio</sub> | **137** | 44 | <sub>Morocco</sub> |
-| 242 | [Rida Rakman](https://github.com/rrakman) <sub>&#64;rrakman</sub> | **137** | 26 | <sub>Morocco</sub> |
-| 243 | [Mohamed Anas Fikhi](https://github.com/anasfik) <sub>&#64;anasfik</sub> | **136** | 89 | <sub>Casablanca, Morocco</sub> |
-| 244 | [blalyassine](https://github.com/blalyassine) <sub>&#64;blalyassine</sub> | **136** | 89 | <sub>Maroc</sub> |
-| 245 | [y0ung&#95;dst](https://github.com/Y0ung-DST) <sub>&#64;Y0ung-DST</sub> | **136** | 34 | <sub>Morocco</sub> |
-| 246 | [Reda Elmarhouch](https://github.com/RedaElmar) <sub>&#64;RedaElmar</sub> | **135** | 93 | <sub>Rabat, Morocco</sub> |
-| 247 | [Bahae Eddine Halim](https://github.com/halimbahae) <sub>&#64;halimbahae</sub> | **135** | 66 | <sub>Rabat, Morocco</sub> |
-| 248 | [Yassin AJDI](https://github.com/YassinAJDI) <sub>&#64;YassinAJDI</sub> | **135** | 59 | <sub>Marrakech, Morocco</sub> |
+| 240 | [Mohammed Mehdi Boudir](https://github.com/mohammedmehdio) <sub>&#64;mohammedmehdio</sub> | **137** | 44 | <sub>Morocco</sub> |
+| 241 | [Rida Rakman](https://github.com/rrakman) <sub>&#64;rrakman</sub> | **137** | 26 | <sub>Morocco</sub> |
+| 242 | [Mohamed Anas Fikhi](https://github.com/anasfik) <sub>&#64;anasfik</sub> | **136** | 89 | <sub>Casablanca, Morocco</sub> |
+| 243 | [KHALID EDAOUDI](https://github.com/khalid21456) <sub>&#64;khalid21456</sub> | **136** | 64 | <sub>Casablanca, Morocco</sub> |
+| 244 | [y0ung&#95;dst](https://github.com/Y0ung-DST) <sub>&#64;Y0ung-DST</sub> | **136** | 34 | <sub>Morocco</sub> |
+| 245 | [blalyassine](https://github.com/blalyassine) <sub>&#64;blalyassine</sub> | **135** | 92 | <sub>Maroc</sub> |
+| 246 | [Bahae Eddine Halim](https://github.com/halimbahae) <sub>&#64;halimbahae</sub> | **135** | 66 | <sub>Rabat, Morocco</sub> |
+| 247 | [Yassin AJDI](https://github.com/YassinAJDI) <sub>&#64;YassinAJDI</sub> | **135** | 59 | <sub>Marrakech, Morocco</sub> |
+| 248 | [mohamed hilli](https://github.com/mohamedhill) <sub>&#64;mohamedhill</sub> | **135** | 56 | <sub>Morocco</sub> |
 | 249 | [Houssain Amrani](https://github.com/amranidev) <sub>&#64;amranidev</sub> | **135** | 49 | <sub>Tangier Morocco</sub> |
 | 250 | [hossin529](https://github.com/hossin529) <sub>&#64;hossin529</sub> | **135** | 24 | <sub>rabat, morocco</sub> |
 
@@ -892,14 +892,14 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Abderrahmane Amraoui](https://github.com/abderrahmaneamraoui) <sub>&#64;abderrahmaneamraoui</sub> | **135** | 16 | <sub>maroc,oujda</sub> |
 | 252 | [airan](https://github.com/haarperr) <sub>&#64;haarperr</sub> | **134** | 875 | <sub>around</sub> |
-| 253 | [pix3l&#95;p33p3r](https://github.com/pix3l-p33p3r) <sub>&#64;pix3l-p33p3r</sub> | **134** | 30 | <sub>benguerir</sub> |
-| 254 | [lamlaika rayane](https://github.com/raynlamlaika) <sub>&#64;raynlamlaika</sub> | **133** | 65 | <sub>morocco, casablanca</sub> |
-| 255 | [Wjm](https://github.com/Oanekrif) <sub>&#64;Oanekrif</sub> | **133** | 35 | <sub>Tetouan, Morocco</sub> |
+| 253 | [Reda Elmarhouch](https://github.com/RedaElmar) <sub>&#64;RedaElmar</sub> | **134** | 93 | <sub>Rabat, Morocco</sub> |
+| 254 | [pix3l&#95;p33p3r](https://github.com/pix3l-p33p3r) <sub>&#64;pix3l-p33p3r</sub> | **134** | 31 | <sub>benguerir</sub> |
+| 255 | [lamlaika rayane](https://github.com/raynlamlaika) <sub>&#64;raynlamlaika</sub> | **133** | 65 | <sub>morocco, casablanca</sub> |
 | 256 | [Abdellah](https://github.com/abdellahbellakrim) <sub>&#64;abdellahbellakrim</sub> | **133** | 24 | <sub>Morocco</sub> |
 | 257 | [ARCANEDEV](https://github.com/arcanedev-maroc) <sub>&#64;arcanedev-maroc</sub> | **133** | 20 | <sub>Casablanca, Morocco</sub> |
-| 258 | [mohamed hilli](https://github.com/mohamedhill) <sub>&#64;mohamedhill</sub> | **132** | 56 | <sub>Morocco</sub> |
-| 259 | [Youssef El Asri](https://github.com/yelasri07) <sub>&#64;yelasri07</sub> | **132** | 30 | <sub>Morocco</sub> |
-| 260 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **131** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
+| 258 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **132** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
+| 259 | [Wjm](https://github.com/Oanekrif) <sub>&#64;Oanekrif</sub> | **132** | 35 | <sub>Tetouan, Morocco</sub> |
+| 260 | [Youssef El Asri](https://github.com/yelasri07) <sub>&#64;yelasri07</sub> | **132** | 30 | <sub>Morocco</sub> |
 | 261 | [Aya Mouate](https://github.com/Ayamouate) <sub>&#64;Ayamouate</sub> | **131** | 16 | <sub>Safi-Morocco</sub> |
 | 262 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **130** | 58 | <sub>Morocco</sub> |
 | 263 | [Mouad Boulahdoud](https://github.com/MouadBH) <sub>&#64;MouadBH</sub> | **129** | 55 | <sub>Casablanca, Morocco</sub> |

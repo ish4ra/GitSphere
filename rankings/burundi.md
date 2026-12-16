@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 682</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 682</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

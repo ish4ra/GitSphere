@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 266</sub> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 269</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>266</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;390k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>269</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;390k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
 
 </div>
 
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/peci1"><img src="https://avatars.githubusercontent.com/u/182533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peci1"><b>Martin Pecka</b></a><br><sub>&#64;peci1 · 130 followers</sub></td>
+<td><a href="https://github.com/peci1"><img src="https://avatars.githubusercontent.com/u/182533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peci1"><b>Martin Pecka</b></a><br><sub>&#64;peci1 · 131 followers</sub></td>
 <td align="right"><b>946</b></td>
 <td align="right">604</td>
 <td align="right">151</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–266
+### Ranks 101–269
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–266</b></summary>
+<summary><b>Ranks 251–269</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1096,18 +1096,21 @@
 | 252 | [Sam](https://github.com/SamCZ) <sub>&#64;SamCZ</sub> | **15** | 7 | 0 | 0 | 0 |
 | 253 | [Ondřej Hruška](https://github.com/MightyPork) <sub>&#64;MightyPork</sub> | **13** | 9 | 1 | 0 | 2 |
 | 254 | [martin](https://github.com/Visgean) <sub>&#64;Visgean</sub> | **12** | 12 | 0 | 0 | 0 |
-| 255 | [Dio Lazar](https://github.com/dionysio) <sub>&#64;dionysio</sub> | **12** | 5 | 7 | 0 | 0 |
-| 256 | [Tomáš Peterka](https://github.com/katomaso) <sub>&#64;katomaso</sub> | **12** | 3 | 3 | 1 | 2 |
-| 257 | [Jonáš Kulhánek](https://github.com/jkulhanek) <sub>&#64;jkulhanek</sub> | **11** | 7 | 0 | 4 | 0 |
-| 258 | [Martin Novák](https://github.com/martinnov92) <sub>&#64;martinnov92</sub> | **9** | 7 | 0 | 0 | 0 |
-| 259 | [Tomáš Horáček](https://github.com/heracek) <sub>&#64;heracek</sub> | **8** | 1 | 3 | 0 | 1 |
-| 260 | [Tomas Ruzicka](https://github.com/LeZuse) <sub>&#64;LeZuse</sub> | **7** | 4 | 0 | 0 | 1 |
-| 261 | [Tomas Vymazal](https://github.com/MyOwnClone) <sub>&#64;MyOwnClone</sub> | **6** | 0 | 0 | 0 | 2 |
-| 262 | [Adam Žurek](https://github.com/adaamz) <sub>&#64;adaamz</sub> | **3** | 1 | 0 | 1 | 0 |
-| 263 | [Max Faber](https://github.com/max-fabertech) <sub>&#64;max-fabertech</sub> | **3** | 0 | 1 | 0 | 0 |
-| 264 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **2** | 0 | 0 | 0 | 0 |
-| 265 | [Tomas Petricek](https://github.com/tpet) <sub>&#64;tpet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 266 | [Juraj Solar ml.](https://github.com/jurajsolarml) <sub>&#64;jurajsolarml</sub> | **1** | 0 | 0 | 0 | 1 |
+| 255 | [Filip Halas](https://github.com/halafi) <sub>&#64;halafi</sub> | **12** | 11 | 0 | 0 | 0 |
+| 256 | [Dio Lazar](https://github.com/dionysio) <sub>&#64;dionysio</sub> | **12** | 5 | 7 | 0 | 0 |
+| 257 | [Tomáš Peterka](https://github.com/katomaso) <sub>&#64;katomaso</sub> | **12** | 3 | 3 | 1 | 2 |
+| 258 | [Jonáš Kulhánek](https://github.com/jkulhanek) <sub>&#64;jkulhanek</sub> | **11** | 7 | 0 | 4 | 0 |
+| 259 | [Nicki Křížek](https://github.com/nicki-krizek) <sub>&#64;nicki-krizek</sub> | **9** | 7 | 1 | 0 | 1 |
+| 260 | [Martin Novák](https://github.com/martinnov92) <sub>&#64;martinnov92</sub> | **9** | 7 | 0 | 0 | 0 |
+| 261 | [Tomáš Horáček](https://github.com/heracek) <sub>&#64;heracek</sub> | **8** | 1 | 3 | 0 | 1 |
+| 262 | [Tomas Ruzicka](https://github.com/LeZuse) <sub>&#64;LeZuse</sub> | **7** | 4 | 0 | 0 | 1 |
+| 263 | [Tomas Vymazal](https://github.com/MyOwnClone) <sub>&#64;MyOwnClone</sub> | **6** | 0 | 0 | 0 | 2 |
+| 264 | [Adam Žurek](https://github.com/adaamz) <sub>&#64;adaamz</sub> | **3** | 1 | 0 | 1 | 0 |
+| 265 | [Max Faber](https://github.com/max-fabertech) <sub>&#64;max-fabertech</sub> | **3** | 0 | 1 | 0 | 0 |
+| 266 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **2** | 0 | 0 | 0 | 0 |
+| 267 | [Tomas Petricek](https://github.com/tpet) <sub>&#64;tpet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 268 | [Juraj Solar ml.](https://github.com/jurajsolarml) <sub>&#64;jurajsolarml</sub> | **1** | 0 | 0 | 0 | 1 |
+| 269 | [Martin Smola](https://github.com/cleveritcz) <sub>&#64;cleveritcz</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1171,7 +1174,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 270 of 1,588 discovered developers (1,318 awaiting measurement).
+- **Measured:** 273 of 1,599 discovered developers (1,326 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

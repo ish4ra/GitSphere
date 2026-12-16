@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/arikon"><img src="https://avatars.githubusercontent.com/u/75247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arikon"><b>Sergey Belov</b></a><br><sub>&#64;arikon</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">81</td>
 <td><sub>Tivat, Montenegro</sub></td>
 </tr>
@@ -1122,9 +1122,9 @@
 | 480 | [Rajan Dzaferadzovic](https://github.com/RajanDz) <sub>&#64;RajanDz</sub> | **2** | 23 | <sub>Podgorica, Montenegro</sub> |
 | 481 | [Daniil](https://github.com/carryex) <sub>&#64;carryex</sub> | **2** | 22 | <sub>Montenegro</sub> |
 | 482 | [Louter Ezhov](https://github.com/E-geek) <sub>&#64;E-geek</sub> | **2** | 21 | <sub>Montenegro</sub> |
-| 483 | [Egor Shubin](https://github.com/egorshubin) <sub>&#64;egorshubin</sub> | **2** | 21 | <sub>Montenegro</sub> |
-| 484 | [Josif Vukićević](https://github.com/JosifVukicevic) <sub>&#64;JosifVukicevic</sub> | **2** | 21 | <sub>Danilovgrad, Montenegro</sub> |
-| 485 | [Borko Djurovic](https://github.com/eborko) <sub>&#64;eborko</sub> | **2** | 20 | <sub>Montenegro</sub> |
+| 483 | [Borko Djurovic](https://github.com/eborko) <sub>&#64;eborko</sub> | **2** | 21 | <sub>Montenegro</sub> |
+| 484 | [Egor Shubin](https://github.com/egorshubin) <sub>&#64;egorshubin</sub> | **2** | 21 | <sub>Montenegro</sub> |
+| 485 | [Josif Vukićević](https://github.com/JosifVukicevic) <sub>&#64;JosifVukicevic</sub> | **2** | 21 | <sub>Danilovgrad, Montenegro</sub> |
 | 486 | [radonichn](https://github.com/radonichn) <sub>&#64;radonichn</sub> | **2** | 20 | <sub>Montenegro</sub> |
 | 487 | [Pavel Sazonov](https://github.com/pavlks) <sub>&#64;pavlks</sub> | **2** | 19 | <sub>Montenegro</sub> |
 | 488 | [Milan Barać](https://github.com/micobarac) <sub>&#64;micobarac</sub> | **2** | 18 | <sub>Podgorica, Crna Gora</sub> |

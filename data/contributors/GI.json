@@ -5,7 +5,7 @@
 "country": {"code":"GI","name":"Gibraltar","slug":"gibraltar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":272,"measuredAccounts":258,"measurementBacklog":14,"window":{"from":"2025-12-13T04:00:00Z","to":"2026-12-13T04:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":14,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":272,"measuredAccounts":261,"measurementBacklog":11,"window":{"from":"2025-12-13T04:00:00Z","to":"2026-12-13T04:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":14,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ5OTIy","login":"miohtama","name":"Mikko Ohtamaa","url":"https://github.com/miohtama","avatarUrl":"https://avatars.githubusercontent.com/u/49922?s=80&v=4","followers":573,"publicRepos":356,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":6349,"commits":4082,"pullRequests":2224,"reviews":7,"issues":33,"repositories":3,"windowFrom":"2025-12-13T04:00:00Z","windowTo":"2026-12-13T04:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"MDQ6VXNlcjMzMTc=","login":"Industrial","name":"Tom Wieland","url":"https://github.com/Industrial","avatarUrl":"https://avatars.githubusercontent.com/u/3317?s=80&v=4","followers":70,"publicRepos":92,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":4341,"commits":2914,"pullRequests":743,"reviews":1,"issues":670,"repositories":13,"windowFrom":"2025-12-13T05:00:00Z","windowTo":"2026-12-13T05:00:00Z","measuredOn":"2026-12-13"}},
@@ -84,8 +84,8 @@
   {"rank":75,"id":"U_kgDOFNybtA","login":"QuantumFutureGroup","name":"Quantum Future Ltd","url":"https://github.com/QuantumFutureGroup","avatarUrl":"https://avatars.githubusercontent.com/u/350002100?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T09:00:00Z","windowTo":"2026-12-16T09:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":76,"id":"U_kgDOEFJxFg","login":"thatsitmedia","name":"Thats It Media","url":"https://github.com/thatsitmedia","avatarUrl":"https://avatars.githubusercontent.com/u/273838358?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T17:00:00Z","windowTo":"2026-12-16T17:00:00Z","measuredOn":"2026-12-16"}}
 ],
-"contentHash": "28177ce879365125",
-"updatedAt": "2026-12-16T17:50:16.713Z",
+"contentHash": "0c7901899f8f0a4b",
+"updatedAt": "2026-12-16T18:37:54.035Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-16T17:50:16.713Z"
+"generatedAt": "2026-12-16T18:37:54.035Z"
 }

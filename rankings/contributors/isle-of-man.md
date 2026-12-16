@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>116</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–115
+### Ranks 101–116
 
 <details>
-<summary><b>Ranks 101–115</b></summary>
+<summary><b>Ranks 101–116</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -948,7 +948,8 @@
 | 112 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
 | 113 | [Ctrl&#95;Alt&#95;Ed](https://github.com/CtrlAltEd) <sub>&#64;CtrlAltEd</sub> | **1** | 0 | 0 | 0 | 0 |
 | 114 | [Optimus Fabius](https://github.com/fabiusoptimus) <sub>&#64;fabiusoptimus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 115 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
+| 115 | [Matthew Sayle Danucore](https://github.com/MSayleDanucore) <sub>&#64;MSayleDanucore</sub> | **1** | 0 | 0 | 0 | 0 |
+| 116 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1012,7 +1013,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 252 of 364 discovered developers (112 awaiting measurement).
+- **Measured:** 255 of 364 discovered developers (109 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 36 of 39 in round 1.

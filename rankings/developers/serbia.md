@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 874</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 874</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,8 +741,8 @@
 | 107 | [Zeljko Hrcek](https://github.com/hzeljko) <sub>&#64;hzeljko</sub> | **136** | 3 | <sub>Belgrade, Serbia</sub> |
 | 108 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
 | 109 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **133** | 281 | <sub>Beograd</sub> |
-| 110 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **133** | 45 | <sub>Novi Sad, Serbia</sub> |
-| 111 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
+| 110 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
+| 111 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **132** | 45 | <sub>Novi Sad, Serbia</sub> |
 | 112 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **131** | 56 | <sub>Novi Sad, Serbia</sub> |
 | 113 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **130** | 32 | <sub>Belgrade, Serbia</sub> |
 | 114 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 11 | <sub>Belgrade, Serbia</sub> |

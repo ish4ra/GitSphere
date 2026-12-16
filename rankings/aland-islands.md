@@ -45,9 +45,9 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/Terraform-Topics"><b>rahulwagh/Terraform-Topics</b></a></td>
+<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/Terraform-Topics"><b>rahulwagh/Terraform-Topics</b></a><br><sub>Example code for the Terraform tutorials on jhooq.com and the Rahul Wagh YouTube channel: locals, modules, state, works…</sub></td>
 <td align="right"><b>201</b></td>
-<td align="right">767</td>
+<td align="right">768</td>
 <td>HCL</td>
 </tr>
 <tr>

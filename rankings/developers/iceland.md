@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/AlvISsReimu"><img src="https://avatars.githubusercontent.com/u/25188552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvISsReimu"><b>AlvISs&#95;Reimu</b></a><br><sub>&#64;AlvISsReimu</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">21</td>
-<td><sub>Rhodes Island</sub></td>
+<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">6</td>
+<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/christroutner"><img src="https://avatars.githubusercontent.com/u/9870991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christroutner"><b>Chris Troutner</b></a><br><sub>&#64;christroutner</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">420</td>
 <td><sub>Decatur Island, WA</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">6</td>
-<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
+<td><a href="https://github.com/AlvISsReimu"><img src="https://avatars.githubusercontent.com/u/25188552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvISsReimu"><b>AlvISs&#95;Reimu</b></a><br><sub>&#64;AlvISsReimu</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">21</td>
+<td><sub>Rhodes Island</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -743,9 +743,9 @@
 | 109 | [Anthony Clark](https://github.com/driftingly) <sub>&#64;driftingly</sub> | **84** | 0 | <sub>Vancouver Island</sub> |
 | 110 | [Hobert Desager](https://github.com/cryptodiamond) <sub>&#64;cryptodiamond</sub> | **82** | 1 | <sub>iceland</sub> |
 | 111 | [Bruno Ghisi](https://github.com/brunogh) <sub>&#64;brunogh</sub> | **82** | 0 | <sub>Florianópolis - Silicon Island</sub> |
-| 112 | [Gamithra Marga](https://github.com/Gamithra) <sub>&#64;Gamithra</sub> | **81** | 26 | <sub>Iceland</sub> |
-| 113 | [Róbert Viðar Bjarnason](https://github.com/rbjarnason) <sub>&#64;rbjarnason</sub> | **80** | 104 | <sub>Iceland</sub> |
-| 114 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **80** | 45 | <sub>Reykjavík, Iceland</sub> |
+| 112 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **81** | 45 | <sub>Reykjavík, Iceland</sub> |
+| 113 | [Gamithra Marga](https://github.com/Gamithra) <sub>&#64;Gamithra</sub> | **81** | 26 | <sub>Iceland</sub> |
+| 114 | [Róbert Viðar Bjarnason](https://github.com/rbjarnason) <sub>&#64;rbjarnason</sub> | **80** | 104 | <sub>Iceland</sub> |
 | 115 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **80** | 43 | <sub>Reykjavik, Iceland</sub> |
 | 116 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
 | 117 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **77** | 83 | <sub>Reykjavik, Iceland</sub> |

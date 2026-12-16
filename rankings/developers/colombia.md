@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -815,18 +815,18 @@
 | 181 | [Daniel Triana](https://github.com/danieltrianaa) <sub>&#64;danieltrianaa</sub> | **140** | 3 | <sub>Colombia</sub> |
 | 182 | [Diego Beltrán Pereira](https://github.com/DiegoBelPe) <sub>&#64;DiegoBelPe</sub> | **139** | 50 | <sub>Colombia</sub> |
 | 183 | [Emerson F Reyes A](https://github.com/152004E) <sub>&#64;152004E</sub> | **139** | 15 | <sub>Bogota</sub> |
-| 184 | [Sebastian Sotomayor](https://github.com/SebasYe05) <sub>&#64;SebasYe05</sub> | **139** | 8 | <sub>Colombia</sub> |
-| 185 | [Mauricio Vásquez](https://github.com/mauriciovasquezbernal) <sub>&#64;mauriciovasquezbernal</sub> | **138** | 39 | <sub>Medellin - Colombia</sub> |
-| 186 | [Angel Celis Botto](https://github.com/angelbotto) <sub>&#64;angelbotto</sub> | **138** | 13 | <sub>Colombia</sub> |
-| 187 | [Johnny Villegas](https://github.com/jvillegasd) <sub>&#64;jvillegasd</sub> | **137** | 54 | <sub>Colombia</sub> |
+| 184 | [Angel Celis Botto](https://github.com/angelbotto) <sub>&#64;angelbotto</sub> | **138** | 13 | <sub>Colombia</sub> |
+| 185 | [Sebastian Sotomayor](https://github.com/SebasYe05) <sub>&#64;SebasYe05</sub> | **138** | 8 | <sub>Colombia</sub> |
+| 186 | [Johnny Villegas](https://github.com/jvillegasd) <sub>&#64;jvillegasd</sub> | **137** | 54 | <sub>Colombia</sub> |
+| 187 | [Mauricio Vásquez](https://github.com/mauriciovasquezbernal) <sub>&#64;mauriciovasquezbernal</sub> | **137** | 39 | <sub>Medellin - Colombia</sub> |
 | 188 | [ExcelFreeBlog](https://github.com/ExcelFreeBlog) <sub>&#64;ExcelFreeBlog</sub> | **137** | 20 | <sub>Bogotá, Colombia</sub> |
-| 189 | [Giovanny Ortegon](https://github.com/giovannyortegon) <sub>&#64;giovannyortegon</sub> | **136** | 57 | <sub>Bogotá, Colombia</sub> |
+| 189 | [Giovanny Ortegon](https://github.com/giovannyortegon) <sub>&#64;giovannyortegon</sub> | **135** | 57 | <sub>Bogotá, Colombia</sub> |
 | 190 | [vahidnfc](https://github.com/vahidnfc33) <sub>&#64;vahidnfc33</sub> | **134** | 36 | <sub>meta</sub> |
-| 191 | [Topi](https://github.com/AriSophDev) <sub>&#64;AriSophDev</sub> | **133** | 34 | <sub>Colombia</sub> |
-| 192 | [Rafael Mercado](https://github.com/M1Lr05) <sub>&#64;M1Lr05</sub> | **133** | 4 | <sub>Valledupar, Colombia</sub> |
-| 193 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **132** | 48 | <sub>Colombia</sub> |
-| 194 | [Andrés Marino Álvarez Meza](https://github.com/amalvarezme) <sub>&#64;amalvarezme</sub> | **132** | 42 | <sub>Manizales, Caldas - Colombia</sub> |
-| 195 | [Oscar Cortez](https://github.com/oscarmcm) <sub>&#64;oscarmcm</sub> | **132** | 38 | <sub>Bogotá, Colombia</sub> |
+| 191 | [Rafael Mercado](https://github.com/M1Lr05) <sub>&#64;M1Lr05</sub> | **133** | 4 | <sub>Valledupar, Colombia</sub> |
+| 192 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **132** | 48 | <sub>Colombia</sub> |
+| 193 | [Andrés Marino Álvarez Meza](https://github.com/amalvarezme) <sub>&#64;amalvarezme</sub> | **132** | 43 | <sub>Manizales, Caldas - Colombia</sub> |
+| 194 | [Oscar Cortez](https://github.com/oscarmcm) <sub>&#64;oscarmcm</sub> | **132** | 38 | <sub>Bogotá, Colombia</sub> |
+| 195 | [Topi](https://github.com/AriSophDev) <sub>&#64;AriSophDev</sub> | **132** | 34 | <sub>Colombia</sub> |
 | 196 | [Julian Amaya](https://github.com/julian-amaya) <sub>&#64;julian-amaya</sub> | **132** | 16 | <sub>Bogotá, Colombia</sub> |
 | 197 | [Ricardo Lanziano](https://github.com/arpunk) <sub>&#64;arpunk</sub> | **131** | 74 | <sub>Colombia</sub> |
 | 198 | [Jose Alexander Ríos Trespalacios](https://github.com/ijrios) <sub>&#64;ijrios</sub> | **131** | 55 | <sub>Medellín, CO</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,715 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 1,773 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

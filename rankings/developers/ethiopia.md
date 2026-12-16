@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Saronzeleke"><img src="https://avatars.githubusercontent.com/u/161972402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saronzeleke"><b>Saron Zeleke</b></a><br><sub>&#64;Saronzeleke</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">51</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/baydisng13"><img src="https://avatars.githubusercontent.com/u/44190023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baydisng13"><b>Theodore Negusu</b></a><br><sub>&#64;baydisng13</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">62</td>
 <td><sub>Ethiopia, A.A</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/Saronzeleke"><img src="https://avatars.githubusercontent.com/u/161972402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saronzeleke"><b>Saron Zeleke</b></a><br><sub>&#64;Saronzeleke</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">52</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -696,22 +696,22 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Besufikad17"><img src="https://avatars.githubusercontent.com/u/64811433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Besufikad17"><b>Besufikad Micheal</b></a><br><sub>&#64;Besufikad17</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">98</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/Abel5173"><img src="https://avatars.githubusercontent.com/u/86670708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel5173"><b>Abel</b></a><br><sub>&#64;Abel5173</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">91</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><a href="https://github.com/Besufikad17"><img src="https://avatars.githubusercontent.com/u/64811433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Besufikad17"><b>Besufikad Micheal</b></a><br><sub>&#64;Besufikad17</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">98</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
 <td align="right">99</td>
 <td><a href="https://github.com/kumsa-Mergia"><img src="https://avatars.githubusercontent.com/u/65948114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kumsa-Mergia"><b>Kumsa Mergia</b></a><br><sub>&#64;kumsa-Mergia</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">41</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -1112,7 +1112,7 @@
 | 470 | [Lidiya Bokona](https://github.com/Lidiya-Bokona) <sub>&#64;Lidiya-Bokona</sub> | **35** | 9 | <sub>Addis Ababa, Ethiopia</sub> |
 | 471 | [Yab](https://github.com/jabezinu) <sub>&#64;jabezinu</sub> | **34** | 148 | <sub>Addis Ababa, Ethiopia</sub> |
 | 472 | [Abenezer Solomon](https://github.com/abnsol) <sub>&#64;abnsol</sub> | **34** | 101 | <sub>Ethiopia</sub> |
-| 473 | [Yared Yilma](https://github.com/yaredow) <sub>&#64;yaredow</sub> | **34** | 90 | <sub>Addis Ababa, Ethiopia</sub> |
+| 473 | [Yared Yilma](https://github.com/yaredow) <sub>&#64;yaredow</sub> | **34** | 91 | <sub>Addis Ababa, Ethiopia</sub> |
 | 474 | [Surafel Kindu](https://github.com/surafel-kindu) <sub>&#64;surafel-kindu</sub> | **34** | 89 | <sub>Addis Ababa, Ethiopia</sub> |
 | 475 | [Solomon Yalew](https://github.com/solomon-winner) <sub>&#64;solomon-winner</sub> | **34** | 53 | <sub>Ethiopia</sub> |
 | 476 | [አቶ Codes](https://github.com/atocodes) <sub>&#64;atocodes</sub> | **34** | 51 | <sub>Ethiopia Addis Ababa</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,657 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 1,689 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

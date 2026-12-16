@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/xusenlin"><img src="https://avatars.githubusercontent.com/u/14531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xusenlin"><b>Selwyn</b></a><br><sub>&#64;xusenlin</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">196</td>
+<td align="right">198</td>
 <td><sub>HS</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"CI","name":"Côte d'Ivoire","slug":"cote-d-ivoire"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":151,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOLQyRcg","name":"kali-ios","nameWithOwner":"finlandhl/kali-ios","url":"https://github.com/finlandhl/kali-ios","description":"Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in text mode through a terminal emulator from…","stars":490,"forks":89,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2024-02-11T04:52:27Z","pushedAt":"2024-07-03T23:19:39Z","archived":false,"owner":{"login":"finlandhl","name":"Finland L.","type":"User","url":"https://github.com/finlandhl","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NTY4MzY1NQ==","name":"medium-textview","nameWithOwner":"angebagui/medium-textview","url":"https://github.com/angebagui/medium-textview","description":"Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with content came from CMS. So i decided to d…","stars":485,"forks":61,"primaryLanguage":"Java","license":null,"createdAt":"2016-08-14T19:50:35Z","pushedAt":"2016-10-06T15:30:03Z","archived":false,"owner":{"login":"angebagui","name":"Ange Bagui","type":"User","url":"https://github.com/angebagui","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOOKgzpg","name":"envig","nameWithOwner":"ske-ci/envig","url":"https://github.com/ske-ci/envig","description":"A lightweight and flexible environment variable manager for @Vlang, inspired by dotenv and dotenv-expand. 🛠️","stars":7,"forks":0,"primaryLanguage":"V","license":{"spdxId":"MIT"},"createdAt":"2025-03-18T10:31:13Z","pushedAt":"2026-07-08T15:31:23Z","archived":false,"owner":{"login":"ske-ci","name":"SIGUI Kessé Emmanuel","type":"User","url":"https://github.com/ske-ci","location":"Abidjan, Ivory Coast","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2NDAyMzIzNQ==","name":"Ionic-resto-template","nameWithOwner":"gabeta/Ionic-resto-template","url":"https://github.com/gabeta/Ionic-resto-template","description":"Ionic free restaurant template","stars":6,"forks":7,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2016-07-23T15:45:55Z","pushedAt":"2017-01-04T15:21:51Z","archived":false,"owner":{"login":"gabeta","name":"Gabeta Soro","type":"User","url":"https://github.com/gabeta","location":"Ivory Coast","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ddf5cd7ae6bd562f",
-"updatedAt": "2026-12-16T08:39:44.620Z",
+"contentHash": "327d24cc4c97cb36",
+"updatedAt": "2026-12-16T18:37:54.035Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-16T08:39:44.620Z"
+"generatedAt": "2026-12-16T18:37:54.035Z"
 }

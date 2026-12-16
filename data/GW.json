@@ -5,7 +5,7 @@
 "country": {"code":"GW","name":"Guinea-Bissau","slug":"guinea-bissau"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":43,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":46,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDgxMzA5OQ==","name":"dictionary-thesaurus","nameWithOwner":"nibblesoft/dictionary-thesaurus","url":"https://github.com/nibblesoft/dictionary-thesaurus","description":"Dictionary Thesaurus","stars":9,"forks":6,"primaryLanguage":null,"license":null,"createdAt":"2014-06-13T18:04:50Z","pushedAt":"2026-07-25T00:04:14Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNTY3MzEzOA==","name":"AzLyricsSharp","nameWithOwner":"nibblesoft/AzLyricsSharp","url":"https://github.com/nibblesoft/AzLyricsSharp","description":"Unofficial API for download lyrics from http://www.azlyrics.com","stars":4,"forks":1,"primaryLanguage":"C#","license":null,"createdAt":"2015-05-15T12:38:31Z","pushedAt":"2020-01-20T14:26:50Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOH7tlpA","name":"Login-with-react","nameWithOwner":"Eduildo/Login-with-react","url":"https://github.com/Eduildo/Login-with-react","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-09-03T21:11:50Z","pushedAt":"2022-09-03T21:22:44Z","archived":false,"owner":{"login":"Eduildo","name":"eduildo","type":"User","url":"https://github.com/Eduildo","location":"Bissau, Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOJgU7sw","name":"Lost-And-Found","nameWithOwner":"Eduildo/Lost-And-Found","url":"https://github.com/Eduildo/Lost-And-Found","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-05-08T15:44:58Z","pushedAt":"2023-07-12T15:30:41Z","archived":false,"owner":{"login":"Eduildo","name":"eduildo","type":"User","url":"https://github.com/Eduildo","location":"Bissau, Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "31d9e92482bc7f35",
-"updatedAt": "2026-12-16T09:19:22.718Z",
+"contentHash": "ad8b963a296c8b6f",
+"updatedAt": "2026-12-16T18:37:54.035Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-16T09:19:22.718Z"
+"generatedAt": "2026-12-16T18:37:54.035Z"
 }

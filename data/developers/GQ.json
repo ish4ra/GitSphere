@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"GQ","name":"Equatorial Guinea","slug":"equatorial-guinea"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":88,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":44,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":88,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":47,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCPD0Sg","login":"gracycode","name":"Chidimma Grace","url":"https://github.com/gracycode","avatarUrl":"https://avatars.githubusercontent.com/u/150008906?s=80&v=4","followers":55,"publicRepos":10,"location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"U_kgDOBZpuew","login":"Owono2001","name":"Pedro Fabian Owono","url":"https://github.com/Owono2001","avatarUrl":"https://avatars.githubusercontent.com/u/94006907?s=80&v=4","followers":31,"publicRepos":25,"location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -96,8 +96,8 @@
   {"rank":87,"id":"U_kgDOBlq8nQ","login":"Sima899","name":"Anacleto Sima","url":"https://github.com/Sima899","avatarUrl":"https://avatars.githubusercontent.com/u/106609821?s=80&v=4","followers":0,"publicRepos":0,"location":"Malabo/ Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":88,"id":"U_kgDOFP5yCg","login":"yohnsue","name":"YoH-LaTHe","url":"https://github.com/yohnsue","avatarUrl":"https://avatars.githubusercontent.com/u/352219658?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "ea5409d9f040ce66",
-"updatedAt": "2026-12-16T17:50:16.713Z",
+"contentHash": "f93ac35dff9fb8e3",
+"updatedAt": "2026-12-16T18:37:54.035Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-16T17:50:16.713Z"
+"generatedAt": "2026-12-16T18:37:54.035Z"
 }

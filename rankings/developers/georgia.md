@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/thecodeholic"><img src="https://avatars.githubusercontent.com/u/4627922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thecodeholic"><b>TheCodeholic</b></a><br><sub>&#64;thecodeholic</sub></td>
-<td align="right"><b>3,771</b></td>
+<td align="right"><b>3,772</b></td>
 <td align="right">122</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giorgi"><b>Giorgi Dalakishvili</b></a><br><sub>&#64;Giorgi</sub></td>
+<td align="right"><b>415</b></td>
+<td align="right">74</td>
+<td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">18</td>
 <td><sub>Iustine Abuladze st. N15, Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giorgi"><b>Giorgi Dalakishvili</b></a><br><sub>&#64;Giorgi</sub></td>
-<td align="right"><b>414</b></td>
-<td align="right">74</td>
-<td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -402,23 +402,23 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/zeloras"><img src="https://avatars.githubusercontent.com/u/196059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeloras"><b>Vitalii Gerasimov</b></a><br><sub>&#64;zeloras</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">60</td>
-<td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/pavel-b-novikov"><img src="https://avatars.githubusercontent.com/u/2521412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-b-novikov"><b>Pavel Novikov</b></a><br><sub>&#64;pavel-b-novikov</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">1</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><a href="https://github.com/zeloras"><img src="https://avatars.githubusercontent.com/u/196059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeloras"><b>Vitalii Gerasimov</b></a><br><sub>&#64;zeloras</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">60</td>
+<td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Nikita-Filonov"><img src="https://avatars.githubusercontent.com/u/63447343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikita-Filonov"><b>sound&#95;right</b></a><br><sub>&#64;Nikita-Filonov</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
@@ -1194,7 +1194,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 516 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 166 in round 2.
+- **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

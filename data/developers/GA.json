@@ -5,7 +5,7 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":361,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":41,"terms":45,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":361,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":44,"terms":45,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ1NDA3MDIz","login":"yvan-ngoahitsi","name":"Yvan A. Ngoahitsi","url":"https://github.com/yvan-ngoahitsi","avatarUrl":"https://avatars.githubusercontent.com/u/45407023?s=80&v=4","followers":123,"publicRepos":38,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDQ6VXNlcjEzODczOTc0","login":"Mantas-2155X","name":"2155X","url":"https://github.com/Mantas-2155X","avatarUrl":"https://avatars.githubusercontent.com/u/13873974?s=80&v=4","followers":109,"publicRepos":58,"location":"ayaya?","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
@@ -302,9 +302,9 @@
   {"rank":293,"id":"U_kgDOD8iPfA","login":"Christys44","name":"Christelin IVALA","url":"https://github.com/Christys44","avatarUrl":"https://avatars.githubusercontent.com/u/264802172?s=80&v=4","followers":0,"publicRepos":1,"location":"Gabon, Libreville","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":294,"id":"U_kgDOCm44rw","login":"Cybb17dc","name":"CyberSense Développement","url":"https://github.com/Cybb17dc","avatarUrl":"https://avatars.githubusercontent.com/u/174995631?s=80&v=4","followers":0,"publicRepos":1,"location":"Libreville ,Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":295,"id":"U_kgDODaUOjg","login":"darlyyebe","name":"Darlyyyy","url":"https://github.com/darlyyebe","avatarUrl":"https://avatars.githubusercontent.com/u/228920974?s=80&v=4","followers":0,"publicRepos":1,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
-  {"rank":296,"id":"U_kgDOFUZdGQ","login":"DevSec-Gabon","name":null,"url":"https://github.com/DevSec-Gabon","avatarUrl":"https://avatars.githubusercontent.com/u/356932889?s=80&v=4","followers":0,"publicRepos":1,"location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
-  {"rank":297,"id":"U_kgDODg3pEg","login":"ericemba1-dev","name":null,"url":"https://github.com/ericemba1-dev","avatarUrl":"https://avatars.githubusercontent.com/u/235792658?s=80&v=4","followers":0,"publicRepos":1,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":298,"id":"U_kgDODbqbUw","login":"eroumbs96","name":"Noah Davynson","url":"https://github.com/eroumbs96","avatarUrl":"https://avatars.githubusercontent.com/u/230333267?s=80&v=4","followers":0,"publicRepos":1,"location":"Libreville/Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
+  {"rank":296,"id":"U_kgDOFUZdGQ","login":"DevSec-Gabon","name":null,"url":"https://github.com/DevSec-Gabon","avatarUrl":"https://avatars.githubusercontent.com/u/356932889?s=80&v=4","followers":0,"publicRepos":1,"location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":297,"id":"U_kgDODg3pEg","login":"ericemba1-dev","name":null,"url":"https://github.com/ericemba1-dev","avatarUrl":"https://avatars.githubusercontent.com/u/235792658?s=80&v=4","followers":0,"publicRepos":1,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
+  {"rank":298,"id":"U_kgDODbqbUw","login":"eroumbs96","name":"Noah Davynson","url":"https://github.com/eroumbs96","avatarUrl":"https://avatars.githubusercontent.com/u/230333267?s=80&v=4","followers":0,"publicRepos":1,"location":"Libreville/Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":299,"id":"U_kgDOCn6NBg","login":"Flaurien241","name":"Flaurien MOUINDA BOUKA","url":"https://github.com/Flaurien241","avatarUrl":"https://avatars.githubusercontent.com/u/176065798?s=80&v=4","followers":0,"publicRepos":1,"location":"gabon libreville","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":300,"id":"U_kgDODOglgA","login":"fofo-94","name":"félix","url":"https://github.com/fofo-94","avatarUrl":"https://avatars.githubusercontent.com/u/216540544?s=80&v=4","followers":0,"publicRepos":1,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":301,"id":"U_kgDODsI2Rw","login":"hexa-node-NotDev","name":"HEXA NODE","url":"https://github.com/hexa-node-NotDev","avatarUrl":"https://avatars.githubusercontent.com/u/247608903?s=80&v=4","followers":0,"publicRepos":1,"location":"Libreville/Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
@@ -369,8 +369,8 @@
   {"rank":360,"id":"U_kgDOBlMRTQ","login":"ynous28","name":"Ynous Djida","url":"https://github.com/ynous28","avatarUrl":"https://avatars.githubusercontent.com/u/106107213?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":361,"id":"U_kgDOEKOqrg","login":"ZeusAmorin","name":"ZeusAmorin","url":"https://github.com/ZeusAmorin","avatarUrl":"https://avatars.githubusercontent.com/u/279161518?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "0e864fb68b24f742",
-"updatedAt": "2026-12-16T17:50:16.713Z",
+"contentHash": "f285cd0472bee4b4",
+"updatedAt": "2026-12-16T18:37:54.035Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-16T17:50:16.713Z"
+"generatedAt": "2026-12-16T18:37:54.035Z"
 }

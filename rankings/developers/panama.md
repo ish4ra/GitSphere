@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,44 +682,44 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/ralphdev"><img src="https://avatars.githubusercontent.com/u/16153863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralphdev"><b>Rafael Martínez</b></a><br><sub>&#64;ralphdev</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">35</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/Alek07"><img src="https://avatars.githubusercontent.com/u/35198616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alek07"><b>Alek Rutherford</b></a><br><sub>&#64;Alek07</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">22</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/infojasyrc"><img src="https://avatars.githubusercontent.com/u/4842275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infojasyrc"><b>Jose Sal y Rosas</b></a><br><sub>&#64;infojasyrc</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">15</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/gsuscastellanosSC"><img src="https://avatars.githubusercontent.com/u/53982913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsuscastellanosSC"><b>gsuscastellanosSC</b></a><br><sub>&#64;gsuscastellanosSC</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">95</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/jjzcru"><img src="https://avatars.githubusercontent.com/u/2231310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjzcru"><b>Jose J. Cruz</b></a><br><sub>&#64;jjzcru</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">54</td>
 <td><sub>Panama, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/JoseMG-ux"><img src="https://avatars.githubusercontent.com/u/53275813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseMG-ux"><b>Jose Moreno Gomez</b></a><br><sub>&#64;JoseMG-ux</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">54</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/MattRiddell"><img src="https://avatars.githubusercontent.com/u/9354635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MattRiddell"><b>Matthew Riddell</b></a><br><sub>&#64;MattRiddell</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">44</td>
 <td><sub>Panama</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Rafael Martínez](https://github.com/ralphdev) <sub>&#64;ralphdev</sub> | **17** | 35 | <sub>Panama</sub> |
+| 101 | [Matthew Riddell](https://github.com/MattRiddell) <sub>&#64;MattRiddell</sub> | **17** | 44 | <sub>Panama</sub> |
 | 102 | [Juan V. Guerrero](https://github.com/coredumped) <sub>&#64;coredumped</sub> | **17** | 33 | <sub>Panama City, Panama</sub> |
 | 103 | [Antonio Insuasti](https://github.com/Wolfant) <sub>&#64;Wolfant</sub> | **17** | 32 | <sub>Panama, Panama</sub> |
 | 104 | [Caleb Brown](https://github.com/calebjaph) <sub>&#64;calebjaph</sub> | **17** | 11 | <sub>Panama</sub> |

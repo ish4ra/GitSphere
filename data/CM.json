@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":108,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODWSNw","name":"circle","nameWithOwner":"ln-dev7/circle","url":"https://github.com/ln-dev7/circle","description":"UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.","stars":4806,"forks":508,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-03-05T04:21:49Z","pushedAt":"2026-09-04T13:42:14Z","archived":false,"owner":{"login":"ln-dev7","name":"LN","type":"User","url":"https://github.com/ln-dev7","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzQ5NDA0ODk=","name":"NexoPOS","nameWithOwner":"Blair2004/NexoPOS","url":"https://github.com/Blair2004/NexoPOS","description":"Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support.","stars":1314,"forks":589,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-25T14:40:59Z","pushedAt":"2026-12-10T04:21:57Z","archived":false,"owner":{"login":"Blair2004","name":"Blair Jersyer","type":"User","url":"https://github.com/Blair2004","location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOO3Y8Sw","name":"ReactiveECS.jl","nameWithOwner":"Gesee-y/ReactiveECS.jl","url":"https://github.com/Gesee-y/ReactiveECS.jl","description":"Reactive ECS to reconcile modularity and performances","stars":22,"forks":1,"primaryLanguage":"Julia","license":{"spdxId":"MIT"},"createdAt":"2025-06-06T20:15:09Z","pushedAt":"2025-11-26T10:01:15Z","archived":false,"owner":{"login":"Gesee-y","name":"Talom Laël","type":"User","url":"https://github.com/Gesee-y","location":"Yaoundé/Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOPI8vzA","name":"MenTor","nameWithOwner":"Kanjo-Elkamira-Ndi/MenTor","url":"https://github.com/Kanjo-Elkamira-Ndi/MenTor","description":"A school management web app that lets prospective students browse programs, while registered students can log in to view their profile, courses, CA marks, and…","stars":21,"forks":112,"primaryLanguage":"HTML","license":null,"createdAt":"2025-07-08T11:14:07Z","pushedAt":"2026-03-18T16:05:38Z","archived":false,"owner":{"login":"Kanjo-Elkamira-Ndi","name":"Alchemy Codes","type":"User","url":"https://github.com/Kanjo-Elkamira-Ndi","location":"Yaoundé Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "2bbbefe18c23a6a8",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "9b4d2a324cc1ab19",
+"updatedAt": "2026-12-16T18:37:54.035Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T18:37:54.035Z"
 }

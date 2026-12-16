@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/overlineink"><img src="https://avatars.githubusercontent.com/u/24974840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/overlineink"><b>𝔍𝖔𝖗𝖌𝖊 𝕮𝖔𝖘𝖙𝖆</b></a><br><sub>&#64;overlineink</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">31</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -598,31 +598,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/ivandro-neto"><img src="https://avatars.githubusercontent.com/u/64737334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandro-neto"><b>Ivandro Neto</b></a><br><sub>&#64;ivandro-neto</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">56</td>
-<td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keybachira"><b>Aquiles&#95;Bachira</b></a><br><sub>&#64;Keybachira</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">45</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedin01"><b>Abner Lourenço</b></a><br><sub>&#64;jedin01</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ConstantinoMundo"><img src="https://avatars.githubusercontent.com/u/52706723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConstantinoMundo"><b>Constantino Mundo</b></a><br><sub>&#64;ConstantinoMundo</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">8</td>
 <td><sub>Luanda-Angola</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/ivandro-neto"><img src="https://avatars.githubusercontent.com/u/64737334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandro-neto"><b>Ivandro Neto</b></a><br><sub>&#64;ivandro-neto</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">56</td>
+<td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -829,11 +829,11 @@
 | 195 | [Ageu Matheus](https://github.com/uhmiller) <sub>&#64;uhmiller</sub> | **31** | 12 | <sub>Luanda, Angola</sub> |
 | 196 | [Skillmio](https://github.com/skillmio) <sub>&#64;skillmio</sub> | **31** | 5 | <sub>Angola</sub> |
 | 197 | [Assis Ngolo](https://github.com/figassis) <sub>&#64;figassis</sub> | **30** | 104 | <sub>Luanda, Angola</sub> |
-| 198 | [ジェラルド🥷🏻](https://github.com/gquende) <sub>&#64;gquende</sub> | **30** | 46 | <sub>Luanda, Angola</sub> |
-| 199 | [Edgar Singui](https://github.com/edgarsingui) <sub>&#64;edgarsingui</sub> | **30** | 24 | <sub>Angola</sub> |
-| 200 | [Luyandra Branco](https://github.com/LuyandraBranco) <sub>&#64;LuyandraBranco</sub> | **30** | 23 | <sub>Angola, Luanda</sub> |
-| 201 | [Augusto Tomás Cavimbi](https://github.com/Thomas-30) <sub>&#64;Thomas-30</sub> | **30** | 0 | <sub>Luanda, Angola</sub> |
-| 202 | [Jenilson Viwaldo Francisco](https://github.com/Jenilson25Francisco) <sub>&#64;Jenilson25Francisco</sub> | **29** | 57 | <sub>Angola</sub> |
+| 198 | [Jenilson Viwaldo Francisco](https://github.com/Jenilson25Francisco) <sub>&#64;Jenilson25Francisco</sub> | **30** | 57 | <sub>Angola</sub> |
+| 199 | [ジェラルド🥷🏻](https://github.com/gquende) <sub>&#64;gquende</sub> | **30** | 46 | <sub>Luanda, Angola</sub> |
+| 200 | [Edgar Singui](https://github.com/edgarsingui) <sub>&#64;edgarsingui</sub> | **30** | 24 | <sub>Angola</sub> |
+| 201 | [Luyandra Branco](https://github.com/LuyandraBranco) <sub>&#64;LuyandraBranco</sub> | **30** | 23 | <sub>Angola, Luanda</sub> |
+| 202 | [Augusto Tomás Cavimbi](https://github.com/Thomas-30) <sub>&#64;Thomas-30</sub> | **30** | 0 | <sub>Luanda, Angola</sub> |
 | 203 | [Francisco Correia](https://github.com/fcorreia18) <sub>&#64;fcorreia18</sub> | **29** | 29 | <sub>Angola</sub> |
 | 204 | [Antonio Kipanda Cardoso](https://github.com/KipandaJr) <sub>&#64;KipandaJr</sub> | **29** | 22 | <sub>Luanda, Angola</sub> |
 | 205 | [Emanuel Jorge](https://github.com/EmanuelJorge3MA) <sub>&#64;EmanuelJorge3MA</sub> | **29** | 20 | <sub>Angola, Luanda, Morro Bento</sub> |

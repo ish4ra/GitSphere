@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -783,7 +783,7 @@
 | 149 | [sami ahmed](https://github.com/samides806) <sub>&#64;samides806</sub> | **11** | 0 | <sub>sudan - khartuom</sub> |
 | 150 | [oqbah dx](https://github.com/oqbahdx) <sub>&#64;oqbahdx</sub> | **10** | 44 | <sub>Sudan</sub> |
 | 151 | [Mohamed Elhabib](https://github.com/m-elhabib-dev) <sub>&#64;m-elhabib-dev</sub> | **10** | 27 | <sub>Sudan, Khartoum</sub> |
-| 152 | [Mohamed Elsiddig](https://github.com/MohamedElsiddig) <sub>&#64;MohamedElsiddig</sub> | **10** | 23 | <sub>Khartoum-Sudan</sub> |
+| 152 | [Mohamed Elsiddig](https://github.com/MohamedElsiddig) <sub>&#64;MohamedElsiddig</sub> | **10** | 24 | <sub>Khartoum-Sudan</sub> |
 | 153 | [hind hisham](https://github.com/hind-hisham) <sub>&#64;hind-hisham</sub> | **10** | 13 | <sub>sudan</sub> |
 | 154 | [Ahmed alkhatim Awadeljeed](https://github.com/Ahmed-Alkhatim) <sub>&#64;Ahmed-Alkhatim</sub> | **10** | 10 | <sub>Sudan</sub> |
 | 155 | [Garang Makuach Deng](https://github.com/garango123) <sub>&#64;garango123</sub> | **10** | 7 | <sub>Juba South Sudan</sub> |

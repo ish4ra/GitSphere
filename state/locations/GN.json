@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T02:52:04.054Z",
 "terms": {"count":76,"fingerprint":"76:51fd30fc"},
-"termIndex": 14,
+"termIndex": 16,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Conakry","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T18:12:40.596Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":48,"accounts":1134},
-"updatedAt": "2026-12-16T08:55:26.667Z"
+"stats": {"requests":54,"pages":54,"accounts":1234},
+"updatedAt": "2026-12-16T18:12:40.596Z"
 }

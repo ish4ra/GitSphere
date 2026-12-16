@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/merikbest"><img src="https://avatars.githubusercontent.com/u/56604599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merikbest"><b>Miroslav Khotinskiy</b></a><br><sub>&#64;merikbest</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">12</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/rjrockzz"><img src="https://avatars.githubusercontent.com/u/24719007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjrockzz"><b>codιng вloĸe</b></a><br><sub>&#64;rjrockzz</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">48</td>
+<td><sub>Terra</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/krinkin"><img src="https://avatars.githubusercontent.com/u/628699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krinkin"><b>Kirill Krinkin</b></a><br><sub>&#64;krinkin</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">81</td>
 <td><sub>Paphos</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/rjrockzz"><img src="https://avatars.githubusercontent.com/u/24719007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjrockzz"><b>codιng вloĸe</b></a><br><sub>&#64;rjrockzz</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">48</td>
-<td><sub>Terra</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,573 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,613 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
