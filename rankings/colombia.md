@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/srcolinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcolinas/roadmap-to-AI"><b>srcolinas/roadmap-to-AI</b></a></td>
 <td align="right"><b>308</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/andresilvagomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresilvagomez/Localize"><b>andresilvagomez/Localize</b></a><br><sub>Localize is a framework writed in swift to localize your projects easier improves i18n, including storyboards and strin…</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">49</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/juanbeniteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbeniteza/django-rest-framework-crud"><b>juanbeniteza/django-rest-framework-crud</b></a><br><sub>Simple CRUD REST API with Python Django Rest Framework</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">187</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/andresilvagomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresilvagomez/Localize"><b>andresilvagomez/Localize</b></a><br><sub>Localize is a framework writed in swift to localize your projects easier improves i18n, including storyboards and strin…</sub></td>
+<td align="right"><b>293</b></td>
+<td align="right">49</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -752,7 +752,7 @@
 | Verilog | 1 | ▋ | 661 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▋ | 399 | #61 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 | Erlang | 1 | ▋ | 299 | #90 <a href="https://github.com/cabol/shards">cabol/shards</a> |
-| Swift | 1 | ▋ | 294 | #91 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
+| Swift | 1 | ▋ | 293 | #92 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
 | CSS | 1 | ▋ | 281 | #95 <a href="https://github.com/teffcode/sass-workshop">teffcode/sass-workshop</a> |
 | Astro | 1 | ▋ | 278 | #96 <a href="https://github.com/Gothsec/dark-minimal">Gothsec/dark-minimal</a> |
 

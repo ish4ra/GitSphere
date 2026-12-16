@@ -3,9 +3,9 @@
 "mode": "repositories",
 "methodologyVersion": "1.0.0",
 "country": {"code":"VU","name":"Vanuatu","slug":"vanuatu"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":20,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzY5MzEwNzY=","name":"FB-AutoPasswordGen-Brutforce","nameWithOwner":"alfnitacoder/FB-AutoPasswordGen-Brutforce","url":"https://github.com/alfnitacoder/FB-AutoPasswordGen-Brutforce","description":"FB password generate and bruteforce","stars":31,"forks":13,"primaryLanguage":"Python","license":null,"createdAt":"2020-01-29T07:57:53Z","pushedAt":"2025-10-07T01:06:20Z","archived":false,"owner":{"login":"alfnitacoder","name":"AlffieGeorge","type":"User","url":"https://github.com/alfnitacoder","location":"Port Vila","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjk4NzA0ODA=","name":"huawei_bootloader_phone_reversal_bruter","nameWithOwner":"fayrlight/huawei_bootloader_phone_reversal_bruter","url":"https://github.com/fayrlight/huawei_bootloader_phone_reversal_bruter","description":"!","stars":4,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2021-05-22T17:39:36Z","pushedAt":"2021-05-22T17:42:48Z","archived":false,"owner":{"login":"fayrlight","name":"fairlight of wyvern","type":"User","url":"https://github.com/fayrlight","location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK9GNwQ","name":"dircolors-solarized","nameWithOwner":"itselfXclamationPoint781/dircolors-solarized","url":"https://github.com/itselfXclamationPoint781/dircolors-solarized","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-23T21:20:49Z","pushedAt":"2023-12-23T21:20:49Z","archived":false,"owner":{"login":"itselfXclamationPoint781","name":"itselfXclamationPoint781","type":"User","url":"https://github.com/itselfXclamationPoint781","location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"R_kgDOUDVr8Q","name":"eShopOnWeb","nameWithOwner":"JackKnoxKalsakau-only1/eShopOnWeb","url":"https://github.com/JackKnoxKalsakau-only1/eShopOnWeb","description":null,"stars":0,"forks":0,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2026-08-25T04:32:44Z","pushedAt":"2026-08-25T05:20:20Z","archived":false,"owner":{"login":"JackKnoxKalsakau-only1","name":"Jack_Knox_Kalsakau","type":"User","url":"https://github.com/JackKnoxKalsakau-only1","location":"Vanuatu, Malapoa Estate","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "b5b00278a43cee08",
-"updatedAt": "2026-12-15T14:52:54.249Z",
+"contentHash": "1c23b06d9cee77cc",
+"updatedAt": "2026-12-16T07:59:02.201Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T14:52:54.249Z"
+"generatedAt": "2026-12-16T07:59:02.201Z"
 }

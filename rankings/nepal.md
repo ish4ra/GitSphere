@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/Matinee-Flutter"><b>bimsina/Matinee-Flutter</b></a><br><sub>This is an app that displays you details of movies that you can search for , or browse.</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">80</td>
 <td>Dart</td>
 </tr>

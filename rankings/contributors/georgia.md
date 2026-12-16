@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 136</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;123k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;123k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/gio-khokhonishvili"><img src="https://avatars.githubusercontent.com/u/69050199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gio-khokhonishvili"><b>Gio Khokhonishvili</b></a><br><sub>&#64;gio-khokhonishvili · 208 followers</sub></td>
+<td><a href="https://github.com/gio-khokhonishvili"><img src="https://avatars.githubusercontent.com/u/69050199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gio-khokhonishvili"><b>Gio Khokhonishvili</b></a><br><sub>&#64;gio-khokhonishvili · 207 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -927,46 +927,49 @@
 </tbody>
 </table>
 
-### Ranks 101–133
+### Ranks 101–136
 
 <details>
-<summary><b>Ranks 101–133</b></summary>
+<summary><b>Ranks 101–136</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Dito Bukia](https://github.com/dito16) <sub>&#64;dito16</sub> | **16** | 13 | 0 | 0 | 0 |
 | 102 | [Zura Chaganava](https://github.com/directflow) <sub>&#64;directflow</sub> | **15** | 12 | 0 | 0 | 0 |
-| 103 | [LevanJ](https://github.com/LevanJ) <sub>&#64;LevanJ</sub> | **10** | 9 | 0 | 0 | 0 |
-| 104 | [Goga](https://github.com/gogagelkhauri) <sub>&#64;gogagelkhauri</sub> | **9** | 6 | 0 | 0 | 0 |
-| 105 | [Andrei Iurin](https://github.com/NullTale) <sub>&#64;NullTale</sub> | **8** | 8 | 0 | 0 | 0 |
-| 106 | [Mishiko Okropiridze](https://github.com/namper) <sub>&#64;namper</sub> | **8** | 6 | 0 | 0 | 0 |
-| 107 | [Giorgi Andriadze](https://github.com/andriadze) <sub>&#64;andriadze</sub> | **7** | 7 | 0 | 0 | 0 |
-| 108 | [Mirza Brunjadze](https://github.com/xxzefgh) <sub>&#64;xxzefgh</sub> | **7** | 2 | 2 | 0 | 2 |
-| 109 | [George Pogosyan](https://github.com/george-pogosyan) <sub>&#64;george-pogosyan</sub> | **7** | 2 | 2 | 0 | 1 |
-| 110 | [Lasha Deisadze](https://github.com/lashadeiso) <sub>&#64;lashadeiso</sub> | **6** | 6 | 0 | 0 | 0 |
-| 111 | [Mikhail Mezyakov](https://github.com/aluminiumgeek) <sub>&#64;aluminiumgeek</sub> | **6** | 3 | 1 | 0 | 0 |
-| 112 | [Undefined](https://github.com/KIKN4) <sub>&#64;KIKN4</sub> | **5** | 4 | 0 | 0 | 0 |
-| 113 | [George](https://github.com/george-abashidze) <sub>&#64;george-abashidze</sub> | **5** | 4 | 0 | 0 | 0 |
-| 114 | [Max Gutin](https://github.com/maxgpro) <sub>&#64;maxgpro</sub> | **4** | 4 | 0 | 0 | 0 |
-| 115 | [Nikita Morozov](https://github.com/JackieWeckie) <sub>&#64;JackieWeckie</sub> | **4** | 3 | 0 | 0 | 0 |
-| 116 | [nino otiashvili](https://github.com/arjnino) <sub>&#64;arjnino</sub> | **4** | 0 | 0 | 0 | 0 |
-| 117 | [Mariam Gasparyan](https://github.com/marishka1997) <sub>&#64;marishka1997</sub> | **3** | 2 | 0 | 0 | 0 |
-| 118 | [Vladimer Kvaratskhelia](https://github.com/vladimerkvaratskhelia) <sub>&#64;vladimerkvaratskhelia</sub> | **3** | 2 | 0 | 0 | 0 |
-| 119 | [Merab Tato Kutalia](https://github.com/tatocaster) <sub>&#64;tatocaster</sub> | **3** | 0 | 0 | 0 | 1 |
-| 120 | [Dmitrii Gorbunov](https://github.com/fuwaneko) <sub>&#64;fuwaneko</sub> | **3** | 0 | 0 | 0 | 1 |
-| 121 | [Giorgi Khutsishvili](https://github.com/grendizeras) <sub>&#64;grendizeras</sub> | **3** | 0 | 1 | 0 | 1 |
-| 122 | [Zaal](https://github.com/zstudent) <sub>&#64;zstudent</sub> | **2** | 1 | 0 | 0 | 0 |
-| 123 | [Andrei Titov](https://github.com/atitovdev) <sub>&#64;atitovdev</sub> | **2** | 1 | 0 | 0 | 0 |
-| 124 | [DenisNatalevich](https://github.com/DenisNatalevich) <sub>&#64;DenisNatalevich</sub> | **2** | 1 | 0 | 0 | 0 |
-| 125 | [Сорочинский Гарри Владимирович](https://github.com/vsgarry) <sub>&#64;vsgarry</sub> | **2** | 0 | 0 | 0 | 0 |
-| 126 | [Dmitry Rakovets](https://github.com/rakovets) <sub>&#64;rakovets</sub> | **1** | 1 | 0 | 0 | 0 |
-| 127 | [gmukeria](https://github.com/gmukeria) <sub>&#64;gmukeria</sub> | **1** | 1 | 0 | 0 | 0 |
-| 128 | [wflamex &#91;Ulyana Stefanyuk&#93;](https://github.com/wflamex) <sub>&#64;wflamex</sub> | **1** | 1 | 0 | 0 | 0 |
-| 129 | [G.Zirakashvili](https://github.com/gzirakashvili) <sub>&#64;gzirakashvili</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [Ramaz Javakhishvili](https://github.com/javakh-r) <sub>&#64;javakh-r</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [Giorgi Saakadze](https://github.com/mouravi573) <sub>&#64;mouravi573</sub> | **1** | 0 | 0 | 0 | 0 |
-| 132 | [Badri](https://github.com/smartphpcoder) <sub>&#64;smartphpcoder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Denis Moshchenok](https://github.com/Volkacid) <sub>&#64;Volkacid</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [Alexander Sionetta](https://github.com/sionetta) <sub>&#64;sionetta</sub> | **13** | 9 | 0 | 0 | 0 |
+| 104 | [Archil Burduli](https://github.com/ABurduli) <sub>&#64;ABurduli</sub> | **11** | 9 | 0 | 0 | 1 |
+| 105 | [LevanJ](https://github.com/LevanJ) <sub>&#64;LevanJ</sub> | **10** | 9 | 0 | 0 | 0 |
+| 106 | [Goga](https://github.com/gogagelkhauri) <sub>&#64;gogagelkhauri</sub> | **9** | 6 | 0 | 0 | 0 |
+| 107 | [Andrei Iurin](https://github.com/NullTale) <sub>&#64;NullTale</sub> | **8** | 8 | 0 | 0 | 0 |
+| 108 | [Mishiko Okropiridze](https://github.com/namper) <sub>&#64;namper</sub> | **8** | 6 | 0 | 0 | 0 |
+| 109 | [Giorgi Peradze](https://github.com/GiorgiPera) <sub>&#64;GiorgiPera</sub> | **8** | 6 | 0 | 0 | 0 |
+| 110 | [Giorgi Andriadze](https://github.com/andriadze) <sub>&#64;andriadze</sub> | **7** | 7 | 0 | 0 | 0 |
+| 111 | [Mirza Brunjadze](https://github.com/xxzefgh) <sub>&#64;xxzefgh</sub> | **7** | 2 | 2 | 0 | 2 |
+| 112 | [George Pogosyan](https://github.com/george-pogosyan) <sub>&#64;george-pogosyan</sub> | **7** | 2 | 2 | 0 | 1 |
+| 113 | [Lasha Deisadze](https://github.com/lashadeiso) <sub>&#64;lashadeiso</sub> | **6** | 6 | 0 | 0 | 0 |
+| 114 | [Mikhail Mezyakov](https://github.com/aluminiumgeek) <sub>&#64;aluminiumgeek</sub> | **6** | 3 | 1 | 0 | 0 |
+| 115 | [Undefined](https://github.com/KIKN4) <sub>&#64;KIKN4</sub> | **5** | 4 | 0 | 0 | 0 |
+| 116 | [George](https://github.com/george-abashidze) <sub>&#64;george-abashidze</sub> | **5** | 4 | 0 | 0 | 0 |
+| 117 | [Max Gutin](https://github.com/maxgpro) <sub>&#64;maxgpro</sub> | **4** | 4 | 0 | 0 | 0 |
+| 118 | [Nikita Morozov](https://github.com/JackieWeckie) <sub>&#64;JackieWeckie</sub> | **4** | 3 | 0 | 0 | 0 |
+| 119 | [nino otiashvili](https://github.com/arjnino) <sub>&#64;arjnino</sub> | **4** | 0 | 0 | 0 | 0 |
+| 120 | [Mariam Gasparyan](https://github.com/marishka1997) <sub>&#64;marishka1997</sub> | **3** | 2 | 0 | 0 | 0 |
+| 121 | [Vladimer Kvaratskhelia](https://github.com/vladimerkvaratskhelia) <sub>&#64;vladimerkvaratskhelia</sub> | **3** | 2 | 0 | 0 | 0 |
+| 122 | [Merab Tato Kutalia](https://github.com/tatocaster) <sub>&#64;tatocaster</sub> | **3** | 0 | 0 | 0 | 1 |
+| 123 | [Dmitrii Gorbunov](https://github.com/fuwaneko) <sub>&#64;fuwaneko</sub> | **3** | 0 | 0 | 0 | 1 |
+| 124 | [Giorgi Khutsishvili](https://github.com/grendizeras) <sub>&#64;grendizeras</sub> | **3** | 0 | 1 | 0 | 1 |
+| 125 | [Zaal](https://github.com/zstudent) <sub>&#64;zstudent</sub> | **2** | 1 | 0 | 0 | 0 |
+| 126 | [Andrei Titov](https://github.com/atitovdev) <sub>&#64;atitovdev</sub> | **2** | 1 | 0 | 0 | 0 |
+| 127 | [DenisNatalevich](https://github.com/DenisNatalevich) <sub>&#64;DenisNatalevich</sub> | **2** | 1 | 0 | 0 | 0 |
+| 128 | [Сорочинский Гарри Владимирович](https://github.com/vsgarry) <sub>&#64;vsgarry</sub> | **2** | 0 | 0 | 0 | 0 |
+| 129 | [Dmitry Rakovets](https://github.com/rakovets) <sub>&#64;rakovets</sub> | **1** | 1 | 0 | 0 | 0 |
+| 130 | [gmukeria](https://github.com/gmukeria) <sub>&#64;gmukeria</sub> | **1** | 1 | 0 | 0 | 0 |
+| 131 | [wflamex &#91;Ulyana Stefanyuk&#93;](https://github.com/wflamex) <sub>&#64;wflamex</sub> | **1** | 1 | 0 | 0 | 0 |
+| 132 | [G.Zirakashvili](https://github.com/gzirakashvili) <sub>&#64;gzirakashvili</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Ramaz Javakhishvili](https://github.com/javakh-r) <sub>&#64;javakh-r</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Giorgi Saakadze](https://github.com/mouravi573) <sub>&#64;mouravi573</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Badri](https://github.com/smartphpcoder) <sub>&#64;smartphpcoder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Denis Moshchenok](https://github.com/Volkacid) <sub>&#64;Volkacid</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1030,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 223 of 516 discovered developers (293 awaiting measurement).
+- **Measured:** 229 of 516 discovered developers (287 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 21 of 166 in round 2.

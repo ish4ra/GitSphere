@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Helixmw"><img src="https://avatars.githubusercontent.com/u/80950420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helixmw"><b>Helix W. Chipofya</b></a><br><sub>&#64;Helixmw</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">26</td>
-<td><sub>Blantyre, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/ishi265"><img src="https://avatars.githubusercontent.com/u/65092392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishi265"><b>Ishmael Chitsonga</b></a><br><sub>&#64;ishi265</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">6</td>
 <td><sub>Lilongwe, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/Helixmw"><img src="https://avatars.githubusercontent.com/u/80950420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helixmw"><b>Helix W. Chipofya</b></a><br><sub>&#64;Helixmw</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">26</td>
+<td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -647,31 +647,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/nedieyassin"><img src="https://avatars.githubusercontent.com/u/67947969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nedieyassin"><b>NEDIE.YASSIN</b></a><br><sub>&#64;nedieyassin</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">25</td>
-<td><sub>Lilongwe, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/Most-Excellent-Theophilus"><img src="https://avatars.githubusercontent.com/u/130359099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Most-Excellent-Theophilus"><b>Samuel-Mkamanga</b></a><br><sub>&#64;Most-Excellent-Theophilus</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td><sub>Blantyre Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/stainslaus"><img src="https://avatars.githubusercontent.com/u/33105366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stainslaus"><b>Stainslaus</b></a><br><sub>&#64;stainslaus</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">13</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/kelvinkalulu"><img src="https://avatars.githubusercontent.com/u/131350655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvinkalulu"><b>kelvin kalulu</b></a><br><sub>&#64;kelvinkalulu</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">4</td>
 <td><sub>Lilongwe, Malawi.</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/nedieyassin"><img src="https://avatars.githubusercontent.com/u/67947969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nedieyassin"><b>NEDIE.YASSIN</b></a><br><sub>&#64;nedieyassin</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">25</td>
+<td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>

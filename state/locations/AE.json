@@ -6,9 +6,9 @@
 "terms": {"count":98,"fingerprint":"98:a1ab058f"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"United Arab Emirates","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:13.678Z","stats":{"splits":26,"leaves":25,"pages":58}},
+"active": {"term":"United Arab Emirates","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:13.678Z","stats":{"splits":26,"leaves":26,"pages":64}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":58,"accounts":1869},
+"stats": {"requests":90,"pages":64,"accounts":2167},
 "updatedAt": "2026-11-22T10:47:13.678Z"
 }

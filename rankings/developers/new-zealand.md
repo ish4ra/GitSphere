@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,24 +752,24 @@
 | 118 | [Kesara Rathnayake](https://github.com/kesara) <sub>&#64;kesara</sub> | **225** | 140 | <sub>Wellington, New Zealand</sub> |
 | 119 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
 | 120 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **224** | 48 | <sub>Wellington, New Zealand</sub> |
-| 121 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **222** | 83 | <sub>Wellington, New Zealand</sub> |
-| 122 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **221** | 10,441 | <sub>Wellington, New Zealand</sub> |
-| 123 | [Michael Yin](https://github.com/layerssss) <sub>&#64;layerssss</sub> | **221** | 128 | <sub>Auckland, New Zealand</sub> |
+| 121 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **223** | 83 | <sub>Wellington, New Zealand</sub> |
+| 122 | [Michael Yin](https://github.com/layerssss) <sub>&#64;layerssss</sub> | **221** | 128 | <sub>Auckland, New Zealand</sub> |
+| 123 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **220** | 105 | <sub>Christchurch, New Zealand</sub> |
 | 124 | [Anthony Blaom, PhD](https://github.com/ablaom) <sub>&#64;ablaom</sub> | **220** | 97 | <sub>Auckland</sub> |
-| 125 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
-| 126 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **219** | 105 | <sub>Christchurch, New Zealand</sub> |
+| 125 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **219** | 10,441 | <sub>Wellington, New Zealand</sub> |
+| 126 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
 | 127 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **219** | 31 | <sub>Auckland, New Zealand</sub> |
 | 128 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **218** | 216 | <sub>Auckland, New Zealand</sub> |
 | 129 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 141 | <sub>Christchurch, New Zealand</sub> |
 | 130 | [Le Thu Nguyen](https://github.com/nglthu) <sub>&#64;nglthu</sub> | **214** | 167 | <sub>Auckland, NZ</sub> |
 | 131 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **213** | 71 | <sub>New Zealand</sub> |
-| 132 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **212** | 40 | <sub>Auckland, New Zealand</sub> |
-| 133 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **211** | 157 | <sub>Tākaka, NZ</sub> |
-| 134 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **211** | 110 | <sub>Auckland, New Zealand</sub> |
+| 132 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **212** | 110 | <sub>Auckland, New Zealand</sub> |
+| 133 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **212** | 40 | <sub>Auckland, New Zealand</sub> |
+| 134 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **211** | 157 | <sub>Tākaka, NZ</sub> |
 | 135 | [James](https://github.com/Taiko2k) <sub>&#64;Taiko2k</sub> | **211** | 16 | <sub>New Zealand</sub> |
 | 136 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
-| 137 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
-| 138 | [Nicolas Fauchereau](https://github.com/nicolasfauchereau) <sub>&#64;nicolasfauchereau</sub> | **205** | 83 | <sub>Wellington, Aotearoa (New Zeala…</sub> |
+| 137 | [Nicolas Fauchereau](https://github.com/nicolasfauchereau) <sub>&#64;nicolasfauchereau</sub> | **206** | 83 | <sub>Wellington, Aotearoa (New Zeala…</sub> |
+| 138 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
 | 139 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **204** | 41 | <sub>New Zealand</sub> |
 | 140 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 75 | <sub>New Zealand</sub> |
 | 141 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **197** | 45 | <sub>California and New Zealand</sub> |
@@ -1209,7 +1209,7 @@
 | 559 | [Nantian](https://github.com/ntduan) <sub>&#64;ntduan</sub> | **60** | 17 | <sub>Christchurch, New Zealand</sub> |
 | 560 | [Mehuli Mukherjee](https://github.com/mehulimukherjee) <sub>&#64;mehulimukherjee</sub> | **60** | 8 | <sub>Wellington, New Zealand</sub> |
 | 561 | [Aphinya Dechalert](https://github.com/dottedsquirrel) <sub>&#64;dottedsquirrel</sub> | **60** | 7 | <sub>Auckland, New Zealand</sub> |
-| 562 | [Qiming Bao](https://github.com/14H034160212) <sub>&#64;14H034160212</sub> | **59** | 144 | <sub>Auckland, New Zealand</sub> |
+| 562 | [Qiming Bao](https://github.com/14H034160212) <sub>&#64;14H034160212</sub> | **59** | 145 | <sub>Auckland, New Zealand</sub> |
 | 563 | [Heath L Campbell](https://github.com/HeathLoganCampbell) <sub>&#64;HeathLoganCampbell</sub> | **59** | 120 | <sub>New Zealand</sub> |
 | 564 | [Walter Rumsby](https://github.com/wrumsby) <sub>&#64;wrumsby</sub> | **59** | 118 | <sub>Auckland, New Zealand</sub> |
 | 565 | [Bryn Lewis](https://github.com/KiwiBryn) <sub>&#64;KiwiBryn</sub> | **59** | 110 | <sub>Christchurch, New Zealand</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T21:25:22.697Z",
 "terms": {"count":54,"fingerprint":"54:b9ca21fd"},
-"termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Kosovo","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:22.697Z","stats":{"splits":26,"leaves":26,"pages":52}},
+"termIndex": 1,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":52,"accounts":1476},
-"updatedAt": "2026-11-24T21:25:22.697Z"
+"stats": {"requests":84,"pages":58,"accounts":1738},
+"updatedAt": "2026-12-16T07:36:21.715Z"
 }

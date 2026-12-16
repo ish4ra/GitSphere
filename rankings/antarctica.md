@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/ghidra-nativeaot"><b>Washi1337/ghidra-nativeaot</b></a><br><sub>Ghidra .NET Native AOT Analyzer Plugin</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">51</td>
+<td align="right"><b>301</b></td>
+<td align="right">52</td>
 <td>Java</td>
 </tr>
 <tr>

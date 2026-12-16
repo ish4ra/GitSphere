@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">33</td>
 <td>Swift</td>
 </tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Shrpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shrpp/ovlt"><b>Shrpp/ovlt</b></a><br><sub>Lightweight OIDC Authorization Server in Rust. Authorization Code + PKCE, RS256, multi-tenant RLS, AES-256-GCM zero-kno…</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/devAwesome"><b>lusaxweb/devAwesome</b></a><br><sub>🐣 Upload your own sites as portfolio or projects of your github</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">23</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/night-owl-sublime-scheme"><b>VonHeikemen/night-owl-sublime-scheme</b></a><br><sub>A Sublime Text color scheme based on Sarah Drasner&#39;s Night Owl VSCode theme</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">4</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Shrpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shrpp/ovlt"><b>Shrpp/ovlt</b></a><br><sub>Lightweight OIDC Authorization Server in Rust. Authorization Code + PKCE, RS256, multi-tenant RLS, AES-256-GCM zero-kno…</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">3</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -745,9 +745,9 @@
 | CSS | 4 | ██▎ | 874 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Shell | 4 | ██▎ | 499 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
 | Kotlin | 2 | █▏ | 746 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
-| Rust | 2 | █▏ | 133 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
+| Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
-| Swift | 1 | ▋ | 305 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
+| Swift | 1 | ▋ | 306 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
 | Nix | 1 | ▋ | 140 | #36 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
 | Pascal | 1 | ▋ | 119 | #44 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▋ | 115 | #46 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

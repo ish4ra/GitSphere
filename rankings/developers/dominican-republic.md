@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -862,7 +862,7 @@
 | 228 | [Raffy Rodriguez](https://github.com/RaffyRod) <sub>&#64;RaffyRod</sub> | **26** | 140 | <sub>Dominican Republic</sub> |
 | 229 | [Miguel](https://github.com/miguel550) <sub>&#64;miguel550</sub> | **26** | 105 | <sub>Dominican Republic</sub> |
 | 230 | [Fermin Perdomo](https://github.com/masterfermin02) <sub>&#64;masterfermin02</sub> | **26** | 85 | <sub>Dominican Republic</sub> |
-| 231 | [Commander of Israel: Reyo / Reynald R.](https://github.com/soyReynald) <sub>&#64;soyReynald</sub> | **26** | 76 | <sub>Dominican Republic</sub> |
+| 231 | [Commander of Israel: Reyo / Reynald R.](https://github.com/soyReynald) <sub>&#64;soyReynald</sub> | **26** | 77 | <sub>Dominican Republic</sub> |
 | 232 | [Isaac :)](https://github.com/isaacismaelx14) <sub>&#64;isaacismaelx14</sub> | **26** | 68 | <sub>Dominican Republic</sub> |
 | 233 | [Francisco Payés](https://github.com/fxisco) <sub>&#64;fxisco</sub> | **26** | 38 | <sub>Santiago, Dominican Republic</sub> |
 | 234 | [Ismael Osvaldo Cedano Vargas](https://github.com/iocedano) <sub>&#64;iocedano</sub> | **26** | 30 | <sub>Dominican Republic</sub> |

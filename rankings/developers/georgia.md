@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/marishka1997"><img src="https://avatars.githubusercontent.com/u/86516649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marishka1997"><b>Mariam Gasparyan</b></a><br><sub>&#64;marishka1997</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">64</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/gio-khokhonishvili"><img src="https://avatars.githubusercontent.com/u/69050199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gio-khokhonishvili"><b>Gio Khokhonishvili</b></a><br><sub>&#64;gio-khokhonishvili</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">29</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

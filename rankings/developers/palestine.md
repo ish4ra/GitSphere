@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MariamHasanat"><img src="https://avatars.githubusercontent.com/u/103320980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariamHasanat"><b>Mariam Hasanat</b></a><br><sub>&#64;MariamHasanat</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">43</td>
 <td><sub>Dura, Palestine</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/kampsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kampsy/ui"><b>kampsy/ui</b></a><br><sub>A Svelte 5 UI component library, inspired by Vercel&#39;s Geist, thoughtfully designed to deliver consistent and cohesive w…</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>292</b></td>
 <td align="right">8</td>
 <td>Svelte</td>
 </tr>
@@ -743,7 +743,7 @@
 | Kotlin | 3 | █ | 95 | #15 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
 | Vue | 2 | ▋ | 30 | #52 <a href="https://github.com/malgamves/strapi-dynamic-zones-company-site">malgamves/strapi-dynamic-zones-company-…</a> |
 | HTML | 2 | ▋ | 22 | #70 <a href="https://github.com/chaw-bot/TipCalculator">chaw-bot/TipCalculator</a> |
-| Svelte | 1 | ▍ | 291 | #2 <a href="https://github.com/kampsy/ui">kampsy/ui</a> |
+| Svelte | 1 | ▍ | 292 | #2 <a href="https://github.com/kampsy/ui">kampsy/ui</a> |
 | GDScript | 1 | ▍ | 58 | #10 <a href="https://github.com/daz-b-like/ProCam2D_Godot4.x">daz-b-like/ProCam2D&#95;Godot4.x</a> |
 | Visual Basic .NET | 1 | ▍ | 31 | #28 <a href="https://github.com/ritchiemwewa/rug">ritchiemwewa/rug</a> |
 | Go | 1 | ▍ | 27 | #32 <a href="https://github.com/kampsy/gwizo">kampsy/gwizo</a> |

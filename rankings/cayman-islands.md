@@ -563,24 +563,24 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/governance-docs"><b>gitcoinco/governance-docs</b></a><br><sub>🌱 Welcome to the Gitcoin Community Governance documentation.</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/elixxir-comms"><b>xxfoundation/elixxir-comms</b></a><br><sub>This repo is a mirror of https://git.xx.network/elixxir/comms.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/PolymeshAssociation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PolymeshAssociation/polymesh-sdk"><b>PolymeshAssociation/polymesh-sdk</b></a><br><sub>Feature rich and user friendly typescript package to interact with the Polymesh blockchain</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/governance-docs"><b>gitcoinco/governance-docs</b></a><br><sub>🌱 Welcome to the Gitcoin Community Governance documentation.</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">4</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>

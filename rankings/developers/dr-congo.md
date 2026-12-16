@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -819,7 +819,7 @@
 | 185 | [Vianney Rwicha](https://github.com/VianneyR4) <sub>&#64;VianneyR4</sub> | **8** | 38 | <sub>DRC Goma</sub> |
 | 186 | [KABANGA David](https://github.com/tipizzo) <sub>&#64;tipizzo</sub> | **8** | 30 | <sub>Democratic Republic of the Congo</sub> |
 | 187 | [Christelle Kabunga](https://github.com/christelle-kabunga) <sub>&#64;christelle-kabunga</sub> | **8** | 28 | <sub>Butembo DRC</sub> |
-| 188 | [Christian Mayamba](https://github.com/chris-mayamba) <sub>&#64;chris-mayamba</sub> | **8** | 20 | <sub>DRC, Lubumbashi</sub> |
+| 188 | [Christian Mayamba](https://github.com/chris-mayamba) <sub>&#64;chris-mayamba</sub> | **8** | 21 | <sub>DRC, Lubumbashi</sub> |
 | 189 | [Joe Mbanga](https://github.com/joembanga) <sub>&#64;joembanga</sub> | **8** | 10 | <sub>Kinshasa - DRC</sub> |
 | 190 | [Hornel Lama](https://github.com/lamadev) <sub>&#64;lamadev</sub> | **8** | 9 | <sub>Kinshasa, DR Congo</sub> |
 | 191 | [LaGrace Lehuni](https://github.com/llehunix) <sub>&#64;llehunix</sub> | **8** | 8 | <sub>Kinshasa, DRC</sub> |

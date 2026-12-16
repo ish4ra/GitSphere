@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,37 +563,37 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/wycliffepeart"><img src="https://avatars.githubusercontent.com/u/19231737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wycliffepeart"><b>Wycliffe Peart</b></a><br><sub>&#64;wycliffepeart</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">26</td>
-<td><sub>Kingston, Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/JrdnPrter"><img src="https://avatars.githubusercontent.com/u/61028274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JrdnPrter"><b>Jordon Porter</b></a><br><sub>&#64;JrdnPrter</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/jonnyesmith"><img src="https://avatars.githubusercontent.com/u/303342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnyesmith"><b>Jonathan Smith</b></a><br><sub>&#64;jonnyesmith</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/vwainne"><img src="https://avatars.githubusercontent.com/u/5638538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vwainne"><b>vwainne</b></a><br><sub>&#64;vwainne</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/RowAtk"><img src="https://avatars.githubusercontent.com/u/38235261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RowAtk"><b>Rowan Atkinson</b></a><br><sub>&#64;RowAtk</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">57</td>
+<td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/wycliffepeart"><img src="https://avatars.githubusercontent.com/u/19231737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wycliffepeart"><b>Wycliffe Peart</b></a><br><sub>&#64;wycliffepeart</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">26</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

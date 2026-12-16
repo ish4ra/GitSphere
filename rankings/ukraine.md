@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/werman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/werman/noise-suppression-for-voice"><b>werman/noise-suppression-for-voice</b></a><br><sub>Noise suppression plugin based on Xiph&#39;s RNNoise</sub></td>
-<td align="right"><b>7,031</b></td>
+<td align="right"><b>7,036</b></td>
 <td align="right">313</td>
 <td>C++</td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/devMEremenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devMEremenko/XcodeBenchmark"><b>devMEremenko/XcodeBenchmark</b></a><br><sub>XcodeBenchmark measures the compilation time of a large codebase on iMac, MacBook, and Mac Pro</sub></td>
 <td align="right"><b>3,697</b></td>
-<td align="right">419</td>
+<td align="right">418</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/SnosMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SnosMe/awakened-poe-trade"><b>SnosMe/awakened-poe-trade</b></a><br><sub>:heavy&#95;dollar&#95;sign: :hammer: Path of Exile app for price checking</sub></td>
-<td align="right"><b>2,646</b></td>
-<td align="right">837</td>
+<td align="right"><b>2,648</b></td>
+<td align="right">841</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/SergiusTheBest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergiusTheBest/plog"><b>SergiusTheBest/plog</b></a><br><sub>Portable, simple and extensible C++ logging library</sub></td>
-<td align="right"><b>2,608</b></td>
-<td align="right">409</td>
+<td align="right"><b>2,609</b></td>
+<td align="right">407</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/semanser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semanser/codel"><b>semanser/codel</b></a><br><sub>✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor.</sub></td>
 <td align="right"><b>2,476</b></td>
-<td align="right">201</td>
+<td align="right">200</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -757,7 +757,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,171 stars; 150 attributed candidates are tracked.
-- 116 multi-repository owners are queued for expansion.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

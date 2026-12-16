@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,23 +360,23 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/Ericgacoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ericgacoki/NeatFlix"><b>Ericgacoki/NeatFlix</b></a><br><sub>An android app built using Jetpack Compose that consumes TMDB API to display the current trending, upcoming, top rated,…</sub></td>
+<td align="right"><b>301</b></td>
+<td align="right">31</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/kn9ts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kn9ts/project-mulla"><b>kn9ts/project-mulla</b></a><br><sub>Talk to MPESA API via a REST API. Bringing the MPESA G2 API to the 21st century. --</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">117</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/Muviz"><b>joelkanyi/Muviz</b></a><br><sub>A Jetpack compose app that consumes the TMDB API to display movie and Tv shows and their details</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">40</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Ericgacoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ericgacoki/NeatFlix"><b>Ericgacoki/NeatFlix</b></a><br><sub>An android app built using Jetpack Compose that consumes TMDB API to display the current trending, upcoming, top rated,…</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">31</td>
+<td align="right">39</td>
 <td>Kotlin</td>
 </tr>
 <tr>

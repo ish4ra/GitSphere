@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/kiss"><b>ribice/kiss</b></a><br><sub>Stupidly simple Hugo blogging theme</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>CSS</td>
 </tr>
 <tr>

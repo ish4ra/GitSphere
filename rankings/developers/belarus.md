@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">19</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -770,7 +770,7 @@
 | 136 | [Ilya](https://github.com/Overlord6699) <sub>&#64;Overlord6699</sub> | **42** | 57 | <sub>Belarus</sub> |
 | 137 | [Ivan Udovin](https://github.com/udovin) <sub>&#64;udovin</sub> | **42** | 19 | <sub>Minsk, Belarus</sub> |
 | 138 | [Alexander Tukai](https://github.com/atukai) <sub>&#64;atukai</sub> | **42** | 5 | <sub>Belarus, Minsk</sub> |
-| 139 | [Maxim](https://github.com/maximsan) <sub>&#64;maximsan</sub> | **41** | 68 | <sub>Minsk, Belarus</sub> |
+| 139 | [Maxim](https://github.com/maximsan) <sub>&#64;maximsan</sub> | **41** | 63 | <sub>Minsk, Belarus</sub> |
 | 140 | [xEbec](https://github.com/ASCIIxEbec) <sub>&#64;ASCIIxEbec</sub> | **41** | 2 | <sub>Belarus</sub> |
 | 141 | [Valera](https://github.com/Valera1978) <sub>&#64;Valera1978</sub> | **40** | 49 | <sub>Minsk, Belarus</sub> |
 | 142 | [Vladislav Kremenevskiy](https://github.com/kremenevskiy) <sub>&#64;kremenevskiy</sub> | **40** | 46 | <sub>Belarus, Minsk</sub> |

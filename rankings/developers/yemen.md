@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -963,7 +963,7 @@
 | 321 | [Dhiaa Faisal Alshami](https://github.com/DhiaaAlshamy) <sub>&#64;DhiaaAlshamy</sub> | **11** | 138 | <sub>Yemen</sub> |
 | 322 | [Haleem](https://github.com/Haleem85) <sub>&#64;Haleem85</sub> | **11** | 121 | <sub>Yemen</sub> |
 | 323 | [Mohammed Abdulaziz Alqadasi](https://github.com/mohammedAbdulziz) <sub>&#64;mohammedAbdulziz</sub> | **11** | 117 | <sub>Sana&#39;a, Yemen</sub> |
-| 324 | [Mohammad Alhnani](https://github.com/WWW-Alhnani-COM) <sub>&#64;WWW-Alhnani-COM</sub> | **11** | 88 | <sub>Yemen Sanaa</sub> |
+| 324 | [Mohammad Alhnani](https://github.com/WWW-Alhnani-COM) <sub>&#64;WWW-Alhnani-COM</sub> | **11** | 91 | <sub>Yemen Sanaa</sub> |
 | 325 | [Mohammed Hudair](https://github.com/Hudair) <sub>&#64;Hudair</sub> | **11** | 76 | <sub>Yemen</sub> |
 | 326 | [Amina Hamoud Ali](https://github.com/AminaHamoudAli) <sub>&#64;AminaHamoudAli</sub> | **11** | 41 | <sub>Taiz, Yemen</sub> |
 | 327 | [Ghamdan Nashwan](https://github.com/GhamdanDev) <sub>&#64;GhamdanDev</sub> | **11** | 36 | <sub>Sana&#39;a, Yemen</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,389 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,401 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

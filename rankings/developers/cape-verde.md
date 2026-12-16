@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Dnuns"><img src="https://avatars.githubusercontent.com/u/51808846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dnuns"><b>David Nunes</b></a><br><sub>&#64;Dnuns</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">19</td>
 <td><sub>Cape Verde</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
 
@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/claude38715"><img src="https://avatars.githubusercontent.com/u/26138996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claude38715"><b>Claude Runolfsson</b></a><br><sub>&#64;claude38715 · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/PropLynqDev"><img src="https://avatars.githubusercontent.com/u/265448265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PropLynqDev"><b>PropLynq Developer</b></a><br><sub>&#64;PropLynqDev · 8 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -340,22 +349,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/nidhogg-1"><img src="https://avatars.githubusercontent.com/u/80361127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nidhogg-1"><b>nidhogg-1</b></a><br><sub>&#64;nidhogg-1 · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/claude38715"><img src="https://avatars.githubusercontent.com/u/26138996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claude38715"><b>Claude Runolfsson</b></a><br><sub>&#64;claude38715 · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -545,7 +545,7 @@
 | 🥉 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **11** | #18 |
 | 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **8** | #12 |
 | 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #20 |
-| 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #36 |
+| 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #37 |
 | 7 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
 | 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #22 |
 | 9 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **1** | #33 |

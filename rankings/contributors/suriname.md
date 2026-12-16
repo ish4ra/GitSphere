@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 267</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 79</sub> |
+| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 267</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 80</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>80</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
 
 </div>
 
@@ -602,6 +602,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/bombelman"><img src="https://avatars.githubusercontent.com/u/107536852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bombelman"><b>bombelman</b></a><br><sub>&#64;bombelman · 1 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/stefblokdijk"><img src="https://avatars.githubusercontent.com/u/15145744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefblokdijk"><b>Stef Blokdijk</b></a><br><sub>&#64;stefblokdijk · 11 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -610,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/jeadymesir"><img src="https://avatars.githubusercontent.com/u/152172021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeadymesir"><b>poek</b></a><br><sub>&#64;jeadymesir · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/twilightlink64"><img src="https://avatars.githubusercontent.com/u/65262098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twilightlink64"><b>Twilightlink64</b></a><br><sub>&#64;twilightlink64 · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -628,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/broly1987"><img src="https://avatars.githubusercontent.com/u/76792188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broly1987"><b>Ariel C Tavarez</b></a><br><sub>&#64;broly1987 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -637,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/vvmsid"><img src="https://avatars.githubusercontent.com/u/140188895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vvmsid"><b>Sidharta Prahladsingh</b></a><br><sub>&#64;vvmsid · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -646,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/plauto-rafael"><img src="https://avatars.githubusercontent.com/u/15787835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plauto-rafael"><b>Plauto Rafael De Moura Da Silva</b></a><br><sub>&#64;plauto-rafael · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Zakkur17"><img src="https://avatars.githubusercontent.com/u/74941919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zakkur17"><b>Zakkur Lie-A-Ling</b></a><br><sub>&#64;Zakkur17 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/laurinsai"><img src="https://avatars.githubusercontent.com/u/179264977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurinsai"><b>Laurin Saimbang</b></a><br><sub>&#64;laurinsai · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/eSaniello"><img src="https://avatars.githubusercontent.com/u/36887478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eSaniello"><b>Shaniel</b></a><br><sub>&#64;eSaniello · 36 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/dcruz1990"><img src="https://avatars.githubusercontent.com/u/43586145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcruz1990"><b>Dennis Quesada Cruz</b></a><br><sub>&#64;dcruz1990 · 18 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -691,7 +700,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/jairseedorf"><img src="https://avatars.githubusercontent.com/u/84686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairseedorf"><b>Jaïr Seedorf</b></a><br><sub>&#64;jairseedorf · 7 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/mars25"><img src="https://avatars.githubusercontent.com/u/46721380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mars25"><b>Manuel Rivera</b></a><br><sub>&#64;mars25 · 3 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/rokiyuri"><img src="https://avatars.githubusercontent.com/u/75280818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rokiyuri"><b>Giorgio</b></a><br><sub>&#64;rokiyuri · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/tadhq"><img src="https://avatars.githubusercontent.com/u/96127805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tadhq"><b>TAD HQ</b></a><br><sub>&#64;tadhq · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Tim-Infinitri"><img src="https://avatars.githubusercontent.com/u/89108455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tim-Infinitri"><b>Tim</b></a><br><sub>&#64;Tim-Infinitri · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -795,7 +804,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 196 of 267 discovered developers (71 awaiting measurement).
+- **Measured:** 202 of 267 discovered developers (65 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 15 Dec 2026.

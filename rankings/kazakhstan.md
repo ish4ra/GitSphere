@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 581</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 581</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/libs.kmp.icerock.dev"><b>icerockdev/libs.kmp.icerock.dev</b></a><br><sub>Kotlin Multiplatform libraries list with info auto-fetch</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -696,22 +696,22 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-media"><b>icerockdev/moko-media</b></a><br><sub>Media selection &amp; presenting for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">15</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/solrudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solrudev/Ackpine"><b>solrudev/Ackpine</b></a><br><sub>Android package installer toolkit</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">17</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-media"><b>icerockdev/moko-media</b></a><br><sub>Media selection &amp; presenting for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">15</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-icon-editor"><b>kefir500/apk-icon-editor</b></a><br><sub>APK editor to easily change APK icons, name and version.</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">50</td>
 <td>C++</td>
 </tr>

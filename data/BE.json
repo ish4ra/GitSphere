@@ -5,7 +5,7 @@
 "country": {"code":"BE","name":"Belgium","slug":"belgium"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1772,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1772,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODg2NjA2NjM=","name":"Real-Time-Voice-Cloning","nameWithOwner":"CorentinJ/Real-Time-Voice-Cloning","url":"https://github.com/CorentinJ/Real-Time-Voice-Cloning","description":"Clone a voice in 5 seconds to generate arbitrary speech in real-time","stars":60274,"forks":9344,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2019-05-26T08:56:15Z","pushedAt":"2026-03-09T10:31:58Z","archived":false,"owner":{"login":"CorentinJ","name":"Corentin Jemine","type":"User","url":"https://github.com/CorentinJ","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTc0NTAwNA==","name":"odoo","nameWithOwner":"odoo/odoo","url":"https://github.com/odoo/odoo","description":"Odoo. Open Source Apps To Grow Your Business.","stars":56491,"forks":34565,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-05-13T15:38:58Z","pushedAt":"2026-12-14T14:47:18Z","archived":false,"owner":{"login":"odoo","name":"Odoo","type":"Organization","url":"https://github.com/odoo","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNTgxODE1MTI=","name":"Librefox","nameWithOwner":"intika/Librefox","url":"https://github.com/intika/Librefox","description":"Librefox: Firefox with privacy enhancements","stars":1785,"forks":85,"primaryLanguage":"JavaScript","license":{"spdxId":"MPL-2.0"},"createdAt":"2018-11-19T07:45:15Z","pushedAt":"2021-03-28T14:26:46Z","archived":false,"owner":{"login":"intika","name":null,"type":"User","url":"https://github.com/intika","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDUyNjM1MjA=","name":"SavjeeCoin","nameWithOwner":"Savjee/SavjeeCoin","url":"https://github.com/Savjee/SavjeeCoin","description":"A simple blockchain in Javascript. For educational purposes only.","stars":1772,"forks":732,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-09-29T11:09:55Z","pushedAt":"2025-11-21T21:54:44Z","archived":false,"owner":{"login":"Savjee","name":"Xavier Decuyper","type":"User","url":"https://github.com/Savjee","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "34ac45d2c54c9041",
-"updatedAt": "2026-12-15T12:07:26.277Z",
+"contentHash": "c4f8e1848b8b9875",
+"updatedAt": "2026-12-16T07:59:02.201Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-15T12:07:26.277Z"
+"generatedAt": "2026-12-16T07:59:02.201Z"
 }

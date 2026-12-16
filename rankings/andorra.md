@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 499</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 499</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot"><b>Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot</b></a><br><sub>Source code to generate the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency trading bot&quot; book</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">47</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">39</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -749,7 +749,7 @@
 | Pascal | 2 | ▊ | 60 | #68 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
 | Shell | 2 | ▊ | 50 | #73 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
 | Go | 1 | ▍ | 553 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
-| CSS | 1 | ▍ | 302 | #13 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
+| CSS | 1 | ▍ | 302 | #14 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #22 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
 | Arduino | 1 | ▍ | 118 | #25 <a href="https://github.com/XaviTorello/mifare-classic-toolkit">XaviTorello/mifare-classic-toolkit</a> |
 | Lua | 1 | ▍ | 92 | #30 <a href="https://github.com/solso/api-aggregator">solso/api-aggregator</a> |

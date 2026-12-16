@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -756,17 +756,17 @@
 | 122 | [Ivan A Sanchez V](https://github.com/ivansanchezvera) <sub>&#64;ivansanchezvera</sub> | **46** | 50 | <sub>Salinas, Ecuador</sub> |
 | 123 | [vmoraleso](https://github.com/vmoprojs) <sub>&#64;vmoprojs</sub> | **46** | 27 | <sub>Pelileo, Ecuador</sub> |
 | 124 | [Jose Ignacio Naranjo](https://github.com/123-code) <sub>&#64;123-code</sub> | **46** | 0 | <sub>Quito</sub> |
-| 125 | [Byron Cueva](https://github.com/byron7cueva) <sub>&#64;byron7cueva</sub> | **45** | 120 | <sub>Otavalo - Ecuador</sub> |
-| 126 | [Vladimir Rodríguez](https://github.com/fizzvr) <sub>&#64;fizzvr</sub> | **45** | 109 | <sub>Ecuador</sub> |
-| 127 | [Franz Silva](https://github.com/franzsilva) <sub>&#64;franzsilva</sub> | **45** | 54 | <sub>Cuenca, Ecuador</sub> |
-| 128 | [Daniela Landeta](https://github.com/danielandeta) <sub>&#64;danielandeta</sub> | **45** | 20 | <sub>Guayaquil-Ecuador</sub> |
-| 129 | [Francisco](https://github.com/franmc01) <sub>&#64;franmc01</sub> | **44** | 185 | <sub>Ecuador</sub> |
+| 125 | [Vladimir Rodríguez](https://github.com/fizzvr) <sub>&#64;fizzvr</sub> | **45** | 109 | <sub>Ecuador</sub> |
+| 126 | [Franz Silva](https://github.com/franzsilva) <sub>&#64;franzsilva</sub> | **45** | 54 | <sub>Cuenca, Ecuador</sub> |
+| 127 | [Daniela Landeta](https://github.com/danielandeta) <sub>&#64;danielandeta</sub> | **45** | 20 | <sub>Guayaquil-Ecuador</sub> |
+| 128 | [Francisco](https://github.com/franmc01) <sub>&#64;franmc01</sub> | **44** | 185 | <sub>Ecuador</sub> |
+| 129 | [Byron Cueva](https://github.com/byron7cueva) <sub>&#64;byron7cueva</sub> | **44** | 120 | <sub>Otavalo - Ecuador</sub> |
 | 130 | [Marcelo Andrade R.](https://github.com/marceloandrader) <sub>&#64;marceloandrader</sub> | **44** | 71 | <sub>Quito, Ecuador</sub> |
 | 131 | [Fabricio Orrala](https://github.com/fzzio) <sub>&#64;fzzio</sub> | **44** | 59 | <sub>Ancón - Santa Elena - Ecuador</sub> |
 | 132 | [Andy Ariel Icaza](https://github.com/andyicazaecuador) <sub>&#64;andyicazaecuador</sub> | **44** | 5 | <sub>Guayas Ecuador</sub> |
 | 133 | [Angelo Dager](https://github.com/Zorck8599) <sub>&#64;Zorck8599</sub> | **44** | 5 | <sub>Ecuador</sub> |
 | 134 | [Angel Patiño](https://github.com/Anyel-ec) <sub>&#64;Anyel-ec</sub> | **43** | 196 | <sub>Ecuador</sub> |
-| 135 | [protocolwhisper](https://github.com/protocolwhisper) <sub>&#64;protocolwhisper</sub> | **43** | 117 | <sub>Embassy of Ecuador, London</sub> |
+| 135 | [protocolwhisper](https://github.com/protocolwhisper) <sub>&#64;protocolwhisper</sub> | **43** | 118 | <sub>Embassy of Ecuador, London</sub> |
 | 136 | [Alexander Santiago Cárdenas](https://github.com/Santiago220991) <sub>&#64;Santiago220991</sub> | **43** | 65 | <sub>Quito, Ecuador</sub> |
 | 137 | [David Gavilanez](https://github.com/Davicho-Dev) <sub>&#64;Davicho-Dev</sub> | **43** | 46 | <sub>Guayaquil, Ecuador</sub> |
 | 138 | [Freddy Carrión](https://github.com/FreddyEcu-Ch) <sub>&#64;FreddyEcu-Ch</sub> | **43** | 43 | <sub>Guayaquil, Ecuador</sub> |

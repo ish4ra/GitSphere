@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AmanAyoub"><img src="https://avatars.githubusercontent.com/u/130241234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanAyoub"><b>Aman Ayoub</b></a><br><sub>&#64;AmanAyoub</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">28</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/rszamszur"><img src="https://avatars.githubusercontent.com/u/10353018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rszamszur"><b>Radosław Szamszur</b></a><br><sub>&#64;rszamszur</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">0</td>
+<td><sub>Here, Now.</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/najibullahjafari"><img src="https://avatars.githubusercontent.com/u/121656832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najibullahjafari"><b>Najibullah Jafari</b></a><br><sub>&#64;najibullahjafari</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">64</td>
 <td><sub>kabul Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Hadi111jafari"><img src="https://avatars.githubusercontent.com/u/93380132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadi111jafari"><b>Abdul Hadi Jafari</b></a><br><sub>&#64;Hadi111jafari</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">54</td>
 <td><sub>Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/rszamszur"><img src="https://avatars.githubusercontent.com/u/10353018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rszamszur"><b>Radosław Szamszur</b></a><br><sub>&#64;rszamszur</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">0</td>
-<td><sub>Here, Now.</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,434 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,463 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

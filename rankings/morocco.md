@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/AV-EDR-Killer"><b>xM0kht4r/AV-EDR-Killer</b></a><br><sub>AV/EDR processes termination by exploiting a vulnerable driver (BYOVD)</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">163</td>
+<td align="right">164</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/MrMugiwara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrMugiwara/CTF-Tools"><b>MrMugiwara/CTF-Tools</b></a><br><sub>Useful CTF Tools</sub></td>
 <td align="right"><b>292</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>—</td>
 </tr>
 <tr>

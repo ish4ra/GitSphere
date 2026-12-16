@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/lmac-1"><img src="https://avatars.githubusercontent.com/u/64803272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmac-1"><b>Lucy Macartney</b></a><br><sub>&#64;lmac-1</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">70</td>
-<td><sub>Cali, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/jzamora5"><img src="https://avatars.githubusercontent.com/u/15051424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzamora5"><b>Jhoan Stiven Zamora</b></a><br><sub>&#64;jzamora5</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">70</td>
 <td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/lmac-1"><img src="https://avatars.githubusercontent.com/u/64803272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmac-1"><b>Lucy Macartney</b></a><br><sub>&#64;lmac-1</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">70</td>
+<td><sub>Cali, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">118</td>
+<td><sub>Colombia &#124; LATAM • Cyberspace</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/sap0408"><img src="https://avatars.githubusercontent.com/u/7339020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sap0408"><b>sonia ardila</b></a><br><sub>&#64;sap0408</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">29</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/EngAndres"><img src="https://avatars.githubusercontent.com/u/5447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngAndres"><b>Carlos Andres Sierra</b></a><br><sub>&#64;EngAndres</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">7</td>
 <td><sub>Bogota D.C., Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">118</td>
-<td><sub>Colombia &#124; LATAM • Cyberspace</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

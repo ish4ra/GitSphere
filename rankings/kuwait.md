@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,16 +388,16 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Anti-Analysis"><b>NYAN-x-CAT/Anti-Analysis</b></a><br><sub>Detect virtual environment</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">24</td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/LimeLogger"><b>NYAN-x-CAT/LimeLogger</b></a><br><sub>Simple C# Keylogger (Keyboard Layout)</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">29</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/LimeLogger"><b>NYAN-x-CAT/LimeLogger</b></a><br><sub>Simple C# Keylogger (Keyboard Layout)</sub></td>
+<td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Anti-Analysis"><b>NYAN-x-CAT/Anti-Analysis</b></a><br><sub>Detect virtual environment</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">29</td>
+<td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>

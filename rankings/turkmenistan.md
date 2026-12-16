@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 683</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 775</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/Mrdog6000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mrdog6000/THE-SACRED-TEXTS"><b>Mrdog6000/THE-SACRED-TEXTS</b></a><br><sub>A collection of (mostly) all the UNBL0CKED game sites from github, tiktok, self-made, and many other places. They may n…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/mergenchik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mergenchik/bellik"><b>mergenchik/bellik</b></a><br><sub>note taking app tutorial</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/GuljahanG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuljahanG/simple-ddd-structure"><b>GuljahanG/simple-ddd-structure</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/nurali0709.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nurali0709/django-dictionary"><b>nurali0709/django-dictionary</b></a><br><sub>Simple two-language dictionary web-application made by Django.</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Python (14 repositories)</summary>
+<summary><b>20 languages</b> — led by TypeScript (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 14 | ████████ | 206 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
-| TypeScript | 13 | ███████▍ | 296 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
-| Go | 12 | ██████▉ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
-| JavaScript | 12 | ██████▉ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
-| Dart | 10 | █████▊ | 176 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
-| No language detected | 9 | █████▏ | 317 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
-| PHP | 6 | ███▍ | 64 | #15 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
-| HTML | 4 | ██▎ | 31 | #39 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
-| Swift | 4 | ██▎ | 29 | #43 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
-| CSS | 3 | █▊ | 32 | #19 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
-| Vue | 2 | █▏ | 27 | #22 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
-| Rust | 2 | █▏ | 23 | #29 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
-| Shell | 2 | █▏ | 18 | #27 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
+| TypeScript | 13 | ████████ | 296 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| Python | 13 | ████████ | 202 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
+| Go | 12 | ███████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
+| JavaScript | 12 | ███████▍ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
+| No language detected | 10 | ██████▏ | 321 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
+| Dart | 10 | ██████▏ | 176 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
+| PHP | 6 | ███▊ | 64 | #15 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
+| HTML | 4 | ██▌ | 31 | #39 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
+| Swift | 4 | ██▌ | 29 | #43 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
+| CSS | 3 | █▉ | 32 | #19 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
+| Vue | 2 | █▎ | 27 | #22 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
+| Rust | 2 | █▎ | 23 | #29 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
+| Shell | 2 | █▎ | 18 | #27 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
 | Kotlin | 1 | ▋ | 26 | #14 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
 | C# | 1 | ▋ | 19 | #17 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
 | Vim Script | 1 | ▋ | 19 | #18 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
@@ -761,8 +761,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 132 in round 2.
+- 90 multi-repository owners are queued for expansion.
+- **Location discovery:** term 14 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

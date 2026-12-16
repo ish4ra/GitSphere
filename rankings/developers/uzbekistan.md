@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Davronov-Alimardon"><img src="https://avatars.githubusercontent.com/u/147716247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davronov-Alimardon"><b>Alimardon Davronov</b></a><br><sub>&#64;Davronov-Alimardon</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">45</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/khusanmeliev"><img src="https://avatars.githubusercontent.com/u/84919026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khusanmeliev"><b>Khusan</b></a><br><sub>&#64;khusanmeliev</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan, Samarkand</sub></td>
 </tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/cristianoronaldo22092011-dev"><img src="https://avatars.githubusercontent.com/u/226124205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianoronaldo22092011-dev"><b>Asadbek&#95;cw</b></a><br><sub>&#64;cristianoronaldo22092011-dev</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">8</td>
-<td><sub>Uzbekistan, Namangan</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/ZiyovuddinTolipov"><img src="https://avatars.githubusercontent.com/u/86546933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZiyovuddinTolipov"><b>Ziyovuddin</b></a><br><sub>&#64;ZiyovuddinTolipov</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">102</td>
 <td><sub>Fergana Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/cristianoronaldo22092011-dev"><img src="https://avatars.githubusercontent.com/u/226124205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianoronaldo22092011-dev"><b>Asadbek&#95;cw</b></a><br><sub>&#64;cristianoronaldo22092011-dev</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">8</td>
+<td><sub>Uzbekistan, Namangan</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/AHEKOT"><img src="https://avatars.githubusercontent.com/u/119136212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHEKOT"><b>MiuProject</b></a><br><sub>&#64;AHEKOT</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">18</td>
+<td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/s-abdullaev"><img src="https://avatars.githubusercontent.com/u/1374567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-abdullaev"><b>Sarvar Abdullaev</b></a><br><sub>&#64;s-abdullaev</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">44</td>
 <td><sub>Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/AHEKOT"><img src="https://avatars.githubusercontent.com/u/119136212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHEKOT"><b>MiuProject</b></a><br><sub>&#64;AHEKOT</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">18</td>
-<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,483 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,572 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"SZ","name":"Eswatini","slug":"eswatini"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMTzMDQ","name":"InventorySystem","nameWithOwner":"Njabulo240/InventorySystem","url":"https://github.com/Njabulo240/InventorySystem","description":"An advanced Inventory Management System for managing IT assets, providing features such as inventory tracking, user management, reports and analytics, asset ma…","stars":39,"forks":23,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-07-09T03:50:30Z","pushedAt":"2024-07-25T12:43:48Z","archived":false,"owner":{"login":"Njabulo240","name":"Njabulo Mamba","type":"User","url":"https://github.com/Njabulo240","location":"Eswatini, Manzini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOL3VJfw","name":"QuickStart","nameWithOwner":"Njabulo240/QuickStart","url":"https://github.com/Njabulo240/QuickStart","description":"Matech QuickStart is an ASP.NET Core / Angular / Admin starter project featuring SOLID architecture, advanced authentication & authorization, user and role man…","stars":24,"forks":5,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-05-05T09:40:15Z","pushedAt":"2024-07-08T00:24:33Z","archived":false,"owner":{"login":"Njabulo240","name":"Njabulo Mamba","type":"User","url":"https://github.com/Njabulo240","location":"Eswatini, Manzini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOM8RNTA","name":"Laravel-Demo","nameWithOwner":"Annis-Monadjem/Laravel-Demo","url":"https://github.com/Annis-Monadjem/Laravel-Demo","description":"Create a simple app with minimal CSS and mostly to demonstrate your ability to setup Laravel on your machine and to code CRUDE operations; in particular to per…","stars":1,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2024-10-06T14:52:07Z","pushedAt":"2024-10-23T23:50:40Z","archived":false,"owner":{"login":"Annis-Monadjem","name":"Annis Monadjem","type":"User","url":"https://github.com/Annis-Monadjem","location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOOEBLiw","name":"CarComputerBox-","nameWithOwner":"ardiamamba/CarComputerBox-","url":"https://github.com/ardiamamba/CarComputerBox-","description":"This project gives understanding on. How car computer box control the function of the car","stars":1,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2025-03-06T07:26:06Z","pushedAt":"2025-03-06T07:29:36Z","archived":false,"owner":{"login":"ardiamamba","name":"Messiah","type":"User","url":"https://github.com/ardiamamba","location":"Manzini, Eswatini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "55963f6717d66925",
-"updatedAt": "2026-12-15T14:52:54.249Z",
+"contentHash": "7da7e205169cca11",
+"updatedAt": "2026-12-16T07:59:02.201Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T14:52:54.249Z"
+"generatedAt": "2026-12-16T07:59:02.201Z"
 }

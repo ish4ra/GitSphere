@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">58</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/gepd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gepd/Deviot"><b>gepd/Deviot</b></a><br><sub>Sublime Text plugin for IoT development based in PlatformIO ecosystem (Arduino IDE)</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/jakeajames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakeajames/rootlessJB"><b>jakeajames/rootlessJB</b></a></td>
 <td align="right"><b>308</b></td>
 <td align="right">78</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">58</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1210,7 +1210,7 @@
 | 560 | [Raphael Ragoomundun](https://github.com/rragoomundun) <sub>&#64;rragoomundun</sub> | **1** | 30 | <sub>Mauritius</sub> |
 | 561 | [AMADOU BAKARI](https://github.com/amadoubakari) <sub>&#64;amadoubakari</sub> | **1** | 29 | <sub>Mauritius</sub> |
 | 562 | [Alison Pariela](https://github.com/CosmicAlison) <sub>&#64;CosmicAlison</sub> | **1** | 29 | <sub>Mauritius</sub> |
-| 563 | [Andrei](https://github.com/AndreiRutty) <sub>&#64;AndreiRutty</sub> | **1** | 25 | <sub>Mauritius</sub> |
+| 563 | [DRE](https://github.com/AndreiRutty) <sub>&#64;AndreiRutty</sub> | **1** | 25 | <sub>Mauritius</sub> |
 | 564 | [Neer Bappoo](https://github.com/neerbappoo) <sub>&#64;neerbappoo</sub> | **1** | 20 | <sub>Mauritius</sub> |
 | 565 | [Mohammad Zayaan Husain Dulmeer](https://github.com/mzayaan) <sub>&#64;mzayaan</sub> | **1** | 19 | <sub>Mauritius</sub> |
 | 566 | [Amir Burokur](https://github.com/amirxb) <sub>&#64;amirxb</sub> | **1** | 18 | <sub>Mauritius</sub> |

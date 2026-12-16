@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -320,22 +320,22 @@
 <td align="right">43</td>
 <td><a href="https://github.com/Kiyoraka"><img src="https://avatars.githubusercontent.com/u/94098971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiyoraka"><b>Afif Maahi</b></a><br><sub>&#64;Kiyoraka</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/aditiapratama"><img src="https://avatars.githubusercontent.com/u/982553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aditiapratama"><b>Aditia A. Pratama</b></a><br><sub>&#64;aditiapratama</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">324</td>
-<td><sub>Cyberjaya, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>Human In The Loop</b></a><br><sub>&#64;AnuarRazii</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">200</td>
 <td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/aditiapratama"><img src="https://avatars.githubusercontent.com/u/982553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aditiapratama"><b>Aditia A. Pratama</b></a><br><sub>&#64;aditiapratama</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">324</td>
+<td><sub>Cyberjaya, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -360,29 +360,29 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/zulhfreelancer"><img src="https://avatars.githubusercontent.com/u/3416976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zulhfreelancer"><b>Zulhilmi Zainudin</b></a><br><sub>&#64;zulhfreelancer</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">210</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/amirahnasihah"><img src="https://avatars.githubusercontent.com/u/89834315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirahnasihah"><b>Amirah Nasihah</b></a><br><sub>&#64;amirahnasihah</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">96</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/dosm-malaysia"><img src="https://avatars.githubusercontent.com/u/105629152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dosm-malaysia"><b>Department of Statistics Malaysia</b></a><br><sub>&#64;dosm-malaysia</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">6</td>
 <td><sub>Putrajaya, Malaysia</sub></td>
 </tr>
 <tr>
+<td align="right">51</td>
+<td><a href="https://github.com/zulhfreelancer"><img src="https://avatars.githubusercontent.com/u/3416976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zulhfreelancer"><b>Zulhilmi Zainudin</b></a><br><sub>&#64;zulhfreelancer</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">210</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Padman83"><img src="https://avatars.githubusercontent.com/u/45048950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Padman83"><b>Padman Selvamanickam</b></a><br><sub>&#64;Padman83</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">110</td>
 <td><sub>Malaysia.</sub></td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/kidino"><img src="https://avatars.githubusercontent.com/u/1450433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidino"><b>Iszuddin Ismail</b></a><br><sub>&#64;kidino</sub></td>
 <td align="right"><b>212</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
@@ -1267,7 +1267,7 @@
 | 617 | [Kegan Gan](https://github.com/kegan) <sub>&#64;kegan</sub> | **36** | 4 | <sub>Puchong, Malaysia</sub> |
 | 618 | [Low Kian Seong](https://github.com/lowks) <sub>&#64;lowks</sub> | **35** | 877 | <sub>Selangor, Malaysia</sub> |
 | 619 | [Fakhruddin Saupe](https://github.com/Fakhruddin90) <sub>&#64;Fakhruddin90</sub> | **35** | 646 | <sub>Malaysia</sub> |
-| 620 | [Alexander Noxasch](https://github.com/noxasch) <sub>&#64;noxasch</sub> | **35** | 151 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 620 | [Alexander Dischberg](https://github.com/noxasch) <sub>&#64;noxasch</sub> | **35** | 151 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 621 | [Muhammad Najmi Ahmad Zabidi](https://github.com/raden) <sub>&#64;raden</sub> | **35** | 134 | <sub>Malaysia</sub> |
 | 622 | [Hasyimi Bahrudin](https://github.com/hasyimibhar) <sub>&#64;hasyimibhar</sub> | **35** | 98 | <sub>Selangor, Malaysia</sub> |
 | 623 | [Yasir Hussein Shakir](https://github.com/yasserhessein) <sub>&#64;yasserhessein</sub> | **35** | 82 | <sub>Malaysia</sub> |

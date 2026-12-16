@@ -6,9 +6,9 @@
 "terms": {"count":57,"fingerprint":"57:175ed6dd"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":23,"leaves":22,"pages":55}},
+"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":23,"leaves":22,"pages":61}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":78,"pages":55,"accounts":1851},
+"stats": {"requests":84,"pages":61,"accounts":2151},
 "updatedAt": "2026-11-24T11:14:15.540Z"
 }

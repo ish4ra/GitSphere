@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">50</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/4g3nt47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4g3nt47/Striker"><b>4g3nt47/Striker</b></a><br><sub>A Command and Control (C2)</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">41</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
+<td align="right"><b>300</b></td>
+<td align="right">50</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -743,7 +743,7 @@
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | Rust | 2 | ▉ | 19k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | Dart | 2 | ▉ | 658 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
-| C | 2 | ▉ | 519 | #63 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
+| C | 2 | ▉ | 519 | #62 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
 | Kotlin | 2 | ▉ | 385 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Vue | 1 | ▌ | 346 | #55 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 275 | #67 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |

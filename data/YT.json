@@ -5,7 +5,7 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":56,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":41,"terms":56,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MTQxMzkxOA==","name":"mega-structure","nameWithOwner":"ssrb/mega-structure","url":"https://github.com/ssrb/mega-structure","description":"A web based structure synthesizer","stars":18,"forks":3,"primaryLanguage":"TypeScript","license":null,"createdAt":"2016-02-10T01:22:18Z","pushedAt":"2024-09-11T06:26:33Z","archived":false,"owner":{"login":"ssrb","name":"Sebastian","type":"User","url":"https://github.com/ssrb","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2OTA4MzIzNQ==","name":"minimig","nameWithOwner":"ssrb/minimig","url":"https://github.com/ssrb/minimig","description":"Verilog, C and Assembly sources for Dennis van Weeren's Mini Amiga including Jakub's improved core (2008_08_04)","stars":7,"forks":4,"primaryLanguage":"Verilog","license":null,"createdAt":"2016-09-24T05:52:30Z","pushedAt":"2021-05-27T11:17:41Z","archived":false,"owner":{"login":"ssrb","name":"Sebastian","type":"User","url":"https://github.com/ssrb","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOTEnZ2g","name":"ValidationSystem","nameWithOwner":"Dronego/ValidationSystem","url":"https://github.com/Dronego/ValidationSystem","description":"codes for validating sensor system before working on it or to debug","stars":0,"forks":0,"primaryLanguage":"C++","license":{"spdxId":"CC0-1.0"},"createdAt":"2026-06-25T05:38:03Z","pushedAt":"2026-06-25T05:41:30Z","archived":false,"owner":{"login":"Dronego","name":"Mathey Jerome","type":"User","url":"https://github.com/Dronego","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"R_kgDOLwg0_Q","name":"edesdoigts.github.io","nameWithOwner":"edesdoigts/edesdoigts.github.io","url":"https://github.com/edesdoigts/edesdoigts.github.io","description":null,"stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2024-04-19T16:37:37Z","pushedAt":"2024-08-23T13:30:41Z","archived":false,"owner":{"login":"edesdoigts","name":"Emmanuel Desdoigts","type":"User","url":"https://github.com/edesdoigts","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "3c94fff58df3edad",
-"updatedAt": "2026-12-15T14:52:54.249Z",
+"contentHash": "02d15c8cec88232d",
+"updatedAt": "2026-12-16T07:59:02.201Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-15T14:52:54.249Z"
+"generatedAt": "2026-12-16T07:59:02.201Z"
 }

@@ -6,9 +6,9 @@
 "terms": {"count":83,"fingerprint":"83:f4b6730a"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Zambia","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:26:04.663Z","stats":{"splits":27,"leaves":27,"pages":49}},
+"active": {"term":"Zambia","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-03T12:45:20Z","2026-11-24T21:26:04Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2022-02-10T04:04:34Z","2024-07-03T12:45:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:43:03Z","2022-02-10T04:04:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:43:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:26:04.663Z","stats":{"splits":30,"leaves":27,"pages":52}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":76,"pages":49,"accounts":1280},
+"stats": {"requests":82,"pages":52,"accounts":1430},
 "updatedAt": "2026-11-24T21:26:04.663Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"TL","name":"Timor-Leste","slug":"timor-leste"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":74,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":74,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNzE4Nzk4MzE=","name":"Private-Nuclei-Templates","nameWithOwner":"Akokonunes/Private-Nuclei-Templates","url":"https://github.com/Akokonunes/Private-Nuclei-Templates","description":null,"stars":182,"forks":48,"primaryLanguage":null,"license":null,"createdAt":"2021-05-29T04:30:57Z","pushedAt":"2025-11-20T02:19:51Z","archived":false,"owner":{"login":"Akokonunes","name":"Roberto Nunes","type":"User","url":"https://github.com/Akokonunes","location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDORnkR3g","name":"linux-ricing-dotfiles","nameWithOwner":"Noro18/linux-ricing-dotfiles","url":"https://github.com/Noro18/linux-ricing-dotfiles","description":null,"stars":90,"forks":2,"primaryLanguage":"CSS","license":null,"createdAt":"2026-03-15T11:40:17Z","pushedAt":"2026-10-06T06:01:31Z","archived":false,"owner":{"login":"Noro18","name":"Ezequiel Vieira Gonzaga Macedo","type":"User","url":"https://github.com/Noro18","location":"Timor Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVLxGLg","name":"SDE-Desktop","nameWithOwner":"hugomonizdorego/SDE-Desktop","url":"https://github.com/hugomonizdorego/SDE-Desktop","description":"Selviana Desktop Environment (SDE) is an EDE-based desktop project designed for Debian and Debian-based Linux distributions. It aims to deliver a responsive de…","stars":1,"forks":0,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-10-16T04:07:55Z","pushedAt":"2026-11-09T01:11:23Z","archived":false,"owner":{"login":"hugomonizdorego","name":"Hugo Moniz do Rego","type":"User","url":"https://github.com/hugomonizdorego","location":"Timor - Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNzY2NDExNzA=","name":"Bootcamp-Arkademy","nameWithOwner":"jeaniniarmindo/Bootcamp-Arkademy","url":"https://github.com/jeaniniarmindo/Bootcamp-Arkademy","description":"Ini Adalah Tugas 10 web Menggunkan CRUD","stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2020-07-02T12:31:59Z","pushedAt":"2020-07-02T14:13:18Z","archived":false,"owner":{"login":"jeaniniarmindo","name":"JEANINI ARMINDO MANEMUNA RIBEIRO SOARES","type":"User","url":"https://github.com/jeaniniarmindo","location":"Timor - Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "bd59fe53d1226781",
-"updatedAt": "2026-12-15T14:52:54.249Z",
+"contentHash": "cd0e0077cc67a119",
+"updatedAt": "2026-12-16T07:59:02.201Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-15T14:52:54.249Z"
+"generatedAt": "2026-12-16T07:59:02.201Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/danovska01"><img src="https://avatars.githubusercontent.com/u/89780260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danovska01"><b>danovska01</b></a><br><sub>&#64;danovska01</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">16</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/dnaeon"><img src="https://avatars.githubusercontent.com/u/242827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnaeon"><b>Marin Atanasov Nikolov</b></a><br><sub>&#64;dnaeon</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">210</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/zlatin777"><img src="https://avatars.githubusercontent.com/u/35096711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlatin777"><b>Senior AI software engineer</b></a><br><sub>&#64;zlatin777</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">11</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -1255,7 +1255,7 @@
 | 605 | [Georgi Kiryakov](https://github.com/g-ki) <sub>&#64;g-ki</sub> | **38** | 16 | <sub>Sofia, Bulgaria</sub> |
 | 606 | [Ivan-Assen Ivanov](https://github.com/ivanassen) <sub>&#64;ivanassen</sub> | **38** | 0 | <sub>Sofia, Bulgaria</sub> |
 | 607 | [Dimitar Jilanov](https://github.com/DJilanov) <sub>&#64;DJilanov</sub> | **37** | 108 | <sub>Bulgaria , Sofia</sub> |
-| 608 | [Mihail Kirov](https://github.com/mikirov) <sub>&#64;mikirov</sub> | **37** | 93 | <sub>Sofia, Bulgaria</sub> |
+| 608 | [Mihail Kirov](https://github.com/mikirov) <sub>&#64;mikirov</sub> | **37** | 94 | <sub>Sofia, Bulgaria</sub> |
 | 609 | [Oleksandr Chub](https://github.com/PlusUA) <sub>&#64;PlusUA</sub> | **37** | 60 | <sub>Bulgaria</sub> |
 | 610 | [Yordan Dobrev](https://github.com/YordanDobrev97) <sub>&#64;YordanDobrev97</sub> | **37** | 60 | <sub>Bulgaria</sub> |
 | 611 | [Kaloyan Doychinov](https://github.com/KokosTech) <sub>&#64;KokosTech</sub> | **37** | 56 | <sub>Sofia, Bulgaria</sub> |

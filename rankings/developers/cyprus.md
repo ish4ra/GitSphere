@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,23 +228,23 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/NicosNicolaou16"><img src="https://avatars.githubusercontent.com/u/59845938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicosNicolaou16"><b>Nicos Nicolaou</b></a><br><sub>&#64;NicosNicolaou16</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">54</td>
 <td><sub>Nicosia, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">81</td>
-<td><sub>Paphos, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/AnukarOP"><img src="https://avatars.githubusercontent.com/u/124155412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnukarOP"><b>Anukar</b></a><br><sub>&#64;AnukarOP</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">26</td>
 <td><sub>Terra</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">82</td>
+<td><sub>Paphos, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

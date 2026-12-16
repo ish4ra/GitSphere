@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 834</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 834</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Linux-Bash-Commands"><b>trinib/Linux-Bash-Commands</b></a><br><sub>:godmode: Ultimate list of Linux bash commands, cheatsheets and resources</sub></td>
-<td align="right"><b>4,194</b></td>
+<td align="right"><b>4,195</b></td>
 <td align="right">316</td>
 <td>—</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Snickdx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snickdx/pwadocs"><b>Snickdx/pwadocs</b></a><br><sub>Turn your mkdocs site into a PWA</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
@@ -741,7 +741,7 @@
 | Swift | 5 | ██▌ | 2.5k | #4 <a href="https://github.com/inket/MacSymbolicator">inket/MacSymbolicator</a> |
 | Shell | 4 | ██ | 9.8k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |
 | C | 4 | ██ | 232 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |
-| HTML | 4 | ██ | 140 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
+| HTML | 4 | ██ | 138 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
 | C# | 3 | █▌ | 180 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
 | Java | 3 | █▌ | 98 | #62 <a href="https://github.com/triniwiz/nativescript-image-cache-it">triniwiz/nativescript-image-cache-it</a> |
 | No language detected | 2 | █ | 4.5k | #3 <a href="https://github.com/trinib/Linux-Bash-Commands">trinib/Linux-Bash-Commands</a> |
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 130 multi-repository owners are queued for expansion.
-- **Location discovery:** term 30 of 46 in round 1.
+- **Location discovery:** term 32 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

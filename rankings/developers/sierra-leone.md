@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmsesay"><b>Muhammad Sesay</b></a><br><sub>&#64;mmsesay</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">163</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
@@ -804,7 +804,7 @@
 | 170 | [SAHR EDWARD JAMES](https://github.com/Sezo-code) <sub>&#64;Sezo-code</sub> | **2** | 12 | <sub>Sierra Leone Freetown</sub> |
 | 171 | [Mohamed Amara](https://github.com/whitefox007) <sub>&#64;whitefox007</sub> | **2** | 11 | <sub>Sierra Leone</sub> |
 | 172 | [aksesayofficial](https://github.com/AbdulKarimSesay100) <sub>&#64;AbdulKarimSesay100</sub> | **2** | 10 | <sub>Makeni, Sierra Leone</sub> |
-| 173 | [Jacin Sebastian](https://github.com/JAS0047) <sub>&#64;JAS0047</sub> | **2** | 10 | <sub>Freetown, Sierra Leone</sub> |
+| 173 | [Jacin Sebastian](https://github.com/jacinsebastian) <sub>&#64;jacinsebastian</sub> | **2** | 10 | <sub>Freetown, Sierra Leone</sub> |
 | 174 | [Mansaray](https://github.com/Kangoma5) <sub>&#64;Kangoma5</sub> | **2** | 10 | <sub>Sierra Leone</sub> |
 | 175 | [Nabieu Suma](https://github.com/nabieusuma) <sub>&#64;nabieusuma</sub> | **2** | 10 | <sub>sierra Leone</sub> |
 | 176 | [Ibrahim Pateh Bah](https://github.com/Pateh-Bah) <sub>&#64;Pateh-Bah</sub> | **2** | 10 | <sub>Sierra Leone</sub> |

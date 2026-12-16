@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/kovacsv"><img src="https://avatars.githubusercontent.com/u/2034315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kovacsv"><b>Viktor Kovacs</b></a><br><sub>&#64;kovacsv</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">35</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">6</td>
 <td><sub>Hungary-Budapest</sub></td>
 </tr>
@@ -1298,7 +1298,7 @@
 | 648 | [Dezső BICZÓ](https://github.com/mxr576) <sub>&#64;mxr576</sub> | **26** | 185 | <sub>Hungary</sub> |
 | 649 | [Andras Schaffer](https://github.com/EosBandi) <sub>&#64;EosBandi</sub> | **26** | 134 | <sub>Budapest, Hungary</sub> |
 | 650 | [Pejman](https://github.com/arad1367) <sub>&#64;arad1367</sub> | **26** | 127 | <sub>Budapest, Hungary</sub> |
-| 651 | [Aron Novak](https://github.com/AronNovak) <sub>&#64;AronNovak</sub> | **26** | 118 | <sub>Budapest, Hungary</sub> |
+| 651 | [Aron Novak](https://github.com/AronNovak) <sub>&#64;AronNovak</sub> | **26** | 119 | <sub>Budapest, Hungary</sub> |
 | 652 | [Róbert Kiss](https://github.com/ert78gb) <sub>&#64;ert78gb</sub> | **26** | 88 | <sub>Budapest, Hungary</sub> |
 | 653 | [Zoltan Juhasz](https://github.com/JZO001) <sub>&#64;JZO001</sub> | **26** | 68 | <sub>Szirmabesenyo, Hungary</sub> |
 | 654 | [Szabolcs Berecz](https://github.com/khernyo) <sub>&#64;khernyo</sub> | **26** | 65 | <sub>Budapest, Hungary</sub> |

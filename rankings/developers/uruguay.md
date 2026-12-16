@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,14 +747,14 @@
 | 113 | [Rodolfo M. Raya](https://github.com/rmraya) <sub>&#64;rmraya</sub> | **64** | 4 | <sub>Montevideo, Uruguay</sub> |
 | 114 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **63** | 101 | <sub>Punta del Este, Uruguay</sub> |
 | 115 | [Alan Descoins](https://github.com/dekked) <sub>&#64;dekked</sub> | **62** | 40 | <sub>Montevideo, Uruguay</sub> |
-| 116 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **61** | 78 | <sub>San José de Mayo, Uruguay</sub> |
-| 117 | [Richard Ramírez](https://github.com/rr69sport) <sub>&#64;rr69sport</sub> | **61** | 17 | <sub>Uruguay</sub> |
-| 118 | [Javier Valenzani](https://github.com/jvalenzani-hbtn) <sub>&#64;jvalenzani-hbtn</sub> | **60** | 80 | <sub>Montevideo, Uruguay</sub> |
+| 116 | [Richard Ramírez](https://github.com/rr69sport) <sub>&#64;rr69sport</sub> | **61** | 17 | <sub>Uruguay</sub> |
+| 117 | [Javier Valenzani](https://github.com/jvalenzani-hbtn) <sub>&#64;jvalenzani-hbtn</sub> | **60** | 80 | <sub>Montevideo, Uruguay</sub> |
+| 118 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **60** | 78 | <sub>San José de Mayo, Uruguay</sub> |
 | 119 | [Santiago](https://github.com/santiagofm) <sub>&#64;santiagofm</sub> | **60** | 25 | <sub>Uruguay</sub> |
 | 120 | [rbg](https://github.com/ricardoGrando) <sub>&#64;ricardoGrando</sub> | **57** | 67 | <sub>Rivera, Uruguay</sub> |
 | 121 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **57** | 48 | <sub>Montevideo, Uruguay.</sub> |
 | 122 | [Luis Felipe Dominguez Vega](https://github.com/lfdominguez) <sub>&#64;lfdominguez</sub> | **56** | 122 | <sub>Uruguay</sub> |
-| 123 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 74 | <sub>Montevideo, Uruguay</sub> |
+| 123 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 75 | <sub>Montevideo, Uruguay</sub> |
 | 124 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
 | 125 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
 | 126 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **55** | 86 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,537 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,589 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

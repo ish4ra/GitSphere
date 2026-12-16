@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 990</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 95</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 990</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/JacobGomez325"><img src="https://avatars.githubusercontent.com/u/64862292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacobGomez325"><b>gojanda</b></a><br><sub>&#64;JacobGomez325</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Benin / cotonou</sub></td>
 </tr>
 <tr>

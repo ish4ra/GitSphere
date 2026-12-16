@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/blaz-r"><img src="https://avatars.githubusercontent.com/u/61357777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaz-r"><b>Blaž Rolih</b></a><br><sub>&#64;blaz-r</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">35</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Quantumlyy"><img src="https://avatars.githubusercontent.com/u/7919610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quantumlyy"><b>Nejc Drobnič</b></a><br><sub>&#64;Quantumlyy</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">84</td>
-<td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/mitkonikov"><img src="https://avatars.githubusercontent.com/u/6832136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitkonikov"><b>Mitko Nikov</b></a><br><sub>&#64;mitkonikov</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">49</td>
 <td><sub>Maribor, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/Quantumlyy"><img src="https://avatars.githubusercontent.com/u/7919610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quantumlyy"><b>Nejc Drobnič</b></a><br><sub>&#64;Quantumlyy</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">84</td>
+<td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -774,9 +774,9 @@
 | 140 | [Domen Gabrovšek](https://github.com/domengabrovsek) <sub>&#64;domengabrovsek</sub> | **50** | 49 | <sub>Ljubljana, Slovenia</sub> |
 | 141 | [Jernej L.](https://github.com/JernejL) <sub>&#64;JernejL</sub> | **50** | 27 | <sub>Slovenia</sub> |
 | 142 | [Aljo](https://github.com/Aljoberg) <sub>&#64;Aljoberg</sub> | **50** | 18 | <sub>Slovenia</sub> |
-| 143 | [Rok Fajfar](https://github.com/rokf) <sub>&#64;rokf</sub> | **49** | 84 | <sub>Slovenia</sub> |
-| 144 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **49** | 59 | <sub>Slovenia</sub> |
-| 145 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **48** | 93 | <sub>Ljubljana, Slovenia</sub> |
+| 143 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **49** | 59 | <sub>Slovenia</sub> |
+| 144 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **48** | 93 | <sub>Ljubljana, Slovenia</sub> |
+| 145 | [Rok Fajfar](https://github.com/rokf) <sub>&#64;rokf</sub> | **48** | 84 | <sub>Slovenia</sub> |
 | 146 | [Urban Škudnik](https://github.com/uskudnik) <sub>&#64;uskudnik</sub> | **48** | 51 | <sub>Ljubljana, Slovenia</sub> |
 | 147 | [Vid Čufar](https://github.com/cufarvid) <sub>&#64;cufarvid</sub> | **48** | 25 | <sub>Ljubljana, Slovenia</sub> |
 | 148 | [Patrick](https://github.com/patik123) <sub>&#64;patik123</sub> | **48** | 9 | <sub>Slovenia</sub> |
