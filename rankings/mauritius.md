@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,366 +360,366 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/J3-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/J3-Tech/Office-Document-Converter"><b>J3-Tech/Office-Document-Converter</b></a><br><sub>Office Document Convertor (ODC) is an online convertor for office document which runs as a web service. Its aim is to p…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/embedded-graphics-web-simulator"><b>rahul-thakoor/embedded-graphics-web-simulator</b></a><br><sub>A web simulator for the embedded-graphics library</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/first-steps-with-linux-resources"><b>thatstraw/first-steps-with-linux-resources</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Abdur-rahmaanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdur-rahmaanJ/termcharts"><b>Abdur-rahmaanJ/termcharts</b></a><br><sub>Terminal charts</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Thera"><b>yuvraj108c/ComfyUI-Thera</b></a><br><sub>ComfyUI unofficial implementation of Thera - Aliasing-Free Arbitrary-Scale Super-Resolution with Neural Heat Fields</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ashvin-bhuttoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashvin-bhuttoo/RarbgAdvancedSearch"><b>ashvin-bhuttoo/RarbgAdvancedSearch</b></a><br><sub>Rarbg Advanced Search is an advanced search tool for the popular torrent site Rarbg</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/percymamedy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/percymamedy/laravel-dev-booter"><b>percymamedy/laravel-dev-booter</b></a><br><sub>:construction: Boost your Laravel app by registering Prod services only on Prod.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/shaan1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaan1337/quiz"><b>shaan1337/quiz</b></a><br><sub>Web-based, real-time, multiplayer multiple-choice quiz with node.js server</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/BarbUk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BarbUk/dotfiles"><b>BarbUk/dotfiles</b></a><br><sub>My dotfiles, used on archlinux, osx and debian</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/k3ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k3ii/revq"><b>k3ii/revq</b></a><br><sub>CLI tool to seach and filter GitHub pull requests</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/marclamberti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marclamberti/airflow-materials-vm"><b>marclamberti/airflow-materials-vm</b></a><br><sub>Materials for the course The Complete Hands-On Introduction to Apache Airflow</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Facerestore-Tensorrt"><b>yuvraj108c/ComfyUI-Facerestore-Tensorrt</b></a><br><sub>Tensorrt implementation for ultra fast face restoration inside ComfyUI</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/laravel-ai-memory"><b>eznix86/laravel-ai-memory</b></a><br><sub>Make your Agent Remember Things</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-PiperTTS"><b>yuvraj108c/ComfyUI-PiperTTS</b></a><br><sub>ComfyUI Piper TTS Custom Node</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/MaskyS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaskyS/daily_steps"><b>MaskyS/daily&#95;steps</b></a> <sub>archived</sub><br><sub>A Flutter app that displays your steps for the day.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/512banque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/512banque/uule-grabber"><b>512banque/uule-grabber</b></a><br><sub>Uule parameter used for geolocation by Google</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Anu-bhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anu-bhav/Paraphrasing"><b>Anu-bhav/Paraphrasing</b></a><br><sub>The tool uses the Quillbot website to paraphrase a text file and produces a docx file containing multiple alternatives…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Abhijeet-Pitumbur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abhijeet-Pitumbur/Hyperdrive"><b>Abhijeet-Pitumbur/Hyperdrive</b></a><br><sub>Hyperdrive · Car Racing Game · Windows · C#, Unity, Blender</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
+<td><img src="https://github.com/Red-Parakeet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Parakeet/PhantomShell"><b>Red-Parakeet/PhantomShell</b></a><br><sub>PowerShell reverse-shell payload generator engineered to bypass Windows Defender and AMSI.</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/k3ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k3ii/conze"><b>k3ii/conze</b></a><br><sub>Conze: CLI for viewing and comparing holidays across countries.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/marclamberti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marclamberti/webinar-airflow-chart"><b>marclamberti/webinar-airflow-chart</b></a><br><sub>Materials of the Official Helm Chart Webinar</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">34</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/Remotion-Matrix-Renderer"><b>yuvraj108c/Remotion-Matrix-Renderer</b></a><br><sub>Render remotion videos blazingly fast (6x) using github actions</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/kavishgr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavishgr/ghrelease"><b>kavishgr/ghrelease</b></a> <sub>archived</sub><br><sub>ghrelease(github release) is a CLI tool that fetches and installs the latest release assets from Github for MacOS and L…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/marclamberti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marclamberti/airflow-materials-aws"><b>marclamberti/airflow-materials-aws</b></a><br><sub>Materials for the next course</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">69</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/pyscriptsforpentesters"><b>thatstraw/pyscriptsforpentesters</b></a><br><sub>This repository will contain python scripts for hackers and pentesters</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/BarbUk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BarbUk/snippy"><b>BarbUk/snippy</b></a><br><sub>Snippet manager with rofi and fzf</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/mgjules.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgjules/chat-demo"><b>mgjules/chat-demo</b></a><br><sub>Websocket chat demo made in HTMX, Templ, AlpineJS and Go.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Abdur-rahmaanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdur-rahmaanJ/richterm"><b>Abdur-rahmaanJ/richterm</b></a><br><sub>Rich terminals. follows Python&#39;s rich conventions (6k+ downloads)</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/php-optimize"><b>eznix86/php-optimize</b></a><br><sub>Tooling and docs to optimize php using opcache, php-fpm/frankenphp</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ml-depth-pro-tensorrt"><b>yuvraj108c/ml-depth-pro-tensorrt</b></a><br><sub>Experimental TensorRT implementation of apple ml-depth-pro for faster inference</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/cron-cheatsheet"><b>thatstraw/cron-cheatsheet</b></a><br><sub>Cron is best for scheduling repetitive tasks. Cron is a utility tool that allows users to enter commands for repeating…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/tailscale-derper-ansible"><b>eznix86/tailscale-derper-ansible</b></a><br><sub>Quick and Easy way to setup a Tailscale DERP server on a VPS</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/mcp-gateway"><b>eznix86/mcp-gateway</b></a><br><sub>Too much tools in context. Use a gateway</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/krishnenc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krishnenc/akka-resque"><b>krishnenc/akka-resque</b></a><br><sub>A resque clone written using scala/akka</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/kseal"><b>eznix86/kseal</b></a><br><sub>CLI tool to view, export, encrypt, and decrypt Kubernetes Secrets.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Abdur-rahmaanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdur-rahmaanJ/meteomoris"><b>Abdur-rahmaanJ/meteomoris</b></a><br><sub>The weather in mauritius! (79k+ downloads)</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/binouze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binouze/GoogleUserMessagingPlatform"><b>binouze/GoogleUserMessagingPlatform</b></a><br><sub>Simple implementation of Google AdMob User Messaging Platform to use in Unity projects on iOS and Android</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Linux-Commands-Mindmap"><b>thatstraw/Linux-Commands-Mindmap</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/IlyaFaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaFaer/ForwardOnlyGame"><b>IlyaFaer/ForwardOnlyGame</b></a> <sub>archived</sub><br><sub>Forward Only is a strategic indie game about weaponized train and its crew. Become a captain of a war machine on rails…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/laravel-version"><b>eznix86/laravel-version</b></a><br><sub>Manage your Application Version</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/marclamberti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marclamberti/airflow-eks-helm-chart"><b>marclamberti/airflow-eks-helm-chart</b></a><br><sub>Airflow helm chart for AWS EKS</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">71</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/MrSunshyne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSunshyne/mauritius-dataset-electricity"><b>MrSunshyne/mauritius-dataset-electricity</b></a><br><sub>The aim is to provide a hassle-free way to use the data to build applications to show close-to-realtime power-outage in…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/binouze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binouze/HTMLBitmapFonts"><b>binouze/HTMLBitmapFonts</b></a><br><sub>Starling extension for using bitmap fonts with simplified html for styling texts</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>ActionScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/multiple-website-domain-subdomain-nginx-with-SSL-vps"><b>eznix86/multiple-website-domain-subdomain-nginx-with-SSL-vps</b></a><br><sub>Documentation to host multiple websites, or subdomain on a VPS</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xelab04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelab04/KRaft"><b>xelab04/KRaft</b></a><br><sub>Run a serverless cloud on your own infrastructure.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/anubis-kubernetes-operator"><b>eznix86/anubis-kubernetes-operator</b></a><br><sub>Techaro&#39;s Anubis Firewall For Kubernetes</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/k3ii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k3ii/git-cz"><b>k3ii/git-cz</b></a><br><sub>A simple commitizen written in rust</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-YoloNasPose-Tensorrt"><b>yuvraj108c/ComfyUI-YoloNasPose-Tensorrt</b></a><br><sub>ComfyUI ultra fast (100+ FPS) pose estimation custom node</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/confuzeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/confuzeus/simple-django"><b>confuzeus/simple-django</b></a><br><sub>Simple Django project template</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rc0j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rc0j/Xtweaks-debloater"><b>rc0j/Xtweaks-debloater</b></a> <sub>archived</sub><br><sub>🦊 Xtweaks Deloater - A tool 🛠 for debloating your devices using ADB</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/veegishx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veegishx/Alexi5"><b>veegishx/Alexi5</b></a><br><sub>A Discord Bot built using discordJS. Started as a joke for spamming memes. Branch &quot;v2&quot; is currently being used for acti…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/itsmetraw"><b>thatstraw/itsmetraw</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/chatgpt-search-suggestions-extension"><b>yuvraj108c/chatgpt-search-suggestions-extension</b></a><br><sub>A Chrome extension which provides google search suggestions to ChatGPT</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">6</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/mrugtangy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrugtangy/mbcchannels"><b>mrugtangy/mbcchannels</b></a><br><sub>Playlist for MBC Play Channels that can be used on any M3U-supported media player!</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">2</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Python (31 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (32 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 31 | ████████ | 3.0k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
-| No language detected | 14 | ███▋ | 1.5k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
-| JavaScript | 9 | ██▍ | 770 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
-| Shell | 8 | ██▏ | 1.7k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
+| Python | 32 | ████████ | 3.0k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
+| No language detected | 13 | ███▎ | 1.5k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
+| JavaScript | 9 | ██▎ | 795 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
+| Shell | 8 | ██ | 1.7k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
 | C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
@@ -746,12 +746,12 @@
 | Jupyter Notebook | 1 | ▎ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
 | Vue | 1 | ▎ | 158 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
 | Visual Basic | 1 | ▎ | 51 | #44 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
-| Dart | 1 | ▎ | 30 | #62 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
-| Dockerfile | 1 | ▎ | 27 | #67 <a href="https://github.com/marclamberti/webinar-airflow-chart">marclamberti/webinar-airflow-chart</a> |
-| Jinja | 1 | ▎ | 23 | #78 <a href="https://github.com/eznix86/tailscale-derper-ansible">eznix86/tailscale-derper-ansible</a> |
-| Scala | 1 | ▎ | 22 | #80 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
-| ActionScript | 1 | ▎ | 20 | #89 <a href="https://github.com/binouze/HTMLBitmapFonts">binouze/HTMLBitmapFonts</a> |
-| Makefile | 1 | ▎ | 20 | #92 <a href="https://github.com/eznix86/anubis-kubernetes-operator">eznix86/anubis-kubernetes-operator</a> |
+| Dart | 1 | ▎ | 30 | #63 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
+| Dockerfile | 1 | ▎ | 27 | #69 <a href="https://github.com/marclamberti/webinar-airflow-chart">marclamberti/webinar-airflow-chart</a> |
+| Jinja | 1 | ▎ | 23 | #80 <a href="https://github.com/eznix86/tailscale-derper-ansible">eznix86/tailscale-derper-ansible</a> |
+| Scala | 1 | ▎ | 22 | #82 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
+| ActionScript | 1 | ▎ | 20 | #91 <a href="https://github.com/binouze/HTMLBitmapFonts">binouze/HTMLBitmapFonts</a> |
+| Makefile | 1 | ▎ | 20 | #94 <a href="https://github.com/eznix86/anubis-kubernetes-operator">eznix86/anubis-kubernetes-operator</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 18 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

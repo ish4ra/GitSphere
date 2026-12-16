@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/goldbergyoni"><img src="https://avatars.githubusercontent.com/u/8571500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldbergyoni"><b>Yoni Goldberg</b></a><br><sub>&#64;goldbergyoni</sub></td>
-<td align="right"><b>4,943</b></td>
+<td align="right"><b>4,944</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal</sub></td>
-<td align="right"><b>2,584</b></td>
+<td align="right"><b>2,585</b></td>
 <td align="right">484</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/LeoNatan"><img src="https://avatars.githubusercontent.com/u/2270433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeoNatan"><b>Léo Natan</b></a><br><sub>&#64;LeoNatan</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">48</td>
 <td><sub>Ramat HaSharon, Israel</sub></td>
 </tr>
@@ -768,8 +768,8 @@
 | 134 | [Rotem Tamir](https://github.com/rotemtam) <sub>&#64;rotemtam</sub> | **168** | 62 | <sub>Israel</sub> |
 | 135 | [Paul Walsh](https://github.com/pwalsh) <sub>&#64;pwalsh</sub> | **168** | 13 | <sub>Tel Aviv</sub> |
 | 136 | [Amitai Burstein](https://github.com/amitaibu) <sub>&#64;amitaibu</sub> | **167** | 176 | <sub>Tel-Aviv, Israel</sub> |
-| 137 | [Omri Baso](https://github.com/OmriBaso) <sub>&#64;OmriBaso</sub> | **166** | 27 | <sub>Israel</sub> |
-| 138 | [Tomer Rosenfeld](https://github.com/rosenpin) <sub>&#64;rosenpin</sub> | **165** | 86 | <sub>Tel Aviv</sub> |
+| 137 | [Tomer Rosenfeld](https://github.com/rosenpin) <sub>&#64;rosenpin</sub> | **166** | 86 | <sub>Tel Aviv</sub> |
+| 138 | [Omri Baso](https://github.com/OmriBaso) <sub>&#64;OmriBaso</sub> | **166** | 27 | <sub>Israel</sub> |
 | 139 | [Tally Barak](https://github.com/Tallyb) <sub>&#64;Tallyb</sub> | **164** | 131 | <sub>Israel</sub> |
 | 140 | [Mark Veltzer](https://github.com/veltzer) <sub>&#64;veltzer</sub> | **163** | 229 | <sub>Holon, Israel</sub> |
 | 141 | [Shay Ronen](https://github.com/TheSnowGuru) <sub>&#64;TheSnowGuru</sub> | **163** | 88 | <sub>Israel</sub> |
@@ -1540,7 +1540,7 @@
 | 882 | [Guy Kahlon](https://github.com/GuyKahlon) <sub>&#64;GuyKahlon</sub> | **32** | 0 | <sub>Tel Aviv</sub> |
 | 883 | [George Daneke](https://github.com/Flatroy) <sub>&#64;Flatroy</sub> | **31** | 153 | <sub>Israel, Ramat Gan</sub> |
 | 884 | [yuvallanger](https://github.com/yuvallanger) <sub>&#64;yuvallanger</sub> | **31** | 147 | <sub>Israel</sub> |
-| 885 | [Israel Fruchter](https://github.com/fruch) <sub>&#64;fruch</sub> | **31** | 137 | <sub>Zufim, Israel</sub> |
+| 885 | [Israel Fruchter](https://github.com/fruch) <sub>&#64;fruch</sub> | **31** | 139 | <sub>Zufim, Israel</sub> |
 | 886 | [abaye](https://github.com/abaye123) <sub>&#64;abaye123</sub> | **31** | 94 | <sub>israel</sub> |
 | 887 | [Jonathan Geiger](https://github.com/geiger01) <sub>&#64;geiger01</sub> | **31** | 72 | <sub>Israel</sub> |
 | 888 | [Erez Freiberger](https://github.com/enoodle) <sub>&#64;enoodle</sub> | **31** | 62 | <sub>Israel</sub> |

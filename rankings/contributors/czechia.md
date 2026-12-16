@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 251</sub> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 255</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>251</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;378k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>255</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;380k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CZ.json">JSON</a>
 
 </div>
 
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/dimetron"><img src="https://avatars.githubusercontent.com/u/877433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimetron"><b>Dmytro Rashko</b></a><br><sub>&#64;dimetron · 89 followers</sub></td>
+<td><a href="https://github.com/dimetron"><img src="https://avatars.githubusercontent.com/u/877433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimetron"><b>Dmytro Rashko</b></a><br><sub>&#64;dimetron · 88 followers</sub></td>
 <td align="right"><b>2,714</b></td>
 <td align="right">1,986</td>
 <td align="right">547</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–251
+### Ranks 101–255
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -947,152 +947,156 @@
 | 111 | [Jan Šafránek](https://github.com/jsafrane) <sub>&#64;jsafrane</sub> | **674** | 245 | 239 | 171 | 8 |
 | 112 | [huynhthaihoa](https://github.com/huynhthaihoa) <sub>&#64;huynhthaihoa</sub> | **650** | 640 | 0 | 0 | 0 |
 | 113 | [Ludek Stehlik](https://github.com/lstehlik2809) <sub>&#64;lstehlik2809</sub> | **644** | 571 | 36 | 0 | 0 |
-| 114 | [milan jurkulák](https://github.com/mimoccc) <sub>&#64;mimoccc</sub> | **613** | 456 | 0 | 0 | 139 |
-| 115 | [Sanqui](https://github.com/Sanqui) <sub>&#64;Sanqui</sub> | **609** | 591 | 3 | 1 | 12 |
-| 116 | [Kuba Andrýsek](https://github.com/JakubAndrysek) <sub>&#64;JakubAndrysek</sub> | **602** | 541 | 47 | 1 | 2 |
-| 117 | [Zbynek Roubalik](https://github.com/zroubalik) <sub>&#64;zroubalik</sub> | **599** | 158 | 132 | 285 | 17 |
-| 118 | [Josef Strzibny](https://github.com/strzibny) <sub>&#64;strzibny</sub> | **586** | 517 | 36 | 24 | 4 |
-| 119 | [Filip Krikava](https://github.com/fikovnik) <sub>&#64;fikovnik</sub> | **574** | 541 | 22 | 1 | 4 |
-| 120 | [Martin Vidner](https://github.com/mvidner) <sub>&#64;mvidner</sub> | **562** | 424 | 46 | 77 | 11 |
-| 121 | [Petr Onderka](https://github.com/svick) <sub>&#64;svick</sub> | **553** | 116 | 128 | 202 | 98 |
-| 122 | [Adam Burdík](https://github.com/AdamBurdik) <sub>&#64;AdamBurdik</sub> | **538** | 469 | 11 | 6 | 2 |
-| 123 | [Jiri Hnidek](https://github.com/jirihnidek) <sub>&#64;jirihnidek</sub> | **517** | 185 | 121 | 191 | 8 |
-| 124 | [Petr Messner](https://github.com/messa) <sub>&#64;messa</sub> | **506** | 406 | 82 | 9 | 3 |
-| 125 | [Sergei Silnov](https://github.com/kumekay) <sub>&#64;kumekay</sub> | **505** | 327 | 93 | 15 | 41 |
-| 126 | [Šimon Let](https://github.com/curusarn) <sub>&#64;curusarn</sub> | **505** | 318 | 114 | 52 | 4 |
-| 127 | [Jan Tvrdík](https://github.com/JanTvrdik) <sub>&#64;JanTvrdik</sub> | **505** | 275 | 187 | 13 | 23 |
-| 128 | [Bohumír Zámečník](https://github.com/bzamecnik) <sub>&#64;bzamecnik</sub> | **497** | 489 | 0 | 0 | 1 |
-| 129 | [Tomas Holas](https://github.com/tomaash) <sub>&#64;tomaash</sub> | **481** | 475 | 3 | 0 | 0 |
-| 130 | [Josef Cacek](https://github.com/kwart) <sub>&#64;kwart</sub> | **480** | 350 | 102 | 14 | 10 |
-| 131 | [David Duong](https://github.com/dqbd) <sub>&#64;dqbd</sub> | **476** | 257 | 93 | 121 | 1 |
-| 132 | [Janko Marohnić](https://github.com/janko) <sub>&#64;janko</sub> | **465** | 387 | 17 | 19 | 31 |
-| 133 | [Pavel Polívka](https://github.com/polivkadev) <sub>&#64;polivkadev</sub> | **460** | 441 | 3 | 0 | 0 |
-| 134 | [Ondrej Novak](https://github.com/ondra-novak) <sub>&#64;ondra-novak</sub> | **437** | 433 | 0 | 0 | 1 |
-| 135 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **431** | 386 | 0 | 0 | 0 |
-| 136 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **426** | 233 | 85 | 20 | 60 |
-| 137 | [Josef Gajdusek](https://github.com/atx) <sub>&#64;atx</sub> | **417** | 389 | 11 | 0 | 11 |
-| 138 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **415** | 249 | 111 | 42 | 5 |
-| 139 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **412** | 397 | 2 | 2 | 3 |
-| 140 | [Luis Beltran](https://github.com/icebeam7) <sub>&#64;icebeam7</sub> | **412** | 334 | 1 | 1 | 3 |
-| 141 | [Petr Marek](https://github.com/mreq) <sub>&#64;mreq</sub> | **397** | 343 | 23 | 30 | 1 |
-| 142 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **394** | 142 | 172 | 60 | 2 |
-| 143 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **365** | 360 | 1 | 0 | 1 |
-| 144 | [Martina Kurková Nožičková](https://github.com/MartinaKurkova) <sub>&#64;MartinaKurkova</sub> | **363** | 359 | 0 | 0 | 0 |
-| 145 | [Jan Procházka](https://github.com/jprochazk) <sub>&#64;jprochazk</sub> | **363** | 258 | 35 | 21 | 32 |
-| 146 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **360** | 335 | 0 | 0 | 0 |
-| 147 | [Filip Troníček](https://github.com/filiptronicek) <sub>&#64;filiptronicek</sub> | **355** | 267 | 50 | 20 | 7 |
-| 148 | [Tomas Krejci](https://github.com/tomas789) <sub>&#64;tomas789</sub> | **350** | 252 | 60 | 0 | 33 |
-| 149 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **339** | 334 | 0 | 0 | 2 |
-| 150 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **339** | 294 | 2 | 0 | 32 |
-| 151 | [Jan Kuča](https://github.com/jankuca) <sub>&#64;jankuca</sub> | **310** | 259 | 47 | 1 | 0 |
-| 152 | [Josef Pospíšil](https://github.com/pepe) <sub>&#64;pepe</sub> | **307** | 130 | 14 | 146 | 5 |
-| 153 | [Lucas Constantino Silva](https://github.com/lucasconstantino) <sub>&#64;lucasconstantino</sub> | **300** | 298 | 2 | 0 | 0 |
-| 154 | [Martin Dvořák](https://github.com/madvorak) <sub>&#64;madvorak</sub> | **297** | 257 | 3 | 12 | 14 |
-| 155 | [Jan Killian](https://github.com/iki) <sub>&#64;iki</sub> | **291** | 158 | 21 | 0 | 53 |
-| 156 | [Felix](https://github.com/Kubenew) <sub>&#64;Kubenew</sub> | **288** | 263 | 0 | 0 | 0 |
-| 157 | [Martin Michálek](https://github.com/machal) <sub>&#64;machal</sub> | **280** | 244 | 3 | 0 | 27 |
-| 158 | [Sorki](https://github.com/sorki) <sub>&#64;sorki</sub> | **274** | 205 | 45 | 9 | 0 |
-| 159 | [Ondřej Žára](https://github.com/ondras) <sub>&#64;ondras</sub> | **262** | 228 | 6 | 0 | 13 |
-| 160 | [Tomas Barton](https://github.com/deric) <sub>&#64;deric</sub> | **261** | 154 | 86 | 7 | 7 |
-| 161 | [Karel Bilek](https://github.com/karelbilek) <sub>&#64;karelbilek</sub> | **258** | 196 | 26 | 5 | 17 |
-| 162 | [Alena Varkockova](https://github.com/alenkacz) <sub>&#64;alenkacz</sub> | **244** | 155 | 62 | 24 | 0 |
-| 163 | [jistr](https://github.com/jistr) <sub>&#64;jistr</sub> | **231** | 44 | 36 | 150 | 0 |
-| 164 | [Jakub Onderka](https://github.com/JakubOnderka) <sub>&#64;JakubOnderka</sub> | **225** | 20 | 194 | 1 | 5 |
-| 165 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **220** | 202 | 0 | 9 | 0 |
-| 166 | [PetraVidnerova](https://github.com/PetraVidnerova) <sub>&#64;PetraVidnerova</sub> | **216** | 205 | 3 | 1 | 0 |
-| 167 | [Mirek Kratochvil](https://github.com/exaexa) <sub>&#64;exaexa</sub> | **216** | 141 | 27 | 23 | 14 |
-| 168 | [Daniel Suchý](https://github.com/Nodonisko) <sub>&#64;Nodonisko</sub> | **215** | 167 | 30 | 2 | 4 |
-| 169 | [Jakub Hlusička](https://github.com/Limeth) <sub>&#64;Limeth</sub> | **211** | 174 | 6 | 1 | 12 |
-| 170 | [Jan Andrle](https://github.com/jaandrle) <sub>&#64;jaandrle</sub> | **201** | 168 | 7 | 1 | 16 |
-| 171 | [zoocityboy](https://github.com/zoocityboy) <sub>&#64;zoocityboy</sub> | **187** | 155 | 22 | 0 | 1 |
-| 172 | [Petr Simecek](https://github.com/simecek) <sub>&#64;simecek</sub> | **185** | 150 | 16 | 1 | 1 |
-| 173 | [David Strejc](https://github.com/david-strejc) <sub>&#64;david-strejc</sub> | **183** | 170 | 2 | 0 | 1 |
-| 174 | [Pavel Lang](https://github.com/langpavel) <sub>&#64;langpavel</sub> | **183** | 142 | 30 | 6 | 1 |
-| 175 | [Petr Brzek](https://github.com/petrbrzek) <sub>&#64;petrbrzek</sub> | **182** | 168 | 6 | 1 | 0 |
-| 176 | [Lukáš Vlček](https://github.com/lukas-vlcek) <sub>&#64;lukas-vlcek</sub> | **176** | 26 | 46 | 72 | 32 |
-| 177 | [Vlad Zarytovskii](https://github.com/vzarytovskii) <sub>&#64;vzarytovskii</sub> | **170** | 141 | 9 | 10 | 3 |
-| 178 | [Tomáš Nožička](https://github.com/tnozicka) <sub>&#64;tnozicka</sub> | **164** | 112 | 49 | 2 | 0 |
-| 179 | [Marek Fajkus](https://github.com/turboMaCk) <sub>&#64;turboMaCk</sub> | **163** | 124 | 13 | 17 | 2 |
-| 180 | [K3A](https://github.com/k3a) <sub>&#64;k3a</sub> | **158** | 128 | 13 | 1 | 0 |
-| 181 | [Michal Stehlík](https://github.com/MichalStehlik) <sub>&#64;MichalStehlik</sub> | **157** | 154 | 1 | 0 | 0 |
-| 182 | [Petr Sedlacek](https://github.com/piit79) <sub>&#64;piit79</sub> | **151** | 144 | 1 | 0 | 1 |
-| 183 | [Viliam Elischer](https://github.com/vire) <sub>&#64;vire</sub> | **151** | 85 | 44 | 1 | 1 |
-| 184 | [Tomáš Hrnčiar](https://github.com/hrnciar) <sub>&#64;hrnciar</sub> | **144** | 71 | 28 | 1 | 20 |
-| 185 | [Adam M](https://github.com/adokitkat) <sub>&#64;adokitkat</sub> | **143** | 111 | 13 | 8 | 4 |
-| 186 | [Roman Masek](https://github.com/romario333) <sub>&#64;romario333</sub> | **141** | 84 | 46 | 1 | 2 |
-| 187 | [Michal Altair Valášek](https://github.com/ridercz) <sub>&#64;ridercz</sub> | **136** | 128 | 4 | 0 | 2 |
-| 188 | [Alicja Kario](https://github.com/tomato42) <sub>&#64;tomato42</sub> | **134** | 73 | 25 | 28 | 4 |
-| 189 | [Martin Kluska](https://github.com/pionl) <sub>&#64;pionl</sub> | **133** | 91 | 27 | 3 | 7 |
-| 190 | [Bertik23](https://github.com/Bertik23) <sub>&#64;Bertik23</sub> | **124** | 108 | 7 | 6 | 1 |
-| 191 | [Jiří Vrba](https://github.com/jirkavrba) <sub>&#64;jirkavrba</sub> | **123** | 77 | 22 | 0 | 6 |
-| 192 | [Ondrej Kokes](https://github.com/kokes) <sub>&#64;kokes</sub> | **123** | 72 | 28 | 2 | 8 |
-| 193 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **120** | 116 | 0 | 0 | 0 |
-| 194 | [Vojtěch Boček](https://github.com/Tasssadar) <sub>&#64;Tasssadar</sub> | **119** | 90 | 11 | 8 | 3 |
-| 195 | [Evgeny](https://github.com/Evalle) <sub>&#64;Evalle</sub> | **108** | 97 | 10 | 0 | 0 |
-| 196 | [Vojtěch Sázel](https://github.com/wojta) <sub>&#64;wojta</sub> | **106** | 81 | 20 | 2 | 0 |
-| 197 | [Adam Uhlíř](https://github.com/AuHau) <sub>&#64;AuHau</sub> | **106** | 73 | 10 | 5 | 7 |
-| 198 | [Jan Žák](https://github.com/zakjan) <sub>&#64;zakjan</sub> | **102** | 98 | 4 | 0 | 0 |
-| 199 | [Martin Hub](https://github.com/hubmartin) <sub>&#64;hubmartin</sub> | **102** | 80 | 17 | 0 | 0 |
-| 200 | [Catalin Miron](https://github.com/catalinmiron) <sub>&#64;catalinmiron</sub> | **92** | 89 | 1 | 0 | 0 |
-| 201 | [Gaël Écorchard](https://github.com/galou) <sub>&#64;galou</sub> | **92** | 26 | 30 | 6 | 10 |
-| 202 | [Ludek Novy](https://github.com/ludeknovy) <sub>&#64;ludeknovy</sub> | **91** | 42 | 45 | 3 | 1 |
-| 203 | [Jan Bednář](https://github.com/Creeperface01) <sub>&#64;Creeperface01</sub> | **85** | 75 | 3 | 0 | 1 |
-| 204 | [Linda Hrdinová](https://github.com/LindaHrdinova) <sub>&#64;LindaHrdinova</sub> | **84** | 78 | 0 | 0 | 2 |
-| 205 | [Pavel &#39;Strajk&#39; Dolecek](https://github.com/Strajk) <sub>&#64;Strajk</sub> | **81** | 37 | 16 | 2 | 19 |
-| 206 | [Dump-GUY](https://github.com/Dump-GUY) <sub>&#64;Dump-GUY</sub> | **76** | 60 | 0 | 0 | 0 |
-| 207 | [Marek Veselý](https://github.com/notmarek) <sub>&#64;notmarek</sub> | **74** | 44 | 8 | 2 | 6 |
-| 208 | [Tomáš Hübelbauer](https://github.com/TomasHubelbauer) <sub>&#64;TomasHubelbauer</sub> | **71** | 35 | 8 | 1 | 16 |
-| 209 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **70** | 30 | 10 | 23 | 5 |
-| 210 | [Alex Devero](https://github.com/alexdevero) <sub>&#64;alexdevero</sub> | **67** | 62 | 0 | 0 | 0 |
-| 211 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **62** | 40 | 4 | 0 | 4 |
-| 212 | [Václav Dohnal](https://github.com/illagrenan) <sub>&#64;illagrenan</sub> | **61** | 55 | 5 | 1 | 0 |
-| 213 | [Jonathas Ribeiro](https://github.com/jonathas) <sub>&#64;jonathas</sub> | **60** | 57 | 0 | 1 | 0 |
-| 214 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **59** | 52 | 4 | 0 | 0 |
-| 215 | [Aleš Najmann](https://github.com/littleli) <sub>&#64;littleli</sub> | **57** | 39 | 6 | 0 | 2 |
-| 216 | [Igor Raits](https://github.com/igor-raits) <sub>&#64;igor-raits</sub> | **54** | 9 | 16 | 6 | 16 |
-| 217 | [Ondřej Plátek](https://github.com/oplatek) <sub>&#64;oplatek</sub> | **53** | 48 | 3 | 0 | 1 |
-| 218 | [Jakub Beneš](https://github.com/jukben) <sub>&#64;jukben</sub> | **53** | 39 | 6 | 0 | 1 |
-| 219 | [Jakub Kulhan](https://github.com/jakubkulhan) <sub>&#64;jakubkulhan</sub> | **52** | 14 | 25 | 0 | 0 |
-| 220 | [Jan Tesař](https://github.com/tesar-tech) <sub>&#64;tesar-tech</sub> | **51** | 29 | 8 | 0 | 5 |
-| 221 | [Marek Čermák](https://github.com/CermakM) <sub>&#64;CermakM</sub> | **45** | 30 | 13 | 0 | 1 |
-| 222 | [James Fuller](https://github.com/xquery) <sub>&#64;xquery</sub> | **45** | 16 | 15 | 11 | 2 |
-| 223 | [Petr Hodina](https://github.com/phodina) <sub>&#64;phodina</sub> | **36** | 3 | 19 | 0 | 2 |
-| 224 | [Anton Firszov](https://github.com/antonfirsov) <sub>&#64;antonfirsov</sub> | **35** | 9 | 13 | 8 | 3 |
-| 225 | [Tomáš Konrády](https://github.com/tommmyy) <sub>&#64;tommmyy</sub> | **33** | 25 | 5 | 0 | 1 |
-| 226 | [Nella Honusová](https://github.com/nellahonusova) <sub>&#64;nellahonusova</sub> | **31** | 1 | 8 | 0 | 10 |
-| 227 | [Vijay Jaisankar](https://github.com/vijay-jaisankar) <sub>&#64;vijay-jaisankar</sub> | **30** | 26 | 0 | 0 | 0 |
-| 228 | [Marian Schubert](https://github.com/maio) <sub>&#64;maio</sub> | **30** | 25 | 1 | 0 | 2 |
-| 229 | [Fatih Akturk](https://github.com/fakturk) <sub>&#64;fakturk</sub> | **25** | 8 | 7 | 0 | 3 |
-| 230 | [Oleg Bulatov](https://github.com/dmage) <sub>&#64;dmage</sub> | **22** | 16 | 2 | 0 | 1 |
-| 231 | [serycjon](https://github.com/serycjon) <sub>&#64;serycjon</sub> | **22** | 15 | 0 | 0 | 2 |
-| 232 | [Jiří Novák](https://github.com/Kyoshido) <sub>&#64;Kyoshido</sub> | **22** | 9 | 1 | 0 | 0 |
-| 233 | [Lubomir Rintel](https://github.com/lkundrak) <sub>&#64;lkundrak</sub> | **20** | 17 | 1 | 0 | 0 |
-| 234 | [Rado Sohlich](https://github.com/sohlich) <sub>&#64;sohlich</sub> | **20** | 14 | 3 | 0 | 0 |
-| 235 | [Olena Horovenko](https://github.com/olena-ho) <sub>&#64;olena-ho</sub> | **19** | 5 | 1 | 0 | 12 |
-| 236 | [Karel Minarik](https://github.com/karmi) <sub>&#64;karmi</sub> | **15** | 15 | 0 | 0 | 0 |
-| 237 | [Václav Klecanda](https://github.com/vencax) <sub>&#64;vencax</sub> | **15** | 10 | 1 | 0 | 1 |
-| 238 | [Sam](https://github.com/SamCZ) <sub>&#64;SamCZ</sub> | **15** | 7 | 0 | 0 | 0 |
-| 239 | [Ondřej Hruška](https://github.com/MightyPork) <sub>&#64;MightyPork</sub> | **13** | 9 | 1 | 0 | 2 |
-| 240 | [martin](https://github.com/Visgean) <sub>&#64;Visgean</sub> | **12** | 12 | 0 | 0 | 0 |
-| 241 | [Dio Lazar](https://github.com/dionysio) <sub>&#64;dionysio</sub> | **12** | 5 | 7 | 0 | 0 |
-| 242 | [Tomáš Peterka](https://github.com/katomaso) <sub>&#64;katomaso</sub> | **12** | 3 | 3 | 1 | 2 |
-| 243 | [Jonáš Kulhánek](https://github.com/jkulhanek) <sub>&#64;jkulhanek</sub> | **11** | 7 | 0 | 4 | 0 |
-| 244 | [Martin Novák](https://github.com/martinnov92) <sub>&#64;martinnov92</sub> | **9** | 7 | 0 | 0 | 0 |
-| 245 | [Tomas Ruzicka](https://github.com/LeZuse) <sub>&#64;LeZuse</sub> | **7** | 4 | 0 | 0 | 1 |
-| 246 | [Tomáš Horáček](https://github.com/heracek) <sub>&#64;heracek</sub> | **7** | 0 | 3 | 0 | 1 |
-| 247 | [Tomas Vymazal](https://github.com/MyOwnClone) <sub>&#64;MyOwnClone</sub> | **6** | 0 | 0 | 0 | 2 |
-| 248 | [Adam Žurek](https://github.com/adaamz) <sub>&#64;adaamz</sub> | **3** | 1 | 0 | 1 | 0 |
-| 249 | [Max Faber](https://github.com/max-fabertech) <sub>&#64;max-fabertech</sub> | **3** | 0 | 1 | 0 | 0 |
-| 250 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **2** | 0 | 0 | 0 | 0 |
+| 114 | [Dan Homola](https://github.com/no23reason) <sub>&#64;no23reason</sub> | **631** | 362 | 60 | 197 | 5 |
+| 115 | [milan jurkulák](https://github.com/mimoccc) <sub>&#64;mimoccc</sub> | **613** | 456 | 0 | 0 | 139 |
+| 116 | [Sanqui](https://github.com/Sanqui) <sub>&#64;Sanqui</sub> | **609** | 591 | 3 | 1 | 12 |
+| 117 | [Kuba Andrýsek](https://github.com/JakubAndrysek) <sub>&#64;JakubAndrysek</sub> | **602** | 541 | 47 | 1 | 2 |
+| 118 | [Zbynek Roubalik](https://github.com/zroubalik) <sub>&#64;zroubalik</sub> | **599** | 158 | 132 | 285 | 17 |
+| 119 | [Josef Strzibny](https://github.com/strzibny) <sub>&#64;strzibny</sub> | **586** | 517 | 36 | 24 | 4 |
+| 120 | [Filip Krikava](https://github.com/fikovnik) <sub>&#64;fikovnik</sub> | **574** | 541 | 22 | 1 | 4 |
+| 121 | [Martin Vidner](https://github.com/mvidner) <sub>&#64;mvidner</sub> | **562** | 424 | 46 | 77 | 11 |
+| 122 | [Petr Onderka](https://github.com/svick) <sub>&#64;svick</sub> | **553** | 116 | 128 | 202 | 98 |
+| 123 | [Adam Burdík](https://github.com/AdamBurdik) <sub>&#64;AdamBurdik</sub> | **538** | 469 | 11 | 6 | 2 |
+| 124 | [Jiri Hnidek](https://github.com/jirihnidek) <sub>&#64;jirihnidek</sub> | **517** | 185 | 121 | 191 | 8 |
+| 125 | [Petr Messner](https://github.com/messa) <sub>&#64;messa</sub> | **506** | 406 | 82 | 9 | 3 |
+| 126 | [Sergei Silnov](https://github.com/kumekay) <sub>&#64;kumekay</sub> | **505** | 327 | 93 | 15 | 41 |
+| 127 | [Šimon Let](https://github.com/curusarn) <sub>&#64;curusarn</sub> | **505** | 318 | 114 | 52 | 4 |
+| 128 | [Jan Tvrdík](https://github.com/JanTvrdik) <sub>&#64;JanTvrdik</sub> | **505** | 275 | 187 | 13 | 23 |
+| 129 | [Bohumír Zámečník](https://github.com/bzamecnik) <sub>&#64;bzamecnik</sub> | **497** | 489 | 0 | 0 | 1 |
+| 130 | [Tomas Holas](https://github.com/tomaash) <sub>&#64;tomaash</sub> | **481** | 475 | 3 | 0 | 0 |
+| 131 | [Josef Cacek](https://github.com/kwart) <sub>&#64;kwart</sub> | **480** | 350 | 102 | 14 | 10 |
+| 132 | [David Duong](https://github.com/dqbd) <sub>&#64;dqbd</sub> | **476** | 257 | 93 | 121 | 1 |
+| 133 | [Janko Marohnić](https://github.com/janko) <sub>&#64;janko</sub> | **465** | 387 | 17 | 19 | 31 |
+| 134 | [Pavel Polívka](https://github.com/polivkadev) <sub>&#64;polivkadev</sub> | **460** | 441 | 3 | 0 | 0 |
+| 135 | [Ondrej Novak](https://github.com/ondra-novak) <sub>&#64;ondra-novak</sub> | **437** | 433 | 0 | 0 | 1 |
+| 136 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **431** | 386 | 0 | 0 | 0 |
+| 137 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **426** | 233 | 85 | 20 | 60 |
+| 138 | [Josef Gajdusek](https://github.com/atx) <sub>&#64;atx</sub> | **417** | 389 | 11 | 0 | 11 |
+| 139 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **415** | 249 | 111 | 42 | 5 |
+| 140 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **412** | 397 | 2 | 2 | 3 |
+| 141 | [Luis Beltran](https://github.com/icebeam7) <sub>&#64;icebeam7</sub> | **412** | 334 | 1 | 1 | 3 |
+| 142 | [Petr Marek](https://github.com/mreq) <sub>&#64;mreq</sub> | **397** | 343 | 23 | 30 | 1 |
+| 143 | [Jakub Kulík](https://github.com/kulikjak) <sub>&#64;kulikjak</sub> | **397** | 327 | 35 | 7 | 18 |
+| 144 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **394** | 142 | 172 | 60 | 2 |
+| 145 | [Jakub Filak](https://github.com/jfilak) <sub>&#64;jfilak</sub> | **368** | 322 | 28 | 1 | 4 |
+| 146 | [Instafluff](https://github.com/instafluff) <sub>&#64;instafluff</sub> | **365** | 360 | 1 | 0 | 1 |
+| 147 | [Martina Kurková Nožičková](https://github.com/MartinaKurkova) <sub>&#64;MartinaKurkova</sub> | **363** | 359 | 0 | 0 | 0 |
+| 148 | [Jan Procházka](https://github.com/jprochazk) <sub>&#64;jprochazk</sub> | **363** | 258 | 35 | 21 | 32 |
+| 149 | [František Milt](https://github.com/TheLazyTomcat) <sub>&#64;TheLazyTomcat</sub> | **360** | 335 | 0 | 0 | 0 |
+| 150 | [Filip Troníček](https://github.com/filiptronicek) <sub>&#64;filiptronicek</sub> | **355** | 267 | 50 | 20 | 7 |
+| 151 | [Tomas Krejci](https://github.com/tomas789) <sub>&#64;tomas789</sub> | **350** | 252 | 60 | 0 | 33 |
+| 152 | [Tomas Petricek](https://github.com/tpetricek) <sub>&#64;tpetricek</sub> | **339** | 334 | 0 | 0 | 2 |
+| 153 | [Filip Hracek](https://github.com/filiph) <sub>&#64;filiph</sub> | **339** | 294 | 2 | 0 | 32 |
+| 154 | [Jan Kuča](https://github.com/jankuca) <sub>&#64;jankuca</sub> | **310** | 259 | 47 | 1 | 0 |
+| 155 | [Josef Pospíšil](https://github.com/pepe) <sub>&#64;pepe</sub> | **307** | 130 | 14 | 146 | 5 |
+| 156 | [Lucas Constantino Silva](https://github.com/lucasconstantino) <sub>&#64;lucasconstantino</sub> | **300** | 298 | 2 | 0 | 0 |
+| 157 | [Martin Dvořák](https://github.com/madvorak) <sub>&#64;madvorak</sub> | **297** | 257 | 3 | 12 | 14 |
+| 158 | [Jan Killian](https://github.com/iki) <sub>&#64;iki</sub> | **291** | 158 | 21 | 0 | 53 |
+| 159 | [Felix](https://github.com/Kubenew) <sub>&#64;Kubenew</sub> | **288** | 263 | 0 | 0 | 0 |
+| 160 | [Martin Michálek](https://github.com/machal) <sub>&#64;machal</sub> | **280** | 244 | 3 | 0 | 27 |
+| 161 | [Sorki](https://github.com/sorki) <sub>&#64;sorki</sub> | **274** | 205 | 45 | 9 | 0 |
+| 162 | [Ondřej Žára](https://github.com/ondras) <sub>&#64;ondras</sub> | **262** | 228 | 6 | 0 | 13 |
+| 163 | [Tomas Barton](https://github.com/deric) <sub>&#64;deric</sub> | **261** | 154 | 86 | 7 | 7 |
+| 164 | [Karel Bilek](https://github.com/karelbilek) <sub>&#64;karelbilek</sub> | **258** | 196 | 26 | 5 | 17 |
+| 165 | [Alena Varkockova](https://github.com/alenkacz) <sub>&#64;alenkacz</sub> | **244** | 155 | 62 | 24 | 0 |
+| 166 | [jistr](https://github.com/jistr) <sub>&#64;jistr</sub> | **231** | 44 | 36 | 150 | 0 |
+| 167 | [Jakub Onderka](https://github.com/JakubOnderka) <sub>&#64;JakubOnderka</sub> | **225** | 20 | 194 | 1 | 5 |
+| 168 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **220** | 202 | 0 | 9 | 0 |
+| 169 | [PetraVidnerova](https://github.com/PetraVidnerova) <sub>&#64;PetraVidnerova</sub> | **216** | 205 | 3 | 1 | 0 |
+| 170 | [Mirek Kratochvil](https://github.com/exaexa) <sub>&#64;exaexa</sub> | **216** | 141 | 27 | 23 | 14 |
+| 171 | [Daniel Suchý](https://github.com/Nodonisko) <sub>&#64;Nodonisko</sub> | **215** | 167 | 30 | 2 | 4 |
+| 172 | [Jakub Hlusička](https://github.com/Limeth) <sub>&#64;Limeth</sub> | **211** | 174 | 6 | 1 | 12 |
+| 173 | [Jan Andrle](https://github.com/jaandrle) <sub>&#64;jaandrle</sub> | **201** | 168 | 7 | 1 | 16 |
+| 174 | [zoocityboy](https://github.com/zoocityboy) <sub>&#64;zoocityboy</sub> | **187** | 155 | 22 | 0 | 1 |
+| 175 | [Petr Simecek](https://github.com/simecek) <sub>&#64;simecek</sub> | **185** | 150 | 16 | 1 | 1 |
+| 176 | [David Strejc](https://github.com/david-strejc) <sub>&#64;david-strejc</sub> | **183** | 170 | 2 | 0 | 1 |
+| 177 | [Pavel Lang](https://github.com/langpavel) <sub>&#64;langpavel</sub> | **183** | 142 | 30 | 6 | 1 |
+| 178 | [Petr Brzek](https://github.com/petrbrzek) <sub>&#64;petrbrzek</sub> | **182** | 168 | 6 | 1 | 0 |
+| 179 | [Lukáš Vlček](https://github.com/lukas-vlcek) <sub>&#64;lukas-vlcek</sub> | **176** | 26 | 46 | 72 | 32 |
+| 180 | [Vlad Zarytovskii](https://github.com/vzarytovskii) <sub>&#64;vzarytovskii</sub> | **170** | 141 | 9 | 10 | 3 |
+| 181 | [Tomáš Nožička](https://github.com/tnozicka) <sub>&#64;tnozicka</sub> | **164** | 112 | 49 | 2 | 0 |
+| 182 | [Marek Fajkus](https://github.com/turboMaCk) <sub>&#64;turboMaCk</sub> | **163** | 124 | 13 | 17 | 2 |
+| 183 | [K3A](https://github.com/k3a) <sub>&#64;k3a</sub> | **158** | 128 | 13 | 1 | 0 |
+| 184 | [Michal Stehlík](https://github.com/MichalStehlik) <sub>&#64;MichalStehlik</sub> | **157** | 154 | 1 | 0 | 0 |
+| 185 | [Petr Sedlacek](https://github.com/piit79) <sub>&#64;piit79</sub> | **151** | 144 | 1 | 0 | 1 |
+| 186 | [Viliam Elischer](https://github.com/vire) <sub>&#64;vire</sub> | **151** | 85 | 44 | 1 | 1 |
+| 187 | [Tomáš Hrnčiar](https://github.com/hrnciar) <sub>&#64;hrnciar</sub> | **144** | 71 | 28 | 1 | 20 |
+| 188 | [Adam M](https://github.com/adokitkat) <sub>&#64;adokitkat</sub> | **143** | 111 | 13 | 8 | 4 |
+| 189 | [Roman Masek](https://github.com/romario333) <sub>&#64;romario333</sub> | **141** | 84 | 46 | 1 | 2 |
+| 190 | [Michal Altair Valášek](https://github.com/ridercz) <sub>&#64;ridercz</sub> | **136** | 128 | 4 | 0 | 2 |
+| 191 | [Alicja Kario](https://github.com/tomato42) <sub>&#64;tomato42</sub> | **134** | 73 | 25 | 28 | 4 |
+| 192 | [Martin Kluska](https://github.com/pionl) <sub>&#64;pionl</sub> | **133** | 91 | 27 | 3 | 7 |
+| 193 | [Bertik23](https://github.com/Bertik23) <sub>&#64;Bertik23</sub> | **124** | 108 | 7 | 6 | 1 |
+| 194 | [Jiří Vrba](https://github.com/jirkavrba) <sub>&#64;jirkavrba</sub> | **123** | 77 | 22 | 0 | 6 |
+| 195 | [Ondrej Kokes](https://github.com/kokes) <sub>&#64;kokes</sub> | **123** | 72 | 28 | 2 | 8 |
+| 196 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **120** | 116 | 0 | 0 | 0 |
+| 197 | [Vojtěch Boček](https://github.com/Tasssadar) <sub>&#64;Tasssadar</sub> | **119** | 90 | 11 | 8 | 3 |
+| 198 | [Evgeny](https://github.com/Evalle) <sub>&#64;Evalle</sub> | **108** | 97 | 10 | 0 | 0 |
+| 199 | [Vojtěch Sázel](https://github.com/wojta) <sub>&#64;wojta</sub> | **106** | 81 | 20 | 2 | 0 |
+| 200 | [Adam Uhlíř](https://github.com/AuHau) <sub>&#64;AuHau</sub> | **106** | 73 | 10 | 5 | 7 |
+| 201 | [Jan Žák](https://github.com/zakjan) <sub>&#64;zakjan</sub> | **102** | 98 | 4 | 0 | 0 |
+| 202 | [Martin Hub](https://github.com/hubmartin) <sub>&#64;hubmartin</sub> | **102** | 80 | 17 | 0 | 0 |
+| 203 | [Catalin Miron](https://github.com/catalinmiron) <sub>&#64;catalinmiron</sub> | **92** | 89 | 1 | 0 | 0 |
+| 204 | [Gaël Écorchard](https://github.com/galou) <sub>&#64;galou</sub> | **92** | 26 | 30 | 6 | 10 |
+| 205 | [Ludek Novy](https://github.com/ludeknovy) <sub>&#64;ludeknovy</sub> | **91** | 42 | 45 | 3 | 1 |
+| 206 | [Jan Bednář](https://github.com/Creeperface01) <sub>&#64;Creeperface01</sub> | **85** | 75 | 3 | 0 | 1 |
+| 207 | [Linda Hrdinová](https://github.com/LindaHrdinova) <sub>&#64;LindaHrdinova</sub> | **84** | 78 | 0 | 0 | 2 |
+| 208 | [Pavel &#39;Strajk&#39; Dolecek](https://github.com/Strajk) <sub>&#64;Strajk</sub> | **81** | 37 | 16 | 2 | 19 |
+| 209 | [Dump-GUY](https://github.com/Dump-GUY) <sub>&#64;Dump-GUY</sub> | **76** | 60 | 0 | 0 | 0 |
+| 210 | [Marek Veselý](https://github.com/notmarek) <sub>&#64;notmarek</sub> | **74** | 44 | 8 | 2 | 6 |
+| 211 | [Tomáš Hübelbauer](https://github.com/TomasHubelbauer) <sub>&#64;TomasHubelbauer</sub> | **71** | 35 | 8 | 1 | 16 |
+| 212 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **70** | 30 | 10 | 23 | 5 |
+| 213 | [Alex Devero](https://github.com/alexdevero) <sub>&#64;alexdevero</sub> | **67** | 62 | 0 | 0 | 0 |
+| 214 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **62** | 40 | 4 | 0 | 4 |
+| 215 | [Václav Dohnal](https://github.com/illagrenan) <sub>&#64;illagrenan</sub> | **61** | 55 | 5 | 1 | 0 |
+| 216 | [Jonathas Ribeiro](https://github.com/jonathas) <sub>&#64;jonathas</sub> | **60** | 57 | 0 | 1 | 0 |
+| 217 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **59** | 52 | 4 | 0 | 0 |
+| 218 | [Aleš Najmann](https://github.com/littleli) <sub>&#64;littleli</sub> | **57** | 39 | 6 | 0 | 2 |
+| 219 | [Igor Raits](https://github.com/igor-raits) <sub>&#64;igor-raits</sub> | **54** | 9 | 16 | 6 | 16 |
+| 220 | [Ondřej Plátek](https://github.com/oplatek) <sub>&#64;oplatek</sub> | **53** | 48 | 3 | 0 | 1 |
+| 221 | [Jakub Beneš](https://github.com/jukben) <sub>&#64;jukben</sub> | **53** | 39 | 6 | 0 | 1 |
+| 222 | [Jakub Kulhan](https://github.com/jakubkulhan) <sub>&#64;jakubkulhan</sub> | **52** | 14 | 25 | 0 | 0 |
+| 223 | [Jan Tesař](https://github.com/tesar-tech) <sub>&#64;tesar-tech</sub> | **51** | 29 | 8 | 0 | 5 |
+| 224 | [Marek Čermák](https://github.com/CermakM) <sub>&#64;CermakM</sub> | **45** | 30 | 13 | 0 | 1 |
+| 225 | [James Fuller](https://github.com/xquery) <sub>&#64;xquery</sub> | **45** | 16 | 15 | 11 | 2 |
+| 226 | [Vojtěch Krása](https://github.com/krasa) <sub>&#64;krasa</sub> | **38** | 34 | 0 | 0 | 4 |
+| 227 | [Petr Hodina](https://github.com/phodina) <sub>&#64;phodina</sub> | **36** | 3 | 19 | 0 | 2 |
+| 228 | [Anton Firszov](https://github.com/antonfirsov) <sub>&#64;antonfirsov</sub> | **35** | 9 | 13 | 8 | 3 |
+| 229 | [Tomáš Konrády](https://github.com/tommmyy) <sub>&#64;tommmyy</sub> | **33** | 25 | 5 | 0 | 1 |
+| 230 | [Nella Honusová](https://github.com/nellahonusova) <sub>&#64;nellahonusova</sub> | **31** | 1 | 8 | 0 | 10 |
+| 231 | [Vijay Jaisankar](https://github.com/vijay-jaisankar) <sub>&#64;vijay-jaisankar</sub> | **30** | 26 | 0 | 0 | 0 |
+| 232 | [Marian Schubert](https://github.com/maio) <sub>&#64;maio</sub> | **30** | 25 | 1 | 0 | 2 |
+| 233 | [Fatih Akturk](https://github.com/fakturk) <sub>&#64;fakturk</sub> | **25** | 8 | 7 | 0 | 3 |
+| 234 | [Oleg Bulatov](https://github.com/dmage) <sub>&#64;dmage</sub> | **22** | 16 | 2 | 0 | 1 |
+| 235 | [serycjon](https://github.com/serycjon) <sub>&#64;serycjon</sub> | **22** | 15 | 0 | 0 | 2 |
+| 236 | [Jiří Novák](https://github.com/Kyoshido) <sub>&#64;Kyoshido</sub> | **22** | 9 | 1 | 0 | 0 |
+| 237 | [Lubomir Rintel](https://github.com/lkundrak) <sub>&#64;lkundrak</sub> | **20** | 17 | 1 | 0 | 0 |
+| 238 | [Rado Sohlich](https://github.com/sohlich) <sub>&#64;sohlich</sub> | **20** | 14 | 3 | 0 | 0 |
+| 239 | [Olena Horovenko](https://github.com/olena-ho) <sub>&#64;olena-ho</sub> | **19** | 5 | 1 | 0 | 12 |
+| 240 | [Karel Minarik](https://github.com/karmi) <sub>&#64;karmi</sub> | **15** | 15 | 0 | 0 | 0 |
+| 241 | [Václav Klecanda](https://github.com/vencax) <sub>&#64;vencax</sub> | **15** | 10 | 1 | 0 | 1 |
+| 242 | [Sam](https://github.com/SamCZ) <sub>&#64;SamCZ</sub> | **15** | 7 | 0 | 0 | 0 |
+| 243 | [Ondřej Hruška](https://github.com/MightyPork) <sub>&#64;MightyPork</sub> | **13** | 9 | 1 | 0 | 2 |
+| 244 | [martin](https://github.com/Visgean) <sub>&#64;Visgean</sub> | **12** | 12 | 0 | 0 | 0 |
+| 245 | [Dio Lazar](https://github.com/dionysio) <sub>&#64;dionysio</sub> | **12** | 5 | 7 | 0 | 0 |
+| 246 | [Tomáš Peterka](https://github.com/katomaso) <sub>&#64;katomaso</sub> | **12** | 3 | 3 | 1 | 2 |
+| 247 | [Jonáš Kulhánek](https://github.com/jkulhanek) <sub>&#64;jkulhanek</sub> | **11** | 7 | 0 | 4 | 0 |
+| 248 | [Martin Novák](https://github.com/martinnov92) <sub>&#64;martinnov92</sub> | **9** | 7 | 0 | 0 | 0 |
+| 249 | [Tomas Ruzicka](https://github.com/LeZuse) <sub>&#64;LeZuse</sub> | **7** | 4 | 0 | 0 | 1 |
+| 250 | [Tomáš Horáček](https://github.com/heracek) <sub>&#64;heracek</sub> | **7** | 0 | 3 | 0 | 1 |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–251</b></summary>
+<summary><b>Ranks 251–255</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Juraj Solar ml.](https://github.com/jurajsolarml) <sub>&#64;jurajsolarml</sub> | **1** | 0 | 0 | 0 | 1 |
+| 251 | [Tomas Vymazal](https://github.com/MyOwnClone) <sub>&#64;MyOwnClone</sub> | **6** | 0 | 0 | 0 | 2 |
+| 252 | [Adam Žurek](https://github.com/adaamz) <sub>&#64;adaamz</sub> | **3** | 1 | 0 | 1 | 0 |
+| 253 | [Max Faber](https://github.com/max-fabertech) <sub>&#64;max-fabertech</sub> | **3** | 0 | 1 | 0 | 0 |
+| 254 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **2** | 0 | 0 | 0 | 0 |
+| 255 | [Juraj Solar ml.](https://github.com/jurajsolarml) <sub>&#64;jurajsolarml</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1156,7 +1160,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 255 of 1,588 discovered developers (1,333 awaiting measurement).
+- **Measured:** 259 of 1,588 discovered developers (1,329 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 1.

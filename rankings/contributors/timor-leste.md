@@ -80,11 +80,11 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel · 14 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">287</td>
-<td align="right">2</td>
+<td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel · 15 followers</sub></td>
+<td align="right"><b>324</b></td>
+<td align="right">319</td>
 <td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -758,7 +758,6 @@
 | 🥈 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **86** | #5 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **64** | #3 |
 | 4 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **13** | #4 |
-| 5 | [Noe Ferreira](https://github.com/codeferrel) <sub>&#64;codeferrel</sub> | **1** | #7 |
 
 </details>
 
@@ -784,7 +783,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 216 of 218 discovered developers (2 awaiting measurement).
+- **Measured:** 218 of 218 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 40 of 49 in round 1.

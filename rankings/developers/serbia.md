@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 620</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 620</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -585,14 +585,14 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlatnaspirala"><b>Nikola</b></a><br><sub>&#64;zlatnaspirala</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">82</td>
 <td><sub>Serbia , Nis</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">63</td>
 <td><sub>Serbia</sub></td>
 </tr>

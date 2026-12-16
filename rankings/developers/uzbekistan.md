@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/Mrprogrammer201"><img src="https://avatars.githubusercontent.com/u/158126630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrprogrammer201"><b>Samvel Mirzoyants</b></a><br><sub>&#64;Mrprogrammer201</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">0</td>
 <td><sub>Uzbekistan/Tashkent</sub></td>
 </tr>
@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/askaraliev14"><img src="https://avatars.githubusercontent.com/u/61119063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askaraliev14"><b>Fazliddin Askaraliev</b></a><br><sub>&#64;askaraliev14</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">6</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">2,798</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -811,7 +811,7 @@
 | 177 | [vlasta fokina](https://github.com/vlastafokina) <sub>&#64;vlastafokina</sub> | **73** | 0 | <sub>Uzbekistan, Tashkent</sub> |
 | 178 | [Adham](https://github.com/Adkhambek) <sub>&#64;Adkhambek</sub> | **72** | 111 | <sub>Tashkent, Uzbekistan</sub> |
 | 179 | [Raximboy Ibrohimov](https://github.com/Raximboy7) <sub>&#64;Raximboy7</sub> | **72** | 73 | <sub>Tashkent, Uzbekistan</sub> |
-| 180 | [Mekhroj Akhatkulov](https://github.com/akhatkulov) <sub>&#64;akhatkulov</sub> | **70** | 91 | <sub>Uzbekistan,Samarkand</sub> |
+| 180 | [Mekhroj Akhatkulov](https://github.com/akhatkulov) <sub>&#64;akhatkulov</sub> | **71** | 91 | <sub>Uzbekistan,Samarkand</sub> |
 | 181 | [Nick Kugaevsky](https://github.com/kugaevsky) <sub>&#64;kugaevsky</sub> | **70** | 78 | <sub>Tashkent, Uzbekistan</sub> |
 | 182 | [Shukurulloh](https://github.com/Eshukurullohdev) <sub>&#64;Eshukurullohdev</sub> | **70** | 70 | <sub>Uzbekistan</sub> |
 | 183 | [Atabekov Farrukh](https://github.com/augini) <sub>&#64;augini</sub> | **70** | 33 | <sub>Tashkent, Uzbekistan</sub> |

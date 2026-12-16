@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -860,9 +860,9 @@
 | 226 | [xenocidewiki](https://github.com/xenocidewiki) <sub>&#64;xenocidewiki</sub> | **175** | 44 | <sub>Norway</sub> |
 | 227 | [Anne Fouilloux](https://github.com/annefou) <sub>&#64;annefou</sub> | **174** | 370 | <sub>Oslo, NO</sub> |
 | 228 | [Trond A Ekseth](https://github.com/haste) <sub>&#64;haste</sub> | **174** | 58 | <sub>Oslo, Norway</sub> |
-| 229 | [Simen](https://github.com/Roxedus) <sub>&#64;Roxedus</sub> | **173** | 53 | <sub>Oslo</sub> |
-| 230 | [Torbjørn Rognes](https://github.com/torognes) <sub>&#64;torognes</sub> | **173** | 21 | <sub>Oslo, Norway</sub> |
-| 231 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **172** | 111 | <sub>Oslo, Norway</sub> |
+| 229 | [Torbjørn Rognes](https://github.com/torognes) <sub>&#64;torognes</sub> | **173** | 21 | <sub>Oslo, Norway</sub> |
+| 230 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **172** | 111 | <sub>Oslo, Norway</sub> |
+| 231 | [Simen](https://github.com/Roxedus) <sub>&#64;Roxedus</sub> | **171** | 53 | <sub>Oslo</sub> |
 | 232 | [Austin Bingham](https://github.com/abingham) <sub>&#64;abingham</sub> | **170** | 236 | <sub>Heggedal, Norway</sub> |
 | 233 | [Benedicte Raae](https://github.com/raae) <sub>&#64;raae</sub> | **170** | 82 | <sub>Oslo, Norway</sub> |
 | 234 | [Rustam Mehmandarov](https://github.com/mehmandarov) <sub>&#64;mehmandarov</sub> | **170** | 64 | <sub>Oslo, Norway</sub> |
@@ -873,12 +873,12 @@
 | 239 | [Gisle Aas](https://github.com/gisle) <sub>&#64;gisle</sub> | **168** | 68 | <sub>Bergen, Norway</sub> |
 | 240 | [UVVM](https://github.com/UVVM) <sub>&#64;UVVM</sub> | **167** | 7 | <sub>Norway</sub> |
 | 241 | [Christopher](https://github.com/skllcrn) <sub>&#64;skllcrn</sub> | **167** | 6 | <sub>Norway</sub> |
-| 242 | [Lars Ivar Hatledal](https://github.com/markaren) <sub>&#64;markaren</sub> | **166** | 51 | <sub>Norway</sub> |
-| 243 | [Felipe Espinoza](https://github.com/fespinoza) <sub>&#64;fespinoza</sub> | **166** | 50 | <sub>Sandefjord, Norway</sub> |
-| 244 | [Daniel Christensen](https://github.com/BobTheShoplifter) <sub>&#64;BobTheShoplifter</sub> | **166** | 33 | <sub>Norway</sub> |
-| 245 | [Mathias Rørvik](https://github.com/mathiasror) <sub>&#64;mathiasror</sub> | **166** | 25 | <sub>Oslo, Norway</sub> |
-| 246 | [Alfred E. Heggestad](https://github.com/alfredh) <sub>&#64;alfredh</sub> | **166** | 0 | <sub>Oslo</sub> |
-| 247 | [Ole Eskild Steensen](https://github.com/oleeskild) <sub>&#64;oleeskild</sub> | **165** | 97 | <sub>Norway</sub> |
+| 242 | [Ole Eskild Steensen](https://github.com/oleeskild) <sub>&#64;oleeskild</sub> | **166** | 97 | <sub>Norway</sub> |
+| 243 | [Lars Ivar Hatledal](https://github.com/markaren) <sub>&#64;markaren</sub> | **166** | 51 | <sub>Norway</sub> |
+| 244 | [Felipe Espinoza](https://github.com/fespinoza) <sub>&#64;fespinoza</sub> | **166** | 50 | <sub>Sandefjord, Norway</sub> |
+| 245 | [Daniel Christensen](https://github.com/BobTheShoplifter) <sub>&#64;BobTheShoplifter</sub> | **166** | 33 | <sub>Norway</sub> |
+| 246 | [Mathias Rørvik](https://github.com/mathiasror) <sub>&#64;mathiasror</sub> | **166** | 25 | <sub>Oslo, Norway</sub> |
+| 247 | [Alfred E. Heggestad](https://github.com/alfredh) <sub>&#64;alfredh</sub> | **166** | 0 | <sub>Oslo</sub> |
 | 248 | [Peder Bergebakken Sundt](https://github.com/pbsds) <sub>&#64;pbsds</sub> | **163** | 116 | <sub>Norway, Trondheim</sub> |
 | 249 | [Atle Mo](https://github.com/atlemo) <sub>&#64;atlemo</sub> | **163** | 13 | <sub>Nesodden, Norway</sub> |
 | 250 | [Exordium](https://github.com/ExordiumX) <sub>&#64;ExordiumX</sub> | **163** | 10 | <sub>Norway</sub> |
@@ -890,9 +890,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **162** | 163 | <sub>Bergen, Norway</sub> |
-| 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **162** | 154 | <sub>Norway</sub> |
-| 253 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **162** | 64 | <sub>Oslo</sub> |
+| 251 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **162** | 64 | <sub>Oslo</sub> |
+| 252 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **161** | 163 | <sub>Bergen, Norway</sub> |
+| 253 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 154 | <sub>Norway</sub> |
 | 254 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
 | 255 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **161** | 55 | <sub>Oslo, Norway</sub> |
 | 256 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **161** | 32 | <sub>Bergen, Norway</sub> |
@@ -1675,7 +1675,7 @@
 | Tønsberg | 5 | ▏ | #104 <a href="https://github.com/edvin">&#64;edvin</a> |
 | Norge | 4 | ▏ | #7 <a href="https://github.com/perborgen">&#64;perborgen</a> |
 | Sandnes | 4 | ▏ | #172 <a href="https://github.com/cslarsen">&#64;cslarsen</a> |
-| Sandefjord | 3 | ▏ | #243 <a href="https://github.com/fespinoza">&#64;fespinoza</a> |
+| Sandefjord | 3 | ▏ | #244 <a href="https://github.com/fespinoza">&#64;fespinoza</a> |
 | Ålesund | 3 | ▏ | #276 <a href="https://github.com/eirikb">&#64;eirikb</a> |
 | Kristiansand | 3 | ▏ | #434 <a href="https://github.com/roshanrajaratnam">&#64;roshanrajaratnam</a> |
 
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,616 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,670 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

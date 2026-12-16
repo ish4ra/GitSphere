@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 801</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 801</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,24 +444,24 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/COSSAVVU"><img src="https://avatars.githubusercontent.com/u/115111295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COSSAVVU"><b>Computing Science Students&#39; Association</b></a><br><sub>&#64;COSSAVVU</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">142</td>
-<td><sub>Accra - Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/maxwellkwarteng7"><img src="https://avatars.githubusercontent.com/u/84866440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellkwarteng7"><b>Maxwell Nsiah Kwarteng</b></a><br><sub>&#64;maxwellkwarteng7</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">15</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/frankodoom"><img src="https://avatars.githubusercontent.com/u/10815235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankodoom"><b>Frank Arkhurst Odoom</b></a><br><sub>&#64;frankodoom</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">287</td>
 <td><sub>Accra</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/COSSAVVU"><img src="https://avatars.githubusercontent.com/u/115111295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COSSAVVU"><b>Computing Science Students&#39; Association</b></a><br><sub>&#64;COSSAVVU</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">142</td>
+<td><sub>Accra - Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Edannan"><img src="https://avatars.githubusercontent.com/u/42790712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edannan"><b>Emmanuel Danso Annan</b></a><br><sub>&#64;Edannan</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">20</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -514,16 +514,16 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ikmazameti"><img src="https://avatars.githubusercontent.com/u/60759789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikmazameti"><b>Mawuli Azameti</b></a><br><sub>&#64;ikmazameti</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">82</td>
+<td><a href="https://github.com/JohananOppongAmoateng"><img src="https://avatars.githubusercontent.com/u/88411614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohananOppongAmoateng"><b>Johanan Oppong Amoateng</b></a><br><sub>&#64;JohananOppongAmoateng</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">96</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/JohananOppongAmoateng"><img src="https://avatars.githubusercontent.com/u/88411614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohananOppongAmoateng"><b>Johanan Oppong Amoateng</b></a><br><sub>&#64;JohananOppongAmoateng</sub></td>
+<td><a href="https://github.com/ikmazameti"><img src="https://avatars.githubusercontent.com/u/60759789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikmazameti"><b>Mawuli Azameti</b></a><br><sub>&#64;ikmazameti</sub></td>
 <td align="right"><b>161</b></td>
-<td align="right">96</td>
+<td align="right">82</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>

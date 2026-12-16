@@ -73,7 +73,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.6k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 21 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
 | 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 6.0k | <sub>DivinPrince/quickinbox · ★ 444</sub> |
-| 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.2k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
+| 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.3k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.2k | <sub>dolotech/ebook · ★ 2.1k</sub> |
 | 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.6k | <sub>Cabdulahi/pish · ★ 263</sub> |
 | 26 | 🇱🇾 [Libya](./libya.md) | 🟡 100 | 3.6k | <sub>mohn93/AdvancedPageControl · ★ 666</sub> |
@@ -294,7 +294,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |
 | 11 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 100 | 3.4k | <sub>Equim-chan/Mortal · ★ 1.6k</sub> |
 | 12 | 🇬🇾 [Guyana](./guyana.md) | 🟡 100 | 1.5k | <sub>LUCKYS1NGHH/ChillPill-Shell · ★ 246</sub> |
-| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 242</sub> |
+| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 243</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 51 | 8 | <sub>hewn-py/hewn · ★ 2</sub> |
 
 ### 🌏 Oceania

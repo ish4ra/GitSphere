@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/DominoKit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DominoKit/domino-ui"><b>DominoKit/domino-ui</b></a><br><sub>Domino-ui</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">46</td>
 <td>Java</td>
 </tr>

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:50:41.568Z",
 "terms": {"count":94,"fingerprint":"94:f5041b3c"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Mauritius","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:20Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:50:41.568Z","stats":{"splits":28,"leaves":28,"pages":56}},
+"specIndex": 1,
+"active": {"term":"Mauritius","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T09:37:52.912Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":56,"accounts":1590},
-"updatedAt": "2026-11-23T12:50:41.568Z"
+"stats": {"requests":90,"pages":62,"accounts":1862},
+"updatedAt": "2026-12-16T09:37:52.912Z"
 }

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:46:35.326Z",
 "terms": {"count":108,"fingerprint":"108:11fff564"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Libya","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T06:12:35.485Z","stats":{"pages":1}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":57,"accounts":1663},
-"updatedAt": "2026-12-16T06:12:35.485Z"
+"stats": {"requests":90,"pages":63,"accounts":1860},
+"updatedAt": "2026-12-16T09:35:15.710Z"
 }

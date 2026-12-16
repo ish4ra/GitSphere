@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/lykmapipo"><img src="https://avatars.githubusercontent.com/u/1610857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lykmapipo"><b>lally elias</b></a><br><sub>&#64;lykmapipo</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,114</b></td>
 <td align="right">273</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/jackkweyunga"><img src="https://avatars.githubusercontent.com/u/75433841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackkweyunga"><b>Jackson Kweyunga</b></a><br><sub>&#64;jackkweyunga</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">107</td>
+<td><sub>Dar es salaam - Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/rijkerd"><img src="https://avatars.githubusercontent.com/u/18520338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rijkerd"><b>Ricardo Rushatsi</b></a><br><sub>&#64;rijkerd</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">29</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/jackkweyunga"><img src="https://avatars.githubusercontent.com/u/75433841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackkweyunga"><b>Jackson Kweyunga</b></a><br><sub>&#64;jackkweyunga</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">107</td>
-<td><sub>Dar es salaam - Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -905,15 +905,15 @@
 | 263 | [Said Hussein](https://github.com/0xsaidhussein) <sub>&#64;0xsaidhussein</sub> | **29** | 3 | <sub>Dar es Salaam, Tanzania</sub> |
 | 264 | [Isaac William Lumato](https://github.com/isaka-lumato) <sub>&#64;isaka-lumato</sub> | **28** | 104 | <sub>Dar es salaam, Tanzania</sub> |
 | 265 | [Emanuel Fidelis](https://github.com/Emmafidelis) <sub>&#64;Emmafidelis</sub> | **28** | 88 | <sub>Dar es salaam Tanzania</sub> |
-| 266 | [Revaycolizer](https://github.com/Revaycolizer) <sub>&#64;Revaycolizer</sub> | **28** | 86 | <sub>Tanzania</sub> |
-| 267 | [Godson Ntungi](https://github.com/GodsonNtungi) <sub>&#64;GodsonNtungi</sub> | **28** | 48 | <sub>Dar es Salaam, Tanzania</sub> |
-| 268 | [Omar](https://github.com/ommyjay) <sub>&#64;ommyjay</sub> | **28** | 37 | <sub>Dar es salaam, Tanzania</sub> |
-| 269 | [Emmanuel Mnanka Samo](https://github.com/EmmanuelMunanka38) <sub>&#64;EmmanuelMunanka38</sub> | **28** | 36 | <sub>Tanzania</sub> |
-| 270 | [Davis Tibbz](https://github.com/Longwater1234) <sub>&#64;Longwater1234</sub> | **28** | 31 | <sub>Tanzania</sub> |
-| 271 | [REWARD RABIETH](https://github.com/reward-rabieth) <sub>&#64;reward-rabieth</sub> | **28** | 21 | <sub>Dar es salaam, Tanzania</sub> |
-| 272 | [Ilakoze Jumanne](https://github.com/cozej4) <sub>&#64;cozej4</sub> | **28** | 17 | <sub>Tanzania</sub> |
-| 273 | [Joseph Innocent Mduda](https://github.com/Joemdudathetech) <sub>&#64;Joemdudathetech</sub> | **28** | 0 | <sub>TANZANIA</sub> |
-| 274 | [Wilbert Misingo](https://github.com/misingo255) <sub>&#64;misingo255</sub> | **27** | 239 | <sub>Dar es salaam, Tanzania</sub> |
+| 266 | [Godson Ntungi](https://github.com/GodsonNtungi) <sub>&#64;GodsonNtungi</sub> | **28** | 48 | <sub>Dar es Salaam, Tanzania</sub> |
+| 267 | [Omar](https://github.com/ommyjay) <sub>&#64;ommyjay</sub> | **28** | 37 | <sub>Dar es salaam, Tanzania</sub> |
+| 268 | [Emmanuel Mnanka Samo](https://github.com/EmmanuelMunanka38) <sub>&#64;EmmanuelMunanka38</sub> | **28** | 36 | <sub>Tanzania</sub> |
+| 269 | [Davis Tibbz](https://github.com/Longwater1234) <sub>&#64;Longwater1234</sub> | **28** | 31 | <sub>Tanzania</sub> |
+| 270 | [REWARD RABIETH](https://github.com/reward-rabieth) <sub>&#64;reward-rabieth</sub> | **28** | 21 | <sub>Dar es salaam, Tanzania</sub> |
+| 271 | [Ilakoze Jumanne](https://github.com/cozej4) <sub>&#64;cozej4</sub> | **28** | 17 | <sub>Tanzania</sub> |
+| 272 | [Joseph Innocent Mduda](https://github.com/Joemdudathetech) <sub>&#64;Joemdudathetech</sub> | **28** | 0 | <sub>TANZANIA</sub> |
+| 273 | [Wilbert Misingo](https://github.com/misingo255) <sub>&#64;misingo255</sub> | **27** | 239 | <sub>Dar es salaam, Tanzania</sub> |
+| 274 | [Revaycolizer](https://github.com/Revaycolizer) <sub>&#64;Revaycolizer</sub> | **27** | 86 | <sub>Tanzania</sub> |
 | 275 | [Yosia Lukumai](https://github.com/yosiaLukumai) <sub>&#64;yosiaLukumai</sub> | **27** | 80 | <sub>Arusha, Tanzania</sub> |
 | 276 | [enock&#95;stephano](https://github.com/Enockdeghost) <sub>&#64;Enockdeghost</sub> | **27** | 61 | <sub>Tanzania</sub> |
 | 277 | [Edgar Nyandoro](https://github.com/Major2000) <sub>&#64;Major2000</sub> | **27** | 56 | <sub>Dar es Salaam, Tanzania</sub> |
@@ -1671,7 +1671,7 @@
 | Dar es salaam Tanzania | 29 | ▋ | #92 <a href="https://github.com/dbrax">&#64;dbrax</a> |
 | Arusha | 28 | ▋ | #4 <a href="https://github.com/karimshaban01">&#64;karimshaban01</a> |
 | Dar-es-salaam | 25 | ▋ | #109 <a href="https://github.com/badger-99">&#64;badger-99</a> |
-| Dar es salaam - Tanzania | 14 | ▍ | #26 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
+| Dar es salaam - Tanzania | 14 | ▍ | #25 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
 | Mbeya | 14 | ▍ | #37 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Zanzibar | 12 | ▎ | #184 <a href="https://github.com/ahmad1284">&#64;ahmad1284</a> |
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |

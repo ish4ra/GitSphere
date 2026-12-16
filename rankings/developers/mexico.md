@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,14 +859,14 @@
 | 225 | [Omar Flores Salazar](https://github.com/sazardev) <sub>&#64;sazardev</sub> | **166** | 180 | <sub>Mexicali, B.C, Mexico</sub> |
 | 226 | [David Moreno](https://github.com/damog) <sub>&#64;damog</sub> | **165** | 40 | <sub>Mérida, Yuc</sub> |
 | 227 | [Bubu](https://github.com/BubuDavid) <sub>&#64;BubuDavid</sub> | **164** | 118 | <sub>México</sub> |
-| 228 | [Evean Al Gaib](https://github.com/0zymandia5) <sub>&#64;0zymandia5</sub> | **164** | 14 | <sub>México</sub> |
-| 229 | [Hector Cuesta-Arvizu](https://github.com/hmcuesta) <sub>&#64;hmcuesta</sub> | **163** | 64 | <sub>Mexico City</sub> |
-| 230 | [Isaac Ojeda](https://github.com/isaacOjeda) <sub>&#64;isaacOjeda</sub> | **163** | 51 | <sub>México</sub> |
+| 228 | [Hector Cuesta-Arvizu](https://github.com/hmcuesta) <sub>&#64;hmcuesta</sub> | **163** | 64 | <sub>Mexico City</sub> |
+| 229 | [Isaac Ojeda](https://github.com/isaacOjeda) <sub>&#64;isaacOjeda</sub> | **163** | 51 | <sub>México</sub> |
+| 230 | [Evean Al Gaib](https://github.com/0zymandia5) <sub>&#64;0zymandia5</sub> | **163** | 14 | <sub>México</sub> |
 | 231 | [Isaac Carrada](https://github.com/elbuenizzy) <sub>&#64;elbuenizzy</sub> | **162** | 39 | <sub>Mexico</sub> |
-| 232 | [paul valladares](https://github.com/dreyfus92) <sub>&#64;dreyfus92</sub> | **161** | 110 | <sub>Mexico</sub> |
-| 233 | [Fernando Perales](https://github.com/FerPerales) <sub>&#64;FerPerales</sub> | **161** | 91 | <sub>Guadalajara, Mexico</sub> |
+| 232 | [Fernando Perales](https://github.com/FerPerales) <sub>&#64;FerPerales</sub> | **161** | 91 | <sub>Guadalajara, Mexico</sub> |
+| 233 | [paul valladares](https://github.com/dreyfus92) <sub>&#64;dreyfus92</sub> | **160** | 110 | <sub>Mexico</sub> |
 | 234 | [Anvi Alex](https://github.com/Anvi98) <sub>&#64;Anvi98</sub> | **160** | 93 | <sub>Mexico</sub> |
-| 235 | [Ƶ̗̥̎ POP2kr](https://github.com/Ismael-VC) <sub>&#64;Ismael-VC</sub> | **158** | 464 | <sub>Mexico</sub> |
+| 235 | [Ƶ̗̥̎ POP2kr](https://github.com/Ismael-VC) <sub>&#64;Ismael-VC</sub> | **159** | 464 | <sub>Mexico</sub> |
 | 236 | [Salvador Martínez](https://github.com/SALVADORPOETA) <sub>&#64;SALVADORPOETA</sub> | **158** | 85 | <sub>Veracruz, Mexico</sub> |
 | 237 | [Juan Carlos Garcia Esquivel](https://github.com/jcmexdev) <sub>&#64;jcmexdev</sub> | **157** | 83 | <sub>Toluca, México</sub> |
 | 238 | [Absa Garcia](https://github.com/absagarcia) <sub>&#64;absagarcia</sub> | **157** | 18 | <sub>guadalajara, Jalisco, Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,643 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 1,687 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnXh3L0"><b>Anxhelo Lushka</b></a><br><sub>&#64;AnXh3L0</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">17</td>
+<td align="right"><b>163</b></td>
+<td align="right">15</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
@@ -451,213 +451,213 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/AlbanXhepi21"><img src="https://avatars.githubusercontent.com/u/77003884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbanXhepi21"><b>Alban Xhepi</b></a><br><sub>&#64;AlbanXhepi21</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">25</td>
+<td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/Zatvobor"><img src="https://avatars.githubusercontent.com/u/69053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zatvobor"><b>O.Z11I</b></a><br><sub>&#64;Zatvobor</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>CET</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/EndiMimini"><img src="https://avatars.githubusercontent.com/u/80917936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndiMimini"><b>Endi Mimini</b></a><br><sub>&#64;EndiMimini</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">54</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekaj"><b>Elvi Zekaj</b></a><br><sub>&#64;ezekaj</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">64</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/itsmaclol"><img src="https://avatars.githubusercontent.com/u/130684812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmaclol"><b>Mac</b></a><br><sub>&#64;itsmaclol</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">35</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/oerd"><img src="https://avatars.githubusercontent.com/u/56891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oerd"><b>Oerd Cukalla</b></a><br><sub>&#64;oerd</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">117</td>
 <td><sub>Tirana, ALBANIA</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/omega0verride"><img src="https://avatars.githubusercontent.com/u/64291401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omega0verride"><b>Indrit Breti</b></a><br><sub>&#64;omega0verride</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">27</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/davidguri"><img src="https://avatars.githubusercontent.com/u/81036791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidguri"><b>David Guri</b></a><br><sub>&#64;davidguri</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">31</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kukalajet"><b>Jeton Kukalaj</b></a><br><sub>&#64;kukalajet</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">23</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/kocaqi"><img src="https://avatars.githubusercontent.com/u/93770175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kocaqi"><b>Kleo Kocaqi</b></a><br><sub>&#64;kocaqi</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">9</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/alifaraji64"><img src="https://avatars.githubusercontent.com/u/59441233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alifaraji64"><b>alifaraji64</b></a><br><sub>&#64;alifaraji64</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">88</td>
 <td><sub>albania</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Baitinq"><img src="https://avatars.githubusercontent.com/u/30861839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baitinq"><b>Baitinq</b></a><br><sub>&#64;Baitinq</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>CET</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/aldocano"><img src="https://avatars.githubusercontent.com/u/8085145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldocano"><b>Aldo Cano</b></a><br><sub>&#64;aldocano</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">40</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/kristiprogri"><img src="https://avatars.githubusercontent.com/u/22702783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristiprogri"><b>Kristi Progri</b></a><br><sub>&#64;kristiprogri</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">6</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/theodhorpandeli"><img src="https://avatars.githubusercontent.com/u/10550843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodhorpandeli"><b>Theodhor Pandeli</b></a><br><sub>&#64;theodhorpandeli</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">4</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/edyrkaj"><img src="https://avatars.githubusercontent.com/u/2579367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edyrkaj"><b>Eledi</b></a><br><sub>&#64;edyrkaj</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">85</td>
 <td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/elisvathi"><img src="https://avatars.githubusercontent.com/u/20973113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisvathi"><b>Elis Vathi</b></a><br><sub>&#64;elisvathi</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">19</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/mario-neb"><img src="https://avatars.githubusercontent.com/u/50882870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mario-neb"><b>Mario Nebiaj</b></a><br><sub>&#64;mario-neb</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">10</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/iglikoxha"><img src="https://avatars.githubusercontent.com/u/11091751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglikoxha"><b>Igli</b></a><br><sub>&#64;iglikoxha</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">6</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/thewebverse"><img src="https://avatars.githubusercontent.com/u/32201875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewebverse"><b>Webverse</b></a><br><sub>&#64;thewebverse</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">4</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/fitimvata"><img src="https://avatars.githubusercontent.com/u/12052390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitimvata"><b>Fitim Vata</b></a><br><sub>&#64;fitimvata</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">7</td>
 <td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/redjonzaci"><img src="https://avatars.githubusercontent.com/u/73707194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redjonzaci"><b>Redjon Zaci</b></a><br><sub>&#64;redjonzaci</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/yesiamrocks"><img src="https://avatars.githubusercontent.com/u/7456109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesiamrocks"><b>Pavel</b></a><br><sub>&#64;yesiamrocks</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Planet</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergishasani"><b>Ergis</b></a><br><sub>&#64;ergishasani</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">58</td>
 <td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Zaaim-Halim"><img src="https://avatars.githubusercontent.com/u/62147078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaaim-Halim"><b>Halim Zaaim</b></a><br><sub>&#64;Zaaim-Halim</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">34</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/joanizavalani"><img src="https://avatars.githubusercontent.com/u/159187633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joanizavalani"><b>joani zavalani</b></a><br><sub>&#64;joanizavalani</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/virvihuta"><img src="https://avatars.githubusercontent.com/u/149425846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/virvihuta"><b>Virvi Huta</b></a><br><sub>&#64;virvihuta</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">37</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Korabi123"><img src="https://avatars.githubusercontent.com/u/95239172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korabi123"><b>Korab Imeri</b></a><br><sub>&#64;Korabi123</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/erlandmuchasaj"><img src="https://avatars.githubusercontent.com/u/6152399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erlandmuchasaj"><b>Erland Muchasaj</b></a><br><sub>&#64;erlandmuchasaj</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/elfat-py"><img src="https://avatars.githubusercontent.com/u/104862141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfat-py"><b>Elfat M</b></a><br><sub>&#64;elfat-py</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">54</td>
 <td><sub>Albania</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/AlbanXhepi21"><img src="https://avatars.githubusercontent.com/u/77003884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbanXhepi21"><b>Alban Xhepi</b></a><br><sub>&#64;AlbanXhepi21</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">25</td>
-<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

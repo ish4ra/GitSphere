@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">166</td>
+<td><sub>Batumi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/nikanoza"><img src="https://avatars.githubusercontent.com/u/81360200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikanoza"><b>Nika Nozadze</b></a><br><sub>&#64;nikanoza</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">182</td>
 <td><sub>Rustavi, georgia</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">166</td>
-<td><sub>Batumi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1181,7 +1181,7 @@
 | საქართველო | 11 | ▍ | #211 <a href="https://github.com/gzirakashvili">&#64;gzirakashvili</a> |
 | Tbilisi Georgia | 6 | ▏ | #165 <a href="https://github.com/er77">&#64;er77</a> |
 | Georgia Tbilisi | 6 | ▏ | #232 <a href="https://github.com/liovani">&#64;liovani</a> |
-| Rustavi | 3 | ▏ | #44 <a href="https://github.com/nikanoza">&#64;nikanoza</a> |
+| Rustavi | 3 | ▏ | #45 <a href="https://github.com/nikanoza">&#64;nikanoza</a> |
 | თბილისი | 3 | ▏ | #65 <a href="https://github.com/ddatunashvili">&#64;ddatunashvili</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

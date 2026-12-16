@@ -5,7 +5,7 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":527,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":527,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":35,"terms":65,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI2ODk4Mjk=","login":"petrozavodsky","name":"Vladimir Petrozavodsky","url":"https://github.com/petrozavodsky","avatarUrl":"https://avatars.githubusercontent.com/u/2689829?s=80&v=4","followers":1161,"publicRepos":171,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"U_kgDOBm_ZJg","login":"kodjodevf","name":"Moustapha Kodjo Amadou","url":"https://github.com/kodjodevf","avatarUrl":"https://avatars.githubusercontent.com/u/107993382?s=80&v=4","followers":247,"publicRepos":18,"location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-16"},
@@ -290,9 +290,9 @@
   {"rank":281,"id":"MDQ6VXNlcjE2NDk1NTIy","login":"Damagarawa","name":"Engr Abdoulkadir Prero","url":"https://github.com/Damagarawa","avatarUrl":"https://avatars.githubusercontent.com/u/16495522?s=80&v=4","followers":0,"publicRepos":3,"location":"Zinder niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-16"},
   {"rank":282,"id":"U_kgDOCh6esQ","login":"devappagrhymet","name":"DevAppAgrhymet","url":"https://github.com/devappagrhymet","avatarUrl":"https://avatars.githubusercontent.com/u/169778865?s=80&v=4","followers":0,"publicRepos":3,"location":"Niamey, Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-16"},
   {"rank":283,"id":"MDQ6VXNlcjIyMTk3OTI1","login":"dhamadou","name":"Daouda","url":"https://github.com/dhamadou","avatarUrl":"https://avatars.githubusercontent.com/u/22197925?s=80&v=4","followers":0,"publicRepos":3,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
-  {"rank":284,"id":"MDQ6VXNlcjQ3ODE3NTA4","login":"hachimisaido","name":"Hachimi saidou","url":"https://github.com/hachimisaido","avatarUrl":"https://avatars.githubusercontent.com/u/47817508?s=80&v=4","followers":0,"publicRepos":3,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
-  {"rank":285,"id":"U_kgDOD5Kr4Q","login":"ibrahimsidi20-svg","name":"Ag Tadarast","url":"https://github.com/ibrahimsidi20-svg","avatarUrl":"https://avatars.githubusercontent.com/u/261270497?s=80&v=4","followers":0,"publicRepos":3,"location":"Agadez Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-13"},
-  {"rank":286,"id":"MDQ6VXNlcjM1OTgwOTQw","login":"illiassou","name":"Issaka Boukary Illiassou","url":"https://github.com/illiassou","avatarUrl":"https://avatars.githubusercontent.com/u/35980940?s=80&v=4","followers":0,"publicRepos":3,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
+  {"rank":284,"id":"MDQ6VXNlcjQ3ODE3NTA4","login":"hachimisaido","name":"Hachimi saidou","url":"https://github.com/hachimisaido","avatarUrl":"https://avatars.githubusercontent.com/u/47817508?s=80&v=4","followers":0,"publicRepos":3,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
+  {"rank":285,"id":"U_kgDOD5Kr4Q","login":"ibrahimsidi20-svg","name":"Ag Tadarast","url":"https://github.com/ibrahimsidi20-svg","avatarUrl":"https://avatars.githubusercontent.com/u/261270497?s=80&v=4","followers":0,"publicRepos":3,"location":"Agadez Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-16"},
+  {"rank":286,"id":"MDQ6VXNlcjM1OTgwOTQw","login":"illiassou","name":"Issaka Boukary Illiassou","url":"https://github.com/illiassou","avatarUrl":"https://avatars.githubusercontent.com/u/35980940?s=80&v=4","followers":0,"publicRepos":3,"location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"},
   {"rank":287,"id":"U_kgDOC_ypdA","login":"Kabandol228","name":"Pasasaika","url":"https://github.com/Kabandol228","avatarUrl":"https://avatars.githubusercontent.com/u/201107828?s=80&v=4","followers":0,"publicRepos":3,"location":"NIger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":288,"id":"U_kgDOB0PNbw","login":"LamineNaroua97","name":"Lamine Naroua","url":"https://github.com/LamineNaroua97","avatarUrl":"https://avatars.githubusercontent.com/u/121884015?s=80&v=4","followers":0,"publicRepos":3,"location":"Niamey/Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-13"},
   {"rank":289,"id":"U_kgDOCNKHzQ","login":"LeftClicka","name":"LeftClicka","url":"https://github.com/LeftClicka","avatarUrl":"https://avatars.githubusercontent.com/u/148015053?s=80&v=4","followers":0,"publicRepos":3,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
@@ -535,8 +535,8 @@
   {"rank":526,"id":"U_kgDOCRmgbg","login":"Zosh1337","name":"Zosh","url":"https://github.com/Zosh1337","avatarUrl":"https://avatars.githubusercontent.com/u/152674414?s=80&v=4","followers":0,"publicRepos":0,"location":"niger","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":527,"id":"U_kgDOBerWmw","login":"Zouera","name":"Yahaya Garba Zouera","url":"https://github.com/Zouera","avatarUrl":"https://avatars.githubusercontent.com/u/99276443?s=80&v=4","followers":0,"publicRepos":0,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "319a5d4db83d3a4f",
-"updatedAt": "2026-12-16T09:19:22.718Z",
+"contentHash": "6bc95348dfae46f9",
+"updatedAt": "2026-12-16T09:58:56.375Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-16T09:19:22.718Z"
+"generatedAt": "2026-12-16T09:58:56.375Z"
 }

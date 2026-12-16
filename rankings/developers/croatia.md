@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,22 +360,22 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monorkin"><b>Stanko Krtalić</b></a><br><sub>&#64;monorkin</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">83</td>
-<td><sub>Zagreb</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/zeljkofilipin"><img src="https://avatars.githubusercontent.com/u/23927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkofilipin"><b>Željko Filipin</b></a><br><sub>&#64;zeljkofilipin</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">63</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
+<td align="right">50</td>
+<td><a href="https://github.com/monorkin"><img src="https://avatars.githubusercontent.com/u/1655218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monorkin"><b>Stanko Krtalić</b></a><br><sub>&#64;monorkin</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">83</td>
+<td><sub>Zagreb</sub></td>
+</tr>
+<tr>
 <td align="right">51</td>
 <td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">156</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -800,12 +800,12 @@
 | 166 | [Edi Modrić](https://github.com/emodric) <sub>&#64;emodric</sub> | **58** | 116 | <sub>Zagreb, Croatia</sub> |
 | 167 | [Domagoj Kriskovic](https://github.com/domagojk) <sub>&#64;domagojk</sub> | **58** | 54 | <sub>Zagreb, Croatia</sub> |
 | 168 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **58** | 53 | <sub>Split, Croatia</sub> |
-| 169 | [Vjeran](https://github.com/vjerci) <sub>&#64;vjerci</sub> | **58** | 17 | <sub>croatia</sub> |
-| 170 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
-| 171 | [Vanja Radovanović](https://github.com/elvanja) <sub>&#64;elvanja</sub> | **57** | 51 | <sub>Pula, Croatia</sub> |
-| 172 | [Frano Sincic](https://github.com/mandryllo) <sub>&#64;mandryllo</sub> | **57** | 11 | <sub>Split, Croatia</sub> |
-| 173 | [Ivo Dolenc](https://github.com/ivodolenc) <sub>&#64;ivodolenc</sub> | **57** | 6 | <sub>Croatia</sub> |
-| 174 | [Nikica Jokic](https://github.com/neektza) <sub>&#64;neektza</sub> | **56** | 51 | <sub>Zagreb, Croatia</sub> |
+| 169 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
+| 170 | [Vanja Radovanović](https://github.com/elvanja) <sub>&#64;elvanja</sub> | **57** | 51 | <sub>Pula, Croatia</sub> |
+| 171 | [Frano Sincic](https://github.com/mandryllo) <sub>&#64;mandryllo</sub> | **57** | 11 | <sub>Split, Croatia</sub> |
+| 172 | [Ivo Dolenc](https://github.com/ivodolenc) <sub>&#64;ivodolenc</sub> | **57** | 6 | <sub>Croatia</sub> |
+| 173 | [Nikica Jokic](https://github.com/neektza) <sub>&#64;neektza</sub> | **56** | 51 | <sub>Zagreb, Croatia</sub> |
+| 174 | [Vjeran](https://github.com/vjerci) <sub>&#64;vjerci</sub> | **56** | 17 | <sub>croatia</sub> |
 | 175 | [Davor Kapša](https://github.com/dvrkps) <sub>&#64;dvrkps</sub> | **56** | 4 | <sub>Europe, Croatia, Bjelovar</sub> |
 | 176 | [Tomislav Tenodi](https://github.com/tenodi) <sub>&#64;tenodi</sub> | **56** | 0 | <sub>Zagreb</sub> |
 | 177 | [Mario Dujić](https://github.com/mariodujic) <sub>&#64;mariodujic</sub> | **55** | 96 | <sub>Croatia</sub> |
@@ -1671,7 +1671,7 @@
 | Osijek | 46 | █ | #10 <a href="https://github.com/ivandoric">&#64;ivandoric</a> |
 | Rijeka | 24 | ▌ | #8 <a href="https://github.com/josip0920-zz">&#64;josip0920-zz</a> |
 | Zadar | 13 | ▎ | #138 <a href="https://github.com/jurajhilje">&#64;jurajhilje</a> |
-| Pula | 11 | ▎ | #171 <a href="https://github.com/elvanja">&#64;elvanja</a> |
+| Pula | 11 | ▎ | #170 <a href="https://github.com/elvanja">&#64;elvanja</a> |
 | Šibenik | 6 | ▏ | #257 <a href="https://github.com/TAOcroatia">&#64;TAOcroatia</a> |
 | Varaždin | 5 | ▏ | #91 <a href="https://github.com/mariosasko">&#64;mariosasko</a> |
 | Europe | 4 | ▏ | #92 <a href="https://github.com/kheruc">&#64;kheruc</a> |

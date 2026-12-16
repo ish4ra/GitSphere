@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/patsytau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patsytau/anki_german_a1_vocab"><b>patsytau/anki&#95;german&#95;a1&#95;vocab</b></a> <sub>archived</sub><br><sub>Source for Anki deck &quot;Goethe Institute A1 Wordlist&quot;</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">42</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | C# | 22 | ████████ | 427 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
 | PHP | 10 | ███▋ | 116 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
 | TypeScript | 10 | ███▋ | 52 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
-| No language detected | 8 | ██▉ | 317 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
+| No language detected | 8 | ██▉ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
 | Python | 8 | ██▉ | 16 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
 | HTML | 7 | ██▌ | 30 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
 | JavaScript | 5 | █▉ | 49 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |

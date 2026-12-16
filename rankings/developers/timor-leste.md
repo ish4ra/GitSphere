@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>218</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;391 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>218</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">4</td>
+<td><sub>Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/RunPiBoss"><img src="https://avatars.githubusercontent.com/u/118056818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RunPiBoss"><b>RunPi老板🤴📈🚀🌕</b></a><br><sub>&#64;RunPiBoss</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">44</td>
 <td><sub>Dili, Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">4</td>
-<td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -860,7 +860,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Dili | 76 | ████████ | #5 <a href="https://github.com/RunPiBoss">&#64;RunPiBoss</a> |
+| Dili | 76 | ████████ | #6 <a href="https://github.com/RunPiBoss">&#64;RunPiBoss</a> |
 | Timor Leste | 26 | ██▊ | #2 <a href="https://github.com/Noro18">&#64;Noro18</a> |
 | Dili Timor Leste | 7 | ▊ | #60 <a href="https://github.com/Sitechtl">&#64;Sitechtl</a> |
 | Dili Timor-Leste | 5 | ▌ | #20 <a href="https://github.com/mariojdfxa0505">&#64;mariojdfxa0505</a> |

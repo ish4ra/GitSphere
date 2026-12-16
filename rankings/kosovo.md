@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">16</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/Eltion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass"><b>Eltion/Facebook-SSL-Pinning-Bypass</b></a><br><sub>Bypass Facebook SSL pinning on Android devices.</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">15</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 1.2k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
-| JavaScript | 10 | ████▌ | 502 | #7 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| JavaScript | 10 | ████▌ | 502 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 10 | ████▌ | 322 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | PHP | 9 | ████ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | TypeScript | 9 | ████ | 522 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
@@ -748,7 +748,7 @@
 | Dart | 2 | ▉ | 39 | #62 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | Lua | 2 | ▉ | 36 | #66 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
 | C | 2 | ▉ | 35 | #70 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
-| Rust | 1 | ▌ | 233 | #8 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
+| Rust | 1 | ▌ | 237 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
 | Verilog | 1 | ▌ | 23 | #57 <a href="https://github.com/lorentsinani/16bitCPU-Verilog">lorentsinani/16bitCPU-Verilog</a> |
 | Shell | 1 | ▌ | 22 | #61 <a href="https://github.com/dionmulaj/EnumVolcano">dionmulaj/EnumVolcano</a> |
 | PLpgSQL | 1 | ▌ | 17 | #77 <a href="https://github.com/Donard97/vet-clinic-database">Donard97/vet-clinic-database</a> |

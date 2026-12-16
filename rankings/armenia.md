@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/EngineerSpock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngineerSpock/postgres-course-ru"><b>EngineerSpock/postgres-course-ru</b></a></td>
-<td align="right"><b>250</b></td>
-<td align="right">209</td>
-<td>PLpgSQL</td>
+<td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">14</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
+<td><img src="https://github.com/EngineerSpock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngineerSpock/postgres-course-ru"><b>EngineerSpock/postgres-course-ru</b></a></td>
 <td align="right"><b>250</b></td>
-<td align="right">14</td>
-<td>—</td>
+<td align="right">208</td>
+<td>PLpgSQL</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/bhovhannes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhovhannes/svg-url-loader"><b>bhovhannes/svg-url-loader</b></a><br><sub>A webpack loader which loads SVG file as utf-8 encoded DataUrl string.</sub></td>
 <td align="right"><b>243</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | Vim Script | 1 | ▌ | 397 | #57 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
 | Haxe | 1 | ▌ | 338 | #67 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
 | Pascal | 1 | ▌ | 297 | #77 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
-| PLpgSQL | 1 | ▌ | 250 | #89 <a href="https://github.com/EngineerSpock/postgres-course-ru">EngineerSpock/postgres-course-ru</a> |
+| PLpgSQL | 1 | ▌ | 250 | #90 <a href="https://github.com/EngineerSpock/postgres-course-ru">EngineerSpock/postgres-course-ru</a> |
 | Rust | 1 | ▌ | 236 | #96 <a href="https://github.com/armgabrielyan/deadbranch">armgabrielyan/deadbranch</a> |
 
 </details>

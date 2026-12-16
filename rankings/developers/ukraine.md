@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/luxplanjay"><img src="https://avatars.githubusercontent.com/u/17479434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luxplanjay"><b>Alexander Repeta</b></a><br><sub>&#64;luxplanjay</sub></td>
-<td align="right"><b>5,102</b></td>
+<td align="right"><b>5,106</b></td>
 <td align="right">131</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1540,7 +1540,7 @@
 | 882 | [Vladyslav Y.](https://github.com/yakovlevvl) <sub>&#64;yakovlevvl</sub> | **29** | 0 | <sub>Kyiv, Ukraine</sub> |
 | 883 | [Vadym Borodavko](https://github.com/javer) <sub>&#64;javer</sub> | **28** | 82 | <sub>Ukraine, Kyiv</sub> |
 | 884 | [Adam Nelson](https://github.com/anelson) <sub>&#64;anelson</sub> | **28** | 74 | <sub>Kyiv, Ukraine</sub> |
-| 885 | [Vitaly Haritonsky](https://github.com/vharitonsky) <sub>&#64;vharitonsky</sub> | **28** | 67 | <sub>Kyiv, Ukraine</sub> |
+| 885 | [Vitaly Haritonsky](https://github.com/vharitonsky) <sub>&#64;vharitonsky</sub> | **28** | 61 | <sub>Kyiv, Ukraine</sub> |
 | 886 | [Oleg Nechiporenko](https://github.com/onechiporenko) <sub>&#64;onechiporenko</sub> | **28** | 50 | <sub>Kiev</sub> |
 | 887 | [Yaroslav](https://github.com/yaroslavche) <sub>&#64;yaroslavche</sub> | **28** | 45 | <sub>Ukraine</sub> |
 | 888 | [Andrii Kolomoiets](https://github.com/muffinmad) <sub>&#64;muffinmad</sub> | **28** | 23 | <sub>Kherson, Ukraine</sub> |

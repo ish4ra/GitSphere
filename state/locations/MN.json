@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:80a2b438"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Mongolia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:37:00Z","2026-11-23T12:49:19Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:24:40Z","2022-02-09T03:36:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:24:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:49:19.219Z","stats":{"splits":29,"leaves":27,"pages":55}},
+"active": {"term":"Mongolia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T18:24:40Z","2022-02-09T03:36:59Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:24:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:49:19.219Z","stats":{"splits":29,"leaves":28,"pages":61}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":55,"accounts":1640},
+"stats": {"requests":90,"pages":61,"accounts":1921},
 "updatedAt": "2026-11-23T12:49:19.219Z"
 }

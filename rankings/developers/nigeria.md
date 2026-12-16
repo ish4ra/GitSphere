@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -897,35 +897,35 @@
 | 255 | [Usman Suleiman Babakolo](https://github.com/usmansbk) <sub>&#64;usmansbk</sub> | **173** | 78 | <sub>Kaduna, Nigeria</sub> |
 | 256 | [Babatunde Onasanya](https://github.com/rammyblog) <sub>&#64;rammyblog</sub> | **172** | 116 | <sub>Nigeria</sub> |
 | 257 | [Asuwe Richard Wuese](https://github.com/AsuweRich) <sub>&#64;AsuweRich</sub> | **172** | 37 | <sub>Nigeria</sub> |
-| 258 | [Mary Olawoyin](https://github.com/Mariaberyl) <sub>&#64;Mariaberyl</sub> | **172** | 16 | <sub>Nigeria, Ibadan</sub> |
-| 259 | [Ajanaku Segbeyon Moses](https://github.com/Ajanaku1-2) <sub>&#64;Ajanaku1-2</sub> | **172** | 5 | <sub>Lagos state.Nigeria</sub> |
-| 260 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |
-| 261 | [Daniel U. Achilihu](https://github.com/Achilihudaniel07) <sub>&#64;Achilihudaniel07</sub> | **171** | 65 | <sub>Abuja</sub> |
-| 262 | [Nass Smith](https://github.com/Nssasmith) <sub>&#64;Nssasmith</sub> | **171** | 5 | <sub>No41 basin road, ilorin, kwara…</sub> |
+| 258 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |
+| 259 | [Mary Olawoyin](https://github.com/Mariaberyl) <sub>&#64;Mariaberyl</sub> | **171** | 16 | <sub>Nigeria, Ibadan</sub> |
+| 260 | [Ajanaku Segbeyon Moses](https://github.com/Ajanaku1-2) <sub>&#64;Ajanaku1-2</sub> | **171** | 5 | <sub>Lagos state.Nigeria</sub> |
+| 261 | [Nass Smith](https://github.com/Nssasmith) <sub>&#64;Nssasmith</sub> | **171** | 5 | <sub>No41 basin road, ilorin, kwara…</sub> |
+| 262 | [Daniel U. Achilihu](https://github.com/Achilihudaniel07) <sub>&#64;Achilihudaniel07</sub> | **170** | 65 | <sub>Abuja</sub> |
 | 263 | [Chuks Festus](https://github.com/ChuksFestus) <sub>&#64;ChuksFestus</sub> | **170** | 58 | <sub>Lagos, Nigeria</sub> |
 | 264 | [Omoruyi Osemwegie](https://github.com/RuyiOne) <sub>&#64;RuyiOne</sub> | **170** | 10 | <sub>Lagos</sub> |
 | 265 | [kehinde](https://github.com/kehindeBankole) <sub>&#64;kehindeBankole</sub> | **169** | 309 | <sub>lagos</sub> |
 | 266 | [ICDF Academy](https://github.com/icdfa) <sub>&#64;icdfa</sub> | **169** | 54 | <sub>Nigeria</sub> |
 | 267 | [Taiwo Francis](https://github.com/Francis1104Ol) <sub>&#64;Francis1104Ol</sub> | **169** | 47 | <sub>Nigeria</sub> |
 | 268 | [Abasifreke Ekwere](https://github.com/KingAbesh) <sub>&#64;KingAbesh</sub> | **169** | 37 | <sub>Lagos, Nigeria.</sub> |
-| 269 | [Godbless Ikadoi](https://github.com/Tari0xSec) <sub>&#64;Tari0xSec</sub> | **169** | 37 | <sub>Nigeria</sub> |
-| 270 | [Israel Ogunniyi](https://github.com/OnlyOneIsrael) <sub>&#64;OnlyOneIsrael</sub> | **169** | 1 | <sub>Nigeria</sub> |
-| 271 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **168** | 69 | <sub>Lagos, Nigeria</sub> |
-| 272 | [Bamidele Adefolaju](https://github.com/Lexxyla) <sub>&#64;Lexxyla</sub> | **168** | 25 | <sub>Lagos, Nigeria</sub> |
-| 273 | [GODSWILL C ENYIOHA](https://github.com/mortallkombat) <sub>&#64;mortallkombat</sub> | **168** | 0 | <sub>Nigeria</sub> |
-| 274 | [Samuel Ogboye](https://github.com/samuelogboye) <sub>&#64;samuelogboye</sub> | **167** | 129 | <sub>Nigeria</sub> |
-| 275 | [Michael Victor](https://github.com/Yourmix0x) <sub>&#64;Yourmix0x</sub> | **167** | 86 | <sub>Nigeria</sub> |
-| 276 | [Daniel Folorunso](https://github.com/randomlee101) <sub>&#64;randomlee101</sub> | **167** | 44 | <sub>Nigeria</sub> |
+| 269 | [Israel Ogunniyi](https://github.com/OnlyOneIsrael) <sub>&#64;OnlyOneIsrael</sub> | **169** | 1 | <sub>Nigeria</sub> |
+| 270 | [Bamidele Adefolaju](https://github.com/Lexxyla) <sub>&#64;Lexxyla</sub> | **168** | 25 | <sub>Lagos, Nigeria</sub> |
+| 271 | [GODSWILL C ENYIOHA](https://github.com/mortallkombat) <sub>&#64;mortallkombat</sub> | **168** | 0 | <sub>Nigeria</sub> |
+| 272 | [Samuel Ogboye](https://github.com/samuelogboye) <sub>&#64;samuelogboye</sub> | **167** | 129 | <sub>Nigeria</sub> |
+| 273 | [Michael Victor](https://github.com/Yourmix0x) <sub>&#64;Yourmix0x</sub> | **167** | 86 | <sub>Nigeria</sub> |
+| 274 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **167** | 69 | <sub>Lagos, Nigeria</sub> |
+| 275 | [Daniel Folorunso](https://github.com/randomlee101) <sub>&#64;randomlee101</sub> | **167** | 44 | <sub>Nigeria</sub> |
+| 276 | [Godbless Ikadoi](https://github.com/Tari0xSec) <sub>&#64;Tari0xSec</sub> | **167** | 37 | <sub>Nigeria</sub> |
 | 277 | [ABASIUBONG ESINWO](https://github.com/codewithesinwo) <sub>&#64;codewithesinwo</sub> | **167** | 14 | <sub>NIGERIA</sub> |
 | 278 | [Precious Imoniakemu](https://github.com/preciousimo) <sub>&#64;preciousimo</sub> | **164** | 73 | <sub>Lagos, Nigeria</sub> |
 | 279 | [GIGO](https://github.com/gospelin) <sub>&#64;gospelin</sub> | **164** | 32 | <sub>Aba, Abia State, Nigeria.</sub> |
 | 280 | [Olajide Samson yomi](https://github.com/sirYORMITH) <sub>&#64;sirYORMITH</sub> | **164** | 23 | <sub>Nigeria</sub> |
-| 281 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **162** | 145 | <sub>Nigeria</sub> |
-| 282 | [Ayobami Alaran A.](https://github.com/Ayobami6) <sub>&#64;Ayobami6</sub> | **162** | 131 | <sub>Lagos, Nigeria</sub> |
-| 283 | [Adeniyi Aderehinwo](https://github.com/Tuplea) <sub>&#64;Tuplea</sub> | **162** | 61 | <sub>Nigeria</sub> |
-| 284 | [David Atat](https://github.com/daveeazi) <sub>&#64;daveeazi</sub> | **162** | 46 | <sub>Nigeria</sub> |
-| 285 | [mfonisoprogrammer](https://github.com/mfonisoprogrammer) <sub>&#64;mfonisoprogrammer</sub> | **162** | 16 | <sub>nigeria</sub> |
-| 286 | [Elisha Ukpong](https://github.com/elishaukpong) <sub>&#64;elishaukpong</sub> | **161** | 82 | <sub>Akwa Ibom,Nigeria</sub> |
+| 281 | [Adeniyi Aderehinwo](https://github.com/Tuplea) <sub>&#64;Tuplea</sub> | **163** | 61 | <sub>Nigeria</sub> |
+| 282 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **162** | 145 | <sub>Nigeria</sub> |
+| 283 | [Ayobami Alaran A.](https://github.com/Ayobami6) <sub>&#64;Ayobami6</sub> | **162** | 131 | <sub>Lagos, Nigeria</sub> |
+| 284 | [Elisha Ukpong](https://github.com/elishaukpong) <sub>&#64;elishaukpong</sub> | **162** | 82 | <sub>Akwa Ibom,Nigeria</sub> |
+| 285 | [David Atat](https://github.com/daveeazi) <sub>&#64;daveeazi</sub> | **162** | 46 | <sub>Nigeria</sub> |
+| 286 | [mfonisoprogrammer](https://github.com/mfonisoprogrammer) <sub>&#64;mfonisoprogrammer</sub> | **162** | 16 | <sub>nigeria</sub> |
 | 287 | [WemimoAdewale](https://github.com/WemimoAdewale) <sub>&#64;WemimoAdewale</sub> | **161** | 57 | <sub>Ogun state</sub> |
 | 288 | [Oluwaseyi Idowu](https://github.com/idowuseyi) <sub>&#64;idowuseyi</sub> | **160** | 108 | <sub>Ibadan, Nigeria 200132</sub> |
 | 289 | [Ehindero Israel](https://github.com/TheIsrael1) <sub>&#64;TheIsrael1</sub> | **160** | 93 | <sub>Ibadan, Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,735 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 1,794 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

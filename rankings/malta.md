@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/CSGO"><b>CM2Walki/CSGO</b></a> <sub>archived</sub><br><sub>Dockerfile for automated build of a CS:GO gameserver: https://hub.docker.com/r/cm2network/csgo/</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/mccxiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccxiv/torrent-web"><b>mccxiv/torrent-web</b></a><br><sub>Stream and download torrents directly over http with a web UI</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">263</td>
 <td>JavaScript</td>
 </tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/onmotion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmotion/react-native-autocomplete-dropdown"><b>onmotion/react-native-autocomplete-dropdown</b></a><br><sub>Dropdown Item picker with search and autocomplete (typeahead) functionality for react native</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">89</td>
+<td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | C++ | 8 | ████ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
 | No language detected | 8 | ████ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
 | TypeScript | 7 | ███▌ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
-| Shell | 6 | ███ | 777 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
+| Shell | 6 | ███ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
 | C | 5 | ██▌ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
 | HTML | 3 | █▌ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | Rust | 3 | █▌ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |

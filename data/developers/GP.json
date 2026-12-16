@@ -250,7 +250,7 @@
   {"rank":241,"id":"U_kgDOCLaTGg","login":"Llunnarium","name":"Llunn","url":"https://github.com/Llunnarium","avatarUrl":"https://avatars.githubusercontent.com/u/146182938?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":242,"id":"MDQ6VXNlcjE1OTg3MDUy","login":"louiseravier","name":"Louise Ravier","url":"https://github.com/louiseravier","avatarUrl":"https://avatars.githubusercontent.com/u/15987052?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":243,"id":"MDQ6VXNlcjE4NjQ0ODA3","login":"Lucie971","name":"Me Bernard","url":"https://github.com/Lucie971","avatarUrl":"https://avatars.githubusercontent.com/u/18644807?s=80&v=4","followers":0,"publicRepos":0,"location":"Pointe-à-Pitre","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
-  {"rank":244,"id":"MDQ6VXNlcjIwNzUyMzIy","login":"Mano971","name":"Mano Deshaies","url":"https://github.com/Mano971","avatarUrl":"https://avatars.githubusercontent.com/u/20752322?s=80&v=4","followers":0,"publicRepos":0,"location":"Deshaies, Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
+  {"rank":244,"id":"MDQ6VXNlcjIwNzUyMzIy","login":"Mano971","name":"Mano Deshaies","url":"https://github.com/Mano971","avatarUrl":"https://avatars.githubusercontent.com/u/20752322?s=80&v=4","followers":0,"publicRepos":0,"location":"Deshaies, Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":245,"id":"U_kgDOCI5XKw","login":"ManuelEtsol","name":"Manuel Debar-Monclair","url":"https://github.com/ManuelEtsol","avatarUrl":"https://avatars.githubusercontent.com/u/143546155?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":246,"id":"MDQ6VXNlcjI2NDg2ODYw","login":"MarcDell","name":"Marc Dell","url":"https://github.com/MarcDell","avatarUrl":"https://avatars.githubusercontent.com/u/26486860?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":247,"id":"MDQ6VXNlcjExOTk4MjE4","login":"Mariebrossarty","name":"Marie Brossarty","url":"https://github.com/Mariebrossarty","avatarUrl":"https://avatars.githubusercontent.com/u/11998218?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -280,8 +280,8 @@
   {"rank":271,"id":"U_kgDOBv-yzw","login":"Wilel0","name":"Wilfrid DUNTER","url":"https://github.com/Wilel0","avatarUrl":"https://avatars.githubusercontent.com/u/117420751?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":272,"id":"MDQ6VXNlcjY0MzI4ODk0","login":"zandoligwada","name":null,"url":"https://github.com/zandoligwada","avatarUrl":"https://avatars.githubusercontent.com/u/64328894?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "5aa096229d058a91",
-"updatedAt": "2026-12-16T09:19:22.718Z",
+"contentHash": "5daf6cdee6dfa1b9",
+"updatedAt": "2026-12-16T09:58:56.375Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-16T09:19:22.718Z"
+"generatedAt": "2026-12-16T09:58:56.375Z"
 }

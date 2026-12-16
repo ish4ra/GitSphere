@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/Maxd646"><img src="https://avatars.githubusercontent.com/u/184818393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxd646"><b>Daniel Kebede</b></a><br><sub>&#64;Maxd646</sub></td>
 <td align="right"><b>168</b></td>
-<td align="right">36</td>
+<td align="right">34</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
@@ -911,9 +911,9 @@
 | 269 | [Desye Getnet](https://github.com/DesuDG) <sub>&#64;DesuDG</sub> | **54** | 16 | <sub>Ethiopia</sub> |
 | 270 | [Mukhtar Saeed](https://github.com/mukesudo) <sub>&#64;mukesudo</sub> | **54** | 16 | <sub>Addis Ababa, Ethiopia</sub> |
 | 271 | [Addisu](https://github.com/Addisu87) <sub>&#64;Addisu87</sub> | **53** | 131 | <sub>Addis Ababa, Ethiopia</sub> |
-| 272 | [Mikael Araya](https://github.com/Mikearaya) <sub>&#64;Mikearaya</sub> | **53** | 94 | <sub>Addis Ababa, Ethiopia</sub> |
-| 273 | [Bereket Lemma](https://github.com/Bereky) <sub>&#64;Bereky</sub> | **53** | 53 | <sub>Ethiopia</sub> |
-| 274 | [kalkidan Daniel](https://github.com/kal2944) <sub>&#64;kal2944</sub> | **53** | 33 | <sub>A.A , Ethiopia</sub> |
+| 272 | [Bereket Lemma](https://github.com/Bereky) <sub>&#64;Bereky</sub> | **53** | 53 | <sub>Ethiopia</sub> |
+| 273 | [kalkidan Daniel](https://github.com/kal2944) <sub>&#64;kal2944</sub> | **53** | 33 | <sub>A.A , Ethiopia</sub> |
+| 274 | [Mikael Araya](https://github.com/Mikearaya) <sub>&#64;Mikearaya</sub> | **52** | 94 | <sub>Addis Ababa, Ethiopia</sub> |
 | 275 | [Menge](https://github.com/mengiefen) <sub>&#64;mengiefen</sub> | **52** | 78 | <sub>Ethiopia</sub> |
 | 276 | [Bernabasyosef](https://github.com/bernabasy) <sub>&#64;bernabasy</sub> | **52** | 74 | <sub>Addis Ababa, Ethiopia</sub> |
 | 277 | [xeureka](https://github.com/xeureka) <sub>&#64;xeureka</sub> | **52** | 63 | <sub>Ethiopia</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"NA","name":"Namibia","slug":"namibia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":91,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":91,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"ebook","nameWithOwner":"dolotech/ebook","url":"https://github.com/dolotech/ebook","description":"学习资料","stars":2098,"forks":743,"primaryLanguage":"Vim Script","license":null,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","archived":false,"owner":{"login":"dolotech","name":"photo","type":"User","url":"https://github.com/dolotech","location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOL-7ZRg","name":"BossZhiPin_Job_Search","nameWithOwner":"longsizhuo/BossZhiPin_Job_Search","url":"https://github.com/longsizhuo/BossZhiPin_Job_Search","description":"BOSS直聘自动打招呼工具——自动过滤非相关岗位","stars":223,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-05-22T05:39:22Z","pushedAt":"2026-10-31T08:44:02Z","archived":false,"owner":{"login":"longsizhuo","name":"Siz Long","type":"User","url":"https://github.com/longsizhuo","location":"Aus","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-16"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK15_OA","name":"SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK","nameWithOwner":"RaoulBock/SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK","url":"https://github.com/RaoulBock/SELF-DRIVING-CAR-OPEN-WORLD-NEURAL-NETWORK","description":"Step into a groundbreaking virtual realm where a self-driving car navigates its way through an intricate landscape, driven by an intricate neural network coded…","stars":5,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-12-05T08:11:17Z","pushedAt":"2023-12-27T13:41:37Z","archived":false,"owner":{"login":"RaoulBock","name":"RAOUL BOCK","type":"User","url":"https://github.com/RaoulBock","location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOIqPJzA","name":"Enumerable","nameWithOwner":"SelmaNdapanda/Enumerable","url":"https://github.com/SelmaNdapanda/Enumerable","description":"In this project I learned how to use a module inside my class.","stars":5,"forks":0,"primaryLanguage":"Ruby","license":{"spdxId":"MIT"},"createdAt":"2022-12-22T12:35:38Z","pushedAt":"2022-12-22T15:44:00Z","archived":false,"owner":{"login":"SelmaNdapanda","name":"Selma Hamutenya","type":"User","url":"https://github.com/SelmaNdapanda","location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "681d7254b1fe20f3",
-"updatedAt": "2026-12-16T07:17:36.084Z",
+"contentHash": "ec5f9db7e62834a0",
+"updatedAt": "2026-12-16T09:58:56.375Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-16T07:17:36.084Z"
+"generatedAt": "2026-12-16T09:58:56.375Z"
 }

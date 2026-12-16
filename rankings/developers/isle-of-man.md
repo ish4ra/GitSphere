@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 111</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/iDigitalFlame"><img src="https://avatars.githubusercontent.com/u/12568617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iDigitalFlame"><b>iDigitalFlame</b></a><br><sub>&#64;iDigitalFlame</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">28</td>
+<td><sub>Idk the Internet man.</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/CubLinux"><img src="https://avatars.githubusercontent.com/u/15997662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CubLinux"><b>Cub Linux</b></a><br><sub>&#64;CubLinux</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">2</td>
 <td><sub>Isle of Man</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/iDigitalFlame"><img src="https://avatars.githubusercontent.com/u/12568617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iDigitalFlame"><b>iDigitalFlame</b></a><br><sub>&#64;iDigitalFlame</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">0</td>
-<td><sub>Idk the Internet man.</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/agniv-the-marker"><img src="https://avatars.githubusercontent.com/u/54725025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agniv-the-marker"><b>agniv sarkar</b></a><br><sub>&#64;agniv-the-marker</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">0</td>
+<td align="right">20</td>
 <td><sub>cali man</sub></td>
 </tr>
 <tr>

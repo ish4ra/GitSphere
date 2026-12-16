@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:51:54.240Z",
 "terms": {"count":92,"fingerprint":"92:89775872"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Mozambique","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:54.240Z","stats":{"splits":27,"leaves":27,"pages":57}},
+"specIndex": 1,
+"active": {"term":"Mozambique","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T09:39:00.358Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":57,"accounts":1740},
-"updatedAt": "2026-11-23T12:51:54.240Z"
+"stats": {"requests":90,"pages":63,"accounts":2014},
+"updatedAt": "2026-12-16T09:39:00.358Z"
 }

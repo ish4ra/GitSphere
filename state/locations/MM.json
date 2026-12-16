@@ -6,9 +6,9 @@
 "terms": {"count":161,"fingerprint":"161:151a06d9"},
 "termIndex": 5,
 "specIndex": 0,
-"active": {"term":"Myanmar","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-28T11:55:51.200Z","stats":{"splits":25,"leaves":24,"pages":43}},
+"active": {"term":"Myanmar","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-28T11:55:51.200Z","stats":{"splits":26,"leaves":25,"pages":48}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":59,"accounts":1419},
+"stats": {"requests":90,"pages":64,"accounts":1635},
 "updatedAt": "2026-11-28T11:55:51.200Z"
 }

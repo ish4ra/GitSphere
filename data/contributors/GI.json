@@ -5,7 +5,7 @@
 "country": {"code":"GI","name":"Gibraltar","slug":"gibraltar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":272,"measuredAccounts":243,"measurementBacklog":29,"window":{"from":"2025-12-13T04:00:00Z","to":"2026-12-13T04:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":14,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":272,"measuredAccounts":247,"measurementBacklog":25,"window":{"from":"2025-12-13T04:00:00Z","to":"2026-12-13T04:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":14,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ5OTIy","login":"miohtama","name":"Mikko Ohtamaa","url":"https://github.com/miohtama","avatarUrl":"https://avatars.githubusercontent.com/u/49922?s=80&v=4","followers":573,"publicRepos":356,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":6349,"commits":4082,"pullRequests":2224,"reviews":7,"issues":33,"repositories":3,"windowFrom":"2025-12-13T04:00:00Z","windowTo":"2026-12-13T04:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"MDQ6VXNlcjMzMTc=","login":"Industrial","name":"Tom Wieland","url":"https://github.com/Industrial","avatarUrl":"https://avatars.githubusercontent.com/u/3317?s=80&v=4","followers":70,"publicRepos":92,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":4341,"commits":2914,"pullRequests":743,"reviews":1,"issues":670,"repositories":13,"windowFrom":"2025-12-13T05:00:00Z","windowTo":"2026-12-13T05:00:00Z","measuredOn":"2026-12-13"}},
@@ -83,8 +83,8 @@
   {"rank":74,"id":"U_kgDOEjUyuA","login":"patrickcahill-b2","name":null,"url":"https://github.com/patrickcahill-b2","avatarUrl":"https://avatars.githubusercontent.com/u/305476280?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T08:00:00Z","windowTo":"2026-12-16T08:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":75,"id":"U_kgDOFNybtA","login":"QuantumFutureGroup","name":"Quantum Future Ltd","url":"https://github.com/QuantumFutureGroup","avatarUrl":"https://avatars.githubusercontent.com/u/350002100?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T09:00:00Z","windowTo":"2026-12-16T09:00:00Z","measuredOn":"2026-12-16"}}
 ],
-"contentHash": "6d935eaeb96d2c24",
-"updatedAt": "2026-12-16T09:19:22.718Z",
+"contentHash": "a11abbe20981c51b",
+"updatedAt": "2026-12-16T09:58:56.375Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-16T09:19:22.718Z"
+"generatedAt": "2026-12-16T09:58:56.375Z"
 }
