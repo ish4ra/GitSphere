@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aeproject"><b>aeternity/aeproject</b></a><br><sub>Testing framework for Sophia Smart Contract development.</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>

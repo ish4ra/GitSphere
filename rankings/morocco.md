@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -544,22 +544,22 @@
 <td align="right">75</td>
 <td><img src="https://github.com/yassinemaaroufi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinemaaroufi/MibianLib"><b>yassinemaaroufi/MibianLib</b></a><br><sub>Python Options Pricing Library</sub></td>
 <td align="right"><b>288</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/amjarmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amjarmed/Awesome-AnyType-Resources"><b>amjarmed/Awesome-AnyType-Resources</b></a><br><sub>🎉 A curated collection of useful links, tutorials, and resources for the AnyType app – a knowledge management and orga…</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/yjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yjose/input-otp-native"><b>yjose/input-otp-native</b></a><br><sub>🔐 OTP input for React Native/Expo App: unstyled, copy-paste examples, fully tested</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/amjarmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amjarmed/Awesome-AnyType-Resources"><b>amjarmed/Awesome-AnyType-Resources</b></a><br><sub>🎉 A curated collection of useful links, tutorials, and resources for the AnyType app – a knowledge management and orga…</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">13</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -592,8 +592,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/ai-template"><b>yezz123/ai-template</b></a><br><sub>Multi-tenant SaaS boilerplate built on FastAPI &amp; Authx :sparkles:</sub></td>
-<td align="right"><b>258</b></td>
-<td align="right">41</td>
+<td align="right"><b>257</b></td>
+<td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>

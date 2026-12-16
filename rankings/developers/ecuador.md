@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -849,14 +849,14 @@
 | 215 | [SourceStat Lab Ec](https://github.com/sourcestatlab) <sub>&#64;sourcestatlab</sub> | **32** | 6 | <sub>Ecuador</sub> |
 | 216 | [Allan](https://github.com/aavendan) <sub>&#64;aavendan</sub> | **31** | 141 | <sub>Guayaquil, Ecuador</sub> |
 | 217 | [Sergio Díaz](https://github.com/codediaz) <sub>&#64;codediaz</sub> | **31** | 134 | <sub>Ecuador, Guayaquil</sub> |
-| 218 | [Jerick Toro](https://github.com/JerickTwO) <sub>&#64;JerickTwO</sub> | **31** | 113 | <sub>Santo Domingo, Ecuador</sub> |
-| 219 | [Vanessa Bonito](https://github.com/VaneCode) <sub>&#64;VaneCode</sub> | **31** | 79 | <sub>Ecuador</sub> |
-| 220 | [Diego Mero](https://github.com/DiegoMero) <sub>&#64;DiegoMero</sub> | **31** | 65 | <sub>Ecuador</sub> |
-| 221 | [Edwin Ramírez](https://github.com/tavo1987) <sub>&#64;tavo1987</sub> | **31** | 61 | <sub>Ecuador</sub> |
-| 222 | [Peter](https://github.com/pedrodcsjostrom) <sub>&#64;pedrodcsjostrom</sub> | **31** | 59 | <sub>Quito, Ecuador</sub> |
-| 223 | [Jose Luis Leon](https://github.com/JoseLion) <sub>&#64;JoseLion</sub> | **31** | 43 | <sub>Quito, Ecuador</sub> |
-| 224 | [Joel Rivera](https://github.com/wrivera97) <sub>&#64;wrivera97</sub> | **31** | 22 | <sub>Santo Domingo - Ecuador</sub> |
-| 225 | [Enmanuel Magallanes Pinargote](https://github.com/enmanuelmag) <sub>&#64;enmanuelmag</sub> | **30** | 116 | <sub>Guayaquil, Ecuador</sub> |
+| 218 | [Enmanuel Magallanes Pinargote](https://github.com/enmanuelmag) <sub>&#64;enmanuelmag</sub> | **31** | 116 | <sub>Guayaquil, Ecuador</sub> |
+| 219 | [Jerick Toro](https://github.com/JerickTwO) <sub>&#64;JerickTwO</sub> | **31** | 113 | <sub>Santo Domingo, Ecuador</sub> |
+| 220 | [Vanessa Bonito](https://github.com/VaneCode) <sub>&#64;VaneCode</sub> | **31** | 79 | <sub>Ecuador</sub> |
+| 221 | [Diego Mero](https://github.com/DiegoMero) <sub>&#64;DiegoMero</sub> | **31** | 65 | <sub>Ecuador</sub> |
+| 222 | [Edwin Ramírez](https://github.com/tavo1987) <sub>&#64;tavo1987</sub> | **31** | 61 | <sub>Ecuador</sub> |
+| 223 | [Peter](https://github.com/pedrodcsjostrom) <sub>&#64;pedrodcsjostrom</sub> | **31** | 59 | <sub>Quito, Ecuador</sub> |
+| 224 | [Jose Luis Leon](https://github.com/JoseLion) <sub>&#64;JoseLion</sub> | **31** | 43 | <sub>Quito, Ecuador</sub> |
+| 225 | [Joel Rivera](https://github.com/wrivera97) <sub>&#64;wrivera97</sub> | **31** | 22 | <sub>Santo Domingo - Ecuador</sub> |
 | 226 | [Lenin](https://github.com/Leninner) <sub>&#64;Leninner</sub> | **30** | 110 | <sub>Ambato, Ecuador</sub> |
 | 227 | [Richar Cangui](https://github.com/RicharC293) <sub>&#64;RicharC293</sub> | **30** | 71 | <sub>Ecuador</sub> |
 | 228 | [Said Ruíz](https://github.com/JunLovin) <sub>&#64;JunLovin</sub> | **30** | 66 | <sub>Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,579 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,659 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

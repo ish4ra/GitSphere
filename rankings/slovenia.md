@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/maslick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maslick/koder"><b>maslick/koder</b></a><br><sub>QR/bar code scanner for the Browser</sub></td>
+<td><img src="https://github.com/MoffKalast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoffKalast/vizanti"><b>MoffKalast/vizanti</b></a><br><sub>A mission planner and visualizer for controlling outdoor ROS robots.</sub></td>
 <td align="right"><b>277</b></td>
-<td align="right">31</td>
+<td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/MoffKalast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoffKalast/vizanti"><b>MoffKalast/vizanti</b></a><br><sub>A mission planner and visualizer for controlling outdoor ROS robots.</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">68</td>
+<td><img src="https://github.com/maslick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maslick/koder"><b>maslick/koder</b></a><br><sub>QR/bar code scanner for the Browser</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
+<td align="right"><b>280</b></td>
+<td align="right">41</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Anrijs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anrijs/Aranet4-Python"><b>Anrijs/Aranet4-Python</b></a><br><sub>Aranet4, Aranet2 and Aranet Radiation Python client</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">35</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">41</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -676,8 +676,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">55</td>
+<td align="right"><b>270</b></td>
+<td align="right">54</td>
 <td>Swift</td>
 </tr>
 <tr>

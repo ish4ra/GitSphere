@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
 <td align="right"><b>285</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/freshworkstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freshworkstudio/gps-tracking-nodejs"><b>freshworkstudio/gps-tracking-nodejs</b></a><br><sub>Let you work with some GPS trackers that connects through tcp.</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">162</td>
 <td>TypeScript</td>
 </tr>

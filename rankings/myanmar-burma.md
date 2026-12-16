@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/SRPatch-X"><b>KhunHtetzNaing/SRPatch-X</b></a><br><sub>Android APK signature killer supporting PMS, IO, and SVC hooking methods</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 6 | ███▎ | 695 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | Java | 5 | ██▋ | 1.3k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
 | C++ | 5 | ██▋ | 711 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
-| Kotlin | 3 | █▋ | 241 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| Kotlin | 3 | █▋ | 242 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
 | HTML | 3 | █▋ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
 | Shell | 3 | █▋ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | Dart | 3 | █▋ | 184 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |

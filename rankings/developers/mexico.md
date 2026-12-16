@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -798,17 +798,17 @@
 | 164 | [Código IoT](https://github.com/codigo-iot) <sub>&#64;codigo-iot</sub> | **205** | 110 | <sub>CDMX</sub> |
 | 165 | [C Alonso C Ortega](https://github.com/AlonsoK28) <sub>&#64;AlonsoK28</sub> | **204** | 31 | <sub>México</sub> |
 | 166 | [Nhomar &#91;Vauxoo&#93;](https://github.com/nhomar) <sub>&#64;nhomar</sub> | **202** | 73 | <sub>Colima - México</sub> |
-| 167 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **201** | 55 | <sub>Mexico</sub> |
+| 167 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **201** | 56 | <sub>Mexico</sub> |
 | 168 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **200** | 95 | <sub>Mexico CIty</sub> |
 | 169 | [Oscar Javier Blancarte Iturralde](https://github.com/oscarjb1) <sub>&#64;oscarjb1</sub> | **198** | 37 | <sub>Mexico City</sub> |
 | 170 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **197** | 737 | <sub>Michoacán , México</sub> |
 | 171 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |
 | 172 | [J. Christian Romero Hernández](https://github.com/jcromerohdz) <sub>&#64;jcromerohdz</sub> | **196** | 275 | <sub>Tijuana, Baja California, México</sub> |
 | 173 | [Abe Estrada](https://github.com/AbeEstrada) <sub>&#64;AbeEstrada</sub> | **195** | 61 | <sub>México</sub> |
-| 174 | [Rodolfo González González](https://github.com/rgglez) <sub>&#64;rgglez</sub> | **193** | 100 | <sub>México</sub> |
-| 175 | [. ୨୧ ݁⠀᥎꫶ׁׅᥱᥒㅤׄ ׅ !!](https://github.com/angelizd) <sub>&#64;angelizd</sub> | **193** | 1 | <sub>⭒ lurking or off-tab, w2i. ( ੭…</sub> |
-| 176 | [Angel Santiago Jaime Zavala](https://github.com/AnhellO) <sub>&#64;AnhellO</sub> | **192** | 69 | <sub>Coahuila, México</sub> |
-| 177 | [Isaac Gonzalez Gamas](https://github.com/IsaacHoreb) <sub>&#64;IsaacHoreb</sub> | **192** | 27 | <sub>Tabasco, México</sub> |
+| 174 | [. ୨୧ ݁⠀᥎꫶ׁׅᥱᥒㅤׄ ׅ !!](https://github.com/angelizd) <sub>&#64;angelizd</sub> | **194** | 1 | <sub>⭒ lurking or off-tab, w2i. ( ੭…</sub> |
+| 175 | [Angel Santiago Jaime Zavala](https://github.com/AnhellO) <sub>&#64;AnhellO</sub> | **192** | 69 | <sub>Coahuila, México</sub> |
+| 176 | [Isaac Gonzalez Gamas](https://github.com/IsaacHoreb) <sub>&#64;IsaacHoreb</sub> | **192** | 27 | <sub>Tabasco, México</sub> |
+| 177 | [Rodolfo González González](https://github.com/rgglez) <sub>&#64;rgglez</sub> | **191** | 100 | <sub>México</sub> |
 | 178 | [Maria Teresa Ortiz](https://github.com/tereom) <sub>&#64;tereom</sub> | **191** | 68 | <sub>Mexico</sub> |
 | 179 | [Carlos C Soto](https://github.com/eclipxe13) <sub>&#64;eclipxe13</sub> | **191** | 66 | <sub>Toluca Mexico</sub> |
 | 180 | [Luis Novelo](https://github.com/PhinanceScientist) <sub>&#64;PhinanceScientist</sub> | **191** | 12 | <sub>Merida, México</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">66</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/skyridertk"><img src="https://avatars.githubusercontent.com/u/18192375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyridertk"><b>Tanaka I Kahwai</b></a><br><sub>&#64;skyridertk</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -900,7 +900,7 @@
 | 258 | [charity](https://github.com/CharityMemory) <sub>&#64;CharityMemory</sub> | **13** | 1 | <sub>Harare,Zimbabwe</sub> |
 | 259 | [Marlene Mhangami](https://github.com/marlenemhangami) <sub>&#64;marlenemhangami</sub> | **13** | 1 | <sub>zimbabwe</sub> |
 | 260 | [Nyasha Shepard Ushewokunze](https://github.com/nyashaushe) <sub>&#64;nyashaushe</sub> | **12** | 115 | <sub>Zimbabwe</sub> |
-| 261 | [Ngqabutho R Manana](https://github.com/richnmanana-web) <sub>&#64;richnmanana-web</sub> | **12** | 74 | <sub>Bulawayo,Zimbabwe</sub> |
+| 261 | [Ngqabutho R Manana](https://github.com/richnmanana-web) <sub>&#64;richnmanana-web</sub> | **12** | 75 | <sub>Bulawayo,Zimbabwe</sub> |
 | 262 | [anoldKupara](https://github.com/anoldKupara) <sub>&#64;anoldKupara</sub> | **12** | 70 | <sub>Harare Zimbabwe</sub> |
 | 263 | [Flavian](https://github.com/flanchoooo) <sub>&#64;flanchoooo</sub> | **12** | 68 | <sub>Harare, Zimbabwe</sub> |
 | 264 | [Tapiwa Muzira](https://github.com/mbadaz) <sub>&#64;mbadaz</sub> | **12** | 66 | <sub>Harare, Zimbabwe</sub> |

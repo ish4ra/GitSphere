@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofbi"><b>dofbi.eth</b></a><br><sub>&#64;dofbi</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>

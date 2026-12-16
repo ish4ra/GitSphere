@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/AyuGramDocs"><b>AyuGram/AyuGramDocs</b></a><br><sub>Simple documentation. Powered by retype.</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">44</td>
+<td align="right"><b>286</b></td>
+<td align="right">45</td>
 <td>—</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | JavaScript | 28 | ████████ | 3.3k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
 | TypeScript | 28 | ████████ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▍ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 10 | ██▉ | 934 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| No language detected | 10 | ██▉ | 935 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 5 | █▍ | 216 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 4 | █▏ | 164 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | Java | 3 | ▉ | 62 | #87 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |

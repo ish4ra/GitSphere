@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,16 +353,16 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/AbdullahMaqbool22"><img src="https://avatars.githubusercontent.com/u/128978350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMaqbool22"><b>Abdullah Maqbool</b></a><br><sub>&#64;AbdullahMaqbool22</sub></td>
+<td><a href="https://github.com/MehediHossain95"><img src="https://avatars.githubusercontent.com/u/35099048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MehediHossain95"><b>MD. Mehedi Hossain</b></a><br><sub>&#64;MehediHossain95</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">50</td>
+<td align="right">11</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/MehediHossain95"><img src="https://avatars.githubusercontent.com/u/35099048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MehediHossain95"><b>MD. Mehedi Hossain</b></a><br><sub>&#64;MehediHossain95</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">11</td>
+<td><a href="https://github.com/AbdullahMaqbool22"><img src="https://avatars.githubusercontent.com/u/128978350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMaqbool22"><b>Abdullah Maqbool</b></a><br><sub>&#64;AbdullahMaqbool22</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">51</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -767,15 +767,15 @@
 | 133 | [mohsin iqbal](https://github.com/mohsiniqbalcui) <sub>&#64;mohsiniqbalcui</sub> | **11** | 126 | <sub>Kuwait</sub> |
 | 134 | [Sherien](https://github.com/sheerien) <sub>&#64;sheerien</sub> | **11** | 96 | <sub>kuwait</sub> |
 | 135 | [Nelson D&#39;Souza](https://github.com/nelsondsouza) <sub>&#64;nelsondsouza</sub> | **11** | 55 | <sub>Kuwait</sub> |
-| 136 | [olamonir](https://github.com/olamonir) <sub>&#64;olamonir</sub> | **11** | 35 | <sub>Kuwait</sub> |
-| 137 | [MUHAMMED HARIF N](https://github.com/arifkaruvarakundu) <sub>&#64;arifkaruvarakundu</sub> | **11** | 20 | <sub>Kuwait</sub> |
-| 138 | [Shehroz Khan](https://github.com/shehrozskhan) <sub>&#64;shehrozskhan</sub> | **11** | 10 | <sub>Kuwait</sub> |
-| 139 | [AJ](https://github.com/bluebit) <sub>&#64;bluebit</sub> | **11** | 3 | <sub>Kuwait</sub> |
-| 140 | [Wadha Alajmi](https://github.com/Wadha08) <sub>&#64;Wadha08</sub> | **10** | 56 | <sub>kuwait</sub> |
-| 141 | [Ali AlSaibie](https://github.com/alsaibie) <sub>&#64;alsaibie</sub> | **10** | 55 | <sub>Kuwait</sub> |
-| 142 | [Fawaz M. Alazemi](https://github.com/fmalazemi) <sub>&#64;fmalazemi</sub> | **10** | 53 | <sub>Kuwait</sub> |
-| 143 | [Amnah A. K.](https://github.com/ayjayy7) <sub>&#64;ayjayy7</sub> | **10** | 50 | <sub>Kuwait</sub> |
-| 144 | [Mohamed Reda](https://github.com/mr-socialmedia) <sub>&#64;mr-socialmedia</sub> | **10** | 49 | <sub>Kuwait</sub> |
+| 136 | [Mohamed Reda](https://github.com/mr-socialmedia) <sub>&#64;mr-socialmedia</sub> | **11** | 49 | <sub>Kuwait</sub> |
+| 137 | [olamonir](https://github.com/olamonir) <sub>&#64;olamonir</sub> | **11** | 35 | <sub>Kuwait</sub> |
+| 138 | [MUHAMMED HARIF N](https://github.com/arifkaruvarakundu) <sub>&#64;arifkaruvarakundu</sub> | **11** | 20 | <sub>Kuwait</sub> |
+| 139 | [Shehroz Khan](https://github.com/shehrozskhan) <sub>&#64;shehrozskhan</sub> | **11** | 10 | <sub>Kuwait</sub> |
+| 140 | [AJ](https://github.com/bluebit) <sub>&#64;bluebit</sub> | **11** | 3 | <sub>Kuwait</sub> |
+| 141 | [Wadha Alajmi](https://github.com/Wadha08) <sub>&#64;Wadha08</sub> | **10** | 56 | <sub>kuwait</sub> |
+| 142 | [Ali AlSaibie](https://github.com/alsaibie) <sub>&#64;alsaibie</sub> | **10** | 55 | <sub>Kuwait</sub> |
+| 143 | [Fawaz M. Alazemi](https://github.com/fmalazemi) <sub>&#64;fmalazemi</sub> | **10** | 53 | <sub>Kuwait</sub> |
+| 144 | [Amnah A. K.](https://github.com/ayjayy7) <sub>&#64;ayjayy7</sub> | **10** | 50 | <sub>Kuwait</sub> |
 | 145 | [Siddharth Venkatesan](https://github.com/neotamizhan) <sub>&#64;neotamizhan</sub> | **10** | 49 | <sub>Kuwait</sub> |
 | 146 | [Mohammad Bouland](https://github.com/boulandm) <sub>&#64;boulandm</sub> | **10** | 36 | <sub>Kuwait</sub> |
 | 147 | [غدير جاسم القطان - 452](https://github.com/galqattan) <sub>&#64;galqattan</sub> | **10** | 29 | <sub>Kuwait</sub> |

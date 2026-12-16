@@ -5,7 +5,7 @@
 "country": {"code":"CV","name":"Cape Verde","slug":"cape-verde"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":120,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":39,"terms":120,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjI4ODUwOA==","name":"explorer","nameWithOwner":"blockcypher/explorer","url":"https://github.com/blockcypher/explorer","description":"Block explorer showcasing the BlockCypher APIs.","stars":1198,"forks":792,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-11-06T20:28:27Z","pushedAt":"2024-06-06T11:59:47Z","archived":false,"owner":{"login":"blockcypher","name":"BlockCypher","type":"Organization","url":"https://github.com/blockcypher","location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzM0NjQwNDI=","name":"cookiecutter-fastapi","nameWithOwner":"arthurhenrique/cookiecutter-fastapi","url":"https://github.com/arthurhenrique/cookiecutter-fastapi","description":"Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests","stars":714,"forks":77,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-01-12T21:51:22Z","pushedAt":"2025-08-25T15:58:56Z","archived":false,"owner":{"login":"arthurhenrique","name":"Arthur Henrique","type":"User","url":"https://github.com/arthurhenrique","location":"são paulo, br","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNjQzMDQ5ODY=","name":"organizar-vetor-em-C","nameWithOwner":"JoelsonSpinola/organizar-vetor-em-C","url":"https://github.com/JoelsonSpinola/organizar-vetor-em-C","description":"este programa organiza um vetor em c por ordem crescente","stars":3,"forks":0,"primaryLanguage":"C","license":null,"createdAt":"2021-05-04T15:38:36Z","pushedAt":"2022-05-16T16:18:49Z","archived":false,"owner":{"login":"JoelsonSpinola","name":"MrSpinola","type":"User","url":"https://github.com/JoelsonSpinola","location":"Mindelo,Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNjYxNDI1NjI=","name":"TP-1","nameWithOwner":"JoelsonSpinola/TP-1","url":"https://github.com/JoelsonSpinola/TP-1","description":"entrega correta do trabalho pratico1 da disciplina de POO","stars":3,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2021-05-10T18:39:18Z","pushedAt":"2021-05-10T18:46:07Z","archived":false,"owner":{"login":"JoelsonSpinola","name":"MrSpinola","type":"User","url":"https://github.com/JoelsonSpinola","location":"Mindelo,Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "23d60160eececb61",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "a3aeffec4602de31",
+"updatedAt": "2026-12-16T08:39:44.620Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T08:39:44.620Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hein-HtetSan"><b>dev&#64;hnhts</b></a><br><sub>&#64;Hein-HtetSan</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">89</td>
 <td><sub>Myanmar, Yangon</sub></td>
 </tr>
@@ -871,7 +871,7 @@
 | 237 | [Kaung Htet Htun](https://github.com/kogyikaunghtet) <sub>&#64;kogyikaunghtet</sub> | **24** | 15 | <sub>Myanmar</sub> |
 | 238 | [Wai Yan Htun](https://github.com/waiyanhtun-edoc) <sub>&#64;waiyanhtun-edoc</sub> | **24** | 14 | <sub>Myanmar</sub> |
 | 239 | [wathon](https://github.com/Wathon) <sub>&#64;Wathon</sub> | **24** | 0 | <sub>Yangon</sub> |
-| 240 | [Thet Htoo San](https://github.com/taikkyithar) <sub>&#64;taikkyithar</sub> | **23** | 84 | <sub>Myanmar</sub> |
+| 240 | [Thet Htoo San](https://github.com/taikkyithar) <sub>&#64;taikkyithar</sub> | **23** | 85 | <sub>Myanmar</sub> |
 | 241 | [Pyae Sone Khant](https://github.com/zeroboycoder) <sub>&#64;zeroboycoder</sub> | **23** | 79 | <sub>Myanmar</sub> |
 | 242 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **23** | 65 | <sub>Yangon/Myanmar</sub> |
 | 243 | [Naing Naing Tun](https://github.com/developerNaingTun) <sub>&#64;developerNaingTun</sub> | **23** | 64 | <sub>Yangon, Myanmar</sub> |

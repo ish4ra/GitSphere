@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟡 893</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟡 893</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

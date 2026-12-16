@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,12 +768,12 @@
 | 134 | [Abobker Elaghel](https://github.com/AbobkerElaghel) <sub>&#64;AbobkerElaghel</sub> | **17** | 53 | <sub>Libya</sub> |
 | 135 | [Mohamed Edrah](https://github.com/MSE99) <sub>&#64;MSE99</sub> | **17** | 46 | <sub>Libya</sub> |
 | 136 | [Abdullah Habberrih](https://github.com/habberrih) <sub>&#64;habberrih</sub> | **17** | 32 | <sub>Libya</sub> |
-| 137 | [Rawan Eltheni](https://github.com/rawaneltheni) <sub>&#64;rawaneltheni</sub> | **17** | 10 | <sub>Libya</sub> |
-| 138 | [Absy Inbis](https://github.com/absyinbis) <sub>&#64;absyinbis</sub> | **17** | 9 | <sub>Libya</sub> |
-| 139 | [Speed Wagon](https://github.com/mohannad-balam) <sub>&#64;mohannad-balam</sub> | **16** | 31 | <sub>Benghazi, Libya</sub> |
-| 140 | [alzubair alojali](https://github.com/alzubair-alojali) <sub>&#64;alzubair-alojali</sub> | **16** | 27 | <sub>libya-benghazi</sub> |
-| 141 | [Mohamed S. Belaid](https://github.com/x414i) <sub>&#64;x414i</sub> | **16** | 25 | <sub>Libya/Misrata</sub> |
-| 142 | [Sami Awadh](https://github.com/eng-same) <sub>&#64;eng-same</sub> | **16** | 19 | <sub>Libya ,Benghazi</sub> |
+| 137 | [Sami Awadh](https://github.com/eng-same) <sub>&#64;eng-same</sub> | **17** | 19 | <sub>Libya ,Benghazi</sub> |
+| 138 | [Rawan Eltheni](https://github.com/rawaneltheni) <sub>&#64;rawaneltheni</sub> | **17** | 10 | <sub>Libya</sub> |
+| 139 | [Absy Inbis](https://github.com/absyinbis) <sub>&#64;absyinbis</sub> | **17** | 9 | <sub>Libya</sub> |
+| 140 | [Speed Wagon](https://github.com/mohannad-balam) <sub>&#64;mohannad-balam</sub> | **16** | 31 | <sub>Benghazi, Libya</sub> |
+| 141 | [alzubair alojali](https://github.com/alzubair-alojali) <sub>&#64;alzubair-alojali</sub> | **16** | 27 | <sub>libya-benghazi</sub> |
+| 142 | [Mohamed S. Belaid](https://github.com/x414i) <sub>&#64;x414i</sub> | **16** | 25 | <sub>Libya/Misrata</sub> |
 | 143 | [Ahmed Al-forjani](https://github.com/Ahmedelforjani) <sub>&#64;Ahmedelforjani</sub> | **16** | 18 | <sub>Tripoli - Libya</sub> |
 | 144 | [Walid Alayash](https://github.com/walidalayash) <sub>&#64;walidalayash</sub> | **16** | 16 | <sub>Libya, Benghazi</sub> |
 | 145 | [Wesam Alalem](https://github.com/wesamly) <sub>&#64;wesamly</sub> | **16** | 15 | <sub>Tripoli, Libya</sub> |
@@ -1677,7 +1677,7 @@
 | Libya Tripoli | 9 | ▍ | #69 <a href="https://github.com/Wefaq-Bakkar">&#64;Wefaq-Bakkar</a> |
 | Misrata | 8 | ▍ | #166 <a href="https://github.com/abdullatif-alsnousi">&#64;abdullatif-alsnousi</a> |
 | Benghazi - Libya | 4 | ▏ | #31 <a href="https://github.com/hamedelasma">&#64;hamedelasma</a> |
-| libya-benghazi | 4 | ▏ | #140 <a href="https://github.com/alzubair-alojali">&#64;alzubair-alojali</a> |
+| libya-benghazi | 4 | ▏ | #141 <a href="https://github.com/alzubair-alojali">&#64;alzubair-alojali</a> |
 | Benghazi Libya | 4 | ▏ | #176 <a href="https://github.com/Abdullah-Jehani">&#64;Abdullah-Jehani</a> |
 | Sabratha | 4 | ▏ | #181 <a href="https://github.com/RodwanRamzi">&#64;RodwanRamzi</a> |
 | Zliten | 4 | ▏ | #237 <a href="https://github.com/attayeb">&#64;attayeb</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -900,17 +900,17 @@
 | 258 | [Julian Calleja](https://github.com/julian-calleja) <sub>&#64;julian-calleja</sub> | **13** | 3 | <sub>Malta</sub> |
 | 259 | [Andrew Buttigieg](https://github.com/andrewbuttigieg) <sub>&#64;andrewbuttigieg</sub> | **12** | 71 | <sub>Malta</sub> |
 | 260 | [Francesco Cremona](https://github.com/franono) <sub>&#64;franono</sub> | **12** | 63 | <sub>Malta</sub> |
-| 261 | [Yamil Emmanuel Fajouri](https://github.com/fajouri) <sub>&#64;fajouri</sub> | **12** | 56 | <sub>Malta</sub> |
-| 262 | [Ryan Vel Bon](https://github.com/ryanvelbon) <sub>&#64;ryanvelbon</sub> | **12** | 56 | <sub>Malta, EU</sub> |
-| 263 | [Nikita Tulenev](https://github.com/ntulenev) <sub>&#64;ntulenev</sub> | **12** | 48 | <sub>Malta</sub> |
-| 264 | [Dylan Zammit](https://github.com/DylanZammit) <sub>&#64;DylanZammit</sub> | **12** | 28 | <sub>Malta</sub> |
-| 265 | [George Saliba](https://github.com/salitronic) <sub>&#64;salitronic</sub> | **12** | 27 | <sub>Malta</sub> |
-| 266 | [Ane Marinheiro Weber](https://github.com/AneWeber) <sub>&#64;AneWeber</sub> | **12** | 26 | <sub>Malta - EU</sub> |
-| 267 | [Aleksandr](https://github.com/snipe-dev) <sub>&#64;snipe-dev</sub> | **12** | 14 | <sub>Remote &#124; Malta</sub> |
-| 268 | [Olakunle Michael Bangz](https://github.com/codebangz) <sub>&#64;codebangz</sub> | **12** | 10 | <sub>Malta</sub> |
-| 269 | [Craig Turner](https://github.com/cratuki) <sub>&#64;cratuki</sub> | **12** | 10 | <sub>Malta</sub> |
-| 270 | [chiara](https://github.com/chiarafsc) <sub>&#64;chiarafsc</sub> | **12** | 0 | <sub>Malta</sub> |
-| 271 | [Olugbenga Olatunde Dareowolabi](https://github.com/OmegaGbenga) <sub>&#64;OmegaGbenga</sub> | **11** | 63 | <sub>Malta</sub> |
+| 261 | [Ryan Vel Bon](https://github.com/ryanvelbon) <sub>&#64;ryanvelbon</sub> | **12** | 56 | <sub>Malta, EU</sub> |
+| 262 | [Nikita Tulenev](https://github.com/ntulenev) <sub>&#64;ntulenev</sub> | **12** | 48 | <sub>Malta</sub> |
+| 263 | [Dylan Zammit](https://github.com/DylanZammit) <sub>&#64;DylanZammit</sub> | **12** | 28 | <sub>Malta</sub> |
+| 264 | [George Saliba](https://github.com/salitronic) <sub>&#64;salitronic</sub> | **12** | 27 | <sub>Malta</sub> |
+| 265 | [Ane Marinheiro Weber](https://github.com/AneWeber) <sub>&#64;AneWeber</sub> | **12** | 26 | <sub>Malta - EU</sub> |
+| 266 | [Aleksandr](https://github.com/snipe-dev) <sub>&#64;snipe-dev</sub> | **12** | 14 | <sub>Remote &#124; Malta</sub> |
+| 267 | [Olakunle Michael Bangz](https://github.com/codebangz) <sub>&#64;codebangz</sub> | **12** | 10 | <sub>Malta</sub> |
+| 268 | [Craig Turner](https://github.com/cratuki) <sub>&#64;cratuki</sub> | **12** | 10 | <sub>Malta</sub> |
+| 269 | [chiara](https://github.com/chiarafsc) <sub>&#64;chiarafsc</sub> | **12** | 0 | <sub>Malta</sub> |
+| 270 | [Olugbenga Olatunde Dareowolabi](https://github.com/OmegaGbenga) <sub>&#64;OmegaGbenga</sub> | **11** | 63 | <sub>Malta</sub> |
+| 271 | [Yamil Emmanuel Fajouri](https://github.com/fajouri) <sub>&#64;fajouri</sub> | **11** | 57 | <sub>Malta</sub> |
 | 272 | [Akasuki Nakamura](https://github.com/netsamir) <sub>&#64;netsamir</sub> | **11** | 51 | <sub>Malta</sub> |
 | 273 | [Vitor](https://github.com/VitorTorquato) <sub>&#64;VitorTorquato</sub> | **11** | 51 | <sub>Malta</sub> |
 | 274 | [Juan Scerri](https://github.com/JuanScerriE) <sub>&#64;JuanScerriE</sub> | **11** | 42 | <sub>Malta</sub> |

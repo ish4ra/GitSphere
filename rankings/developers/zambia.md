@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/medsonmoombe"><img src="https://avatars.githubusercontent.com/u/98400013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsonmoombe"><b>Emmanuel Moombe</b></a><br><sub>&#64;medsonmoombe</sub></td>
+<td><a href="https://github.com/Tobinchilongo"><img src="https://avatars.githubusercontent.com/u/88584398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobinchilongo"><b>Tobin</b></a><br><sub>&#64;Tobinchilongo</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">72</td>
+<td align="right">60</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Tobinchilongo"><img src="https://avatars.githubusercontent.com/u/88584398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobinchilongo"><b>Tobin</b></a><br><sub>&#64;Tobinchilongo</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">60</td>
+<td><a href="https://github.com/medsonmoombe"><img src="https://avatars.githubusercontent.com/u/98400013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsonmoombe"><b>Emmanuel Moombe</b></a><br><sub>&#64;medsonmoombe</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">72</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
@@ -521,31 +521,31 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/TracyMuso"><img src="https://avatars.githubusercontent.com/u/90801216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TracyMuso"><b>Tracy Musongole</b></a><br><sub>&#64;TracyMuso</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">72</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/kinginthenorthcodez"><img src="https://avatars.githubusercontent.com/u/94127418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinginthenorthcodez"><b>Isaac M Maqueen</b></a><br><sub>&#64;kinginthenorthcodez</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">55</td>
 <td><sub>Zambia -Lusaka</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/izzyjere"><img src="https://avatars.githubusercontent.com/u/46313732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izzyjere"><b>Wisdom Jere</b></a><br><sub>&#64;izzyjere</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">45</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/uncledevhq"><img src="https://avatars.githubusercontent.com/u/69033268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncledevhq"><b>Chomba</b></a><br><sub>&#64;uncledevhq</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">117</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/TracyMuso"><img src="https://avatars.githubusercontent.com/u/90801216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TracyMuso"><b>Tracy Musongole</b></a><br><sub>&#64;TracyMuso</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">72</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

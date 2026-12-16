@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/caronc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/caronc/apprise"><b>caronc/apprise</b></a><br><sub>Apprise - Push Notifications that work with just about every platform!</sub></td>
-<td align="right"><b>18,067</b></td>
-<td align="right">730</td>
+<td align="right"><b>18,082</b></td>
+<td align="right">734</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/briannesbitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/briannesbitt/Carbon"><b>briannesbitt/Carbon</b></a><br><sub>A simple PHP API extension for DateTime.</sub></td>
-<td align="right"><b>16,580</b></td>
-<td align="right">1,290</td>
+<td align="right"><b>16,581</b></td>
+<td align="right">1,291</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/TwiN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TwiN/gatus"><b>TwiN/gatus</b></a><br><sub>Automated developer-oriented status page with alerting and incident support</sub></td>
-<td align="right"><b>13,134</b></td>
-<td align="right">955</td>
+<td align="right"><b>13,147</b></td>
+<td align="right">954</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8,236 stars; 150 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

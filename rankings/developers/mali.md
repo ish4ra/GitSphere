@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 776</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 776</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
@@ -1050,12 +1050,12 @@
 | 408 | [Gando](https://github.com/MagdiCompute) <sub>&#64;MagdiCompute</sub> | **0** | 11 | <sub>Bamako, Mali</sub> |
 | 409 | [einalem1234](https://github.com/einalem1234) <sub>&#64;einalem1234</sub> | **0** | 10 | <sub>Timbuktu</sub> |
 | 410 | [Lassana DIARRA](https://github.com/familyalasko7-lang) <sub>&#64;familyalasko7-lang</sub> | **0** | 10 | <sub>Mali</sub> |
-| 411 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
-| 412 | [GHOST](https://github.com/At04240) <sub>&#64;At04240</sub> | **0** | 9 | <sub>Bamako</sub> |
-| 413 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
-| 414 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
-| 415 | [Nouhoum Ibrahim Traoré](https://github.com/nouhoum-ibrahim-traore) <sub>&#64;nouhoum-ibrahim-traore</sub> | **0** | 9 | <sub>Bamako, Mali</sub> |
-| 416 | [ozo&#95;code](https://github.com/ozoboy-tech) <sub>&#64;ozoboy-tech</sub> | **0** | 9 | <sub>Mali,Bamako</sub> |
+| 411 | [ozo&#95;code](https://github.com/ozoboy-tech) <sub>&#64;ozoboy-tech</sub> | **0** | 10 | <sub>Mali,Bamako</sub> |
+| 412 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
+| 413 | [GHOST](https://github.com/At04240) <sub>&#64;At04240</sub> | **0** | 9 | <sub>Bamako</sub> |
+| 414 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
+| 415 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
+| 416 | [Nouhoum Ibrahim Traoré](https://github.com/nouhoum-ibrahim-traore) <sub>&#64;nouhoum-ibrahim-traore</sub> | **0** | 9 | <sub>Bamako, Mali</sub> |
 | 417 | [Yter&#95;R](https://github.com/Yter03) <sub>&#64;Yter03</sub> | **0** | 9 | <sub>Bamako</sub> |
 | 418 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
 | 419 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 8 | <sub>Bamako</sub> |

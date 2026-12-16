@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/KIN-002"><img src="https://avatars.githubusercontent.com/u/67863453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KIN-002"><b>KIN</b></a><br><sub>&#64;KIN-002</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">14</td>
+<td><sub>Macao</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/amangkim"><img src="https://avatars.githubusercontent.com/u/46288213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amangkim"><b>Amang Kim</b></a><br><sub>&#64;amangkim</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">13</td>
 <td><sub>Macau, SAR</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/LostClue"><img src="https://avatars.githubusercontent.com/u/16970090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LostClue"><b>Kan Ni</b></a><br><sub>&#64;LostClue</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">76</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">54</td>
 <td><sub>University of Macau</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/BeteixZ"><img src="https://avatars.githubusercontent.com/u/17287792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeteixZ"><b>Izaiah Zhang</b></a><br><sub>&#64;BeteixZ</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">30</td>
 <td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/KIN-002"><img src="https://avatars.githubusercontent.com/u/67863453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KIN-002"><b>KIN</b></a><br><sub>&#64;KIN-002</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">14</td>
-<td><sub>Macao</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -846,8 +846,8 @@
 | 212 | [Kiwi](https://github.com/kiwiwu02) <sub>&#64;kiwiwu02</sub> | **5** | 16 | <sub>University of Macau Graduate Do…</sub> |
 | 213 | [Eric Chang](https://github.com/EricChang1015) <sub>&#64;EricChang1015</sub> | **5** | 15 | <sub>macau</sub> |
 | 214 | [David Wong](https://github.com/giiitdavid) <sub>&#64;giiitdavid</sub> | **5** | 15 | <sub>Macao</sub> |
-| 215 | [Ka Ian](https://github.com/kaian9804) <sub>&#64;kaian9804</sub> | **5** | 15 | <sub>Macao</sub> |
-| 216 | [Jian](https://github.com/Jianqu0817) <sub>&#64;Jianqu0817</sub> | **5** | 14 | <sub>Macau</sub> |
+| 215 | [Jian](https://github.com/Jianqu0817) <sub>&#64;Jianqu0817</sub> | **5** | 15 | <sub>Macau</sub> |
+| 216 | [Ka Ian](https://github.com/kaian9804) <sub>&#64;kaian9804</sub> | **5** | 15 | <sub>Macao</sub> |
 | 217 | [KenChan](https://github.com/MagicianChen) <sub>&#64;MagicianChen</sub> | **5** | 14 | <sub>Macau</sub> |
 | 218 | [Jonathon](https://github.com/tttwh) <sub>&#64;tttwh</sub> | **5** | 14 | <sub>Macau</sub> |
 | 219 | [Kaiyuan Liu](https://github.com/56dot1) <sub>&#64;56dot1</sub> | **5** | 8 | <sub>Macau</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| University of Macau | 20 | ████████ | #73 <a href="https://github.com/Abner199">&#64;Abner199</a> |
+| University of Macau | 20 | ████████ | #74 <a href="https://github.com/Abner199">&#64;Abner199</a> |
 | Taipa | 10 | ████ | #5 <a href="https://github.com/DoongLi">&#64;DoongLi</a> |
 | Macau SAR van China (MO) | 4 | █▋ | #575 <a href="https://github.com/dimplesgrippen">&#64;dimplesgrippen</a> |
 | Macau S.A.R | 3 | █▎ | #453 <a href="https://github.com/longchihang">&#64;longchihang</a> |

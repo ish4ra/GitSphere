@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -762,8 +762,8 @@
 | 128 | [Li Goldragon](https://github.com/LiGoldragon) <sub>&#64;LiGoldragon</sub> | **12** | 353 | <sub>Tivat, Montenegro</sub> |
 | 129 | [Ivan](https://github.com/janisivanoov) <sub>&#64;janisivanoov</sub> | **12** | 137 | <sub>Montenegro</sub> |
 | 130 | [Ilya Trikoz](https://github.com/itrcz) <sub>&#64;itrcz</sub> | **12** | 29 | <sub>Montenegro</sub> |
-| 131 | [David](https://github.com/DavidGudovic) <sub>&#64;DavidGudovic</sub> | **12** | 25 | <sub>Montenegro</sub> |
-| 132 | [Ivan](https://github.com/ivannikcevicc) <sub>&#64;ivannikcevicc</sub> | **12** | 25 | <sub>Montenegro</sub> |
+| 131 | [Ivan](https://github.com/ivannikcevicc) <sub>&#64;ivannikcevicc</sub> | **12** | 26 | <sub>Montenegro</sub> |
+| 132 | [David](https://github.com/DavidGudovic) <sub>&#64;DavidGudovic</sub> | **12** | 25 | <sub>Montenegro</sub> |
 | 133 | [Konstantin Kovalev](https://github.com/Constantiner) <sub>&#64;Constantiner</sub> | **12** | 23 | <sub>Bar, Montenegro</sub> |
 | 134 | [Andrei](https://github.com/AndrewIvlev) <sub>&#64;AndrewIvlev</sub> | **12** | 22 | <sub>Budva, Montenegro</sub> |
 | 135 | [Anton Zelenskii](https://github.com/zelibobla) <sub>&#64;zelibobla</sub> | **12** | 16 | <sub>Tivat, Montenegro</sub> |

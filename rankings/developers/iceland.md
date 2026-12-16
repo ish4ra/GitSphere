@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/xooshi"><img src="https://avatars.githubusercontent.com/u/254213510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xooshi"><b>Xyl ‹𝟹</b></a><br><sub>&#64;xooshi</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">1</td>
 <td><sub>⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧…</sub></td>
 </tr>
@@ -747,8 +747,8 @@
 | 113 | [Róbert Viðar Bjarnason](https://github.com/rbjarnason) <sub>&#64;rbjarnason</sub> | **80** | 104 | <sub>Iceland</sub> |
 | 114 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **80** | 45 | <sub>Reykjavík, Iceland</sub> |
 | 115 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **80** | 43 | <sub>Reykjavik, Iceland</sub> |
-| 116 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **78** | 83 | <sub>Reykjavik, Iceland</sub> |
-| 117 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
+| 116 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
+| 117 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **77** | 83 | <sub>Reykjavik, Iceland</sub> |
 | 118 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **76** | 82 | <sub>Iceland</sub> |
 | 119 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 30 | <sub>Reykjavík, Iceland</sub> |
 | 120 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |

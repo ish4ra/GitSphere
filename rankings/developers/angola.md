@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -785,7 +785,7 @@
 | 151 | [José Lopes](https://github.com/curioussdev) <sub>&#64;curioussdev</sub> | **37** | 43 | <sub>Luanda -Angola</sub> |
 | 152 | [manuel](https://github.com/nuelst) <sub>&#64;nuelst</sub> | **37** | 35 | <sub>Angola</sub> |
 | 153 | [Enoque Rogério](https://github.com/enoquerogerio) <sub>&#64;enoquerogerio</sub> | **37** | 17 | <sub>Luanda, Angola</sub> |
-| 154 | [Luciano Alfredo](https://github.com/lucianalfred) <sub>&#64;lucianalfred</sub> | **36** | 66 | <sub>Luanda-Angola</sub> |
+| 154 | [Luciano Alfredo](https://github.com/lucianalfred) <sub>&#64;lucianalfred</sub> | **36** | 67 | <sub>Luanda-Angola</sub> |
 | 155 | [Rodrigo Lima](https://github.com/rniochy) <sub>&#64;rniochy</sub> | **36** | 47 | <sub>Luanda/Angola</sub> |
 | 156 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **36** | 43 | <sub>Moçâmedes, Namibe, Angola</sub> |
 | 157 | [Marnes Cassule](https://github.com/marnescassule) <sub>&#64;marnescassule</sub> | **36** | 42 | <sub>Luanda, Angola</sub> |

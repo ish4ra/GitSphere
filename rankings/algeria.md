@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/avoidz"><b>M4sc3r4n0/avoidz</b></a><br><sub>Avoidz tool to bypass most A.V softwares</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">39</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/dzcode-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzcode-io/dzcode.io"><b>dzcode-io/dzcode.io</b></a> <sub>archived</sub><br><sub>Website for the Algerian open-source community.</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">46</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/avoidz"><b>M4sc3r4n0/avoidz</b></a><br><sub>Avoidz tool to bypass most A.V softwares</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">39</td>
-<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -756,7 +756,7 @@
 | C++ | 1 | ▎ | 196 | #56 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 168 | #67 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #77 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |
-| Ruby | 1 | ▎ | 138 | #82 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |
+| Ruby | 1 | ▎ | 139 | #81 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |
 
 </details>
 

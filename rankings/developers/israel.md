@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/idank"><img src="https://avatars.githubusercontent.com/u/1277636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idank"><b>Idan Kamara</b></a><br><sub>&#64;idank</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">28</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -1042,16 +1042,16 @@
 | 400 | [LironH](https://github.com/LironHazan) <sub>&#64;LironHazan</sub> | **67** | 88 | <sub>Tel Aviv Israel</sub> |
 | 401 | [Or Elimelech](https://github.com/vic3lord) <sub>&#64;vic3lord</sub> | **67** | 54 | <sub>Israel</sub> |
 | 402 | [Yuval Pinter](https://github.com/yuvalpinter) <sub>&#64;yuvalpinter</sub> | **67** | 41 | <sub>Beersheba, Israel</sub> |
-| 403 | [Meir Blachman](https://github.com/Meir017) <sub>&#64;Meir017</sub> | **66** | 147 | <sub>Israel</sub> |
-| 404 | [Ron Masas](https://github.com/masasron) <sub>&#64;masasron</sub> | **66** | 46 | <sub>Israel</sub> |
-| 405 | [Eran Shmil](https://github.com/eranshmil) <sub>&#64;eranshmil</sub> | **66** | 38 | <sub>Israel</sub> |
-| 406 | [Elad Alfassa](https://github.com/elad661) <sub>&#64;elad661</sub> | **66** | 28 | <sub>Israel</sub> |
-| 407 | [Shahar Glazner](https://github.com/shahargl) <sub>&#64;shahargl</sub> | **66** | 25 | <sub>Tel Aviv, Israel</sub> |
-| 408 | [Itay Schechner](https://github.com/itays123) <sub>&#64;itays123</sub> | **66** | 24 | <sub>Israel</sub> |
-| 409 | [Eitan Blumin](https://github.com/EitanBlumin) <sub>&#64;EitanBlumin</sub> | **66** | 23 | <sub>Israel</sub> |
-| 410 | [Karthik Inbasekar](https://github.com/krakhit) <sub>&#64;krakhit</sub> | **66** | 14 | <sub>Tel Aviv, Israel</sub> |
-| 411 | [Evgenii Lazarev](https://github.com/eslazarev) <sub>&#64;eslazarev</sub> | **66** | 0 | <sub>Tel Aviv</sub> |
-| 412 | [Roman Shterenzon](https://github.com/romanbsd) <sub>&#64;romanbsd</sub> | **65** | 185 | <sub>Israel</sub> |
+| 403 | [Ron Masas](https://github.com/masasron) <sub>&#64;masasron</sub> | **66** | 46 | <sub>Israel</sub> |
+| 404 | [Eran Shmil](https://github.com/eranshmil) <sub>&#64;eranshmil</sub> | **66** | 38 | <sub>Israel</sub> |
+| 405 | [Elad Alfassa](https://github.com/elad661) <sub>&#64;elad661</sub> | **66** | 28 | <sub>Israel</sub> |
+| 406 | [Shahar Glazner](https://github.com/shahargl) <sub>&#64;shahargl</sub> | **66** | 25 | <sub>Tel Aviv, Israel</sub> |
+| 407 | [Itay Schechner](https://github.com/itays123) <sub>&#64;itays123</sub> | **66** | 24 | <sub>Israel</sub> |
+| 408 | [Eitan Blumin](https://github.com/EitanBlumin) <sub>&#64;EitanBlumin</sub> | **66** | 23 | <sub>Israel</sub> |
+| 409 | [Karthik Inbasekar](https://github.com/krakhit) <sub>&#64;krakhit</sub> | **66** | 14 | <sub>Tel Aviv, Israel</sub> |
+| 410 | [Evgenii Lazarev](https://github.com/eslazarev) <sub>&#64;eslazarev</sub> | **66** | 0 | <sub>Tel Aviv</sub> |
+| 411 | [Roman Shterenzon](https://github.com/romanbsd) <sub>&#64;romanbsd</sub> | **65** | 185 | <sub>Israel</sub> |
+| 412 | [Meir Blachman](https://github.com/Meir017) <sub>&#64;Meir017</sub> | **65** | 147 | <sub>Israel</sub> |
 | 413 | [kvendingoldo](https://github.com/kvendingoldo) <sub>&#64;kvendingoldo</sub> | **65** | 112 | <sub>Tel Aviv-Yafo, Israel</sub> |
 | 414 | [Alex Cohn](https://github.com/alexcohn) <sub>&#64;alexcohn</sub> | **65** | 60 | <sub>Rehovot, Israel</sub> |
 | 415 | [dhtdht020](https://github.com/dhtdht020) <sub>&#64;dhtdht020</sub> | **65** | 50 | <sub>Israel</sub> |

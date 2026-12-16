@@ -5,7 +5,7 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":280,"measuredAccounts":226,"measurementBacklog":54,"window":{"from":"2025-12-13T05:00:00Z","to":"2026-12-13T05:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":36,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":280,"measuredAccounts":232,"measurementBacklog":48,"window":{"from":"2025-12-13T05:00:00Z","to":"2026-12-13T05:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":36,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY2MTAwNjUy","login":"ktappdev","name":"Ken Andrew Taylor","url":"https://github.com/ktappdev","avatarUrl":"https://avatars.githubusercontent.com/u/66100652?s=80&v=4","followers":6,"publicRepos":139,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1334,"commits":1249,"pullRequests":10,"reviews":0,"issues":15,"repositories":59,"windowFrom":"2025-12-13T05:00:00Z","windowTo":"2026-12-13T05:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"MDQ6VXNlcjQxNDY2MDA=","login":"sandogeorge","name":"Sando George","url":"https://github.com/sandogeorge","avatarUrl":"https://avatars.githubusercontent.com/u/4146600?s=80&v=4","followers":16,"publicRepos":8,"location":"Guyana, South America","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1275,"commits":759,"pullRequests":516,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-14T15:00:00Z","windowTo":"2026-12-14T15:00:00Z","measuredOn":"2026-12-14"}},
@@ -102,8 +102,8 @@
   {"rank":93,"id":"U_kgDODsYfng","login":"candident-cmyk","name":"Candace Nelson","url":"https://github.com/candident-cmyk","avatarUrl":"https://avatars.githubusercontent.com/u/247865246?s=80&v=4","followers":0,"publicRepos":1,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
   {"rank":94,"id":"MDQ6VXNlcjg3MDUwMDM=","login":"duanedtp","name":"Duane Barker","url":"https://github.com/duanedtp","avatarUrl":"https://avatars.githubusercontent.com/u/8705003?s=80&v=4","followers":0,"publicRepos":3,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-05T11:00:00Z","windowTo":"2026-12-05T11:00:00Z","measuredOn":"2026-12-05"}}
 ],
-"contentHash": "d5c0bb33cfbb01e4",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "542dbd018944b862",
+"updatedAt": "2026-12-16T08:39:44.620Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T08:39:44.620Z"
 }

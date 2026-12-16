@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-FLOAT"><b>yuvraj108c/ComfyUI-FLOAT</b></a><br><sub>Generative Motion Latent Flow Matching for Audio-driven Talking Portrait</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/visuals"><b>thatstraw/visuals</b></a><br><sub>Learn developer tools, networking, Linux, DevOps, security, databases, APIs, and cloud concepts through visuals and sim…</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,9 +739,9 @@
 | 105 | [Jose Santana](https://github.com/JoseS-Dev) <sub>&#64;JoseS-Dev</sub> | **61** | 37 | <sub>Venezuela,Valencia</sub> |
 | 106 | [John Aldana](https://github.com/johnaldana) <sub>&#64;johnaldana</sub> | **61** | 11 | <sub>Venezuela</sub> |
 | 107 | [Fulvio Farina Arboccò](https://github.com/play-station) <sub>&#64;play-station</sub> | **61** | 9 | <sub>Venezuela</sub> |
-| 108 | [Henrry Bourgeot](https://github.com/henrriusdev) <sub>&#64;henrriusdev</sub> | **60** | 63 | <sub>Venezuela</sub> |
-| 109 | [Diego Diaz](https://github.com/sodomon2) <sub>&#64;sodomon2</sub> | **59** | 224 | <sub>Venezuela</sub> |
-| 110 | [Iván Rodríguez](https://github.com/ivanosquis10) <sub>&#64;ivanosquis10</sub> | **59** | 111 | <sub>Venezuela</sub> |
+| 108 | [Iván Rodríguez](https://github.com/ivanosquis10) <sub>&#64;ivanosquis10</sub> | **60** | 111 | <sub>Venezuela</sub> |
+| 109 | [Henrry Bourgeot](https://github.com/henrriusdev) <sub>&#64;henrriusdev</sub> | **60** | 63 | <sub>Venezuela</sub> |
+| 110 | [Diego Diaz](https://github.com/sodomon2) <sub>&#64;sodomon2</sub> | **59** | 224 | <sub>Venezuela</sub> |
 | 111 | [Irio Gómez](https://github.com/iriojose) <sub>&#64;iriojose</sub> | **59** | 43 | <sub>Nueva esparta, Venezuela</sub> |
 | 112 | [Pedro Torcatt](https://github.com/Jalkhov) <sub>&#64;Jalkhov</sub> | **59** | 17 | <sub>Venezuela</sub> |
 | 113 | [Abraham Perez](https://github.com/abraham-j-p-f) <sub>&#64;abraham-j-p-f</sub> | **59** | 9 | <sub>Venezuela</sub> |

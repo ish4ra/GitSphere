@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yohannesgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohannesgk/blacksmith"><b>yohannesgk/blacksmith</b></a><br><sub>BlacksmithAI is an OPEN-SOURCE advanced penetration testing framework that leverages multiple AI agents to automate sec…</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Muller9596.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muller9596/foxigrow"><b>Muller9596/foxigrow</b></a><br><sub>http://github.com/pacifio/atlas</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 11 | █████▌ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | PHP | 11 | █████▌ | 994 | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| No language detected | 9 | ████▌ | 800 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| No language detected | 9 | ████▌ | 799 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 6 | ███ | 370 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | Rust | 5 | ██▌ | 5.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | JavaScript | 4 | ██ | 360 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 55 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

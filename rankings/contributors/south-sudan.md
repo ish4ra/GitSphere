@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 386</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 386</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/sharif-omer"><img src="https://avatars.githubusercontent.com/u/173549632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharif-omer"><b>Sharif Omer Huseen</b></a><br><sub>&#64;sharif-omer · 0 followers</sub></td>
+<td><a href="https://github.com/ChanLionTech"><img src="https://avatars.githubusercontent.com/u/271992937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChanLionTech"><b>Chan Lion Tech</b></a><br><sub>&#64;ChanLionTech · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -908,8 +908,8 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/AlierPM"><img src="https://avatars.githubusercontent.com/u/69401590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlierPM"><b>Alier Philip Maguet</b></a><br><sub>&#64;AlierPM · 28 followers</sub></td>
-<td align="right"><b>2</b></td>
+<td><a href="https://github.com/chol-mofame"><img src="https://avatars.githubusercontent.com/u/296392760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chol-mofame"><b>Chol Mo&#39;Fame</b></a><br><sub>&#64;chol-mofame · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,38 +917,40 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/African-Mande-Foundation"><img src="https://avatars.githubusercontent.com/u/220582945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/African-Mande-Foundation"><b>Africano-Mande-Foundation</b></a><br><sub>&#64;African-Mande-Foundation · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
+<td><a href="https://github.com/sharif-omer"><img src="https://avatars.githubusercontent.com/u/173549632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharif-omer"><b>Sharif Omer Huseen</b></a><br><sub>&#64;sharif-omer · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 </tbody>
 </table>
 
-### Ranks 101–115
+### Ranks 101–117
 
 <details>
-<summary><b>Ranks 101–115</b></summary>
+<summary><b>Ranks 101–117</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Moses Joseph Benjamin](https://github.com/benjamin-20) <sub>&#64;benjamin-20</sub> | **2** | 1 | 0 | 0 | 0 |
-| 102 | [Taban David Kilo](https://github.com/Tabankilo) <sub>&#64;Tabankilo</sub> | **2** | 1 | 0 | 0 | 0 |
-| 103 | [Methcushite](https://github.com/methcushite) <sub>&#64;methcushite</sub> | **2** | 0 | 0 | 0 | 0 |
-| 104 | [Akech Arel Mel](https://github.com/akecharel2007-bit) <sub>&#64;akecharel2007-bit</sub> | **2** | 0 | 0 | 0 | 0 |
-| 105 | [Aleon](https://github.com/Alpha001s) <sub>&#64;Alpha001s</sub> | **2** | 0 | 0 | 0 | 0 |
-| 106 | [boldgrove946802](https://github.com/boldgrove946802) <sub>&#64;boldgrove946802</sub> | **2** | 0 | 0 | 0 | 0 |
-| 107 | [MISH DE MAX](https://github.com/MALIK5656-SYS) <sub>&#64;MALIK5656-SYS</sub> | **2** | 0 | 0 | 0 | 0 |
-| 108 | [Quantum506](https://github.com/Quantum506) <sub>&#64;Quantum506</sub> | **2** | 0 | 1 | 0 | 0 |
-| 109 | [David Gap](https://github.com/KdavidGap) <sub>&#64;KdavidGap</sub> | **1** | 1 | 0 | 0 | 0 |
-| 110 | [joseph lohure karlo](https://github.com/j947445) <sub>&#64;j947445</sub> | **1** | 1 | 0 | 0 | 0 |
-| 111 | [Ochudho Cham](https://github.com/OchudhoCham) <sub>&#64;OchudhoCham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 112 | [Richard Jacob](https://github.com/rushdee98) <sub>&#64;rushdee98</sub> | **1** | 0 | 1 | 0 | 0 |
-| 113 | [Wella Awet](https://github.com/wellawet) <sub>&#64;wellawet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 114 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 115 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Alier Philip Maguet](https://github.com/AlierPM) <sub>&#64;AlierPM</sub> | **2** | 1 | 0 | 0 | 0 |
+| 102 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **2** | 1 | 0 | 1 | 0 |
+| 103 | [Moses Joseph Benjamin](https://github.com/benjamin-20) <sub>&#64;benjamin-20</sub> | **2** | 1 | 0 | 0 | 0 |
+| 104 | [Taban David Kilo](https://github.com/Tabankilo) <sub>&#64;Tabankilo</sub> | **2** | 1 | 0 | 0 | 0 |
+| 105 | [Methcushite](https://github.com/methcushite) <sub>&#64;methcushite</sub> | **2** | 0 | 0 | 0 | 0 |
+| 106 | [Akech Arel Mel](https://github.com/akecharel2007-bit) <sub>&#64;akecharel2007-bit</sub> | **2** | 0 | 0 | 0 | 0 |
+| 107 | [Aleon](https://github.com/Alpha001s) <sub>&#64;Alpha001s</sub> | **2** | 0 | 0 | 0 | 0 |
+| 108 | [boldgrove946802](https://github.com/boldgrove946802) <sub>&#64;boldgrove946802</sub> | **2** | 0 | 0 | 0 | 0 |
+| 109 | [MISH DE MAX](https://github.com/MALIK5656-SYS) <sub>&#64;MALIK5656-SYS</sub> | **2** | 0 | 0 | 0 | 0 |
+| 110 | [Quantum506](https://github.com/Quantum506) <sub>&#64;Quantum506</sub> | **2** | 0 | 1 | 0 | 0 |
+| 111 | [David Gap](https://github.com/KdavidGap) <sub>&#64;KdavidGap</sub> | **1** | 1 | 0 | 0 | 0 |
+| 112 | [joseph lohure karlo](https://github.com/j947445) <sub>&#64;j947445</sub> | **1** | 1 | 0 | 0 | 0 |
+| 113 | [Ochudho Cham](https://github.com/OchudhoCham) <sub>&#64;OchudhoCham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 114 | [Richard Jacob](https://github.com/rushdee98) <sub>&#64;rushdee98</sub> | **1** | 0 | 1 | 0 | 0 |
+| 115 | [Wella Awet](https://github.com/wellawet) <sub>&#64;wellawet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 116 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -982,7 +984,7 @@
 | 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **1** | #11 |
 | 4 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #31 |
 | 5 | [Riak Isaac](https://github.com/riakizo) <sub>&#64;riakizo</sub> | **1** | #90 |
-| 6 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #100 |
+| 6 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #102 |
 
 </details>
 
@@ -1008,7 +1010,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 206 of 386 discovered developers (180 awaiting measurement).
+- **Measured:** 212 of 386 discovered developers (174 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 33 of 47 in round 1.

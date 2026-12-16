@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/clean-course"><b>Klerith/clean-course</b></a><br><sub>Repositorio del proyecto de Clean &amp; SOLID - Curso</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">921</td>
 <td>HTML</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/vscode-course"><b>Klerith/vscode-course</b></a><br><sub>Este es el repositorio para el curso de VSCode</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">101</td>
 <td>CSS</td>
 </tr>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-teslo-shop"><b>Klerith/nest-teslo-shop</b></a><br><sub>Repositorio del proyecto de TesloShop de mi curso de NestJS</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">148</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/kivy-gmaps"><b>tito/kivy-gmaps</b></a><br><sub>Google maps integration within Kivy application</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/reporte-sitp"><b>simovilab/reporte-sitp</b></a><br><sub>InfoTP (Sistemas de información para el transporte público inteligente): una guía práctica de diseño e implementación</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/nest-teslo-shop"><b>Klerith/nest-teslo-shop</b></a><br><sub>Repositorio del proyecto de TesloShop de mi curso de NestJS</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">147</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/flutter-cinemapedia"><b>Klerith/flutter-cinemapedia</b></a><br><sub>Aplicación de películas de Flutter - Riverpod</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/ElNinjaGaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories"><b>ElNinjaGaiden/Dapper.DataRepositories</b></a><br><sub>Base structures to implement Data Repository pattern upon Dapper as MicroOrm.</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">31</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/flutter-cinemapedia"><b>Klerith/flutter-cinemapedia</b></a><br><sub>Aplicación de películas de Flutter - Riverpod</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">44</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -738,19 +738,19 @@
 | JavaScript | 8 | ███▎ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
 | Java | 5 | ██ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
 | Dart | 5 | ██ | 907 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
-| HTML | 5 | ██ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
+| HTML | 5 | ██ | 717 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
 | Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
-| C++ | 3 | █▎ | 738 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
+| C++ | 3 | █▎ | 739 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
 | Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
 | Jupyter Notebook | 2 | ▊ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
 | Go | 2 | ▊ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
-| CSS | 2 | ▊ | 388 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
+| CSS | 2 | ▊ | 387 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
 | Lua | 2 | ▊ | 290 | #33 <a href="https://github.com/datwaft/bubbly.nvim">datwaft/bubbly.nvim</a> |
 | Vue | 2 | ▊ | 179 | #85 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
 | CoffeeScript | 1 | ▍ | 492 | #7 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
 | Rust | 1 | ▍ | 139 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
-| C# | 1 | ▍ | 96 | #74 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
+| C# | 1 | ▍ | 96 | #75 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
 | Zig | 1 | ▍ | 93 | #80 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
 | Kotlin | 1 | ▍ | 83 | #97 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
 
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

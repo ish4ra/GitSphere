@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/gidano"><img src="https://avatars.githubusercontent.com/u/4068977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidano"><b>gidano</b></a><br><sub>&#64;gidano</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">13</td>
+<td><sub>Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/deathowl"><img src="https://avatars.githubusercontent.com/u/175295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathowl"><b>Csergő Bálint</b></a><br><sub>&#64;deathowl</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">123</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Geri-Borbas"><img src="https://avatars.githubusercontent.com/u/1779614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geri-Borbas"><b>Geri Borbás</b></a><br><sub>&#64;Geri-Borbas</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">84</td>
 <td><sub>Hungary, Europe</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/gidano"><img src="https://avatars.githubusercontent.com/u/4068977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidano"><b>gidano</b></a><br><sub>&#64;gidano</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">13</td>
-<td><sub>Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -918,10 +918,10 @@
 | 276 | [Antal K.](https://github.com/antal-k) <sub>&#64;antal-k</sub> | **57** | 21 | <sub>Hungary</sub> |
 | 277 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **57** | 13 | <sub>Hungary</sub> |
 | 278 | [Tibor Lorántfy](https://github.com/tlorantfy) <sub>&#64;tlorantfy</sub> | **57** | 4 | <sub>Budapest, Hungary</sub> |
-| 279 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **57** | 3 | <sub>Budapest, Hungary</sub> |
-| 280 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
-| 281 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **56** | 99 | <sub>Budapest, Hungary</sub> |
-| 282 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **56** | 45 | <sub>Budapest, Hungary</sub> |
+| 279 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
+| 280 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **56** | 99 | <sub>Budapest, Hungary</sub> |
+| 281 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **56** | 45 | <sub>Budapest, Hungary</sub> |
+| 282 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
 | 283 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 29 | <sub>Budapest, Hungary</sub> |
 | 284 | [P3ti](https://github.com/P3ti) <sub>&#64;P3ti</sub> | **55** | 2 | <sub>Hungary</sub> |
 | 285 | [Iván Szkiba](https://github.com/szkiba) <sub>&#64;szkiba</sub> | **54** | 85 | <sub>Biatorbágy, Hungary</sub> |

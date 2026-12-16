@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/xwtk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xwtk/hmg_nemesis"><b>xwtk/hmg&#95;nemesis</b></a><br><sub>Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with G…</sub></td>
+<td align="right"><b>905</b></td>
+<td align="right">93</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/YerevaNN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YerevaNN/mimic3-benchmarks"><b>YerevaNN/mimic3-benchmarks</b></a><br><sub>Python suite to construct benchmark machine learning datasets from the MIMIC-III 💊 clinical database.</sub></td>
 <td align="right"><b>895</b></td>
 <td align="right">343</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/xwtk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xwtk/hmg_nemesis"><b>xwtk/hmg&#95;nemesis</b></a><br><sub>Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with G…</sub></td>
-<td align="right"><b>890</b></td>
-<td align="right">93</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">28</td>

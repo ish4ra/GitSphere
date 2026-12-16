@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -785,10 +785,10 @@
 | 151 | [Mahdi Youseftabar](https://github.com/roboticsexpert) <sub>&#64;roboticsexpert</sub> | **48** | 94 | <sub>Yerevan/Armenia</sub> |
 | 152 | [Sergey Korotkov](https://github.com/sergeyksv) <sub>&#64;sergeyksv</sub> | **48** | 43 | <sub>Yerevan, Armenia</sub> |
 | 153 | [Arman Tovmasyan](https://github.com/aetovmasyan) <sub>&#64;aetovmasyan</sub> | **48** | 24 | <sub>Armenia, Yerevan</sub> |
-| 154 | [Ilia](https://github.com/powerdot) <sub>&#64;powerdot</sub> | **48** | 0 | <sub>Yerevan</sub> |
-| 155 | [Dima Paloskin](https://github.com/dimapaloskin) <sub>&#64;dimapaloskin</sub> | **47** | 140 | <sub>Armenia</sub> |
-| 156 | [Karen](https://github.com/nerdyslacker) <sub>&#64;nerdyslacker</sub> | **47** | 42 | <sub>Hadrut, Armenia</sub> |
-| 157 | [Gor Mirzoyan](https://github.com/xwtk) <sub>&#64;xwtk</sub> | **47** | 21 | <sub>Armenia</sub> |
+| 154 | [Gor Mirzoyan](https://github.com/xwtk) <sub>&#64;xwtk</sub> | **48** | 21 | <sub>Armenia</sub> |
+| 155 | [Ilia](https://github.com/powerdot) <sub>&#64;powerdot</sub> | **48** | 0 | <sub>Yerevan</sub> |
+| 156 | [Dima Paloskin](https://github.com/dimapaloskin) <sub>&#64;dimapaloskin</sub> | **47** | 140 | <sub>Armenia</sub> |
+| 157 | [Karen](https://github.com/nerdyslacker) <sub>&#64;nerdyslacker</sub> | **47** | 42 | <sub>Hadrut, Armenia</sub> |
 | 158 | [Semyon Moroz](https://github.com/donbarbos) <sub>&#64;donbarbos</sub> | **47** | 17 | <sub>Yerevan, Armenia</sub> |
 | 159 | [Vlad Starkovsky](https://github.com/starkovsky) <sub>&#64;starkovsky</sub> | **47** | 4 | <sub>Yerevan, Armenia</sub> |
 | 160 | [amir valizadeh](https://github.com/amir-valizadeh) <sub>&#64;amir-valizadeh</sub> | **46** | 27 | <sub>Yerevan, Armenia</sub> |

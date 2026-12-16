@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../djibouti.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 203</sub> | <a href="../contributors/djibouti.md">🔥<br><sub>Contributors</sub><br><sub>🟢 84</sub></a> |
+| <a href="../djibouti.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 203</sub> | <a href="../contributors/djibouti.md">🔥<br><sub>Contributors</sub><br><sub>🟢 85</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/libane97"><img src="https://avatars.githubusercontent.com/u/42889932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/libane97"><b>Libane Gamal Hassan</b></a><br><sub>&#64;libane97</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><sub>Djibouti, Djibouti ville</sub></td>
 </tr>
 <tr>

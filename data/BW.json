@@ -5,7 +5,7 @@
 "country": {"code":"BW","name":"Botswana","slug":"botswana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ9w05Q","name":"shimmer-from-structure","nameWithOwner":"darula-hpp/shimmer-from-structure","url":"https://github.com/darula-hpp/shimmer-from-structure","description":"A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern frameworks.","stars":1140,"forks":20,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-01-20T18:59:27Z","pushedAt":"2026-10-04T19:57:33Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOSBw5Gg","name":"uigen","nameWithOwner":"darula-hpp/uigen","url":"https://github.com/darula-hpp/uigen","description":"Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen","stars":94,"forks":3,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-13T19:59:03Z","pushedAt":"2026-10-04T20:23:06Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-15"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORZuAww","name":"VST-Audio-Releases","nameWithOwner":"AubreyOlefile/VST-Audio-Releases","url":"https://github.com/AubreyOlefile/VST-Audio-Releases","description":"VST Audio Plugin For Unreal Engine 5 releases","stars":2,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-02-26T18:06:51Z","pushedAt":"2026-05-26T12:03:50Z","archived":false,"owner":{"login":"AubreyOlefile","name":"Aubrey Olefile","type":"User","url":"https://github.com/AubreyOlefile","location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOH0v8gQ","name":"waterburg-safaris","nameWithOwner":"Blackytuvavwene/waterburg-safaris","url":"https://github.com/Blackytuvavwene/waterburg-safaris","description":"Waterburg Safaris website development project","stars":2,"forks":0,"primaryLanguage":"Dart","license":null,"createdAt":"2022-08-15T17:15:27Z","pushedAt":"2024-02-24T16:38:12Z","archived":false,"owner":{"login":"Blackytuvavwene","name":"Boitumelo Tubabwene","type":"User","url":"https://github.com/Blackytuvavwene","location":"Botswana, Kasane","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "1b81dac1918976a1",
-"updatedAt": "2026-12-16T06:37:16.741Z",
+"contentHash": "871aee32cde903a6",
+"updatedAt": "2026-12-16T08:39:44.620Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-16T06:37:16.741Z"
+"generatedAt": "2026-12-16T08:39:44.620Z"
 }

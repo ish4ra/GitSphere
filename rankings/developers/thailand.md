@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -744,14 +744,14 @@
 | 110 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **207** | 7 | <sub>Bangkok, Thailand</sub> |
 | 111 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **206** | 23 | <sub>Thailand</sub> |
 | 112 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **204** | 4,884 | <sub>Bangkok, Thailand.</sub> |
-| 113 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **204** | 153 | <sub>Thailand Bangkok</sub> |
-| 114 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **203** | 521 | <sub>Thailand</sub> |
-| 115 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **199** | 76 | <sub>Chiang Mai, Thailand</sub> |
+| 113 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **203** | 521 | <sub>Thailand</sub> |
+| 114 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **203** | 153 | <sub>Thailand Bangkok</sub> |
+| 115 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **200** | 76 | <sub>Chiang Mai, Thailand</sub> |
 | 116 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |
 | 117 | [Lucas Larroche](https://github.com/lucaslarroche) <sub>&#64;lucaslarroche</sub> | **198** | 5 | <sub>Thailand</sub> |
-| 118 | [PanJ](https://github.com/PanJ) <sub>&#64;PanJ</sub> | **196** | 53 | <sub>Thailand</sub> |
-| 119 | [Kobkrit Viriyayudhakorn](https://github.com/kobkrit) <sub>&#64;kobkrit</sub> | **195** | 147 | <sub>Bangkok</sub> |
-| 120 | [Pun Butrach](https://github.com/validcube) <sub>&#64;validcube</sub> | **195** | 68 | <sub>Thailand</sub> |
+| 118 | [Pun Butrach](https://github.com/validcube) <sub>&#64;validcube</sub> | **196** | 68 | <sub>Thailand</sub> |
+| 119 | [PanJ](https://github.com/PanJ) <sub>&#64;PanJ</sub> | **196** | 53 | <sub>Thailand</sub> |
+| 120 | [Kobkrit Viriyayudhakorn](https://github.com/kobkrit) <sub>&#64;kobkrit</sub> | **195** | 148 | <sub>Bangkok</sub> |
 | 121 | [Narate Ketram](https://github.com/narate) <sub>&#64;narate</sub> | **194** | 139 | <sub>Bangkok, Thailand</sub> |
 | 122 | [Korakot Chaovavanich](https://github.com/korakot) <sub>&#64;korakot</sub> | **190** | 51 | <sub>Bangkok, Thailand</sub> |
 | 123 | [Ilya Rice](https://github.com/IlyaRice) <sub>&#64;IlyaRice</sub> | **190** | 25 | <sub>Thailand, Chiangmai</sub> |
@@ -898,8 +898,8 @@
 | 256 | [Thapakon Niwongsa](https://github.com/Thapakon-thai) <sub>&#64;Thapakon-thai</sub> | **115** | 7 | <sub>Thailand</sub> |
 | 257 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **114** | 86 | <sub>Bangkok, Thailand</sub> |
 | 258 | [Sarin Na Wangkanai](https://github.com/wangkanai) <sub>&#64;wangkanai</sub> | **114** | 26 | <sub>Thailand</sub> |
-| 259 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
-| 260 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **112** | 216 | <sub>Bangkok, Thailand</sub> |
+| 259 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **113** | 216 | <sub>Bangkok, Thailand</sub> |
+| 260 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
 | 261 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **112** | 119 | <sub>Bangkok</sub> |
 | 262 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **112** | 83 | <sub>Bangkok Thailand.</sub> |
 | 263 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 62 | <sub>Bangkok Thailand</sub> |

@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/Naxela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naxela/Meridian"><b>Naxela/Meridian</b></a><br><sub>Bridging Godot and Blender</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/Nelson-Cheung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelson-Cheung/yatsenos-riscv"><b>Nelson-Cheung/yatsenos-riscv</b></a><br><sub>Rebuild YatSenOS On RISC-V 64.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/Naxela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naxela/Meridian"><b>Naxela/Meridian</b></a><br><sub>Bridging Godot and Blender</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>

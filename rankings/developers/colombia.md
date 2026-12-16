@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,24 +696,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/contactochronoshield-cyber"><img src="https://avatars.githubusercontent.com/u/250069304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactochronoshield-cyber"><b>Chrono Shield Systems</b></a><br><sub>&#64;contactochronoshield-cyber</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">35</td>
+<td><sub>Bogotá,Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/MauricioRobayo"><img src="https://avatars.githubusercontent.com/u/2121481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauricioRobayo"><b>Mauricio Robayo</b></a><br><sub>&#64;MauricioRobayo</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">143</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/jdrodas"><img src="https://avatars.githubusercontent.com/u/29258977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdrodas"><b>Juan Dario Rodas</b></a><br><sub>&#64;jdrodas</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Medellin, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/juanramirezc2"><img src="https://avatars.githubusercontent.com/u/4117152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanramirezc2"><b>Juan Ramirez</b></a><br><sub>&#64;juanramirezc2</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">27</td>
-<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -732,15 +732,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Chrono Shield Systems](https://github.com/contactochronoshield-cyber) <sub>&#64;contactochronoshield-cyber</sub> | **197** | 35 | <sub>Bogotá,Colombia</sub> |
+| 101 | [Juan Ramirez](https://github.com/juanramirezc2) <sub>&#64;juanramirezc2</sub> | **197** | 27 | <sub>Colombia</sub> |
 | 102 | [ManuDev](https://github.com/FingerTipsSN) <sub>&#64;FingerTipsSN</sub> | **197** | 6 | <sub>Colombia</sub> |
 | 103 | [Daniel Herrera Sánchez](https://github.com/weincoder) <sub>&#64;weincoder</sub> | **194** | 98 | <sub>Medellín</sub> |
 | 104 | [Nicolás Guarín-Zapata](https://github.com/nicoguaro) <sub>&#64;nicoguaro</sub> | **194** | 88 | <sub>Medellín</sub> |
 | 105 | [Juan Carlos Ruiz Pacheco](https://github.com/JuanKRuiz) <sub>&#64;JuanKRuiz</sub> | **194** | 28 | <sub>Bogotá, Colombia</sub> |
 | 106 | [Julian David](https://github.com/juliandavidmr) <sub>&#64;juliandavidmr</sub> | **192** | 160 | <sub>Colombia, Huila</sub> |
 | 107 | [Hernando Enrique Moreno Moreno](https://github.com/hulkike) <sub>&#64;hulkike</sub> | **190** | 172 | <sub>Colombia, Bogotá</sub> |
-| 108 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **188** | 44 | <sub>Cali, Colombia</sub> |
-| 109 | [Steveen Echeverri](https://github.com/StyvenSoft) <sub>&#64;StyvenSoft</sub> | **187** | 101 | <sub>Colombia</sub> |
+| 108 | [Steveen Echeverri](https://github.com/StyvenSoft) <sub>&#64;StyvenSoft</sub> | **188** | 101 | <sub>Colombia</sub> |
+| 109 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **187** | 44 | <sub>Cali, Colombia</sub> |
 | 110 | [Pedraza A. Henry](https://github.com/merlinepedra) <sub>&#64;merlinepedra</sub> | **186** | 1,076 | <sub>Colombia</sub> |
 | 111 | [Clark](https://github.com/Ciprwoo) <sub>&#64;Ciprwoo</sub> | **186** | 51 | <sub>Columbia</sub> |
 | 112 | [Sebastian Agudelo](https://github.com/illuminaki) <sub>&#64;illuminaki</sub> | **183** | 107 | <sub>Medellin Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,649 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 1,714 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

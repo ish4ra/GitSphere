@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFARL"><b>ChintanTrivedi/DeepGamingAI&#95;FIFARL</b></a><br><sub>Using Reinforcement Learning to play FIFA</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">69</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/steamcmd"><b>CM2Walki/steamcmd</b></a><br><sub>Minimal image containing Valve&#39;s SteamCMD binary: https://hub.docker.com/r/cm2network/steamcmd/</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">66</td>
 <td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/DeepGamingAI_FIFARL"><b>ChintanTrivedi/DeepGamingAI&#95;FIFARL</b></a><br><sub>Using Reinforcement Learning to play FIFA</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">69</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -747,7 +747,7 @@
 | C# | 2 | █ | 457 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
 | Go | 2 | █ | 252 | #49 <a href="https://github.com/scalytics/kafSIEM">scalytics/kafSIEM</a> |
 | CSS | 1 | ▌ | 749 | #4 <a href="https://github.com/ripienaar/gdash">ripienaar/gdash</a> |
-| Dockerfile | 1 | ▌ | 286 | #21 <a href="https://github.com/CM2Walki/steamcmd">CM2Walki/steamcmd</a> |
+| Dockerfile | 1 | ▌ | 286 | #20 <a href="https://github.com/CM2Walki/steamcmd">CM2Walki/steamcmd</a> |
 | Solidity | 1 | ▌ | 217 | #34 <a href="https://github.com/ethernity-cloud/pox-smart-contract">ethernity-cloud/pox-smart-contract</a> |
 | Objective-C | 1 | ▌ | 204 | #37 <a href="https://github.com/zammitjames/JZStackedView">zammitjames/JZStackedView</a> |
 | Haskell | 1 | ▌ | 170 | #47 <a href="https://github.com/mbj/stratosphere">mbj/stratosphere</a> |

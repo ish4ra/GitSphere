@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 110</sub> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>110</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -908,6 +908,15 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/kFurukawa068"><img src="https://avatars.githubusercontent.com/u/322878872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kFurukawa068"><b>Liliana</b></a><br><sub>&#64;kFurukawa068 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/codencereal"><img src="https://avatars.githubusercontent.com/u/47301026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codencereal"><b>Jaidon Nelson</b></a><br><sub>&#64;codencereal · 6 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -915,35 +924,27 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/iRoachie"><img src="https://avatars.githubusercontent.com/u/5962998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iRoachie"><b>Kyle Roach</b></a><br><sub>&#64;iRoachie · 297 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–110
+### Ranks 101–111
 
 <details>
-<summary><b>Ranks 101–110</b></summary>
+<summary><b>Ranks 101–111</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [kitjishayne](https://github.com/sguz3m4n) <sub>&#64;sguz3m4n</sub> | **1** | 0 | 0 | 0 | 0 |
-| 102 | [Javon Webster](https://github.com/javonwebster) <sub>&#64;javonwebster</sub> | **1** | 0 | 0 | 0 | 0 |
-| 103 | [gingingin100](https://github.com/gingingin100) <sub>&#64;gingingin100</sub> | **1** | 0 | 0 | 0 | 1 |
-| 104 | [Rachaun Holland](https://github.com/RachaunH) <sub>&#64;RachaunH</sub> | **1** | 0 | 0 | 0 | 0 |
-| 105 | [Alyssa Olivia L Jordan](https://github.com/alyssaolivia) <sub>&#64;alyssaolivia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 106 | [Dale Edwards](https://github.com/DLEGolf) <sub>&#64;DLEGolf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 107 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **1** | 0 | 0 | 0 | 0 |
-| 108 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Kyle Roach](https://github.com/iRoachie) <sub>&#64;iRoachie</sub> | **1** | 0 | 0 | 0 | 1 |
+| 102 | [kitjishayne](https://github.com/sguz3m4n) <sub>&#64;sguz3m4n</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [Javon Webster](https://github.com/javonwebster) <sub>&#64;javonwebster</sub> | **1** | 0 | 0 | 0 | 0 |
+| 104 | [gingingin100](https://github.com/gingingin100) <sub>&#64;gingingin100</sub> | **1** | 0 | 0 | 0 | 1 |
+| 105 | [Rachaun Holland](https://github.com/RachaunH) <sub>&#64;RachaunH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [Alyssa Olivia L Jordan](https://github.com/alyssaolivia) <sub>&#64;alyssaolivia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [Dale Edwards](https://github.com/DLEGolf) <sub>&#64;DLEGolf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1007,7 +1008,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 248 of 368 discovered developers (120 awaiting measurement).
+- **Measured:** 255 of 368 discovered developers (113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

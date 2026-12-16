@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,16 +577,16 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">136</td>
+<td><a href="https://github.com/rpxgit"><img src="https://avatars.githubusercontent.com/u/59430183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpxgit"><b>ExcaliBeaR</b></a><br><sub>&#64;rpxgit</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">9</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/rpxgit"><img src="https://avatars.githubusercontent.com/u/59430183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpxgit"><b>ExcaliBeaR</b></a><br><sub>&#64;rpxgit</sub></td>
+<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">9</td>
+<td align="right">136</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -734,12 +734,12 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Dooley&#95;labs](https://github.com/elderlabs) <sub>&#64;elderlabs</sub> | **13** | 13 | <sub>Antarctica</sub> |
 | 102 | [Ozan Yücel](https://github.com/ozan-yucel) <sub>&#64;ozan-yucel</sub> | **13** | 12 | <sub>Antarctica</sub> |
-| 103 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **13** | 5 | <sub>Antarctica</sub> |
-| 104 | [Xuwei Li](https://github.com/XL19860214) <sub>&#64;XL19860214</sub> | **12** | 43 | <sub>Antarctica</sub> |
-| 105 | [Penguin](https://github.com/PenguinNexus) <sub>&#64;PenguinNexus</sub> | **12** | 30 | <sub>Antarctica</sub> |
-| 106 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **12** | 25 | <sub>antarctica</sub> |
-| 107 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **12** | 24 | <sub>Antarctica</sub> |
-| 108 | [Alex](https://github.com/Wang-sx0103) <sub>&#64;Wang-sx0103</sub> | **12** | 9 | <sub>Antarctica</sub> |
+| 103 | [Alex](https://github.com/Wang-sx0103) <sub>&#64;Wang-sx0103</sub> | **13** | 9 | <sub>Antarctica</sub> |
+| 104 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **13** | 5 | <sub>Antarctica</sub> |
+| 105 | [Xuwei Li](https://github.com/XL19860214) <sub>&#64;XL19860214</sub> | **12** | 43 | <sub>Antarctica</sub> |
+| 106 | [Penguin](https://github.com/PenguinNexus) <sub>&#64;PenguinNexus</sub> | **12** | 30 | <sub>Antarctica</sub> |
+| 107 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **12** | 25 | <sub>antarctica</sub> |
+| 108 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **12** | 24 | <sub>Antarctica</sub> |
 | 109 | [253153](https://github.com/253153) <sub>&#64;253153</sub> | **12** | 8 | <sub>Antarctica</sub> |
 | 110 | [CodexSec](https://github.com/CodexTech0X) <sub>&#64;CodexTech0X</sub> | **11** | 52 | <sub>antarctica</sub> |
 | 111 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **11** | 48 | <sub>Antarctica</sub> |

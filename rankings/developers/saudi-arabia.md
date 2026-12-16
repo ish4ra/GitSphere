@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,16 +353,16 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/FatoomRe"><img src="https://avatars.githubusercontent.com/u/112693194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatoomRe"><b>Fatimah Alabbas</b></a><br><sub>&#64;FatoomRe</sub></td>
+<td><a href="https://github.com/MagedSaeed"><img src="https://avatars.githubusercontent.com/u/18549783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagedSaeed"><b>Maged Saeed</b></a><br><sub>&#64;MagedSaeed</sub></td>
 <td align="right"><b>203</b></td>
-<td align="right">29</td>
+<td align="right">72</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/MagedSaeed"><img src="https://avatars.githubusercontent.com/u/18549783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagedSaeed"><b>Maged Saeed</b></a><br><sub>&#64;MagedSaeed</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">72</td>
+<td><a href="https://github.com/FatoomRe"><img src="https://avatars.githubusercontent.com/u/112693194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatoomRe"><b>Fatimah Alabbas</b></a><br><sub>&#64;FatoomRe</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">29</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NawafSwe"><b>Nawaf Alsharqi</b></a><br><sub>&#64;NawafSwe</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -962,7 +962,7 @@
 | 320 | [neutron](https://github.com/nn0z) <sub>&#64;nn0z</sub> | **45** | 20 | <sub>Saudi Arabia</sub> |
 | 321 | [Mohamad Mansour](https://github.com/Mhmd-Mansour) <sub>&#64;Mhmd-Mansour</sub> | **45** | 7 | <sub>Saudi Arabia, Jeddah</sub> |
 | 322 | [yousef](https://github.com/J0eBinary) <sub>&#64;J0eBinary</sub> | **45** | 6 | <sub>Saudi Arabia</sub> |
-| 323 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 98 | <sub>Saudi Arabia</sub> |
+| 323 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 100 | <sub>Saudi Arabia</sub> |
 | 324 | [Abdullah Al-taheri](https://github.com/KernelCode) <sub>&#64;KernelCode</sub> | **44** | 45 | <sub>Riyadh, Saudi Arabia</sub> |
 | 325 | [Konstantin Burlachenko](https://github.com/burlachenkok) <sub>&#64;burlachenkok</sub> | **44** | 25 | <sub>Saudi Arabia</sub> |
 | 326 | [Sana Garah](https://github.com/sanagarah) <sub>&#64;sanagarah</sub> | **44** | 24 | <sub>Saudi Arabia</sub> |

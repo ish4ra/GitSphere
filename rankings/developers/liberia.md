@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 893</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 893</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -789,11 +789,11 @@
 | 155 | [Actz200](https://github.com/ActsArt277) <sub>&#64;ActsArt277</sub> | **1** | 6 | <sub>Liberia</sub> |
 | 156 | [Easy Technology Solution](https://github.com/easytechlr) <sub>&#64;easytechlr</sub> | **1** | 6 | <sub>Liberia</sub> |
 | 157 | [James M Sackie](https://github.com/sackie1) <sub>&#64;sackie1</sub> | **1** | 6 | <sub>Paynesville City, Monrovia, Lib…</sub> |
-| 158 | [Смирнов Роман](https://github.com/smirnovrv) <sub>&#64;smirnovrv</sub> | **1** | 6 | <sub>Liberia</sub> |
-| 159 | [Ishton](https://github.com/Ishton) <sub>&#64;Ishton</sub> | **1** | 5 | <sub>Monrovia, Liberia</sub> |
-| 160 | [Jerlyn Islahz](https://github.com/JerlynIslahz) <sub>&#64;JerlynIslahz</sub> | **1** | 5 | <sub>Monrovia, Liberia</sub> |
-| 161 | [Matthias M JOSEPH](https://github.com/josephmadison) <sub>&#64;josephmadison</sub> | **1** | 5 | <sub>Monrovia</sub> |
-| 162 | [Morris G. Jallah](https://github.com/royalit31) <sub>&#64;royalit31</sub> | **1** | 5 | <sub>Liberia</sub> |
+| 158 | [Ishton](https://github.com/Ishton) <sub>&#64;Ishton</sub> | **1** | 5 | <sub>Monrovia, Liberia</sub> |
+| 159 | [Jerlyn Islahz](https://github.com/JerlynIslahz) <sub>&#64;JerlynIslahz</sub> | **1** | 5 | <sub>Monrovia, Liberia</sub> |
+| 160 | [Matthias M JOSEPH](https://github.com/josephmadison) <sub>&#64;josephmadison</sub> | **1** | 5 | <sub>Monrovia</sub> |
+| 161 | [Morris G. Jallah](https://github.com/royalit31) <sub>&#64;royalit31</sub> | **1** | 5 | <sub>Liberia</sub> |
+| 162 | [Смирнов Роман](https://github.com/smirnovrv) <sub>&#64;smirnovrv</sub> | **1** | 5 | <sub>Liberia</sub> |
 | 163 | [Thomas Karyah](https://github.com/tkaryah) <sub>&#64;tkaryah</sub> | **1** | 5 | <sub>Liberia</sub> |
 | 164 | [Prosper P. Bowman](https://github.com/Prosperous-bowman) <sub>&#64;Prosperous-bowman</sub> | **1** | 4 | <sub>Monrovia, Liberia</sub> |
 | 165 | [Xocye](https://github.com/xocye) <sub>&#64;xocye</sub> | **1** | 4 | <sub>Liberia</sub> |

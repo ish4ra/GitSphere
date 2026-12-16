@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 143</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1464,8 +1464,8 @@
 | 806 | [Mohamad-Younes](https://github.com/Mohamadalyouness) <sub>&#64;Mohamadalyouness</sub> | **6** | 0 | <sub>Lebanon</sub> |
 | 807 | [Tamer Sami](https://github.com/TamerSami) <sub>&#64;TamerSami</sub> | **6** | 0 | <sub>Lebanon</sub> |
 | 808 | [Jawad Makary](https://github.com/JawadMakary) <sub>&#64;JawadMakary</sub> | **5** | 69 | <sub>Zgharta, North Lebanon</sub> |
-| 809 | [Mohammad Abo Al Ghozlan](https://github.com/Mohammad-Abo-Al-Ghozlan) <sub>&#64;Mohammad-Abo-Al-Ghozlan</sub> | **5** | 67 | <sub>Lebanon</sub> |
-| 810 | [Muhammad Tawil](https://github.com/Muhammadtawil) <sub>&#64;Muhammadtawil</sub> | **5** | 67 | <sub>lebanon,zahleh</sub> |
+| 809 | [Muhammad Tawil](https://github.com/Muhammadtawil) <sub>&#64;Muhammadtawil</sub> | **5** | 67 | <sub>lebanon,zahleh</sub> |
+| 810 | [Mohammad Abo Al Ghozlan](https://github.com/Mohammad-Abo-Al-Ghozlan) <sub>&#64;Mohammad-Abo-Al-Ghozlan</sub> | **5** | 66 | <sub>Lebanon</sub> |
 | 811 | [Firas Wazneh](https://github.com/Wazneh) <sub>&#64;Wazneh</sub> | **5** | 52 | <sub>Lebanon</sub> |
 | 812 | [Emad](https://github.com/emads22) <sub>&#64;emads22</sub> | **5** | 48 | <sub>Lebanon</sub> |
 | 813 | [Tony Kalalian](https://github.com/tonykalalian) <sub>&#64;tonykalalian</sub> | **5** | 48 | <sub>Koura, Lebanon</sub> |

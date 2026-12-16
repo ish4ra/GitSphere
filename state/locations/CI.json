@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:00:16.413Z",
 "terms": {"count":151,"fingerprint":"151:6c72033d"},
 "termIndex": 1,
-"specIndex": 0,
-"active": {"term":"Ivory Coast","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-15T15:14:52.143Z","stats":{"pages":1}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":80,"pages":56,"accounts":1621},
-"updatedAt": "2026-12-15T15:14:52.143Z"
+"stats": {"requests":86,"pages":62,"accounts":1873},
+"updatedAt": "2026-12-16T08:16:34.030Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 206</sub> | <a href="../contributors/st-lucia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 80</sub></a> |
+| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 206</sub> | <a href="../contributors/st-lucia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 81</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/rassjuice1"><img src="https://avatars.githubusercontent.com/u/218543552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rassjuice1"><b>&#64;Path&#95;Finder#</b></a><br><sub>&#64;rassjuice1</sub></td>
+<td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>St Lucia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/rassjuice1"><img src="https://avatars.githubusercontent.com/u/218543552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rassjuice1"><b>&#64;Path&#95;Finder#</b></a><br><sub>&#64;rassjuice1</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
+<td><sub>St Lucia</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/jarnickae"><img src="https://avatars.githubusercontent.com/u/293157326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarnickae"><b>jarnickae</b></a><br><sub>&#64;jarnickae</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Castries, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>St Lucia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
