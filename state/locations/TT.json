@@ -6,9 +6,9 @@
 "terms": {"count":46,"fingerprint":"46:15cdf55b"},
 "termIndex": 32,
 "specIndex": 0,
-"active": {"term":"Tobago","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T07:33:08.664Z","stats":{"pages":2}},
+"active": {"term":"Tobago","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T07:33:08.664Z","stats":{"pages":8}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":84,"accounts":1096},
+"stats": {"requests":90,"pages":90,"accounts":1396},
 "updatedAt": "2026-12-16T07:33:08.664Z"
 }

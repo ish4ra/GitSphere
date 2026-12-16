@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/deeplearningturkiye"><img src="https://avatars.githubusercontent.com/u/32883077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deeplearningturkiye"><b>Deep Learning Türkiye</b></a><br><sub>&#64;deeplearningturkiye</sub></td>
-<td align="right"><b>3,641</b></td>
+<td align="right"><b>3,640</b></td>
 <td align="right">11</td>
 <td><sub>İstanbul</sub></td>
 </tr>
@@ -812,9 +812,9 @@
 | 178 | [Hakan ÖZER](https://github.com/hakanozer) <sub>&#64;hakanozer</sub> | **526** | 121 | <sub>İstanbul</sub> |
 | 179 | [Özge Karalı](https://github.com/ozgekaral) <sub>&#64;ozgekaral</sub> | **523** | 19 | <sub>Turkey</sub> |
 | 180 | [Kaan Kaplan](https://github.com/VonHumbolt) <sub>&#64;VonHumbolt</sub> | **520** | 33 | <sub>Turkey</sub> |
-| 181 | [Fulya Ertay](https://github.com/fulyaertay) <sub>&#64;fulyaertay</sub> | **518** | 85 | <sub>İzmir, Turkey</sub> |
-| 182 | [Gorkem Sandikci](https://github.com/gorkemsandikci) <sub>&#64;gorkemsandikci</sub> | **517** | 53 | <sub>Istanbul</sub> |
-| 183 | [Gökay Aydoğan](https://github.com/gokayfem) <sub>&#64;gokayfem</sub> | **516** | 99 | <sub>Turkey</sub> |
+| 181 | [Gökay Aydoğan](https://github.com/gokayfem) <sub>&#64;gokayfem</sub> | **518** | 99 | <sub>Turkey</sub> |
+| 182 | [Fulya Ertay](https://github.com/fulyaertay) <sub>&#64;fulyaertay</sub> | **518** | 85 | <sub>İzmir, Turkey</sub> |
+| 183 | [Gorkem Sandikci](https://github.com/gorkemsandikci) <sub>&#64;gorkemsandikci</sub> | **517** | 53 | <sub>Istanbul</sub> |
 | 184 | [Ali İhsan ÇAĞLAYAN](https://github.com/alicaglayan) <sub>&#64;alicaglayan</sub> | **515** | 17 | <sub>İstanbul</sub> |
 | 185 | [Ezran Bayantemur](https://github.com/ezranbayantemur) <sub>&#64;ezranbayantemur</sub> | **514** | 19 | <sub>İzmir, Turkey</sub> |
 | 186 | [Ahmet Erdem](https://github.com/aerdem4) <sub>&#64;aerdem4</sub> | **512** | 22 | <sub>Istanbul</sub> |
@@ -1669,7 +1669,7 @@
 | Istanbul | 251 | ████████ | #4 <a href="https://github.com/f">&#64;f</a> |
 | Ankara | 115 | ███▋ | #5 <a href="https://github.com/engindemirog">&#64;engindemirog</a> |
 | İstanbul | 112 | ███▋ | #1 <a href="https://github.com/metatimeofficial">&#64;metatimeofficial</a> |
-| İzmir | 33 | █ | #181 <a href="https://github.com/fulyaertay">&#64;fulyaertay</a> |
+| İzmir | 33 | █ | #182 <a href="https://github.com/fulyaertay">&#64;fulyaertay</a> |
 | Izmir | 27 | ▉ | #11 <a href="https://github.com/buraksocial">&#64;buraksocial</a> |
 | Antalya | 14 | ▌ | #71 <a href="https://github.com/zafercaliskan">&#64;zafercaliskan</a> |
 | Samsun | 8 | ▎ | #53 <a href="https://github.com/zcomert">&#64;zcomert</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,711 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 1,757 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -971,22 +971,22 @@
 | 329 | [Rodrigo Bravo](https://github.com/goidor) <sub>&#64;goidor</sub> | **27** | 19 | <sub>Venezuela</sub> |
 | 330 | [Jesus Santander](https://github.com/jsantanders) <sub>&#64;jsantanders</sub> | **27** | 11 | <sub>Venezuela</sub> |
 | 331 | [ProfEdVelasq](https://github.com/ProfEdVelasq) <sub>&#64;ProfEdVelasq</sub> | **27** | 0 | <sub>Venezuela</sub> |
-| 332 | [Juan Montilla](https://github.com/juancodev) <sub>&#64;juancodev</sub> | **26** | 81 | <sub>Venezuela - CCS</sub> |
-| 333 | [Jesus Leon](https://github.com/jaleco8) <sub>&#64;jaleco8</sub> | **26** | 63 | <sub>Caracas, Venezuela</sub> |
-| 334 | [Luis Linares](https://github.com/Linnovel) <sub>&#64;Linnovel</sub> | **26** | 51 | <sub>venezuela</sub> |
-| 335 | [Alex Altuve](https://github.com/Alex-Altuve) <sub>&#64;Alex-Altuve</sub> | **26** | 31 | <sub>Caracas, Venezuela.</sub> |
-| 336 | [Rafael Arraez](https://github.com/rafaarraez) <sub>&#64;rafaarraez</sub> | **26** | 31 | <sub>Valencia, Venezuela</sub> |
-| 337 | [Jose Andres](https://github.com/Noralgorithm) <sub>&#64;Noralgorithm</sub> | **26** | 30 | <sub>Venezuela</sub> |
-| 338 | [Jesús Alfonzo](https://github.com/Alfonzzoj) <sub>&#64;Alfonzzoj</sub> | **26** | 27 | <sub>Venezuela</sub> |
-| 339 | [Vladimir A. Bocaranda V.](https://github.com/vladibovilla) <sub>&#64;vladibovilla</sub> | **26** | 24 | <sub>Aragua, Venezuela</sub> |
-| 340 | [Fabio Pineda](https://github.com/Fabioepb) <sub>&#64;Fabioepb</sub> | **26** | 22 | <sub>Venezuela</sub> |
-| 341 | [Juan C. Medina](https://github.com/jcmedinaf) <sub>&#64;jcmedinaf</sub> | **26** | 20 | <sub>Maracaibo Venezuela</sub> |
-| 342 | [Luis Ochoa](https://github.com/xiul) <sub>&#64;xiul</sub> | **26** | 20 | <sub>Venezuela</sub> |
-| 343 | [NightmareFox](https://github.com/NightmareFox12) <sub>&#64;NightmareFox12</sub> | **26** | 19 | <sub>Venezuela</sub> |
-| 344 | [Juancarlo Añez](https://github.com/apalala) <sub>&#64;apalala</sub> | **26** | 18 | <sub>Venezuela</sub> |
-| 345 | [Joseph Quevedo](https://github.com/dewstend) <sub>&#64;dewstend</sub> | **26** | 10 | <sub>Venezuela</sub> |
-| 346 | [Luis Enrique Rodríguez Cheng](https://github.com/luuissroodri) <sub>&#64;luuissroodri</sub> | **26** | 4 | <sub>Venezuela</sub> |
-| 347 | [Jesus Ordosgoitty](https://github.com/jodaz) <sub>&#64;jodaz</sub> | **25** | 100 | <sub>Venezuela</sub> |
+| 332 | [Jesus Ordosgoitty](https://github.com/jodaz) <sub>&#64;jodaz</sub> | **26** | 100 | <sub>Venezuela</sub> |
+| 333 | [Juan Montilla](https://github.com/juancodev) <sub>&#64;juancodev</sub> | **26** | 81 | <sub>Venezuela - CCS</sub> |
+| 334 | [Jesus Leon](https://github.com/jaleco8) <sub>&#64;jaleco8</sub> | **26** | 63 | <sub>Caracas, Venezuela</sub> |
+| 335 | [Luis Linares](https://github.com/Linnovel) <sub>&#64;Linnovel</sub> | **26** | 51 | <sub>venezuela</sub> |
+| 336 | [Alex Altuve](https://github.com/Alex-Altuve) <sub>&#64;Alex-Altuve</sub> | **26** | 31 | <sub>Caracas, Venezuela.</sub> |
+| 337 | [Rafael Arraez](https://github.com/rafaarraez) <sub>&#64;rafaarraez</sub> | **26** | 31 | <sub>Valencia, Venezuela</sub> |
+| 338 | [Jose Andres](https://github.com/Noralgorithm) <sub>&#64;Noralgorithm</sub> | **26** | 30 | <sub>Venezuela</sub> |
+| 339 | [Jesús Alfonzo](https://github.com/Alfonzzoj) <sub>&#64;Alfonzzoj</sub> | **26** | 27 | <sub>Venezuela</sub> |
+| 340 | [Vladimir A. Bocaranda V.](https://github.com/vladibovilla) <sub>&#64;vladibovilla</sub> | **26** | 24 | <sub>Aragua, Venezuela</sub> |
+| 341 | [Fabio Pineda](https://github.com/Fabioepb) <sub>&#64;Fabioepb</sub> | **26** | 22 | <sub>Venezuela</sub> |
+| 342 | [Juan C. Medina](https://github.com/jcmedinaf) <sub>&#64;jcmedinaf</sub> | **26** | 20 | <sub>Maracaibo Venezuela</sub> |
+| 343 | [Luis Ochoa](https://github.com/xiul) <sub>&#64;xiul</sub> | **26** | 20 | <sub>Venezuela</sub> |
+| 344 | [NightmareFox](https://github.com/NightmareFox12) <sub>&#64;NightmareFox12</sub> | **26** | 19 | <sub>Venezuela</sub> |
+| 345 | [Juancarlo Añez](https://github.com/apalala) <sub>&#64;apalala</sub> | **26** | 18 | <sub>Venezuela</sub> |
+| 346 | [Joseph Quevedo](https://github.com/dewstend) <sub>&#64;dewstend</sub> | **26** | 10 | <sub>Venezuela</sub> |
+| 347 | [Luis Enrique Rodríguez Cheng](https://github.com/luuissroodri) <sub>&#64;luuissroodri</sub> | **26** | 4 | <sub>Venezuela</sub> |
 | 348 | [Víctor Díaz](https://github.com/diazvictor) <sub>&#64;diazvictor</sub> | **25** | 60 | <sub>Venezuela</sub> |
 | 349 | [oswaldo jose anzola gutierrez](https://github.com/rapanuti) <sub>&#64;rapanuti</sub> | **25** | 57 | <sub>Venezuela</sub> |
 | 350 | [Gregori Yepez](https://github.com/greghades) <sub>&#64;greghades</sub> | **25** | 53 | <sub>Yaritagua Yaracuy, Venezuela.</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guithepc"><b>Guilherme Pessoa</b></a><br><sub>&#64;guithepc</sub></td>
-<td align="right"><b>1,499</b></td>
+<td align="right"><b>1,505</b></td>
 <td align="right">11</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -917,18 +917,18 @@
 | 275 | [Yasar Alev](https://github.com/semihalev) <sub>&#64;semihalev</sub> | **159** | 40 | <sub>Lisbon, Portugal</sub> |
 | 276 | [Rui Lopes](https://github.com/ruilopesm) <sub>&#64;ruilopesm</sub> | **159** | 27 | <sub>Braga, Portugal</sub> |
 | 277 | [Ricardo Otero](https://github.com/rikas) <sub>&#64;rikas</sub> | **158** | 84 | <sub>Lisbon / Portugal</sub> |
-| 278 | [João Paulo Barraca](https://github.com/jpbarraca) <sub>&#64;jpbarraca</sub> | **158** | 53 | <sub>Aveiro, Portugal</sub> |
+| 278 | [João Paulo Barraca](https://github.com/jpbarraca) <sub>&#64;jpbarraca</sub> | **158** | 54 | <sub>Aveiro, Portugal</sub> |
 | 279 | [tisantos](https://github.com/Olbrien) <sub>&#64;Olbrien</sub> | **157** | 26 | <sub>Moita, Setúbal</sub> |
 | 280 | [Hugo Peixoto](https://github.com/hugopeixoto) <sub>&#64;hugopeixoto</sub> | **156** | 154 | <sub>Porto, Portugal</sub> |
 | 281 | [Darlan Mendonça](https://github.com/darlanmendonca) <sub>&#64;darlanmendonca</sub> | **156** | 122 | <sub>Portugal</sub> |
-| 282 | [Valiantsin Zavadski](https://github.com/Saicheg) <sub>&#64;Saicheg</sub> | **156** | 76 | <sub>Lisbon, Portugal</sub> |
-| 283 | [Nuno Pereira](https://github.com/Naapperas) <sub>&#64;Naapperas</sub> | **156** | 54 | <sub>Portugal</sub> |
-| 284 | [Martin McKeaveney](https://github.com/shogunpurple) <sub>&#64;shogunpurple</sub> | **156** | 41 | <sub>Lisbon, Portugal</sub> |
-| 285 | [Guilherme Gomes](https://github.com/dev-ggomes) <sub>&#64;dev-ggomes</sub> | **156** | 36 | <sub>Lisbon, Portugal</sub> |
+| 282 | [Bruno Antunes](https://github.com/sardaukar) <sub>&#64;sardaukar</sub> | **156** | 89 | <sub>Lisbon, PT</sub> |
+| 283 | [Valiantsin Zavadski](https://github.com/Saicheg) <sub>&#64;Saicheg</sub> | **156** | 76 | <sub>Lisbon, Portugal</sub> |
+| 284 | [Nuno Pereira](https://github.com/Naapperas) <sub>&#64;Naapperas</sub> | **156** | 54 | <sub>Portugal</sub> |
+| 285 | [Martin McKeaveney](https://github.com/shogunpurple) <sub>&#64;shogunpurple</sub> | **156** | 41 | <sub>Lisbon, Portugal</sub> |
 | 286 | [Mendes](https://github.com/mendess) <sub>&#64;mendess</sub> | **155** | 117 | <sub>Portugal</sub> |
 | 287 | [Matheus Rodrigues](https://github.com/Muulfz) <sub>&#64;Muulfz</sub> | **155** | 64 | <sub>Lisboa, Portugal</sub> |
 | 288 | [Pedro Algarvio](https://github.com/s0undt3ch) <sub>&#64;s0undt3ch</sub> | **155** | 48 | <sub>Portugal, Lisboa</sub> |
-| 289 | [Bruno Antunes](https://github.com/sardaukar) <sub>&#64;sardaukar</sub> | **154** | 89 | <sub>Lisbon, PT</sub> |
+| 289 | [Guilherme Gomes](https://github.com/dev-ggomes) <sub>&#64;dev-ggomes</sub> | **155** | 36 | <sub>Lisbon, Portugal</sub> |
 | 290 | [Illia](https://github.com/goit10042022) <sub>&#64;goit10042022</sub> | **154** | 19 | <sub>Portugal</sub> |
 | 291 | [Rui Alves](https://github.com/xRuiAlves) <sub>&#64;xRuiAlves</sub> | **152** | 69 | <sub>Porto, Portugal</sub> |
 | 292 | [Júlia Silva](https://github.com/JuliaMendes) <sub>&#64;JuliaMendes</sub> | **152** | 48 | <sub>Portugal</sub> |
@@ -940,8 +940,8 @@
 | 298 | [andrei](https://github.com/andmironov) <sub>&#64;andmironov</sub> | **151** | 6 | <sub>Portugal</sub> |
 | 299 | [Rafal Pastuszak](https://github.com/paprikka) <sub>&#64;paprikka</sub> | **150** | 126 | <sub>Remote (Portugal)</sub> |
 | 300 | [R3Ck](https://github.com/rennancockles) <sub>&#64;rennancockles</sub> | **150** | 66 | <sub>Portugal</sub> |
-| 301 | [Rafawastaken](https://github.com/Rafawastaken) <sub>&#64;Rafawastaken</sub> | **150** | 11 | <sub>Portugal</sub> |
-| 302 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **149** | 42 | <sub>Portugal</sub> |
+| 301 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **149** | 42 | <sub>Portugal</sub> |
+| 302 | [Rafawastaken](https://github.com/Rafawastaken) <sub>&#64;Rafawastaken</sub> | **149** | 11 | <sub>Portugal</sub> |
 | 303 | [Sandro Machado](https://github.com/SandroMachado) <sub>&#64;SandroMachado</sub> | **147** | 65 | <sub>Braga, Portugal</sub> |
 | 304 | [Bruno Lourenço](https://github.com/brunnolou) <sub>&#64;brunnolou</sub> | **147** | 63 | <sub>Braga, Portugal</sub> |
 | 305 | [Roberto Carlos Medina](https://github.com/robertocarlosmedina) <sub>&#64;robertocarlosmedina</sub> | **147** | 47 | <sub>Lisbon, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,613 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 1,662 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

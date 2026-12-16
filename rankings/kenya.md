@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/jkmaina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkmaina/LangGraphProjects"><b>jkmaina/LangGraphProjects</b></a><br><sub>This is the official companion repository for the book The Complete LangGraph Blueprint: Build 50+ AI Agents for Busine…</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">88</td>
 <td>Python</td>
 </tr>

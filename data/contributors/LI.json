@@ -5,7 +5,7 @@
 "country": {"code":"LI","name":"Liechtenstein","slug":"liechtenstein"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":288,"measuredAccounts":239,"measurementBacklog":49,"window":{"from":"2025-12-14T00:00:00Z","to":"2026-12-14T00:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":24,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":288,"measuredAccounts":245,"measurementBacklog":43,"window":{"from":"2025-12-14T00:00:00Z","to":"2026-12-14T00:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":24,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU5NTE3ODIx","login":"oscardvs","name":"Oscar Devos","url":"https://github.com/oscardvs","avatarUrl":"https://avatars.githubusercontent.com/u/59517821?s=80&v=4","followers":14,"publicRepos":26,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":2206,"commits":2102,"pullRequests":80,"reviews":0,"issues":6,"repositories":18,"windowFrom":"2025-12-14T00:00:00Z","windowTo":"2026-12-14T00:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"MDQ6VXNlcjE1NjYyMTk=","login":"marsop","name":"Alberto Gregorio","url":"https://github.com/marsop","avatarUrl":"https://avatars.githubusercontent.com/u/1566219?s=80&v=4","followers":20,"publicRepos":33,"location":"Ruggell, Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":1690,"commits":1169,"pullRequests":486,"reviews":20,"issues":9,"repositories":6,"windowFrom":"2025-12-14T00:00:00Z","windowTo":"2026-12-14T00:00:00Z","measuredOn":"2026-12-14"}},
@@ -104,8 +104,8 @@
   {"rank":95,"id":"U_kgDOCmkIiw","login":"RedBlueCrown","name":"MaGra","url":"https://github.com/RedBlueCrown","avatarUrl":"https://avatars.githubusercontent.com/u/174655627?s=80&v=4","followers":0,"publicRepos":1,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":96,"id":"U_kgDODYDACA","login":"ThunderBiltz","name":"雷喵嗷呜","url":"https://github.com/ThunderBiltz","avatarUrl":"https://avatars.githubusercontent.com/u/226541576?s=80&v=4","followers":0,"publicRepos":1,"location":"列支敦士登","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}}
 ],
-"contentHash": "ea4e03b3bc76f487",
-"updatedAt": "2026-12-16T09:58:56.375Z",
+"contentHash": "fa558ef42877646d",
+"updatedAt": "2026-12-16T10:40:24.001Z",
 "verifiedOn": "2026-12-02",
-"generatedAt": "2026-12-16T09:58:56.375Z"
+"generatedAt": "2026-12-16T10:40:24.001Z"
 }

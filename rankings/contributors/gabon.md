@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–129
+### Ranks 101–130
 
 <details>
-<summary><b>Ranks 101–129</b></summary>
+<summary><b>Ranks 101–130</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -945,24 +945,25 @@
 | 109 | [Oumar Anne](https://github.com/babaoumar1-tech) <sub>&#64;babaoumar1-tech</sub> | **5** | 2 | 0 | 0 | 0 |
 | 110 | [Leyoussi Bonachi Lauriel](https://github.com/bonachylauriel) <sub>&#64;bonachylauriel</sub> | **5** | 0 | 5 | 0 | 0 |
 | 111 | [Ahmed Sekou SOUARE](https://github.com/kiabasekou) <sub>&#64;kiabasekou</sub> | **4** | 3 | 0 | 0 | 0 |
-| 112 | [Haminatou Coulibaly](https://github.com/haminatoucoulibaly) <sub>&#64;haminatoucoulibaly</sub> | **3** | 2 | 0 | 0 | 0 |
-| 113 | [MOUSSOUNDA MOUANDA Daniela](https://github.com/daniela-MOUANDA) <sub>&#64;daniela-MOUANDA</sub> | **3** | 2 | 0 | 0 | 0 |
-| 114 | [Brunell Josny](https://github.com/bjweb) <sub>&#64;bjweb</sub> | **3** | 2 | 0 | 0 | 0 |
-| 115 | [Babika525](https://github.com/babikamouguiamaemilelaurent-ship-it) <sub>&#64;babikamouguiamaemilelaurent-ship-it</sub> | **3** | 2 | 0 | 0 | 0 |
-| 116 | [EBELE MEFOUE Gaspard](https://github.com/ebelemignonne) <sub>&#64;ebelemignonne</sub> | **3** | 1 | 0 | 0 | 0 |
-| 117 | [jean roch](https://github.com/nguie2) <sub>&#64;nguie2</sub> | **3** | 1 | 0 | 0 | 0 |
-| 118 | [AuriTech](https://github.com/auritech0) <sub>&#64;auritech0</sub> | **3** | 0 | 0 | 0 | 0 |
-| 119 | [Junior André](https://github.com/Junior-andre) <sub>&#64;Junior-andre</sub> | **3** | 0 | 0 | 0 | 0 |
-| 120 | [MacaRon&#95;003](https://github.com/MacaRon003) <sub>&#64;MacaRon003</sub> | **2** | 2 | 0 | 0 | 0 |
-| 121 | [Menany Walty](https://github.com/waltysama) <sub>&#64;waltysama</sub> | **2** | 1 | 0 | 0 | 0 |
-| 122 | [MAHANGA BOULINGUI Hamilton Darryl](https://github.com/hamiltondarryl) <sub>&#64;hamiltondarryl</sub> | **2** | 0 | 0 | 0 | 0 |
-| 123 | [Jérémie M.](https://github.com/StrikeG2) <sub>&#64;StrikeG2</sub> | **2** | 0 | 0 | 0 | 0 |
-| 124 | [NGOUA BEKALE Symphorien](https://github.com/Symphori) <sub>&#64;Symphori</sub> | **2** | 0 | 0 | 0 | 1 |
-| 125 | [Arthur Crown](https://github.com/Arthur241g) <sub>&#64;Arthur241g</sub> | **1** | 1 | 0 | 0 | 0 |
-| 126 | [Ebamco Djatto](https://github.com/EbamcoDjatto) <sub>&#64;EbamcoDjatto</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Espérance Engineer](https://github.com/esperanceengineer) <sub>&#64;esperanceengineer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Paterne DIBACKA](https://github.com/tbadepat) <sub>&#64;tbadepat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Alassane diaby](https://github.com/alasco-27) <sub>&#64;alasco-27</sub> | **4** | 3 | 0 | 0 | 0 |
+| 113 | [Haminatou Coulibaly](https://github.com/haminatoucoulibaly) <sub>&#64;haminatoucoulibaly</sub> | **3** | 2 | 0 | 0 | 0 |
+| 114 | [MOUSSOUNDA MOUANDA Daniela](https://github.com/daniela-MOUANDA) <sub>&#64;daniela-MOUANDA</sub> | **3** | 2 | 0 | 0 | 0 |
+| 115 | [Brunell Josny](https://github.com/bjweb) <sub>&#64;bjweb</sub> | **3** | 2 | 0 | 0 | 0 |
+| 116 | [Babika525](https://github.com/babikamouguiamaemilelaurent-ship-it) <sub>&#64;babikamouguiamaemilelaurent-ship-it</sub> | **3** | 2 | 0 | 0 | 0 |
+| 117 | [EBELE MEFOUE Gaspard](https://github.com/ebelemignonne) <sub>&#64;ebelemignonne</sub> | **3** | 1 | 0 | 0 | 0 |
+| 118 | [jean roch](https://github.com/nguie2) <sub>&#64;nguie2</sub> | **3** | 1 | 0 | 0 | 0 |
+| 119 | [AuriTech](https://github.com/auritech0) <sub>&#64;auritech0</sub> | **3** | 0 | 0 | 0 | 0 |
+| 120 | [Junior André](https://github.com/Junior-andre) <sub>&#64;Junior-andre</sub> | **3** | 0 | 0 | 0 | 0 |
+| 121 | [MacaRon&#95;003](https://github.com/MacaRon003) <sub>&#64;MacaRon003</sub> | **2** | 2 | 0 | 0 | 0 |
+| 122 | [Menany Walty](https://github.com/waltysama) <sub>&#64;waltysama</sub> | **2** | 1 | 0 | 0 | 0 |
+| 123 | [MAHANGA BOULINGUI Hamilton Darryl](https://github.com/hamiltondarryl) <sub>&#64;hamiltondarryl</sub> | **2** | 0 | 0 | 0 | 0 |
+| 124 | [Jérémie M.](https://github.com/StrikeG2) <sub>&#64;StrikeG2</sub> | **2** | 0 | 0 | 0 | 0 |
+| 125 | [NGOUA BEKALE Symphorien](https://github.com/Symphori) <sub>&#64;Symphori</sub> | **2** | 0 | 0 | 0 | 1 |
+| 126 | [Arthur Crown](https://github.com/Arthur241g) <sub>&#64;Arthur241g</sub> | **1** | 1 | 0 | 0 | 0 |
+| 127 | [Ebamco Djatto](https://github.com/EbamcoDjatto) <sub>&#64;EbamcoDjatto</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [Espérance Engineer](https://github.com/esperanceengineer) <sub>&#64;esperanceengineer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Paterne DIBACKA](https://github.com/tbadepat) <sub>&#64;tbadepat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1022,7 +1023,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 249 of 361 discovered developers (112 awaiting measurement).
+- **Measured:** 255 of 361 discovered developers (106 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 41 of 45 in round 1.

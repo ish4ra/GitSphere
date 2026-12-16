@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 620</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 874</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>733</b></td>
-<td align="right">105</td>
+<td align="right"><b>734</b></td>
+<td align="right">106</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/StefanKovac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanKovac/flex-layout-attribute"><b>StefanKovac/flex-layout-attribute</b></a><br><sub>HTML layout helper based on CSS flexbox specification —</sub></td>
-<td align="right"><b>705</b></td>
+<td align="right"><b>706</b></td>
 <td align="right">57</td>
 <td>CSS</td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/WildChlamydia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChlamydia/MiVOLO"><b>WildChlamydia/MiVOLO</b></a><br><sub>MiVOLO age &amp; gender transformer neural network</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/sopov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sopov/resumeio2pdf"><b>sopov/resumeio2pdf</b></a><br><sub>Convert resume.io to pdf</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">90</td>
 <td>Go</td>
 </tr>
@@ -754,7 +754,7 @@
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
 | Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
 | GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
-| CSS | 1 | ▌ | 705 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
+| CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 575 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
 | ShaderLab | 1 | ▌ | 474 | #99 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

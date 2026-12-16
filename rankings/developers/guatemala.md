@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 155</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/XaviAlvarado18"><img src="https://avatars.githubusercontent.com/u/77702824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviAlvarado18"><b>Javier Alvarado</b></a><br><sub>&#64;XaviAlvarado18</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">80</td>
 <td><sub>Guatemala</sub></td>
 </tr>

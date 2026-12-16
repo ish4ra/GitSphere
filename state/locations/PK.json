@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:ff96d1d5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[96,190],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":20,"leaves":19,"pages":28}},
+"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[48,95],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":21,"leaves":20,"pages":33}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":28,"accounts":582},
+"stats": {"requests":54,"pages":33,"accounts":790},
 "updatedAt": "2026-12-10T03:12:46.830Z"
 }

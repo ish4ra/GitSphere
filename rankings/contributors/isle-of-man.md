@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 113</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;02&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -908,16 +908,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/martinesocialgroup"><img src="https://avatars.githubusercontent.com/u/82035260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinesocialgroup"><b>Martine Social Group</b></a><br><sub>&#64;martinesocialgroup · 3 followers</sub></td>
+<td><a href="https://github.com/netcetera"><img src="https://avatars.githubusercontent.com/u/676931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netcetera"><b>Netcetera</b></a><br><sub>&#64;netcetera · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/owencutajar"><img src="https://avatars.githubusercontent.com/u/2064207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/owencutajar"><b>Owen Cutajar</b></a><br><sub>&#64;owencutajar · 3 followers</sub></td>
+<td><a href="https://github.com/martinesocialgroup"><img src="https://avatars.githubusercontent.com/u/82035260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinesocialgroup"><b>Martine Social Group</b></a><br><sub>&#64;martinesocialgroup · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -927,24 +927,26 @@
 </tbody>
 </table>
 
-### Ranks 101–111
+### Ranks 101–113
 
 <details>
-<summary><b>Ranks 101–111</b></summary>
+<summary><b>Ranks 101–113</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Mikhail Siparau](https://github.com/mikhailsiparau) <sub>&#64;mikhailsiparau</sub> | **2** | 0 | 0 | 0 | 0 |
-| 102 | [Andy Heggs](https://github.com/andyheggs) <sub>&#64;andyheggs</sub> | **2** | 0 | 0 | 0 | 0 |
-| 103 | [John](https://github.com/ReayrtNyGit) <sub>&#64;ReayrtNyGit</sub> | **2** | 0 | 0 | 0 | 0 |
-| 104 | [Basem Abdeldayem](https://github.com/Basem-Vibes) <sub>&#64;Basem-Vibes</sub> | **2** | 0 | 0 | 0 | 0 |
-| 105 | [Uzair S.](https://github.com/iuzairsaeed) <sub>&#64;iuzairsaeed</sub> | **1** | 1 | 0 | 0 | 0 |
-| 106 | [leewillis](https://github.com/leewillis) <sub>&#64;leewillis</sub> | **1** | 1 | 0 | 0 | 0 |
-| 107 | [Matt Ward](https://github.com/dannmat) <sub>&#64;dannmat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 108 | [Ash Leece](https://github.com/AshLeece) <sub>&#64;AshLeece</sub> | **1** | 0 | 0 | 0 | 1 |
-| 109 | [Jon Douglas-Beveridge](https://github.com/JBevvy) <sub>&#64;JBevvy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 111 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
+| 101 | [Owen Cutajar](https://github.com/owencutajar) <sub>&#64;owencutajar</sub> | **2** | 1 | 0 | 0 | 0 |
+| 102 | [Mikhail Siparau](https://github.com/mikhailsiparau) <sub>&#64;mikhailsiparau</sub> | **2** | 0 | 0 | 0 | 0 |
+| 103 | [Andy Heggs](https://github.com/andyheggs) <sub>&#64;andyheggs</sub> | **2** | 0 | 0 | 0 | 0 |
+| 104 | [John](https://github.com/ReayrtNyGit) <sub>&#64;ReayrtNyGit</sub> | **2** | 0 | 0 | 0 | 0 |
+| 105 | [Basem Abdeldayem](https://github.com/Basem-Vibes) <sub>&#64;Basem-Vibes</sub> | **2** | 0 | 0 | 0 | 0 |
+| 106 | [Uzair S.](https://github.com/iuzairsaeed) <sub>&#64;iuzairsaeed</sub> | **1** | 1 | 0 | 0 | 0 |
+| 107 | [Tobias Morris](https://github.com/tobiasmorrisyb) <sub>&#64;tobiasmorrisyb</sub> | **1** | 1 | 0 | 0 | 0 |
+| 108 | [leewillis](https://github.com/leewillis) <sub>&#64;leewillis</sub> | **1** | 1 | 0 | 0 | 0 |
+| 109 | [Matt Ward](https://github.com/dannmat) <sub>&#64;dannmat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [Ash Leece](https://github.com/AshLeece) <sub>&#64;AshLeece</sub> | **1** | 0 | 0 | 0 | 1 |
+| 111 | [Jon Douglas-Beveridge](https://github.com/JBevvy) <sub>&#64;JBevvy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1008,7 +1010,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 241 of 364 discovered developers (123 awaiting measurement).
+- **Measured:** 247 of 364 discovered developers (117 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 36 of 39 in round 1.

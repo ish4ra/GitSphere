@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/iboB"><img src="https://avatars.githubusercontent.com/u/84118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iboB"><b>Borislav Stanimirov</b></a><br><sub>&#64;iboB</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">139</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -975,8 +975,8 @@
 | 333 | [Aleksandar Angelov](https://github.com/Deirror) <sub>&#64;Deirror</sub> | **66** | 18 | <sub>Sofia, Bulgaria</sub> |
 | 334 | [Silviya Karageorgieva](https://github.com/SilviyaKarageorgiev) <sub>&#64;SilviyaKarageorgiev</sub> | **66** | 15 | <sub>Varna, Bulgaria</sub> |
 | 335 | [Julian Popov](https://github.com/ju-popov) <sub>&#64;ju-popov</sub> | **66** | 12 | <sub>Sofia, Bulgaria</sub> |
-| 336 | [Evgenii](https://github.com/EvgeniiGrinko) <sub>&#64;EvgeniiGrinko</sub> | **65** | 98 | <sub>Bulgaria</sub> |
-| 337 | [Venelin Kochev](https://github.com/venelinkochev) <sub>&#64;venelinkochev</sub> | **65** | 11 | <sub>Bulgaria</sub> |
+| 336 | [Venelin Kochev](https://github.com/venelinkochev) <sub>&#64;venelinkochev</sub> | **66** | 11 | <sub>Bulgaria</sub> |
+| 337 | [Evgenii](https://github.com/EvgeniiGrinko) <sub>&#64;EvgeniiGrinko</sub> | **65** | 98 | <sub>Bulgaria</sub> |
 | 338 | [Kiril Tolev](https://github.com/Kiril95) <sub>&#64;Kiril95</sub> | **65** | 10 | <sub>Sofia, Bulgaria</sub> |
 | 339 | [Vasil Dimitrov](https://github.com/vydimitrov) <sub>&#64;vydimitrov</sub> | **65** | 0 | <sub>Tryavna, BG</sub> |
 | 340 | [Vitosh Academy](https://github.com/Vitosh) <sub>&#64;Vitosh</sub> | **64** | 79 | <sub>Bulgaria</sub> |

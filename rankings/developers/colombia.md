@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -776,7 +776,7 @@
 | 142 | [Christian W.](https://github.com/CWCorrea) <sub>&#64;CWCorrea</sub> | **161** | 13 | <sub>Medellin, Colombia</sub> |
 | 143 | [Javier Ortegon](https://github.com/javierortegon) <sub>&#64;javierortegon</sub> | **161** | 4 | <sub>Bogotá - Colombia</sub> |
 | 144 | [Gustavo Ramirez](https://github.com/Areshkew) <sub>&#64;Areshkew</sub> | **159** | 38 | <sub>Colombia</sub> |
-| 145 | [Cristiam Diaz](https://github.com/cdiaz) <sub>&#64;cdiaz</sub> | **158** | 36 | <sub>Florencia, Caquetá, Colombia</sub> |
+| 145 | [Cristiam Diaz](https://github.com/cdiaz) <sub>&#64;cdiaz</sub> | **157** | 36 | <sub>Florencia, Caquetá, Colombia</sub> |
 | 146 | [Brayan Torres](https://github.com/BrayanTorres2) <sub>&#64;BrayanTorres2</sub> | **156** | 68 | <sub>Bogotá</sub> |
 | 147 | [felipe](https://github.com/dataf3l) <sub>&#64;dataf3l</sub> | **155** | 87 | <sub>bogota</sub> |
 | 148 | [Daniel Guillermo Romero](https://github.com/danielromeroauk) <sub>&#64;danielromeroauk</sub> | **154** | 131 | <sub>Arauca, Colombia</sub> |
@@ -1087,13 +1087,13 @@
 | 445 | [Verónica Alcaraz](https://github.com/Lukaina) <sub>&#64;Lukaina</sub> | **72** | 37 | <sub>Colombia</sub> |
 | 446 | [Juan Pedro Villa Isaza](https://github.com/jpvillaisaza) <sub>&#64;jpvillaisaza</sub> | **72** | 22 | <sub>Colombia</sub> |
 | 447 | [Diego Albor Rojas](https://github.com/Daalb) <sub>&#64;Daalb</sub> | **72** | 9 | <sub>Colombia/Barranquilla</sub> |
-| 448 | [Juan Gomez Aranzazu](https://github.com/juan267) <sub>&#64;juan267</sub> | **71** | 142 | <sub>Bogota, Colombia</sub> |
-| 449 | [David Orejuela](https://github.com/daorejuela1) <sub>&#64;daorejuela1</sub> | **71** | 56 | <sub>Colombia</sub> |
-| 450 | [Brian Vanegas Parra](https://github.com/braian125) <sub>&#64;braian125</sub> | **71** | 47 | <sub>Medellín, Colombia</sub> |
-| 451 | [Kristell](https://github.com/kristellu) <sub>&#64;kristellu</sub> | **71** | 32 | <sub>Barranquilla, Colombia</sub> |
-| 452 | [Diego Alexander Londoño](https://github.com/eldalo) <sub>&#64;eldalo</sub> | **71** | 23 | <sub>Colombia, Antioquia, Copacabana</sub> |
-| 453 | [Juan Camilo López Montes](https://github.com/juan-csv) <sub>&#64;juan-csv</sub> | **71** | 23 | <sub>Medellin, Colombia</sub> |
-| 454 | [Hernán David Figueroa](https://github.com/davshn) <sub>&#64;davshn</sub> | **71** | 11 | <sub>Bogotá, Colombia</sub> |
+| 448 | [David Orejuela](https://github.com/daorejuela1) <sub>&#64;daorejuela1</sub> | **71** | 56 | <sub>Colombia</sub> |
+| 449 | [Brian Vanegas Parra](https://github.com/braian125) <sub>&#64;braian125</sub> | **71** | 47 | <sub>Medellín, Colombia</sub> |
+| 450 | [Kristell](https://github.com/kristellu) <sub>&#64;kristellu</sub> | **71** | 32 | <sub>Barranquilla, Colombia</sub> |
+| 451 | [Diego Alexander Londoño](https://github.com/eldalo) <sub>&#64;eldalo</sub> | **71** | 23 | <sub>Colombia, Antioquia, Copacabana</sub> |
+| 452 | [Juan Camilo López Montes](https://github.com/juan-csv) <sub>&#64;juan-csv</sub> | **71** | 23 | <sub>Medellin, Colombia</sub> |
+| 453 | [Hernán David Figueroa](https://github.com/davshn) <sub>&#64;davshn</sub> | **71** | 11 | <sub>Bogotá, Colombia</sub> |
+| 454 | [Juan Gomez Aranzazu](https://github.com/juan267) <sub>&#64;juan267</sub> | **70** | 142 | <sub>Bogota, Colombia</sub> |
 | 455 | [Diego J. Lizcano](https://github.com/dlizcano) <sub>&#64;dlizcano</sub> | **70** | 118 | <sub>Bogota, Colombia</sub> |
 | 456 | [Kevin Mejía](https://github.com/kwmejia) <sub>&#64;kwmejia</sub> | **70** | 79 | <sub>Colombia</sub> |
 | 457 | [Jackson Florez](https://github.com/Jacksonpirlo) <sub>&#64;Jacksonpirlo</sub> | **70** | 74 | <sub>Sabaneta/Colombia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Karlheinzniebuhr"><img src="https://avatars.githubusercontent.com/u/5278928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karlheinzniebuhr"><b>Karl</b></a><br><sub>&#64;Karlheinzniebuhr</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">65</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -803,22 +803,22 @@
 | 169 | [Yanina](https://github.com/yaninasanabria) <sub>&#64;yaninasanabria</sub> | **30** | 1 | <sub>Paraguay</sub> |
 | 170 | [Vito](https://github.com/vito-go) <sub>&#64;vito-go</sub> | **30** | 0 | <sub>Cosmos</sub> |
 | 171 | [Alexis Pojomovsky](https://github.com/apojomovsky) <sub>&#64;apojomovsky</sub> | **29** | 92 | <sub>Asunción - Paraguay</sub> |
-| 172 | [CHUN WEI CHEN](https://github.com/Walker088) <sub>&#64;Walker088</sub> | **29** | 59 | <sub>Asuncion, Paraguay</sub> |
-| 173 | [Alexis Irala](https://github.com/alexisirala) <sub>&#64;alexisirala</sub> | **29** | 14 | <sub>Paraguay</sub> |
-| 174 | [Samuel Urunaga](https://github.com/SamuelUru2001) <sub>&#64;SamuelUru2001</sub> | **29** | 7 | <sub>Paraguay,Cuidad Del Este</sub> |
-| 175 | [mullwar](https://github.com/mullwar) <sub>&#64;mullwar</sub> | **29** | 2 | <sub>Earth, Cosmos</sub> |
-| 176 | [Túlio Monteiro da Silva](https://github.com/tuliomonteiro) <sub>&#64;tuliomonteiro</sub> | **28** | 59 | <sub>Paraguay</sub> |
-| 177 | [Enmanuel Rodriguez](https://github.com/rodmacPy) <sub>&#64;rodmacPy</sub> | **28** | 46 | <sub>Coronel Bogado, Itapúa, Paraguay</sub> |
-| 178 | [Alejo Carballude](https://github.com/AlejoAsd) <sub>&#64;AlejoAsd</sub> | **28** | 42 | <sub>Asunción, Paraguay</sub> |
-| 179 | [Esteban Fernandez](https://github.com/estebanfern) <sub>&#64;estebanfern</sub> | **28** | 32 | <sub>Asunción, Paraguay</sub> |
-| 180 | [Gabriela](https://github.com/gabigonzalz) <sub>&#64;gabigonzalz</sub> | **28** | 31 | <sub>Paraguay</sub> |
-| 181 | [Jhabriel Varela](https://github.com/jhabriel) <sub>&#64;jhabriel</sub> | **28** | 26 | <sub>Asunción, Paraguay</sub> |
-| 182 | [S4R](https://github.com/devsart95) <sub>&#64;devsart95</sub> | **28** | 25 | <sub>Paraguay</sub> |
-| 183 | [Raúl Aguiar Czajkowski](https://github.com/raczajko) <sub>&#64;raczajko</sub> | **28** | 17 | <sub>Paraguay</sub> |
-| 184 | [Samuel da Rosa Arruda](https://github.com/samuelrosaarruda) <sub>&#64;samuelrosaarruda</sub> | **28** | 13 | <sub>Ciudad del Este, Paraguay</sub> |
-| 185 | [Rubén López](https://github.com/rubenlop88) <sub>&#64;rubenlop88</sub> | **28** | 5 | <sub>Asunción - Paraguay</sub> |
-| 186 | [Pedvera](https://github.com/Pedvera) <sub>&#64;Pedvera</sub> | **28** | 2 | <sub>Paraguay</sub> |
-| 187 | [Mario Karajallo](https://github.com/mariokarajallo) <sub>&#64;mariokarajallo</sub> | **27** | 59 | <sub>Paraguay</sub> |
+| 172 | [Alexis Irala](https://github.com/alexisirala) <sub>&#64;alexisirala</sub> | **29** | 14 | <sub>Paraguay</sub> |
+| 173 | [Samuel Urunaga](https://github.com/SamuelUru2001) <sub>&#64;SamuelUru2001</sub> | **29** | 7 | <sub>Paraguay,Cuidad Del Este</sub> |
+| 174 | [mullwar](https://github.com/mullwar) <sub>&#64;mullwar</sub> | **29** | 2 | <sub>Earth, Cosmos</sub> |
+| 175 | [CHUN WEI CHEN](https://github.com/Walker088) <sub>&#64;Walker088</sub> | **28** | 59 | <sub>Asuncion, Paraguay</sub> |
+| 176 | [Enmanuel Rodriguez](https://github.com/rodmacPy) <sub>&#64;rodmacPy</sub> | **28** | 46 | <sub>Coronel Bogado, Itapúa, Paraguay</sub> |
+| 177 | [Alejo Carballude](https://github.com/AlejoAsd) <sub>&#64;AlejoAsd</sub> | **28** | 42 | <sub>Asunción, Paraguay</sub> |
+| 178 | [Esteban Fernandez](https://github.com/estebanfern) <sub>&#64;estebanfern</sub> | **28** | 32 | <sub>Asunción, Paraguay</sub> |
+| 179 | [Gabriela](https://github.com/gabigonzalz) <sub>&#64;gabigonzalz</sub> | **28** | 31 | <sub>Paraguay</sub> |
+| 180 | [Jhabriel Varela](https://github.com/jhabriel) <sub>&#64;jhabriel</sub> | **28** | 26 | <sub>Asunción, Paraguay</sub> |
+| 181 | [S4R](https://github.com/devsart95) <sub>&#64;devsart95</sub> | **28** | 25 | <sub>Paraguay</sub> |
+| 182 | [Raúl Aguiar Czajkowski](https://github.com/raczajko) <sub>&#64;raczajko</sub> | **28** | 17 | <sub>Paraguay</sub> |
+| 183 | [Samuel da Rosa Arruda](https://github.com/samuelrosaarruda) <sub>&#64;samuelrosaarruda</sub> | **28** | 13 | <sub>Ciudad del Este, Paraguay</sub> |
+| 184 | [Rubén López](https://github.com/rubenlop88) <sub>&#64;rubenlop88</sub> | **28** | 5 | <sub>Asunción - Paraguay</sub> |
+| 185 | [Pedvera](https://github.com/Pedvera) <sub>&#64;Pedvera</sub> | **28** | 2 | <sub>Paraguay</sub> |
+| 186 | [Mario Karajallo](https://github.com/mariokarajallo) <sub>&#64;mariokarajallo</sub> | **27** | 59 | <sub>Paraguay</sub> |
+| 187 | [Túlio Monteiro da Silva](https://github.com/tuliomonteiro) <sub>&#64;tuliomonteiro</sub> | **27** | 59 | <sub>Paraguay</sub> |
 | 188 | [Lucas](https://github.com/lucvalsal) <sub>&#64;lucvalsal</sub> | **27** | 40 | <sub>Paraguay</sub> |
 | 189 | [Mike Hukiewitz](https://github.com/MHHukiewitz) <sub>&#64;MHHukiewitz</sub> | **27** | 38 | <sub>Paraguay, Cordillera</sub> |
 | 190 | [vanelo](https://github.com/vanelo) <sub>&#64;vanelo</sub> | **27** | 35 | <sub>Paraguay</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,511 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,566 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

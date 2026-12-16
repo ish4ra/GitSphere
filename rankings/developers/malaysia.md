@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,16 +682,16 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/mdsohelmia"><img src="https://avatars.githubusercontent.com/u/40440531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdsohelmia"><b>Sohel</b></a><br><sub>&#64;mdsohelmia</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">483</td>
-<td><sub>Kuala Lumpur,Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/kyaroru"><img src="https://avatars.githubusercontent.com/u/1030024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyaroru"><b>Carol</b></a><br><sub>&#64;kyaroru</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">53</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/zishaan1911"><img src="https://avatars.githubusercontent.com/u/180066371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zishaan1911"><b>Zishaan Ahmed</b></a><br><sub>&#64;zishaan1911</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">48</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
@@ -703,15 +703,15 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/zishaan1911"><img src="https://avatars.githubusercontent.com/u/180066371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zishaan1911"><b>Zishaan Ahmed</b></a><br><sub>&#64;zishaan1911</sub></td>
+<td><a href="https://github.com/mdsohelmia"><img src="https://avatars.githubusercontent.com/u/40440531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdsohelmia"><b>Sohel</b></a><br><sub>&#64;mdsohelmia</sub></td>
 <td align="right"><b>152</b></td>
-<td align="right">48</td>
-<td><sub>Malaysia</sub></td>
+<td align="right">483</td>
+<td><sub>Kuala Lumpur,Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadLuqman-99"><b>Muhammad Luqman</b></a><br><sub>&#64;MuhammadLuqman-99</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">67</td>
 <td><sub>Malaysia</sub></td>
 </tr>

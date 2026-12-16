@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/sweetprecision"><img src="https://avatars.githubusercontent.com/u/244347206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetprecision"><b>&#42; yuko 🐇 ︶ ludwig</b></a><br><sub>&#64;sweetprecision</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">1</td>
+<td><sub>: usually at DOCKS , anywhere alone/with friend…</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/jonatoni"><img src="https://avatars.githubusercontent.com/u/8283009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonatoni"><b>Jona Azizaj</b></a><br><sub>&#64;jonatoni</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">195</td>
+<td align="right">196</td>
 <td><sub>Planet</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/sweetprecision"><img src="https://avatars.githubusercontent.com/u/244347206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetprecision"><b>&#42; yuko 🐇 ︶ ludwig</b></a><br><sub>&#64;sweetprecision</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">1</td>
-<td><sub>: usually at DOCKS , anywhere alone/with friend…</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -769,27 +769,27 @@
 | 135 | [Vasjan Çupri](https://github.com/v4sj4n) <sub>&#64;v4sj4n</sub> | **18** | 71 | <sub>Tirana, Albania</sub> |
 | 136 | [Fabricio P.](https://github.com/fabricio-p) <sub>&#64;fabricio-p</sub> | **18** | 45 | <sub>Albania</sub> |
 | 137 | [Arsi Hoxha](https://github.com/ArsiHoxha) <sub>&#64;ArsiHoxha</sub> | **18** | 36 | <sub>Durres Albania</sub> |
-| 138 | [Klajdi Dhana](https://github.com/Clyde21-dev) <sub>&#64;Clyde21-dev</sub> | **18** | 25 | <sub>Tirana, Albania</sub> |
-| 139 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **18** | 17 | <sub>Tirane Albania</sub> |
-| 140 | [Çlirim Furriku](https://github.com/clirimfurriku) <sub>&#64;clirimfurriku</sub> | **18** | 14 | <sub>Albania</sub> |
-| 141 | [Edison Neza](https://github.com/edisonneza) <sub>&#64;edisonneza</sub> | **18** | 14 | <sub>Durres, Albania</sub> |
-| 142 | [Eugen](https://github.com/geni94) <sub>&#64;geni94</sub> | **18** | 13 | <sub>Tirana, Albania</sub> |
-| 143 | [grt107](https://github.com/grt107) <sub>&#64;grt107</sub> | **18** | 5 | <sub>Albania</sub> |
-| 144 | [Naun Telo](https://github.com/NuniTelo) <sub>&#64;NuniTelo</sub> | **17** | 128 | <sub>Albania</sub> |
-| 145 | [Jozefin B.](https://github.com/jozefini) <sub>&#64;jozefini</sub> | **17** | 36 | <sub>Albania</sub> |
-| 146 | [Joni Baboci](https://github.com/dbaboci) <sub>&#64;dbaboci</sub> | **17** | 30 | <sub>Tirana, Albania</sub> |
-| 147 | [Algent Albrahimi](https://github.com/algent-al) <sub>&#64;algent-al</sub> | **17** | 11 | <sub>Durres, Albania</sub> |
-| 148 | [Enkel Dervishi](https://github.com/enkelll1) <sub>&#64;enkelll1</sub> | **17** | 10 | <sub>Albania</sub> |
-| 149 | [Mariglen Doda](https://github.com/Mariglendoda) <sub>&#64;Mariglendoda</sub> | **17** | 8 | <sub>Tirana, Albania</sub> |
-| 150 | [dr1be](https://github.com/dribehub) <sub>&#64;dribehub</sub> | **17** | 6 | <sub>Tirana, Albania</sub> |
-| 151 | [Klea Mertiri](https://github.com/kleamertiri) <sub>&#64;kleamertiri</sub> | **17** | 5 | <sub>Tirana, Albania</sub> |
-| 152 | [Klint](https://github.com/klintmane) <sub>&#64;klintmane</sub> | **17** | 4 | <sub>Tirana, Albania</sub> |
-| 153 | [Jorgo Bardho](https://github.com/Jorgo55) <sub>&#64;Jorgo55</sub> | **17** | 3 | <sub>Albania, Tirana</sub> |
-| 154 | [Adela Thomaj](https://github.com/adelathomaj) <sub>&#64;adelathomaj</sub> | **17** | 1 | <sub>Albania</sub> |
-| 155 | [Getson Cela](https://github.com/getson) <sub>&#64;getson</sub> | **16** | 50 | <sub>Tirane, Albania</sub> |
-| 156 | [Lejdi Prifti](https://github.com/lejdiprifti) <sub>&#64;lejdiprifti</sub> | **16** | 29 | <sub>Tirana, Albania</sub> |
-| 157 | [Bruno Dushi](https://github.com/bdushi) <sub>&#64;bdushi</sub> | **16** | 27 | <sub>Tirana, Albania</sub> |
-| 158 | [Klodian shaba](https://github.com/klodianshaba) <sub>&#64;klodianshaba</sub> | **16** | 26 | <sub>Tirane, Albania</sub> |
+| 138 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **18** | 17 | <sub>Tirane Albania</sub> |
+| 139 | [Çlirim Furriku](https://github.com/clirimfurriku) <sub>&#64;clirimfurriku</sub> | **18** | 14 | <sub>Albania</sub> |
+| 140 | [Edison Neza](https://github.com/edisonneza) <sub>&#64;edisonneza</sub> | **18** | 14 | <sub>Durres, Albania</sub> |
+| 141 | [Eugen](https://github.com/geni94) <sub>&#64;geni94</sub> | **18** | 13 | <sub>Tirana, Albania</sub> |
+| 142 | [grt107](https://github.com/grt107) <sub>&#64;grt107</sub> | **18** | 5 | <sub>Albania</sub> |
+| 143 | [Naun Telo](https://github.com/NuniTelo) <sub>&#64;NuniTelo</sub> | **17** | 128 | <sub>Albania</sub> |
+| 144 | [Jozefin B.](https://github.com/jozefini) <sub>&#64;jozefini</sub> | **17** | 36 | <sub>Albania</sub> |
+| 145 | [Joni Baboci](https://github.com/dbaboci) <sub>&#64;dbaboci</sub> | **17** | 30 | <sub>Tirana, Albania</sub> |
+| 146 | [Algent Albrahimi](https://github.com/algent-al) <sub>&#64;algent-al</sub> | **17** | 11 | <sub>Durres, Albania</sub> |
+| 147 | [Enkel Dervishi](https://github.com/enkelll1) <sub>&#64;enkelll1</sub> | **17** | 10 | <sub>Albania</sub> |
+| 148 | [Mariglen Doda](https://github.com/Mariglendoda) <sub>&#64;Mariglendoda</sub> | **17** | 8 | <sub>Tirana, Albania</sub> |
+| 149 | [dr1be](https://github.com/dribehub) <sub>&#64;dribehub</sub> | **17** | 6 | <sub>Tirana, Albania</sub> |
+| 150 | [Klea Mertiri](https://github.com/kleamertiri) <sub>&#64;kleamertiri</sub> | **17** | 5 | <sub>Tirana, Albania</sub> |
+| 151 | [Klint](https://github.com/klintmane) <sub>&#64;klintmane</sub> | **17** | 4 | <sub>Tirana, Albania</sub> |
+| 152 | [Jorgo Bardho](https://github.com/Jorgo55) <sub>&#64;Jorgo55</sub> | **17** | 3 | <sub>Albania, Tirana</sub> |
+| 153 | [Adela Thomaj](https://github.com/adelathomaj) <sub>&#64;adelathomaj</sub> | **17** | 1 | <sub>Albania</sub> |
+| 154 | [Getson Cela](https://github.com/getson) <sub>&#64;getson</sub> | **16** | 50 | <sub>Tirane, Albania</sub> |
+| 155 | [Lejdi Prifti](https://github.com/lejdiprifti) <sub>&#64;lejdiprifti</sub> | **16** | 29 | <sub>Tirana, Albania</sub> |
+| 156 | [Bruno Dushi](https://github.com/bdushi) <sub>&#64;bdushi</sub> | **16** | 27 | <sub>Tirana, Albania</sub> |
+| 157 | [Klodian shaba](https://github.com/klodianshaba) <sub>&#64;klodianshaba</sub> | **16** | 26 | <sub>Tirane, Albania</sub> |
+| 158 | [Klajdi Dhana](https://github.com/Clyde21-dev) <sub>&#64;Clyde21-dev</sub> | **16** | 25 | <sub>Tirana, Albania</sub> |
 | 159 | [Elsa Murati](https://github.com/E000M) <sub>&#64;E000M</sub> | **16** | 21 | <sub>Tirana, Albania</sub> |
 | 160 | [MateosXhukellari](https://github.com/MateosXhukellari) <sub>&#64;MateosXhukellari</sub> | **16** | 14 | <sub>Albania</sub> |
 | 161 | [Edra Tabaku](https://github.com/edratabaku) <sub>&#64;edratabaku</sub> | **16** | 8 | <sub>Albania</sub> |

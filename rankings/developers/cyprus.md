@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -877,7 +877,7 @@
 | 243 | [Alexander Alashkin](https://github.com/alashkin) <sub>&#64;alashkin</sub> | **35** | 4 | <sub>Limassol, Cyprus</sub> |
 | 244 | [Ivan Borisov](https://github.com/PillarDevelopment) <sub>&#64;PillarDevelopment</sub> | **34** | 108 | <sub>Cyprus</sub> |
 | 245 | [Michael Poirazi](https://github.com/poirazis) <sub>&#64;poirazis</sub> | **34** | 79 | <sub>Nicosia, Cyprus</sub> |
-| 246 | [Demetrios G. Eliades](https://github.com/eldemet) <sub>&#64;eldemet</sub> | **34** | 68 | <sub>Cyprus</sub> |
+| 246 | [Demetrios G. Eliades](https://github.com/eldemet) <sub>&#64;eldemet</sub> | **34** | 70 | <sub>Cyprus</sub> |
 | 247 | [Yaroslav Voropaev](https://github.com/zabojeb) <sub>&#64;zabojeb</sub> | **34** | 57 | <sub>Cyprus</sub> |
 | 248 | [dfizzkruah93](https://github.com/dfizzkruah93) <sub>&#64;dfizzkruah93</sub> | **34** | 44 | <sub>Cyprus</sub> |
 | 249 | [Simba](https://github.com/StNz12) <sub>&#64;StNz12</sub> | **34** | 14 | <sub>Cyprus</sub> |

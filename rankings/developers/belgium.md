@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/snicoll"><img src="https://avatars.githubusercontent.com/u/490484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snicoll"><b>Stéphane Nicoll</b></a><br><sub>&#64;snicoll</sub></td>
-<td align="right"><b>2,542</b></td>
+<td align="right"><b>2,543</b></td>
 <td align="right">218</td>
 <td><sub>Liège, Belgium</sub></td>
 </tr>
@@ -906,14 +906,14 @@
 | 264 | [Sebastiaan Luca](https://github.com/sebastiaanluca) <sub>&#64;sebastiaanluca</sub> | **158** | 48 | <sub>Antwerp, Belgium</sub> |
 | 265 | [Liqian Ma](https://github.com/charliememory) <sub>&#64;charliememory</sub> | **158** | 36 | <sub>Belgium</sub> |
 | 266 | [Benjamin Henrion](https://github.com/zoobab) <sub>&#64;zoobab</sub> | **156** | 364 | <sub>Brussels, Belgium</sub> |
-| 267 | [Jan Potoms](https://github.com/Janpot) <sub>&#64;Janpot</sub> | **154** | 197 | <sub>Belgium</sub> |
-| 268 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **154** | 158 | <sub>Brussels</sub> |
-| 269 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **154** | 98 | <sub>Liege, Belgium</sub> |
-| 270 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **154** | 88 | <sub>Belgium - Antwerp</sub> |
+| 267 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **156** | 88 | <sub>Belgium - Antwerp</sub> |
+| 268 | [Jan Potoms](https://github.com/Janpot) <sub>&#64;Janpot</sub> | **154** | 197 | <sub>Belgium</sub> |
+| 269 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **154** | 158 | <sub>Brussels</sub> |
+| 270 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **154** | 98 | <sub>Liege, Belgium</sub> |
 | 271 | [Eric Kok](https://github.com/erickok) <sub>&#64;erickok</sub> | **154** | 35 | <sub>Leuven, Belgium</sub> |
 | 272 | [Stijn Debrouwere](https://github.com/debrouwere) <sub>&#64;debrouwere</sub> | **153** | 77 | <sub>Ghent, Belgium</sub> |
-| 273 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **153** | 29 | <sub>Belgium</sub> |
-| 274 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
+| 273 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
+| 274 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **152** | 29 | <sub>Belgium</sub> |
 | 275 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
 | 276 | [Augustin Mauroy](https://github.com/AugustinMauroy) <sub>&#64;AugustinMauroy</sub> | **151** | 44 | <sub>Belguim 🇧🇪</sub> |
 | 277 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **150** | 126 | <sub>Belgium</sub> |

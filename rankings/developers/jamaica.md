@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -743,20 +743,20 @@
 | 109 | [Alex Stewart](https://github.com/alexstewartja) <sub>&#64;alexstewartja</sub> | **15** | 44 | <sub>Jamaica</sub> |
 | 110 | [Cosmos Bennett](https://github.com/iCosmosNeuroverse) <sub>&#64;iCosmosNeuroverse</sub> | **15** | 41 | <sub>Jamaica</sub> |
 | 111 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **15** | 39 | <sub>Jamaica</sub> |
-| 112 | [Gary Roberts](https://github.com/GaryRoberts) <sub>&#64;GaryRoberts</sub> | **15** | 24 | <sub>Jamaica</sub> |
-| 113 | [Simon Maxwell](https://github.com/SDevM) <sub>&#64;SDevM</sub> | **15** | 21 | <sub>Jamaica</sub> |
-| 114 | [Kyle Howard](https://github.com/howkyle) <sub>&#64;howkyle</sub> | **15** | 20 | <sub>Jamaica</sub> |
-| 115 | [Lance Cameron](https://github.com/vishtany) <sub>&#64;vishtany</sub> | **15** | 18 | <sub>Jamaica</sub> |
-| 116 | [Justin Brown](https://github.com/JayDbb) <sub>&#64;JayDbb</sub> | **15** | 13 | <sub>Jamaica</sub> |
-| 117 | [Debra-Kaye](https://github.com/debrakayeelliott) <sub>&#64;debrakayeelliott</sub> | **15** | 4 | <sub>Jamaica, West Indies</sub> |
-| 118 | [JoshTheNerd](https://github.com/JoshTheDeveloperr) <sub>&#64;JoshTheDeveloperr</sub> | **15** | 4 | <sub>Jamaica</sub> |
-| 119 | [Stephen Gentles](https://github.com/stephengentles) <sub>&#64;stephengentles</sub> | **15** | 4 | <sub>Kingston, Jamaica</sub> |
-| 120 | [Natasha Williams](https://github.com/NCCW24) <sub>&#64;NCCW24</sub> | **15** | 0 | <sub>Jamaica</sub> |
-| 121 | [Tahj Scott](https://github.com/tahj-scott) <sub>&#64;tahj-scott</sub> | **14** | 50 | <sub>Kingston, Jamaica</sub> |
-| 122 | [Andre Piper](https://github.com/andrepiper) <sub>&#64;andrepiper</sub> | **14** | 48 | <sub>Jamaica</sub> |
-| 123 | [Chester Johnson](https://github.com/ceejayps) <sub>&#64;ceejayps</sub> | **14** | 46 | <sub>montego bay, jamaica</sub> |
-| 124 | [Tyrese Morgan](https://github.com/The-Azure-Coder) <sub>&#64;The-Azure-Coder</sub> | **14** | 37 | <sub>Jamaica</sub> |
-| 125 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **14** | 32 | <sub>Jamaica</sub> |
+| 112 | [Simon Maxwell](https://github.com/SDevM) <sub>&#64;SDevM</sub> | **15** | 21 | <sub>Jamaica</sub> |
+| 113 | [Kyle Howard](https://github.com/howkyle) <sub>&#64;howkyle</sub> | **15** | 20 | <sub>Jamaica</sub> |
+| 114 | [Lance Cameron](https://github.com/vishtany) <sub>&#64;vishtany</sub> | **15** | 18 | <sub>Jamaica</sub> |
+| 115 | [Justin Brown](https://github.com/JayDbb) <sub>&#64;JayDbb</sub> | **15** | 13 | <sub>Jamaica</sub> |
+| 116 | [Debra-Kaye](https://github.com/debrakayeelliott) <sub>&#64;debrakayeelliott</sub> | **15** | 4 | <sub>Jamaica, West Indies</sub> |
+| 117 | [JoshTheNerd](https://github.com/JoshTheDeveloperr) <sub>&#64;JoshTheDeveloperr</sub> | **15** | 4 | <sub>Jamaica</sub> |
+| 118 | [Stephen Gentles](https://github.com/stephengentles) <sub>&#64;stephengentles</sub> | **15** | 4 | <sub>Kingston, Jamaica</sub> |
+| 119 | [Natasha Williams](https://github.com/NCCW24) <sub>&#64;NCCW24</sub> | **15** | 0 | <sub>Jamaica</sub> |
+| 120 | [Tahj Scott](https://github.com/tahj-scott) <sub>&#64;tahj-scott</sub> | **14** | 50 | <sub>Kingston, Jamaica</sub> |
+| 121 | [Andre Piper](https://github.com/andrepiper) <sub>&#64;andrepiper</sub> | **14** | 48 | <sub>Jamaica</sub> |
+| 122 | [Chester Johnson](https://github.com/ceejayps) <sub>&#64;ceejayps</sub> | **14** | 46 | <sub>montego bay, jamaica</sub> |
+| 123 | [Tyrese Morgan](https://github.com/The-Azure-Coder) <sub>&#64;The-Azure-Coder</sub> | **14** | 37 | <sub>Jamaica</sub> |
+| 124 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **14** | 32 | <sub>Jamaica</sub> |
+| 125 | [Gary Roberts](https://github.com/GaryRoberts) <sub>&#64;GaryRoberts</sub> | **14** | 24 | <sub>Jamaica</sub> |
 | 126 | [Dinito Thompson](https://github.com/DinitoThompson) <sub>&#64;DinitoThompson</sub> | **14** | 23 | <sub>Jamaica</sub> |
 | 127 | [Kevin Danvers](https://github.com/ASK3L) <sub>&#64;ASK3L</sub> | **14** | 12 | <sub>Jamaica</sub> |
 | 128 | [Jamel Noel Reid](https://github.com/MrJnrman) <sub>&#64;MrJnrman</sub> | **13** | 48 | <sub>Kingston, Jamaica</sub> |

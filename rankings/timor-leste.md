@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 218</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 78</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 219</sub></a> | <a href="./contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 78</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,8 +759,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 74 multi-repository owners are queued for expansion.
-- **Location discovery:** term 40 of 49 in round 1.
+- 75 multi-repository owners are queued for expansion.
+- **Location discovery:** term 43 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

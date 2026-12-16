@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">99</td>
-<td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/badiadamas"><img src="https://avatars.githubusercontent.com/u/141623115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badiadamas"><b>Badia</b></a><br><sub>&#64;badiadamas</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">44</td>
 <td><sub>Urugvay</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">99</td>
+<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -817,14 +817,14 @@
 | 183 | [VLADIMIR KOBZEV](https://github.com/kobzevvv) <sub>&#64;kobzevvv</sub> | **43** | 27 | <sub>Uruguay, Montevideo</sub> |
 | 184 | [Eugix](https://github.com/EugeniaMatto) <sub>&#64;EugeniaMatto</sub> | **43** | 20 | <sub>Montevideo, Uruguay</sub> |
 | 185 | [Marcus Lundstedt](https://github.com/SuecoMarcus) <sub>&#64;SuecoMarcus</sub> | **43** | 11 | <sub>Montevideo, Uruguay</sub> |
-| 186 | [Fernando Ipar](https://github.com/fipar) <sub>&#64;fipar</sub> | **42** | 69 | <sub>Montevideo, uruguay</sub> |
-| 187 | [Nicolas Santos](https://github.com/nsantos16) <sub>&#64;nsantos16</sub> | **42** | 29 | <sub>Uruguay,Montevideo</sub> |
-| 188 | [Santiago Salinas](https://github.com/santiago-salinas) <sub>&#64;santiago-salinas</sub> | **42** | 21 | <sub>Montevideo, Uruguay</sub> |
-| 189 | [Ignacio Aguirrezabal](https://github.com/iaguirre88) <sub>&#64;iaguirre88</sub> | **42** | 18 | <sub>Montevideo, Uruguay</sub> |
-| 190 | [Toni Cabrera](https://github.com/acabreragnz) <sub>&#64;acabreragnz</sub> | **42** | 16 | <sub>Montevideo, Uruguay</sub> |
-| 191 | [valen](https://github.com/vatbq) <sub>&#64;vatbq</sub> | **42** | 15 | <sub>Montevideo, Uruguay.</sub> |
-| 192 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **42** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 193 | [Plan Ceibal - JAP - Development](https://github.com/japdevdep) <sub>&#64;japdevdep</sub> | **42** | 3 | <sub>LATU - Montevideo, Uruguay</sub> |
+| 186 | [Nicolas Santos](https://github.com/nsantos16) <sub>&#64;nsantos16</sub> | **42** | 29 | <sub>Uruguay,Montevideo</sub> |
+| 187 | [Santiago Salinas](https://github.com/santiago-salinas) <sub>&#64;santiago-salinas</sub> | **42** | 21 | <sub>Montevideo, Uruguay</sub> |
+| 188 | [Ignacio Aguirrezabal](https://github.com/iaguirre88) <sub>&#64;iaguirre88</sub> | **42** | 18 | <sub>Montevideo, Uruguay</sub> |
+| 189 | [Toni Cabrera](https://github.com/acabreragnz) <sub>&#64;acabreragnz</sub> | **42** | 16 | <sub>Montevideo, Uruguay</sub> |
+| 190 | [valen](https://github.com/vatbq) <sub>&#64;vatbq</sub> | **42** | 15 | <sub>Montevideo, Uruguay.</sub> |
+| 191 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **42** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 192 | [Plan Ceibal - JAP - Development](https://github.com/japdevdep) <sub>&#64;japdevdep</sub> | **42** | 3 | <sub>LATU - Montevideo, Uruguay</sub> |
+| 193 | [Fernando Ipar](https://github.com/fipar) <sub>&#64;fipar</sub> | **41** | 69 | <sub>Montevideo, uruguay</sub> |
 | 194 | [Sergio Cabrera](https://github.com/nekros1xx) <sub>&#64;nekros1xx</sub> | **41** | 41 | <sub>Uruguay</sub> |
 | 195 | [César Reyes](https://github.com/creyesp) <sub>&#64;creyesp</sub> | **41** | 35 | <sub>Montevideo, Uruguay</sub> |
 | 196 | [Diego Caraballo](https://github.com/DiegoCaraballo) <sub>&#64;DiegoCaraballo</sub> | **41** | 26 | <sub>Uruguay</sub> |

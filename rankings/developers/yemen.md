@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -850,7 +850,7 @@
 | 216 | [Sondos Alanesi](https://github.com/sondosAlansi) <sub>&#64;sondosAlansi</sub> | **17** | 112 | <sub>Yemen</sub> |
 | 217 | [Basil Homadi](https://github.com/BasilHomadi) <sub>&#64;BasilHomadi</sub> | **17** | 105 | <sub>Yemen</sub> |
 | 218 | [Faisal Hameed](https://github.com/alshami192020) <sub>&#64;alshami192020</sub> | **17** | 72 | <sub>YEMEN</sub> |
-| 219 | [Ahmed ghaithan](https://github.com/AhmedSalehGhaithan) <sub>&#64;AhmedSalehGhaithan</sub> | **17** | 62 | <sub>Yemen ,sanaa</sub> |
+| 219 | [Ahmed ghaithan](https://github.com/AhmedSalehGhaithan) <sub>&#64;AhmedSalehGhaithan</sub> | **17** | 63 | <sub>Yemen ,sanaa</sub> |
 | 220 | [Abobaker Mohsan](https://github.com/abobakeralshahari) <sub>&#64;abobakeralshahari</sub> | **17** | 49 | <sub>Yemen , Sana&#39;a</sub> |
 | 221 | [Mohammed Khaled](https://github.com/mo7ammedkhal3d) <sub>&#64;mo7ammedkhal3d</sub> | **17** | 44 | <sub>Yemen - Hadhramaut</sub> |
 | 222 | [Marwan AG](https://github.com/AgMarwanAg) <sub>&#64;AgMarwanAg</sub> | **17** | 35 | <sub>Yemen</sub> |

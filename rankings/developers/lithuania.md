@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 163</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,31 +654,31 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/norkunas"><img src="https://avatars.githubusercontent.com/u/2722872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norkunas"><b>Tomas Norkūnas</b></a><br><sub>&#64;norkunas</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">78</td>
-<td><sub>Kaunas, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/Gongreg"><img src="https://avatars.githubusercontent.com/u/3867635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gongreg"><b>Gytis Vinclovas</b></a><br><sub>&#64;Gongreg</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">25</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/karoliskoncevicius"><img src="https://avatars.githubusercontent.com/u/7273684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karoliskoncevicius"><b>Karolis Koncevičius</b></a><br><sub>&#64;karoliskoncevicius</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">19</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Marius-K"><img src="https://avatars.githubusercontent.com/u/35399830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marius-K"><b>Marius Kasparavičius</b></a><br><sub>&#64;Marius-K</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">19</td>
 <td><sub>Vilnius, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/norkunas"><img src="https://avatars.githubusercontent.com/u/2722872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norkunas"><b>Tomas Norkūnas</b></a><br><sub>&#64;norkunas</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">78</td>
+<td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>

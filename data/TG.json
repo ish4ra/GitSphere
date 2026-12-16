@@ -5,7 +5,7 @@
 "country": {"code":"TG","name":"Togo","slug":"togo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":3,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":6,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOWHtHGw","name":"cvedeck","nameWithOwner":"HACKER2025998/cvedeck","url":"https://github.com/HACKER2025998/cvedeck","description":"Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, AT…","stars":410,"forks":98,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-12-05T08:42:29Z","pushedAt":"2026-12-05T09:08:57Z","archived":false,"owner":{"login":"HACKER2025998","name":"ADJOGBLE Kossi Bernard Etonam","type":"User","url":"https://github.com/HACKER2025998","location":"Lomé,Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjM1MTk0MjI=","name":"is-Engine","nameWithOwner":"Is-Daouda/is-Engine","url":"https://github.com/Is-Daouda/is-Engine","description":"C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.","stars":236,"forks":22,"primaryLanguage":"C","license":{"spdxId":"Zlib"},"createdAt":"2018-12-29T15:01:27Z","pushedAt":"2026-09-14T16:48:45Z","archived":false,"owner":{"login":"Is-Daouda","name":"Is Daouda","type":"User","url":"https://github.com/Is-Daouda","location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-15"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIxeDAg","name":"portfolio-setup-mobile-first","nameWithOwner":"Matthieu96Code/portfolio-setup-mobile-first","url":"https://github.com/Matthieu96Code/portfolio-setup-mobile-first","description":"Portfolio is currently a version of my portfolio that is available on both mobile and desktop, with actions and interactions created using JavaScript, HTML, an…","stars":7,"forks":0,"primaryLanguage":"CSS","license":{"spdxId":"MIT"},"createdAt":"2023-01-13T22:04:25Z","pushedAt":"2023-04-22T14:49:21Z","archived":false,"owner":{"login":"Matthieu96Code","name":"Kodjo Matthieu SENOU","type":"User","url":"https://github.com/Matthieu96Code","location":"Togo, Lome","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOTjGJrg","name":"techdecodee-studio","nameWithOwner":"Paskod121/techdecodee-studio","url":"https://github.com/Paskod121/techdecodee-studio","description":"Moteur de montage vidéo automatisé avec Remotion : transcription Whisper, sous-titres mot-à-mot, illustrations et rendu pour shorts TikTok et vidéos YouTube à…","stars":7,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-07-25T09:59:51Z","pushedAt":"2026-07-30T00:42:40Z","archived":false,"owner":{"login":"Paskod121","name":"PasKod","type":"User","url":"https://github.com/Paskod121","location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "d596545fa856e20d",
-"updatedAt": "2026-12-16T07:59:02.201Z",
+"contentHash": "d05a6bde31d74d18",
+"updatedAt": "2026-12-16T10:40:24.001Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-16T07:59:02.201Z"
+"generatedAt": "2026-12-16T10:40:24.001Z"
 }

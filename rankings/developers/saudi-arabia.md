@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Mirza-Samad-Ahmed-Baig"><img src="https://avatars.githubusercontent.com/u/89132160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirza-Samad-Ahmed-Baig"><b>MirzaSamadAhmedBaig</b></a><br><sub>&#64;Mirza-Samad-Ahmed-Baig</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">251</td>
-<td><sub>Saudi Arabia</sub></td>
+<td><a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Fouad"><b>Fouad Almalki</b></a><br><sub>&#64;Eng-Fouad</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">72</td>
+<td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Eng-Fouad"><img src="https://avatars.githubusercontent.com/u/1194488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Fouad"><b>Fouad Almalki</b></a><br><sub>&#64;Eng-Fouad</sub></td>
+<td><a href="https://github.com/Mirza-Samad-Ahmed-Baig"><img src="https://avatars.githubusercontent.com/u/89132160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirza-Samad-Ahmed-Baig"><b>MirzaSamadAhmedBaig</b></a><br><sub>&#64;Mirza-Samad-Ahmed-Baig</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">72</td>
-<td><sub>Riyadh, Saudi Arabia</sub></td>
+<td align="right">252</td>
+<td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,560 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,629 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

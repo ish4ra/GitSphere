@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 670</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 670</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,22 +115,22 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">1</td>
-<td><sub>Sultan Qaboos, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">1</td>
 <td><sub>Seeb, Oman</sub></td>
 </tr>
 <tr>
+<td align="right">15</td>
+<td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">1</td>
+<td><sub>Sultan Qaboos, Oman</sub></td>
+</tr>
+<tr>
 <td align="right">16</td>
-<td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝑽𝒐𝒙/𝑺𝒉𝒂𝒅𝒐𝒘. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
-<td align="right"><b>152</b></td>
+<td><a href="https://github.com/v0xtekz"><img src="https://avatars.githubusercontent.com/u/202356740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0xtekz"><b>𝑽𝒐𝒙/𝑨𝒎𝒊𝒕𝒚. 𖤐</b></a><br><sub>&#64;v0xtekz</sub></td>
+<td align="right"><b>155</b></td>
 <td align="right">1</td>
 <td><sub>(𝐼 𝑑𝑜 𝑁𝑂𝑇 𝑠𝑢𝑝𝑝𝑜𝑟𝑡 𝑣𝑖𝑣𝑧𝑖𝑒𝑝𝑜…</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026"><b>somastllc/Jun-ds-ml-bootcamp-2026</b></a><br><sub>Data Science and Machine Learning Bootcamp. (Jun - 2026)</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">125</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/Abdinajibahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link"><b>Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link</b></a><br><sub>What is MadCam? MadCam is an image grabber tool that will allow you to capture images from the victim&#39;s phone and save…</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">19</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026"><b>somastllc/Jun-ds-ml-bootcamp-2026</b></a><br><sub>Data Science and Machine Learning Bootcamp. (Jun - 2026)</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">125</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -733,12 +733,12 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 285 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
-| No language detected | 17 | ██████▊ | 574 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
+| No language detected | 17 | ██████▊ | 574 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
 | Dart | 13 | █████▎ | 174 | #19 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
 | Python | 12 | ████▊ | 710 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
 | TypeScript | 12 | ████▊ | 270 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Rust | 7 | ██▊ | 522 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
-| Jupyter Notebook | 4 | █▋ | 407 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
+| Jupyter Notebook | 4 | █▋ | 408 | #4 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 3 | █▎ | 26 | #59 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
 | CSS | 3 | █▎ | 21 | #97 <a href="https://github.com/Maryama-Mohamed/Travel-Agency-Website">Maryama-Mohamed/Travel-Agency-Website</a> |
 | PHP | 2 | ▊ | 258 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |

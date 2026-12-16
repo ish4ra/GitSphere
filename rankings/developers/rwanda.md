@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -819,8 +819,8 @@
 | 185 | [Donat Uwamahoro](https://github.com/uwadonat) <sub>&#64;uwadonat</sub> | **53** | 61 | <sub>Rwanda, Kigali</sub> |
 | 186 | [KIBONGO Simon Peter](https://github.com/kibongos40) <sub>&#64;kibongos40</sub> | **53** | 25 | <sub>Kigali, Rwanda</sub> |
 | 187 | [Bertrand Mutangana Ishimwe](https://github.com/BertrandConxy) <sub>&#64;BertrandConxy</sub> | **52** | 119 | <sub>Kigali, Rwanda</sub> |
-| 188 | [habimanasharif](https://github.com/habimanasharif) <sub>&#64;habimanasharif</sub> | **52** | 65 | <sub>Kigali Rwanda</sub> |
-| 189 | [Divin Prince](https://github.com/DivinPrince) <sub>&#64;DivinPrince</sub> | **51** | 118 | <sub>Rwanda</sub> |
+| 188 | [Divin Prince](https://github.com/DivinPrince) <sub>&#64;DivinPrince</sub> | **52** | 118 | <sub>Rwanda</sub> |
+| 189 | [habimanasharif](https://github.com/habimanasharif) <sub>&#64;habimanasharif</sub> | **52** | 65 | <sub>Kigali Rwanda</sub> |
 | 190 | [Samuella](https://github.com/Mugisha-Samuella) <sub>&#64;Mugisha-Samuella</sub> | **51** | 57 | <sub>Kigali - Rwanda</sub> |
 | 191 | [Best Verie Iradukunda](https://github.com/Best-Verie) <sub>&#64;Best-Verie</sub> | **50** | 180 | <sub>kigali- Rwanda</sub> |
 | 192 | [Chrysostome](https://github.com/chrisostome01) <sub>&#64;chrisostome01</sub> | **50** | 148 | <sub>Kigali , Rwanda</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,556 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,596 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

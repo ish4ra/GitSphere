@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,38 +346,38 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/mariandc18"><img src="https://avatars.githubusercontent.com/u/126645614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariandc18"><b>Marian Aguilar</b></a><br><sub>&#64;mariandc18</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">23</td>
-<td><sub>Havana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/rogertm"><img src="https://avatars.githubusercontent.com/u/1044820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogertm"><b>RogerTM</b></a><br><sub>&#64;rogertm</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">19</td>
 <td><sub>Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/WiseGeorge"><img src="https://avatars.githubusercontent.com/u/65507416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WiseGeorge"><b>Jorge Felix Martínez Pazos</b></a><br><sub>&#64;WiseGeorge</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Obysoftt"><img src="https://avatars.githubusercontent.com/u/83822465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obysoftt"><b>obisofdev</b></a><br><sub>&#64;Obysoftt</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/isaacvr"><img src="https://avatars.githubusercontent.com/u/18685720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaacvr"><b>Isaac Vega</b></a><br><sub>&#64;isaacvr</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">45</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/mariandc18"><img src="https://avatars.githubusercontent.com/u/126645614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariandc18"><b>Marian Aguilar</b></a><br><sub>&#64;mariandc18</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">23</td>
+<td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

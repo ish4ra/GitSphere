@@ -41,7 +41,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>164,213 developers ranked · 250 countries with results</sub>
+<sub>164,485 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>34,730 contributors ranked · 250 countries with results</sub>
+<sub>35,550 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -115,7 +115,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>110,752</b> | 🇸🇬 <a href="./rankings/developers/singapore.md">Singapore</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,224</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,830</b> | 🇨🇳 <a href="./rankings/developers/china.md">China</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,795</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,796</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,854</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>63,819</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>61,965</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
@@ -132,11 +132,11 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/1006477?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/felixonmars"><b>Felix Yan</b></a> <sub>&#64;felixonmars</sub> | <b>231,618</b> | 🇨🇳 <a href="./rankings/contributors/china.md">China</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/276020288?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a> <sub>&#64;Dippp10-ally</sub> | <b>228,742</b> | 🇴🇲 <a href="./rankings/contributors/oman.md">Oman</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/105989347?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/RensithUdara"><b>Rensith Udara Gonalagoda</b></a> <sub>&#64;RensithUdara</sub> | <b>193,622</b> | 🇱🇰 <a href="./rankings/contributors/sri-lanka.md">Sri Lanka</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="./rankings/contributors/ghana.md">Ghana</a> |
-| 7 | <img src="https://avatars.githubusercontent.com/u/56532938?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Abdlrrahman"><b>Abdlrrahman Shibani</b></a> <sub>&#64;Abdlrrahman</sub> | <b>162,849</b> | 🇱🇾 <a href="./rankings/contributors/libya.md">Libya</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/202036334?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Interested-Deving-1896"><b>Interested Deving</b></a> <sub>&#64;Interested-Deving-1896</sub> | <b>151,285</b> | 🇨🇦 <a href="./rankings/contributors/canada.md">Canada</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/5176469?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Saleh7"><b>~/Saleh</b></a> <sub>&#64;Saleh7</sub> | <b>147,373</b> | 🇸🇦 <a href="./rankings/contributors/saudi-arabia.md">Saudi Arabia</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/224948898?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/SufiyanShahidDev"><b>Sufiyan Shahid</b></a> <sub>&#64;SufiyanShahidDev</sub> | <b>140,754</b> | 🇵🇰 <a href="./rankings/contributors/pakistan.md">Pakistan</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/26280046?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kjuulh"><b>Kasper Juul Hermansen</b></a> <sub>&#64;kjuulh</sub> | <b>186,125</b> | 🇩🇰 <a href="./rankings/contributors/denmark.md">Denmark</a> |
+| 7 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="./rankings/contributors/ghana.md">Ghana</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/56532938?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Abdlrrahman"><b>Abdlrrahman Shibani</b></a> <sub>&#64;Abdlrrahman</sub> | <b>162,849</b> | 🇱🇾 <a href="./rankings/contributors/libya.md">Libya</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/202036334?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Interested-Deving-1896"><b>Interested Deving</b></a> <sub>&#64;Interested-Deving-1896</sub> | <b>151,285</b> | 🇨🇦 <a href="./rankings/contributors/canada.md">Canada</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/5176469?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Saleh7"><b>~/Saleh</b></a> <sub>&#64;Saleh7</sub> | <b>147,373</b> | 🇸🇦 <a href="./rankings/contributors/saudi-arabia.md">Saudi Arabia</a> |
 
 <sub><a href="./rankings/global/contributors.md">Top 100 →</a> &nbsp;·&nbsp; <a href="./rankings/global/contributors-by-pull-requests.md">by pull requests</a> &nbsp;·&nbsp; <a href="./rankings/global/contributors-by-reviews.md">by code reviews</a></sub>
 
@@ -146,16 +146,16 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 
 | # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |
 | --: | :-- | --: | --: | --: |
-| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 700k |
-| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 594k |
-| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.1M** | 671k | 600k |
-| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 465k |
-| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 206k |
-| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 703k |
-| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 335k | 502k |
+| 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 766k |
+| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 600k |
+| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.1M** | 671k | 615k |
+| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 434k | 468k |
+| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 209k |
+| 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 707k |
+| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 335k | 507k |
 | 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 344k | 314k |
-| 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 659k |
-| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 503k |
+| 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 663k |
+| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 507k |
 
 ## 📊 Coverage
 

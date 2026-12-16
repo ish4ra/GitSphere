@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/tevelee"><img src="https://avatars.githubusercontent.com/u/443078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tevelee"><b>Laszlo Teveli</b></a><br><sub>&#64;tevelee</sub></td>
 <td align="right"><b>158</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/mirzemehdi"><img src="https://avatars.githubusercontent.com/u/32781662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzemehdi"><b>Mirzamehdi Karimov</b></a><br><sub>&#64;mirzemehdi</sub></td>
+<td><a href="https://github.com/pham-tuan-binh"><img src="https://avatars.githubusercontent.com/u/60741317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pham-tuan-binh"><b>Binh Pham</b></a><br><sub>&#64;pham-tuan-binh</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">88</td>
+<td align="right">95</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/mirzemehdi"><img src="https://avatars.githubusercontent.com/u/32781662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzemehdi"><b>Mirzamehdi Karimov</b></a><br><sub>&#64;mirzemehdi</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">89</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/dudasdavid"><img src="https://avatars.githubusercontent.com/u/18377235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dudasdavid"><b>David Dudas</b></a><br><sub>&#64;dudasdavid</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">158</td>
 <td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/pham-tuan-binh"><img src="https://avatars.githubusercontent.com/u/60741317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pham-tuan-binh"><b>Binh Pham</b></a><br><sub>&#64;pham-tuan-binh</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">95</td>
-<td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -795,7 +795,7 @@
 | 161 | [Judit Acs](https://github.com/juditacs) <sub>&#64;juditacs</sub> | **92** | 55 | <sub>Budapest, Hungary</sub> |
 | 162 | [Zsolt Váradi](https://github.com/vzsg) <sub>&#64;vzsg</sub> | **92** | 41 | <sub>Budapest, Hungary</sub> |
 | 163 | [Attila Gyöngyösi](https://github.com/attilagyongyosi) <sub>&#64;attilagyongyosi</sub> | **92** | 12 | <sub>Debrecen, Hungary</sub> |
-| 164 | [Attila Lendvai](https://github.com/attila-lendvai) <sub>&#64;attila-lendvai</sub> | **89** | 12 | <sub>Budapest, Central Europe</sub> |
+| 164 | [Attila Lendvai](https://github.com/attila-lendvai) <sub>&#64;attila-lendvai</sub> | **88** | 12 | <sub>Budapest, Central Europe</sub> |
 | 165 | [Mészáros Mihály](https://github.com/misi) <sub>&#64;misi</sub> | **88** | 8 | <sub>Debrecen, Hungary</sub> |
 | 166 | [ern0 - Zalka Ernő](https://github.com/ern0) <sub>&#64;ern0</sub> | **87** | 64 | <sub>Fót, Hungary</sub> |
 | 167 | [Istvan Novak](https://github.com/Dotneteer) <sub>&#64;Dotneteer</sub> | **87** | 29 | <sub>Dunakeszi, Hungary</sub> |
@@ -945,13 +945,13 @@
 | 303 | [András Marczinkó](https://github.com/andris155) <sub>&#64;andris155</sub> | **52** | 5 | <sub>Hungary</sub> |
 | 304 | [Sandor](https://github.com/AlexAegis) <sub>&#64;AlexAegis</sub> | **52** | 0 | <sub>Budapest</sub> |
 | 305 | [Szabó Gergő](https://github.com/gergo85) <sub>&#64;gergo85</sub> | **51** | 180 | <sub>Hungary, Budapest</sub> |
-| 306 | [Tamás Gálffy](https://github.com/elementbound) <sub>&#64;elementbound</sub> | **51** | 53 | <sub>Debrecen, Hungary</sub> |
-| 307 | [Balázs Kelemen](https://github.com/prampec) <sub>&#64;prampec</sub> | **51** | 25 | <sub>Hungary</sub> |
-| 308 | [zorg](https://github.com/zorggn) <sub>&#64;zorggn</sub> | **51** | 24 | <sub>Hungary</sub> |
-| 309 | [Vladimir Kobal](https://github.com/vlvkobal) <sub>&#64;vlvkobal</sub> | **51** | 3 | <sub>Budapest, Hungary</sub> |
-| 310 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
-| 311 | [Balló György](https://github.com/City-busz) <sub>&#64;City-busz</sub> | **50** | 367 | <sub>Budapest, Hungary</sub> |
-| 312 | [László Nemes](https://github.com/NemesLaszlo) <sub>&#64;NemesLaszlo</sub> | **50** | 102 | <sub>Budapest, Hungary</sub> |
+| 306 | [László Nemes](https://github.com/NemesLaszlo) <sub>&#64;NemesLaszlo</sub> | **51** | 102 | <sub>Budapest, Hungary</sub> |
+| 307 | [Tamás Gálffy](https://github.com/elementbound) <sub>&#64;elementbound</sub> | **51** | 53 | <sub>Debrecen, Hungary</sub> |
+| 308 | [Balázs Kelemen](https://github.com/prampec) <sub>&#64;prampec</sub> | **51** | 25 | <sub>Hungary</sub> |
+| 309 | [zorg](https://github.com/zorggn) <sub>&#64;zorggn</sub> | **51** | 24 | <sub>Hungary</sub> |
+| 310 | [Vladimir Kobal](https://github.com/vlvkobal) <sub>&#64;vlvkobal</sub> | **51** | 3 | <sub>Budapest, Hungary</sub> |
+| 311 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
+| 312 | [Balló György](https://github.com/City-busz) <sub>&#64;City-busz</sub> | **50** | 367 | <sub>Budapest, Hungary</sub> |
 | 313 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **50** | 37 | <sub>Budapest, Hungary</sub> |
 | 314 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **50** | 26 | <sub>Szeged, Hungary</sub> |
 | 315 | [Adam Bender](https://github.com/bendera) <sub>&#64;bendera</sub> | **50** | 25 | <sub>Budapest, Hungary</sub> |

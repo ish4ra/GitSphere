@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/DavisNT"><img src="https://avatars.githubusercontent.com/u/4958774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavisNT"><b>Dāvis Mošenkovs</b></a><br><sub>&#64;DavisNT</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">65</td>
 <td><sub>Rīga, Latvia</sub></td>
 </tr>
@@ -479,16 +479,16 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/aik099"><img src="https://avatars.githubusercontent.com/u/1277526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aik099"><b>Alex</b></a><br><sub>&#64;aik099</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">123</td>
+<td><a href="https://github.com/kagg-design"><img src="https://avatars.githubusercontent.com/u/28291450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kagg-design"><b>Igor at KAGG Design</b></a><br><sub>&#64;kagg-design</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">66</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/kagg-design"><img src="https://avatars.githubusercontent.com/u/28291450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kagg-design"><b>Igor at KAGG Design</b></a><br><sub>&#64;kagg-design</sub></td>
+<td><a href="https://github.com/aik099"><img src="https://avatars.githubusercontent.com/u/1277526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aik099"><b>Alex</b></a><br><sub>&#64;aik099</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">65</td>
+<td align="right">123</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
@@ -528,23 +528,23 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yarlson"><b>Yar Kravtsov</b></a><br><sub>&#64;yarlson</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">103</td>
-<td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/renat2985"><img src="https://avatars.githubusercontent.com/u/1230815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renat2985"><b>Renats K.</b></a><br><sub>&#64;renat2985</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">36</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/nickynick"><img src="https://avatars.githubusercontent.com/u/886155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickynick"><b>Nick Tymchenko</b></a><br><sub>&#64;nickynick</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">31</td>
+<td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/yarlson"><img src="https://avatars.githubusercontent.com/u/751584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yarlson"><b>Yar Kravtsov</b></a><br><sub>&#64;yarlson</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">103</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>

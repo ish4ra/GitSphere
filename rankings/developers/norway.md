@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -900,17 +900,17 @@
 | 258 | [Alfred Bratterud](https://github.com/alfreb) <sub>&#64;alfreb</sub> | **160** | 28 | <sub>Oslo, Norway</sub> |
 | 259 | [Mustafa Gezen](https://github.com/mstg) <sub>&#64;mstg</sub> | **159** | 95 | <sub>Oslo, Norway</sub> |
 | 260 | [Anders Olsen Sandvik](https://github.com/Andersos) <sub>&#64;Andersos</sub> | **159** | 76 | <sub>Norway</sub> |
-| 261 | [J. Gambill](https://github.com/Thumbone1) <sub>&#64;Thumbone1</sub> | **159** | 7 | <sub>American in Norway</sub> |
-| 262 | [Sverre Nystad](https://github.com/SverreNystad) <sub>&#64;SverreNystad</sub> | **158** | 75 | <sub>Norway</sub> |
+| 261 | [Sverre Nystad](https://github.com/SverreNystad) <sub>&#64;SverreNystad</sub> | **158** | 75 | <sub>Norway</sub> |
+| 262 | [J. Gambill](https://github.com/Thumbone1) <sub>&#64;Thumbone1</sub> | **158** | 7 | <sub>American in Norway</sub> |
 | 263 | [Peter](https://github.com/bolgebrygg) <sub>&#64;bolgebrygg</sub> | **157** | 10 | <sub>Norway</sub> |
 | 264 | [Knut Magnus Aasrud](https://github.com/kmaasrud) <sub>&#64;kmaasrud</sub> | **156** | 19 | <sub>Oslo, Norway</sub> |
-| 265 | [Frode Jensen](https://github.com/Pistus) <sub>&#64;Pistus</sub> | **156** | 17 | <sub>Oslo, Norway</sub> |
-| 266 | [Ole Fredrik Lie](https://github.com/olefredrik) <sub>&#64;olefredrik</sub> | **156** | 6 | <sub>Stavanger, Norway</sub> |
+| 265 | [Ole Fredrik Lie](https://github.com/olefredrik) <sub>&#64;olefredrik</sub> | **156** | 6 | <sub>Stavanger, Norway</sub> |
+| 266 | [Frode Jensen](https://github.com/Pistus) <sub>&#64;Pistus</sub> | **155** | 17 | <sub>Oslo, Norway</sub> |
 | 267 | [Rodrigo Vidal](https://github.com/rodrigovidal) <sub>&#64;rodrigovidal</sub> | **155** | 4 | <sub>Oslo, Norway</sub> |
-| 268 | [Fillipi](https://github.com/pfillipi) <sub>&#64;pfillipi</sub> | **154** | 51 | <sub>Oslo, Norway</sub> |
-| 269 | [Bernhard Richter](https://github.com/seesharper) <sub>&#64;seesharper</sub> | **151** | 183 | <sub>Norway</sub> |
-| 270 | [Semih Berge](https://github.com/SemihDurmus) <sub>&#64;SemihDurmus</sub> | **151** | 72 | <sub>Norge</sub> |
-| 271 | [Ben Sadeh](https://github.com/bensadeh) <sub>&#64;bensadeh</sub> | **151** | 11 | <sub>Oslo, Norway</sub> |
+| 268 | [Fillipi](https://github.com/pfillipi) <sub>&#64;pfillipi</sub> | **153** | 51 | <sub>Oslo, Norway</sub> |
+| 269 | [Ben Sadeh](https://github.com/bensadeh) <sub>&#64;bensadeh</sub> | **152** | 11 | <sub>Oslo, Norway</sub> |
+| 270 | [Bernhard Richter](https://github.com/seesharper) <sub>&#64;seesharper</sub> | **151** | 183 | <sub>Norway</sub> |
+| 271 | [Semih Berge](https://github.com/SemihDurmus) <sub>&#64;SemihDurmus</sub> | **151** | 72 | <sub>Norge</sub> |
 | 272 | [Jo Kristian Bergum](https://github.com/jobergum) <sub>&#64;jobergum</sub> | **151** | 8 | <sub>Trondheim</sub> |
 | 273 | [Tor Hveem](https://github.com/torhve) <sub>&#64;torhve</sub> | **150** | 69 | <sub>Norway</sub> |
 | 274 | [Mårten Rånge](https://github.com/mrange) <sub>&#64;mrange</sub> | **149** | 198 | <sub>Norway</sub> |

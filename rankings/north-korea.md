@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 567</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 567</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/Wristkey"><b>0x4f53/Wristkey</b></a><br><sub>A free and open-source 2FA app for smartwatches.</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">21</td>
+<td align="right"><b>227</b></td>
+<td align="right">22</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | Java | 6 | █▊ | 34 | #36 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | C | 5 | █▌ | 20 | #49 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
-| Kotlin | 3 | ▉ | 267 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
+| Kotlin | 3 | ▉ | 268 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
 | Rust | 3 | ▉ | 134 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
 | TypeScript | 3 | ▉ | 85 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |

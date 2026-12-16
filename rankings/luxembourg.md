@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,16 +521,16 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">46</td>
+<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">31</td>
+<td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/A7med7x7"><img src="https://avatars.githubusercontent.com/u/95593096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7med7x7"><b>Ahmed Alghali</b></a><br><sub>&#64;A7med7x7</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">44</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/lioncarnes"><img src="https://avatars.githubusercontent.com/u/201207048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lioncarnes"><b>Mert Can Ozdemir</b></a><br><sub>&#64;lioncarnes</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">4</td>
 <td><sub>Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/A7med7x7"><img src="https://avatars.githubusercontent.com/u/95593096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7med7x7"><b>Ahmed Alghali</b></a><br><sub>&#64;A7med7x7</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">44</td>
-<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -807,7 +807,7 @@
 | 173 | [Mohammed Haddad](https://github.com/megomars) <sub>&#64;megomars</sub> | **11** | 69 | <sub>Qatar</sub> |
 | 174 | [Med Zarroug](https://github.com/MedZed) <sub>&#64;MedZed</sub> | **11** | 67 | <sub>Qatar</sub> |
 | 175 | [Abrar74774](https://github.com/Abrar74774) <sub>&#64;Abrar74774</sub> | **11** | 48 | <sub>Qatar</sub> |
-| 176 | [Mohamed Hossam](https://github.com/mohamedhossam237) <sub>&#64;mohamedhossam237</sub> | **11** | 47 | <sub>Qatar</sub> |
+| 176 | [Mohamed Hossam](https://github.com/mohamedhossam237) <sub>&#64;mohamedhossam237</sub> | **11** | 48 | <sub>Qatar</sub> |
 | 177 | [Rabiul Islam](https://github.com/rabiul-ai) <sub>&#64;rabiul-ai</sub> | **11** | 31 | <sub>Doha, Qatar</sub> |
 | 178 | [Rafaa Ahmed](https://github.com/rafaesam) <sub>&#64;rafaesam</sub> | **11** | 24 | <sub>Doha, Qatar</sub> |
 | 179 | [Mohamed Ahmed](https://github.com/radw4nn) <sub>&#64;radw4nn</sub> | **11** | 22 | <sub>Qatar</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,338 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

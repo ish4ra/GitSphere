@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-10T18:17:26.768Z",
 "terms": {"count":132,"fingerprint":"132:725164f9"},
-"termIndex": 14,
+"termIndex": 16,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Mary","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T10:20:32.511Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":48,"accounts":1143},
-"updatedAt": "2026-12-16T07:32:28.658Z"
+"stats": {"requests":54,"pages":54,"accounts":1248},
+"updatedAt": "2026-12-16T10:20:32.511Z"
 }
