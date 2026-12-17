@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -931,12 +931,12 @@
 | 289 | [Ro&#39;aa Fathi](https://github.com/rFathi03) <sub>&#64;rFathi03</sub> | **50** | 21 | <sub>Riyadh, Saudi Arabia</sub> |
 | 290 | [Alsaif يزيد](https://github.com/YazeedAlsaif) <sub>&#64;YazeedAlsaif</sub> | **50** | 14 | <sub>Saudi Arabia, Riyadh.</sub> |
 | 291 | [Modar M. Alfadly](https://github.com/xmodar) <sub>&#64;xmodar</sub> | **50** | 11 | <sub>Riyadh, Saudi Arabia</sub> |
-| 292 | [Mohammad Amir Jamil](https://github.com/amirjamil90) <sub>&#64;amirjamil90</sub> | **49** | 64 | <sub>Riyadh,Saudi Arabia</sub> |
-| 293 | [Najd Alsughaiyer](https://github.com/plateauh) <sub>&#64;plateauh</sub> | **49** | 56 | <sub>Riyadh, Saudi Arabia</sub> |
-| 294 | [Mashaan](https://github.com/mashaan14) <sub>&#64;mashaan14</sub> | **49** | 34 | <sub>Riyadh, Saudi Arabia</sub> |
-| 295 | [TABISH AYUB RAZA](https://github.com/Tabisharaza) <sub>&#64;Tabisharaza</sub> | **49** | 21 | <sub>Saudi Arabia</sub> |
-| 296 | [Lama](https://github.com/lamoboos223) <sub>&#64;lamoboos223</sub> | **48** | 88 | <sub>Saudi Arabia</sub> |
-| 297 | [Ahmed omar](https://github.com/Ahmedomarpro) <sub>&#64;Ahmedomarpro</sub> | **48** | 69 | <sub>Riyadh, Saudi Arabia</sub> |
+| 292 | [Najd Alsughaiyer](https://github.com/plateauh) <sub>&#64;plateauh</sub> | **49** | 56 | <sub>Riyadh, Saudi Arabia</sub> |
+| 293 | [Mashaan](https://github.com/mashaan14) <sub>&#64;mashaan14</sub> | **49** | 34 | <sub>Riyadh, Saudi Arabia</sub> |
+| 294 | [TABISH AYUB RAZA](https://github.com/Tabisharaza) <sub>&#64;Tabisharaza</sub> | **49** | 21 | <sub>Saudi Arabia</sub> |
+| 295 | [Lama](https://github.com/lamoboos223) <sub>&#64;lamoboos223</sub> | **48** | 88 | <sub>Saudi Arabia</sub> |
+| 296 | [Ahmed omar](https://github.com/Ahmedomarpro) <sub>&#64;Ahmedomarpro</sub> | **48** | 69 | <sub>Riyadh, Saudi Arabia</sub> |
+| 297 | [Mohammad Amir Jamil](https://github.com/amirjamil90) <sub>&#64;amirjamil90</sub> | **48** | 64 | <sub>Riyadh,Saudi Arabia</sub> |
 | 298 | [Younes Alturkey](https://github.com/younes-alturkey) <sub>&#64;younes-alturkey</sub> | **48** | 52 | <sub>Saudi Arabia</sub> |
 | 299 | [Amr Ez Eldin Elsayed Rashed](https://github.com/amrrashed) <sub>&#64;amrrashed</sub> | **48** | 41 | <sub>saudi arabia</sub> |
 | 300 | [Mohammad Albuainain](https://github.com/DevMohammad-SA) <sub>&#64;DevMohammad-SA</sub> | **48** | 25 | <sub>Saudi Arabia</sub> |
@@ -1467,7 +1467,7 @@
 | 809 | [Ali Baljehar](https://github.com/Alibaljehar) <sub>&#64;Alibaljehar</sub> | **18** | 90 | <sub>Saudi Arabia, Khobar</sub> |
 | 810 | [ahmed tharwat](https://github.com/ahmedevcode) <sub>&#64;ahmedevcode</sub> | **18** | 85 | <sub>Saudi Arabia</sub> |
 | 811 | [Badusha p](https://github.com/badusha6555) <sub>&#64;badusha6555</sub> | **18** | 68 | <sub>Riyadh,Saudi Arabia</sub> |
-| 812 | [Dius Montenegro](https://github.com/DiusMontenegro) <sub>&#64;DiusMontenegro</sub> | **18** | 64 | <sub>Riyadh, Saudi Arabia</sub> |
+| 812 | [Dius Montenegro](https://github.com/DiusMontenegro) <sub>&#64;DiusMontenegro</sub> | **18** | 65 | <sub>Riyadh, Saudi Arabia</sub> |
 | 813 | [Abdullah Al Attas](https://github.com/i4pg) <sub>&#64;i4pg</sub> | **18** | 63 | <sub>Riyadh</sub> |
 | 814 | [Muhannad Ibrahim](https://github.com/muhannad-ibrahim) <sub>&#64;muhannad-ibrahim</sub> | **18** | 59 | <sub>Jeddah, Saudi Arabia</sub> |
 | 815 | [Meshal Alfaisal](https://github.com/meshal236) <sub>&#64;meshal236</sub> | **18** | 57 | <sub>Saudi Arabia</sub> |

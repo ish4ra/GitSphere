@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1397,7 +1397,7 @@
 | 747 | [Konstantinos Passadis &#124; Azure MVP &#124; MCT](https://github.com/passadis) <sub>&#64;passadis</sub> | **39** | 83 | <sub>Athens, Greece</sub> |
 | 748 | [Antonis Stellas](https://github.com/AntonisCSt) <sub>&#64;AntonisCSt</sub> | **39** | 73 | <sub>Athens, Greece</sub> |
 | 749 | [Giannis Athanasiou](https://github.com/John-Atha) <sub>&#64;John-Atha</sub> | **39** | 61 | <sub>Athens, Greece</sub> |
-| 750 | [Alex](https://github.com/Rekkonnect) <sub>&#64;Rekkonnect</sub> | **39** | 59 | <sub>Kalamaria, Greece</sub> |
+| 750 | [Alex](https://github.com/Rekkonnect) <sub>&#64;Rekkonnect</sub> | **39** | 60 | <sub>Kalamaria, Greece</sub> |
 
 </details>
 
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,855 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 1,889 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,24 +619,24 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">38</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/JosephASG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephASG/codrops-cinematic-scroll-animations"><b>JosephASG/codrops-cinematic-scroll-animations</b></a><br><sub>Cinematic 3D Scroll Experiences with GSAP</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/TheLeoP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLeoP/powershell.nvim"><b>TheLeoP/powershell.nvim</b></a><br><sub>First class powershell editor integration into Neovim</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">6</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">38</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -750,7 +750,7 @@
 | Objective-C | 1 | ▋ | 209 | #36 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
 | Vim Script | 1 | ▋ | 209 | #37 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | TeX | 1 | ▋ | 140 | #60 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
-| Lua | 1 | ▋ | 87 | #87 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
+| Lua | 1 | ▋ | 87 | #88 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
 | HTML | 1 | ▋ | 80 | #92 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
 | Makefile | 1 | ▋ | 77 | #93 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
 

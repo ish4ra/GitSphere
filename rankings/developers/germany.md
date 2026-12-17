@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/ines"><img src="https://avatars.githubusercontent.com/u/13643239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ines"><b>Ines Montani</b></a><br><sub>&#64;ines</sub></td>
-<td align="right"><b>4,082</b></td>
+<td align="right"><b>4,081</b></td>
 <td align="right">19</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>3,947</b></td>
+<td align="right"><b>3,948</b></td>
 <td align="right">102</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/nisrulz"><img src="https://avatars.githubusercontent.com/u/2096087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisrulz"><b>Nishant Srivastava</b></a><br><sub>&#64;nisrulz</sub></td>
-<td align="right"><b>2,557</b></td>
+<td align="right"><b>2,558</b></td>
 <td align="right">99</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -1308,7 +1308,7 @@
 | 658 | [Airtower](https://github.com/airtower-luna) <sub>&#64;airtower-luna</sub> | **484** | 52 | <sub>Germany</sub> |
 | 659 | [Nafi Müftüoglu](https://github.com/M-Nafi) <sub>&#64;M-Nafi</sub> | **484** | 29 | <sub>Germany - Bremen</sub> |
 | 660 | [Alejandro Saucedo](https://github.com/axsaucedo) <sub>&#64;axsaucedo</sub> | **483** | 251 | <sub>Berlin, Germany</sub> |
-| 661 | [Adrian Sieber](https://github.com/ad-si) <sub>&#64;ad-si</sub> | **482** | 217 | <sub>Frankfurt am Main</sub> |
+| 661 | [Adrian Sieber](https://github.com/ad-si) <sub>&#64;ad-si</sub> | **483** | 217 | <sub>Frankfurt am Main</sub> |
 | 662 | [Clemens Vasters](https://github.com/clemensv) <sub>&#64;clemensv</sub> | **482** | 109 | <sub>Viersen, Germany</sub> |
 | 663 | [Sasha Denisov](https://github.com/DenisovAV) <sub>&#64;DenisovAV</sub> | **481** | 80 | <sub>Berlin, Germany</sub> |
 | 664 | [Eugene W Myers Jr](https://github.com/thegenemyers) <sub>&#64;thegenemyers</sub> | **481** | 19 | <sub>Dresden, Germany</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,141 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,142 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sake92"><b>Sakib Hadžiavdić</b></a><br><sub>&#64;sake92</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><sub>Sarajevo, Bosnia</sub></td>
 </tr>
 <tr>

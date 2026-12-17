@@ -5,7 +5,7 @@
 "country": {"code":"AU","name":"Australia","slug":"australia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":154,"candidates":2068,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":124,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":154,"candidates":2070,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":124,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU5NDg5MzQ=","login":"nicknochnack","name":"Nicholas Renotte","url":"https://github.com/nicknochnack","avatarUrl":"https://avatars.githubusercontent.com/u/5948934?s=80&v=4","followers":13157,"publicRepos":221,"location":"Sydney, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjE0NzUyOTA=","login":"TheCherno","name":"Yan Chernikov","url":"https://github.com/TheCherno","avatarUrl":"https://avatars.githubusercontent.com/u/1475290?s=80&v=4","followers":13125,"publicRepos":38,"location":"Melbourne, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -15,7 +15,7 @@
   {"rank":6,"id":"MDQ6VXNlcjg0NTY2MzM=","login":"jesseduffield","name":"Jesse Duffield","url":"https://github.com/jesseduffield","avatarUrl":"https://avatars.githubusercontent.com/u/8456633?s=80&v=4","followers":7099,"publicRepos":63,"location":"Melbourne","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":7,"id":"MDQ6VXNlcjcxNzE=","login":"davecheney","name":"Dave Cheney","url":"https://github.com/davecheney","avatarUrl":"https://avatars.githubusercontent.com/u/7171?s=80&v=4","followers":6969,"publicRepos":189,"location":"Sydney, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":8,"id":"MDQ6VXNlcjc0Mzg1","login":"rstacruz","name":"Rico Sta. Cruz","url":"https://github.com/rstacruz","avatarUrl":"https://avatars.githubusercontent.com/u/74385?s=80&v=4","followers":6739,"publicRepos":604,"location":"Melbourne, AU","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-17"},
-  {"rank":9,"id":"MDQ6VXNlcjc4NTMxNw==","login":"cornflourblue","name":"Jason Watmore","url":"https://github.com/cornflourblue","avatarUrl":"https://avatars.githubusercontent.com/u/785317?s=80&v=4","followers":6694,"publicRepos":187,"location":"Sydney Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":9,"id":"MDQ6VXNlcjc4NTMxNw==","login":"cornflourblue","name":"Jason Watmore","url":"https://github.com/cornflourblue","avatarUrl":"https://avatars.githubusercontent.com/u/785317?s=80&v=4","followers":6693,"publicRepos":187,"location":"Sydney Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":10,"id":"MDQ6VXNlcjE5ODgzMjE=","login":"jasontaylordev","name":"Jason Taylor","url":"https://github.com/jasontaylordev","avatarUrl":"https://avatars.githubusercontent.com/u/1988321?s=80&v=4","followers":6655,"publicRepos":54,"location":"Brisbane, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":11,"id":"MDQ6VXNlcjE1MjI2MDI5","login":"acantril","name":"Adrian Cantrill","url":"https://github.com/acantril","avatarUrl":"https://avatars.githubusercontent.com/u/15226029?s=80&v=4","followers":5269,"publicRepos":22,"location":"Brisbane","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":12,"id":"MDQ6VXNlcjg3MjMxMA==","login":"JedWatson","name":"Jed Watson","url":"https://github.com/JedWatson","avatarUrl":"https://avatars.githubusercontent.com/u/872310?s=80&v=4","followers":4685,"publicRepos":100,"location":"Sydney","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg1NTQ1MjE=","login":"davidobrien1985","name":"David O'Brien","url":"https://github.com/davidobrien1985","avatarUrl":"https://avatars.githubusercontent.com/u/8554521?s=80&v=4","followers":154,"publicRepos":83,"location":"Melbourne / Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjMxNDQ2Mw==","login":"davidsansome","name":"David Sansome","url":"https://github.com/davidsansome","avatarUrl":"https://avatars.githubusercontent.com/u/314463?s=80&v=4","followers":154,"publicRepos":70,"location":"Sydney, Australia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "6a91dc8e062d5209",
-"updatedAt": "2026-12-17T21:07:47.117Z",
+"contentHash": "070506e283466d14",
+"updatedAt": "2026-12-17T21:49:13.215Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-17T21:07:47.117Z"
+"generatedAt": "2026-12-17T21:49:13.215Z"
 }

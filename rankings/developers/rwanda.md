@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -452,23 +452,23 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/elyse502"><img src="https://avatars.githubusercontent.com/u/125453474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyse502"><b>Elysée NIYIBIZI</b></a><br><sub>&#64;elyse502</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">145</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">16</td>
+<td><sub>rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/Celia-joy"><img src="https://avatars.githubusercontent.com/u/238556803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celia-joy"><b>Celia Joy</b></a><br><sub>&#64;Celia-joy</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">34</td>
 <td><sub>Huye/Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">16</td>
-<td><sub>rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1105,25 +1105,25 @@
 | 463 | [Glen Miracle](https://github.com/glenmiracle18) <sub>&#64;glenmiracle18</sub> | **24** | 137 | <sub>Rwanda</sub> |
 | 464 | [Isite Yves](https://github.com/IsiteYves) <sub>&#64;IsiteYves</sub> | **24** | 104 | <sub>Rwanda, Kigali City</sub> |
 | 465 | [Ncuti Xavier](https://github.com/ncutixavier) <sub>&#64;ncutixavier</sub> | **24** | 87 | <sub>Kigali, Rwanda</sub> |
-| 466 | [Egide Harerimana](https://github.com/degide) <sub>&#64;degide</sub> | **24** | 83 | <sub>Kigali, Rwanda</sub> |
-| 467 | [Ange Karara Mbabazi](https://github.com/Angekarara) <sub>&#64;Angekarara</sub> | **24** | 81 | <sub>Kigali, Rwanda</sub> |
-| 468 | [Maurice Murangwa](https://github.com/Morrism1) <sub>&#64;Morrism1</sub> | **24** | 77 | <sub>Kigali, Rwanda</sub> |
-| 469 | [Veda](https://github.com/VedaDom) <sub>&#64;VedaDom</sub> | **24** | 76 | <sub>Rwanda-Kigali</sub> |
-| 470 | [Eddy Nzobarinda](https://github.com/Eddy-dashner) <sub>&#64;Eddy-dashner</sub> | **24** | 61 | <sub>Rwanda, Kigali</sub> |
-| 471 | [Kirenga Martial](https://github.com/kirengamartial) <sub>&#64;kirengamartial</sub> | **24** | 56 | <sub>Kigali-Rwanda</sub> |
-| 472 | [Cynthia Aimée](https://github.com/CynthiaUmuhire) <sub>&#64;CynthiaUmuhire</sub> | **24** | 52 | <sub>Kigali, Rwanda</sub> |
-| 473 | [Sabato](https://github.com/sabatohura) <sub>&#64;sabatohura</sub> | **24** | 38 | <sub>Rwanda</sub> |
-| 474 | [Ogochukwu GloriaMary Nwanochiri](https://github.com/MaryGloria01) <sub>&#64;MaryGloria01</sub> | **24** | 33 | <sub>Kigali, Rwanda.</sub> |
-| 475 | [Kiyingi Edrine](https://github.com/Eddy-xzax) <sub>&#64;Eddy-xzax</sub> | **24** | 19 | <sub>Kigali Rwanda</sub> |
-| 476 | [Elie Kwizera](https://github.com/ElieKwizera) <sub>&#64;ElieKwizera</sub> | **24** | 19 | <sub>Kigali, Rwanda</sub> |
-| 477 | [Moayad Elamin](https://github.com/moayad-hsn) <sub>&#64;moayad-hsn</sub> | **24** | 19 | <sub>Kigali, Rwanda</sub> |
-| 478 | [ivan](https://github.com/dripton-art) <sub>&#64;dripton-art</sub> | **24** | 12 | <sub>Kigali Rwanda</sub> |
-| 479 | [Niyonshuti Olivier](https://github.com/Olivierolivis) <sub>&#64;Olivierolivis</sub> | **24** | 11 | <sub>Kigali Rwanda</sub> |
-| 480 | [Rushimabahizi Omar](https://github.com/RushimabahiziO) <sub>&#64;RushimabahiziO</sub> | **24** | 2 | <sub>Rwanda</sub> |
-| 481 | [Tamunotonye Briggs](https://github.com/TammyBriggs) <sub>&#64;TammyBriggs</sub> | **23** | 140 | <sub>Kigali, Rwanda</sub> |
-| 482 | [KALISA INEZA Giovanni](https://github.com/parallax-kal) <sub>&#64;parallax-kal</sub> | **23** | 97 | <sub>Rwanda</sub> |
-| 483 | [Sewase Angel](https://github.com/Angelosewase) <sub>&#64;Angelosewase</sub> | **23** | 91 | <sub>Kigali,Rwanda</sub> |
-| 484 | [Ndahiroloicke](https://github.com/Ndahiroloicke) <sub>&#64;Ndahiroloicke</sub> | **23** | 86 | <sub>Rwanda, Kigali</sub> |
+| 466 | [Ndahiroloicke](https://github.com/Ndahiroloicke) <sub>&#64;Ndahiroloicke</sub> | **24** | 86 | <sub>Rwanda, Kigali</sub> |
+| 467 | [Egide Harerimana](https://github.com/degide) <sub>&#64;degide</sub> | **24** | 83 | <sub>Kigali, Rwanda</sub> |
+| 468 | [Ange Karara Mbabazi](https://github.com/Angekarara) <sub>&#64;Angekarara</sub> | **24** | 81 | <sub>Kigali, Rwanda</sub> |
+| 469 | [Maurice Murangwa](https://github.com/Morrism1) <sub>&#64;Morrism1</sub> | **24** | 77 | <sub>Kigali, Rwanda</sub> |
+| 470 | [Veda](https://github.com/VedaDom) <sub>&#64;VedaDom</sub> | **24** | 76 | <sub>Rwanda-Kigali</sub> |
+| 471 | [Eddy Nzobarinda](https://github.com/Eddy-dashner) <sub>&#64;Eddy-dashner</sub> | **24** | 61 | <sub>Rwanda, Kigali</sub> |
+| 472 | [Kirenga Martial](https://github.com/kirengamartial) <sub>&#64;kirengamartial</sub> | **24** | 56 | <sub>Kigali-Rwanda</sub> |
+| 473 | [Cynthia Aimée](https://github.com/CynthiaUmuhire) <sub>&#64;CynthiaUmuhire</sub> | **24** | 52 | <sub>Kigali, Rwanda</sub> |
+| 474 | [Sabato](https://github.com/sabatohura) <sub>&#64;sabatohura</sub> | **24** | 38 | <sub>Rwanda</sub> |
+| 475 | [Ogochukwu GloriaMary Nwanochiri](https://github.com/MaryGloria01) <sub>&#64;MaryGloria01</sub> | **24** | 33 | <sub>Kigali, Rwanda.</sub> |
+| 476 | [Kiyingi Edrine](https://github.com/Eddy-xzax) <sub>&#64;Eddy-xzax</sub> | **24** | 19 | <sub>Kigali Rwanda</sub> |
+| 477 | [Elie Kwizera](https://github.com/ElieKwizera) <sub>&#64;ElieKwizera</sub> | **24** | 19 | <sub>Kigali, Rwanda</sub> |
+| 478 | [Moayad Elamin](https://github.com/moayad-hsn) <sub>&#64;moayad-hsn</sub> | **24** | 19 | <sub>Kigali, Rwanda</sub> |
+| 479 | [ivan](https://github.com/dripton-art) <sub>&#64;dripton-art</sub> | **24** | 12 | <sub>Kigali Rwanda</sub> |
+| 480 | [Niyonshuti Olivier](https://github.com/Olivierolivis) <sub>&#64;Olivierolivis</sub> | **24** | 11 | <sub>Kigali Rwanda</sub> |
+| 481 | [Rushimabahizi Omar](https://github.com/RushimabahiziO) <sub>&#64;RushimabahiziO</sub> | **24** | 2 | <sub>Rwanda</sub> |
+| 482 | [Tamunotonye Briggs](https://github.com/TammyBriggs) <sub>&#64;TammyBriggs</sub> | **23** | 140 | <sub>Kigali, Rwanda</sub> |
+| 483 | [KALISA INEZA Giovanni](https://github.com/parallax-kal) <sub>&#64;parallax-kal</sub> | **23** | 97 | <sub>Rwanda</sub> |
+| 484 | [Sewase Angel](https://github.com/Angelosewase) <sub>&#64;Angelosewase</sub> | **23** | 91 | <sub>Kigali,Rwanda</sub> |
 | 485 | [Sam Olubode](https://github.com/samolubode) <sub>&#64;samolubode</sub> | **23** | 83 | <sub>Kigali, Rwanda</sub> |
 | 486 | [NIYUBAHWE Annick](https://github.com/annick975) <sub>&#64;annick975</sub> | **23** | 76 | <sub>Kigali, Rwanda</sub> |
 | 487 | [Fabrice NKURUNZIZA](https://github.com/Nkurunzizagashati) <sub>&#64;Nkurunzizagashati</sub> | **23** | 67 | <sub>Rwanda</sub> |

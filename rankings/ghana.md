@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/paadevelopments.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paadevelopments/material_3_expressive"><b>paadevelopments/material&#95;3&#95;expressive</b></a><br><sub>A faithful, dependency-light Flutter implementation of the Material 3 (https://m3.material.io/components) Expressive co…</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 41 stars; 150 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

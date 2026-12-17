@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">164</td>
-<td><sub>Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/mvarnagiris"><img src="https://avatars.githubusercontent.com/u/1196127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvarnagiris"><b>Mantas Varnagiris</b></a><br><sub>&#64;mvarnagiris</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">29</td>
 <td><sub>Vilnius, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">164</td>
+<td><sub>Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -774,12 +774,12 @@
 | 140 | [Tadeuš Varnas](https://github.com/varnastadeus) <sub>&#64;varnastadeus</sub> | **54** | 7 | <sub>Vilnius, Lithuania</sub> |
 | 141 | [Lukas Liesis](https://github.com/liesislukas) <sub>&#64;liesislukas</sub> | **53** | 112 | <sub>Lithuania</sub> |
 | 142 | [Vytautas Jakutis](https://github.com/jakutis) <sub>&#64;jakutis</sub> | **53** | 92 | <sub>Vilnius, Lithuania</sub> |
-| 143 | [Karina](https://github.com/karina-klinkeviciute) <sub>&#64;karina-klinkeviciute</sub> | **53** | 47 | <sub>Kaunas, Lithuania</sub> |
-| 144 | [Mantas Vilčinskas](https://github.com/mistermantas) <sub>&#64;mistermantas</sub> | **53** | 22 | <sub>Lithuania</sub> |
-| 145 | [Paulius](https://github.com/pauliax) <sub>&#64;pauliax</sub> | **53** | 19 | <sub>Lithuania</sub> |
-| 146 | [Saulius Žemaitaitis](https://github.com/frgtn) <sub>&#64;frgtn</sub> | **53** | 4 | <sub>Vilnius, Lithuania</sub> |
-| 147 | [Karolis Vyčius](https://github.com/vycius) <sub>&#64;vycius</sub> | **52** | 74 | <sub>Vilnius, Lithuania</sub> |
-| 148 | [Valmantas Palikša](https://github.com/walmis) <sub>&#64;walmis</sub> | **52** | 66 | <sub>Lithuania</sub> |
+| 143 | [Mantas Vilčinskas](https://github.com/mistermantas) <sub>&#64;mistermantas</sub> | **53** | 22 | <sub>Lithuania</sub> |
+| 144 | [Paulius](https://github.com/pauliax) <sub>&#64;pauliax</sub> | **53** | 19 | <sub>Lithuania</sub> |
+| 145 | [Saulius Žemaitaitis](https://github.com/frgtn) <sub>&#64;frgtn</sub> | **53** | 4 | <sub>Vilnius, Lithuania</sub> |
+| 146 | [Karolis Vyčius](https://github.com/vycius) <sub>&#64;vycius</sub> | **52** | 74 | <sub>Vilnius, Lithuania</sub> |
+| 147 | [Valmantas Palikša](https://github.com/walmis) <sub>&#64;walmis</sub> | **52** | 66 | <sub>Lithuania</sub> |
+| 148 | [Karina](https://github.com/karina-klinkeviciute) <sub>&#64;karina-klinkeviciute</sub> | **52** | 47 | <sub>Kaunas, Lithuania</sub> |
 | 149 | [Giedrius Rimkus](https://github.com/giedriusr) <sub>&#64;giedriusr</sub> | **52** | 36 | <sub>Vilnius, Lithuania</sub> |
 | 150 | [Tautvydas](https://github.com/fosron) <sub>&#64;fosron</sub> | **52** | 16 | <sub>Klaipeda, Lithuania</sub> |
 | 151 | [Alvydas Poškevičius](https://github.com/alvyxaz) <sub>&#64;alvyxaz</sub> | **52** | 8 | <sub>Lithuania</sub> |

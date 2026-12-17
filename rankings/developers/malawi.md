@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,22 +157,22 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/amusukwa"><img src="https://avatars.githubusercontent.com/u/30260269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusukwa"><b>Alice</b></a><br><sub>&#64;amusukwa</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">49</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/g1ftmkyelu"><img src="https://avatars.githubusercontent.com/u/62421300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g1ftmkyelu"><b>codemaestro🚀</b></a><br><sub>&#64;g1ftmkyelu</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">4</td>
 <td><sub>🇲🇼 Malawi</sub></td>
 </tr>
 <tr>
+<td align="right">21</td>
+<td><a href="https://github.com/amusukwa"><img src="https://avatars.githubusercontent.com/u/30260269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusukwa"><b>Alice</b></a><br><sub>&#64;amusukwa</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">49</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/chikondikamwendo"><img src="https://avatars.githubusercontent.com/u/68282071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chikondikamwendo"><b>Chikondi Kamwendo</b></a><br><sub>&#64;chikondikamwendo</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">6</td>
 <td><sub>Malawi</sub></td>
 </tr>

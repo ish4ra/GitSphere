@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **963** | 122 | <sub>Leiden, Netherlands</sub> |
+| 101 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **964** | 122 | <sub>Leiden, Netherlands</sub> |
 | 102 | [Alexander Overvoorde](https://github.com/Overv) <sub>&#64;Overv</sub> | **949** | 38 | <sub>Delft, The Netherlands</sub> |
 | 103 | [Hein Rutjes](https://github.com/IjzerenHein) <sub>&#64;IjzerenHein</sub> | **947** | 171 | <sub>The Netherlands</sub> |
 | 104 | [Adewale Abati](https://github.com/acekyd) <sub>&#64;acekyd</sub> | **934** | 165 | <sub>Amsterdam, Netherlands</sub> |
@@ -853,7 +853,7 @@
 | 219 | [Diego Rojas](https://github.com/thediegorojas) <sub>&#64;thediegorojas</sub> | **483** | 10 | <sub>Netherlands</sub> |
 | 220 | [Angga Dwi Arifandi](https://github.com/blackmenthor) <sub>&#64;blackmenthor</sub> | **482** | 133 | <sub>Utrecht, Netherlands</sub> |
 | 221 | [Tony Garnock-Jones](https://github.com/tonyg) <sub>&#64;tonyg</sub> | **476** | 101 | <sub>Maastricht, Netherlands</sub> |
-| 222 | [Arnout Engelen](https://github.com/raboof) <sub>&#64;raboof</sub> | **474** | 805 | <sub>Deventer, NL</sub> |
+| 222 | [Arnout Engelen](https://github.com/raboof) <sub>&#64;raboof</sub> | **475** | 805 | <sub>Deventer, NL</sub> |
 | 223 | [Ernest Micklei](https://github.com/emicklei) <sub>&#64;emicklei</sub> | **474** | 173 | <sub>Netherlands</sub> |
 | 224 | [diversenok](https://github.com/diversenok) <sub>&#64;diversenok</sub> | **472** | 26 | <sub>The Netherlands</sub> |
 | 225 | [Coşkun Taşdemir](https://github.com/ctasdemir) <sub>&#64;ctasdemir</sub> | **472** | 17 | <sub>Netherlands</sub> |

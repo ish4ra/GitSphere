@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -823,7 +823,7 @@
 | 189 | [Hryhorii (Grig) Avcharov](https://github.com/Avcharov) <sub>&#64;Avcharov</sub> | **17** | 30 | <sub>Malta</sub> |
 | 190 | [Pawlu Frendo](https://github.com/pfrendo) <sub>&#64;pfrendo</sub> | **17** | 26 | <sub>Malta</sub> |
 | 191 | [Kemal Ünal](https://github.com/kemalunal) <sub>&#64;kemalunal</sub> | **17** | 24 | <sub>Malta</sub> |
-| 192 | [Mohamed Ben Nouba](https://github.com/mohamed-benoba) <sub>&#64;mohamed-benoba</sub> | **17** | 21 | <sub>Malta</sub> |
+| 192 | [Mohamed Ben Nouba](https://github.com/mohamed-benoba) <sub>&#64;mohamed-benoba</sub> | **17** | 22 | <sub>Malta</sub> |
 | 193 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **17** | 18 | <sub>Malta</sub> |
 | 194 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **17** | 5 | <sub>Malta</sub> |
 | 195 | [Ian Jamieson](https://github.com/jimjamdev) <sub>&#64;jimjamdev</sub> | **16** | 66 | <sub>Malta</sub> |

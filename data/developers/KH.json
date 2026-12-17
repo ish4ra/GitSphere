@@ -5,7 +5,7 @@
 "country": {"code":"KH","name":"Cambodia","slug":"cambodia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":1511,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":1584,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU4MjQ1OTI2","login":"DJ-Raven","name":"Raven Laing","url":"https://github.com/DJ-Raven","avatarUrl":"https://avatars.githubusercontent.com/u/58245926?s=80&v=4","followers":1208,"publicRepos":178,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjUyMjMyNTc5","login":"Chensokheng","name":"Chensokheng","url":"https://github.com/Chensokheng","avatarUrl":"https://avatars.githubusercontent.com/u/52232579?s=80&v=4","followers":965,"publicRepos":129,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -483,7 +483,7 @@
   {"rank":474,"id":"MDQ6VXNlcjI4Nzg3Nzc0","login":"DaveatCor","name":"Daveat Corn","url":"https://github.com/DaveatCor","avatarUrl":"https://avatars.githubusercontent.com/u/28787774?s=80&v=4","followers":9,"publicRepos":63,"location":"Phnom penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":475,"id":"U_kgDOCiOBDA","login":"UmLyrithyreach","name":"អ៊ុំ លីរិទ្ធិរាជ","url":"https://github.com/UmLyrithyreach","avatarUrl":"https://avatars.githubusercontent.com/u/170098956?s=80&v=4","followers":9,"publicRepos":63,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":476,"id":"MDQ6VXNlcjc3MTM0NA==","login":"kuyseng","name":"Kuyseng CHHOEUN","url":"https://github.com/kuyseng","avatarUrl":"https://avatars.githubusercontent.com/u/771344?s=80&v=4","followers":9,"publicRepos":61,"location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":477,"id":"U_kgDOC45tNg","login":"Ratanak123456","name":"Ratanak Saren","url":"https://github.com/Ratanak123456","avatarUrl":"https://avatars.githubusercontent.com/u/193883446?s=80&v=4","followers":9,"publicRepos":58,"location":"Phnom-penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":477,"id":"U_kgDOC45tNg","login":"Ratanak123456","name":"Ratanak Saren","url":"https://github.com/Ratanak123456","avatarUrl":"https://avatars.githubusercontent.com/u/193883446?s=80&v=4","followers":9,"publicRepos":58,"location":"Phnom-penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":478,"id":"U_kgDOCaSyMA","login":"PromSereyreaksa","name":"Prom Sereyreaksa","url":"https://github.com/PromSereyreaksa","avatarUrl":"https://avatars.githubusercontent.com/u/161788464?s=80&v=4","followers":9,"publicRepos":56,"location":"Cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":479,"id":"MDQ6VXNlcjgwOTU5MDcx","login":"HoeunPichet","name":"Hoeun Pichet","url":"https://github.com/HoeunPichet","avatarUrl":"https://avatars.githubusercontent.com/u/80959071?s=80&v=4","followers":9,"publicRepos":55,"location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":480,"id":"U_kgDOCO_Mog","login":"Smey09","name":"Reaksmey","url":"https://github.com/Smey09","avatarUrl":"https://avatars.githubusercontent.com/u/149933218?s=80&v=4","followers":9,"publicRepos":55,"location":"Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBflIaQ","login":"rithymeth","name":null,"url":"https://github.com/rithymeth","avatarUrl":"https://avatars.githubusercontent.com/u/100223081?s=80&v=4","followers":3,"publicRepos":42,"location":"cambodia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjg5NzM3MzAx","login":"ShautPh","name":"Sauth Phouek","url":"https://github.com/ShautPh","avatarUrl":"https://avatars.githubusercontent.com/u/89737301?s=80&v=4","followers":3,"publicRepos":42,"location":"#54, St. 271, Tropeang Chhouk Market, Sangkat Toek Thla, Khan Sen Sok, Phnom Penh, Cambodia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "65c0c6eb4aa3e70d",
-"updatedAt": "2026-12-17T21:07:47.117Z",
+"contentHash": "b4c32da221b0443f",
+"updatedAt": "2026-12-17T21:49:13.215Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-17T21:07:47.117Z"
+"generatedAt": "2026-12-17T21:49:13.215Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/tavaresevaristo"><img src="https://avatars.githubusercontent.com/u/118382424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavaresevaristo"><b>Tavares Evaristo</b></a><br><sub>&#64;tavaresevaristo</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
 </tr>
@@ -928,20 +928,20 @@
 | 286 | [Pedro Franco](https://github.com/PedroFrancoDev) <sub>&#64;PedroFrancoDev</sub> | **22** | 52 | <sub>Angola/Luanda</sub> |
 | 287 | [Ricardo Miguel](https://github.com/RicardoRpm) <sub>&#64;RicardoRpm</sub> | **22** | 40 | <sub>Angola, Luanda</sub> |
 | 288 | [Erasmo Veloso](https://github.com/Erasmo-Veloso) <sub>&#64;Erasmo-Veloso</sub> | **22** | 35 | <sub>Angola/Luanda</sub> |
-| 289 | [DelcioCoder](https://github.com/DelcioCoder) <sub>&#64;DelcioCoder</sub> | **22** | 34 | <sub>Luanda,Angola</sub> |
-| 290 | [Clésio Carvalho](https://github.com/Carvalho2019) <sub>&#64;Carvalho2019</sub> | **22** | 32 | <sub>Luanda, Angola</sub> |
-| 291 | [Samuel Pedro](https://github.com/sjcp7) <sub>&#64;sjcp7</sub> | **22** | 30 | <sub>Luanda, Angola</sub> |
-| 292 | [Carlos Soares](https://github.com/CarlosSoares123) <sub>&#64;CarlosSoares123</sub> | **22** | 28 | <sub>Angola</sub> |
-| 293 | [Fridson Firmino](https://github.com/FridsonFirmino) <sub>&#64;FridsonFirmino</sub> | **22** | 27 | <sub>Angola, Luanda</sub> |
-| 294 | [Danilo José de Matos](https://github.com/danilo-matos) <sub>&#64;danilo-matos</sub> | **22** | 19 | <sub>Angola</sub> |
-| 295 | [Nuno Mendes](https://github.com/nunoom) <sub>&#64;nunoom</sub> | **22** | 19 | <sub>Angola</sub> |
-| 296 | [Gerson Paulo](https://github.com/iamdaviddev) <sub>&#64;iamdaviddev</sub> | **22** | 16 | <sub>Talatona, Luanda, Angola</sub> |
-| 297 | [Nelson Matenda](https://github.com/nelsonmatenda) <sub>&#64;nelsonmatenda</sub> | **22** | 11 | <sub>Bairro da Boavista, Luanda. Ang…</sub> |
-| 298 | [Chialo Armando](https://github.com/Tchial0) <sub>&#64;Tchial0</sub> | **22** | 4 | <sub>Luanda, Angola</sub> |
-| 299 | [Usando Python](https://github.com/usandopythonjoao) <sub>&#64;usandopythonjoao</sub> | **22** | 3 | <sub>Luanda, Angola</sub> |
-| 300 | [adilsonfuta](https://github.com/adilsonfuta) <sub>&#64;adilsonfuta</sub> | **21** | 149 | <sub>Luanda, Angola</sub> |
-| 301 | [Kalil Peixoto](https://github.com/kalilmvp) <sub>&#64;kalilmvp</sub> | **21** | 100 | <sub>Luanda - Angola</sub> |
-| 302 | [X-MAJ](https://github.com/xmaj2001) <sub>&#64;xmaj2001</sub> | **21** | 69 | <sub>Angola</sub> |
+| 289 | [Clésio Carvalho](https://github.com/Carvalho2019) <sub>&#64;Carvalho2019</sub> | **22** | 32 | <sub>Luanda, Angola</sub> |
+| 290 | [Samuel Pedro](https://github.com/sjcp7) <sub>&#64;sjcp7</sub> | **22** | 30 | <sub>Luanda, Angola</sub> |
+| 291 | [Carlos Soares](https://github.com/CarlosSoares123) <sub>&#64;CarlosSoares123</sub> | **22** | 28 | <sub>Angola</sub> |
+| 292 | [Fridson Firmino](https://github.com/FridsonFirmino) <sub>&#64;FridsonFirmino</sub> | **22** | 27 | <sub>Angola, Luanda</sub> |
+| 293 | [Danilo José de Matos](https://github.com/danilo-matos) <sub>&#64;danilo-matos</sub> | **22** | 19 | <sub>Angola</sub> |
+| 294 | [Nuno Mendes](https://github.com/nunoom) <sub>&#64;nunoom</sub> | **22** | 19 | <sub>Angola</sub> |
+| 295 | [Gerson Paulo](https://github.com/iamdaviddev) <sub>&#64;iamdaviddev</sub> | **22** | 16 | <sub>Talatona, Luanda, Angola</sub> |
+| 296 | [Nelson Matenda](https://github.com/nelsonmatenda) <sub>&#64;nelsonmatenda</sub> | **22** | 11 | <sub>Bairro da Boavista, Luanda. Ang…</sub> |
+| 297 | [Chialo Armando](https://github.com/Tchial0) <sub>&#64;Tchial0</sub> | **22** | 4 | <sub>Luanda, Angola</sub> |
+| 298 | [Usando Python](https://github.com/usandopythonjoao) <sub>&#64;usandopythonjoao</sub> | **22** | 3 | <sub>Luanda, Angola</sub> |
+| 299 | [adilsonfuta](https://github.com/adilsonfuta) <sub>&#64;adilsonfuta</sub> | **21** | 149 | <sub>Luanda, Angola</sub> |
+| 300 | [Kalil Peixoto](https://github.com/kalilmvp) <sub>&#64;kalilmvp</sub> | **21** | 100 | <sub>Luanda - Angola</sub> |
+| 301 | [X-MAJ](https://github.com/xmaj2001) <sub>&#64;xmaj2001</sub> | **21** | 69 | <sub>Angola</sub> |
+| 302 | [DelcioCoder](https://github.com/DelcioCoder) <sub>&#64;DelcioCoder</sub> | **21** | 34 | <sub>Luanda,Angola</sub> |
 | 303 | [Bento Julio](https://github.com/ArianNexux) <sub>&#64;ArianNexux</sub> | **21** | 33 | <sub>Angola</sub> |
 | 304 | [João Manuel Correia Cabanga](https://github.com/cabanga) <sub>&#64;cabanga</sub> | **21** | 33 | <sub>Luanda, Angola</sub> |
 | 305 | [Eden](https://github.com/jusce17) <sub>&#64;jusce17</sub> | **21** | 30 | <sub>Luanda, Angola</sub> |

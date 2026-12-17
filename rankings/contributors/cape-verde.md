@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 210</sub> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 212</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>210</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>212</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–210
+### Ranks 101–212
 
 <details>
-<summary><b>Ranks 101–210</b></summary>
+<summary><b>Ranks 101–212</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1044,6 +1044,8 @@
 | 208 | [Luc4sneves](https://github.com/Luc4sneves) <sub>&#64;Luc4sneves</sub> | **1** | 0 | 0 | 0 | 0 |
 | 209 | [Natalino Sanches](https://github.com/natalinodejesussemedosanches-afk) <sub>&#64;natalinodejesussemedosanches-afk</sub> | **1** | 0 | 0 | 0 | 0 |
 | 210 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 211 | [Ocean Cabo Verde Lda](https://github.com/renatoevarchi-bot) <sub>&#64;renatoevarchi-bot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 212 | [senser32](https://github.com/senser32) <sub>&#64;senser32</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1107,7 +1109,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 425 of 443 discovered developers (18 awaiting measurement).
+- **Measured:** 432 of 443 discovered developers (11 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 57 of 120 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/cpojer"><img src="https://avatars.githubusercontent.com/u/13352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpojer"><b>Christoph Nakazawa</b></a><br><sub>&#64;cpojer</sub></td>
-<td align="right"><b>5,289</b></td>
+<td align="right"><b>5,290</b></td>
 <td align="right">111</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/fukamachi"><img src="https://avatars.githubusercontent.com/u/90570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fukamachi"><b>Eitaro Fukamachi</b></a><br><sub>&#64;fukamachi</sub></td>
-<td align="right"><b>1,807</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">181</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -811,7 +811,7 @@
 | 177 | [Ryohei Sasaki](https://github.com/rsasaki0109) <sub>&#64;rsasaki0109</sub> | **842** | 169 | <sub>Japan</sub> |
 | 178 | [veryyoung](https://github.com/veryyoung) <sub>&#64;veryyoung</sub> | **841** | 19 | <sub>Tokyo</sub> |
 | 179 | [Takahiro](https://github.com/takahirox) <sub>&#64;takahirox</sub> | **839** | 170 | <sub>Niigata Japan</sub> |
-| 180 | [WAYLAND ZHANG](https://github.com/waylandzhang) <sub>&#64;waylandzhang</sub> | **839** | 30 | <sub>Tokyo</sub> |
+| 180 | [WAYLAND ZHANG](https://github.com/waylandzhang) <sub>&#64;waylandzhang</sub> | **838** | 30 | <sub>Tokyo</sub> |
 | 181 | [Λlisue](https://github.com/lambdalisue) <sub>&#64;lambdalisue</sub> | **830** | 541 | <sub>Tokyo, Japan</sub> |
 | 182 | [Yuki Yugui Sonoda](https://github.com/yugui) <sub>&#64;yugui</sub> | **830** | 56 | <sub>Japan</sub> |
 | 183 | [Wish](https://github.com/breezewish) <sub>&#64;breezewish</sub> | **828** | 124 | <sub>Japan ⇋ SFO</sub> |
@@ -1225,8 +1225,8 @@
 | 575 | [Uwi Tenpen](https://github.com/uwi) <sub>&#64;uwi</sub> | **350** | 9 | <sub>Hachioji, Tokyo</sub> |
 | 576 | [t9md](https://github.com/t9md) <sub>&#64;t9md</sub> | **348** | 176 | <sub>Japan</sub> |
 | 577 | [Rakina Zata Amni](https://github.com/rakina) <sub>&#64;rakina</sub> | **348** | 22 | <sub>Tokyo, Japan</sub> |
-| 578 | [Ryota Sakai](https://github.com/famasoon) <sub>&#64;famasoon</sub> | **347** | 216 | <sub>Tokyo, Japn</sub> |
-| 579 | [nwiizo](https://github.com/nwiizo) <sub>&#64;nwiizo</sub> | **346** | 231 | <sub>Tokyo, Japan</sub> |
+| 578 | [nwiizo](https://github.com/nwiizo) <sub>&#64;nwiizo</sub> | **346** | 231 | <sub>Tokyo, Japan</sub> |
+| 579 | [Ryota Sakai](https://github.com/famasoon) <sub>&#64;famasoon</sub> | **346** | 216 | <sub>Tokyo, Japn</sub> |
 | 580 | [Suguru Kishimoto](https://github.com/sgr-ksmt) <sub>&#64;sgr-ksmt</sub> | **346** | 113 | <sub>Tokyo, Japan</sub> |
 | 581 | [Aki](https://github.com/aki-ph-chem) <sub>&#64;aki-ph-chem</sub> | **346** | 45 | <sub>🌍️::Asia::Japan</sub> |
 | 582 | [Satoshi Asano (ninjinkun)](https://github.com/ninjinkun) <sub>&#64;ninjinkun</sub> | **346** | 39 | <sub>Tokyo</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 2,048 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

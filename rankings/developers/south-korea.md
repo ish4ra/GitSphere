@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -963,8 +963,8 @@
 | 321 | [Jongwoo Han](https://github.com/jongwooo) <sub>&#64;jongwooo</sub> | **304** | 14 | <sub>Seongnam, Korea</sub> |
 | 322 | [devstone](https://github.com/Nahee-Park) <sub>&#64;Nahee-Park</sub> | **302** | 77 | <sub>Seoul, Republic of South Korea</sub> |
 | 323 | [DrSolbridgeLuke](https://github.com/ibmcuijunluke) <sub>&#64;ibmcuijunluke</sub> | **302** | 65 | <sub>BeiJing and Tianjin and Korea</sub> |
-| 324 | [Kurt](https://github.com/breath103) <sub>&#64;breath103</sub> | **302** | 43 | <sub>Seoul, Korea</sub> |
-| 325 | [전창욱](https://github.com/changwookjun) <sub>&#64;changwookjun</sub> | **302** | 21 | <sub>Korea</sub> |
+| 324 | [전창욱](https://github.com/changwookjun) <sub>&#64;changwookjun</sub> | **302** | 21 | <sub>Korea</sub> |
+| 325 | [Kurt](https://github.com/breath103) <sub>&#64;breath103</sub> | **301** | 43 | <sub>Seoul, Korea</sub> |
 | 326 | [YeonJuan](https://github.com/yeonjuan) <sub>&#64;yeonjuan</sub> | **301** | 43 | <sub>South Korea</sub> |
 | 327 | [YoungJoon Lee &#124; 이영준](https://github.com/gxmzung) <sub>&#64;gxmzung</sub> | **300** | 38 | <sub>Daejeon, South Korea</sub> |
 | 328 | [Hyeon9mak](https://github.com/Hyeon9mak) <sub>&#64;Hyeon9mak</sub> | **299** | 98 | <sub>Seoul / South Korea</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 1,981 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

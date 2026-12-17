@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 311</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -781,16 +781,16 @@
 | 147 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **18** | 41 | <sub>Managua, Nicaragua.</sub> |
 | 148 | [Ernesto Ruiz](https://github.com/ernestoruiz89) <sub>&#64;ernestoruiz89</sub> | **18** | 36 | <sub>Nicaragua</sub> |
 | 149 | [Hanier Morales](https://github.com/hanier10) <sub>&#64;hanier10</sub> | **18** | 34 | <sub>Nicaragua</sub> |
-| 150 | [Alguien llamado Yi](https://github.com/StitchDevCode) <sub>&#64;StitchDevCode</sub> | **18** | 31 | <sub>Managua, Nicaragua</sub> |
-| 151 | [Carlos Vargas](https://github.com/Carlos-vargs) <sub>&#64;Carlos-vargs</sub> | **18** | 30 | <sub>Nicaragua</sub> |
-| 152 | [Justin Campos SIlva](https://github.com/justin-campos) <sub>&#64;justin-campos</sub> | **18** | 29 | <sub>Nicaragua, Managua</sub> |
-| 153 | [Agustín Gutiérrez](https://github.com/agostino64) <sub>&#64;agostino64</sub> | **18** | 26 | <sub>Nicaragua</sub> |
-| 154 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **18** | 11 | <sub>Nicaragua</sub> |
-| 155 | [Oscar Danilo Molina](https://github.com/oscarMolina1523) <sub>&#64;oscarMolina1523</sub> | **17** | 80 | <sub>Nicaragua</sub> |
-| 156 | [William Ballesteros](https://github.com/willR30) <sub>&#64;willR30</sub> | **17** | 49 | <sub>Managua, Nicaragua</sub> |
-| 157 | [Joaz Rivera](https://github.com/m3chas) <sub>&#64;m3chas</sub> | **17** | 39 | <sub>Nicaragua</sub> |
-| 158 | [anthony webster](https://github.com/anthonywebster) <sub>&#64;anthonywebster</sub> | **17** | 35 | <sub>Nicaragua</sub> |
-| 159 | [Daniel Fajardo Valenti](https://github.com/daniel-fv) <sub>&#64;daniel-fv</sub> | **17** | 32 | <sub>Nicaragua</sub> |
+| 150 | [Carlos Vargas](https://github.com/Carlos-vargs) <sub>&#64;Carlos-vargs</sub> | **18** | 30 | <sub>Nicaragua</sub> |
+| 151 | [Justin Campos SIlva](https://github.com/justin-campos) <sub>&#64;justin-campos</sub> | **18** | 29 | <sub>Nicaragua, Managua</sub> |
+| 152 | [Agustín Gutiérrez](https://github.com/agostino64) <sub>&#64;agostino64</sub> | **18** | 26 | <sub>Nicaragua</sub> |
+| 153 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **18** | 11 | <sub>Nicaragua</sub> |
+| 154 | [Oscar Danilo Molina](https://github.com/oscarMolina1523) <sub>&#64;oscarMolina1523</sub> | **17** | 80 | <sub>Nicaragua</sub> |
+| 155 | [William Ballesteros](https://github.com/willR30) <sub>&#64;willR30</sub> | **17** | 49 | <sub>Managua, Nicaragua</sub> |
+| 156 | [Joaz Rivera](https://github.com/m3chas) <sub>&#64;m3chas</sub> | **17** | 39 | <sub>Nicaragua</sub> |
+| 157 | [anthony webster](https://github.com/anthonywebster) <sub>&#64;anthonywebster</sub> | **17** | 35 | <sub>Nicaragua</sub> |
+| 158 | [Daniel Fajardo Valenti](https://github.com/daniel-fv) <sub>&#64;daniel-fv</sub> | **17** | 32 | <sub>Nicaragua</sub> |
+| 159 | [Alguien llamado Yi](https://github.com/StitchDevCode) <sub>&#64;StitchDevCode</sub> | **17** | 31 | <sub>Managua, Nicaragua</sub> |
 | 160 | [Oscar](https://github.com/Oscar131-maker) <sub>&#64;Oscar131-maker</sub> | **17** | 25 | <sub>Nicaragua</sub> |
 | 161 | [Gabriel Juárez](https://github.com/GabJuarez) <sub>&#64;GabJuarez</sub> | **17** | 5 | <sub>Nicaragua</sub> |
 | 162 | [David Gaitán](https://github.com/dgaitan) <sub>&#64;dgaitan</sub> | **16** | 80 | <sub>Nicaragua</sub> |

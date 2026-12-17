@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/sirgatsen"><img src="https://avatars.githubusercontent.com/u/828654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirgatsen"><b>Gatsen Tjirare</b></a><br><sub>&#64;sirgatsen</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/NodeJSNamibia"><img src="https://avatars.githubusercontent.com/u/15816263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NodeJSNamibia"><b>NodeJS Community Namibia</b></a><br><sub>&#64;NodeJSNamibia</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Josua-dev"><img src="https://avatars.githubusercontent.com/u/183984329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josua-dev"><b>Josua</b></a><br><sub>&#64;Josua-dev</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">48</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Tileni97"><img src="https://avatars.githubusercontent.com/u/80457283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tileni97"><b>Christofine Hango</b></a><br><sub>&#64;Tileni97</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">46</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/saidinasibu"><img src="https://avatars.githubusercontent.com/u/193814494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidinasibu"><b>David Nasibu</b></a><br><sub>&#64;saidinasibu</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">39</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/DeclanRiedel"><img src="https://avatars.githubusercontent.com/u/169495204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeclanRiedel"><b>Declan</b></a><br><sub>&#64;DeclanRiedel</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">27</td>
 <td><sub>Walvis Bay, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/JUpani"><img src="https://avatars.githubusercontent.com/u/10849964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JUpani"><b>JUpani</b></a><br><sub>&#64;JUpani</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">25</td>
+<td><sub>Namibia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,15 +732,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [JUpani](https://github.com/JUpani) <sub>&#64;JUpani</sub> | **8** | 25 | <sub>Namibia</sub> |
-| 102 | [Tinashe Chifamba](https://github.com/black-tc) <sub>&#64;black-tc</sub> | **8** | 14 | <sub>Windhoek, Namibia</sub> |
-| 103 | [Mbitjita](https://github.com/thekidkevink) <sub>&#64;thekidkevink</sub> | **8** | 11 | <sub>Windhoek, Namibia</sub> |
-| 104 | [Josef Nashilongo](https://github.com/Brethrenking) <sub>&#64;Brethrenking</sub> | **8** | 9 | <sub>Windhoek, Namibia</sub> |
-| 105 | [Pea Ngesheya](https://github.com/pea94) <sub>&#64;pea94</sub> | **8** | 8 | <sub>Namibia, Windhoek</sub> |
-| 106 | [Bernard Wiesner](https://github.com/wiesnerbernard) <sub>&#64;wiesnerbernard</sub> | **8** | 7 | <sub>Namibia</sub> |
-| 107 | [Mate](https://github.com/Ngatatue) <sub>&#64;Ngatatue</sub> | **8** | 6 | <sub>Windhoek, Namibia</sub> |
-| 108 | [hafeni212](https://github.com/hafeni212) <sub>&#64;hafeni212</sub> | **8** | 5 | <sub>Namibia</sub> |
-| 109 | [Qronus](https://github.com/Qronus) <sub>&#64;Qronus</sub> | **8** | 4 | <sub>Namibia</sub> |
+| 101 | [Tinashe Chifamba](https://github.com/black-tc) <sub>&#64;black-tc</sub> | **8** | 14 | <sub>Windhoek, Namibia</sub> |
+| 102 | [Mbitjita](https://github.com/thekidkevink) <sub>&#64;thekidkevink</sub> | **8** | 11 | <sub>Windhoek, Namibia</sub> |
+| 103 | [Josef Nashilongo](https://github.com/Brethrenking) <sub>&#64;Brethrenking</sub> | **8** | 9 | <sub>Windhoek, Namibia</sub> |
+| 104 | [Pea Ngesheya](https://github.com/pea94) <sub>&#64;pea94</sub> | **8** | 8 | <sub>Namibia, Windhoek</sub> |
+| 105 | [Bernard Wiesner](https://github.com/wiesnerbernard) <sub>&#64;wiesnerbernard</sub> | **8** | 7 | <sub>Namibia</sub> |
+| 106 | [Mate](https://github.com/Ngatatue) <sub>&#64;Ngatatue</sub> | **8** | 6 | <sub>Windhoek, Namibia</sub> |
+| 107 | [hafeni212](https://github.com/hafeni212) <sub>&#64;hafeni212</sub> | **8** | 5 | <sub>Namibia</sub> |
+| 108 | [Qronus](https://github.com/Qronus) <sub>&#64;Qronus</sub> | **8** | 4 | <sub>Namibia</sub> |
+| 109 | [Gatsen Tjirare](https://github.com/sirgatsen) <sub>&#64;sirgatsen</sub> | **8** | 4 | <sub>Windhoek, Namibia</sub> |
 | 110 | [McAllister Kröhne](https://github.com/the-link) <sub>&#64;the-link</sub> | **8** | 4 | <sub>Namibia</sub> |
 | 111 | [Anneli A Kanyangela](https://github.com/annelikanyangela) <sub>&#64;annelikanyangela</sub> | **8** | 2 | <sub>Windhoek, Namibia</sub> |
 | 112 | [frans nekongo](https://github.com/frans-nekongo) <sub>&#64;frans-nekongo</sub> | **7** | 23 | <sub>namibia,Africa</sub> |

@@ -475,7 +475,7 @@
   {"rank":466,"id":"U_kgDOD_-wgw","login":"ALBAN3886","name":"AET Technology","url":"https://github.com/ALBAN3886","avatarUrl":"https://avatars.githubusercontent.com/u/268415107?s=80&v=4","followers":2,"publicRepos":23,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":467,"id":"U_kgDOB5shqw","login":"Oni-90","name":"Maxwell AHOUNDA","url":"https://github.com/Oni-90","avatarUrl":"https://avatars.githubusercontent.com/u/127607211?s=80&v=4","followers":2,"publicRepos":20,"location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":468,"id":"U_kgDOC17CLQ","login":"georgesnoe","name":"Kossi Georges-Noé AHOMBO","url":"https://github.com/georgesnoe","avatarUrl":"https://avatars.githubusercontent.com/u/190759469?s=80&v=4","followers":2,"publicRepos":19,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":469,"id":"MDQ6VXNlcjU1NDQxMTQ=","login":"byteboy14","name":"Tedi KAKATSI","url":"https://github.com/byteboy14","avatarUrl":"https://avatars.githubusercontent.com/u/5544114?s=80&v=4","followers":2,"publicRepos":18,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":469,"id":"MDQ6VXNlcjU1NDQxMTQ=","login":"byteboy14","name":"Tedi KAKATSI","url":"https://github.com/byteboy14","avatarUrl":"https://avatars.githubusercontent.com/u/5544114?s=80&v=4","followers":2,"publicRepos":18,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":470,"id":"U_kgDOBp897A","login":"Kas-set","name":null,"url":"https://github.com/Kas-set","avatarUrl":"https://avatars.githubusercontent.com/u/111099372?s=80&v=4","followers":2,"publicRepos":18,"location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":471,"id":"U_kgDOCRVhwQ","login":"adegbebia","name":"degbebia","url":"https://github.com/adegbebia","avatarUrl":"https://avatars.githubusercontent.com/u/152396225?s=80&v=4","followers":2,"publicRepos":17,"location":"Sokodé","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":472,"id":"U_kgDOB83mYg","login":"Emmanuel24-dot","name":"Emmanuel TCHEDIE","url":"https://github.com/Emmanuel24-dot","avatarUrl":"https://avatars.githubusercontent.com/u/130934370?s=80&v=4","followers":2,"publicRepos":17,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEFh2dg","login":"kodzovijunioradedze79-prog","name":"ADEDZE Kodzovi Junior","url":"https://github.com/kodzovijunioradedze79-prog","avatarUrl":"https://avatars.githubusercontent.com/u/274232950?s=80&v=4","followers":0,"publicRepos":4,"location":"Lomé Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"U_kgDODWqOGw","login":"kofweb","name":"Koffi Theophile EKLU","url":"https://github.com/kofweb","avatarUrl":"https://avatars.githubusercontent.com/u/225087003?s=80&v=4","followers":0,"publicRepos":4,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "756f1132999aac59",
-"updatedAt": "2026-12-17T21:07:47.117Z",
+"contentHash": "249866526fbee4fe",
+"updatedAt": "2026-12-17T21:49:13.215Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T21:07:47.117Z"
+"generatedAt": "2026-12-17T21:49:13.215Z"
 }

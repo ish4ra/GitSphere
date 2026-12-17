@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-brain"><b>ericrisco/rsc-brain</b></a></td>
+<td align="right"><b>86</b></td>
+<td align="right">19</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/keystone.js"><b>AlexAltea/keystone.js</b></a><br><sub>Keystone assembler framework for JavaScript</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">10</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-brain"><b>ericrisco/rsc-brain</b></a></td>
-<td align="right"><b>85</b></td>
-<td align="right">19</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -734,13 +734,13 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
 | Python | 19 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| TypeScript | 9 | ███▊ | 594 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| TypeScript | 9 | ███▊ | 595 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.2k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | Elixir | 6 | ██▌ | 429 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
 | PHP | 4 | █▋ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
 | Dockerfile | 4 | █▋ | 420 | #20 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
-| HTML | 3 | █▎ | 164 | #33 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
+| HTML | 3 | █▎ | 164 | #34 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
 | Ruby | 3 | █▎ | 130 | #42 <a href="https://github.com/solso/source2swagger">solso/source2swagger</a> |
 | No language detected | 3 | █▎ | 85 | #59 <a href="https://github.com/solso/insomnia">solso/insomnia</a> |
 | Objective-C | 2 | ▉ | 4.9k | #1 <a href="https://github.com/John-Lluch/SWRevealViewController">John-Lluch/SWRevealViewController</a> |

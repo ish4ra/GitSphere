@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/vrudikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrudikov/typescript-rest-boilerplate"><b>vrudikov/typescript-rest-boilerplate</b></a><br><sub>Boilerplate project for awesome typescript-rest(https://github.com/thiagobustamante/typescript-rest) library</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">47</td>
+<td align="right"><b>86</b></td>
+<td align="right">46</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | Python | 11 | █████▌ | 37 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| TypeScript | 8 | ████ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| TypeScript | 8 | ████ | 350 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
 | PHP | 5 | ██▌ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
 | HTML | 5 | ██▌ | 12 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
 | Dart | 4 | ██ | 12 | #37 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |

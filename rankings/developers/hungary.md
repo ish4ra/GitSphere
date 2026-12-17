@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -837,7 +837,7 @@
 | 203 | [Toby](https://github.com/nhtoby311) <sub>&#64;nhtoby311</sub> | **72** | 36 | <sub>Budapest, Hungary</sub> |
 | 204 | [Daniel Bertalan](https://github.com/BertalanD) <sub>&#64;BertalanD</sub> | **71** | 34 | <sub>Budapest, Hungary</sub> |
 | 205 | [Mate Hegyhati](https://github.com/hegyhati) <sub>&#64;hegyhati</sub> | **71** | 20 | <sub>Sopron, Hungary</sub> |
-| 206 | [Zsombor Paróczi](https://github.com/realhidden) <sub>&#64;realhidden</sub> | **70** | 66 | <sub>Hungary</sub> |
+| 206 | [Zsombor Paróczi](https://github.com/realhidden) <sub>&#64;realhidden</sub> | **70** | 67 | <sub>Hungary</sub> |
 | 207 | [Abel Sinkovics](https://github.com/sabel83) <sub>&#64;sabel83</sub> | **70** | 25 | <sub>Budapest</sub> |
 | 208 | [Ducki67](https://github.com/Ducki67) <sub>&#64;Ducki67</sub> | **69** | 180 | <sub>Hungary</sub> |
 | 209 | [Akos Balasko](https://github.com/akosbalasko) <sub>&#64;akosbalasko</sub> | **69** | 61 | <sub>Budapest, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,809 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 1,851 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

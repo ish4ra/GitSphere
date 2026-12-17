@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1058,19 +1058,19 @@
 | 416 | [AntonioR Software](https://github.com/antrad) <sub>&#64;antrad</sub> | **25** | 2 | <sub>Croatia</sub> |
 | 417 | [Saša Tomislav Mataić](https://github.com/arkon108) <sub>&#64;arkon108</sub> | **25** | 0 | <sub>Pregrada</sub> |
 | 418 | [Dino Lozina](https://github.com/dlozina) <sub>&#64;dlozina</sub> | **24** | 45 | <sub>Split, Croatia</sub> |
-| 419 | [Stefano Charissis](https://github.com/scharissis) <sub>&#64;scharissis</sub> | **24** | 40 | <sub>Croatia</sub> |
-| 420 | [Simon Pugnet](https://github.com/polaris64) <sub>&#64;polaris64</sub> | **24** | 31 | <sub>Croatia</sub> |
-| 421 | [Filip Jukić](https://github.com/bezidejni) <sub>&#64;bezidejni</sub> | **24** | 28 | <sub>Zagreb, Croatia</sub> |
-| 422 | [Mišo Barišić](https://github.com/misobarisic) <sub>&#64;misobarisic</sub> | **24** | 27 | <sub>Croatia</sub> |
-| 423 | [dstar55](https://github.com/dstar55) <sub>&#64;dstar55</sub> | **24** | 21 | <sub>Split, Croatia</sub> |
-| 424 | [Adis](https://github.com/Adis) <sub>&#64;Adis</sub> | **24** | 17 | <sub>Zagreb, Croatia</sub> |
-| 425 | [Ivan Saric](https://github.com/DorianSyruss) <sub>&#64;DorianSyruss</sub> | **24** | 11 | <sub>Croatia</sub> |
-| 426 | [Ivan Ružević](https://github.com/iruzevic) <sub>&#64;iruzevic</sub> | **24** | 10 | <sub>Zagreb, Croatia</sub> |
-| 427 | [Kicho](https://github.com/kicho) <sub>&#64;kicho</sub> | **24** | 8 | <sub>Croatia</sub> |
-| 428 | [Ivan Rubido](https://github.com/irubido) <sub>&#64;irubido</sub> | **24** | 7 | <sub>Zagreb, Croatia</sub> |
-| 429 | [Bgajski](https://github.com/Bgajski) <sub>&#64;Bgajski</sub> | **24** | 4 | <sub>Croatia, Zagreb</sub> |
-| 430 | [Marko Dupor](https://github.com/Norgul) <sub>&#64;Norgul</sub> | **23** | 44 | <sub>Rijeka, Croatia</sub> |
-| 431 | [Josip Antoliš](https://github.com/Antolius) <sub>&#64;Antolius</sub> | **23** | 43 | <sub>Zagreb, Croatia</sub> |
+| 419 | [Simon Pugnet](https://github.com/polaris64) <sub>&#64;polaris64</sub> | **24** | 31 | <sub>Croatia</sub> |
+| 420 | [Filip Jukić](https://github.com/bezidejni) <sub>&#64;bezidejni</sub> | **24** | 28 | <sub>Zagreb, Croatia</sub> |
+| 421 | [Mišo Barišić](https://github.com/misobarisic) <sub>&#64;misobarisic</sub> | **24** | 27 | <sub>Croatia</sub> |
+| 422 | [dstar55](https://github.com/dstar55) <sub>&#64;dstar55</sub> | **24** | 21 | <sub>Split, Croatia</sub> |
+| 423 | [Adis](https://github.com/Adis) <sub>&#64;Adis</sub> | **24** | 17 | <sub>Zagreb, Croatia</sub> |
+| 424 | [Ivan Saric](https://github.com/DorianSyruss) <sub>&#64;DorianSyruss</sub> | **24** | 11 | <sub>Croatia</sub> |
+| 425 | [Ivan Ružević](https://github.com/iruzevic) <sub>&#64;iruzevic</sub> | **24** | 10 | <sub>Zagreb, Croatia</sub> |
+| 426 | [Kicho](https://github.com/kicho) <sub>&#64;kicho</sub> | **24** | 8 | <sub>Croatia</sub> |
+| 427 | [Ivan Rubido](https://github.com/irubido) <sub>&#64;irubido</sub> | **24** | 7 | <sub>Zagreb, Croatia</sub> |
+| 428 | [Bgajski](https://github.com/Bgajski) <sub>&#64;Bgajski</sub> | **24** | 4 | <sub>Croatia, Zagreb</sub> |
+| 429 | [Marko Dupor](https://github.com/Norgul) <sub>&#64;Norgul</sub> | **23** | 44 | <sub>Rijeka, Croatia</sub> |
+| 430 | [Josip Antoliš](https://github.com/Antolius) <sub>&#64;Antolius</sub> | **23** | 43 | <sub>Zagreb, Croatia</sub> |
+| 431 | [Stefano Charissis](https://github.com/scharissis) <sub>&#64;scharissis</sub> | **23** | 40 | <sub>Croatia</sub> |
 | 432 | [NPelivan](https://github.com/NPelivan) <sub>&#64;NPelivan</sub> | **23** | 30 | <sub>Croatia</sub> |
 | 433 | [Ante Kegalj](https://github.com/akegalj) <sub>&#64;akegalj</sub> | **23** | 27 | <sub>Zagreb, Croatia</sub> |
 | 434 | [Vjekoslav Ratkajec](https://github.com/Vj3k0) <sub>&#64;Vj3k0</sub> | **23** | 26 | <sub>Zagreb, Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,803 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,820 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:43:06.324Z",
 "terms": {"count":32,"fingerprint":"32:218a3faf"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 1,
-"active": {"term":"Kuwait","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T15:17:30.945Z","stats":{"pages":7}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":116,"pages":87,"accounts":3127},
-"updatedAt": "2026-12-17T15:17:30.945Z"
+"stats": {"requests":122,"pages":93,"accounts":3181},
+"updatedAt": "2026-12-17T21:30:59.660Z"
 }

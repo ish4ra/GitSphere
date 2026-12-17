@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 854</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 854</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-plugins"><b>triniwiz/nativescript-plugins</b></a><br><sub>NativeScript plugins for iOS and Android: Supabase, Stripe, WebRTC, FFmpeg, Socket.IO, PDF, Couchbase, pager, and more.</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>C</td>
 </tr>
 <tr>

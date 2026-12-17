@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,38 +409,38 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Zykl0pz"><img src="https://avatars.githubusercontent.com/u/205447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zykl0pz"><b>Leonardo David Guirado García</b></a><br><sub>&#64;Zykl0pz</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">15</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/reneespinosa"><img src="https://avatars.githubusercontent.com/u/130246934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneespinosa"><b>René Espinosa Arteaga</b></a><br><sub>&#64;reneespinosa</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">12</td>
 <td><sub>Santa Clara , Villa Clara , Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/llamaret"><img src="https://avatars.githubusercontent.com/u/27508028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llamaret"><b>Maikel Llamaret Heredia</b></a><br><sub>&#64;llamaret</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/yeikel16"><img src="https://avatars.githubusercontent.com/u/26438532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeikel16"><b>Yeikel Uriarte Arteaga</b></a><br><sub>&#64;yeikel16</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">70</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/egmaleta"><img src="https://avatars.githubusercontent.com/u/57372721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmaleta"><b>Eduardo García Maleta</b></a><br><sub>&#64;egmaleta</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">37</td>
 <td><sub>Havana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/Zykl0pz"><img src="https://avatars.githubusercontent.com/u/205447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zykl0pz"><b>Leonardo David Guirado García</b></a><br><sub>&#64;Zykl0pz</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">15</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1670,7 +1670,7 @@
 | La Habana | 144 | ███████▊ | #7 <a href="https://github.com/LFrench03">&#64;LFrench03</a> |
 | Habana | 35 | █▉ | #5 <a href="https://github.com/Aran-tm">&#64;Aran-tm</a> |
 | Matanzas | 17 | ▉ | #93 <a href="https://github.com/melisapo">&#64;melisapo</a> |
-| Santa Clara | 15 | ▊ | #57 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
+| Santa Clara | 15 | ▊ | #56 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
 | Santiago de Cuba | 14 | ▊ | #27 <a href="https://github.com/RoldanIsaac">&#64;RoldanIsaac</a> |
 | Holguín | 12 | ▋ | #16 <a href="https://github.com/saulin18">&#64;saulin18</a> |
 | Cienfuegos | 12 | ▋ | #67 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |

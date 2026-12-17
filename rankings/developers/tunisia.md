@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri</sub></td>
-<td align="right"><b>2,294</b></td>
+<td align="right"><b>2,295</b></td>
 <td align="right">97</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -840,9 +840,9 @@
 | 206 | [Hassen ben tanfous](https://github.com/HassenPy) <sub>&#64;HassenPy</sub> | **67** | 25 | <sub>Tunisia</sub> |
 | 207 | [Safouen Turki](https://github.com/Safouene1) <sub>&#64;Safouene1</sub> | **67** | 23 | <sub>Sfax,Tunisia</sub> |
 | 208 | [Layla Hmidene](https://github.com/HM-Layla) <sub>&#64;HM-Layla</sub> | **67** | 13 | <sub>Tunisia</sub> |
-| 209 | [AbdelMonaam Aouini](https://github.com/Abdel-Monaam-Aouini) <sub>&#64;Abdel-Monaam-Aouini</sub> | **66** | 66 | <sub>kairouan ,tunisia</sub> |
-| 210 | [hkimi amin](https://github.com/hkimi02) <sub>&#64;hkimi02</sub> | **66** | 55 | <sub>Tunisia</sub> |
-| 211 | [Marouane Trabelsi](https://github.com/tmarwen) <sub>&#64;tmarwen</sub> | **65** | 179 | <sub>Tunisia</sub> |
+| 209 | [hkimi amin](https://github.com/hkimi02) <sub>&#64;hkimi02</sub> | **66** | 55 | <sub>Tunisia</sub> |
+| 210 | [Marouane Trabelsi](https://github.com/tmarwen) <sub>&#64;tmarwen</sub> | **65** | 179 | <sub>Tunisia</sub> |
+| 211 | [AbdelMonaam Aouini](https://github.com/Abdel-Monaam-Aouini) <sub>&#64;Abdel-Monaam-Aouini</sub> | **65** | 66 | <sub>kairouan ,tunisia</sub> |
 | 212 | [Houssemeddine Souissi](https://github.com/HoussemTN) <sub>&#64;HoussemTN</sub> | **65** | 61 | <sub>Tunisia</sub> |
 | 213 | [Yosra Skhiri](https://github.com/YosraSkhiri) <sub>&#64;YosraSkhiri</sub> | **65** | 8 | <sub>Tunisia</sub> |
 | 214 | [Fahd Rahali](https://github.com/fahdrahali) <sub>&#64;fahdrahali</sub> | **64** | 59 | <sub>Tunisia</sub> |

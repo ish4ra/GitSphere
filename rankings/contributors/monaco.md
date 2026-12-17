@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 145</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -72,26 +72,26 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MissAxelle"><img src="https://avatars.githubusercontent.com/u/188710671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissAxelle"><b>𝐀𝐱𝐞𝐥𝐥𝐞 💫</b></a><br><sub>&#64;MissAxelle · 2 followers</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">239</td>
-<td align="right">200</td>
+<td align="right"><b>542</b></td>
+<td align="right">288</td>
+<td align="right">249</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/auvents-brave"><img src="https://avatars.githubusercontent.com/u/148355601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auvents-brave"><b>Stéphane</b></a><br><sub>&#64;auvents-brave · 1 followers</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">199</td>
-<td align="right">70</td>
+<td align="right"><b>283</b></td>
+<td align="right">203</td>
+<td align="right">74</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AlexRLG98"><img src="https://avatars.githubusercontent.com/u/58009061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexRLG98"><b>Alex&#95;RLG</b></a><br><sub>&#64;AlexRLG98 · 1 followers</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">182</td>
+<td align="right"><b>199</b></td>
+<td align="right">171</td>
 <td align="right">24</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ProbablyRadi"><img src="https://avatars.githubusercontent.com/u/49981072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProbablyRadi"><b>ProbablyRadi</b></a><br><sub>&#64;ProbablyRadi · 0 followers</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">119</td>
+<td align="right"><b>148</b></td>
+<td align="right">121</td>
 <td align="right">18</td>
 <td align="right">1</td>
 <td align="right">4</td>
@@ -991,9 +991,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **560** | #1 |
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **254** | #4 |
-| 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **200** | #6 |
+| 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **249** | #6 |
 | 4 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **85** | #13 |
-| 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **70** | #7 |
+| 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **74** | #7 |
 | 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **46** | #9 |
 | 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #5 |
 | 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #8 |
@@ -1040,8 +1040,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 382 of 383 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 383 of 383 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

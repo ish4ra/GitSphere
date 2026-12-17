@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 360</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -847,15 +847,15 @@
 | 213 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
 | 214 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **120** | 8 | <sub>Tel Aviv, Israel</sub> |
 | 215 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **119** | 99 | <sub>Israel</sub> |
-| 216 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **119** | 2 | <sub>Israel</sub> |
-| 217 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **118** | 84 | <sub>Israel</sub> |
+| 216 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **119** | 84 | <sub>Israel</sub> |
+| 217 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **119** | 2 | <sub>Israel</sub> |
 | 218 | [Alexander Gherschon](https://github.com/galex) <sub>&#64;galex</sub> | **118** | 37 | <sub>Tel Aviv, Israel</sub> |
 | 219 | [Eyal Z](https://github.com/eyalz800) <sub>&#64;eyalz800</sub> | **117** | 211 | <sub>Israel</sub> |
 | 220 | [Korznikov Alexander](https://github.com/nopernik) <sub>&#64;nopernik</sub> | **117** | 37 | <sub>Israel</sub> |
 | 221 | [Morven](https://github.com/nullure) <sub>&#64;nullure</sub> | **117** | 20 | <sub>Israel</sub> |
 | 222 | [Eyal Lotem](https://github.com/Peaker) <sub>&#64;Peaker</sub> | **116** | 129 | <sub>Israel</sub> |
-| 223 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **116** | 100 | <sub>Israel</sub> |
-| 224 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
+| 223 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
+| 224 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **115** | 100 | <sub>Israel</sub> |
 | 225 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
 | 226 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
 | 227 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,858 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 1,888 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

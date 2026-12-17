@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 517</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 517</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/riseansmal"><img src="https://avatars.githubusercontent.com/u/6877737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riseansmal"><b>Ri Sean Smal</b></a><br><sub>&#64;riseansmal</sub></td>
-<td align="right"><b>2,619</b></td>
+<td align="right"><b>2,618</b></td>
 <td align="right">370</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -565,21 +565,21 @@
 <td align="right">78</td>
 <td><a href="https://github.com/nikasakandelidze"><img src="https://avatars.githubusercontent.com/u/60848556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikasakandelidze"><b>sakana</b></a><br><sub>&#64;nikasakandelidze</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">0</td>
+<td align="right">70</td>
 <td><sub>Georgia,Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/databasus"><img src="https://avatars.githubusercontent.com/u/250606279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/databasus"><b>Databasus</b></a><br><sub>&#64;databasus</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td><sub>Tbilisi, Georgin</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/dakenf"><img src="https://avatars.githubusercontent.com/u/7466130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dakenf"><b>Arthur Islamov</b></a><br><sub>&#64;dakenf</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">0</td>
+<td align="right">29</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
@@ -825,10 +825,10 @@
 | 191 | [გიორგი George Dav](https://github.com/EarlGeorge) <sub>&#64;EarlGeorge</sub> | **9** | 11 | <sub>Tbilisi</sub> |
 | 192 | [Jaba Macharashvili](https://github.com/jaba0x) <sub>&#64;jaba0x</sub> | **9** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 193 | [Giorgi Patsatsia](https://github.com/patsatsia) <sub>&#64;patsatsia</sub> | **8** | 4 | <sub>Tbilisi, Georgia</sub> |
-| 194 | [Konstantin](https://github.com/SGrappelli) <sub>&#64;SGrappelli</sub> | **8** | 2 | <sub>Batumi, Georgia</sub> |
-| 195 | [Nikita Vasilevsky](https://github.com/Nigrimmist) <sub>&#64;Nigrimmist</sub> | **8** | 0 | <sub>Batumi, Georgia</sub> |
-| 196 | [paufau](https://github.com/paufau) <sub>&#64;paufau</sub> | **8** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 197 | [Giorgi Anakidze](https://github.com/gpskwlkr) <sub>&#64;gpskwlkr</sub> | **7** | 12 | <sub>Tbilisi</sub> |
+| 194 | [Nikita Vasilevsky](https://github.com/Nigrimmist) <sub>&#64;Nigrimmist</sub> | **8** | 0 | <sub>Batumi, Georgia</sub> |
+| 195 | [paufau](https://github.com/paufau) <sub>&#64;paufau</sub> | **8** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 196 | [Giorgi Anakidze](https://github.com/gpskwlkr) <sub>&#64;gpskwlkr</sub> | **7** | 12 | <sub>Tbilisi</sub> |
+| 197 | [Konstantin](https://github.com/SGrappelli) <sub>&#64;SGrappelli</sub> | **7** | 2 | <sub>Batumi, Georgia</sub> |
 | 198 | [Astamur Ladariya](https://github.com/reques6e) <sub>&#64;reques6e</sub> | **7** | 1 | <sub>Gudauta, Abkhazia</sub> |
 | 199 | [Aleksandr Suvorov](https://github.com/alxsuv) <sub>&#64;alxsuv</sub> | **7** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 200 | [Vladimir Perekladov](https://github.com/gleero) <sub>&#64;gleero</sub> | **7** | 0 | <sub>Tbilisi</sub> |

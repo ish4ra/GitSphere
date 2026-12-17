@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -746,10 +746,10 @@
 | 112 | [Fabrizio Sgura](https://github.com/xiloss) <sub>&#64;xiloss</sub> | **16** | 46 | <sub>Panama</sub> |
 | 113 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **16** | 37 | <sub>Panama</sub> |
 | 114 | [Eric De Sedas](https://github.com/ericdsw) <sub>&#64;ericdsw</sub> | **16** | 30 | <sub>Panama</sub> |
-| 115 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **16** | 18 | <sub>Panama</sub> |
-| 116 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |
-| 117 | [Roy Henriquez](https://github.com/rhenriquez28) <sub>&#64;rhenriquez28</sub> | **15** | 36 | <sub>Panama</sub> |
-| 118 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **15** | 23 | <sub>Panama City, Panama</sub> |
+| 115 | [Javier Feliu](https://github.com/wanderindev) <sub>&#64;wanderindev</sub> | **16** | 6 | <sub>Panama City, Panama</sub> |
+| 116 | [Roy Henriquez](https://github.com/rhenriquez28) <sub>&#64;rhenriquez28</sub> | **15** | 36 | <sub>Panama</sub> |
+| 117 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **15** | 23 | <sub>Panama City, Panama</sub> |
+| 118 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **15** | 18 | <sub>Panama</sub> |
 | 119 | [Alejandro Pérez](https://github.com/aeperezt) <sub>&#64;aeperezt</sub> | **15** | 13 | <sub>Panama City, Panama</sub> |
 | 120 | [Lior Gefen](https://github.com/arookieds) <sub>&#64;arookieds</sub> | **15** | 13 | <sub>Panama</sub> |
 | 121 | [Manuel Alejandro Lee](https://github.com/PinePad79) <sub>&#64;PinePad79</sub> | **15** | 8 | <sub>Panama</sub> |
