@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/MarioTalevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarioTalevski/game-of-life"><b>MarioTalevski/game-of-life</b></a><br><sub>C++ implementation of Conway&#39;s Game of Life.</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">60</td>
+<td align="right">59</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -339,24 +339,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/etnc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etnc/RDFGraphGen"><b>etnc/RDFGraphGen</b></a><br><sub>RDFGraphGen: A Synthetic RDF Graph Generator based on SHACL Constraints.</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/gdamjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdamjan/secure-boot"><b>gdamjan/secure-boot</b></a><br><sub>UEFI SecureBoot for ArchLinux</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">2</td>
 <td>Makefile</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -750,7 +750,7 @@
 | Rust | 2 | █▏ | 68 | #57 <a href="https://github.com/kondinskis/hyperx-cloud-flight">kondinskis/hyperx-cloud-flight</a> |
 | Dart | 1 | ▋ | 169 | #19 <a href="https://github.com/webfactorymk/flutter-template">webfactorymk/flutter-template</a> |
 | Erlang | 1 | ▋ | 81 | #35 <a href="https://github.com/gdamjan/erlang-irc-bot">gdamjan/erlang-irc-bot</a> |
-| Makefile | 1 | ▋ | 60 | #47 <a href="https://github.com/gdamjan/secure-boot">gdamjan/secure-boot</a> |
+| Makefile | 1 | ▋ | 60 | #48 <a href="https://github.com/gdamjan/secure-boot">gdamjan/secure-boot</a> |
 | Lua | 1 | ▋ | 43 | #58 <a href="https://github.com/gerazov/ollama-chat.nvim">gerazov/ollama-chat.nvim</a> |
 | Astro | 1 | ▋ | 36 | #68 <a href="https://github.com/DBozhinovski/astro-theme-ltree">DBozhinovski/astro-theme-ltree</a> |
 | SCSS | 1 | ▋ | 26 | #80 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |

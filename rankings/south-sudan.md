@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 387</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 387</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/SanAndreasUnity"><b>in0finite/SanAndreasUnity</b></a><br><sub>Open source reimplementation of GTA San Andreas game engine in Unity</sub></td>
-<td align="right"><b>2,737</b></td>
-<td align="right">489</td>
+<td align="right"><b>2,741</b></td>
+<td align="right">492</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/EncryptedDllLoader"><b>in0finite/EncryptedDllLoader</b></a><br><sub>Encrypts and loads encrypted DLLs</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
 | No language detected | 19 | ████████ | 149 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
-| C | 10 | ████▎ | 152 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
+| C | 10 | ████▎ | 151 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
 | TypeScript | 9 | ███▊ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
 | C# | 7 | ███ | 2.9k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
 | Python | 7 | ███ | 337 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |

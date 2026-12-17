@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NZ.json">JSON</a>
 
 </div>
 
@@ -585,14 +585,14 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SamJoan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamJoan/droopescan"><b>SamJoan/droopescan</b></a><br><sub>A plugin-based scanner that aids security researchers in identifying issues with several CMSs, mainly Drupal &amp; Silverst…</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">268</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/scottmckendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scottmckendry/cyberdream.nvim"><b>scottmckendry/cyberdream.nvim</b></a><br><sub>🤖💤 High-contrast, Futuristic &amp; Vibrant Neovim Colorscheme</sub></td>
-<td align="right"><b>1,443</b></td>
+<td align="right"><b>1,446</b></td>
 <td align="right">61</td>
 <td>Lua</td>
 </tr>
@@ -627,21 +627,21 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/liamcottle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liamcottle/reticulum-meshchat"><b>liamcottle/reticulum-meshchat</b></a><br><sub>A simple mesh network communications app powered by the Reticulum Network Stack.</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/BigBadaboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigBadaboom/androidsvg"><b>BigBadaboom/androidsvg</b></a><br><sub>SVG rendering library for Android</sub></td>
-<td align="right"><b>1,325</b></td>
+<td align="right"><b>1,324</b></td>
 <td align="right">253</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/martynsmith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martynsmith/node-irc"><b>martynsmith/node-irc</b></a><br><sub>NodeJS IRC client library</sub></td>
-<td align="right"><b>1,321</b></td>
+<td align="right"><b>1,322</b></td>
 <td align="right">419</td>
 <td>JavaScript</td>
 </tr>
@@ -649,13 +649,13 @@
 <td align="right">90</td>
 <td><img src="https://github.com/dominictarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominictarr/scuttlebutt"><b>dominictarr/scuttlebutt</b></a><br><sub>peer-to-peer replicatable data structure</sub></td>
 <td align="right"><b>1,316</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/hadynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadynz/obsidian-kindle-plugin"><b>hadynz/obsidian-kindle-plugin</b></a><br><sub>Sync your Kindle notes and highlights directly into your Obsidian vault</sub></td>
-<td align="right"><b>1,307</b></td>
+<td align="right"><b>1,309</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
@@ -669,30 +669,30 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/jaedb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaedb/Iris"><b>jaedb/Iris</b></a><br><sub>Discover, explore and manage your music library across multiple sources with this beautiful web-based interface. Iris i…</sub></td>
-<td align="right"><b>1,241</b></td>
-<td align="right">155</td>
+<td align="right"><b>1,242</b></td>
+<td align="right">156</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/sl1pm4t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sl1pm4t/k2tf"><b>sl1pm4t/k2tf</b></a><br><sub>Kubernetes YAML to Terraform HCL converter</sub></td>
 <td align="right"><b>1,231</b></td>
-<td align="right">109</td>
+<td align="right">108</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
-<td align="right"><b>1,221</b></td>
-<td align="right">108</td>
-<td>Java</td>
+<td><img src="https://github.com/yo-WASSUP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yo-WASSUP/Good-Badminton"><b>yo-WASSUP/Good-Badminton</b></a><br><sub>🏸 AI Badminton Hawk-Eye System</sub></td>
+<td align="right"><b>1,220</b></td>
+<td align="right">310</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/yo-WASSUP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yo-WASSUP/Good-Badminton"><b>yo-WASSUP/Good-Badminton</b></a><br><sub>🏸 AI Badminton Hawk-Eye System</sub></td>
-<td align="right"><b>1,218</b></td>
-<td align="right">310</td>
-<td>Python</td>
+<td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
+<td align="right"><b>1,220</b></td>
+<td align="right">108</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Arachnid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arachnid/solidity-stringutils"><b>Arachnid/solidity-stringutils</b></a><br><sub>Basic string utilities for Solidity</sub></td>
+<td><img src="https://github.com/maknz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maknz/slack"><b>maknz/slack</b></a><br><sub>A simple PHP package for sending messages to Slack, with a focus on ease of use and elegant syntax.</sub></td>
 <td align="right"><b>1,157</b></td>
-<td align="right">372</td>
-<td>Solidity</td>
+<td align="right">205</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/maknz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maknz/slack"><b>maknz/slack</b></a><br><sub>A simple PHP package for sending messages to Slack, with a focus on ease of use and elegant syntax.</sub></td>
+<td><img src="https://github.com/Arachnid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arachnid/solidity-stringutils"><b>Arachnid/solidity-stringutils</b></a><br><sub>Basic string utilities for Solidity</sub></td>
 <td align="right"><b>1,156</b></td>
-<td align="right">205</td>
-<td>PHP</td>
+<td align="right">372</td>
+<td>Solidity</td>
 </tr>
 </tbody>
 </table>
@@ -754,8 +754,8 @@
 | Makefile | 1 | ▋ | 1.6k | #70 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
 | ArkTS | 1 | ▋ | 1.5k | #75 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
 | Lua | 1 | ▋ | 1.4k | #82 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
-| Java | 1 | ▋ | 1.2k | #95 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
-| Solidity | 1 | ▋ | 1.2k | #99 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |
+| Java | 1 | ▋ | 1.2k | #96 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
+| Solidity | 1 | ▋ | 1.2k | #100 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |
 
 </details>
 

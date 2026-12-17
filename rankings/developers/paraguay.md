@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/manucastelnovo"><img src="https://avatars.githubusercontent.com/u/103391400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manucastelnovo"><b>manucastelnovo</b></a><br><sub>&#64;manucastelnovo</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/khanamiryan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder"><b>khanamiryan/php-qrcode-detector-decoder</b></a><br><sub>This is a PHP library to detect and decode QR-codes. This is first and only QR code reader that works without extension…</sub></td>
-<td align="right"><b>1,413</b></td>
+<td align="right"><b>1,414</b></td>
 <td align="right">321</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,406</b></td>
+<td align="right"><b>1,407</b></td>
 <td align="right">103</td>
 <td>Go</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/material-chip-view"><b>robertlevonyan/material-chip-view</b></a> <sub>archived</sub><br><sub>Material Chip view. Can be used as tags for categories, contacts or creating text clouds</sub></td>
-<td align="right"><b>1,330</b></td>
+<td align="right"><b>1,329</b></td>
 <td align="right">144</td>
 <td>Kotlin</td>
 </tr>
@@ -159,28 +159,28 @@
 <td align="right">20</td>
 <td><img src="https://github.com/shahen94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahen94/react-native-video-processing"><b>shahen94/react-native-video-processing</b></a><br><sub>Native Video editing/trimming/compressing :movie&#95;camera: library for React-Native</sub></td>
 <td align="right"><b>1,292</b></td>
-<td align="right">321</td>
+<td align="right">322</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
+<td align="right"><b>1,263</b></td>
+<td align="right">91</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UForm"><b>unum-cloud/UForm</b></a><br><sub>Distributed training &amp; inference for multimodal perception: shared embeddings across text, images, video, audio, code &amp;…</sub></td>
 <td align="right"><b>1,262</b></td>
 <td align="right">77</td>
 <td>Cuda</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,260</b></td>
-<td align="right">91</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">23</td>
 <td><img src="https://github.com/sergeyksv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergeyksv/tingodb"><b>sergeyksv/tingodb</b></a><br><sub>Embedded Node.js database upward compatible with MongoDB</sub></td>
 <td align="right"><b>1,156</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -742,11 +742,11 @@
 | C++ | 5 | ██▌ | 7.3k | #3 <a href="https://github.com/unum-cloud/USearch">unum-cloud/USearch</a> |
 | No language detected | 5 | ██▌ | 5.6k | #4 <a href="https://github.com/ivbeg/awesome-status-pages">ivbeg/awesome-status-pages</a> |
 | HTML | 3 | █▌ | 4.1k | #7 <a href="https://github.com/modularcode/modular-admin-html">modularcode/modular-admin-html</a> |
-| C | 3 | █▌ | 3.9k | #10 <a href="https://github.com/vtereshkov/umka-lang">vtereshkov/umka-lang</a> |
+| C | 3 | █▌ | 4.0k | #10 <a href="https://github.com/vtereshkov/umka-lang">vtereshkov/umka-lang</a> |
 | Swift | 3 | █▌ | 3.7k | #6 <a href="https://github.com/khoren93/SwiftHub">khoren93/SwiftHub</a> |
 | PHP | 3 | █▌ | 2.1k | #16 <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder">khanamiryan/php-qrcode-detector-decoder</a> |
 | Go | 3 | █▌ | 1.9k | #17 <a href="https://github.com/m0n0x41d/haft">m0n0x41d/haft</a> |
-| Cuda | 1 | ▌ | 1.3k | #21 <a href="https://github.com/unum-cloud/UForm">unum-cloud/UForm</a> |
+| Cuda | 1 | ▌ | 1.3k | #22 <a href="https://github.com/unum-cloud/UForm">unum-cloud/UForm</a> |
 | Vala | 1 | ▌ | 399 | #54 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
 | Vim Script | 1 | ▌ | 397 | #57 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
 | Haxe | 1 | ▌ | 338 | #67 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |

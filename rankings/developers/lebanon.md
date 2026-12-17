@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
 
 </div>
 
@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/kristoffzoghbi"><img src="https://avatars.githubusercontent.com/u/3276526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristoffzoghbi"><b>Christophe Zoghbi</b></a><br><sub>&#64;kristoffzoghbi</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">28</td>
-<td><sub>Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/mhdbouk"><img src="https://avatars.githubusercontent.com/u/114245392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdbouk"><b>Mohamad Dbouk</b></a><br><sub>&#64;mhdbouk</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">27</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/abdallahalsamman"><img src="https://avatars.githubusercontent.com/u/12014839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahalsamman"><b>Abdallah Alsamman</b></a><br><sub>&#64;abdallahalsamman</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Tripoli, Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/kristoffzoghbi"><img src="https://avatars.githubusercontent.com/u/3276526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristoffzoghbi"><b>Christophe Zoghbi</b></a><br><sub>&#64;kristoffzoghbi</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">28</td>
+<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,738 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,746 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,14 +277,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>1,362</b></td>
-<td align="right">81</td>
+<td align="right"><b>1,422</b></td>
+<td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,346</b></td>
 <td align="right">143</td>
 <td>—</td>
 </tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/moazbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moazbuilds/claudeclaw"><b>moazbuilds/claudeclaw</b></a><br><sub>A lightweight, open-source OpenClaw version built into your Claude Code.</sub></td>
-<td align="right"><b>1,335</b></td>
-<td align="right">240</td>
+<td align="right"><b>1,333</b></td>
+<td align="right">241</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/otaha178.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otaha178/Emotion-recognition"><b>otaha178/Emotion-recognition</b></a><br><sub>Real time emotion recognition</sub></td>
-<td align="right"><b>1,240</b></td>
-<td align="right">369</td>
+<td align="right"><b>1,239</b></td>
+<td align="right">368</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-vlm"><b>mit-han-lab/streaming-vlm</b></a><br><sub>StreamingVLM: Real-Time Understanding for Infinite Video Streams</sub></td>
-<td align="right"><b>1,126</b></td>
+<td align="right"><b>1,136</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
@@ -367,16 +367,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,038</b></td>
-<td align="right">347</td>
+<td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
+<td align="right"><b>1,040</b></td>
+<td align="right">96</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
-<td align="right"><b>1,038</b></td>
-<td align="right">95</td>
+<td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
+<td align="right"><b>1,039</b></td>
+<td align="right">347</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -397,27 +397,27 @@
 <td align="right">54</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyengine"><b>mit-han-lab/tinyengine</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
 <td align="right"><b>972</b></td>
-<td align="right">166</td>
+<td align="right">164</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/TinyChatEngine"><b>mit-han-lab/TinyChatEngine</b></a><br><sub>TinyChatEngine: On-Device LLM Inference Library</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>972</b></td>
 <td align="right">101</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Tiramisu-Compiler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tiramisu-Compiler/tiramisu"><b>Tiramisu-Compiler/tiramisu</b></a><br><sub>A polyhedral compiler for expressing fast and portable data parallel algorithms</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">142</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/robustness"><b>MadryLab/robustness</b></a><br><sub>A library for experimenting with, training and evaluating neural networks, with a focus on adversarial robustness.</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">179</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v2 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
-<td align="right"><b>936</b></td>
+<td align="right"><b>938</b></td>
 <td align="right">248</td>
 <td>C#</td>
 </tr>

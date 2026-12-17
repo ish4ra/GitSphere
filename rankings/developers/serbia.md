@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -655,42 +655,42 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/xenohunter"><img src="https://avatars.githubusercontent.com/u/2473378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenohunter"><b>Phil Filippak</b></a><br><sub>&#64;xenohunter</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">23</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/SoftDev0208"><img src="https://avatars.githubusercontent.com/u/213454198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftDev0208"><b>Kamo M</b></a><br><sub>&#64;SoftDev0208</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">16</td>
+<td><sub>Belgrade, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/maxpoletaev"><img src="https://avatars.githubusercontent.com/u/1812128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxpoletaev"><b>Max Poletaev</b></a><br><sub>&#64;maxpoletaev</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">95</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/SoftDev0208"><img src="https://avatars.githubusercontent.com/u/213454198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftDev0208"><b>Kamo M</b></a><br><sub>&#64;SoftDev0208</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">16</td>
-<td><sub>Belgrade, Serbia</sub></td>
-</tr>
-<tr>
 <td align="right">94</td>
 <td><a href="https://github.com/bocke"><img src="https://avatars.githubusercontent.com/u/1743504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bocke"><b>Bocke</b></a><br><sub>&#64;bocke</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">7</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/dusansimic"><img src="https://avatars.githubusercontent.com/u/12685466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusansimic"><b>Dušan Simić</b></a><br><sub>&#64;dusansimic</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">269</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/nnx0r"><img src="https://avatars.githubusercontent.com/u/3460368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnx0r"><b>Nenad Novaković</b></a><br><sub>&#64;nnx0r</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">34</td>
 <td><sub>Serbia</sub></td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;310k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;310k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PT.json">JSON</a>
 
 </div>
 
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/yt-whisper"><b>m1guelpf/yt-whisper</b></a><br><sub>Using OpenAI&#39;s Whisper to automatically generate YouTube subtitles</sub></td>
 <td align="right"><b>1,440</b></td>
-<td align="right">143</td>
+<td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/0xacb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xacb/recollapse"><b>0xacb/recollapse</b></a><br><sub>REcollapse is a helper tool for black-box regex fuzzing to bypass validations and discover normalizations in web applic…</sub></td>
-<td align="right"><b>1,391</b></td>
+<td align="right"><b>1,393</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Suzie1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes"><b>Suzie1/ComfyUI&#95;Comfyroll&#95;CustomNodes</b></a><br><sub>Custom nodes for SDXL and SD1.5 including Multi-ControlNet, LoRA, Aspect Ratio, Process Switches, and many more nodes.</sub></td>
-<td align="right"><b>1,358</b></td>
+<td align="right"><b>1,362</b></td>
 <td align="right">180</td>
 <td>Python</td>
 </tr>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,362 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

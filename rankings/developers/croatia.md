@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;97k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;97k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HR.json">JSON</a>
 
 </div>
 
@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/dagostini"><img src="https://avatars.githubusercontent.com/u/7551680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagostini"><b>Dejan Agostini</b></a><br><sub>&#64;dagostini</sub></td>
+<td><a href="https://github.com/dalijap"><img src="https://avatars.githubusercontent.com/u/35191789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalijap"><b>Dalija Prasnikar</b></a><br><sub>&#64;dalijap</sub></td>
 <td align="right"><b>147</b></td>
-<td align="right">27</td>
+<td align="right">9</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/dalijap"><img src="https://avatars.githubusercontent.com/u/35191789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalijap"><b>Dalija Prasnikar</b></a><br><sub>&#64;dalijap</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/dagostini"><img src="https://avatars.githubusercontent.com/u/7551680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagostini"><b>Dejan Agostini</b></a><br><sub>&#64;dagostini</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">27</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -737,8 +737,8 @@
 | 103 | [Marko Topolnik](https://github.com/mtopolnik) <sub>&#64;mtopolnik</sub> | **94** | 36 | <sub>Zagreb, Croatia</sub> |
 | 104 | [Kristijan Bartol](https://github.com/kristijanbartol) <sub>&#64;kristijanbartol</sub> | **93** | 69 | <sub>Croatia</sub> |
 | 105 | [Marin Heđeš](https://github.com/SincerelyFaust) <sub>&#64;SincerelyFaust</sub> | **93** | 12 | <sub>Croatia</sub> |
-| 106 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **92** | 61 | <sub>Zagreb, Croatia</sub> |
-| 107 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **92** | 35 | <sub>Croatia</sub> |
+| 106 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **92** | 35 | <sub>Croatia</sub> |
+| 107 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **91** | 62 | <sub>Zagreb, Croatia</sub> |
 | 108 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **91** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
 | 109 | [Aleksandar Topuzović](https://github.com/atopuzov) <sub>&#64;atopuzov</sub> | **89** | 180 | <sub>Zagreb, Croatia</sub> |
 | 110 | [Denis Kasak](https://github.com/dkasak) <sub>&#64;dkasak</sub> | **89** | 147 | <sub>Croatia</sub> |
@@ -764,8 +764,8 @@
 | 130 | [Ivan Voras](https://github.com/ivoras) <sub>&#64;ivoras</sub> | **73** | 115 | <sub>Croatia</sub> |
 | 131 | [Sven Skender](https://github.com/sskender) <sub>&#64;sskender</sub> | **73** | 87 | <sub>Croatia</sub> |
 | 132 | [Željko Prša](https://github.com/zeljkoprsa) <sub>&#64;zeljkoprsa</sub> | **73** | 77 | <sub>Osijek, Croatia</sub> |
-| 133 | [Bartol Deak](https://github.com/bdeak4) <sub>&#64;bdeak4</sub> | **72** | 60 | <sub>Split, Croatia</sub> |
-| 134 | [Dorian Urem](https://github.com/dodoburner) <sub>&#64;dodoburner</sub> | **71** | 65 | <sub>Croatia</sub> |
+| 133 | [Dorian Urem](https://github.com/dodoburner) <sub>&#64;dodoburner</sub> | **71** | 65 | <sub>Croatia</sub> |
+| 134 | [Bartol Deak](https://github.com/bdeak4) <sub>&#64;bdeak4</sub> | **71** | 60 | <sub>Split, Croatia</sub> |
 | 135 | [Marko](https://github.com/aussieboi) <sub>&#64;aussieboi</sub> | **71** | 48 | <sub>Croatia</sub> |
 | 136 | [Marin Benčević](https://github.com/marinbenc) <sub>&#64;marinbenc</sub> | **71** | 43 | <sub>Osijek, Croatia</sub> |
 | 137 | [David Bojanić](https://github.com/DavidBoja) <sub>&#64;DavidBoja</sub> | **71** | 21 | <sub>Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,771 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,802 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

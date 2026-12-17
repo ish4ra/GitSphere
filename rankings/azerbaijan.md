@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,21 +33,21 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/ScrewFast"><b>mearashadowfax/ScrewFast</b></a><br><sub>Open-source Astro website template with sleek, customizable TailwindCSS components</sub></td>
 <td align="right"><b>1,456</b></td>
-<td align="right">395</td>
+<td align="right">396</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
-<td align="right"><b>1,017</b></td>
-<td align="right">113</td>
+<td align="right"><b>1,015</b></td>
+<td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Theyka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theyka/Turnstile-Solver"><b>Theyka/Turnstile-Solver</b></a><br><sub>Python-based turnstile solver using the patchright library, featuring multi-threaded execution, API integration, and su…</sub></td>
-<td align="right"><b>997</b></td>
-<td align="right">237</td>
+<td align="right"><b>999</b></td>
+<td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>

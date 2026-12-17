@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 772</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 201</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 772</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>772</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>772</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HT.json">JSON</a>
 
 </div>
 
@@ -367,59 +367,59 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/beaucicotduchelinfresnel"><img src="https://avatars.githubusercontent.com/u/142334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaucicotduchelinfresnel"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;beaucicotduchelinfresnel</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">29</td>
+<td><sub>Port-au-Prince, Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/bloworlf"><img src="https://avatars.githubusercontent.com/u/39887108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bloworlf"><b>Mathurin Bloworlf</b></a><br><sub>&#64;bloworlf</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Port-au-Prince, Haïti</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/crypthomax"><img src="https://avatars.githubusercontent.com/u/45676101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypthomax"><b>crypthomax</b></a><br><sub>&#64;crypthomax</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/tichif"><img src="https://avatars.githubusercontent.com/u/44842859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tichif"><b>Dalzon Charles-Hébert</b></a><br><sub>&#64;tichif</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">111</td>
 <td><sub>Port-au-Prince,Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roodjinocherilus"><b>Roodjino Cherilus</b></a><br><sub>&#64;roodjinocherilus</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">57</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ycazeau"><img src="https://avatars.githubusercontent.com/u/37384232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ycazeau"><b>Yves Ronaldo CAZEAU</b></a><br><sub>&#64;ycazeau</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">32</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/mama00"><img src="https://avatars.githubusercontent.com/u/39074101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mama00"><b>Marceus jethro</b></a><br><sub>&#64;mama00</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/MarvelAmazon"><img src="https://avatars.githubusercontent.com/u/45379329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarvelAmazon"><b>Yvel Marcelin</b></a><br><sub>&#64;MarvelAmazon</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">29</td>
 <td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/beaucicotduchelinfresnel"><img src="https://avatars.githubusercontent.com/u/142334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaucicotduchelinfresnel"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;beaucicotduchelinfresnel</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">28</td>
-<td><sub>Port-au-Prince, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Jerrycharles44"><img src="https://avatars.githubusercontent.com/u/44773496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerrycharles44"><b>Jerrycharles44</b></a><br><sub>&#64;Jerrycharles44</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">216</td>
-<td><sub>36 Frecyneau Ruelle Thomas Saint-marc, Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/jnermano"><img src="https://avatars.githubusercontent.com/u/6181258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnermano"><b>Ermano Nicolas Joseph</b></a><br><sub>&#64;jnermano</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">71</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/cterogene"><img src="https://avatars.githubusercontent.com/u/37662844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cterogene"><b>Claudio Terogene</b></a><br><sub>&#64;cterogene</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">28</td>
 <td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Jerrycharles44"><img src="https://avatars.githubusercontent.com/u/44773496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerrycharles44"><b>Jerrycharles44</b></a><br><sub>&#64;Jerrycharles44</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">216</td>
+<td><sub>36 Frecyneau Ruelle Thomas Saint-marc, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1464,7 +1464,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 772 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 48 of 92 in round 1.
+- **Location discovery:** term 51 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

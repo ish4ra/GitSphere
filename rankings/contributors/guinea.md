@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 529</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 196</sub> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 529</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 198</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>196</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>198</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–196
+### Ranks 101–198
 
 <details>
-<summary><b>Ranks 101–196</b></summary>
+<summary><b>Ranks 101–198</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1023,13 +1023,15 @@
 | 187 | [DKT](https://github.com/oumardoukoure) <sub>&#64;oumardoukoure</sub> | **2** | 1 | 0 | 0 | 0 |
 | 188 | [𝑧𝑦𝑛 🍓. ❛](https://github.com/Berrystatic) <sub>&#64;Berrystatic</sub> | **2** | 0 | 0 | 0 | 0 |
 | 189 | [easylinkguinea](https://github.com/easylinkguinea) <sub>&#64;easylinkguinea</sub> | **2** | 0 | 0 | 0 | 0 |
-| 190 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **1** | 1 | 0 | 0 | 0 |
-| 191 | [Abdallah Djikine](https://github.com/AbdallahDjikine) <sub>&#64;AbdallahDjikine</sub> | **1** | 1 | 0 | 0 | 0 |
-| 192 | [MhdBalde](https://github.com/Balday2) <sub>&#64;Balday2</sub> | **1** | 1 | 0 | 0 | 0 |
-| 193 | [fiicode](https://github.com/fiicode) <sub>&#64;fiicode</sub> | **1** | 0 | 0 | 0 | 0 |
-| 194 | [Kana Bah](https://github.com/kanabah) <sub>&#64;kanabah</sub> | **1** | 0 | 0 | 0 | 0 |
-| 195 | [Mamadou Lamarana Diallo](https://github.com/lamarana55) <sub>&#64;lamarana55</sub> | **1** | 0 | 0 | 0 | 0 |
-| 196 | [aral-tipster](https://github.com/fougniguelossenyyeo-ux) <sub>&#64;fougniguelossenyyeo-ux</sub> | **1** | 0 | 0 | 0 | 0 |
+| 190 | [Elhadj Aliou Diallo](https://github.com/elhadjalioud9-gif) <sub>&#64;elhadjalioud9-gif</sub> | **2** | 0 | 0 | 0 | 0 |
+| 191 | [Fodé amadou](https://github.com/fodeamadou2004-sketch) <sub>&#64;fodeamadou2004-sketch</sub> | **2** | 0 | 0 | 0 | 0 |
+| 192 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **1** | 1 | 0 | 0 | 0 |
+| 193 | [Abdallah Djikine](https://github.com/AbdallahDjikine) <sub>&#64;AbdallahDjikine</sub> | **1** | 1 | 0 | 0 | 0 |
+| 194 | [MhdBalde](https://github.com/Balday2) <sub>&#64;Balday2</sub> | **1** | 1 | 0 | 0 | 0 |
+| 195 | [fiicode](https://github.com/fiicode) <sub>&#64;fiicode</sub> | **1** | 0 | 0 | 0 | 0 |
+| 196 | [Kana Bah](https://github.com/kanabah) <sub>&#64;kanabah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 197 | [Mamadou Lamarana Diallo](https://github.com/lamarana55) <sub>&#64;lamarana55</sub> | **1** | 0 | 0 | 0 | 0 |
+| 198 | [aral-tipster](https://github.com/fougniguelossenyyeo-ux) <sub>&#64;fougniguelossenyyeo-ux</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1088,10 +1090,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 369 of 529 discovered developers (160 awaiting measurement).
+- **Measured:** 374 of 529 discovered developers (155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 76 in round 2.
+- **Location discovery:** term 25 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

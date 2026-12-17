@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Malware-Exhibit"><b>alvin-tosh/Malware-Exhibit</b></a><br><sub>🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have Compiled &amp; analysed by researchers🔥 to understand more a…</sub></td>
-<td align="right"><b>1,208</b></td>
+<td align="right"><b>1,207</b></td>
 <td align="right">196</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/awesome-mobile-CTF"><b>xtiankisutsa/awesome-mobile-CTF</b></a><br><sub>This is a curated list of mobile based CTFs, write-ups and vulnerable apps. Most of them are android based due to the p…</sub></td>
-<td align="right"><b>1,170</b></td>
+<td align="right"><b>1,171</b></td>
 <td align="right">225</td>
 <td>—</td>
 </tr>

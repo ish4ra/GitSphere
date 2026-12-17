@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator</sub></td>
-<td align="right"><b>2,206</b></td>
+<td align="right"><b>2,207</b></td>
 <td align="right">97</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/perazaharmonics"><img src="https://avatars.githubusercontent.com/u/141517235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perazaharmonics"><b>J. Enrique Peraza, MEngEE</b></a><br><sub>&#64;perazaharmonics</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">8</td>
 <td><sub>Hatillo, Puerto Rico</sub></td>
 </tr>

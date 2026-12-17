@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 161</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 162</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>161</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/SOYOO974"><img src="https://avatars.githubusercontent.com/u/74067140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOYOO974"><b>SOYOO</b></a><br><sub>&#64;SOYOO974 · 1 followers</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">319</td>
+<td align="right"><b>342</b></td>
+<td align="right">329</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–161
+### Ranks 101–162
 
 <details>
-<summary><b>Ranks 101–161</b></summary>
+<summary><b>Ranks 101–162</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -940,11 +940,11 @@
 | 104 | [jerem.re](https://github.com/jerem-point-re) <sub>&#64;jerem-point-re</sub> | **17** | 9 | 7 | 0 | 0 |
 | 105 | [DAMOUR ROUGEMONT Maxime](https://github.com/MaximeRougemont) <sub>&#64;MaximeRougemont</sub> | **16** | 12 | 0 | 0 | 0 |
 | 106 | [nicojennyamelia19-png](https://github.com/nicojennyamelia19-png) <sub>&#64;nicojennyamelia19-png</sub> | **15** | 12 | 2 | 0 | 0 |
-| 107 | [Dina Rajaonson](https://github.com/dinaraj) <sub>&#64;dinaraj</sub> | **14** | 10 | 0 | 0 | 0 |
-| 108 | [Etienne VAYTILINGOM](https://github.com/Arro38) <sub>&#64;Arro38</sub> | **14** | 9 | 2 | 0 | 0 |
-| 109 | [Daphné ANTILOPE](https://github.com/DaphneAntilope) <sub>&#64;DaphneAntilope</sub> | **14** | 8 | 1 | 0 | 0 |
-| 110 | [Adilson CAMALON](https://github.com/Dibou974) <sub>&#64;Dibou974</sub> | **13** | 11 | 0 | 0 | 0 |
-| 111 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **12** | 10 | 0 | 0 | 0 |
+| 107 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **15** | 11 | 0 | 0 | 0 |
+| 108 | [Dina Rajaonson](https://github.com/dinaraj) <sub>&#64;dinaraj</sub> | **14** | 10 | 0 | 0 | 0 |
+| 109 | [Etienne VAYTILINGOM](https://github.com/Arro38) <sub>&#64;Arro38</sub> | **14** | 9 | 2 | 0 | 0 |
+| 110 | [Daphné ANTILOPE](https://github.com/DaphneAntilope) <sub>&#64;DaphneAntilope</sub> | **14** | 8 | 1 | 0 | 0 |
+| 111 | [Adilson CAMALON](https://github.com/Dibou974) <sub>&#64;Dibou974</sub> | **13** | 11 | 0 | 0 | 0 |
 | 112 | [RPSebb](https://github.com/RPSebb) <sub>&#64;RPSebb</sub> | **12** | 9 | 0 | 0 | 0 |
 | 113 | [PIGNOLET Alexandre](https://github.com/Konker974) <sub>&#64;Konker974</sub> | **12** | 7 | 0 | 0 | 0 |
 | 114 | [Ashvin PAÏNIAYE](https://github.com/AshvinPainiaye) <sub>&#64;AshvinPainiaye</sub> | **12** | 0 | 0 | 0 | 0 |
@@ -992,9 +992,10 @@
 | 156 | [Raccoon974](https://github.com/azimakbaraly) <sub>&#64;azimakbaraly</sub> | **1** | 0 | 0 | 0 | 0 |
 | 157 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
 | 158 | [Simon DOIGNEAUX](https://github.com/SDoigneaux) <sub>&#64;SDoigneaux</sub> | **1** | 0 | 0 | 0 | 0 |
-| 159 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 160 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [Cédric Gauthier](https://github.com/CedricPOI) <sub>&#64;CedricPOI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1058,7 +1059,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 346 of 436 discovered developers (90 awaiting measurement).
+- **Measured:** 350 of 436 discovered developers (86 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

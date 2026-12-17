@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 291</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;158k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;158k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AE.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/leap71"><img src="https://avatars.githubusercontent.com/u/147378246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leap71"><b>LEAP 71</b></a><br><sub>&#64;leap71</sub></td>
-<td align="right"><b>1,260</b></td>
+<td align="right"><b>1,261</b></td>
 <td align="right">21</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
@@ -867,9 +867,9 @@
 | 233 | [Hassan Nawaz](https://github.com/theycallmehassan1) <sub>&#64;theycallmehassan1</sub> | **150** | 9 | <sub>Dubai</sub> |
 | 234 | [Mohamed Atef Fahmy](https://github.com/Muhammadatef) <sub>&#64;Muhammadatef</sub> | **149** | 64 | <sub>Abu Dhabi, United Arab Emirates</sub> |
 | 235 | [gllyst](https://github.com/gllyst) <sub>&#64;gllyst</sub> | **149** | 47 | <sub>dubai</sub> |
-| 236 | [Alexey Kiselev](https://github.com/alexeykiselev) <sub>&#64;alexeykiselev</sub> | **148** | 43 | <sub>Dubai</sub> |
-| 237 | [Ali Halabyah](https://github.com/alihalabyah) <sub>&#64;alihalabyah</sub> | **147** | 1,334 | <sub>UAE</sub> |
-| 238 | [JoeVenner](https://github.com/joeVenner) <sub>&#64;joeVenner</sub> | **147** | 57 | <sub>UAE</sub> |
+| 236 | [JoeVenner](https://github.com/joeVenner) <sub>&#64;joeVenner</sub> | **148** | 58 | <sub>UAE</sub> |
+| 237 | [Alexey Kiselev](https://github.com/alexeykiselev) <sub>&#64;alexeykiselev</sub> | **148** | 43 | <sub>Dubai</sub> |
+| 238 | [Ali Halabyah](https://github.com/alihalabyah) <sub>&#64;alihalabyah</sub> | **146** | 1,334 | <sub>UAE</sub> |
 | 239 | [Realank](https://github.com/Realank) <sub>&#64;Realank</sub> | **146** | 130 | <sub>Dubai</sub> |
 | 240 | [Zubaydullo](https://github.com/Zubaydullo) <sub>&#64;Zubaydullo</sub> | **145** | 44 | <sub>Abu Dhabi, United Arab Emirates</sub> |
 | 241 | [Sujan P.](https://github.com/sujoff) <sub>&#64;sujoff</sub> | **145** | 15 | <sub>Dubai, UAE</sub> |
@@ -919,10 +919,10 @@
 | 277 | [Mohamed Adam](https://github.com/Ramahadam) <sub>&#64;Ramahadam</sub> | **127** | 31 | <sub>Dubai - United Arab Emirates</sub> |
 | 278 | [senthilkumar2185](https://github.com/sk2185) <sub>&#64;sk2185</sub> | **127** | 25 | <sub>AbuDhabi, United Arab Emirates</sub> |
 | 279 | [Katja Sirazitdinova](https://github.com/katjasrz) <sub>&#64;katjasrz</sub> | **127** | 14 | <sub>Dubai, UAE</sub> |
-| 280 | [pujie1216](https://github.com/pujie1216) <sub>&#64;pujie1216</sub> | **127** | 7 | <sub>Dubai</sub> |
-| 281 | [Zaryab](https://github.com/zaryab2000) <sub>&#64;zaryab2000</sub> | **126** | 108 | <sub>Dubai</sub> |
-| 282 | [Sahan Dissanayaka](https://github.com/SahanDisa) <sub>&#64;SahanDisa</sub> | **126** | 105 | <sub>Dubai, United Arab Emirates</sub> |
-| 283 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **126** | 9 | <sub>Dubai</sub> |
+| 280 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **127** | 9 | <sub>Dubai</sub> |
+| 281 | [pujie1216](https://github.com/pujie1216) <sub>&#64;pujie1216</sub> | **127** | 7 | <sub>Dubai</sub> |
+| 282 | [Zaryab](https://github.com/zaryab2000) <sub>&#64;zaryab2000</sub> | **126** | 108 | <sub>Dubai</sub> |
+| 283 | [Sahan Dissanayaka](https://github.com/SahanDisa) <sub>&#64;SahanDisa</sub> | **126** | 105 | <sub>Dubai, United Arab Emirates</sub> |
 | 284 | [Max Kordek](https://github.com/maxkordek) <sub>&#64;maxkordek</sub> | **126** | 0 | <sub>Dubai</sub> |
 | 285 | [Züri Bar Yochay](https://github.com/mathusiast) <sub>&#64;mathusiast</sub> | **125** | 419 | <sub>United Arab Emirates</sub> |
 | 286 | [yubaraj poudel](https://github.com/yubarajpoudel) <sub>&#64;yubarajpoudel</sub> | **124** | 152 | <sub>United Arab emirates, Dubai</sub> |
@@ -1036,8 +1036,8 @@
 | 394 | [Mohamad Yahia](https://github.com/maddada) <sub>&#64;maddada</sub> | **88** | 128 | <sub>Dubai, United Arab Emirates.</sub> |
 | 395 | [Mizan Ali](https://github.com/mizanxali) <sub>&#64;mizanxali</sub> | **88** | 90 | <sub>Abu Dhabi, UAE</sub> |
 | 396 | [Theodore R. Smith](https://github.com/hopeseekr) <sub>&#64;hopeseekr</sub> | **88** | 71 | <sub>Dubai, UAE</sub> |
-| 397 | [Hugeicons](https://github.com/hugeicons) <sub>&#64;hugeicons</sub> | **88** | 0 | <sub>Dubai</sub> |
-| 398 | [Ali Aqa Atayee](https://github.com/aliatayee) <sub>&#64;aliatayee</sub> | **87** | 49 | <sub>Dubai, United Arab Emirates</sub> |
+| 397 | [Ali Aqa Atayee](https://github.com/aliatayee) <sub>&#64;aliatayee</sub> | **87** | 49 | <sub>Dubai, United Arab Emirates</sub> |
+| 398 | [Hugeicons](https://github.com/hugeicons) <sub>&#64;hugeicons</sub> | **87** | 0 | <sub>Dubai</sub> |
 | 399 | [Mamdouh Aboammar](https://github.com/imMamdouhaboammar) <sub>&#64;imMamdouhaboammar</sub> | **85** | 141 | <sub>UAE</sub> |
 | 400 | [Skyf0l](https://github.com/skyf0l) <sub>&#64;skyf0l</sub> | **85** | 70 | <sub>Dubai</sub> |
 | 401 | [21Z](https://github.com/21Z) <sub>&#64;21Z</sub> | **85** | 10 | <sub>Dubai, United Arab Emirates</sub> |
@@ -1115,20 +1115,20 @@
 | 473 | [Jihad Hadj Husein](https://github.com/hadzhehsen) <sub>&#64;hadzhehsen</sub> | **66** | 7 | <sub>Dubai, United Arab Emirates</sub> |
 | 474 | [Shanu Kumar](https://github.com/Sshanu) <sub>&#64;Sshanu</sub> | **66** | 0 | <sub>Abu Dhabi, UAE</sub> |
 | 475 | [Peter Sergeant](https://github.com/pjlsergeant) <sub>&#64;pjlsergeant</sub> | **65** | 93 | <sub>Dubai, United Arab Emirates</sub> |
-| 476 | [jaafar yousssef](https://github.com/jaafar2000) <sub>&#64;jaafar2000</sub> | **65** | 49 | <sub>United Arab Emirates</sub> |
-| 477 | [Pavel Shabarkin](https://github.com/shabarkin) <sub>&#64;shabarkin</sub> | **65** | 36 | <sub>Dubai, UAE</sub> |
-| 478 | [Blobby](https://github.com/BlobbyDev) <sub>&#64;BlobbyDev</sub> | **65** | 27 | <sub>Dubai, UAE</sub> |
-| 479 | [Ahmed Riyad](https://github.com/AhmedRiyad) <sub>&#64;AhmedRiyad</sub> | **65** | 12 | <sub>United Arab Emirates</sub> |
-| 480 | [Oussama Ammar](https://github.com/mr-daedalium) <sub>&#64;mr-daedalium</sub> | **65** | 1 | <sub>Dubai</sub> |
-| 481 | [Angelo Laub](https://github.com/angelol) <sub>&#64;angelol</sub> | **65** | 0 | <sub>Dubai</sub> |
-| 482 | [Mohamed Feddad](https://github.com/mrf345) <sub>&#64;mrf345</sub> | **65** | 0 | <sub>UAE</sub> |
-| 483 | [Mohamed Moawia](https://github.com/shalaga44) <sub>&#64;shalaga44</sub> | **64** | 133 | <sub>United Arab Emirates</sub> |
-| 484 | [Huzaifa Mohammed](https://github.com/Huzaifa785) <sub>&#64;Huzaifa785</sub> | **64** | 118 | <sub>Dubai, UAE</sub> |
-| 485 | [Eunwoo](https://github.com/eunwoo-levi) <sub>&#64;eunwoo-levi</sub> | **64** | 86 | <sub>Dubai, United Arab Emirates</sub> |
-| 486 | [Ahmed Radwan](https://github.com/AhmedARadwan) <sub>&#64;AhmedARadwan</sub> | **64** | 59 | <sub>Dubai</sub> |
-| 487 | [Loïc Tosser](https://github.com/wowi42) <sub>&#64;wowi42</sub> | **64** | 31 | <sub>Dubai, United Arab Emirates</sub> |
-| 488 | [Omar Elgendy](https://github.com/omaratef3221) <sub>&#64;omaratef3221</sub> | **64** | 30 | <sub>Dubai, United Arab Emirates</sub> |
-| 489 | [Anton Yakutovich](https://github.com/drakulavich) <sub>&#64;drakulavich</sub> | **64** | 0 | <sub>Abu Dhabi, UAE</sub> |
+| 476 | [Anton Yakutovich](https://github.com/drakulavich) <sub>&#64;drakulavich</sub> | **65** | 60 | <sub>Abu Dhabi, UAE</sub> |
+| 477 | [jaafar yousssef](https://github.com/jaafar2000) <sub>&#64;jaafar2000</sub> | **65** | 49 | <sub>United Arab Emirates</sub> |
+| 478 | [Pavel Shabarkin](https://github.com/shabarkin) <sub>&#64;shabarkin</sub> | **65** | 36 | <sub>Dubai, UAE</sub> |
+| 479 | [Blobby](https://github.com/BlobbyDev) <sub>&#64;BlobbyDev</sub> | **65** | 27 | <sub>Dubai, UAE</sub> |
+| 480 | [Ahmed Riyad](https://github.com/AhmedRiyad) <sub>&#64;AhmedRiyad</sub> | **65** | 12 | <sub>United Arab Emirates</sub> |
+| 481 | [Oussama Ammar](https://github.com/mr-daedalium) <sub>&#64;mr-daedalium</sub> | **65** | 1 | <sub>Dubai</sub> |
+| 482 | [Angelo Laub](https://github.com/angelol) <sub>&#64;angelol</sub> | **65** | 0 | <sub>Dubai</sub> |
+| 483 | [Mohamed Feddad](https://github.com/mrf345) <sub>&#64;mrf345</sub> | **65** | 0 | <sub>UAE</sub> |
+| 484 | [Mohamed Moawia](https://github.com/shalaga44) <sub>&#64;shalaga44</sub> | **64** | 133 | <sub>United Arab Emirates</sub> |
+| 485 | [Huzaifa Mohammed](https://github.com/Huzaifa785) <sub>&#64;Huzaifa785</sub> | **64** | 118 | <sub>Dubai, UAE</sub> |
+| 486 | [Eunwoo](https://github.com/eunwoo-levi) <sub>&#64;eunwoo-levi</sub> | **64** | 86 | <sub>Dubai, United Arab Emirates</sub> |
+| 487 | [Ahmed Radwan](https://github.com/AhmedARadwan) <sub>&#64;AhmedARadwan</sub> | **64** | 59 | <sub>Dubai</sub> |
+| 488 | [Loïc Tosser](https://github.com/wowi42) <sub>&#64;wowi42</sub> | **64** | 31 | <sub>Dubai, United Arab Emirates</sub> |
+| 489 | [Omar Elgendy](https://github.com/omaratef3221) <sub>&#64;omaratef3221</sub> | **64** | 30 | <sub>Dubai, United Arab Emirates</sub> |
 | 490 | [Nidal Al](https://github.com/level09) <sub>&#64;level09</sub> | **63** | 116 | <sub>Dubai</sub> |
 | 491 | [Anas Muhammed](https://github.com/anasanzari) <sub>&#64;anasanzari</sub> | **63** | 47 | <sub>Dubai, United Arab Emirates</sub> |
 | 492 | [Sergey Petrov](https://github.com/Pr0Ger) <sub>&#64;Pr0Ger</sub> | **63** | 20 | <sub>Dubai</sub> |
@@ -1162,18 +1162,18 @@
 | 512 | [Max Nikonov-Shmitov](https://github.com/charonviz) <sub>&#64;charonviz</sub> | **59** | 27 | <sub>United Arab Emirates</sub> |
 | 513 | [Oussama](https://github.com/ousid) <sub>&#64;ousid</sub> | **58** | 82 | <sub>United Arab Emirates</sub> |
 | 514 | [Akram Chauhan](https://github.com/AkramChauhan) <sub>&#64;AkramChauhan</sub> | **58** | 20 | <sub>Dubai, United Arab Emirates</sub> |
-| 515 | [Ibrahim Fahdah](https://github.com/IbrahimFahdah) <sub>&#64;IbrahimFahdah</sub> | **57** | 33 | <sub>UAE</sub> |
-| 516 | [h4ckologic](https://github.com/h4ckologic) <sub>&#64;h4ckologic</sub> | **57** | 12 | <sub>Abu Dhabi</sub> |
-| 517 | [Arash Farahmandi](https://github.com/Arashf) <sub>&#64;Arashf</sub> | **57** | 4 | <sub>United Arab Emirates</sub> |
-| 518 | [Aziz Zoaib](https://github.com/azizzoaib786) <sub>&#64;azizzoaib786</sub> | **57** | 0 | <sub>Dubai, UAE</sub> |
-| 519 | [Imran Imtiaz](https://github.com/Imran-imtiaz48) <sub>&#64;Imran-imtiaz48</sub> | **56** | 230 | <sub>United arab emirates</sub> |
-| 520 | [Nikhil Kapila](https://github.com/nkapila6) <sub>&#64;nkapila6</sub> | **56** | 138 | <sub>Dubai, United Arab Emirates</sub> |
-| 521 | [Harith Onigemo](https://github.com/Harithmetic1) <sub>&#64;Harithmetic1</sub> | **56** | 90 | <sub>Dubai, United Arab Emirates</sub> |
-| 522 | [Ore Adegbite](https://github.com/or4dx) <sub>&#64;or4dx</sub> | **56** | 39 | <sub>Dubai, United Arab Emirates</sub> |
-| 523 | [sharonsahadevan](https://github.com/sharonsahadevan) <sub>&#64;sharonsahadevan</sub> | **56** | 37 | <sub>Dubai , United Arab Emirates</sub> |
-| 524 | [Danil Zherebtsov](https://github.com/DanilZherebtsov) <sub>&#64;DanilZherebtsov</sub> | **56** | 21 | <sub>Dubai, UAE</sub> |
-| 525 | [Kartik Nair](https://github.com/kartiknair) <sub>&#64;kartiknair</sub> | **56** | 0 | <sub>Dubai, UAE</sub> |
-| 526 | [Kirill Agalakov](https://github.com/raveclassic) <sub>&#64;raveclassic</sub> | **56** | 0 | <sub>Dubai, UAE</sub> |
+| 515 | [Kirill Agalakov](https://github.com/raveclassic) <sub>&#64;raveclassic</sub> | **57** | 49 | <sub>Dubai, UAE</sub> |
+| 516 | [Ibrahim Fahdah](https://github.com/IbrahimFahdah) <sub>&#64;IbrahimFahdah</sub> | **57** | 33 | <sub>UAE</sub> |
+| 517 | [h4ckologic](https://github.com/h4ckologic) <sub>&#64;h4ckologic</sub> | **57** | 12 | <sub>Abu Dhabi</sub> |
+| 518 | [Arash Farahmandi](https://github.com/Arashf) <sub>&#64;Arashf</sub> | **57** | 4 | <sub>United Arab Emirates</sub> |
+| 519 | [Aziz Zoaib](https://github.com/azizzoaib786) <sub>&#64;azizzoaib786</sub> | **57** | 0 | <sub>Dubai, UAE</sub> |
+| 520 | [Imran Imtiaz](https://github.com/Imran-imtiaz48) <sub>&#64;Imran-imtiaz48</sub> | **56** | 230 | <sub>United arab emirates</sub> |
+| 521 | [Nikhil Kapila](https://github.com/nkapila6) <sub>&#64;nkapila6</sub> | **56** | 138 | <sub>Dubai, United Arab Emirates</sub> |
+| 522 | [Harith Onigemo](https://github.com/Harithmetic1) <sub>&#64;Harithmetic1</sub> | **56** | 90 | <sub>Dubai, United Arab Emirates</sub> |
+| 523 | [Ore Adegbite](https://github.com/or4dx) <sub>&#64;or4dx</sub> | **56** | 39 | <sub>Dubai, United Arab Emirates</sub> |
+| 524 | [sharonsahadevan](https://github.com/sharonsahadevan) <sub>&#64;sharonsahadevan</sub> | **56** | 37 | <sub>Dubai , United Arab Emirates</sub> |
+| 525 | [Danil Zherebtsov](https://github.com/DanilZherebtsov) <sub>&#64;DanilZherebtsov</sub> | **56** | 21 | <sub>Dubai, UAE</sub> |
+| 526 | [Kartik Nair](https://github.com/kartiknair) <sub>&#64;kartiknair</sub> | **56** | 0 | <sub>Dubai, UAE</sub> |
 | 527 | [Sunil Vijayan](https://github.com/sunilvijayan7) <sub>&#64;sunilvijayan7</sub> | **56** | 0 | <sub>Dubai</sub> |
 | 528 | [Dennis S.](https://github.com/SmetDenis) <sub>&#64;SmetDenis</sub> | **55** | 61 | <sub>UAE</sub> |
 | 529 | [Mike Lubinets](https://github.com/mersinvald) <sub>&#64;mersinvald</sub> | **54** | 110 | <sub>Abu Dhabi, UAE</sub> |
@@ -1221,18 +1221,18 @@
 | 571 | [Mohammed Razil Rahees](https://github.com/mohammedrazilrahees01-stack) <sub>&#64;mohammedrazilrahees01-stack</sub> | **47** | 21 | <sub>United Arab Emirates</sub> |
 | 572 | [Zagham Nadeem](https://github.com/zagham-nadeem) <sub>&#64;zagham-nadeem</sub> | **46** | 207 | <sub>Dubai, United Arab Emirates</sub> |
 | 573 | [Guillermo Jeremy De La Cruz Onton](https://github.com/GuillermoDLCO) <sub>&#64;GuillermoDLCO</sub> | **46** | 98 | <sub>Dubai, United Arab Emirates</sub> |
-| 574 | [Gold KingZ](https://github.com/oqyh) <sub>&#64;oqyh</sub> | **46** | 50 | <sub>🇦🇪 United Arab Emirates 🇦🇪</sub> |
-| 575 | [Moayed Abdulhafiez](https://github.com/MrMaximeliom) <sub>&#64;MrMaximeliom</sub> | **46** | 44 | <sub>United Arab Emirates - Abu Dhabi</sub> |
-| 576 | [Muhammad Ali](https://github.com/kmuhammadali) <sub>&#64;kmuhammadali</sub> | **46** | 39 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 577 | [Blaise Cruz](https://github.com/jcblaisecruz02) <sub>&#64;jcblaisecruz02</sub> | **46** | 29 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 578 | [Danyel Alkeddah](https://github.com/danyelkeddah) <sub>&#64;danyelkeddah</sub> | **46** | 24 | <sub>Dubai, United Arab Emirates</sub> |
-| 579 | [Omar Haris](https://github.com/omar-haris) <sub>&#64;omar-haris</sub> | **46** | 16 | <sub>Dubai</sub> |
-| 580 | [Amr Labib](https://github.com/amrlabib) <sub>&#64;amrlabib</sub> | **46** | 0 | <sub>Dubai, UAE</sub> |
-| 581 | [Artem Innokentiev](https://github.com/artinnok) <sub>&#64;artinnok</sub> | **46** | 0 | <sub>Abu Dhabi, UAE</sub> |
-| 582 | [Faraz Khan](https://github.com/frzkn) <sub>&#64;frzkn</sub> | **46** | 0 | <sub>Dubai</sub> |
-| 583 | [Jesús-Javier Chi-Domínguez](https://github.com/JJChiDguez) <sub>&#64;JJChiDguez</sub> | **46** | 0 | <sub>Abu Dhabi, UAE</sub> |
-| 584 | [Moski Doski](https://github.com/moski) <sub>&#64;moski</sub> | **46** | 0 | <sub>Dubai</sub> |
-| 585 | [Balu Naik](https://github.com/BaluNaik) <sub>&#64;BaluNaik</sub> | **45** | 66 | <sub>Dubai, United Arab Emirates</sub> |
+| 574 | [Balu Naik](https://github.com/BaluNaik) <sub>&#64;BaluNaik</sub> | **46** | 66 | <sub>Dubai, United Arab Emirates</sub> |
+| 575 | [Gold KingZ](https://github.com/oqyh) <sub>&#64;oqyh</sub> | **46** | 50 | <sub>🇦🇪 United Arab Emirates 🇦🇪</sub> |
+| 576 | [Moayed Abdulhafiez](https://github.com/MrMaximeliom) <sub>&#64;MrMaximeliom</sub> | **46** | 44 | <sub>United Arab Emirates - Abu Dhabi</sub> |
+| 577 | [Muhammad Ali](https://github.com/kmuhammadali) <sub>&#64;kmuhammadali</sub> | **46** | 39 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 578 | [Blaise Cruz](https://github.com/jcblaisecruz02) <sub>&#64;jcblaisecruz02</sub> | **46** | 29 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 579 | [Danyel Alkeddah](https://github.com/danyelkeddah) <sub>&#64;danyelkeddah</sub> | **46** | 24 | <sub>Dubai, United Arab Emirates</sub> |
+| 580 | [Omar Haris](https://github.com/omar-haris) <sub>&#64;omar-haris</sub> | **46** | 16 | <sub>Dubai</sub> |
+| 581 | [Amr Labib](https://github.com/amrlabib) <sub>&#64;amrlabib</sub> | **46** | 0 | <sub>Dubai, UAE</sub> |
+| 582 | [Artem Innokentiev](https://github.com/artinnok) <sub>&#64;artinnok</sub> | **46** | 0 | <sub>Abu Dhabi, UAE</sub> |
+| 583 | [Faraz Khan](https://github.com/frzkn) <sub>&#64;frzkn</sub> | **46** | 0 | <sub>Dubai</sub> |
+| 584 | [Jesús-Javier Chi-Domínguez](https://github.com/JJChiDguez) <sub>&#64;JJChiDguez</sub> | **46** | 0 | <sub>Abu Dhabi, UAE</sub> |
+| 585 | [Moski Doski](https://github.com/moski) <sub>&#64;moski</sub> | **46** | 0 | <sub>Dubai</sub> |
 | 586 | [Md Abu Talha](https://github.com/talha08) <sub>&#64;talha08</sub> | **45** | 47 | <sub>Dubai, United Arab Emirates</sub> |
 | 587 | [Khizer Naeem](https://github.com/kxr) <sub>&#64;kxr</sub> | **45** | 43 | <sub>Dubai, UAE</sub> |
 | 588 | [sudoalgorithm](https://github.com/sudoalgorithm) <sub>&#64;sudoalgorithm</sub> | **45** | 31 | <sub>Dubai, United Arab Emirates</sub> |
@@ -1336,9 +1336,9 @@
 | 686 | [Vadym Zhyshchynskyi](https://github.com/vadymzh) <sub>&#64;vadymzh</sub> | **34** | 0 | <sub>Dubai, United Arab Emirates</sub> |
 | 687 | [Pascal Watteel](https://github.com/piwi3910) <sub>&#64;piwi3910</sub> | **33** | 98 | <sub>United Arab Emirates</sub> |
 | 688 | [Mohammad Al-Hussein](https://github.com/Al-Hussein-96) <sub>&#64;Al-Hussein-96</sub> | **33** | 58 | <sub>Dubai, United Arab Emirates</sub> |
-| 689 | [Tehuan Melo](https://github.com/tehuanmelo) <sub>&#64;tehuanmelo</sub> | **33** | 35 | <sub>Abu Dhabi - United Arab Emirates</sub> |
-| 690 | [Nisar Muhammad](https://github.com/nisarnis-prog) <sub>&#64;nisarnis-prog</sub> | **33** | 20 | <sub>Ajman, United Arab Emirates</sub> |
-| 691 | [DALPAT I](https://github.com/dalpat98) <sub>&#64;dalpat98</sub> | **33** | 0 | <sub>Dubai</sub> |
+| 689 | [DALPAT I](https://github.com/dalpat98) <sub>&#64;dalpat98</sub> | **33** | 42 | <sub>Dubai</sub> |
+| 690 | [Tehuan Melo](https://github.com/tehuanmelo) <sub>&#64;tehuanmelo</sub> | **33** | 35 | <sub>Abu Dhabi - United Arab Emirates</sub> |
+| 691 | [Nisar Muhammad](https://github.com/nisarnis-prog) <sub>&#64;nisarnis-prog</sub> | **33** | 20 | <sub>Ajman, United Arab Emirates</sub> |
 | 692 | [Edo](https://github.com/edo-zhou) <sub>&#64;edo-zhou</sub> | **33** | 0 | <sub>Dubai</sub> |
 | 693 | [Marko Marković](https://github.com/markomarkovic) <sub>&#64;markomarkovic</sub> | **33** | 0 | <sub>Abu Dhabi, UAE</sub> |
 | 694 | [Shoriful Islam](https://github.com/khanshorif331) <sub>&#64;khanshorif331</sub> | **32** | 121 | <sub>Abu Dhabi,United Arab Emirates</sub> |
@@ -1624,36 +1624,36 @@
 | 966 | [Sam V](https://github.com/SamarthaKV29) <sub>&#64;SamarthaKV29</sub> | **17** | 0 | <sub>UAE</sub> |
 | 967 | [salman zafar](https://github.com/salmanzafar949) <sub>&#64;salmanzafar949</sub> | **16** | 107 | <sub>Dubai, UAE</sub> |
 | 968 | [Md Aman Khan](https://github.com/aman2712) <sub>&#64;aman2712</sub> | **16** | 78 | <sub>United Arab Emirates</sub> |
-| 969 | [Sumit S. Agrawal](https://github.com/tech-sumit) <sub>&#64;tech-sumit</sub> | **16** | 62 | <sub>Dubai, United Arab Emirates</sub> |
-| 970 | [Hawau Olamide Toyin](https://github.com/Theehawau) <sub>&#64;Theehawau</sub> | **16** | 61 | <sub>United Arab Emirates</sub> |
-| 971 | [Abdullah Zameek](https://github.com/abdullahzameek) <sub>&#64;abdullahzameek</sub> | **16** | 57 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 972 | [Muhammad Junaid Hassan](https://github.com/mastercoder3) <sub>&#64;mastercoder3</sub> | **16** | 53 | <sub>Dubai, United Arab Emirates</sub> |
-| 973 | [Subin George](https://github.com/subin-george) <sub>&#64;subin-george</sub> | **16** | 51 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 974 | [Ahad Ali](https://github.com/ahadali) <sub>&#64;ahadali</sub> | **16** | 43 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 975 | [Rainbow](https://github.com/RainbowCandyX) <sub>&#64;RainbowCandyX</sub> | **16** | 41 | <sub>United Arab Emirates</sub> |
-| 976 | [Abdush Shakoor Mohamed Nazeer](https://github.com/MegaColorBoy) <sub>&#64;MegaColorBoy</sub> | **16** | 36 | <sub>United Arab Emirates</sub> |
-| 977 | [Muhammed Hashir Musthafa](https://github.com/muhammed-hashir-musthafa) <sub>&#64;muhammed-hashir-musthafa</sub> | **16** | 35 | <sub>Dubai, United Arab Emirates</sub> |
-| 978 | [Kapil Rajesh Kavitha](https://github.com/kapilrk-04) <sub>&#64;kapilrk-04</sub> | **16** | 33 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 979 | [Ibrahim Elrouby](https://github.com/Ibrahim-3d) <sub>&#64;Ibrahim-3d</sub> | **16** | 30 | <sub>Dubai, UAE</sub> |
-| 980 | [M.Yasir Ali Shah](https://github.com/planetapex) <sub>&#64;planetapex</sub> | **16** | 28 | <sub>Dubai, United Arab Emirates</sub> |
-| 981 | [Abdul Basit Hansi](https://github.com/Afzalhansi) <sub>&#64;Afzalhansi</sub> | **16** | 26 | <sub>Dubai, United Arab Emirates</sub> |
-| 982 | [Adeel Ali](https://github.com/DevAdeel) <sub>&#64;DevAdeel</sub> | **16** | 25 | <sub>Dubai, United Arab Emirates</sub> |
-| 983 | [Nariman Adam](https://github.com/narimanadam) <sub>&#64;narimanadam</sub> | **16** | 25 | <sub>Dubai, United Arab Emirates</sub> |
-| 984 | [Emad Poursina](https://github.com/emadpoursina) <sub>&#64;emadpoursina</sub> | **16** | 24 | <sub>Dubai, Dubai, United Arab Emira…</sub> |
-| 985 | [Ousama Alhennawi](https://github.com/osam7a) <sub>&#64;osam7a</sub> | **16** | 22 | <sub>Ajman, United Arab Emirates</sub> |
-| 986 | [Mahak Aggarwal](https://github.com/MahakAggarwal) <sub>&#64;MahakAggarwal</sub> | **16** | 16 | <sub>United Arab Emirates</sub> |
-| 987 | [Ian Hamilton](https://github.com/ianrhamilton) <sub>&#64;ianrhamilton</sub> | **16** | 15 | <sub>Dubai, United Arab Emirates</sub> |
-| 988 | [Mohammad Al Bourm](https://github.com/MohammadAhmadAlBourm) <sub>&#64;MohammadAhmadAlBourm</sub> | **16** | 12 | <sub>Sharjah United Arab Emirates</sub> |
-| 989 | [Unais Siddiqui](https://github.com/unais5) <sub>&#64;unais5</sub> | **16** | 12 | <sub>AbuDhabi, United Arab Emirates</sub> |
-| 990 | [Murtaza Khursheed Hussain](https://github.com/murtazakhussain) <sub>&#64;murtazakhussain</sub> | **16** | 9 | <sub>Dubai, United Arab Emirates</sub> |
-| 991 | [Murphy](https://github.com/ddruids) <sub>&#64;ddruids</sub> | **16** | 8 | <sub>Dubai, United Arab Emirates</sub> |
-| 992 | [Hadiyya S. Mattummathodi](https://github.com/HadiyyaMattummathodi) <sub>&#64;HadiyyaMattummathodi</sub> | **16** | 8 | <sub>Abu Dhabi, United Arab Emirates</sub> |
-| 993 | [Ali Al-Saqban](https://github.com/WakeMeAtThree) <sub>&#64;WakeMeAtThree</sub> | **16** | 5 | <sub>Sharjah, United Arab Emirates</sub> |
-| 994 | [LF Labs Repositories](https://github.com/LovelyFinance) <sub>&#64;LovelyFinance</sub> | **16** | 3 | <sub>United Arab Emirates</sub> |
-| 995 | [0d Team](https://github.com/0dteam) <sub>&#64;0dteam</sub> | **16** | 0 | <sub>UAE</sub> |
-| 996 | [Satish Sharma](https://github.com/iamsatishsharma) <sub>&#64;iamsatishsharma</sub> | **16** | 0 | <sub>Dubai, UAE</sub> |
-| 997 | [Joel Turcotte Gaucher](https://github.com/JoelCode) <sub>&#64;JoelCode</sub> | **16** | 0 | <sub>Dubai - United Arab Emirates</sub> |
-| 998 | [Manoj Kumar s](https://github.com/manojkumar3692) <sub>&#64;manojkumar3692</sub> | **16** | 0 | <sub>Dubai</sub> |
+| 969 | [Manoj Kumar s](https://github.com/manojkumar3692) <sub>&#64;manojkumar3692</sub> | **16** | 64 | <sub>Dubai</sub> |
+| 970 | [Sumit S. Agrawal](https://github.com/tech-sumit) <sub>&#64;tech-sumit</sub> | **16** | 62 | <sub>Dubai, United Arab Emirates</sub> |
+| 971 | [Hawau Olamide Toyin](https://github.com/Theehawau) <sub>&#64;Theehawau</sub> | **16** | 61 | <sub>United Arab Emirates</sub> |
+| 972 | [Abdullah Zameek](https://github.com/abdullahzameek) <sub>&#64;abdullahzameek</sub> | **16** | 57 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 973 | [Muhammad Junaid Hassan](https://github.com/mastercoder3) <sub>&#64;mastercoder3</sub> | **16** | 53 | <sub>Dubai, United Arab Emirates</sub> |
+| 974 | [Subin George](https://github.com/subin-george) <sub>&#64;subin-george</sub> | **16** | 51 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 975 | [Ahad Ali](https://github.com/ahadali) <sub>&#64;ahadali</sub> | **16** | 43 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 976 | [Rainbow](https://github.com/RainbowCandyX) <sub>&#64;RainbowCandyX</sub> | **16** | 41 | <sub>United Arab Emirates</sub> |
+| 977 | [Abdush Shakoor Mohamed Nazeer](https://github.com/MegaColorBoy) <sub>&#64;MegaColorBoy</sub> | **16** | 36 | <sub>United Arab Emirates</sub> |
+| 978 | [Muhammed Hashir Musthafa](https://github.com/muhammed-hashir-musthafa) <sub>&#64;muhammed-hashir-musthafa</sub> | **16** | 35 | <sub>Dubai, United Arab Emirates</sub> |
+| 979 | [Kapil Rajesh Kavitha](https://github.com/kapilrk-04) <sub>&#64;kapilrk-04</sub> | **16** | 33 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 980 | [Ibrahim Elrouby](https://github.com/Ibrahim-3d) <sub>&#64;Ibrahim-3d</sub> | **16** | 30 | <sub>Dubai, UAE</sub> |
+| 981 | [M.Yasir Ali Shah](https://github.com/planetapex) <sub>&#64;planetapex</sub> | **16** | 28 | <sub>Dubai, United Arab Emirates</sub> |
+| 982 | [Abdul Basit Hansi](https://github.com/Afzalhansi) <sub>&#64;Afzalhansi</sub> | **16** | 26 | <sub>Dubai, United Arab Emirates</sub> |
+| 983 | [Adeel Ali](https://github.com/DevAdeel) <sub>&#64;DevAdeel</sub> | **16** | 25 | <sub>Dubai, United Arab Emirates</sub> |
+| 984 | [Nariman Adam](https://github.com/narimanadam) <sub>&#64;narimanadam</sub> | **16** | 25 | <sub>Dubai, United Arab Emirates</sub> |
+| 985 | [Emad Poursina](https://github.com/emadpoursina) <sub>&#64;emadpoursina</sub> | **16** | 24 | <sub>Dubai, Dubai, United Arab Emira…</sub> |
+| 986 | [Ousama Alhennawi](https://github.com/osam7a) <sub>&#64;osam7a</sub> | **16** | 22 | <sub>Ajman, United Arab Emirates</sub> |
+| 987 | [Mahak Aggarwal](https://github.com/MahakAggarwal) <sub>&#64;MahakAggarwal</sub> | **16** | 16 | <sub>United Arab Emirates</sub> |
+| 988 | [Ian Hamilton](https://github.com/ianrhamilton) <sub>&#64;ianrhamilton</sub> | **16** | 15 | <sub>Dubai, United Arab Emirates</sub> |
+| 989 | [Mohammad Al Bourm](https://github.com/MohammadAhmadAlBourm) <sub>&#64;MohammadAhmadAlBourm</sub> | **16** | 12 | <sub>Sharjah United Arab Emirates</sub> |
+| 990 | [Unais Siddiqui](https://github.com/unais5) <sub>&#64;unais5</sub> | **16** | 12 | <sub>AbuDhabi, United Arab Emirates</sub> |
+| 991 | [Murtaza Khursheed Hussain](https://github.com/murtazakhussain) <sub>&#64;murtazakhussain</sub> | **16** | 9 | <sub>Dubai, United Arab Emirates</sub> |
+| 992 | [Murphy](https://github.com/ddruids) <sub>&#64;ddruids</sub> | **16** | 8 | <sub>Dubai, United Arab Emirates</sub> |
+| 993 | [Hadiyya S. Mattummathodi](https://github.com/HadiyyaMattummathodi) <sub>&#64;HadiyyaMattummathodi</sub> | **16** | 8 | <sub>Abu Dhabi, United Arab Emirates</sub> |
+| 994 | [Ali Al-Saqban](https://github.com/WakeMeAtThree) <sub>&#64;WakeMeAtThree</sub> | **16** | 5 | <sub>Sharjah, United Arab Emirates</sub> |
+| 995 | [LF Labs Repositories](https://github.com/LovelyFinance) <sub>&#64;LovelyFinance</sub> | **16** | 3 | <sub>United Arab Emirates</sub> |
+| 996 | [0d Team](https://github.com/0dteam) <sub>&#64;0dteam</sub> | **16** | 0 | <sub>UAE</sub> |
+| 997 | [Satish Sharma](https://github.com/iamsatishsharma) <sub>&#64;iamsatishsharma</sub> | **16** | 0 | <sub>Dubai, UAE</sub> |
+| 998 | [Joel Turcotte Gaucher](https://github.com/JoelCode) <sub>&#64;JoelCode</sub> | **16** | 0 | <sub>Dubai - United Arab Emirates</sub> |
 | 999 | [Saad](https://github.com/one-loop) <sub>&#64;one-loop</sub> | **16** | 0 | <sub>Abu Dhabi</sub> |
 | 1000 | [Rehan Mumtaz](https://github.com/r3haanM) <sub>&#64;r3haanM</sub> | **15** | 120 | <sub>Dubai, United Arab Emirates</sub> |
 

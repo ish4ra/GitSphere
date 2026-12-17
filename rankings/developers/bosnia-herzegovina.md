@@ -860,7 +860,7 @@
 | 226 | [Edis](https://github.com/edo979) <sub>&#64;edo979</sub> | **13** | 70 | <sub>Bosnia and Herzegovina</sub> |
 | 227 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **13** | 46 | <sub>Bosnia and Herzegovina</sub> |
 | 228 | [Emrah Isović](https://github.com/EmrahIso) <sub>&#64;EmrahIso</sub> | **13** | 39 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 229 | [nezir](https://github.com/nezirz) <sub>&#64;nezirz</sub> | **13** | 35 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 229 | [nezir](https://github.com/nezirz) <sub>&#64;nezirz</sub> | **13** | 36 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 230 | [Amar-Omerika](https://github.com/Amar-Omerika) <sub>&#64;Amar-Omerika</sub> | **13** | 30 | <sub>Mostar, Bosnia and Herzegovina</sub> |
 | 231 | [Harun Kološ](https://github.com/hkolos1) <sub>&#64;hkolos1</sub> | **13** | 29 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 232 | [Steffan&#95;nj](https://github.com/Steffannj) <sub>&#64;Steffannj</sub> | **13** | 25 | <sub>Doboj, Bosnia &amp; Herzegovina</sub> |

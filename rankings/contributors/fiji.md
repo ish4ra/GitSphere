@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 229</sub> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 231</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>229</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>231</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
 
 </div>
 
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/phpoh"><img src="https://avatars.githubusercontent.com/u/64546661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpoh"><b>phpoh</b></a><br><sub>&#64;phpoh · 20 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">66</td>
+<td align="right"><b>113</b></td>
+<td align="right">68</td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–229
+### Ranks 101–231
 
 <details>
-<summary><b>Ranks 101–229</b></summary>
+<summary><b>Ranks 101–231</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1042,27 +1042,29 @@
 | 206 | [eason xi](https://github.com/xiliangliang) <sub>&#64;xiliangliang</sub> | **1** | 0 | 0 | 0 | 0 |
 | 207 | [leo liu](https://github.com/bjlnly) <sub>&#64;bjlnly</sub> | **1** | 0 | 0 | 0 | 1 |
 | 208 | [tommy&#95;fei](https://github.com/fzcz) <sub>&#64;fzcz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 209 | [Logic](https://github.com/jaclla) <sub>&#64;jaclla</sub> | **1** | 0 | 0 | 0 | 1 |
-| 210 | [Orionxty](https://github.com/Orionxty) <sub>&#64;Orionxty</sub> | **1** | 0 | 0 | 0 | 0 |
-| 211 | [TRooY Dan David](https://github.com/TRooYY) <sub>&#64;TRooYY</sub> | **1** | 0 | 0 | 0 | 0 |
-| 212 | [Wilb](https://github.com/bobodev) <sub>&#64;bobodev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 213 | [Alex Lin](https://github.com/dsdfc) <sub>&#64;dsdfc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 214 | [listen Echo](https://github.com/listenecho) <sub>&#64;listenecho</sub> | **1** | 0 | 0 | 0 | 0 |
-| 215 | [Avery Jameson](https://github.com/LJiang219) <sub>&#64;LJiang219</sub> | **1** | 0 | 0 | 0 | 0 |
-| 216 | [gangwei Group](https://github.com/qingclass) <sub>&#64;qingclass</sub> | **1** | 0 | 0 | 0 | 0 |
-| 217 | [WZY](https://github.com/WZY1002) <sub>&#64;WZY1002</sub> | **1** | 0 | 0 | 0 | 0 |
-| 218 | [xiyan daddy](https://github.com/xiyandd) <sub>&#64;xiyandd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 219 | [XieBin](https://github.com/aqxiebin) <sub>&#64;aqxiebin</sub> | **1** | 0 | 0 | 0 | 1 |
-| 220 | [awsalone](https://github.com/awsalone) <sub>&#64;awsalone</sub> | **1** | 0 | 0 | 0 | 0 |
-| 221 | [Tate Smith](https://github.com/echowiz) <sub>&#64;echowiz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 222 | [john leo](https://github.com/johnlau3) <sub>&#64;johnlau3</sub> | **1** | 0 | 0 | 0 | 0 |
-| 223 | [Ken Xie](https://github.com/ken-xiepeng) <sub>&#64;ken-xiepeng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 224 | [LIPEIXIN](https://github.com/knight2020) <sub>&#64;knight2020</sub> | **1** | 0 | 0 | 0 | 0 |
-| 225 | [joe](https://github.com/liuhuicmd) <sub>&#64;liuhuicmd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 226 | [Joan zhang](https://github.com/LoJoan1216) <sub>&#64;LoJoan1216</sub> | **1** | 0 | 0 | 0 | 0 |
-| 227 | [li Xiang Shun](https://github.com/mu-zi-feng) <sub>&#64;mu-zi-feng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 228 | [YuWeiFeng](https://github.com/qihe0608) <sub>&#64;qihe0608</sub> | **1** | 0 | 0 | 0 | 0 |
-| 229 | [Liam Yang](https://github.com/swizermeng) <sub>&#64;swizermeng</sub> | **1** | 0 | 0 | 0 | 1 |
+| 209 | [Jax Huang](https://github.com/HuangJiaXing233) <sub>&#64;HuangJiaXing233</sub> | **1** | 0 | 0 | 0 | 0 |
+| 210 | [Logic](https://github.com/jaclla) <sub>&#64;jaclla</sub> | **1** | 0 | 0 | 0 | 1 |
+| 211 | [Orionxty](https://github.com/Orionxty) <sub>&#64;Orionxty</sub> | **1** | 0 | 0 | 0 | 0 |
+| 212 | [TRooY Dan David](https://github.com/TRooYY) <sub>&#64;TRooYY</sub> | **1** | 0 | 0 | 0 | 0 |
+| 213 | [Wilb](https://github.com/bobodev) <sub>&#64;bobodev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 214 | [FragrantXue](https://github.com/Cryptinum) <sub>&#64;Cryptinum</sub> | **1** | 0 | 0 | 0 | 0 |
+| 215 | [Alex Lin](https://github.com/dsdfc) <sub>&#64;dsdfc</sub> | **1** | 0 | 0 | 0 | 0 |
+| 216 | [listen Echo](https://github.com/listenecho) <sub>&#64;listenecho</sub> | **1** | 0 | 0 | 0 | 0 |
+| 217 | [Avery Jameson](https://github.com/LJiang219) <sub>&#64;LJiang219</sub> | **1** | 0 | 0 | 0 | 0 |
+| 218 | [gangwei Group](https://github.com/qingclass) <sub>&#64;qingclass</sub> | **1** | 0 | 0 | 0 | 0 |
+| 219 | [WZY](https://github.com/WZY1002) <sub>&#64;WZY1002</sub> | **1** | 0 | 0 | 0 | 0 |
+| 220 | [xiyan daddy](https://github.com/xiyandd) <sub>&#64;xiyandd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 221 | [XieBin](https://github.com/aqxiebin) <sub>&#64;aqxiebin</sub> | **1** | 0 | 0 | 0 | 1 |
+| 222 | [awsalone](https://github.com/awsalone) <sub>&#64;awsalone</sub> | **1** | 0 | 0 | 0 | 0 |
+| 223 | [Tate Smith](https://github.com/echowiz) <sub>&#64;echowiz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 224 | [john leo](https://github.com/johnlau3) <sub>&#64;johnlau3</sub> | **1** | 0 | 0 | 0 | 0 |
+| 225 | [Ken Xie](https://github.com/ken-xiepeng) <sub>&#64;ken-xiepeng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 226 | [LIPEIXIN](https://github.com/knight2020) <sub>&#64;knight2020</sub> | **1** | 0 | 0 | 0 | 0 |
+| 227 | [joe](https://github.com/liuhuicmd) <sub>&#64;liuhuicmd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 228 | [Joan zhang](https://github.com/LoJoan1216) <sub>&#64;LoJoan1216</sub> | **1** | 0 | 0 | 0 | 0 |
+| 229 | [li Xiang Shun](https://github.com/mu-zi-feng) <sub>&#64;mu-zi-feng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 230 | [YuWeiFeng](https://github.com/qihe0608) <sub>&#64;qihe0608</sub> | **1** | 0 | 0 | 0 | 0 |
+| 231 | [Liam Yang](https://github.com/swizermeng) <sub>&#64;swizermeng</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1120,10 +1122,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 379 of 1,249 discovered developers (870 awaiting measurement).
+- **Measured:** 384 of 1,249 discovered developers (865 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 18 of 32 in round 1.
+- **Location discovery:** term 21 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

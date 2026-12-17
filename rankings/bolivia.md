@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cuevhv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuevhv/mamma"><b>cuevhv/mamma</b></a><br><sub>Official code for MAMMA: Markerless Accurate Multi-person Motion Acquisition.</sub></td>
-<td align="right"><b>933</b></td>
-<td align="right">89</td>
+<td align="right"><b>935</b></td>
+<td align="right">90</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ron86i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ron86i/go-siat"><b>ron86i/go-siat</b></a><br><sub>Go SDK for integration with the Integrated Tax Administration System (SIAT).</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">30</td>
 <td>Go</td>
 </tr>
@@ -745,7 +745,7 @@
 | Jupyter Notebook | 3 | █ | 88 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | Ruby | 2 | ▋ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
 | C++ | 2 | ▋ | 548 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
-| Go | 2 | ▋ | 149 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
+| Go | 2 | ▋ | 152 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
 | C# | 2 | ▋ | 95 | #26 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Shell | 2 | ▋ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▋ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |

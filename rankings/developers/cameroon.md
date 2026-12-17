@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">41</td>
 <td><sub>Yaounde</sub></td>
 </tr>
@@ -535,37 +535,37 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valsuh45"><b>Valantine Suh</b></a><br><sub>&#64;Valsuh45</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">62</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/makogeboris"><img src="https://avatars.githubusercontent.com/u/109860257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makogeboris"><b>Makoge Boris</b></a><br><sub>&#64;makogeboris</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">58</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/DipandaAser"><img src="https://avatars.githubusercontent.com/u/54457328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DipandaAser"><b>Dipanda Aser</b></a><br><sub>&#64;DipandaAser</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">39</td>
 <td><sub>Douala-Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/NjohPrince"><img src="https://avatars.githubusercontent.com/u/60319809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NjohPrince"><b>Njoh Noh Prince Junior</b></a><br><sub>&#64;NjohPrince</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">57</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/25muA"><img src="https://avatars.githubusercontent.com/u/160219046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25muA"><b>muazu Jibril</b></a><br><sub>&#64;25muA</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valsuh45"><b>Valantine Suh</b></a><br><sub>&#64;Valsuh45</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">62</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
@@ -1674,7 +1674,7 @@
 | Yaounde Cameroon | 20 | █▎ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
 | Douala Cameroon | 16 | █ | #20 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 14 | ▉ | #214 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |
-| Douala-Cameroon | 10 | ▋ | #76 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
+| Douala-Cameroon | 10 | ▋ | #75 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
 | Bamenda Cameroon | 9 | ▋ | #71 <a href="https://github.com/fais2017">&#64;fais2017</a> |
 | Yaoundé - Cameroon | 7 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
 | Buea-Cameroon | 5 | ▍ | #166 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |

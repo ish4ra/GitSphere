@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 291</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,36 +284,36 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
-<td align="right"><b>1,382</b></td>
+<td align="right"><b>1,383</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,378</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/anastr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastr/SpeedView"><b>anastr/SpeedView</b></a><br><sub>Dynamic Speedometer and Gauge for Android. amazing, powerful, and multi shape :zap:</sub></td>
-<td align="right"><b>1,352</b></td>
-<td align="right">334</td>
+<td align="right"><b>1,351</b></td>
+<td align="right">333</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,314</b></td>
-<td align="right">188</td>
+<td align="right"><b>1,325</b></td>
+<td align="right">189</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Price-Tracking-Web-Scraper"><b>techwithtim/Price-Tracking-Web-Scraper</b></a><br><sub>An automated price tracker that uses bright data, playwright, react and flask.</sub></td>
 <td align="right"><b>1,295</b></td>
-<td align="right">510</td>
+<td align="right">508</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -326,15 +326,15 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">66</td>
+<td align="right"><b>1,252</b></td>
+<td align="right">67</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/hugeicons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugeicons/hugeicons"><b>hugeicons/hugeicons</b></a><br><sub>Beautiful, consistent, pixel-perfect icons for every framework. 66,000+ icons (6,000+ free) for React, Vue, Svelte, Ang…</sub></td>
-<td align="right"><b>1,248</b></td>
-<td align="right">51</td>
+<td align="right"><b>1,251</b></td>
+<td align="right">52</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -347,15 +347,15 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ayoubfathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoubfathi/leaky-paths"><b>ayoubfathi/leaky-paths</b></a><br><sub>A collection of special paths linked to common sensitive APIs, devops internals, frameworks conf, known misconfiguratio…</sub></td>
-<td align="right"><b>1,208</b></td>
+<td align="right"><b>1,209</b></td>
 <td align="right">171</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,196</b></td>
-<td align="right">201</td>
+<td align="right"><b>1,202</b></td>
+<td align="right">202</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/graninas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graninas/software-design-in-haskell"><b>graninas/software-design-in-haskell</b></a><br><sub>Software Design in Haskell. A structured set of materials. How to build real-world applications in Haskell.</sub></td>
-<td align="right"><b>1,116</b></td>
+<td align="right"><b>1,115</b></td>
 <td align="right">69</td>
 <td>Haskell</td>
 </tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/tryAGI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tryAGI/LangChain"><b>tryAGI/LangChain</b></a><br><sub>C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are ope…</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">157</td>
+<td align="right"><b>1,084</b></td>
+<td align="right">158</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/d35ha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d35ha/CallObfuscator"><b>d35ha/CallObfuscator</b></a><br><sub>Obfuscate specific windows apis with different apis</sub></td>
-<td align="right"><b>1,024</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">173</td>
 <td>C++</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/slaylines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slaylines/canvas-engines-comparison"><b>slaylines/canvas-engines-comparison</b></a><br><sub>Performance comparison of different canvas rendering engines.</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
@@ -750,7 +750,7 @@
 | Lua | 1 | ▍ | 1.7k | #34 <a href="https://github.com/onsails/lspkind.nvim">onsails/lspkind.nvim</a> |
 | HCL | 1 | ▍ | 1.6k | #36 <a href="https://github.com/codeaprendiz/learn-devops">codeaprendiz/learn-devops</a> |
 | Kotlin | 1 | ▍ | 1.4k | #40 <a href="https://github.com/anastr/SpeedView">anastr/SpeedView</a> |
-| Dart | 1 | ▍ | 1.2k | #45 <a href="https://github.com/hugeicons/hugeicons">hugeicons/hugeicons</a> |
+| Dart | 1 | ▍ | 1.3k | #45 <a href="https://github.com/hugeicons/hugeicons">hugeicons/hugeicons</a> |
 | Haskell | 1 | ▍ | 1.1k | #51 <a href="https://github.com/graninas/software-design-in-haskell">graninas/software-design-in-haskell</a> |
 | HTML | 1 | ▍ | 1.0k | #56 <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial">techwithtim/Flask-Web-App-Tutorial</a> |
 | Jupyter Notebook | 1 | ▍ | 989 | #58 <a href="https://github.com/ematvey/tensorflow-seq2seq-tutorials">ematvey/tensorflow-seq2seq-tutorials</a> |

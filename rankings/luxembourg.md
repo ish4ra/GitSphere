@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-python-package"><b>fmind/mlops-python-package</b></a><br><sub>Production-shaped MLOps Python package and reference implementation of the MLOps Coding Course: MLflow, scikit-learn, P…</sub></td>
-<td align="right"><b>1,423</b></td>
+<td align="right"><b>1,422</b></td>
 <td align="right">199</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/AIL-framework"><b>CIRCL/AIL-framework</b></a><br><sub>AIL framework - Analysis Information Leak framework. Project moved to https://github.com/ail-project</sub></td>
-<td align="right"><b>1,387</b></td>
+<td align="right"><b>1,389</b></td>
 <td align="right">285</td>
 <td>Python</td>
 </tr>
@@ -109,42 +109,42 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,176</b></td>
-<td align="right">85</td>
+<td align="right"><b>1,180</b></td>
+<td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primesieve"><b>kimwalisch/primesieve</b></a><br><sub>🚀 Fast prime number generator</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">147</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kunai-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kunai-project/kunai"><b>kunai-project/kunai</b></a><br><sub>Threat-hunting tool for Linux</sub></td>
-<td align="right"><b>1,119</b></td>
-<td align="right">83</td>
+<td align="right"><b>1,122</b></td>
+<td align="right">84</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dzove855.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzove855/Bash-web-server"><b>dzove855/Bash-web-server</b></a><br><sub>A purely bash web server, no socat, netcat, etc...</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">51</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/morteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morteza/bootstrap-rtl"><b>morteza/bootstrap-rtl</b></a><br><sub>RTL Theme for Bootstrap v3.x</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">401</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">306</td>
 <td>TypeScript</td>
 </tr>

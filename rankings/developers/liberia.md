@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 895</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>895</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>895</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LR.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">28</td>
 <td><sub>Liberia</sub></td>
 </tr>
@@ -213,45 +213,45 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Lamber22"><img src="https://avatars.githubusercontent.com/u/117817222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamber22"><b>Lamber Joe Kpukuyou</b></a><br><sub>&#64;Lamber22</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">30</td>
+<td><sub>Monrovia, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/dixon-kun"><img src="https://avatars.githubusercontent.com/u/66067607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dixon-kun"><b>dixon-kun</b></a><br><sub>&#64;dixon-kun</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">13</td>
 <td><sub>Liberia Monrovia</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Ezekielweh"><img src="https://avatars.githubusercontent.com/u/111013615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ezekielweh"><b>Ezekiel weh</b></a><br><sub>&#64;Ezekielweh</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td><sub>Monrovia Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/EmmanuelGbafore"><img src="https://avatars.githubusercontent.com/u/22656964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmmanuelGbafore"><b>Emmanuel Gbafore</b></a><br><sub>&#64;EmmanuelGbafore</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">45</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/kollie"><img src="https://avatars.githubusercontent.com/u/11194580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kollie"><b>kollie</b></a><br><sub>&#64;kollie</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">36</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Sayon-okai"><img src="https://avatars.githubusercontent.com/u/90055925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sayon-okai"><b>Sayon T. Okai</b></a><br><sub>&#64;Sayon-okai</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">29</td>
 <td><sub>Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Lamber22"><img src="https://avatars.githubusercontent.com/u/117817222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamber22"><b>Lamber Joe Kpukuyou</b></a><br><sub>&#64;Lamber22</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">30</td>
-<td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -912,21 +912,21 @@
 | 270 | [Isacc S. Sayeh](https://github.com/ISACC-XTR) <sub>&#64;ISACC-XTR</sub> | **0** | 10 | <sub>ELWA, Liberia</sub> |
 | 271 | [Dominic K. Bonney](https://github.com/kwekubonney) <sub>&#64;kwekubonney</sub> | **0** | 10 | <sub>Liberia</sub> |
 | 272 | [Joseph Smith](https://github.com/Teddyrid123) <sub>&#64;Teddyrid123</sub> | **0** | 10 | <sub>Monrovia, Liberia</sub> |
-| 273 | [Ayooluwa](https://github.com/ayooluwa1120-ui) <sub>&#64;ayooluwa1120-ui</sub> | **0** | 9 | <sub>Paynesville, Liberia</sub> |
-| 274 | [Cornelius Brown](https://github.com/corneliusyobillebrowne1-creator) <sub>&#64;corneliusyobillebrowne1-creator</sub> | **0** | 9 | <sub>Monrovia Liberia</sub> |
-| 275 | [Eric C Cubbina](https://github.com/ecubbina) <sub>&#64;ecubbina</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 276 | [Gabriel Dakinah Vincent](https://github.com/Gabriel-Dakinah-Vincent) <sub>&#64;Gabriel-Dakinah-Vincent</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 277 | [H U I X - 2 0 9 9](https://github.com/HUIX-2099) <sub>&#64;HUIX-2099</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 278 | [Julius G Doe Jr](https://github.com/Julius-7890) <sub>&#64;Julius-7890</sub> | **0** | 9 | <sub>GSA Rockhill Community, Paynesv…</sub> |
-| 279 | [Samuel, Joy Kpakima](https://github.com/Kpakima) <sub>&#64;Kpakima</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 280 | [Mohammed Morris Kamara](https://github.com/MohammedMorrisKamara) <sub>&#64;MohammedMorrisKamara</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 281 | [J. Morgan Jallah](https://github.com/morganjallah87) <sub>&#64;morganjallah87</sub> | **0** | 9 | <sub>Liberia</sub> |
-| 282 | [Paul C. Metieh II](https://github.com/pmetieh) <sub>&#64;pmetieh</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 283 | [Samson Bryant](https://github.com/samsonbryant) <sub>&#64;samsonbryant</sub> | **0** | 9 | <sub>Monrovia,Liberia</sub> |
-| 284 | [Software Vala Liberia](https://github.com/softwarevalalib) <sub>&#64;softwarevalalib</sub> | **0** | 9 | <sub>Paynesville, Liberia</sub> |
-| 285 | [Teage](https://github.com/Teage) <sub>&#64;Teage</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 286 | [William S. F. Cole](https://github.com/WilliamCole88) <sub>&#64;WilliamCole88</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
-| 287 | [Wilmot](https://github.com/Wilmot2025) <sub>&#64;Wilmot2025</sub> | **0** | 9 | <sub>Liberia</sub> |
+| 273 | [Cornelius Brown](https://github.com/corneliusyobillebrowne1-creator) <sub>&#64;corneliusyobillebrowne1-creator</sub> | **0** | 9 | <sub>Monrovia Liberia</sub> |
+| 274 | [Eric C Cubbina](https://github.com/ecubbina) <sub>&#64;ecubbina</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 275 | [Gabriel Dakinah Vincent](https://github.com/Gabriel-Dakinah-Vincent) <sub>&#64;Gabriel-Dakinah-Vincent</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 276 | [H U I X - 2 0 9 9](https://github.com/HUIX-2099) <sub>&#64;HUIX-2099</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 277 | [Julius G Doe Jr](https://github.com/Julius-7890) <sub>&#64;Julius-7890</sub> | **0** | 9 | <sub>GSA Rockhill Community, Paynesv…</sub> |
+| 278 | [Samuel, Joy Kpakima](https://github.com/Kpakima) <sub>&#64;Kpakima</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 279 | [Mohammed Morris Kamara](https://github.com/MohammedMorrisKamara) <sub>&#64;MohammedMorrisKamara</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 280 | [J. Morgan Jallah](https://github.com/morganjallah87) <sub>&#64;morganjallah87</sub> | **0** | 9 | <sub>Liberia</sub> |
+| 281 | [Paul C. Metieh II](https://github.com/pmetieh) <sub>&#64;pmetieh</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 282 | [Samson Bryant](https://github.com/samsonbryant) <sub>&#64;samsonbryant</sub> | **0** | 9 | <sub>Monrovia,Liberia</sub> |
+| 283 | [Software Vala Liberia](https://github.com/softwarevalalib) <sub>&#64;softwarevalalib</sub> | **0** | 9 | <sub>Paynesville, Liberia</sub> |
+| 284 | [Teage](https://github.com/Teage) <sub>&#64;Teage</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 285 | [William S. F. Cole](https://github.com/WilliamCole88) <sub>&#64;WilliamCole88</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 286 | [Wilmot](https://github.com/Wilmot2025) <sub>&#64;Wilmot2025</sub> | **0** | 9 | <sub>Liberia</sub> |
+| 287 | [Ayooluwa](https://github.com/ayooluwa1120-ui) <sub>&#64;ayooluwa1120-ui</sub> | **0** | 8 | <sub>Paynesville, Liberia</sub> |
 | 288 | [Elijah K. Baysah](https://github.com/baysahelijahk) <sub>&#64;baysahelijahk</sub> | **0** | 8 | <sub>Paynesville, Liberia</sub> |
 | 289 | [Jonathan Mator](https://github.com/deptechcto) <sub>&#64;deptechcto</sub> | **0** | 8 | <sub>Liberia, Monrovia</sub> |
 | 290 | [Gideon P. suah](https://github.com/Gideon62505) <sub>&#64;Gideon62505</sub> | **0** | 8 | <sub>Monrovia, Liberia</sub> |
@@ -1569,7 +1569,7 @@
 | Monrovia-Liberia | 6 | ▏ | #43 <a href="https://github.com/mysterioux">&#64;mysterioux</a> |
 | Liberia (LR) | 6 | ▏ | #298 <a href="https://github.com/cjiohukbigcarl">&#64;cjiohukbigcarl</a> |
 | Montserrado | 4 | ▏ | #336 <a href="https://github.com/edwardkerkulagithub">&#64;edwardkerkulagithub</a> |
-| Liberia Monrovia | 3 | ▏ | #28 <a href="https://github.com/dixon-kun">&#64;dixon-kun</a> |
+| Liberia Monrovia | 3 | ▏ | #29 <a href="https://github.com/dixon-kun">&#64;dixon-kun</a> |
 | Oldest Congo Town | 3 | ▏ | #115 <a href="https://github.com/TammaCorporation">&#64;TammaCorporation</a> |
 | Harper | 3 | ▏ | #207 <a href="https://github.com/luisbaker-shi">&#64;luisbaker-shi</a> |
 | Yekepa | 3 | ▏ | #463 <a href="https://github.com/Davera7">&#64;Davera7</a> |

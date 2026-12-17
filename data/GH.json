@@ -5,7 +5,7 @@
 "country": {"code":"GH","name":"Ghana","slug":"ghana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":41,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":41,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4Mjk4MTA0Ng==","name":"QuickApp","nameWithOwner":"emonney/QuickApp","url":"https://github.com/emonney/QuickApp","description":"AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication, authorization, role and user management,…","stars":1352,"forks":619,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-02-23T23:22:36Z","pushedAt":"2026-09-01T00:54:46Z","archived":false,"owner":{"login":"emonney","name":"Ebenezer Monney","type":"User","url":"https://github.com/emonney","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"R_kgDORawAmA","name":"timber","nameWithOwner":"kossisoroyce/timber","url":"https://github.com/kossisoroyce/timber","description":"Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to…","stars":693,"forks":23,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-02-27T23:27:36Z","pushedAt":"2026-04-16T16:38:25Z","archived":false,"owner":{"login":"kossisoroyce","name":"Kossiso Udodi","type":"User","url":"https://github.com/kossisoroyce","location":"Accra","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGOvyAQ","name":"bolt-react-native","nameWithOwner":"kangah-codes/bolt-react-native","url":"https://github.com/kangah-codes/bolt-react-native","description":null,"stars":41,"forks":21,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-10-17T11:59:24Z","pushedAt":"2021-10-21T12:39:00Z","archived":false,"owner":{"login":"kangah-codes","name":"Joshua Akangah","type":"User","url":"https://github.com/kangah-codes","location":"Accra, Ghana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNTkxMjAwMzk=","name":"rn-onboarding-screens","nameWithOwner":"AndyOsei/rn-onboarding-screens","url":"https://github.com/AndyOsei/rn-onboarding-screens","description":"Beautiful Onboarding Screens for use in your next react native project.","stars":41,"forks":6,"primaryLanguage":"JavaScript","license":null,"createdAt":"2020-04-26T19:52:08Z","pushedAt":"2022-12-06T18:13:59Z","archived":false,"owner":{"login":"AndyOsei","name":"AndyOsei","type":"User","url":"https://github.com/AndyOsei","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "6437e163ab1b037c",
-"updatedAt": "2026-12-17T16:20:31.834Z",
+"contentHash": "bc910b32640ec1c6",
+"updatedAt": "2026-12-17T19:06:23.243Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T16:20:31.834Z"
+"generatedAt": "2026-12-17T19:06:23.243Z"
 }

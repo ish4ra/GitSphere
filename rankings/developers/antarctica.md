@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/PicasoTheDeal"><img src="https://avatars.githubusercontent.com/u/85729145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a><br><sub>&#64;PicasoTheDeal</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">28</td>
+<td align="right">25</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -1047,11 +1047,11 @@
 | 405 | [Pascal&#95;Me&#95;Maybe](https://github.com/NicholasCStanley) <sub>&#64;NicholasCStanley</sub> | **1** | 6 | <sub>Antarctica</sub> |
 | 406 | [Ardy Caesaryanto](https://github.com/pingua) <sub>&#64;pingua</sub> | **1** | 6 | <sub>Antarctica</sub> |
 | 407 | [Tony Huang](https://github.com/th1056-edu) <sub>&#64;th1056-edu</sub> | **1** | 6 | <sub>Antarctica</sub> |
-| 408 | [Maxim](https://github.com/MaximShichanin) <sub>&#64;MaximShichanin</sub> | **1** | 5 | <sub>Antarctica</sub> |
-| 409 | [Nina](https://github.com/n1na) <sub>&#64;n1na</sub> | **1** | 5 | <sub>Apocalypse Peaks, Antarctica</sub> |
-| 410 | [Holly](https://github.com/theparadoxxdev) <sub>&#64;theparadoxxdev</sub> | **1** | 5 | <sub>Antarctica</sub> |
-| 411 | [Chad Pablo](https://github.com/chadPablo) <sub>&#64;chadPablo</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 412 | [Lord Abner](https://github.com/Lord-Abner) <sub>&#64;Lord-Abner</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 408 | [Lord Abner](https://github.com/Lord-Abner) <sub>&#64;Lord-Abner</sub> | **1** | 5 | <sub>Antarctica</sub> |
+| 409 | [Maxim](https://github.com/MaximShichanin) <sub>&#64;MaximShichanin</sub> | **1** | 5 | <sub>Antarctica</sub> |
+| 410 | [Nina](https://github.com/n1na) <sub>&#64;n1na</sub> | **1** | 5 | <sub>Apocalypse Peaks, Antarctica</sub> |
+| 411 | [Holly](https://github.com/theparadoxxdev) <sub>&#64;theparadoxxdev</sub> | **1** | 5 | <sub>Antarctica</sub> |
+| 412 | [Chad Pablo](https://github.com/chadPablo) <sub>&#64;chadPablo</sub> | **1** | 4 | <sub>Antarctica</sub> |
 | 413 | [Matthew Needes](https://github.com/mneedes) <sub>&#64;mneedes</sub> | **1** | 4 | <sub>NOYB Antarctica</sub> |
 | 414 | [north carolina](https://github.com/northc123) <sub>&#64;northc123</sub> | **1** | 4 | <sub>Antarctica, Antarctica</sub> |
 | 415 | [Nor.E](https://github.com/Null-NorE) <sub>&#64;Null-NorE</sub> | **1** | 4 | <sub>Antarctica</sub> |

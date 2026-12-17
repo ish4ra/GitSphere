@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,311</b></td>
+<td align="right"><b>1,313</b></td>
 <td align="right">132</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/vargasjona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vargasjona/fastapi-alembic-sqlmodel-async"><b>vargasjona/fastapi-alembic-sqlmodel-async</b></a><br><sub>This is a project template which uses FastAPI, Pydantic 2.0, Alembic and async SQLModel as ORM. It shows a complete asy…</sub></td>
-<td align="right"><b>1,267</b></td>
+<td align="right"><b>1,268</b></td>
 <td align="right">168</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/sauljabin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sauljabin/kaskade"><b>sauljabin/kaskade</b></a><br><sub>kaskade is a text user interface for kafka, which allows you to interact and consume topics from your terminal in style!</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,045</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-integration"><b>jxlarrea/voice-satellite-card-integration</b></a><br><sub>Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>

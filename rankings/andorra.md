@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate"><b>jorge07/symfony-7-es-cqrs-boilerplate</b></a><br><sub>Symfony 7 DDD ES CQRS backend boilerplate.</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">188</td>
+<td align="right"><b>1,082</b></td>
+<td align="right">187</td>
 <td>PHP</td>
 </tr>
 <tr>

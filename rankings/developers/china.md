@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist</sub></td>
-<td align="right"><b>14,186</b></td>
+<td align="right"><b>14,188</b></td>
 <td align="right">851</td>
 <td><sub>China</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/PKUFlyingPig"><img src="https://avatars.githubusercontent.com/u/60659728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PKUFlyingPig"><b>Yinmin Zhong</b></a><br><sub>&#64;PKUFlyingPig</sub></td>
-<td align="right"><b>10,501</b></td>
+<td align="right"><b>10,502</b></td>
 <td align="right">78</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -1021,7 +1021,7 @@
 | 379 | [全栈然叔](https://github.com/su37josephxia) <sub>&#64;su37josephxia</sub> | **1,712** | 86 | <sub>China</sub> |
 | 380 | [Leo Ma](https://github.com/begeekmyfriend) <sub>&#64;begeekmyfriend</sub> | **1,710** | 65 | <sub>Shanghai, China</sub> |
 | 381 | [ZhengHaibo](https://github.com/leeluolee) <sub>&#64;leeluolee</sub> | **1,706** | 67 | <sub>china</sub> |
-| 382 | [Cato](https://github.com/cv-cat) <sub>&#64;cv-cat</sub> | **1,703** | 50 | <sub>Beijing</sub> |
+| 382 | [Cato](https://github.com/cv-cat) <sub>&#64;cv-cat</sub> | **1,705** | 50 | <sub>Beijing</sub> |
 | 383 | [cinwell.li](https://github.com/QingWei-Li) <sub>&#64;QingWei-Li</sub> | **1,699** | 59 | <sub>China</sub> |
 | 384 | [浪里行舟](https://github.com/ljianshu) <sub>&#64;ljianshu</sub> | **1,698** | 9 | <sub>Xiamen,China</sub> |
 | 385 | [YouXianMing](https://github.com/YouXianMing) <sub>&#64;YouXianMing</sub> | **1,691** | 52 | <sub>BeiJing</sub> |
@@ -1042,7 +1042,7 @@
 | 400 | [Yang Hui](https://github.com/kyze8439690) <sub>&#64;kyze8439690</sub> | **1,650** | 71 | <sub>Guangzhou China</sub> |
 | 401 | [jiayongliang](https://github.com/anbgsl1110) <sub>&#64;anbgsl1110</sub> | **1,648** | 35 | <sub>Hangzhou, China</sub> |
 | 402 | [Yuliang Xiu](https://github.com/YuliangXiu) <sub>&#64;YuliangXiu</sub> | **1,639** | 89 | <sub>Hangzhou</sub> |
-| 403 | [iOSRE](https://github.com/iosre) <sub>&#64;iosre</sub> | **1,637** | 18 | <sub>China</sub> |
+| 403 | [iOSRE](https://github.com/iosre) <sub>&#64;iosre</sub> | **1,638** | 18 | <sub>China</sub> |
 | 404 | [Kenshin Wang](https://github.com/Kenshin) <sub>&#64;Kenshin</sub> | **1,635** | 45 | <sub>China</sub> |
 | 405 | [xingshaocheng](https://github.com/xingshaocheng) <sub>&#64;xingshaocheng</sub> | **1,635** | 20 | <sub>Beijing</sub> |
 | 406 | [404notfound](https://github.com/404notf0und) <sub>&#64;404notf0und</sub> | **1,632** | 26 | <sub>Hangzhou,China</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,316 attributed developers are tracked; the cutoff is 772 followers.
+- Organizations are excluded. 2,320 attributed developers are tracked; the cutoff is 772 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
 
 </div>
 
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/DiaeddinTahboub"><img src="https://avatars.githubusercontent.com/u/109191767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiaeddinTahboub"><b>Diaeddin Tahboub</b></a><br><sub>&#64;DiaeddinTahboub</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">7</td>
 <td><sub>Palestine - Ramallah</sub></td>
 </tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/zaqoutabed"><img src="https://avatars.githubusercontent.com/u/26047413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaqoutabed"><b>Abdallah A. Zaqout</b></a><br><sub>&#64;zaqoutabed</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">318</td>
-<td><sub>Gaza, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/suzanalamassi"><img src="https://avatars.githubusercontent.com/u/38488553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzanalamassi"><b>Suzan Alamassi</b></a><br><sub>&#64;suzanalamassi</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">3</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Hadeel-Abdaljalil"><img src="https://avatars.githubusercontent.com/u/125190059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadeel-Abdaljalil"><b>Hadeel-Abdaljalil</b></a><br><sub>&#64;Hadeel-Abdaljalil</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">20</td>
 <td><sub>Salfit, Palestine.</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/zaqoutabed"><img src="https://avatars.githubusercontent.com/u/26047413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaqoutabed"><b>Abdallah A. Zaqout</b></a><br><sub>&#64;zaqoutabed</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">318</td>
+<td><sub>Gaza, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/ahmdghannam"><img src="https://avatars.githubusercontent.com/u/83182202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmdghannam"><b>Ahmed Ghannam</b></a><br><sub>&#64;ahmdghannam</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><sub>Palestine - Jenin</sub></td>
 </tr>
 <tr>

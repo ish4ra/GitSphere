@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JO.json">JSON</a>
 
 </div>
 
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm</sub></td>
+<td align="right"><b>468</b></td>
+<td align="right">85</td>
+<td><sub>Amman - Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaberjaber23"><b>Jaber Jaber</b></a><br><sub>&#64;jaberjaber23</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">39</td>
 <td><sub>Amman, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">85</td>
-<td><sub>Amman - Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,734 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,752 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/kasali"><img src="https://avatars.githubusercontent.com/u/37219446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasali"><b>kasali</b></a><br><sub>&#64;kasali</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">45</td>
-<td><sub>Dakar Sénégal</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">123</td>
 <td><sub>Dakar - Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/kasali"><img src="https://avatars.githubusercontent.com/u/37219446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasali"><b>kasali</b></a><br><sub>&#64;kasali</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">45</td>
+<td><sub>Dakar Sénégal</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -860,8 +860,8 @@
 | 226 | [Lamine Gaye](https://github.com/gaye-lamine) <sub>&#64;gaye-lamine</sub> | **10** | 142 | <sub>senegal</sub> |
 | 227 | [Birane Ndiaye](https://github.com/Fairyghost007) <sub>&#64;Fairyghost007</sub> | **10** | 78 | <sub>Senegal</sub> |
 | 228 | [Seydina Mouhamet BANE](https://github.com/SeydinaBANE) <sub>&#64;SeydinaBANE</sub> | **10** | 77 | <sub>Dakar,Senegal</sub> |
-| 229 | [Mamadou Sarr](https://github.com/mouhamed1296) <sub>&#64;mouhamed1296</sub> | **10** | 76 | <sub>SENEGAL DAKAR</sub> |
-| 230 | [Jeremie Mabiala](https://github.com/jnlandu) <sub>&#64;jnlandu</sub> | **10** | 75 | <sub>Senegal, Dakar</sub> |
+| 229 | [Jeremie Mabiala](https://github.com/jnlandu) <sub>&#64;jnlandu</sub> | **10** | 76 | <sub>Senegal, Dakar</sub> |
+| 230 | [Mamadou Sarr](https://github.com/mouhamed1296) <sub>&#64;mouhamed1296</sub> | **10** | 76 | <sub>SENEGAL DAKAR</sub> |
 | 231 | [Diafra Soumare](https://github.com/thediaf) <sub>&#64;thediaf</sub> | **10** | 60 | <sub>Saint-Louis, Senegal</sub> |
 | 232 | [Moustapha](https://github.com/csof3cen) <sub>&#64;csof3cen</sub> | **10** | 33 | <sub>Dakar, Senegal</sub> |
 | 233 | [KomlaviSerge](https://github.com/KomlaviSerge) <sub>&#64;KomlaviSerge</sub> | **10** | 27 | <sub>Senegal,Dakar</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Dakar | 409 | ████████ | #1 <a href="https://github.com/ManuSquall">&#64;ManuSquall</a> |
 | Dakar Senegal | 25 | ▌ | #72 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
-| Dakar - Senegal | 18 | ▍ | #19 <a href="https://github.com/ridwanediallo">&#64;ridwanediallo</a> |
+| Dakar - Senegal | 18 | ▍ | #18 <a href="https://github.com/ridwanediallo">&#64;ridwanediallo</a> |
 | Dakar-Senegal | 14 | ▎ | #198 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
 | Thies | 13 | ▎ | #33 <a href="https://github.com/Gblack98">&#64;Gblack98</a> |
 | Senegal Dakar | 7 | ▏ | #80 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |

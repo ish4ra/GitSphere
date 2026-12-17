@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;131k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;132k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MX.json">JSON</a>
 
 </div>
 
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/vanrez-nez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanrez-nez/awesome-glsl"><b>vanrez-nez/awesome-glsl</b></a><br><sub>:sparkler: Compilation of the best resources to learn programming OpenGL Shaders</sub></td>
-<td align="right"><b>1,381</b></td>
-<td align="right">95</td>
+<td align="right"><b>1,383</b></td>
+<td align="right">94</td>
 <td>—</td>
 </tr>
 <tr>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/eddiesigner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddiesigner/liebling"><b>eddiesigner/liebling</b></a><br><sub>Beautiful and clean Ghost theme that is easy and comfortable to use. To get the latest version please head over the rel…</sub></td>
-<td align="right"><b>1,310</b></td>
-<td align="right">584</td>
-<td>SCSS</td>
+<td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-panel-colorizer"><b>luisbocanegra/plasma-panel-colorizer</b></a><br><sub>Latte-Dock and WM status bar customization for the KDE Plasma panels</sub></td>
+<td align="right"><b>1,315</b></td>
+<td align="right">42</td>
+<td>QML</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-panel-colorizer"><b>luisbocanegra/plasma-panel-colorizer</b></a><br><sub>Latte-Dock and WM status bar customization for the KDE Plasma panels</sub></td>
+<td><img src="https://github.com/eddiesigner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddiesigner/liebling"><b>eddiesigner/liebling</b></a><br><sub>Beautiful and clean Ghost theme that is easy and comfortable to use. To get the latest version please head over the rel…</sub></td>
 <td align="right"><b>1,310</b></td>
-<td align="right">39</td>
-<td>QML</td>
+<td align="right">582</td>
+<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -193,22 +193,22 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/terminator-themes"><b>EliverLara/terminator-themes</b></a><br><sub>:metal: The biggest collection of themes for Terminator terminal.</sub></td>
-<td align="right"><b>1,220</b></td>
+<td align="right"><b>1,217</b></td>
 <td align="right">107</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jjsantos01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jjsantos01/qgis_mcp"><b>jjsantos01/qgis&#95;mcp</b></a><br><sub>Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop</sub></td>
-<td align="right"><b>1,184</b></td>
+<td align="right"><b>1,188</b></td>
 <td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">55</td>
+<td align="right"><b>1,128</b></td>
+<td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/CatSniffer"><b>ElectronicCats/CatSniffer</b></a><br><sub>CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of…</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>976</b></td>
 <td align="right">113</td>
 <td>Python</td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/RoverWire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoverWire/virtualhost"><b>RoverWire/virtualhost</b></a><br><sub>Bash Script to easy create or delete apache virtual hosts on ubuntu</sub></td>
 <td align="right"><b>921</b></td>
-<td align="right">516</td>
+<td align="right">515</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Monogatari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Monogatari/Monogatari"><b>Monogatari/Monogatari</b></a><br><sub>Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web.</sub></td>
-<td align="right"><b>902</b></td>
+<td align="right"><b>903</b></td>
 <td align="right">129</td>
 <td>TypeScript</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
 <td align="right"><b>901</b></td>
-<td align="right">1,960</td>
+<td align="right">1,959</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -744,12 +744,12 @@
 | Ruby | 4 | ██▎ | 2.8k | #38 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
 | Lua | 4 | ██▎ | 2.5k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
 | C++ | 3 | █▊ | 2.7k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
-| QML | 3 | █▊ | 2.4k | #22 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
+| QML | 3 | █▊ | 2.4k | #21 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
 | Java | 3 | █▊ | 1.9k | #44 <a href="https://github.com/ByoxCode/DrawView">ByoxCode/DrawView</a> |
 | CoffeeScript | 2 | █▏ | 2.7k | #15 <a href="https://github.com/sstephenson/eco">sstephenson/eco</a> |
 | Assembly | 2 | █▏ | 2.7k | #11 <a href="https://github.com/nanochess/bootOS">nanochess/bootOS</a> |
 | PHP | 2 | █▏ | 1.3k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
-| SCSS | 1 | ▋ | 1.3k | #21 <a href="https://github.com/eddiesigner/liebling">eddiesigner/liebling</a> |
+| SCSS | 1 | ▋ | 1.3k | #22 <a href="https://github.com/eddiesigner/liebling">eddiesigner/liebling</a> |
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
 | Go | 1 | ▋ | 704 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
 | Dart | 1 | ▋ | 674 | #53 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |

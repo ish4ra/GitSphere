@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MN.json">JSON</a>
 
 </div>
 
@@ -876,10 +876,10 @@
 | 242 | [Batnaidan](https://github.com/Batnaidan) <sub>&#64;Batnaidan</sub> | **6** | 20 | <sub>Mongolia</sub> |
 | 243 | [Otgonbaatar](https://github.com/ook-cloud) <sub>&#64;ook-cloud</sub> | **6** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 244 | [Энх-амар](https://github.com/Enkh-amir) <sub>&#64;Enkh-amir</sub> | **6** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 245 | [Erkhemtur](https://github.com/roaziy) <sub>&#64;roaziy</sub> | **6** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 246 | [TrueWarg](https://github.com/TrueWarg) <sub>&#64;TrueWarg</sub> | **6** | 16 | <sub>Mongolia</sub> |
-| 247 | [Dark Network](https://github.com/0x01369) <sub>&#64;0x01369</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 248 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **6** | 15 | <sub>MONGOLIA</sub> |
+| 245 | [TrueWarg](https://github.com/TrueWarg) <sub>&#64;TrueWarg</sub> | **6** | 16 | <sub>Mongolia</sub> |
+| 246 | [Dark Network](https://github.com/0x01369) <sub>&#64;0x01369</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 247 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **6** | 15 | <sub>MONGOLIA</sub> |
+| 248 | [Erkhemtur](https://github.com/roaziy) <sub>&#64;roaziy</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 249 | [Temuujin](https://github.com/Tommy9901) <sub>&#64;Tommy9901</sub> | **6** | 15 | <sub>Mongolia</sub> |
 | 250 | [Tsetsenbileg](https://github.com/Tsetsenbileg) <sub>&#64;Tsetsenbileg</sub> | **6** | 15 | <sub>UB, Mongolia</sub> |
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/XK.json">JSON</a>
 
 </div>
 
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">16</td>
+<td><sub>Republic of Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/lirimkrosa"><img src="https://avatars.githubusercontent.com/u/25111860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirimkrosa"><b>Lirim Krosa</b></a><br><sub>&#64;lirimkrosa</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">13</td>
 <td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/Leart2003"><img src="https://avatars.githubusercontent.com/u/113311081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leart2003"><b>Leart Maloku</b></a><br><sub>&#64;Leart2003</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">16</td>
-<td><sub>Republic of Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/fitimbytyqi"><img src="https://avatars.githubusercontent.com/u/61948517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitimbytyqi"><b>Fitim Bytyqi</b></a><br><sub>&#64;fitimbytyqi</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">10</td>
-<td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/floriankunushevci"><img src="https://avatars.githubusercontent.com/u/23293861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floriankunushevci"><b>Florian Kunushevci</b></a><br><sub>&#64;floriankunushevci</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td><sub>Prishtina</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/fitimbytyqi"><img src="https://avatars.githubusercontent.com/u/61948517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitimbytyqi"><b>Fitim Bytyqi</b></a><br><sub>&#64;fitimbytyqi</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">10</td>
+<td><sub>Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>

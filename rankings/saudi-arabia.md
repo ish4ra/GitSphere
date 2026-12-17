@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/awssat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awssat/tailwindo"><b>awssat/tailwindo</b></a><br><sub>🔌 Convert Bootstrap CSS code to Tailwind CSS code</sub></td>
-<td align="right"><b>1,112</b></td>
+<td align="right"><b>1,113</b></td>
 <td align="right">110</td>
 <td>PHP</td>
 </tr>
@@ -73,15 +73,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
-<td align="right"><b>924</b></td>
-<td align="right">53</td>
+<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin &amp; theme marketplace, upscali…</sub></td>
+<td align="right"><b>925</b></td>
+<td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">224</td>
 <td>Python</td>
 </tr>

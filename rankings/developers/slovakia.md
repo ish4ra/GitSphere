@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
 
 </div>
 
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/vojto"><img src="https://avatars.githubusercontent.com/u/50943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vojto"><b>Vojtech Rinik</b></a><br><sub>&#64;vojto</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">212</td>
 <td><sub>Kosice, Slovakia</sub></td>
 </tr>
@@ -1048,7 +1048,7 @@
 | 406 | [Matej Bunček](https://github.com/TheMartes) <sub>&#64;TheMartes</sub> | **22** | 65 | <sub>Slovakia</sub> |
 | 407 | [Laco Pápay](https://github.com/lacop) <sub>&#64;lacop</sub> | **22** | 55 | <sub>Slovakia</sub> |
 | 408 | [George Panaretos](https://github.com/GeorgePanaretos) <sub>&#64;GeorgePanaretos</sub> | **22** | 51 | <sub>Bratislava, Slovakia</sub> |
-| 409 | [Yehor Oliinyk](https://github.com/ProtectorRTD) <sub>&#64;ProtectorRTD</sub> | **22** | 49 | <sub>Bratislava, Slovakia</sub> |
+| 409 | [Yehor Oliinyk](https://github.com/ProtectorRTD) <sub>&#64;ProtectorRTD</sub> | **22** | 50 | <sub>Bratislava, Slovakia</sub> |
 | 410 | [Štefan Uram](https://github.com/thewaiter) <sub>&#64;thewaiter</sub> | **22** | 46 | <sub>Banská Bystrica, Slovakia</sub> |
 | 411 | [Marek Mahanský](https://github.com/mahansky) <sub>&#64;mahansky</sub> | **22** | 28 | <sub>Slovakia</sub> |
 | 412 | [Michal Vavak](https://github.com/vavo) <sub>&#64;vavo</sub> | **22** | 28 | <sub>Bratislava, Slovakia</sub> |
@@ -1426,11 +1426,11 @@
 | 768 | [Jozef Petro](https://github.com/jozefpetro) <sub>&#64;jozefpetro</sub> | **11** | 9 | <sub>Slovakia</sub> |
 | 769 | [Milan Mladoniczky](https://github.com/tuplle) <sub>&#64;tuplle</sub> | **11** | 9 | <sub>Slovakia</sub> |
 | 770 | [Dmytro Kovalov](https://github.com/dmytro-kovalov) <sub>&#64;dmytro-kovalov</sub> | **11** | 8 | <sub>Bratislava, Slovakia</sub> |
-| 771 | [Flavio Oliveira](https://github.com/foli) <sub>&#64;foli</sub> | **11** | 4 | <sub>Slovakia</sub> |
-| 772 | [Peter Alaxin](https://github.com/PeterAlaxin) <sub>&#64;PeterAlaxin</sub> | **11** | 4 | <sub>Slovakia</sub> |
-| 773 | [TapHome](https://github.com/taphome-official) <sub>&#64;taphome-official</sub> | **11** | 4 | <sub>Bratislava, Slovakia</sub> |
-| 774 | [Lubos Magat](https://github.com/lubosm) <sub>&#64;lubosm</sub> | **11** | 2 | <sub>dubnica, slovakia</sub> |
-| 775 | [mracko](https://github.com/mracko) <sub>&#64;mracko</sub> | **11** | 0 | <sub>Bratislava</sub> |
+| 771 | [mracko](https://github.com/mracko) <sub>&#64;mracko</sub> | **11** | 6 | <sub>Bratislava</sub> |
+| 772 | [Flavio Oliveira](https://github.com/foli) <sub>&#64;foli</sub> | **11** | 4 | <sub>Slovakia</sub> |
+| 773 | [Peter Alaxin](https://github.com/PeterAlaxin) <sub>&#64;PeterAlaxin</sub> | **11** | 4 | <sub>Slovakia</sub> |
+| 774 | [TapHome](https://github.com/taphome-official) <sub>&#64;taphome-official</sub> | **11** | 4 | <sub>Bratislava, Slovakia</sub> |
+| 775 | [Lubos Magat](https://github.com/lubosm) <sub>&#64;lubosm</sub> | **11** | 2 | <sub>dubnica, slovakia</sub> |
 | 776 | [Tomáš Olvecký](https://github.com/tomasol) <sub>&#64;tomasol</sub> | **10** | 94 | <sub>Bratislava, Slovakia</sub> |
 | 777 | [Jakub Janek](https://github.com/CrafterSvK) <sub>&#64;CrafterSvK</sub> | **10** | 52 | <sub>Slovakia</sub> |
 | 778 | [Julius Loman](https://github.com/juliusloman) <sub>&#64;juliusloman</sub> | **10** | 42 | <sub>Bratislava, Slovakia</sub> |

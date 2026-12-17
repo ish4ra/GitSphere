@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,16 +339,16 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_restaurant"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;restaurant</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Modern UI/UX Rest…</sub></td>
-<td align="right"><b>1,465</b></td>
-<td align="right">364</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_corona_tracker"><b>adrianhajdin/project&#95;corona&#95;tracker</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a cor…</sub></td>
+<td align="right"><b>1,464</b></td>
+<td align="right">513</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_corona_tracker"><b>adrianhajdin/project&#95;corona&#95;tracker</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a cor…</sub></td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_restaurant"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;restaurant</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Modern UI/UX Rest…</sub></td>
 <td align="right"><b>1,464</b></td>
-<td align="right">513</td>
+<td align="right">364</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ecommerce"><b>adrianhajdin/ecommerce</b></a><br><sub>Learn how to build an incredible e-commerce webshop with an admin dashboard and CMS using Next 14, Stripe, TypeScript,…</sub></td>
-<td align="right"><b>1,447</b></td>
+<td align="right"><b>1,445</b></td>
 <td align="right">484</td>
 <td>TypeScript</td>
 </tr>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_openai_codex"><b>adrianhajdin/project&#95;openai&#95;codex</b></a><br><sub>Build and Deploy Your Own ChatGPT AI Application That Will Help You Code</sub></td>
-<td align="right"><b>1,415</b></td>
-<td align="right">719</td>
+<td align="right"><b>1,416</b></td>
+<td align="right">718</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -397,13 +397,13 @@
 <td align="right">54</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ai_saas_app"><b>adrianhajdin/ai&#95;saas&#95;app</b></a><br><sub>Build a REAL Software-as-a-Service app with AI features and payments &amp; credits system that you might even turn into a s…</sub></td>
 <td align="right"><b>1,369</b></td>
-<td align="right">423</td>
+<td align="right">422</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
-<td align="right"><b>1,363</b></td>
+<td align="right"><b>1,362</b></td>
 <td align="right">314</td>
 <td>JavaScript</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/ihabunek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihabunek/toot"><b>ihabunek/toot</b></a><br><sub>toot - Mastodon CLI &amp; TUI</sub></td>
 <td align="right"><b>1,331</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/jurkovic-nikola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jurkovic-nikola/OpenLinkHub"><b>jurkovic-nikola/OpenLinkHub</b></a><br><sub>Open source interface for iCUE LINK Hub and other Corsair AIOs, Hubs for Linux. Manage RGB lighting, fan speeds, system…</sub></td>
-<td align="right"><b>1,297</b></td>
-<td align="right">141</td>
+<td align="right"><b>1,299</b></td>
+<td align="right">142</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/chat_application"><b>adrianhajdin/chat&#95;application</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a rea…</sub></td>
-<td align="right"><b>1,207</b></td>
+<td align="right"><b>1,208</b></td>
 <td align="right">585</td>
 <td>JavaScript</td>
 </tr>
@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/award-winning-website"><b>adrianhajdin/award-winning-website</b></a><br><sub>A step-by-step course teaching you how to build an award-winning animated website that became an Awwwards Site Of The M…</sub></td>
-<td align="right"><b>1,155</b></td>
-<td align="right">331</td>
+<td align="right"><b>1,154</b></td>
+<td align="right">332</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -502,34 +502,34 @@
 <td align="right">69</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/ide"><b>judge0/ide</b></a><br><sub>✨ Simple, free and open-source online code editor.</sub></td>
 <td align="right"><b>1,131</b></td>
-<td align="right">409</td>
+<td align="right">410</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
-<td align="right"><b>1,126</b></td>
-<td align="right">59</td>
+<td align="right"><b>1,127</b></td>
+<td align="right">61</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/tkrajina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkrajina/gpxpy"><b>tkrajina/gpxpy</b></a><br><sub>gpx-py is a python GPX parser. GPX (GPS eXchange Format) is an XML based file format for GPS tracks.</sub></td>
 <td align="right"><b>1,110</b></td>
-<td align="right">253</td>
+<td align="right">252</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dkorunic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkorunic/betteralign"><b>dkorunic/betteralign</b></a><br><sub>Detect and fix suboptimal struct field layout in Go: reduces padding and GC pointer bytes, rewrites files while preserv…</sub></td>
-<td align="right"><b>1,088</b></td>
-<td align="right">22</td>
+<td align="right"><b>1,089</b></td>
+<td align="right">23</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/borisbabic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisbabic/browser_cookie3"><b>borisbabic/browser&#95;cookie3</b></a><br><sub>This is a fork of browser&#95;cookie</sub></td>
-<td align="right"><b>1,087</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,069</b></td>
 <td align="right">191</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/niksy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niksy/throttle-debounce"><b>niksy/throttle-debounce</b></a><br><sub>Throttle and debounce functions.</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">108</td>
 <td>JavaScript</td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threejs-portfolio"><b>adrianhajdin/threejs-portfolio</b></a><br><sub>Learn how to build 3D websites from scratch with the Three.js Crash Course. It&#39;s a fun and practical way to create a po…</sub></td>
 <td align="right"><b>1,038</b></td>
-<td align="right">234</td>
+<td align="right">233</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/sasa1977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sasa1977/boundary"><b>sasa1977/boundary</b></a><br><sub>Manage and restrain cross-module dependencies in Elixir projects</sub></td>
-<td align="right"><b>1,007</b></td>
+<td align="right"><b>1,006</b></td>
 <td align="right">36</td>
 <td>Elixir</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/Faze4-Robotic-arm"><b>Source-Robotics/Faze4-Robotic-arm</b></a><br><sub>Faze4: open-source 3D-printed 6-axis robot arm with cycloidal gearboxes and the wiring inside the arm, the files to bui…</sub></td>
-<td align="right"><b>938</b></td>
+<td align="right"><b>940</b></td>
 <td align="right">157</td>
 <td>C++</td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/sasa1977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sasa1977/con_cache"><b>sasa1977/con&#95;cache</b></a><br><sub>ets based key/value cache with row level isolated writes and ttl support</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>925</b></td>
 <td align="right">73</td>
 <td>Elixir</td>
 </tr>

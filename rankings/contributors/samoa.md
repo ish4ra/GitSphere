@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
 
 </div>
 
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/raharinjatovo"><img src="https://avatars.githubusercontent.com/u/47436673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raharinjatovo"><b>Raharinjatovo Mbolatiana</b></a><br><sub>&#64;raharinjatovo · 2 followers</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">47</td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -199,7 +199,7 @@
 | 🥇 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
 | 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #5 |
 | 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **16** | #4 |
-| 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **8** | #9 |
+| 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **9** | #9 |
 | 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #2 |
 
 </details>

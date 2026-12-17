@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 321</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;378k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;378k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KR.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo</sub></td>
-<td align="right"><b>4,849</b></td>
+<td align="right"><b>4,850</b></td>
 <td align="right">73</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -1310,11 +1310,11 @@
 | 660 | [Yeeun Jeon](https://github.com/yeeun-jeon-engineer) <sub>&#64;yeeun-jeon-engineer</sub> | **190** | 20 | <sub>Yeouido, Seoul, South Korea</sub> |
 | 661 | [Haeeul](https://github.com/Haeeul) <sub>&#64;Haeeul</sub> | **190** | 14 | <sub>Seoul, South Korea</sub> |
 | 662 | [Jihyeon Gim](https://github.com/potatogim) <sub>&#64;potatogim</sub> | **189** | 443 | <sub>Anyang-si, South Korea</sub> |
-| 663 | [Jaeyong Sung](https://github.com/buttercrab) <sub>&#64;buttercrab</sub> | **189** | 52 | <sub>Seoul, Republic of Korea</sub> |
-| 664 | [Taegyun Jeon](https://github.com/tgjeon) <sub>&#64;tgjeon</sub> | **189** | 23 | <sub>Daejeon, Korea</sub> |
-| 665 | [Kim Tae Eun](https://github.com/snowykte0426) <sub>&#64;snowykte0426</sub> | **189** | 12 | <sub>Jongno-Gu, Seoul, South Korea</sub> |
-| 666 | [Smarthug](https://github.com/smarthug) <sub>&#64;smarthug</sub> | **188** | 304 | <sub>S.Korea</sub> |
-| 667 | [Kangjun Heo](https://github.com/0x00000FF) <sub>&#64;0x00000FF</sub> | **188** | 161 | <sub>Daejeon, Republic of Korea</sub> |
+| 663 | [Kangjun Heo](https://github.com/0x00000FF) <sub>&#64;0x00000FF</sub> | **189** | 161 | <sub>Daejeon, Republic of Korea</sub> |
+| 664 | [Jaeyong Sung](https://github.com/buttercrab) <sub>&#64;buttercrab</sub> | **189** | 52 | <sub>Seoul, Republic of Korea</sub> |
+| 665 | [Taegyun Jeon](https://github.com/tgjeon) <sub>&#64;tgjeon</sub> | **189** | 23 | <sub>Daejeon, Korea</sub> |
+| 666 | [Kim Tae Eun](https://github.com/snowykte0426) <sub>&#64;snowykte0426</sub> | **189** | 12 | <sub>Jongno-Gu, Seoul, South Korea</sub> |
+| 667 | [Smarthug](https://github.com/smarthug) <sub>&#64;smarthug</sub> | **188** | 304 | <sub>S.Korea</sub> |
 | 668 | [Hoyeon Lee](https://github.com/DanielTimLee) <sub>&#64;DanielTimLee</sub> | **188** | 74 | <sub>Seoul, KR</sub> |
 | 669 | [Corbin (LeeDongGun)](https://github.com/protocorn93) <sub>&#64;protocorn93</sub> | **188** | 48 | <sub>Seoul</sub> |
 | 670 | [Hyunseung Jeon (Aru)](https://github.com/Dogdriip) <sub>&#64;Dogdriip</sub> | **188** | 37 | <sub>Seoul, South Korea</sub> |
@@ -1577,85 +1577,85 @@
 | 919 | [Aris Kiriki-Liszt == yg331](https://github.com/Kiriki-liszt) <sub>&#64;Kiriki-liszt</sub> | **155** | 35 | <sub>South Korea</sub> |
 | 920 | [changmook.lim](https://github.com/pasov) <sub>&#64;pasov</sub> | **155** | 21 | <sub>Korea/Seoul</sub> |
 | 921 | [Young-in Byeon](https://github.com/qus0in) <sub>&#64;qus0in</sub> | **155** | 10 | <sub>Seoul, S. Korea</sub> |
-| 922 | [Marshall Ku / 구영표](https://github.com/marshallku) <sub>&#64;marshallku</sub> | **154** | 116 | <sub>Seoul, Republic of Korea</sub> |
-| 923 | [Jeongjin Oh](https://github.com/ojj1123) <sub>&#64;ojj1123</sub> | **154** | 79 | <sub>Seoul, Korea</sub> |
-| 924 | [SeongWon Oh](https://github.com/Seongwon97) <sub>&#64;Seongwon97</sub> | **154** | 72 | <sub>Korea</sub> |
-| 925 | [Junhyuk Lee](https://github.com/neosarchizo) <sub>&#64;neosarchizo</sub> | **154** | 53 | <sub>Seoul, South Korea</sub> |
-| 926 | [K.D.Gyun](https://github.com/kdgyun) <sub>&#64;kdgyun</sub> | **154** | 52 | <sub>Seoul, Republic of Korea</sub> |
-| 927 | [Hangil Lee](https://github.com/hangillee) <sub>&#64;hangillee</sub> | **154** | 51 | <sub>Seoul, Republic of Korea</sub> |
-| 928 | [JaeYoung Jo](https://github.com/heartcored98) <sub>&#64;heartcored98</sub> | **154** | 44 | <sub>Seoul</sub> |
-| 929 | [Geonwoo Lee](https://github.com/2dubu) <sub>&#64;2dubu</sub> | **154** | 26 | <sub>Seoul, South Korea</sub> |
-| 930 | [Ohyuchan](https://github.com/ohyuchan123) <sub>&#64;ohyuchan123</sub> | **154** | 22 | <sub>광주광역시</sub> |
-| 931 | [Shin Hyun](https://github.com/kyaryunha) <sub>&#64;kyaryunha</sub> | **154** | 16 | <sub>Seoul, Korea</sub> |
-| 932 | [Hayeong](https://github.com/hayeong0) <sub>&#64;hayeong0</sub> | **154** | 13 | <sub>Seoul, Republic of Korea</sub> |
-| 933 | [Minju Seo](https://github.com/going-doer) <sub>&#64;going-doer</sub> | **154** | 9 | <sub>Seoul, Korea</sub> |
-| 934 | [이준헌](https://github.com/leejoonhun) <sub>&#64;leejoonhun</sub> | **154** | 4 | <sub>Seoul, Republic of Korea</sub> |
-| 935 | [kim yongjin](https://github.com/YongjinKim-Dev) <sub>&#64;YongjinKim-Dev</sub> | **154** | 4 | <sub>Korea, Seoul</sub> |
-| 936 | [이정호](https://github.com/oli999) <sub>&#64;oli999</sub> | **153** | 190 | <sub>Seoul Korea</sub> |
-| 937 | [B.C. Wiseman Lim](https://github.com/WisemanLim) <sub>&#64;WisemanLim</sub> | **153** | 96 | <sub>Seoul</sub> |
+| 922 | [jonghoonpark](https://github.com/dev-jonghoonpark) <sub>&#64;dev-jonghoonpark</sub> | **154** | 224 | <sub>South Korea</sub> |
+| 923 | [Marshall Ku / 구영표](https://github.com/marshallku) <sub>&#64;marshallku</sub> | **154** | 116 | <sub>Seoul, Republic of Korea</sub> |
+| 924 | [B.C. Wiseman Lim](https://github.com/WisemanLim) <sub>&#64;WisemanLim</sub> | **154** | 96 | <sub>Seoul</sub> |
+| 925 | [Jeongjin Oh](https://github.com/ojj1123) <sub>&#64;ojj1123</sub> | **154** | 79 | <sub>Seoul, Korea</sub> |
+| 926 | [SeongWon Oh](https://github.com/Seongwon97) <sub>&#64;Seongwon97</sub> | **154** | 72 | <sub>Korea</sub> |
+| 927 | [Junhyuk Lee](https://github.com/neosarchizo) <sub>&#64;neosarchizo</sub> | **154** | 53 | <sub>Seoul, South Korea</sub> |
+| 928 | [K.D.Gyun](https://github.com/kdgyun) <sub>&#64;kdgyun</sub> | **154** | 52 | <sub>Seoul, Republic of Korea</sub> |
+| 929 | [Hangil Lee](https://github.com/hangillee) <sub>&#64;hangillee</sub> | **154** | 51 | <sub>Seoul, Republic of Korea</sub> |
+| 930 | [Geonwoo Lee](https://github.com/2dubu) <sub>&#64;2dubu</sub> | **154** | 26 | <sub>Seoul, South Korea</sub> |
+| 931 | [Ohyuchan](https://github.com/ohyuchan123) <sub>&#64;ohyuchan123</sub> | **154** | 22 | <sub>광주광역시</sub> |
+| 932 | [Shin Hyun](https://github.com/kyaryunha) <sub>&#64;kyaryunha</sub> | **154** | 16 | <sub>Seoul, Korea</sub> |
+| 933 | [Hayeong](https://github.com/hayeong0) <sub>&#64;hayeong0</sub> | **154** | 13 | <sub>Seoul, Republic of Korea</sub> |
+| 934 | [Minju Seo](https://github.com/going-doer) <sub>&#64;going-doer</sub> | **154** | 9 | <sub>Seoul, Korea</sub> |
+| 935 | [이준헌](https://github.com/leejoonhun) <sub>&#64;leejoonhun</sub> | **154** | 4 | <sub>Seoul, Republic of Korea</sub> |
+| 936 | [kim yongjin](https://github.com/YongjinKim-Dev) <sub>&#64;YongjinKim-Dev</sub> | **154** | 4 | <sub>Korea, Seoul</sub> |
+| 937 | [이정호](https://github.com/oli999) <sub>&#64;oli999</sub> | **153** | 190 | <sub>Seoul Korea</sub> |
 | 938 | [inseo24](https://github.com/inseo24) <sub>&#64;inseo24</sub> | **153** | 75 | <sub>Seoul</sub> |
 | 939 | [김민지](https://github.com/mnxmnz) <sub>&#64;mnxmnz</sub> | **153** | 53 | <sub>Seoul, Republic of Korea</sub> |
 | 940 | [JANG DONGHYUN](https://github.com/SOMJANG) <sub>&#64;SOMJANG</sub> | **153** | 50 | <sub>Seoul, Republic of Korea</sub> |
 | 941 | [Hanamon](https://github.com/hanamon) <sub>&#64;hanamon</sub> | **153** | 44 | <sub>South Korea</sub> |
-| 942 | [LeeInBok](https://github.com/nashs789) <sub>&#64;nashs789</sub> | **153** | 30 | <sub>Seoul</sub> |
-| 943 | [Hyunsik Jeong](https://github.com/hyunsikjeong) <sub>&#64;hyunsikjeong</sub> | **153** | 29 | <sub>Seoul, South Korea</sub> |
-| 944 | [Namgyu Ho](https://github.com/itsnamgyu) <sub>&#64;itsnamgyu</sub> | **153** | 26 | <sub>Seoul, Korea</sub> |
-| 945 | [Keunna Lee](https://github.com/dev-Lena) <sub>&#64;dev-Lena</sub> | **153** | 24 | <sub>Seoul, Korea</sub> |
-| 946 | [전지환](https://github.com/jyeonjyan) <sub>&#64;jyeonjyan</sub> | **153** | 24 | <sub>Seoul, South Korea</sub> |
-| 947 | [Woonduk Kang](https://github.com/emeroad) <sub>&#64;emeroad</sub> | **153** | 18 | <sub>south korea</sub> |
-| 948 | [Noah](https://github.com/ooeunz) <sub>&#64;ooeunz</sub> | **153** | 17 | <sub>Seoul, republic of Korea</sub> |
+| 942 | [JaeYoung Jo](https://github.com/heartcored98) <sub>&#64;heartcored98</sub> | **153** | 44 | <sub>Seoul</sub> |
+| 943 | [LeeInBok](https://github.com/nashs789) <sub>&#64;nashs789</sub> | **153** | 30 | <sub>Seoul</sub> |
+| 944 | [Hyunsik Jeong](https://github.com/hyunsikjeong) <sub>&#64;hyunsikjeong</sub> | **153** | 29 | <sub>Seoul, South Korea</sub> |
+| 945 | [Namgyu Ho](https://github.com/itsnamgyu) <sub>&#64;itsnamgyu</sub> | **153** | 26 | <sub>Seoul, Korea</sub> |
+| 946 | [Keunna Lee](https://github.com/dev-Lena) <sub>&#64;dev-Lena</sub> | **153** | 24 | <sub>Seoul, Korea</sub> |
+| 947 | [전지환](https://github.com/jyeonjyan) <sub>&#64;jyeonjyan</sub> | **153** | 24 | <sub>Seoul, South Korea</sub> |
+| 948 | [Woonduk Kang](https://github.com/emeroad) <sub>&#64;emeroad</sub> | **153** | 18 | <sub>south korea</sub> |
 | 949 | [Mason Kim](https://github.com/qwerty3345) <sub>&#64;qwerty3345</sub> | **153** | 10 | <sub>Seoul, Korea</sub> |
 | 950 | [Michelle](https://github.com/jang1972) <sub>&#64;jang1972</sub> | **153** | 5 | <sub>Republic of Korea</sub> |
 | 951 | [Kyoungsu Park](https://github.com/kyopark2014) <sub>&#64;kyopark2014</sub> | **152** | 275 | <sub>Seoul</sub> |
-| 952 | [Jaehoon You](https://github.com/teslamint) <sub>&#64;teslamint</sub> | **152** | 97 | <sub>Seoul, South Korea</sub> |
-| 953 | [ILJI CHOI](https://github.com/AppleHolic) <sub>&#64;AppleHolic</sub> | **152** | 76 | <sub>South Korea</sub> |
-| 954 | [Khan / 이창민](https://github.com/EeeasyCode) <sub>&#64;EeeasyCode</sub> | **152** | 68 | <sub>Seoul, Republic of Korea</sub> |
-| 955 | [Sangyun&#95;LEE](https://github.com/falconlee236) <sub>&#64;falconlee236</sub> | **152** | 68 | <sub>Seoul, South Korea</sub> |
-| 956 | [시니어코딩](https://github.com/indiflex) <sub>&#64;indiflex</sub> | **152** | 60 | <sub>Seoul Korea</sub> |
-| 957 | [Dohyeon Kim](https://github.com/dohvis) <sub>&#64;dohvis</sub> | **152** | 34 | <sub>Seoul, Republic of Korea</sub> |
-| 958 | [Wonyoung Ju](https://github.com/getogrand) <sub>&#64;getogrand</sub> | **152** | 33 | <sub>Seoul, Republic of Korea</sub> |
-| 959 | [Kyushik Min](https://github.com/Kyushik) <sub>&#64;Kyushik</sub> | **152** | 30 | <sub>South Korea</sub> |
-| 960 | [Lee Seungjun &#124; Celan](https://github.com/ValseLee) <sub>&#64;ValseLee</sub> | **152** | 27 | <sub>Korea, Republic of</sub> |
-| 961 | [Taeuk Kim](https://github.com/galsang) <sub>&#64;galsang</sub> | **152** | 21 | <sub>Seoul, Korea.</sub> |
+| 952 | [ILJI CHOI](https://github.com/AppleHolic) <sub>&#64;AppleHolic</sub> | **152** | 76 | <sub>South Korea</sub> |
+| 953 | [Khan / 이창민](https://github.com/EeeasyCode) <sub>&#64;EeeasyCode</sub> | **152** | 68 | <sub>Seoul, Republic of Korea</sub> |
+| 954 | [chanhlee](https://github.com/chanhl22) <sub>&#64;chanhl22</sub> | **152** | 64 | <sub>Seoul</sub> |
+| 955 | [시니어코딩](https://github.com/indiflex) <sub>&#64;indiflex</sub> | **152** | 60 | <sub>Seoul Korea</sub> |
+| 956 | [Dohyeon Kim](https://github.com/dohvis) <sub>&#64;dohvis</sub> | **152** | 34 | <sub>Seoul, Republic of Korea</sub> |
+| 957 | [Wonyoung Ju](https://github.com/getogrand) <sub>&#64;getogrand</sub> | **152** | 33 | <sub>Seoul, Republic of Korea</sub> |
+| 958 | [Kyushik Min](https://github.com/Kyushik) <sub>&#64;Kyushik</sub> | **152** | 30 | <sub>South Korea</sub> |
+| 959 | [Lee Seungjun &#124; Celan](https://github.com/ValseLee) <sub>&#64;ValseLee</sub> | **152** | 27 | <sub>Korea, Republic of</sub> |
+| 960 | [Taeuk Kim](https://github.com/galsang) <sub>&#64;galsang</sub> | **152** | 21 | <sub>Seoul, Korea.</sub> |
+| 961 | [Noah](https://github.com/ooeunz) <sub>&#64;ooeunz</sub> | **152** | 17 | <sub>Seoul, republic of Korea</sub> |
 | 962 | [JUN-HYEOK SEO](https://github.com/mirseo) <sub>&#64;mirseo</sub> | **151** | 361 | <sub>Seoul, South Korea</sub> |
 | 963 | [myoung-soo,shin](https://github.com/anarcher) <sub>&#64;anarcher</sub> | **151** | 275 | <sub>Seoul,Korea</sub> |
 | 964 | [Yi EungJun](https://github.com/eungjun-yi) <sub>&#64;eungjun-yi</sub> | **151** | 119 | <sub>Seoul, Republic of Korea</sub> |
 | 965 | [Chanhee Lee](https://github.com/iamchanii) <sub>&#64;iamchanii</sub> | **151** | 109 | <sub>Korea</sub> |
-| 966 | [Kyunghee Ko](https://github.com/funnycom) <sub>&#64;funnycom</sub> | **151** | 68 | <sub>Republic of Korea (South Korea)</sub> |
-| 967 | [Polar 신수형](https://github.com/rkskekzzz) <sub>&#64;rkskekzzz</sub> | **151** | 61 | <sub>Seoul</sub> |
-| 968 | [wilump](https://github.com/ruthetum) <sub>&#64;ruthetum</sub> | **151** | 53 | <sub>Seoul, South Korea</sub> |
-| 969 | [dooboocookie](https://github.com/dooboocookie) <sub>&#64;dooboocookie</sub> | **151** | 40 | <sub>Seoul</sub> |
-| 970 | [LEE YOU BIN](https://github.com/leeeyubin) <sub>&#64;leeeyubin</sub> | **151** | 26 | <sub>Seoul, South Korea</sub> |
-| 971 | [Yoonseo Kim](https://github.com/ezidayzi) <sub>&#64;ezidayzi</sub> | **151** | 16 | <sub>Seoul, Korea</sub> |
-| 972 | [Sangmin Bae](https://github.com/raymin0223) <sub>&#64;raymin0223</sub> | **151** | 14 | <sub>Seoul, Republic of Korea</sub> |
-| 973 | [Kuesung Park](https://github.com/guesung) <sub>&#64;guesung</sub> | **150** | 139 | <sub>Seoul, Korea</sub> |
-| 974 | [Jeff Gu Kang](https://github.com/JeffGuKang) <sub>&#64;JeffGuKang</sub> | **150** | 119 | <sub>Seoul, South Korea</sub> |
-| 975 | [Jaesik Yoon](https://github.com/jsikyoon) <sub>&#64;jsikyoon</sub> | **150** | 67 | <sub>Seoul, Korea</sub> |
-| 976 | [chanhlee](https://github.com/chanhl22) <sub>&#64;chanhl22</sub> | **150** | 64 | <sub>Seoul</sub> |
+| 966 | [Jaehoon You](https://github.com/teslamint) <sub>&#64;teslamint</sub> | **151** | 97 | <sub>Seoul, South Korea</sub> |
+| 967 | [Sangyun&#95;LEE](https://github.com/falconlee236) <sub>&#64;falconlee236</sub> | **151** | 68 | <sub>Seoul, South Korea</sub> |
+| 968 | [Kyunghee Ko](https://github.com/funnycom) <sub>&#64;funnycom</sub> | **151** | 68 | <sub>Republic of Korea (South Korea)</sub> |
+| 969 | [Polar 신수형](https://github.com/rkskekzzz) <sub>&#64;rkskekzzz</sub> | **151** | 61 | <sub>Seoul</sub> |
+| 970 | [wilump](https://github.com/ruthetum) <sub>&#64;ruthetum</sub> | **151** | 53 | <sub>Seoul, South Korea</sub> |
+| 971 | [dooboocookie](https://github.com/dooboocookie) <sub>&#64;dooboocookie</sub> | **151** | 40 | <sub>Seoul</sub> |
+| 972 | [LEE YOU BIN](https://github.com/leeeyubin) <sub>&#64;leeeyubin</sub> | **151** | 26 | <sub>Seoul, South Korea</sub> |
+| 973 | [Yoonseo Kim](https://github.com/ezidayzi) <sub>&#64;ezidayzi</sub> | **151** | 16 | <sub>Seoul, Korea</sub> |
+| 974 | [Sangmin Bae](https://github.com/raymin0223) <sub>&#64;raymin0223</sub> | **151** | 14 | <sub>Seoul, Republic of Korea</sub> |
+| 975 | [Kuesung Park](https://github.com/guesung) <sub>&#64;guesung</sub> | **150** | 139 | <sub>Seoul, Korea</sub> |
+| 976 | [Jaesik Yoon](https://github.com/jsikyoon) <sub>&#64;jsikyoon</sub> | **150** | 67 | <sub>Seoul, Korea</sub> |
 | 977 | [Sungmin Park](https://github.com/byulparan) <sub>&#64;byulparan</sub> | **150** | 48 | <sub>Seoul, Republic Of Korea</sub> |
 | 978 | [Ricky](https://github.com/GimunLee) <sub>&#64;GimunLee</sub> | **150** | 48 | <sub>Republic of Korea</sub> |
 | 979 | [chobkyu](https://github.com/chobkyu) <sub>&#64;chobkyu</sub> | **150** | 43 | <sub>Seoul</sub> |
-| 980 | [YONGJAE LEE (이용재)](https://github.com/voidmatcha) <sub>&#64;voidmatcha</sub> | **150** | 42 | <sub>🇰🇷</sub> |
+| 980 | [YONGJAE LEE (이용재)](https://github.com/voidmatcha) <sub>&#64;voidmatcha</sub> | **150** | 43 | <sub>🇰🇷</sub> |
 | 981 | [강나연](https://github.com/kongnayeon) <sub>&#64;kongnayeon</sub> | **150** | 32 | <sub>Seoul</sub> |
 | 982 | [Kim Ji Young](https://github.com/k89jy12-collab) <sub>&#64;k89jy12-collab</sub> | **150** | 28 | <sub>Seoul</sub> |
 | 983 | [Azizbek Aslanov](https://github.com/itsaslanov) <sub>&#64;itsaslanov</sub> | **150** | 16 | <sub>Busan, South Korea</sub> |
-| 984 | [wookyoung kim](https://github.com/wookyoungkim) <sub>&#64;wookyoungkim</sub> | **150** | 8 | <sub>&#64;Korea</sub> |
-| 985 | [Hyeonwoo Jo](https://github.com/dokdo2013) <sub>&#64;dokdo2013</sub> | **149** | 120 | <sub>Seoul, Korea</sub> |
-| 986 | [2yunseong](https://github.com/2yunseong) <sub>&#64;2yunseong</sub> | **149** | 116 | <sub>Republic of Korea</sub> |
-| 987 | [SeongHo Hong](https://github.com/cozzin) <sub>&#64;cozzin</sub> | **149** | 102 | <sub>Seoul</sub> |
-| 988 | [Younha Lee](https://github.com/labyrinth30) <sub>&#64;labyrinth30</sub> | **149** | 87 | <sub>Bucheon si</sub> |
-| 989 | [Jeremy Kim](https://github.com/sungjk) <sub>&#64;sungjk</sub> | **149** | 70 | <sub>Seoul. Korea</sub> |
-| 990 | [MinSang](https://github.com/MinSang22Kim) <sub>&#64;MinSang22Kim</sub> | **149** | 69 | <sub>South Korea</sub> |
-| 991 | [MJ](https://github.com/thingineeer) <sub>&#64;thingineeer</sub> | **149** | 44 | <sub>Seoul, South Korea</sub> |
-| 992 | [Jetson User Group For Korean](https://github.com/jugfk) <sub>&#64;jugfk</sub> | **149** | 37 | <sub>Seoul</sub> |
-| 993 | [JGeun](https://github.com/JGeun) <sub>&#64;JGeun</sub> | **149** | 34 | <sub>Seoul</sub> |
-| 994 | [Kyeongmo Jeffrey Noh](https://github.com/brightparagon) <sub>&#64;brightparagon</sub> | **149** | 33 | <sub>Seoul, South Korea</sub> |
-| 995 | [Jong Chul Ye](https://github.com/jongcye) <sub>&#64;jongcye</sub> | **149** | 22 | <sub>Daejeon, Korea</sub> |
-| 996 | [Yi JiHong](https://github.com/JiHong88) <sub>&#64;JiHong88</sub> | **149** | 15 | <sub>Seoul, South Korea</sub> |
+| 984 | [Yi JiHong](https://github.com/JiHong88) <sub>&#64;JiHong88</sub> | **150** | 15 | <sub>Seoul, South Korea</sub> |
+| 985 | [wookyoung kim](https://github.com/wookyoungkim) <sub>&#64;wookyoungkim</sub> | **150** | 8 | <sub>&#64;Korea</sub> |
+| 986 | [Hyeonwoo Jo](https://github.com/dokdo2013) <sub>&#64;dokdo2013</sub> | **149** | 120 | <sub>Seoul, Korea</sub> |
+| 987 | [Jeff Gu Kang](https://github.com/JeffGuKang) <sub>&#64;JeffGuKang</sub> | **149** | 119 | <sub>Seoul, South Korea</sub> |
+| 988 | [2yunseong](https://github.com/2yunseong) <sub>&#64;2yunseong</sub> | **149** | 116 | <sub>Republic of Korea</sub> |
+| 989 | [SeongHo Hong](https://github.com/cozzin) <sub>&#64;cozzin</sub> | **149** | 102 | <sub>Seoul</sub> |
+| 990 | [Younha Lee](https://github.com/labyrinth30) <sub>&#64;labyrinth30</sub> | **149** | 87 | <sub>Bucheon si</sub> |
+| 991 | [Jeremy Kim](https://github.com/sungjk) <sub>&#64;sungjk</sub> | **149** | 70 | <sub>Seoul. Korea</sub> |
+| 992 | [MJ](https://github.com/thingineeer) <sub>&#64;thingineeer</sub> | **149** | 44 | <sub>Seoul, South Korea</sub> |
+| 993 | [Jetson User Group For Korean](https://github.com/jugfk) <sub>&#64;jugfk</sub> | **149** | 37 | <sub>Seoul</sub> |
+| 994 | [JGeun](https://github.com/JGeun) <sub>&#64;JGeun</sub> | **149** | 34 | <sub>Seoul</sub> |
+| 995 | [Kyeongmo Jeffrey Noh](https://github.com/brightparagon) <sub>&#64;brightparagon</sub> | **149** | 33 | <sub>Seoul, South Korea</sub> |
+| 996 | [Jong Chul Ye](https://github.com/jongcye) <sub>&#64;jongcye</sub> | **149** | 22 | <sub>Daejeon, Korea</sub> |
 | 997 | [LeeDongGyu](https://github.com/brainbackdoor) <sub>&#64;brainbackdoor</sub> | **149** | 12 | <sub>Seoul, Korea</sub> |
 | 998 | [Ikhun Um](https://github.com/ikhoon) <sub>&#64;ikhoon</sub> | **148** | 148 | <sub>Korea</sub> |
-| 999 | [김승진](https://github.com/ohksj77) <sub>&#64;ohksj77</sub> | **148** | 103 | <sub>Bundang, Korea</sub> |
-| 1000 | [Sunghoon Kang](https://github.com/devholic) <sub>&#64;devholic</sub> | **148** | 97 | <sub>Seoul, Korea</sub> |
+| 999 | [Sunghoon Kang](https://github.com/devholic) <sub>&#64;devholic</sub> | **148** | 97 | <sub>Seoul, Korea</sub> |
+| 1000 | [Lee Won Jun](https://github.com/Lee-WonJun) <sub>&#64;Lee-WonJun</sub> | **148** | 78 | <sub>republic of korea</sub> |
 
 </details>
 
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,930 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

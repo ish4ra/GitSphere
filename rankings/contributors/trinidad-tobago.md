@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>192</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>192</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -323,19 +323,19 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/dillonganpat"><img src="https://avatars.githubusercontent.com/u/196722205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dillonganpat"><b>Dillon Ganpat</b></a><br><sub>&#64;dillonganpat · 0 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">130</td>
-<td align="right">20</td>
+<td><a href="https://github.com/Septerm"><img src="https://avatars.githubusercontent.com/u/83568042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Septerm"><b>Garion Charles</b></a><br><sub>&#64;Septerm · 0 followers</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">147</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Septerm"><img src="https://avatars.githubusercontent.com/u/83568042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Septerm"><b>Garion Charles</b></a><br><sub>&#64;Septerm · 0 followers</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">144</td>
-<td align="right">0</td>
+<td><a href="https://github.com/dillonganpat"><img src="https://avatars.githubusercontent.com/u/196722205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dillonganpat"><b>Dillon Ganpat</b></a><br><sub>&#64;dillonganpat · 0 followers</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">130</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1089,7 +1089,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 335 of 854 discovered developers (519 awaiting measurement).
+- **Measured:** 339 of 854 discovered developers (515 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 39 of 46 in round 1.

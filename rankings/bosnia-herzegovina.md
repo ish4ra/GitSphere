@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/berbicanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berbicanes/apiark"><b>berbicanes/apiark</b></a><br><sub>Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.</sub></td>
-<td align="right"><b>1,307</b></td>
-<td align="right">85</td>
+<td align="right"><b>1,308</b></td>
+<td align="right">87</td>
 <td>TypeScript</td>
 </tr>
 <tr>

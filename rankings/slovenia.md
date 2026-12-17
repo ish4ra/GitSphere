@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/nicolasbeauvais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolasbeauvais/vue-social-sharing"><b>nicolasbeauvais/vue-social-sharing</b></a> <sub>archived</sub><br><sub>A renderless Vue.js component for sharing links to social networks, compatible with SSR</sub></td>
-<td align="right"><b>1,368</b></td>
+<td align="right"><b>1,367</b></td>
 <td align="right">190</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/emma-cli"><b>maticzav/emma-cli</b></a><br><sub>📦 Terminal assistant to find and install node packages.</sub></td>
-<td align="right"><b>1,246</b></td>
+<td align="right"><b>1,245</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/BojanJurca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BojanJurca/Esp32_oscilloscope"><b>BojanJurca/Esp32&#95;oscilloscope</b></a><br><sub>ESP32 oscilloscope - see the signals through Web browser the way ESP32 sees them</sub></td>
-<td align="right"><b>1,102</b></td>
+<td align="right"><b>1,103</b></td>
 <td align="right">138</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Klemen1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klemen1337/node-thermal-printer"><b>Klemen1337/node-thermal-printer</b></a><br><sub>Node.js module for Epson, Star, Tanca, Drauma, Custom and Brother thermal printers command line printing.</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">256</td>
 <td>JavaScript</td>
 </tr>

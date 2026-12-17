@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 517</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/bonlime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonlime/keras-deeplab-v3-plus"><b>bonlime/keras-deeplab-v3-plus</b></a><br><sub>Keras implementation of Deeplab v3+ with pretrained weights</sub></td>
 <td align="right"><b>1,375</b></td>
-<td align="right">418</td>
+<td align="right">417</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/orca"><b>DimiMikadze/orca</b></a><br><sub>AI agent for deep LinkedIn profile analysis.</sub></td>
-<td align="right"><b>1,332</b></td>
+<td align="right"><b>1,333</b></td>
 <td align="right">299</td>
 <td>TypeScript</td>
 </tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lukakldiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukakldiashvili/Unified-Universal-Blur"><b>lukakldiashvili/Unified-Universal-Blur</b></a><br><sub>UI blur (translucent) effect for Unity.</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>993</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/thecmdguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecmdguy/Ducky"><b>thecmdguy/Ducky</b></a><br><sub>Ducky is a powerful, open-source, all-in-one desktop application built with Python and PySide6. It is designed to be th…</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>925</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>

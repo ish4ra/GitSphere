@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>364</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>364</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
 
 </div>
 
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/K1erans"><img src="https://avatars.githubusercontent.com/u/178052660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1erans"><b>Kieran</b></a><br><sub>&#64;K1erans</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><sub>Isle of man</sub></td>
 </tr>
 <tr>

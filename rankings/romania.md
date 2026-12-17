@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/pytest-benchmark"><b>ionelmc/pytest-benchmark</b></a><br><sub>pytest fixture for benchmarking code</sub></td>
 <td align="right"><b>1,459</b></td>
-<td align="right">144</td>
+<td align="right">146</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -410,28 +410,28 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/imgbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imgbot/Imgbot"><b>imgbot/Imgbot</b></a><br><sub>An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will m…</sub></td>
-<td align="right"><b>1,362</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">289</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/tiberiuzuld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiberiuzuld/angular-gridster2"><b>tiberiuzuld/angular-gridster2</b></a><br><sub>Angular gridster 2</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,350</b></td>
 <td align="right">387</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/Bloggify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bloggify/github-calendar"><b>Bloggify/github-calendar</b></a><br><sub>:bar&#95;chart: Embed your GitHub calendar everywhere.</sub></td>
-<td align="right"><b>1,312</b></td>
+<td align="right"><b>1,311</b></td>
 <td align="right">215</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/cookiecutter-pylibrary"><b>ionelmc/cookiecutter-pylibrary</b></a><br><sub>Enhanced cookiecutter template for Python libraries.</sub></td>
-<td align="right"><b>1,298</b></td>
+<td align="right"><b>1,297</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
@@ -446,13 +446,13 @@
 <td align="right">61</td>
 <td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/mantine-datatable"><b>icflorescu/mantine-datatable</b></a><br><sub>The table component for your Mantine data-rich applications, supporting asynchronous data loading, column sorting, cust…</sub></td>
 <td align="right"><b>1,263</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/mustvlad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustvlad/ChatGPT-System-Prompts"><b>mustvlad/ChatGPT-System-Prompts</b></a><br><sub>This repository contains a collection of the best system prompts for ChatGPT, a conversational AI model developed by Op…</sub></td>
-<td align="right"><b>1,238</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">144</td>
 <td>—</td>
 </tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
+<td align="right"><b>1,177</b></td>
+<td align="right">170</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/AndyTheFactory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyTheFactory/newspaper4k"><b>AndyTheFactory/newspaper4k</b></a><br><sub>📰 Newspaper4k a fork of the beloved Newspaper3k. Extraction of articles, titles, and metadata from news websites.</sub></td>
 <td align="right"><b>1,174</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/NytroRST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NytroRST/ShellcodeCompiler"><b>NytroRST/ShellcodeCompiler</b></a><br><sub>Shellcode Compiler</sub></td>
 <td align="right"><b>1,161</b></td>
 <td align="right">279</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,157</b></td>
-<td align="right">166</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -508,15 +508,15 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,097</b></td>
-<td align="right">176</td>
+<td align="right"><b>1,101</b></td>
+<td align="right">175</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
-<td align="right"><b>1,097</b></td>
-<td align="right">125</td>
+<td align="right"><b>1,098</b></td>
+<td align="right">126</td>
 <td>C</td>
 </tr>
 <tr>
@@ -536,23 +536,23 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/bitpoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitpoke/mysql-operator"><b>bitpoke/mysql-operator</b></a><br><sub>Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator.</sub></td>
-<td align="right"><b>1,091</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">273</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
-<td align="right"><b>1,066</b></td>
-<td align="right">46</td>
-<td>C</td>
+<td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
+<td align="right"><b>1,065</b></td>
+<td align="right">345</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
-<td align="right"><b>1,062</b></td>
-<td align="right">346</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
+<td align="right"><b>1,064</b></td>
+<td align="right">46</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/adrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrg/xdg"><b>adrg/xdg</b></a><br><sub>Go implementation of the XDG Base Directory Specification and XDG user directories</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
@@ -742,7 +742,7 @@
 | Swift | 3 | ▉ | 8.6k | #12 <a href="https://github.com/alin23/Lunar">alin23/Lunar</a> |
 | PowerShell | 3 | ▉ | 4.0k | #41 <a href="https://github.com/ntdevlabs/nano11">ntdevlabs/nano11</a> |
 | HTML | 3 | ▉ | 3.1k | #51 <a href="https://github.com/zalog/placeholder-loading">zalog/placeholder-loading</a> |
-| C++ | 3 | ▉ | 3.0k | #66 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |
+| C++ | 3 | ▉ | 3.0k | #67 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |
 | C# | 2 | ▋ | 24k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
 | Vue | 2 | ▋ | 5.8k | #16 <a href="https://github.com/DavidHDev/vue-bits">DavidHDev/vue-bits</a> |
 | Rust | 2 | ▋ | 3.2k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |

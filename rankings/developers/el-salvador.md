@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 299</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
 
 </div>
 
@@ -675,16 +675,16 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/allexiusw"><img src="https://avatars.githubusercontent.com/u/1195551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allexiusw"><b>Allex Ventura</b></a><br><sub>&#64;allexiusw</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/EdgarDev17"><img src="https://avatars.githubusercontent.com/u/62724786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarDev17"><b>Edgardo Rodriguez</b></a><br><sub>&#64;EdgarDev17</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">11</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/EdgarDev17"><img src="https://avatars.githubusercontent.com/u/62724786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarDev17"><b>Edgardo Rodriguez</b></a><br><sub>&#64;EdgarDev17</sub></td>
+<td><a href="https://github.com/allexiusw"><img src="https://avatars.githubusercontent.com/u/1195551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allexiusw"><b>Allex Ventura</b></a><br><sub>&#64;allexiusw</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">11</td>
+<td align="right">5</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>

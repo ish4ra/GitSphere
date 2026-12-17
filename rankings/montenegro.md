@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/lockie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lockie/cookiecutter-lisp-game"><b>lockie/cookiecutter-lisp-game</b></a><br><sub>A cookiecutter template for Common Lisp videogame projects</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">1</td>
 <td>Common Lisp</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -755,7 +755,7 @@
 | Rebol | 1 | ▍ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
 | Racket | 1 | ▍ | 43 | #83 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
 | Emacs Lisp | 1 | ▍ | 41 | #85 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
-| Common Lisp | 1 | ▍ | 37 | #89 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
+| Common Lisp | 1 | ▍ | 37 | #90 <a href="https://github.com/lockie/cookiecutter-lisp-game">lockie/cookiecutter-lisp-game</a> |
 | Dart | 1 | ▍ | 32 | #95 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
 
 </details>

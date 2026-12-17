@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;494k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;494k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
 
 </div>
 
@@ -488,14 +488,14 @@
 <td align="right">67</td>
 <td><img src="https://github.com/thinh-vu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinh-vu/vnstock"><b>thinh-vu/vnstock</b></a><br><sub>A beginner-friendly yet powerful Python toolkit for financial analysis and automation — built to make modern investing…</sub></td>
 <td align="right"><b>1,426</b></td>
-<td align="right">295</td>
+<td align="right">294</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
-<td align="right"><b>1,408</b></td>
-<td align="right">449</td>
+<td align="right"><b>1,424</b></td>
+<td align="right">454</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/clean-architecture-dotnet"><b>thangchung/clean-architecture-dotnet</b></a><br><sub>🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite…</sub></td>
-<td align="right"><b>1,362</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">288</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/versenilvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/versenilvis/IRIS"><b>versenilvis/IRIS</b></a><br><sub>A shell auto-completion tool for your terminal</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">57</td>
 <td>Go</td>
 </tr>
@@ -536,8 +536,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
-<td align="right"><b>1,301</b></td>
-<td align="right">301</td>
+<td align="right"><b>1,333</b></td>
+<td align="right">292</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
-<td align="right"><b>1,240</b></td>
+<td align="right"><b>1,244</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/discord.js-selfbot-v13"><b>aiko-chan-ai/discord.js-selfbot-v13</b></a> <sub>archived</sub><br><sub>An unofficial discord.js fork for creating selfbots</sub></td>
-<td align="right"><b>1,230</b></td>
+<td align="right"><b>1,229</b></td>
 <td align="right">285</td>
 <td>JavaScript</td>
 </tr>
@@ -585,35 +585,35 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
-<td align="right"><b>1,201</b></td>
+<td align="right"><b>1,202</b></td>
 <td align="right">222</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>3D engine that AI agents drive</sub></td>
-<td align="right"><b>1,185</b></td>
-<td align="right">119</td>
+<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>Open engine for 3D and 2D video that agents drive</sub></td>
+<td align="right"><b>1,198</b></td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/tuanpmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuanpmt/esp_mqtt"><b>tuanpmt/esp&#95;mqtt</b></a><br><sub>MQTT client library for ESP8266</sub></td>
-<td align="right"><b>1,169</b></td>
-<td align="right">396</td>
+<td align="right"><b>1,170</b></td>
+<td align="right">395</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
-<td align="right"><b>1,153</b></td>
+<td align="right"><b>1,154</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
-<td align="right"><b>1,148</b></td>
+<td align="right"><b>1,149</b></td>
 <td align="right">149</td>
 <td>Python</td>
 </tr>
@@ -641,8 +641,8 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,084</b></td>
-<td align="right">327</td>
+<td align="right"><b>1,105</b></td>
+<td align="right">333</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -661,31 +661,31 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/AlbertoMontalesi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlbertoMontalesi/The-complete-guide-to-modern-JavaScript"><b>AlbertoMontalesi/The-complete-guide-to-modern-JavaScript</b></a><br><sub>A comprehensive, easy-to-follow ebook to learn everything from the basics of JavaScript to ES2022. Read more on my blog…</sub></td>
-<td align="right"><b>1,055</b></td>
-<td align="right">166</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_image_cropper"><b>hnvn/flutter&#95;image&#95;cropper</b></a><br><sub>A Flutter plugin for Android and iOS supports cropping images</sub></td>
-<td align="right"><b>1,054</b></td>
+<td align="right"><b>1,055</b></td>
 <td align="right">478</td>
 <td>Dart</td>
 </tr>
 <tr>
+<td align="right">93</td>
+<td><img src="https://github.com/AlbertoMontalesi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlbertoMontalesi/The-complete-guide-to-modern-JavaScript"><b>AlbertoMontalesi/The-complete-guide-to-modern-JavaScript</b></a><br><sub>A comprehensive, easy-to-follow ebook to learn everything from the basics of JavaScript to ES2022. Read more on my blog…</sub></td>
+<td align="right"><b>1,054</b></td>
+<td align="right">166</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">94</td>
+<td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
+<td align="right"><b>1,053</b></td>
+<td align="right">226</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/sondnpt00343.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sondnpt00343/tiktok-ui"><b>sondnpt00343/tiktok-ui</b></a><br><sub>Tiktok Clone, dự án thực hành trong khóa ReactJS tại F8: https://fullstack.edu.vn/courses/reactjs</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,048</b></td>
-<td align="right">226</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -697,29 +697,29 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/fromhgbwithluv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fromhgbwithluv/WSA-Script"><b>fromhgbwithluv/WSA-Script</b></a> <sub>archived</sub><br><sub>Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android) with GitHub Actions</sub></td>
-<td align="right"><b>1,029</b></td>
+<td align="right"><b>1,030</b></td>
 <td align="right">202</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/iamvucms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamvucms/react-native-instagram-clone"><b>iamvucms/react-native-instagram-clone</b></a><br><sub>A React Native app - Clone Instagram mobile app</sub></td>
-<td align="right"><b>1,007</b></td>
+<td align="right"><b>1,005</b></td>
 <td align="right">309</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
-<td align="right"><b>987</b></td>
-<td align="right">388</td>
+<td align="right"><b>988</b></td>
+<td align="right">394</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source agent harness.</sub></td>
-<td align="right"><b>931</b></td>
-<td align="right">105</td>
+<td align="right"><b>932</b></td>
+<td align="right">106</td>
 <td>Rust</td>
 </tr>
 </tbody>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 931 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 932 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

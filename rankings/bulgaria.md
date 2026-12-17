@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/uixmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uixmat/onborda"><b>uixmat/onborda</b></a><br><sub>An onboarding wizard flow / product tour for Next.js animated by framer motion</sub></td>
-<td align="right"><b>1,418</b></td>
+<td align="right"><b>1,419</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,379</b></td>
+<td align="right"><b>1,378</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/absurd"><b>krasimir/absurd</b></a><br><sub>A JavaScript library with superpowers</sub></td>
 <td align="right"><b>1,371</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
+<td align="right"><b>1,315</b></td>
+<td align="right">382</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/metacraft-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metacraft-labs/codetracer"><b>metacraft-labs/codetracer</b></a><br><sub>CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.</sub></td>
 <td align="right"><b>1,314</b></td>
 <td align="right">28</td>
 <td>Nim</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,312</b></td>
-<td align="right">382</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -418,21 +418,21 @@
 <td align="right">57</td>
 <td><img src="https://github.com/NepipenkoIgor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NepipenkoIgor/ngx-mask"><b>NepipenkoIgor/ngx-mask</b></a><br><sub>Angular Plugin to make masks on form fields and html elements.</sub></td>
 <td align="right"><b>1,243</b></td>
-<td align="right">309</td>
+<td align="right">306</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/ivan-vasilev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-vasilev/neuralnetworks"><b>ivan-vasilev/neuralnetworks</b></a><br><sub>java deep learning algorithms and deep neural networks with gpu acceleration</sub></td>
-<td align="right"><b>1,235</b></td>
+<td align="right"><b>1,234</b></td>
 <td align="right">343</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,222</b></td>
-<td align="right">153</td>
+<td align="right"><b>1,223</b></td>
+<td align="right">154</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/UI-For-UWP"><b>telerik/UI-For-UWP</b></a> <sub>archived</sub><br><sub>Telerik UI for Universal Windows Platform (UWP) is no longer supported.</sub></td>
 <td align="right"><b>1,138</b></td>
-<td align="right">226</td>
+<td align="right">225</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/ivopetkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivopetkov/responsively-lazy"><b>ivopetkov/responsively-lazy</b></a><br><sub>Lazy load responsive images and HTML</sub></td>
+<td align="right"><b>1,090</b></td>
+<td align="right">44</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/zenburn-emacs"><b>bbatsov/zenburn-emacs</b></a><br><sub>The Zenburn colour theme ported to Emacs</sub></td>
 <td align="right"><b>1,089</b></td>
 <td align="right">265</td>
 <td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/ivopetkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivopetkov/responsively-lazy"><b>ivopetkov/responsively-lazy</b></a><br><sub>Lazy load responsive images and HTML</sub></td>
-<td align="right"><b>1,089</b></td>
-<td align="right">44</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ivandokov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandokov/phockup"><b>ivandokov/phockup</b></a><br><sub>Media sorting tool to organize photos and videos from your camera in folders by year, month and day.</sub></td>
-<td align="right"><b>1,018</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.</sub></td>
-<td align="right"><b>1,002</b></td>
+<td align="right"><b>1,004</b></td>
 <td align="right">323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/cssx"><b>krasimir/cssx</b></a><br><sub>CSS in JavaScript</sub></td>
-<td align="right"><b>1,000</b></td>
+<td align="right"><b>999</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
-<td align="right"><b>938</b></td>
-<td align="right">181</td>
+<td align="right"><b>940</b></td>
+<td align="right">182</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 | Objective-C | 1 | ▌ | 2.3k | #31 <a href="https://github.com/robbdimitrov/RDVTabBarController">robbdimitrov/RDVTabBarController</a> |
 | PowerShell | 1 | ▌ | 2.2k | #33 <a href="https://github.com/Tavris1/ComfyUI-Easy-Install">Tavris1/ComfyUI-Easy-Install</a> |
 | C | 1 | ▌ | 1.5k | #43 <a href="https://github.com/OLIMEX/OLINUXINO">OLIMEX/OLINUXINO</a> |
-| Nim | 1 | ▌ | 1.3k | #52 <a href="https://github.com/metacraft-labs/codetracer">metacraft-labs/codetracer</a> |
+| Nim | 1 | ▌ | 1.3k | #53 <a href="https://github.com/metacraft-labs/codetracer">metacraft-labs/codetracer</a> |
 | Batchfile | 1 | ▌ | 1.1k | #65 <a href="https://github.com/npocmaka/batch.scripts">npocmaka/batch.scripts</a> |
 | GDScript | 1 | ▌ | 1.0k | #72 <a href="https://github.com/Whimfoome/godot-FirstPersonStarter">Whimfoome/godot-FirstPersonStarter</a> |
 | Shell | 1 | ▌ | 819 | #86 <a href="https://github.com/hkdobrev/cleanmac">hkdobrev/cleanmac</a> |

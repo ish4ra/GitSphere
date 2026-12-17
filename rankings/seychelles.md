@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SC.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/BitMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitMEX/api-connectors"><b>BitMEX/api-connectors</b></a><br><sub>Libraries for connecting to the BitMEX API.</sub></td>
-<td align="right"><b>906</b></td>
-<td align="right">771</td>
+<td align="right"><b>905</b></td>
+<td align="right">770</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 10 | ████ | 46 | #13 <a href="https://github.com/Beldex-Coin/bchat-desktop">Beldex-Coin/bchat-desktop</a> |
 | JavaScript | 6 | ██▍ | 30 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
 | PHP | 6 | ██▍ | 20 | #14 <a href="https://github.com/messor-network/messor-opencart">messor-network/messor-opencart</a> |
-| C++ | 5 | ██ | 919 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
+| C++ | 5 | ██ | 918 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
 | Dart | 4 | █▋ | 57 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
 | C | 4 | █▋ | 38 | #9 <a href="https://github.com/proxysh/Safejumper-for-Android">proxysh/Safejumper-for-Android</a> |
 | Rust | 4 | █▋ | 18 | #19 <a href="https://github.com/myriadsocial/myriad-node">myriadsocial/myriad-node</a> |

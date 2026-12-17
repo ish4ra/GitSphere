@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 299</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,16 +115,16 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/glyptodon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glyptodon/guacamole-client"><b>glyptodon/guacamole-client</b></a> <sub>archived</sub><br><sub>The Guacamole project is now Apache Guacamole (http://guacamole.apache.org/). This repository has been repurposed as th…</sub></td>
-<td align="right"><b>1,078</b></td>
-<td align="right">298</td>
+<td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
+<td align="right"><b>1,112</b></td>
+<td align="right">174</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,064</b></td>
-<td align="right">164</td>
+<td><img src="https://github.com/glyptodon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glyptodon/guacamole-client"><b>glyptodon/guacamole-client</b></a> <sub>archived</sub><br><sub>The Guacamole project is now Apache Guacamole (http://guacamole.apache.org/). This repository has been repurposed as th…</sub></td>
+<td align="right"><b>1,078</b></td>
+<td align="right">298</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/AtlantaBot"><b>Androz2091/AtlantaBot</b></a><br><sub>🤖 Another powerful Discord Bot with a web-dashboard used by more than 130k users!</sub></td>
 <td align="right"><b>919</b></td>
-<td align="right">554</td>
+<td align="right">553</td>
 <td>Less</td>
 </tr>
 <tr>

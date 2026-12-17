@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/gitcoinco"><b>gitcoinco/gitcoinco</b></a><br><sub>Grow Open Source</sub></td>
-<td align="right"><b>922</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">220</td>
 <td>—</td>
 </tr>
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
-- **Location discovery:** term 52 of 67 in round 1.
+- **Location discovery:** term 55 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

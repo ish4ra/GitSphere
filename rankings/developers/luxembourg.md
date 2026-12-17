@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
 
 </div>
 
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/amanarora9848"><img src="https://avatars.githubusercontent.com/u/32492649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amanarora9848"><b>Aman Arora</b></a><br><sub>&#64;amanarora9848</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">82</td>
-<td><sub>Luxembourg, Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/IanToujou"><img src="https://avatars.githubusercontent.com/u/44029196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IanToujou"><b>IanToujou</b></a><br><sub>&#64;IanToujou</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">13</td>
 <td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/amanarora9848"><img src="https://avatars.githubusercontent.com/u/32492649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amanarora9848"><b>Aman Arora</b></a><br><sub>&#64;amanarora9848</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">82</td>
+<td><sub>Luxembourg, Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

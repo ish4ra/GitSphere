@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/damms005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damms005/devdb-vscode"><b>damms005/devdb-vscode</b></a><br><sub>A zero-config VS Code database extension with affordances to aid development and debugging.</sub></td>
-<td align="right"><b>1,468</b></td>
+<td align="right"><b>1,469</b></td>
 <td align="right">40</td>
 <td>TypeScript</td>
 </tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/goodnesskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goodnesskay/Laravel-Open-Source-Projects"><b>goodnesskay/Laravel-Open-Source-Projects</b></a><br><sub>A Web Artisan list of categorized OPEN SOURCE PROJECTS built with Laravel PHP Framework.</sub></td>
-<td align="right"><b>1,170</b></td>
+<td align="right"><b>1,169</b></td>
 <td align="right">378</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/OpesanyaAdebayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpesanyaAdebayo/systems-design"><b>OpesanyaAdebayo/systems-design</b></a><br><sub>All things systems design. Resources, Interview questions, e.t.c</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,064</b></td>
 <td align="right">221</td>
 <td>—</td>
 </tr>
@@ -173,27 +173,27 @@
 <td align="right">22</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/bootstrap-offline-docs"><b>libracoder/bootstrap-offline-docs</b></a><br><sub>Bootstrap offline documentation (v4.4 - v5.3)</sub></td>
 <td align="right"><b>972</b></td>
-<td align="right">247</td>
+<td align="right">249</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>953</b></td>
-<td align="right">160</td>
+<td align="right"><b>955</b></td>
+<td align="right">163</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/IzyPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzyPro/WatchDog"><b>IzyPro/WatchDog</b></a><br><sub>WatchDog is a Realtime Message, Event, HTTP (Request &amp; Response) and Exception logger and viewer for ASP.Net Core Web A…</sub></td>
-<td align="right"><b>902</b></td>
+<td align="right"><b>903</b></td>
 <td align="right">135</td>
 <td>C#</td>
 </tr>

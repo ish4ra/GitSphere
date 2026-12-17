@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 270</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,30 +123,30 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-resources"><b>icerockdev/moko-resources</b></a><br><sub>Resources access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>1,354</b></td>
+<td align="right"><b>1,355</b></td>
 <td align="right">137</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,270</b></td>
+<td align="right"><b>1,296</b></td>
 <td align="right">174</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
+<td align="right"><b>1,194</b></td>
+<td align="right">46</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/erlang-bookmarks"><b>0xAX/erlang-bookmarks</b></a><br><sub>All about erlang programming language &#91;powerd by community&#93;</sub></td>
 <td align="right"><b>1,153</b></td>
 <td align="right">203</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,152</b></td>
-<td align="right">39</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,067</b></td>
 <td align="right">88</td>
 <td>C</td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>982</b></td>
-<td align="right">76</td>
+<td align="right"><b>984</b></td>
+<td align="right">75</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | Java | 4 | ██ | 1.6k | #37 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██ | 1.1k | #44 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
-| TypeScript | 3 | █▌ | 1.7k | #18 <a href="https://github.com/millida/launcher">millida/launcher</a> |
+| TypeScript | 3 | █▌ | 1.7k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | Dart | 3 | █▌ | 869 | #58 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rust | 2 | █ | 1.4k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |

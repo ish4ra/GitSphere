@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>10 Dec 2025</b> to <b>10 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sgoggins"><img src="https://avatars.githubusercontent.com/u/379847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoggins"><b>Sean P. Goggins</b></a><br><sub>&#64;sgoggins · 200 followers</sub></td>
-<td align="right"><b>2,034</b></td>
-<td align="right">1,694</td>
-<td align="right">206</td>
-<td align="right">62</td>
+<td align="right"><b>2,079</b></td>
+<td align="right">1,735</td>
+<td align="right">209</td>
+<td align="right">60</td>
 <td align="right">9</td>
 </tr>
 <tr>
@@ -502,7 +502,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **206** | #1 |
+| 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **209** | #1 |
 | 🥈 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **73** | #2 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **71** | #5 |
 | 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **26** | #6 |
@@ -520,7 +520,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **62** | #1 |
+| 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **60** | #1 |
 | 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **8** | #15 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **6** | #5 |
 | 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #6 |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 110</sub> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>110</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–110
+### Ranks 101–111
 
 <details>
-<summary><b>Ranks 101–110</b></summary>
+<summary><b>Ranks 101–111</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -942,8 +942,9 @@
 | 106 | [McCarroll Real Estate](https://github.com/mccarrollrealestate12-afk) <sub>&#64;mccarrollrealestate12-afk</sub> | **1** | 0 | 0 | 0 | 0 |
 | 107 | [Moonflower on Eleuthera](https://github.com/moonflowerbs) <sub>&#64;moonflowerbs</sub> | **1** | 0 | 0 | 0 | 0 |
 | 108 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [CloudCarib](https://github.com/Scott-CloudCarib) <sub>&#64;Scott-CloudCarib</sub> | **1** | 0 | 0 | 0 | 1 |
-| 110 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [CloudCarib](https://github.com/Scott-CloudCarib) <sub>&#64;Scott-CloudCarib</sub> | **1** | 0 | 0 | 0 | 1 |
+| 111 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1000,7 +1001,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 404 of 416 discovered developers (12 awaiting measurement).
+- **Measured:** 409 of 416 discovered developers (7 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 55 of 61 in round 1.

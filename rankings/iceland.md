@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,15 +130,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/gunnartorfis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunnartorfis/sonner-native-toasts"><b>gunnartorfis/sonner-native-toasts</b></a><br><sub>An opinionated toast component for React Native. A port of &#64;emilkowalski&#39;s sonner.</sub></td>
-<td align="right"><b>1,369</b></td>
-<td align="right">66</td>
+<td align="right"><b>1,370</b></td>
+<td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
-<td align="right"><b>1,305</b></td>
-<td align="right">125</td>
+<td align="right"><b>1,303</b></td>
+<td align="right">124</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/valtyr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valtyr/prisma-kysely"><b>valtyr/prisma-kysely</b></a><br><sub>🪄 Generate Kysely types directly from your Prisma schema!</sub></td>
 <td align="right"><b>1,186</b></td>
-<td align="right">44</td>
+<td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>

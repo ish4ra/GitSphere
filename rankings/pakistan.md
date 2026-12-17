@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;388k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
 
 </div>
 
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
-<td align="right"><b>69,887</b></td>
-<td align="right">6,916</td>
+<td align="right"><b>72,276</b></td>
+<td align="right">7,092</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/farhanashrafdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity"><b>farhanashrafdev/90DaysOfCyberSecurity</b></a><br><sub>This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cyb…</sub></td>
-<td align="right"><b>22,158</b></td>
-<td align="right">2,665</td>
+<td align="right"><b>22,233</b></td>
+<td align="right">2,682</td>
 <td>—</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/r0oth3x49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0oth3x49/udemy-dl"><b>r0oth3x49/udemy-dl</b></a> <sub>archived</sub><br><sub>A cross-platform python based utility to download courses from udemy for personal offline use.</sub></td>
-<td align="right"><b>4,938</b></td>
+<td align="right"><b>4,936</b></td>
 <td align="right">1,157</td>
 <td>Python</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/instahack"><b>evildevill/instahack</b></a><br><sub>instahack is a bash &amp; python based script which is officially made to test password strength of Instagram account from…</sub></td>
-<td align="right"><b>1,970</b></td>
+<td align="right"><b>1,973</b></td>
 <td align="right">381</td>
 <td>Shell</td>
 </tr>
@@ -424,43 +424,43 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,415</b></td>
+<td align="right"><b>1,412</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/erdwin90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erdwin90/crypto-bar-mac"><b>erdwin90/crypto-bar-mac</b></a><br><sub>macOS crypto menu bar app that bring real time cryptocurrency prices using the CoinGecko API. Supports Bitcoin, Ethereu…</sub></td>
-<td align="right"><b>1,410</b></td>
-<td align="right">126</td>
-<td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><img src="https://github.com/htmujahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmujahid/shadcn-editor"><b>htmujahid/shadcn-editor</b></a><br><sub>Lexical base rich text editor using shadcn/ui components</sub></td>
 <td align="right"><b>1,397</b></td>
 <td align="right">96</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/fractalgithubreadme"><b>byted-technologies/fractalgithubreadme</b></a></td>
-<td align="right"><b>1,392</b></td>
+<td align="right"><b>1,389</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/wajahatkarim3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajahatkarim3/EasyFlipView"><b>wajahatkarim3/EasyFlipView</b></a><br><sub>💳 A quick and easy flip view through which you can create views with two sides like credit cards, poker cards etc.</sub></td>
-<td align="right"><b>1,375</b></td>
+<td align="right"><b>1,374</b></td>
 <td align="right">189</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/erdwin90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erdwin90/crypto-bar-mac"><b>erdwin90/crypto-bar-mac</b></a><br><sub>macOS crypto menu bar app that bring real time cryptocurrency prices using the CoinGecko API. Supports Bitcoin, Ethereu…</sub></td>
+<td align="right"><b>1,374</b></td>
+<td align="right">126</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
 <td align="right"><b>1,344</b></td>
-<td align="right">4,942</td>
+<td align="right">4,941</td>
 <td>—</td>
 </tr>
 <tr>
@@ -507,22 +507,22 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
+<td align="right"><b>1,065</b></td>
+<td align="right">69</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
 <td align="right"><b>1,060</b></td>
 <td align="right">264</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,054</b></td>
-<td align="right">69</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>
@@ -543,21 +543,21 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/Golem"><b>Rykode/Golem</b></a><br><sub>GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
-<td align="right"><b>1,010</b></td>
-<td align="right">44</td>
+<td align="right"><b>1,011</b></td>
+<td align="right">45</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/Devil"><b>evildevill/Devil</b></a><br><sub>Devil is a tool that is basically made for facebook to Hack target accounts , BruteForce Attack , grab friendlist accou…</sub></td>
-<td align="right"><b>989</b></td>
+<td align="right"><b>990</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook-sync-server"><b>streetwriters/notesnook-sync-server</b></a><br><sub>Sync server for Notesnook (self-hosting in alpha)</sub></td>
-<td align="right"><b>967</b></td>
+<td align="right"><b>969</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
@@ -741,8 +741,8 @@
 | Jupyter Notebook | 5 | █▌ | 12k | #20 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
 | PHP | 4 | █▎ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
 | Swift | 4 | █▎ | 3.6k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
-| HTML | 3 | ▉ | 84k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
-| Java | 3 | ▉ | 2.9k | #62 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
+| HTML | 3 | ▉ | 87k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
+| Java | 3 | ▉ | 2.9k | #61 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
 | C | 2 | ▋ | 14k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |
 | CSS | 2 | ▋ | 4.8k | #37 <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite">AhmadHassan-BTed/PortfolioWebsite</a> |
 | C# | 2 | ▋ | 3.7k | #45 <a href="https://github.com/AhmadHassan-BTed/AuraEconomy">AhmadHassan-BTed/AuraEconomy</a> |
@@ -750,7 +750,7 @@
 | QML | 1 | ▎ | 4.6k | #30 <a href="https://github.com/AhmadHassan-BTed/LichArch">AhmadHassan-BTed/LichArch</a> |
 | EJS | 1 | ▎ | 3.0k | #41 <a href="https://github.com/Ovi/DummyJSON">Ovi/DummyJSON</a> |
 | Shell | 1 | ▎ | 2.0k | #50 <a href="https://github.com/evildevill/instahack">evildevill/instahack</a> |
-| Objective-C | 1 | ▎ | 1.4k | #59 <a href="https://github.com/erdwin90/crypto-bar-mac">erdwin90/crypto-bar-mac</a> |
+| Objective-C | 1 | ▎ | 1.4k | #62 <a href="https://github.com/erdwin90/crypto-bar-mac">erdwin90/crypto-bar-mac</a> |
 | Dart | 1 | ▎ | 1.0k | #75 <a href="https://github.com/Rykode/Golem">Rykode/Golem</a> |
 | Vue | 1 | ▎ | 790 | #88 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
 

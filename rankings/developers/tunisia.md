@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
 
 </div>
 
@@ -782,8 +782,8 @@
 | 148 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **101** | 13 | <sub>Tunisia</sub> |
 | 149 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
 | 150 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **100** | 43 | <sub>Tunisia</sub> |
-| 151 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 66 | <sub>Tunisia, Monastir</sub> |
-| 152 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **99** | 57 | <sub>tunisia</sub> |
+| 151 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
+| 152 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **98** | 57 | <sub>tunisia</sub> |
 | 153 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |
 | 154 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **95** | 48 | <sub>Sfax , Tunisia</sub> |
 | 155 | [Ghabbara hanene](https://github.com/Hanene2004) <sub>&#64;Hanene2004</sub> | **95** | 34 | <sub>Tunisia</sub> |

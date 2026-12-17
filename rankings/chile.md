@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,21 +88,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,295</b></td>
+<td align="right"><b>1,302</b></td>
 <td align="right">140</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
-<td align="right"><b>1,231</b></td>
-<td align="right">118</td>
+<td align="right"><b>1,232</b></td>
+<td align="right">119</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/platanus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platanus/angular-restmod"><b>platanus/angular-restmod</b></a><br><sub>Rails inspired REST-API ORM for Angular</sub></td>
-<td align="right"><b>1,167</b></td>
+<td align="right"><b>1,166</b></td>
 <td align="right">84</td>
 <td>JavaScript</td>
 </tr>
@@ -123,23 +123,23 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">194</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
+<td align="right"><b>1,032</b></td>
+<td align="right">92</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/Pyto"><b>ColdGrub1384/Pyto</b></a><br><sub>Python IDE for iOS with NumPy, Matplotlib, Pandas, SciPy and SciKit-Learn</sub></td>
 <td align="right"><b>1,030</b></td>
 <td align="right">186</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
-<td align="right"><b>1,025</b></td>
-<td align="right">91</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -151,21 +151,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ofou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ofou/graham-essays"><b>ofou/graham-essays</b></a><br><sub>📚 Download the full collection of Paul Graham essays in EPUB, PDF &amp; Markdown for easy reading.</sub></td>
-<td align="right"><b>1,000</b></td>
+<td align="right"><b>1,001</b></td>
 <td align="right">63</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
-<td align="right"><b>991</b></td>
+<td align="right"><b>993</b></td>
 <td align="right">120</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/matmartinez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matmartinez/MMNumberKeyboard"><b>matmartinez/MMNumberKeyboard</b></a><br><sub>A simple keyboard to use with numbers and, optionally, a decimal point.</sub></td>
-<td align="right"><b>955</b></td>
+<td align="right"><b>954</b></td>
 <td align="right">114</td>
 <td>Objective-C</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 12 | ██████▉ | 11k | #1 <a href="https://github.com/chaskiq/chaskiq">chaskiq/chaskiq</a> |
 | PHP | 10 | █████▊ | 6.5k | #4 <a href="https://github.com/nicolaslopezj/searchable">nicolaslopezj/searchable</a> |
 | No language detected | 8 | ████▋ | 8.8k | #2 <a href="https://github.com/agucova/awesome-esp">agucova/awesome-esp</a> |
-| C++ | 7 | ████ | 4.1k | #16 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
+| C++ | 7 | ████ | 4.1k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
 | Go | 4 | ██▎ | 2.5k | #18 <a href="https://github.com/eliukblau/pixterm">eliukblau/pixterm</a> |
 | Jupyter Notebook | 4 | ██▎ | 1.7k | #27 <a href="https://github.com/hollowstrawberry/kohya-colab">hollowstrawberry/kohya-colab</a> |
 | C | 4 | ██▎ | 1.2k | #65 <a href="https://github.com/jakeajames/rootlessJB3">jakeajames/rootlessJB3</a> |
@@ -747,7 +747,7 @@
 | Java | 2 | █▏ | 1.2k | #25 <a href="https://github.com/asystat/Final-Android-Resizer">asystat/Final-Android-Resizer</a> |
 | Pascal | 2 | █▏ | 1.1k | #33 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
 | HTML | 2 | █▏ | 621 | #67 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
-| GDScript | 1 | ▋ | 991 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
+| GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
 | PowerShell | 1 | ▋ | 568 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SY.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Abdulrahman-Ottman"><img src="https://avatars.githubusercontent.com/u/183271989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulrahman-Ottman"><b>Abdulrahman Othman</b></a><br><sub>&#64;Abdulrahman-Ottman</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">20</td>
 <td><sub>Syria</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/JaafarRezk"><img src="https://avatars.githubusercontent.com/u/112689012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaafarRezk"><b>Jaafar Yousef Rezk</b></a><br><sub>&#64;JaafarRezk</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">19</td>
 <td><sub>Syria-Damascus</sub></td>
 </tr>
@@ -332,31 +332,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/Kais-Tarraf"><img src="https://avatars.githubusercontent.com/u/217066756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kais-Tarraf"><b>Kais-Tarraf</b></a><br><sub>&#64;Kais-Tarraf</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">19</td>
+<td><sub>Syria</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Abdalrahman-Alhamod"><img src="https://avatars.githubusercontent.com/u/137921143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrahman-Alhamod"><b>Abdalrahman Alhamod</b></a><br><sub>&#64;Abdalrahman-Alhamod</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">29</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">49</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z44d"><b>Za¡d</b></a><br><sub>&#64;z44d</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">22</td>
 <td><sub>Damascus, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/Kais-Tarraf"><img src="https://avatars.githubusercontent.com/u/217066756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kais-Tarraf"><b>Kais-Tarraf</b></a><br><sub>&#64;Kais-Tarraf</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">19</td>
-<td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

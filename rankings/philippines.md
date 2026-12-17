@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,15 +144,15 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,459</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">205</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
-<td align="right"><b>1,411</b></td>
-<td align="right">95</td>
+<td align="right"><b>1,412</b></td>
+<td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -173,21 +173,21 @@
 <td align="right">22</td>
 <td><img src="https://github.com/jgudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgudo/ecommerce-react"><b>jgudo/ecommerce-react</b></a><br><sub>eCommerce web application using React, Redux, Redux-Saga, Firebase and SASS.</sub></td>
 <td align="right"><b>1,344</b></td>
-<td align="right">712</td>
+<td align="right">711</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/kleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleo/evilportals"><b>kleo/evilportals</b></a><br><sub>A collection of captive portals for phishing using a WiFi Pineapple</sub></td>
-<td align="right"><b>1,311</b></td>
+<td align="right"><b>1,312</b></td>
 <td align="right">220</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Mousai"><b>SeaDve/Mousai</b></a><br><sub>Identify songs in seconds</sub></td>
-<td align="right"><b>1,224</b></td>
-<td align="right">57</td>
+<td align="right"><b>1,225</b></td>
+<td align="right">58</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -200,22 +200,22 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Lameguy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lameguy64/PSn00bSDK"><b>Lameguy64/PSn00bSDK</b></a><br><sub>The most powerful open source SDK for the PS1 (as far as open source PS1 SDKs go). Not recommended for beginner use.</sub></td>
-<td align="right"><b>1,157</b></td>
+<td align="right"><b>1,158</b></td>
 <td align="right">88</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32"><b>smoochiee/Bluetooth-jammer-esp32</b></a> <sub>archived</sub><br><sub>Bluetooth jamming esp32 with nrf24l01</sub></td>
-<td align="right"><b>1,137</b></td>
-<td align="right">239</td>
+<td align="right"><b>1,142</b></td>
+<td align="right">238</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vue-stripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vue-stripe/vue-stripe"><b>vue-stripe/vue-stripe</b></a><br><sub>Stripe Elements and Checkout as Vue components</sub></td>
-<td align="right"><b>1,126</b></td>
-<td align="right">142</td>
+<td align="right"><b>1,127</b></td>
+<td align="right">143</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,040</b></td>
-<td align="right">102</td>
+<td align="right"><b>1,048</b></td>
+<td align="right">103</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/silverbux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silverbux/laravel-angular-admin"><b>silverbux/laravel-angular-admin</b></a> <sub>archived</sub><br><sub>Laravel + Angularjs + Bootstrap + AdminLTE binded by Gulp workflow Admin Dashboard Boilerplate / Starter.</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">405</td>
+<td align="right"><b>918</b></td>
+<td align="right">403</td>
 <td>HTML</td>
 </tr>
 <tr>

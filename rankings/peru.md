@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,380</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 GPT for video generation ⚡️</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>953</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MineiToshio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MineiToshio/CursosPlatzi"><b>MineiToshio/CursosPlatzi</b></a><br><sub>Guía de resumen de los cursos de Platzi</sub></td>
-<td align="right"><b>941</b></td>
+<td align="right"><b>940</b></td>
 <td align="right">578</td>
 <td>HTML</td>
 </tr>

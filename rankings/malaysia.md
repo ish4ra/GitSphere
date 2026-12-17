@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,36 +143,36 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/asyraffff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps"><b>asyraffff/Open-Source-Ruby-and-Rails-Apps</b></a><br><sub>Awesome Ruby and Rails Open Source applications 🌈</sub></td>
+<td align="right"><b>1,259</b></td>
+<td align="right">156</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
-<td align="right"><b>1,260</b></td>
+<td align="right"><b>1,259</b></td>
 <td align="right">61</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><img src="https://github.com/asyraffff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps"><b>asyraffff/Open-Source-Ruby-and-Rails-Apps</b></a><br><sub>Awesome Ruby and Rails Open Source applications 🌈</sub></td>
-<td align="right"><b>1,259</b></td>
-<td align="right">155</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
-<td align="right"><b>1,219</b></td>
-<td align="right">789</td>
+<td align="right"><b>1,220</b></td>
+<td align="right">790</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/RamadhanAmizudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RamadhanAmizudin/malware"><b>RamadhanAmizudin/malware</b></a><br><sub>Malware Samples. Uploaded to GitHub for those want to analyse the code. Code mostly from: http://www.malwaretech.com</sub></td>
-<td align="right"><b>1,207</b></td>
+<td align="right"><b>1,208</b></td>
 <td align="right">777</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,197</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,109</b></td>
-<td align="right">378</td>
+<td align="right"><b>1,126</b></td>
+<td align="right">379</td>
 <td>—</td>
 </tr>
 <tr>
@@ -200,21 +200,21 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
-<td align="right"><b>1,049</b></td>
+<td align="right"><b>1,050</b></td>
 <td align="right">690</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/awarexone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarexone/AXguard"><b>awarexone/AXguard</b></a><br><sub>Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by Aw…</sub></td>
-<td align="right"><b>987</b></td>
+<td align="right"><b>988</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/MoH-Malaysia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoH-Malaysia/covid19-public"><b>MoH-Malaysia/covid19-public</b></a><br><sub>Official data on the COVID-19 epidemic in Malaysia. Powered by CPRC, CPRC Hospital System, MKAK, and MySejahtera.</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>971</b></td>
 <td align="right">640</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -745,7 +745,7 @@
 | Swift | 4 | ███▎ | 1.8k | #32 <a href="https://github.com/fahidattique55/FAPanels">fahidattique55/FAPanels</a> |
 | C++ | 3 | ██▍ | 3.3k | #17 <a href="https://github.com/rocketscream/Low-Power">rocketscream/Low-Power</a> |
 | CSS | 3 | ██▍ | 2.7k | #14 <a href="https://github.com/efemkay/obsidian-modular-css-layout">efemkay/obsidian-modular-css-layout</a> |
-| Dart | 3 | ██▍ | 2.0k | #18 <a href="https://github.com/lamarios/clipious">lamarios/clipious</a> |
+| Dart | 3 | ██▍ | 2.0k | #19 <a href="https://github.com/lamarios/clipious">lamarios/clipious</a> |
 | Vue | 3 | ██▍ | 2.0k | #30 <a href="https://github.com/zernonia/supabase-schema">zernonia/supabase-schema</a> |
 | C# | 3 | ██▍ | 1.6k | #34 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
 | MATLAB | 2 | █▋ | 1.4k | #39 <a href="https://github.com/cs-chan/Total-Text-Dataset">cs-chan/Total-Text-Dataset</a> |

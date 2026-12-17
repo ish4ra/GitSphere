@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">1</td>
+<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/cruel-angelsthesis"><img src="https://avatars.githubusercontent.com/u/173479631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruel-angelsthesis"><b>.𖥔 ݁ ˖ Shagua .</b></a><br><sub>&#64;cruel-angelsthesis</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">0</td>
 <td><sub>🎴. Nuke the Whales , The docks / P! area / Par…</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">1</td>
-<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -750,7 +750,7 @@
 | 116 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
 | 117 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **77** | 83 | <sub>Reykjavik, Iceland</sub> |
 | 118 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **76** | 82 | <sub>Iceland</sub> |
-| 119 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 30 | <sub>Reykjavík, Iceland</sub> |
+| 119 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
 | 120 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
 | 121 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **75** | 15 | <sub>Reykjavik, Iceland</sub> |
 | 122 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **75** | 10 | <sub>Reykjavik, Iceland</sub> |

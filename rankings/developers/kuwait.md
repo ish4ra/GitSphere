@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">4</td>
+<td align="right"><b>147</b></td>
+<td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

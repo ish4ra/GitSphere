@@ -1,14 +1,16 @@
 {
 "schemaVersion": 3,
 "country": "FM",
-"round": 1,
-"roundStartedAt": "2026-11-22T22:05:14.520Z",
+"round": 2,
+"roundStartedAt": "2026-12-17T18:38:12.697Z",
 "terms": {"count":59,"fingerprint":"59:718eb864"},
-"termIndex": 57,
+"termIndex": 0,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
-"completedRounds": [],
-"stats": {"requests":114,"pages":114,"accounts":58},
-"updatedAt": "2026-12-17T14:37:49.563Z"
+"completedRounds": [
+  {"round":1,"startedAt":"2026-11-22T22:05:14.520Z","completedAt":"2026-12-17T18:38:12.697Z","terms":59,"unresolved":0}
+],
+"stats": {"requests":118,"pages":118,"accounts":58},
+"updatedAt": "2026-12-17T18:38:12.697Z"
 }

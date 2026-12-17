@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/BaronGalileo"><img src="https://avatars.githubusercontent.com/u/138400521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaronGalileo"><b>Dima Barantsov</b></a><br><sub>&#64;BaronGalileo</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">4</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -940,21 +940,21 @@
 | 298 | [Mikhail Matveichuk](https://github.com/MihailMatveichuk) <sub>&#64;MihailMatveichuk</sub> | **21** | 40 | <sub>Minsk, Belarus</sub> |
 | 299 | [Mikalai Kryvusha](https://github.com/MikalaiKryvusha) <sub>&#64;MikalaiKryvusha</sub> | **21** | 39 | <sub>Belarus, Minsk</sub> |
 | 300 | [Konstantin](https://github.com/KonstantinS343) <sub>&#64;KonstantinS343</sub> | **21** | 36 | <sub>Minsk, Belarus</sub> |
-| 301 | [Darya](https://github.com/DaryaPleshko) <sub>&#64;DaryaPleshko</sub> | **21** | 25 | <sub>Belarus, Minsk</sub> |
-| 302 | [Andrey Nehaychik](https://github.com/gnomeby) <sub>&#64;gnomeby</sub> | **21** | 25 | <sub>Minsk, Belarus</sub> |
-| 303 | [Ilya&#95;Kovunov](https://github.com/Ilusha2004) <sub>&#64;Ilusha2004</sub> | **21** | 21 | <sub>Minsk, Belarus</sub> |
-| 304 | [EpicDima](https://github.com/EpicDima) <sub>&#64;EpicDima</sub> | **21** | 20 | <sub>Belarus</sub> |
-| 305 | [alicereactus](https://github.com/alicereactus) <sub>&#64;alicereactus</sub> | **21** | 18 | <sub>Belarus</sub> |
-| 306 | [Maxim Vashkevich](https://github.com/Mak-Sim) <sub>&#64;Mak-Sim</sub> | **21** | 18 | <sub>Minsk, Belarus</sub> |
-| 307 | [Aleksey Kaptur](https://github.com/rubybo) <sub>&#64;rubybo</sub> | **21** | 18 | <sub>Belarus</sub> |
-| 308 | [Timofey](https://github.com/Ttimofeyka) <sub>&#64;Ttimofeyka</sub> | **21** | 18 | <sub>Belarus, Minsk</sub> |
-| 309 | [Artemy Markovsky](https://github.com/T1DEe) <sub>&#64;T1DEe</sub> | **21** | 15 | <sub>Belarus</sub> |
-| 310 | [Nikita Pekurin](https://github.com/7Nikita) <sub>&#64;7Nikita</sub> | **21** | 9 | <sub>Belarus, Minsk</sub> |
-| 311 | [Ksenia Lashchinovskaya](https://github.com/KseniaLa) <sub>&#64;KseniaLa</sub> | **21** | 9 | <sub>Minsk, Belarus</sub> |
-| 312 | [f0Re3t](https://github.com/f0Re3t) <sub>&#64;f0Re3t</sub> | **21** | 6 | <sub>Belarus</sub> |
-| 313 | [Vlad Palamarchuk](https://github.com/seneaLL) <sub>&#64;seneaLL</sub> | **21** | 3 | <sub>Belarus, Minsk</sub> |
-| 314 | [Sergey Bolshakov](https://github.com/sivqnov) <sub>&#64;sivqnov</sub> | **21** | 3 | <sub>Vitebsk, Belarus</sub> |
-| 315 | [Yury Muski](https://github.com/yurymuski) <sub>&#64;yurymuski</sub> | **21** | 0 | <sub>Minsk</sub> |
+| 301 | [Yury Muski](https://github.com/yurymuski) <sub>&#64;yurymuski</sub> | **21** | 31 | <sub>Minsk</sub> |
+| 302 | [Darya](https://github.com/DaryaPleshko) <sub>&#64;DaryaPleshko</sub> | **21** | 25 | <sub>Belarus, Minsk</sub> |
+| 303 | [Andrey Nehaychik](https://github.com/gnomeby) <sub>&#64;gnomeby</sub> | **21** | 25 | <sub>Minsk, Belarus</sub> |
+| 304 | [Ilya&#95;Kovunov](https://github.com/Ilusha2004) <sub>&#64;Ilusha2004</sub> | **21** | 21 | <sub>Minsk, Belarus</sub> |
+| 305 | [EpicDima](https://github.com/EpicDima) <sub>&#64;EpicDima</sub> | **21** | 20 | <sub>Belarus</sub> |
+| 306 | [alicereactus](https://github.com/alicereactus) <sub>&#64;alicereactus</sub> | **21** | 18 | <sub>Belarus</sub> |
+| 307 | [Maxim Vashkevich](https://github.com/Mak-Sim) <sub>&#64;Mak-Sim</sub> | **21** | 18 | <sub>Minsk, Belarus</sub> |
+| 308 | [Aleksey Kaptur](https://github.com/rubybo) <sub>&#64;rubybo</sub> | **21** | 18 | <sub>Belarus</sub> |
+| 309 | [Timofey](https://github.com/Ttimofeyka) <sub>&#64;Ttimofeyka</sub> | **21** | 18 | <sub>Belarus, Minsk</sub> |
+| 310 | [Artemy Markovsky](https://github.com/T1DEe) <sub>&#64;T1DEe</sub> | **21** | 15 | <sub>Belarus</sub> |
+| 311 | [Nikita Pekurin](https://github.com/7Nikita) <sub>&#64;7Nikita</sub> | **21** | 9 | <sub>Belarus, Minsk</sub> |
+| 312 | [Ksenia Lashchinovskaya](https://github.com/KseniaLa) <sub>&#64;KseniaLa</sub> | **21** | 9 | <sub>Minsk, Belarus</sub> |
+| 313 | [f0Re3t](https://github.com/f0Re3t) <sub>&#64;f0Re3t</sub> | **21** | 6 | <sub>Belarus</sub> |
+| 314 | [Vlad Palamarchuk](https://github.com/seneaLL) <sub>&#64;seneaLL</sub> | **21** | 3 | <sub>Belarus, Minsk</sub> |
+| 315 | [Sergey Bolshakov](https://github.com/sivqnov) <sub>&#64;sivqnov</sub> | **21** | 3 | <sub>Vitebsk, Belarus</sub> |
 | 316 | [Valerij Ivashchenko](https://github.com/likemusic) <sub>&#64;likemusic</sub> | **20** | 121 | <sub>Belarus</sub> |
 | 317 | [Evgeny Lantsev](https://github.com/jejikeh) <sub>&#64;jejikeh</sub> | **20** | 88 | <sub>Belarus</sub> |
 | 318 | [Siarhei Melnik](https://github.com/SiarheiMelnik) <sub>&#64;SiarheiMelnik</sub> | **20** | 78 | <sub>Minsk, Belarus</sub> |

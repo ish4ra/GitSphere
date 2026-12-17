@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,333</b></td>
+<td align="right"><b>1,335</b></td>
 <td align="right">92</td>
 <td>Kotlin</td>
 </tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/pro-sidebar-template"><b>azouaoui-med/pro-sidebar-template</b></a><br><sub>Responsive layout with advanced sidebar menu built with SCSS and vanilla Javascript</sub></td>
 <td align="right"><b>1,011</b></td>
-<td align="right">439</td>
+<td align="right">440</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/BYTEDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BYTEDz/PCLink"><b>BYTEDz/PCLink</b></a><br><sub>Cross-platform desktop app for secure remote PC control and management, featuring a lightweight built-in WebUI and API…</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>956</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>

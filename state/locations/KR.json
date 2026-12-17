@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:f1f1ae27"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"South Korea","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:42:51.276Z","stats":{"splits":25,"leaves":24,"pages":87}},
+"active": {"term":"South Korea","kind":"users","queue":[{"metric":[21,23],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[18,20],"created":null,"cursor":null,"page":1},{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:42:51.276Z","stats":{"splits":27,"leaves":24,"pages":91}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":112,"pages":87,"accounts":3364},
+"stats": {"requests":118,"pages":91,"accounts":3564},
 "updatedAt": "2026-11-23T12:42:51.276Z"
 }

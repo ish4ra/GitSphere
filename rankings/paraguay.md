@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
 
 </div>
 
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/silvvrodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvvrodriguez/favicon-generator"><b>silvvrodriguez/favicon-generator</b></a><br><sub>Generate all favicon formats from a single image</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/imherrera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imherrera/compose-video-player"><b>imherrera/compose-video-player</b></a><br><sub>Video player for Jetpack Compose powered by ExoPlayer.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/silvvrodriguez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvvrodriguez/favicon-generator"><b>silvvrodriguez/favicon-generator</b></a><br><sub>Generate all favicon formats from a single image</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">59</td>

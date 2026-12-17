@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/sdkcarlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdkcarlos/artyom.js"><b>sdkcarlos/artyom.js</b></a><br><sub>A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,goo…</sub></td>
-<td align="right"><b>1,265</b></td>
-<td align="right">358</td>
+<td align="right"><b>1,263</b></td>
+<td align="right">357</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
-<td align="right"><b>997</b></td>
-<td align="right">147</td>
+<td align="right"><b>998</b></td>
+<td align="right">149</td>
 <td>—</td>
 </tr>
 <tr>
@@ -123,23 +123,23 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">179</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>947</b></td>
-<td align="right">195</td>
-<td>Python</td>
+<td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
+<td align="right"><b>949</b></td>
+<td align="right">30</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>946</b></td>
-<td align="right">30</td>
-<td>Rust</td>
+<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
+<td align="right"><b>948</b></td>
+<td align="right">196</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -744,7 +744,7 @@
 | Lua | 3 | █▊ | 2.3k | #14 <a href="https://github.com/savq/melange-nvim">savq/melange-nvim</a> |
 | C | 3 | █▊ | 1.1k | #53 <a href="https://github.com/sld-columbia/esp">sld-columbia/esp</a> |
 | Go | 3 | █▊ | 1.1k | #64 <a href="https://github.com/shixzie/nlp">shixzie/nlp</a> |
-| Rust | 2 | █▏ | 1.3k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| Rust | 2 | █▏ | 1.3k | #16 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | HTML | 2 | █▏ | 1.1k | #35 <a href="https://github.com/DiegoRBaquero/BTorrent">DiegoRBaquero/BTorrent</a> |
 | C++ | 2 | █▏ | 1.1k | #20 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |

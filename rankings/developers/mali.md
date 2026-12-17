@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>778</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>778</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
 
 </div>
 
@@ -192,31 +192,31 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/FatouDev02"><img src="https://avatars.githubusercontent.com/u/104140386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatouDev02"><b>FatouDev02</b></a><br><sub>&#64;FatouDev02</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">27</td>
-<td><sub>Mali</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/nenecybertech"><img src="https://avatars.githubusercontent.com/u/102759319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nenecybertech"><b>Néné Sylla</b></a><br><sub>&#64;nenecybertech</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">12</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/dmbaye"><img src="https://avatars.githubusercontent.com/u/6240798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmbaye"><b>Djibril M&#39;Baye</b></a><br><sub>&#64;dmbaye</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/koneke55"><img src="https://avatars.githubusercontent.com/u/139575233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koneke55"><b>कोनेके</b></a><br><sub>&#64;koneke55</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">33</td>
 <td><sub>Bamako, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/FatouDev02"><img src="https://avatars.githubusercontent.com/u/104140386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatouDev02"><b>FatouDev02</b></a><br><sub>&#64;FatouDev02</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">27</td>
+<td><sub>Mali</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

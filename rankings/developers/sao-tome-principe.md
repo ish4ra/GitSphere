@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;132 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ST.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;131 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ST.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JoelGraca"><img src="https://avatars.githubusercontent.com/u/142855289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelGraca"><b>Joel da Graça</b></a><br><sub>&#64;JoelGraca</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">19</td>
 <td><sub>São Tomé e Príncipe</sub></td>
 </tr>

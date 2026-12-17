@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
-<td align="right"><b>21,110</b></td>
-<td align="right">3,579</td>
+<td align="right"><b>21,121</b></td>
+<td align="right">3,582</td>
 <td>—</td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/country-list"><b>umpirsky/country-list</b></a><br><sub>:globe&#95;with&#95;meridians: List of all countries with names and ISO 3166-1 codes in all languages and data formats.</sub></td>
-<td align="right"><b>5,252</b></td>
+<td align="right"><b>5,251</b></td>
 <td align="right">1,511</td>
 <td>HTML</td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/xregexp"><b>slevithan/xregexp</b></a><br><sub>Extended JavaScript regular expressions</sub></td>
-<td align="right"><b>3,324</b></td>
+<td align="right"><b>3,322</b></td>
 <td align="right">275</td>
 <td>JavaScript</td>
 </tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/hakchi2"><b>ClusterM/hakchi2</b></a> <sub>archived</sub><br><sub>Tool that allows you to add more games to your NES/SNES Classic Mini. WARNING: hakchi2 is no longer supported. Please u…</sub></td>
 <td align="right"><b>2,924</b></td>
-<td align="right">484</td>
+<td align="right">485</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/raylib-go"><b>gen2brain/raylib-go</b></a><br><sub>Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming.</sub></td>
-<td align="right"><b>2,586</b></td>
+<td align="right"><b>2,587</b></td>
 <td align="right">211</td>
 <td>C</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/valignatev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valignatev/ddd-dynamic"><b>valignatev/ddd-dynamic</b></a><br><sub>Domain Driven Design in Python, Ruby and other dynamic languages resources</sub></td>
-<td align="right"><b>1,400</b></td>
+<td align="right"><b>1,399</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">72</td>
 <td>C</td>
 </tr>

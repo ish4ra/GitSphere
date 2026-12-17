@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">20</td>
-<td align="right">4</td>
+<td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">24</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
+<td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
+<td align="right"><b>25</b></td>
 <td align="right">20</td>
-<td align="right">0</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -561,7 +561,7 @@
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #11 |
 | 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
 | 5 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #13 |
-| 6 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #18 |
+| 6 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #19 |
 | 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #30 |
 | 8 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #32 |
 | 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **2** | #5 |

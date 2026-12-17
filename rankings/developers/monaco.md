@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;992 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;992 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/sesjaphp"><img src="https://avatars.githubusercontent.com/u/79427973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sesjaphp"><b>sesjaphp</b></a><br><sub>&#64;sesjaphp</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

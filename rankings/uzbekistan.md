@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 270</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,15 +67,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS_Utils"><b>AHEKOT/ComfyUI&#95;VNCCS&#95;Utils</b></a><br><sub>A collection of utility nodes from the VNCCS project that are useful not only for the project&#39;s primary goals but also…</sub></td>
-<td align="right"><b>1,255</b></td>
+<td align="right"><b>1,257</b></td>
 <td align="right">94</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
-<td align="right"><b>916</b></td>
-<td align="right">114</td>
+<td align="right"><b>948</b></td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/BOCOVO"><img src="https://avatars.githubusercontent.com/u/51182814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BOCOVO"><b>bocovo</b></a><br><sub>&#64;BOCOVO</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
@@ -871,9 +871,9 @@
 | 237 | [Persévérance DOSSOU](https://github.com/Diopa08) <sub>&#64;Diopa08</sub> | **4** | 22 | <sub>Benin</sub> |
 | 238 | [Monyah](https://github.com/Lauviah2024) <sub>&#64;Lauviah2024</sub> | **4** | 22 | <sub>Cotonou, Benin</sub> |
 | 239 | [nXhermane](https://github.com/nXhermane) <sub>&#64;nXhermane</sub> | **4** | 22 | <sub>Benin</sub> |
-| 240 | [Achille](https://github.com/AchilleHnt) <sub>&#64;AchilleHnt</sub> | **4** | 19 | <sub>Benin</sub> |
-| 241 | [Horacio CHINKOUN](https://github.com/elfridw4-ops) <sub>&#64;elfridw4-ops</sub> | **4** | 19 | <sub>Benin</sub> |
-| 242 | [Hugues](https://github.com/HugoCoder1) <sub>&#64;HugoCoder1</sub> | **4** | 19 | <sub>Benin / cotonou</sub> |
+| 240 | [Achille](https://github.com/AchilleHnt) <sub>&#64;AchilleHnt</sub> | **4** | 20 | <sub>Benin</sub> |
+| 241 | [Horacio CHINKOUN](https://github.com/elfridw4-ops) <sub>&#64;elfridw4-ops</sub> | **4** | 20 | <sub>Benin</sub> |
+| 242 | [Hugues](https://github.com/HugoCoder1) <sub>&#64;HugoCoder1</sub> | **4** | 20 | <sub>Benin / cotonou</sub> |
 | 243 | [TOSSOU Osias Noël N. F.](https://github.com/osiastossou) <sub>&#64;osiastossou</sub> | **4** | 19 | <sub>Benin</sub> |
 | 244 | [Elvis Habib Akadjame](https://github.com/elvishabib) <sub>&#64;elvishabib</sub> | **4** | 18 | <sub>Cotonou, Benin</sub> |
 | 245 | [Eden Ahoussou](https://github.com/edenahoussou) <sub>&#64;edenahoussou</sub> | **4** | 14 | <sub>Cotonou , Benin</sub> |

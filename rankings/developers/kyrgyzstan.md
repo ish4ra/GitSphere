@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/eszdman"><img src="https://avatars.githubusercontent.com/u/45270494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eszdman"><b>eszdman</b></a><br><sub>&#64;eszdman</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">24</td>
+<td><sub>Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">77</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/eszdman"><img src="https://avatars.githubusercontent.com/u/45270494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eszdman"><b>eszdman</b></a><br><sub>&#64;eszdman</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">24</td>
-<td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/AlimovTILLO"><img src="https://avatars.githubusercontent.com/u/8851941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlimovTILLO"><b>TILLO</b></a><br><sub>&#64;AlimovTILLO</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">31</td>
 <td><sub>Kyrgyzstan,Osh</sub></td>
 </tr>
@@ -1684,7 +1684,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,646 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 0 of 89 in round 1.
+- **Location discovery:** term 1 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/XhmikosR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XhmikosR/notepad2-mod"><b>XhmikosR/notepad2-mod</b></a> <sub>archived</sub><br><sub>LOOKING FOR DEVELOPERS - Notepad2-mod, a Notepad2 fork, a fast and light-weight Notepad-like text editor with syntax hi…</sub></td>
 <td align="right"><b>1,464</b></td>
-<td align="right">273</td>
+<td align="right">274</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/wheremyfoodat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wheremyfoodat/Panda3DS"><b>wheremyfoodat/Panda3DS</b></a><br><sub>HLE 3DS emulator</sub></td>
-<td align="right"><b>1,420</b></td>
+<td align="right"><b>1,422</b></td>
 <td align="right">95</td>
 <td>C++</td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
-<td align="right"><b>1,213</b></td>
+<td align="right"><b>1,212</b></td>
 <td align="right">112</td>
 <td>C++</td>
 </tr>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/vdexExtractor"><b>anestisb/vdexExtractor</b></a><br><sub>Tool to decompile &amp; extract Android Dex bytecode from Vdex files</sub></td>
-<td align="right"><b>1,148</b></td>
-<td align="right">245</td>
+<td align="right"><b>1,150</b></td>
+<td align="right">244</td>
 <td>C</td>
 </tr>
 <tr>
@@ -397,13 +397,13 @@
 <td align="right">54</td>
 <td><img src="https://github.com/skmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmp/reicast-emulator"><b>skmp/reicast-emulator</b></a> <sub>archived</sub><br><sub>Reicast was a multiplatform Sega Dreamcast emulator</sub></td>
 <td align="right"><b>1,132</b></td>
-<td align="right">350</td>
+<td align="right">351</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/man-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/man-c/pycoingecko"><b>man-c/pycoingecko</b></a><br><sub>Python wrapper for the CoinGecko API</sub></td>
-<td align="right"><b>1,093</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
@@ -416,22 +416,22 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
+<td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
 <td align="right"><b>1,085</b></td>
+<td align="right">86</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,079</b></td>
-<td align="right">87</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ggeop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggeop/Python-ai-assistant"><b>ggeop/Python-ai-assistant</b></a><br><sub>Python AI assistant 🧠</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">246</td>
 <td>Python</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/EmailHarvester"><b>maldevel/EmailHarvester</b></a><br><sub>Email addresses harvester</sub></td>
-<td align="right"><b>999</b></td>
+<td align="right"><b>1,002</b></td>
 <td align="right">196</td>
 <td>Python</td>
 </tr>

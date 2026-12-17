@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,44 +235,44 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/dockovpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockovpn/dockovpn"><b>dockovpn/dockovpn</b></a><br><sub>🔐 Out of the box stateless openvpn-server docker image which starts in less than 2 seconds</sub></td>
-<td align="right"><b>1,427</b></td>
-<td align="right">281</td>
+<td align="right"><b>1,428</b></td>
+<td align="right">283</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/vvscode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vvscode/js--interview-questions"><b>vvscode/js--interview-questions</b></a><br><sub>:grey&#95;question::question::grey&#95;question: Notes from technical (javascript) interviews. Tasks and quiz for different top…</sub></td>
-<td align="right"><b>1,416</b></td>
+<td align="right"><b>1,415</b></td>
 <td align="right">269</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
+<td align="right"><b>1,391</b></td>
+<td align="right">115</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/toggl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl/toggl_api_docs"><b>toggl/toggl&#95;api&#95;docs</b></a> <sub>archived</sub><br><sub>Documentation for the Toggl API</sub></td>
 <td align="right"><b>1,387</b></td>
 <td align="right">229</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/digitalfruit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalfruit/limejs"><b>digitalfruit/limejs</b></a><br><sub>HTML5 game framework for web and iOS</sub></td>
-<td align="right"><b>1,384</b></td>
+<td align="right"><b>1,385</b></td>
 <td align="right">270</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-zip"><b>zeroturnaround/zt-zip</b></a><br><sub>ZeroTurnaround ZIP Library</sub></td>
 <td align="right"><b>1,383</b></td>
 <td align="right">253</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,378</b></td>
-<td align="right">114</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -285,34 +285,34 @@
 <td align="right">38</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-creator"><b>surveyjs/survey-creator</b></a><br><sub>Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.</sub></td>
 <td align="right"><b>1,286</b></td>
-<td align="right">462</td>
+<td align="right">463</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Samples"><b>AvaloniaUI/Avalonia.Samples</b></a><br><sub>Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help gettin…</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,180</b></td>
 <td align="right">221</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
-<td align="right"><b>1,155</b></td>
-<td align="right">244</td>
+<td align="right"><b>1,154</b></td>
+<td align="right">243</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/toggl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl/track-extension"><b>toggl/track-extension</b></a><br><sub>Toggl Track browser extension for Chrome and Firefox</sub></td>
 <td align="right"><b>1,152</b></td>
-<td align="right">558</td>
+<td align="right">557</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/xikipedia"><b>rebane2001/xikipedia</b></a><br><sub>Wikipedia as a social media feed</sub></td>
-<td align="right"><b>1,146</b></td>
+<td align="right"><b>1,147</b></td>
 <td align="right">77</td>
 <td>HTML</td>
 </tr>
@@ -320,28 +320,28 @@
 <td align="right">43</td>
 <td><img src="https://github.com/sirWest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirWest/AudioSwitch"><b>sirWest/AudioSwitch</b></a><br><sub>Switch between default audio input or output + change volume</sub></td>
 <td align="right"><b>1,123</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,105</b></td>
+<td align="right"><b>1,106</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/MayGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MayGo/tockler"><b>MayGo/tockler</b></a><br><sub>An application that tracks your time by monitoring your active window title and idle time.</sub></td>
-<td align="right"><b>1,079</b></td>
-<td align="right">124</td>
+<td align="right"><b>1,081</b></td>
+<td align="right">123</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,047</b></td>
-<td align="right">91</td>
+<td align="right"><b>1,067</b></td>
+<td align="right">94</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">152</td>
 <td>TypeScript</td>
 </tr>
@@ -741,7 +741,7 @@
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
 | C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
-| Rust | 3 | █▎ | 2.6k | #36 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| Rust | 3 | █▎ | 2.6k | #33 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
@@ -750,7 +750,7 @@
 | PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |
 | Kotlin | 1 | ▍ | 1.9k | #24 <a href="https://github.com/carlrobertoh/ProxyAI">carlrobertoh/ProxyAI</a> |
 | Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
-| Markdown | 1 | ▍ | 1.0k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
+| Markdown | 1 | ▍ | 1.1k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
 | Swift | 1 | ▍ | 687 | #68 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
 | Vim Script | 1 | ▍ | 675 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |

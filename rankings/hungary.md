@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,15 +263,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/fastest-validator"><b>icebob/fastest-validator</b></a><br><sub>:zap: The fastest JS validator library for NodeJS</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,390</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,391</b></td>
+<td align="right">147</td>
 <td>—</td>
 </tr>
 <tr>
@@ -285,27 +285,27 @@
 <td align="right">38</td>
 <td><img src="https://github.com/csutorasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csutorasa/XOutput"><b>csutorasa/XOutput</b></a> <sub>archived</sub><br><sub>DirectInput to XInput wrapper</sub></td>
 <td align="right"><b>1,348</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,333</b></td>
-<td align="right">183</td>
+<td align="right"><b>1,334</b></td>
+<td align="right">184</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/guide-to-kotlin"><b>Zhuinden/guide-to-kotlin</b></a><br><sub>&#91;GUIDE&#93; This tutorial assumes all you know is Java, but you want to learn Kotlin.</sub></td>
-<td align="right"><b>1,320</b></td>
-<td align="right">95</td>
+<td align="right"><b>1,318</b></td>
+<td align="right">94</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/milgra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milgra/macmediakeyforwarder"><b>milgra/macmediakeyforwarder</b></a><br><sub>Media Key Forwarder for iTunes and Spotify</sub></td>
-<td align="right"><b>1,285</b></td>
+<td align="right"><b>1,284</b></td>
 <td align="right">108</td>
 <td>Objective-C</td>
 </tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,155</b></td>
-<td align="right">101</td>
-<td>GDScript</td>
+<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
+<td align="right"><b>1,161</b></td>
+<td align="right">157</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,147</b></td>
-<td align="right">156</td>
-<td>Python</td>
+<td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
+<td align="right"><b>1,161</b></td>
+<td align="right">102</td>
+<td>GDScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -375,23 +375,23 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/astal"><b>Aylur/astal</b></a><br><sub>Building blocks for creating custom desktop shells</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,014</b></td>
 <td align="right">109</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
+<td align="right"><b>970</b></td>
+<td align="right">55</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/vizzuhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizzuhq/ipyvizzu"><b>vizzuhq/ipyvizzu</b></a><br><sub>Build animated charts in Jupyter Notebook and similar environments with a simple Python syntax.</sub></td>
 <td align="right"><b>969</b></td>
 <td align="right">80</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
-<td align="right"><b>969</b></td>
-<td align="right">55</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>956</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/bitrise-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitrise-io/bitrise"><b>bitrise-io/bitrise</b></a><br><sub>Bitrise runner CLI - run your automations on your Mac or Linux machine -</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>905</b></td>
 <td align="right">132</td>
 <td>Go</td>
 </tr>
@@ -750,10 +750,10 @@
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
 | Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
 | Dockerfile | 1 | ▌ | 1.2k | #43 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
-| GDScript | 1 | ▌ | 1.2k | #44 <a href="https://github.com/foxssake/netfox">foxssake/netfox</a> |
+| GDScript | 1 | ▌ | 1.2k | #45 <a href="https://github.com/foxssake/netfox">foxssake/netfox</a> |
 | F# | 1 | ▌ | 1.1k | #47 <a href="https://github.com/fsbolero/Bolero">fsbolero/Bolero</a> |
 | Vala | 1 | ▌ | 1.0k | #51 <a href="https://github.com/Aylur/astal">Aylur/astal</a> |
-| Jupyter Notebook | 1 | ▌ | 969 | #52 <a href="https://github.com/vizzuhq/ipyvizzu">vizzuhq/ipyvizzu</a> |
+| Jupyter Notebook | 1 | ▌ | 969 | #53 <a href="https://github.com/vizzuhq/ipyvizzu">vizzuhq/ipyvizzu</a> |
 | Elm | 1 | ▌ | 922 | #58 <a href="https://github.com/gdotdesign/elm-ui">gdotdesign/elm-ui</a> |
 | HTML | 1 | ▌ | 599 | #100 <a href="https://github.com/dr34mhacks/JwtAuditor">dr34mhacks/JwtAuditor</a> |
 

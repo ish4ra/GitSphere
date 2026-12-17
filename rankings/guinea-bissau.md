@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;42 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;42 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
 
 </div>
 
@@ -391,7 +391,7 @@
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/inunde-website"><b>atchutchi/inunde-website</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>11 languages</b> — led by No language detected (26 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 26 | ████████ | 11 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
-| HTML | 17 | █████▎ | 5 | #5 <a href="https://github.com/atchutchi/bidera_store">atchutchi/bidera&#95;store</a> |
-| TypeScript | 13 | ████ | 2 | #4 <a href="https://github.com/atchutchi/app_interna_inunde">atchutchi/app&#95;interna&#95;inunde</a> |
-| JavaScript | 11 | ███▍ | 5 | #9 <a href="https://github.com/atchutchi/xox-winners">atchutchi/xox-winners</a> |
-| Python | 10 | ███▏ | 4 | #8 <a href="https://github.com/atchutchi/troca-currency">atchutchi/troca-currency</a> |
+| No language detected | 25 | ████████ | 11 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
+| HTML | 17 | █████▌ | 5 | #5 <a href="https://github.com/atchutchi/bidera_store">atchutchi/bidera&#95;store</a> |
+| TypeScript | 13 | ████▏ | 2 | #4 <a href="https://github.com/atchutchi/app_interna_inunde">atchutchi/app&#95;interna&#95;inunde</a> |
+| JavaScript | 12 | ███▉ | 5 | #9 <a href="https://github.com/atchutchi/xox-winners">atchutchi/xox-winners</a> |
+| Python | 10 | ███▎ | 4 | #8 <a href="https://github.com/atchutchi/troca-currency">atchutchi/troca-currency</a> |
 | C# | 8 | ██▌ | 11 | #2 <a href="https://github.com/nibblesoft/AzLyricsSharp">nibblesoft/AzLyricsSharp</a> |
 | PHP | 6 | █▉ | 0 | #59 <a href="https://github.com/atchutchi/plataforma-interna-arn">atchutchi/plataforma-interna-arn</a> |
 | CSS | 4 | █▎ | 2 | #6 <a href="https://github.com/atchutchi/gamela-cake">atchutchi/gamela-cake</a> |
 | C | 2 | ▋ | 1 | #11 <a href="https://github.com/abduramanedjalo06/Boutique_Control">abduramanedjalo06/Boutique&#95;Control</a> |
 | Java | 2 | ▋ | 0 | #40 <a href="https://github.com/alawysal/sige">alawysal/sige</a> |
-| Batchfile | 1 | ▎ | 1 | #22 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
+| Batchfile | 1 | ▍ | 1 | #22 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
 
 </details>
 

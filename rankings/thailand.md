@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gohugo-ananke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gohugo-ananke/ananke"><b>gohugo-ananke/ananke</b></a><br><sub>Ananke: A theme for Hugo Sites</sub></td>
-<td align="right"><b>1,400</b></td>
-<td align="right">1,225</td>
+<td align="right"><b>1,399</b></td>
+<td align="right">1,224</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -320,14 +320,14 @@
 <td align="right">43</td>
 <td><img src="https://github.com/riverrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riverrun/comeonin"><b>riverrun/comeonin</b></a><br><sub>Password hashing specification for the Elixir programming language</sub></td>
 <td align="right"><b>1,317</b></td>
-<td align="right">65</td>
+<td align="right">64</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,281</b></td>
-<td align="right">192</td>
+<td align="right"><b>1,282</b></td>
+<td align="right">194</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/syabro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syabro/neat-annotations"><b>syabro/neat-annotations</b></a><br><sub>Hand-drawn CSS annotations for inline content</sub></td>
-<td align="right"><b>1,198</b></td>
-<td align="right">29</td>
+<td align="right"><b>1,202</b></td>
+<td align="right">28</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/PyThaiNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyThaiNLP/pythainlp"><b>PyThaiNLP/pythainlp</b></a><br><sub>Thai natural language processing in Python</sub></td>
-<td align="right"><b>1,178</b></td>
-<td align="right">308</td>
+<td align="right"><b>1,180</b></td>
+<td align="right">310</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -375,14 +375,14 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>A subconverter-based subscription conversion backend for multiple proxy clients, with support for Mihomo Proxy Provider…</sub></td>
-<td align="right"><b>1,111</b></td>
-<td align="right">137</td>
+<td align="right"><b>1,114</b></td>
+<td align="right">138</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/agoda-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agoda-com/Kakao"><b>agoda-com/Kakao</b></a> <sub>archived</sub><br><sub>This repo is no longer supported. Please visit a https://github.com/KakaoCup/Kakao</sub></td>
-<td align="right"><b>1,096</b></td>
+<td align="right"><b>1,095</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/moggieuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moggieuk/Happy-Hare"><b>moggieuk/Happy-Hare</b></a><br><sub>MMU software driver for Klipper (ERCF, Tradrack, Box Turtle, Night Owl, QuattroBox, Angry Beaver, 3MS, VVD, KMS, EMU...)</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">261</td>
+<td align="right">264</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -403,28 +403,28 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/FlashRank"><b>PrithivirajDamodaran/FlashRank</b></a><br><sub>Lite &amp; Super-fast re-ranking for your search &amp; retrieval pipelines. Supports SoTA Listwise and Pairwise reranking based…</sub></td>
-<td align="right"><b>1,018</b></td>
-<td align="right">76</td>
+<td align="right"><b>1,017</b></td>
+<td align="right">77</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/xan105.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xan105/Achievement-Watcher"><b>xan105/Achievement-Watcher</b></a> <sub>archived</sub><br><sub>A sexy achievement file parser with real-time notification, automatic screenshot and playtime tracking. View every achi…</sub></td>
-<td align="right"><b>987</b></td>
+<td align="right"><b>986</b></td>
 <td align="right">101</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/Localization"><b>akexorcist/Localization</b></a> <sub>archived</sub><br><sub>&#91;Android&#93; In-app language changing library</sub></td>
-<td align="right"><b>978</b></td>
-<td align="right">156</td>
+<td align="right"><b>976</b></td>
+<td align="right">155</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/katopz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katopz/best-practices"><b>katopz/best-practices</b></a><br><sub>Random best practice from internet belong here.</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">192</td>
 <td>—</td>
 </tr>

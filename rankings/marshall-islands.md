@@ -33,21 +33,21 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk"><b>hashgraph-online/standards-sdk</b></a><br><sub>The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards</sub></td>
 <td align="right"><b>1,286</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,176</b></td>
-<td align="right">1,432</td>
+<td align="right"><b>1,191</b></td>
+<td align="right">1,493</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
-<td align="right"><b>1,145</b></td>
-<td align="right">321</td>
+<td align="right"><b>1,155</b></td>
+<td align="right">327</td>
 <td>Rust</td>
 </tr>
 <tr>

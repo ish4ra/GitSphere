@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
 
 </div>
 
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bitomaxsp"><img src="https://avatars.githubusercontent.com/u/866806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitomaxsp"><b>Dmitry</b></a><br><sub>&#64;bitomaxsp · 15 followers</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">54</td>
 <td align="right">44</td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -162,7 +162,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dmitry](https://github.com/bitomaxsp) <sub>&#64;bitomaxsp</sub> | **96** | #4 |
+| 🥇 | [Dmitry](https://github.com/bitomaxsp) <sub>&#64;bitomaxsp</sub> | **95** | #4 |
 
 </details>
 

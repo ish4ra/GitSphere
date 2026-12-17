@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/kpotia"><img src="https://avatars.githubusercontent.com/u/24486253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpotia"><b>Kpoti Ametepe</b></a><br><sub>&#64;kpotia</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">58</td>
-<td><sub>Lome-TOGO</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOJO165556"><b>Josué HOUNKPATI</b></a><br><sub>&#64;JOJO165556</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/bilclever"><img src="https://avatars.githubusercontent.com/u/153348076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilclever"><b>sanoussi bilale</b></a><br><sub>&#64;bilclever</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">16</td>
 <td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/kpotia"><img src="https://avatars.githubusercontent.com/u/24486253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpotia"><b>Kpoti Ametepe</b></a><br><sub>&#64;kpotia</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">58</td>
+<td><sub>Lome-TOGO</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

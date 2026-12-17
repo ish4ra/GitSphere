@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
 
 </div>
 
@@ -503,15 +503,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Brett2x"><img src="https://avatars.githubusercontent.com/u/88463675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brett2x"><b>Brett</b></a><br><sub>&#64;Brett2x · 10 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/ingipingi"><img src="https://avatars.githubusercontent.com/u/6177153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingipingi"><b>Ingi á Steinamørk</b></a><br><sub>&#64;ingipingi · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -520,7 +511,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/simunherm"><img src="https://avatars.githubusercontent.com/u/48226950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simunherm"><b>Símun Hermundarson</b></a><br><sub>&#64;simunherm · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/theodorjohannesen"><img src="https://avatars.githubusercontent.com/u/7534750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodorjohannesen"><b>Theodor E. Johannesen</b></a><br><sub>&#64;theodorjohannesen · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/avn1694"><img src="https://avatars.githubusercontent.com/u/21276344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avn1694"><b>Andreas</b></a><br><sub>&#64;avn1694 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/OY-fo"><img src="https://avatars.githubusercontent.com/u/197067192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OY-fo"><b>J&#64;n</b></a><br><sub>&#64;OY-fo · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/tully9b1hrj6x"><img src="https://avatars.githubusercontent.com/u/331232235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tully9b1hrj6x"><b>Miriam Petersen</b></a><br><sub>&#64;tully9b1hrj6x · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -565,11 +556,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/wentzlau"><img src="https://avatars.githubusercontent.com/u/57913070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wentzlau"><b>Tim Wentzlau</b></a><br><sub>&#64;wentzlau · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Brett2x"><img src="https://avatars.githubusercontent.com/u/88463675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brett2x"><b>Brett</b></a><br><sub>&#64;Brett2x · 10 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

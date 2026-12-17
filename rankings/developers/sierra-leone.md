@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>824</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>824</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
 
 </div>
 
@@ -753,7 +753,7 @@
 | 119 | [mohamed abdul kabia](https://github.com/PeeapDev) <sub>&#64;PeeapDev</sub> | **3** | 44 | <sub>Sierra Leone</sub> |
 | 120 | [Malaika~madi](https://github.com/Malaikamadi) <sub>&#64;Malaikamadi</sub> | **3** | 40 | <sub>Freetown, Sierra Leone</sub> |
 | 121 | [Gerald Thomas](https://github.com/velbon) <sub>&#64;velbon</sub> | **3** | 39 | <sub>Sierra Leone</sub> |
-| 122 | [Micheal](https://github.com/micheal-tucker) <sub>&#64;micheal-tucker</sub> | **3** | 30 | <sub>📍 Sierra Leone</sub> |
+| 122 | [Micheal](https://github.com/micheal-tucker) <sub>&#64;micheal-tucker</sub> | **3** | 31 | <sub>📍 Sierra Leone</sub> |
 | 123 | [Moriba Sahr Kondeh](https://github.com/Kondeh1) <sub>&#64;Kondeh1</sub> | **3** | 29 | <sub>Sierra Leone</sub> |
 | 124 | [mambu01](https://github.com/mambu01) <sub>&#64;mambu01</sub> | **3** | 29 | <sub>Sierra Leone</sub> |
 | 125 | [Amad Wurie Bah](https://github.com/awbah) <sub>&#64;awbah</sub> | **3** | 25 | <sub>Makeni, Bombali District Sierra…</sub> |
@@ -772,10 +772,10 @@
 | 138 | [ByteBridge Salone](https://github.com/bytebridgesalone) <sub>&#64;bytebridgesalone</sub> | **3** | 5 | <sub>Sierra Leone</sub> |
 | 139 | [Nasani Lithin Kumar](https://github.com/lithin1405) <sub>&#64;lithin1405</sub> | **3** | 5 | <sub>Freetown Sierra Leone</sub> |
 | 140 | [Ebola Motherfucking Kat](https://github.com/ebolakat) <sub>&#64;ebolakat</sub> | **3** | 3 | <sub>Sierra Leone</sub> |
-| 141 | [Kobi James Robert](https://github.com/KobiJames18) <sub>&#64;KobiJames18</sub> | **3** | 3 | <sub>Rokel Container Abala Freetown…</sub> |
-| 142 | [MOHS](https://github.com/mohsict) <sub>&#64;mohsict</sub> | **3** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 143 | [Andy](https://github.com/doc-city) <sub>&#64;doc-city</sub> | **3** | 2 | <sub>Freetown Sierra Leone</sub> |
-| 144 | [Ishmail Sheriff Daoh](https://github.com/ishmailsd) <sub>&#64;ishmailsd</sub> | **3** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 141 | [Ishmail Sheriff Daoh](https://github.com/ishmailsd) <sub>&#64;ishmailsd</sub> | **3** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 142 | [Kobi James Robert](https://github.com/KobiJames18) <sub>&#64;KobiJames18</sub> | **3** | 3 | <sub>Rokel Container Abala Freetown…</sub> |
+| 143 | [MOHS](https://github.com/mohsict) <sub>&#64;mohsict</sub> | **3** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 144 | [Andy](https://github.com/doc-city) <sub>&#64;doc-city</sub> | **3** | 2 | <sub>Freetown Sierra Leone</sub> |
 | 145 | [hycent ibeneme](https://github.com/1988icent) <sub>&#64;1988icent</sub> | **3** | 0 | <sub>freetown sierra leone</sub> |
 | 146 | [Mohamed kamara](https://github.com/Mohamed2024-btye) <sub>&#64;Mohamed2024-btye</sub> | **3** | 0 | <sub>Freetown, Sierra Leone</sub> |
 | 147 | [Georges Razzouk](https://github.com/zouk419) <sub>&#64;zouk419</sub> | **3** | 0 | <sub>Sierra Leone</sub> |

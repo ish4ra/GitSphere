@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;890 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;888 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jentanbernardus"><img src="https://avatars.githubusercontent.com/u/416303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jentanbernardus"><b>Jentan Bernardus</b></a><br><sub>&#64;jentanbernardus</sub></td>
-<td align="right"><b>26</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">422</td>
 <td><sub>Curaçao</sub></td>
 </tr>
@@ -129,16 +129,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/theowlsden"><img src="https://avatars.githubusercontent.com/u/38991581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowlsden"><b>Shaquil Maria</b></a><br><sub>&#64;theowlsden</sub></td>
+<td><a href="https://github.com/RubenCUR"><img src="https://avatars.githubusercontent.com/u/15930554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenCUR"><b>RubenCUR</b></a><br><sub>&#64;RubenCUR</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/RubenCUR"><img src="https://avatars.githubusercontent.com/u/15930554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenCUR"><b>RubenCUR</b></a><br><sub>&#64;RubenCUR</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/theowlsden"><img src="https://avatars.githubusercontent.com/u/38991581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowlsden"><b>Shaquil Maria</b></a><br><sub>&#64;theowlsden</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">8</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>

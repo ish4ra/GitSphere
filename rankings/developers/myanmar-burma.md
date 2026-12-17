@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
 
 </div>
 
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">10</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -766,9 +766,9 @@
 | 132 | [brainseedcodelab](https://github.com/brainseedcodelab) <sub>&#64;brainseedcodelab</sub> | **42** | 14 | <sub>No.38A, 6th floor, Nga Pyaw Taw…</sub> |
 | 133 | [Ravi Chhabra](https://github.com/ravichhabra) <sub>&#64;ravichhabra</sub> | **42** | 7 | <sub>Yangon, Myanmar</sub> |
 | 134 | [Hein Tay Zar](https://github.com/heintayzar-hm) <sub>&#64;heintayzar-hm</sub> | **41** | 71 | <sub>Myanmar</sub> |
-| 135 | [Pyae Phyo Hein(Ou)](https://github.com/pyaephyohein) <sub>&#64;pyaephyohein</sub> | **40** | 88 | <sub>Myanmar</sub> |
-| 136 | [Ingcheon](https://github.com/Fontzs) <sub>&#64;Fontzs</sub> | **40** | 73 | <sub>Northern Myanmar</sub> |
-| 137 | [Yan Kyaw Moe](https://github.com/yankyaw-moe) <sub>&#64;yankyaw-moe</sub> | **40** | 50 | <sub>Yangon, Myanmar</sub> |
+| 135 | [Yan Kyaw Moe](https://github.com/yankyaw-moe) <sub>&#64;yankyaw-moe</sub> | **41** | 50 | <sub>Yangon, Myanmar</sub> |
+| 136 | [Pyae Phyo Hein(Ou)](https://github.com/pyaephyohein) <sub>&#64;pyaephyohein</sub> | **40** | 88 | <sub>Myanmar</sub> |
+| 137 | [Ingcheon](https://github.com/Fontzs) <sub>&#64;Fontzs</sub> | **40** | 73 | <sub>Northern Myanmar</sub> |
 | 138 | [Thant Sin Tun](https://github.com/ThantSinTun009) <sub>&#64;ThantSinTun009</sub> | **39** | 25 | <sub>Mandalay, Myanmar</sub> |
 | 139 | [ShinThantHtun](https://github.com/shinthanthtun) <sub>&#64;shinthanthtun</sub> | **39** | 21 | <sub>Myanmar</sub> |
 | 140 | [Kyaw Soe](https://github.com/kyawsoe-dev) <sub>&#64;kyawsoe-dev</sub> | **38** | 84 | <sub>Yangon, Myanmar</sub> |

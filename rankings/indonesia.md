@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;286k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;286k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
 
 </div>
 
@@ -452,8 +452,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/cahyadsn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cahyadsn/wilayah"><b>cahyadsn/wilayah</b></a><br><sub>Kode dan Data Wilayah Administrasi &amp; Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 dengan PHP+MySQL+AJa…</sub></td>
-<td align="right"><b>1,365</b></td>
-<td align="right">433</td>
+<td align="right"><b>1,369</b></td>
+<td align="right">434</td>
 <td>SQL</td>
 </tr>
 <tr>
@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/mathdroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathdroid/covid-19-api"><b>mathdroid/covid-19-api</b></a><br><sub>COVID-19 global data (from JHU CSSE for now) as-a-service</sub></td>
-<td align="right"><b>1,347</b></td>
-<td align="right">273</td>
+<td align="right"><b>1,345</b></td>
+<td align="right">272</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/go2ismail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System"><b>go2ismail/Asp.Net-Core-Inventory-Order-Management-System</b></a><br><sub>Now upgraded to .NET 10, this project is a super-fast, completely headless API powered by Clean Architecture, CQRS, and…</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,314</b></td>
 <td align="right">667</td>
 <td>C#</td>
 </tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/gigahidjrikaaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigahidjrikaaa/Engineering-Books"><b>gigahidjrikaaa/Engineering-Books</b></a><br><sub>Softcopy of Engineering Books. If you want a book{s} to be taken down, please contact me.</sub></td>
-<td align="right"><b>1,289</b></td>
-<td align="right">324</td>
+<td align="right"><b>1,291</b></td>
+<td align="right">325</td>
 <td>—</td>
 </tr>
 <tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/LOoLzeC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LOoLzeC/ASU"><b>LOoLzeC/ASU</b></a><br><sub>facebook hacking toolkit</sub></td>
-<td align="right"><b>1,269</b></td>
-<td align="right">253</td>
+<td align="right"><b>1,270</b></td>
+<td align="right">254</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -537,22 +537,22 @@
 <td align="right">74</td>
 <td><img src="https://github.com/uasoft-indonesia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uasoft-indonesia/badaso"><b>uasoft-indonesia/badaso</b></a><br><sub>Laravel Vue headless CMS / admin panel / dashboard / builder / API CRUD generator, anything !</sub></td>
 <td align="right"><b>1,255</b></td>
-<td align="right">229</td>
+<td align="right">226</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/breakdowns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breakdowns/slam-mirrorbot"><b>breakdowns/slam-mirrorbot</b></a> <sub>archived</sub><br><sub>Aria/qBittorrent Telegram Mirror/Leech Bot.</sub></td>
-<td align="right"><b>1,252</b></td>
-<td align="right">4,122</td>
-<td>Python</td>
+<td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Song-Cover-RVC"><b>ardha27/AI-Song-Cover-RVC</b></a><br><sub>All-in-one RVC song cover toolkit for Google Colab: pull audio from YouTube, separate vocals, train a model, and run in…</sub></td>
+<td align="right"><b>1,253</b></td>
+<td align="right">164</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Song-Cover-RVC"><b>ardha27/AI-Song-Cover-RVC</b></a><br><sub>All-in-one RVC song cover toolkit for Google Colab: pull audio from YouTube, separate vocals, train a model, and run in…</sub></td>
-<td align="right"><b>1,251</b></td>
-<td align="right">164</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/breakdowns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breakdowns/slam-mirrorbot"><b>breakdowns/slam-mirrorbot</b></a> <sub>archived</sub><br><sub>Aria/qBittorrent Telegram Mirror/Leech Bot.</sub></td>
+<td align="right"><b>1,252</b></td>
+<td align="right">4,121</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/OpenSID.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSID/OpenSID"><b>OpenSID/OpenSID</b></a><br><sub>Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas pedu…</sub></td>
-<td align="right"><b>1,242</b></td>
+<td align="right"><b>1,243</b></td>
 <td align="right">1,199</td>
 <td>PHP</td>
 </tr>
@@ -578,15 +578,15 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Mafifrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mafifrizi/ARES"><b>Mafifrizi/ARES</b></a><br><sub>ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls,…</sub></td>
-<td align="right"><b>1,173</b></td>
-<td align="right">267</td>
+<td align="right"><b>1,179</b></td>
+<td align="right">268</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/raymondchins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raymondchins/Bridgeplay"><b>raymondchins/Bridgeplay</b></a><br><sub>Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game Porting Toolkit</sub></td>
-<td align="right"><b>1,153</b></td>
-<td align="right">168</td>
+<td align="right"><b>1,165</b></td>
+<td align="right">169</td>
 <td>Scala</td>
 </tr>
 <tr>
@@ -598,43 +598,43 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/tokotype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokotype/PlusJakartaSans"><b>tokotype/PlusJakartaSans</b></a><br><sub>+Jakarta Sans is a open-source fonts. Designed for Jakarta &quot;City of collaboration&quot; program in 2020.</sub></td>
+<td align="right"><b>1,147</b></td>
+<td align="right">57</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/mdmsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdmsoft/yii2-admin"><b>mdmsoft/yii2-admin</b></a><br><sub>Auth manager for Yii2 (RBAC Manager)</sub></td>
 <td align="right"><b>1,146</b></td>
 <td align="right">580</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/tokotype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokotype/PlusJakartaSans"><b>tokotype/PlusJakartaSans</b></a><br><sub>+Jakarta Sans is a open-source fonts. Designed for Jakarta &quot;City of collaboration&quot; program in 2020.</sub></td>
-<td align="right"><b>1,146</b></td>
-<td align="right">57</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">85</td>
-<td><img src="https://github.com/esafirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esafirm/android-image-picker"><b>esafirm/android-image-picker</b></a> <sub>archived</sub><br><sub>Image Picker for Android 🤖</sub></td>
-<td align="right"><b>1,138</b></td>
-<td align="right">327</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
+<td align="right"><b>1,141</b></td>
+<td align="right">321</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
-<td align="right"><b>1,135</b></td>
-<td align="right">319</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/esafirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esafirm/android-image-picker"><b>esafirm/android-image-picker</b></a> <sub>archived</sub><br><sub>Image Picker for Android 🤖</sub></td>
+<td align="right"><b>1,137</b></td>
+<td align="right">327</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/dimartarmizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimartarmizi/map-to-poster"><b>dimartarmizi/map-to-poster</b></a><br><sub>MapToPoster JS is a client-side web app that turns any location into a high-resolution, customizable map poster with va…</sub></td>
 <td align="right"><b>1,133</b></td>
-<td align="right">171</td>
+<td align="right">170</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Waifu-Vtuber"><b>ardha27/AI-Waifu-Vtuber</b></a><br><sub>AI Vtuber for Streaming on Youtube/Twitch</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,130</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/khannedy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khannedy/golang-clean-architecture"><b>khannedy/golang-clean-architecture</b></a><br><sub>Go-Lang Clean Architecture</sub></td>
 <td align="right"><b>1,106</b></td>
-<td align="right">279</td>
+<td align="right">278</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -676,35 +676,35 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Wikidepia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wikidepia/InstaFix"><b>Wikidepia/InstaFix</b></a> <sub>archived</sub><br><sub>Fix Instagram embeds in Discord (and Telegram!)</sub></td>
-<td align="right"><b>1,029</b></td>
+<td align="right"><b>1,028</b></td>
 <td align="right">69</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>979</b></td>
 <td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/sunarya-thito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunarya-thito/shadcn_flutter"><b>sunarya-thito/shadcn&#95;flutter</b></a><br><sub>A cohesive shadcn/ui ecosystem for Flutter</sub></td>
+<td align="right"><b>960</b></td>
+<td align="right">128</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/RioChndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RioChndr/jaksel-language"><b>RioChndr/jaksel-language</b></a> <sub>archived</sub><br><sub>Jaksel Script, Programming language very modern and Indonesian style</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/sunarya-thito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunarya-thito/shadcn_flutter"><b>sunarya-thito/shadcn&#95;flutter</b></a><br><sub>A cohesive shadcn/ui ecosystem for Flutter</sub></td>
-<td align="right"><b>959</b></td>
-<td align="right">128</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/ccrsxx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrsxx/twitter-clone"><b>ccrsxx/twitter-clone</b></a><br><sub>Twitter clone built in Next.js + TypeScript + Tailwind CSS using Cloud Firestore and Storage</sub></td>
-<td align="right"><b>954</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/onlyphantom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onlyphantom/llm-python"><b>onlyphantom/llm-python</b></a><br><sub>Large Language Models (LLMs) tutorials &amp; sample scripts, ft. langchain, openai, llamaindex, gpt, chromadb &amp; pinecone</sub></td>
+<td><img src="https://github.com/lakasir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakasir/lakasir"><b>lakasir/lakasir</b></a><br><sub>POS open-source, simple things only need simple solutions</sub></td>
 <td align="right"><b>931</b></td>
-<td align="right">313</td>
-<td>Jupyter Notebook</td>
+<td align="right">350</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -736,14 +736,13 @@
 | JavaScript | 13 | █████▊ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
 | TypeScript | 12 | █████▍ | 42k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
 | No language detected | 11 | ████▉ | 46k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
+| PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
-| PHP | 8 | ███▌ | 11k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Shell | 6 | ██▋ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
 | CSS | 4 | █▊ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
 | HTML | 3 | █▍ | 10k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
 | Kotlin | 3 | █▍ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
 | Java | 2 | ▉ | 5.0k | #18 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
-| Jupyter Notebook | 2 | ▉ | 2.2k | #76 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
 | Lua | 1 | ▌ | 3.6k | #19 <a href="https://github.com/raexera/yoru">raexera/yoru</a> |
 | Astro | 1 | ▌ | 2.0k | #34 <a href="https://github.com/hilmanski/freeStuffDev">hilmanski/freeStuffDev</a> |
 | Swift | 1 | ▌ | 1.9k | #42 <a href="https://github.com/kevinhermawan/Ollamac">kevinhermawan/Ollamac</a> |
@@ -751,9 +750,10 @@
 | Crystal | 1 | ▌ | 1.5k | #56 <a href="https://github.com/hendisantika/List-All-Programming-Telegram-Group">hendisantika/List-All-Programming-Teleg…</a> |
 | SQL | 1 | ▌ | 1.4k | #62 <a href="https://github.com/cahyadsn/wilayah">cahyadsn/wilayah</a> |
 | C# | 1 | ▌ | 1.3k | #67 <a href="https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System">go2ismail/Asp.Net-Core-Inventory-Order-…</a> |
+| Jupyter Notebook | 1 | ▌ | 1.3k | #75 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
 | Scala | 1 | ▌ | 1.2k | #81 <a href="https://github.com/raymondchins/Bridgeplay">raymondchins/Bridgeplay</a> |
 | SCSS | 1 | ▌ | 1.1k | #92 <a href="https://github.com/piharpi/jekyll-klise">piharpi/jekyll-klise</a> |
-| Dart | 1 | ▌ | 959 | #97 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
+| Dart | 1 | ▌ | 960 | #96 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 931 stars; 150 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

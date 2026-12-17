@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/MJaonary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJaonary/vueflow-chat-flow-builder"><b>MJaonary/vueflow-chat-flow-builder</b></a><br><sub>A Vue Flow implementation demonstrating dynamic node generation. Create and customize component structures at runtime w…</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">18</td>
+<td align="right">17</td>
 <td>Vue</td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ElMassimo"><img src="https://avatars.githubusercontent.com/u/1158253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElMassimo"><b>Máximo Mussini</b></a><br><sub>&#64;ElMassimo</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">117</td>
 <td><sub>Colonia del Sacramento</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/gerfagerfa"><img src="https://avatars.githubusercontent.com/u/14057984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerfagerfa"><b>Germán Fajardo Sanchez</b></a><br><sub>&#64;gerfagerfa</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">22</td>
 <td><sub>Montevideo, Uruguay.</sub></td>
 </tr>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianlujan"><b>Sebastian</b></a><br><sub>&#64;sebastianlujan</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">191</td>
-<td><sub>Uruguay, Montevideo</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/hernansartorio"><img src="https://avatars.githubusercontent.com/u/1617198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hernansartorio"><b>Hernán Sartorio</b></a><br><sub>&#64;hernansartorio</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">14</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Jeasmine"><img src="https://avatars.githubusercontent.com/u/1794653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeasmine"><b>Jeasmine Nahui</b></a><br><sub>&#64;Jeasmine</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">5</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/sebastianlujan"><img src="https://avatars.githubusercontent.com/u/1333184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastianlujan"><b>Sebastian</b></a><br><sub>&#64;sebastianlujan</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">192</td>
+<td><sub>Uruguay, Montevideo</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/3dgiordano"><img src="https://avatars.githubusercontent.com/u/797057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3dgiordano"><b>David</b></a><br><sub>&#64;3dgiordano</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">29</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -493,23 +493,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Lfkoshe4rt"><img src="https://avatars.githubusercontent.com/u/39466250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lfkoshe4rt"><b>Marcelo Meneses</b></a><br><sub>&#64;Lfkoshe4rt</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">2</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/jcodagnone"><img src="https://avatars.githubusercontent.com/u/541876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcodagnone"><b>Juan F. Codagnone</b></a><br><sub>&#64;jcodagnone</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">20</td>
 <td><sub>Punta del Este, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/vierja"><img src="https://avatars.githubusercontent.com/u/653497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vierja"><b>vierja</b></a><br><sub>&#64;vierja</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">11</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/Lfkoshe4rt"><img src="https://avatars.githubusercontent.com/u/39466250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lfkoshe4rt"><b>Marcelo Meneses</b></a><br><sub>&#64;Lfkoshe4rt</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">2</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/novadaemon"><img src="https://avatars.githubusercontent.com/u/11314101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novadaemon"><b>Jesús García</b></a><br><sub>&#64;novadaemon</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">11</td>
-<td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/jmbejar"><img src="https://avatars.githubusercontent.com/u/487140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmbejar"><b>Jorge Bejar</b></a><br><sub>&#64;jmbejar</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">69</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/yossdotpro"><img src="https://avatars.githubusercontent.com/u/98903135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yossdotpro"><b>Yoannis Sánchez Soto</b></a><br><sub>&#64;yossdotpro</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">37</td>
 <td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/novadaemon"><img src="https://avatars.githubusercontent.com/u/11314101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novadaemon"><b>Jesús García</b></a><br><sub>&#64;novadaemon</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">11</td>
+<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -605,22 +605,22 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Max-Oliver"><img src="https://avatars.githubusercontent.com/u/37275050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-Oliver"><b>Maximiliano Olivero</b></a><br><sub>&#64;Max-Oliver</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">46</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/leog"><img src="https://avatars.githubusercontent.com/u/467258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leog"><b>Leo Giovanetti</b></a><br><sub>&#64;leog</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">126</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
+<td align="right">85</td>
+<td><a href="https://github.com/Max-Oliver"><img src="https://avatars.githubusercontent.com/u/37275050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-Oliver"><b>Maximiliano Olivero</b></a><br><sub>&#64;Max-Oliver</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">46</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
 <td align="right">86</td>
 <td><a href="https://github.com/MatiasVerdier"><img src="https://avatars.githubusercontent.com/u/5176883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatiasVerdier"><b>Matias Verdier</b></a><br><sub>&#64;MatiasVerdier</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">26</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -633,80 +633,80 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/NicoV00"><img src="https://avatars.githubusercontent.com/u/124618679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicoV00"><b>Nicolás Valles</b></a><br><sub>&#64;NicoV00</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">31</td>
-<td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/coding-max"><img src="https://avatars.githubusercontent.com/u/62732754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coding-max"><b>Maximiliano Pan</b></a><br><sub>&#64;coding-max</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">20</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/mforets"><img src="https://avatars.githubusercontent.com/u/12424594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mforets"><b>Marcelo Forets</b></a><br><sub>&#64;mforets</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">108</td>
 <td><sub>Punta Ballena, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/matiaszanolli"><img src="https://avatars.githubusercontent.com/u/2379093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiaszanolli"><b>Matias Zanolli</b></a><br><sub>&#64;matiaszanolli</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">45</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/SecondNewtonLaw"><img src="https://avatars.githubusercontent.com/u/107165614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SecondNewtonLaw"><b>NaN</b></a><br><sub>&#64;SecondNewtonLaw</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">69</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/fede-alvarez"><img src="https://avatars.githubusercontent.com/u/1901780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fede-alvarez"><b>Fede</b></a><br><sub>&#64;fede-alvarez</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">21</td>
-<td><sub>Colonia / Uruguay</sub></td>
+<td align="right">92</td>
+<td><a href="https://github.com/NicoV00"><img src="https://avatars.githubusercontent.com/u/124618679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicoV00"><b>Nicolás Valles</b></a><br><sub>&#64;NicoV00</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">31</td>
+<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/andresmaidana"><img src="https://avatars.githubusercontent.com/u/82772514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresmaidana"><b>Andres Maidana</b></a><br><sub>&#64;andresmaidana</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">2</td>
 <td><sub>Melo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/beathyate"><img src="https://avatars.githubusercontent.com/u/119947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beathyate"><b>Gustavo Beathyate</b></a><br><sub>&#64;beathyate</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">30</td>
 <td><sub>Punta del Este, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/ggMartinez"><img src="https://avatars.githubusercontent.com/u/5861971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggMartinez"><b>Gonzalo Martinez</b></a><br><sub>&#64;ggMartinez</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td><sub>Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/SantiagoGdaR"><img src="https://avatars.githubusercontent.com/u/7714322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantiagoGdaR"><b>Santiago García da Rosa</b></a><br><sub>&#64;SantiagoGdaR</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td><sub>Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/mirland"><img src="https://avatars.githubusercontent.com/u/8472881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirland"><b>Matías Irland</b></a><br><sub>&#64;mirland</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">61</td>
 <td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/fede-alvarez"><img src="https://avatars.githubusercontent.com/u/1901780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fede-alvarez"><b>Fede</b></a><br><sub>&#64;fede-alvarez</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">21</td>
+<td><sub>Colonia / Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -733,12 +733,12 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Alvaro Gil](https://github.com/zevarito) <sub>&#64;zevarito</sub> | **68** | 40 | <sub>Uruguay</sub> |
-| 102 | [Andrés Moreira](https://github.com/andrix) <sub>&#64;andrix</sub> | **68** | 38 | <sub>Montevideo, Uruguay</sub> |
-| 103 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
-| 104 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 105 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **66** | 71 | <sub>Uruguay</sub> |
-| 106 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **66** | 56 | <sub>Montevideo, Uruguay</sub> |
-| 107 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **66** | 25 | <sub>Uruguay</sub> |
+| 102 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
+| 103 | [Andrés Moreira](https://github.com/andrix) <sub>&#64;andrix</sub> | **67** | 38 | <sub>Montevideo, Uruguay</sub> |
+| 104 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **67** | 25 | <sub>Uruguay</sub> |
+| 105 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 106 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **66** | 71 | <sub>Uruguay</sub> |
+| 107 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **66** | 56 | <sub>Montevideo, Uruguay</sub> |
 | 108 | [Gustavo Villa](https://github.com/gfvcastro) <sub>&#64;gfvcastro</sub> | **66** | 15 | <sub>Montevideo, Uruguay</sub> |
 | 109 | [Sebastián Moreno](https://github.com/kernelp4nic) <sub>&#64;kernelp4nic</sub> | **65** | 88 | <sub>Montevideo-Uruguay</sub> |
 | 110 | [Michael Cetrulo](https://github.com/git2samus) <sub>&#64;git2samus</sub> | **65** | 69 | <sub>Uruguay</sub> |

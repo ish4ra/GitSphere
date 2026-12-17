@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 260</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZW.json">JSON</a>
 
 </div>
 
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Elisvobs"><img src="https://avatars.githubusercontent.com/u/37229539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisvobs"><b>Elias Svoba</b></a><br><sub>&#64;Elisvobs</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">39</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -304,38 +304,38 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/https-taku"><img src="https://avatars.githubusercontent.com/u/116113947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/https-taku"><b>Takudzwa Nhawu</b></a><br><sub>&#64;https-taku</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">9</td>
-<td><sub>ZImbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithkin"><b>Kin Leon Zinzombe</b></a><br><sub>&#64;codewithkin</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">140</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/GoldenEye37"><img src="https://avatars.githubusercontent.com/u/79993313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoldenEye37"><b>Leon Dhimba</b></a><br><sub>&#64;GoldenEye37</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/tongoonamujera"><img src="https://avatars.githubusercontent.com/u/69446259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tongoonamujera"><b>Tongoona Mujera</b></a><br><sub>&#64;tongoonamujera</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">32</td>
 <td><sub>HARARE, ZIMBABWE</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/RHavar"><img src="https://avatars.githubusercontent.com/u/9326759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RHavar"><b>Ryan Havar</b></a><br><sub>&#64;RHavar</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">19</td>
 <td><sub>Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/https-taku"><img src="https://avatars.githubusercontent.com/u/116113947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/https-taku"><b>Takudzwa Nhawu</b></a><br><sub>&#64;https-taku</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">9</td>
+<td><sub>ZImbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/bevennyamande"><img src="https://avatars.githubusercontent.com/u/10162710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bevennyamande"><b>0xbeven</b></a><br><sub>&#64;bevennyamande</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">164</td>
+<td align="right"><b>50</b></td>
+<td align="right">165</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>

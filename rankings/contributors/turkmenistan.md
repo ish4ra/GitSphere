@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>236</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>236</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/mali-ab"><img src="https://avatars.githubusercontent.com/u/98815112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mali-ab"><b>Muhammetali Ashyrmuhammedov</b></a><br><sub>&#64;mali-ab · 6 followers</sub></td>
+<td><a href="https://github.com/mali-ab"><img src="https://avatars.githubusercontent.com/u/98815112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mali-ab"><b>Muhammetali Ashyrmuhammedov</b></a><br><sub>&#64;mali-ab · 7 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">195</td>
 <td align="right">2</td>
@@ -1132,7 +1132,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 332 of 791 discovered developers (459 awaiting measurement).
+- **Measured:** 336 of 791 discovered developers (455 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 25 of 132 in round 2.
