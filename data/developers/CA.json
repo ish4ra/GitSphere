@@ -5,11 +5,11 @@
 "country": {"code":"CA","name":"Canada","slug":"canada"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":256,"candidates":1943,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":102,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":256,"candidates":1959,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":102,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3NjAxMw==","login":"wesbos","name":"Wes Bos","url":"https://github.com/wesbos","avatarUrl":"https://avatars.githubusercontent.com/u/176013?s=80&v=4","followers":36557,"publicRepos":444,"location":"Hamilton, Ontario","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-17"},
-  {"rank":2,"id":"MDQ6VXNlcjQzNTE2NTU0","login":"standardgalactic","name":"Cogito Ergo Sum","url":"https://github.com/standardgalactic","avatarUrl":"https://avatars.githubusercontent.com/u/43516554?s=80&v=4","followers":34342,"publicRepos":24857,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":3,"id":"MDQ6VXNlcjEyOTA2Mzk=","login":"jadijadi","name":"Jadi","url":"https://github.com/jadijadi","avatarUrl":"https://avatars.githubusercontent.com/u/1290639?s=80&v=4","followers":25519,"publicRepos":123,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":2,"id":"MDQ6VXNlcjQzNTE2NTU0","login":"standardgalactic","name":"Cogito Ergo Sum","url":"https://github.com/standardgalactic","avatarUrl":"https://avatars.githubusercontent.com/u/43516554?s=80&v=4","followers":34347,"publicRepos":24857,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":3,"id":"MDQ6VXNlcjEyOTA2Mzk=","login":"jadijadi","name":"Jadi","url":"https://github.com/jadijadi","avatarUrl":"https://avatars.githubusercontent.com/u/1290639?s=80&v=4","followers":25521,"publicRepos":123,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"MDQ6VXNlcjQzMjMxODA=","login":"adamwathan","name":"Adam Wathan","url":"https://github.com/adamwathan","avatarUrl":"https://avatars.githubusercontent.com/u/4323180?s=80&v=4","followers":13431,"publicRepos":178,"location":"Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":5,"id":"MDQ6VXNlcjEwNTEyNw==","login":"developit","name":"Jason Miller","url":"https://github.com/developit","avatarUrl":"https://avatars.githubusercontent.com/u/105127?s=80&v=4","followers":13318,"publicRepos":351,"location":"Hamilton, Ontario, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":6,"id":"MDQ6VXNlcjM1OTIzOQ==","login":"shiftkey","name":"Brendan Forster","url":"https://github.com/shiftkey","avatarUrl":"https://avatars.githubusercontent.com/u/359239?s=80&v=4","followers":11545,"publicRepos":191,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM3ODgxNTY=","login":"bobsummerwill","name":"Bob Summerwill","url":"https://github.com/bobsummerwill","avatarUrl":"https://avatars.githubusercontent.com/u/3788156?s=80&v=4","followers":257,"publicRepos":78,"location":"Vancouver, BC","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjEzOTQ5OQ==","login":"dashed","name":"Alberto Leal","url":"https://github.com/dashed","avatarUrl":"https://avatars.githubusercontent.com/u/139499?s=80&v=4","followers":256,"publicRepos":203,"location":"Toronto, Canada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d8a00509afa38e14",
-"updatedAt": "2026-12-17T17:03:26.355Z",
+"contentHash": "b00c3596898a4bc9",
+"updatedAt": "2026-12-17T17:44:15.513Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-17T17:03:26.355Z"
+"generatedAt": "2026-12-17T17:44:15.513Z"
 }

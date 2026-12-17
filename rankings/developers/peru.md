@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 270</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,16 +612,16 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/bjrmatos"><img src="https://avatars.githubusercontent.com/u/4262050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjrmatos"><b>BJR Matos</b></a><br><sub>&#64;bjrmatos</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">221</td>
+<td><a href="https://github.com/lsaldanach"><img src="https://avatars.githubusercontent.com/u/282051213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsaldanach"><b>Leonardo Saldaña</b></a><br><sub>&#64;lsaldanach</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">4</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/lsaldanach"><img src="https://avatars.githubusercontent.com/u/282051213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsaldanach"><b>Leonardo Saldaña</b></a><br><sub>&#64;lsaldanach</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/bjrmatos"><img src="https://avatars.githubusercontent.com/u/4262050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjrmatos"><b>BJR Matos</b></a><br><sub>&#64;bjrmatos</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">221</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>

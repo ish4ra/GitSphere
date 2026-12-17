@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -865,9 +865,9 @@
 | 231 | [Isaac Carrada](https://github.com/elbuenizzy) <sub>&#64;elbuenizzy</sub> | **162** | 39 | <sub>Mexico</sub> |
 | 232 | [Fernando Perales](https://github.com/FerPerales) <sub>&#64;FerPerales</sub> | **161** | 91 | <sub>Guadalajara, Mexico</sub> |
 | 233 | [paul valladares](https://github.com/dreyfus92) <sub>&#64;dreyfus92</sub> | **160** | 110 | <sub>Mexico</sub> |
-| 234 | [Ƶ̗̥̎ POP2kr](https://github.com/Ismael-VC) <sub>&#64;Ismael-VC</sub> | **159** | 464 | <sub>Mexico</sub> |
-| 235 | [Anvi Alex](https://github.com/Anvi98) <sub>&#64;Anvi98</sub> | **159** | 93 | <sub>Mexico</sub> |
-| 236 | [Salvador Martínez](https://github.com/SALVADORPOETA) <sub>&#64;SALVADORPOETA</sub> | **158** | 85 | <sub>Veracruz, Mexico</sub> |
+| 234 | [Anvi Alex](https://github.com/Anvi98) <sub>&#64;Anvi98</sub> | **160** | 93 | <sub>Mexico</sub> |
+| 235 | [Ƶ̗̥̎ POP2kr](https://github.com/Ismael-VC) <sub>&#64;Ismael-VC</sub> | **159** | 464 | <sub>Mexico</sub> |
+| 236 | [Salvador Martínez](https://github.com/SALVADORPOETA) <sub>&#64;SALVADORPOETA</sub> | **157** | 85 | <sub>Veracruz, Mexico</sub> |
 | 237 | [Juan Carlos Garcia Esquivel](https://github.com/jcmexdev) <sub>&#64;jcmexdev</sub> | **157** | 83 | <sub>Toluca, México</sub> |
 | 238 | [Absa Garcia](https://github.com/absagarcia) <sub>&#64;absagarcia</sub> | **157** | 18 | <sub>guadalajara, Jalisco, Mexico</sub> |
 | 239 | [Daniel Armas Ramírez](https://github.com/daniel692a) <sub>&#64;daniel692a</sub> | **156** | 166 | <sub>CDMX</sub> |

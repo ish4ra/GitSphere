@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/linux-insides"><b>0xAX/linux-insides</b></a><br><sub>A book-in-progress about the Linux kernel and its insides.</sub></td>
-<td align="right"><b>33,825</b></td>
+<td align="right"><b>33,834</b></td>
 <td align="right">3,577</td>
 <td>Python</td>
 </tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/go-algorithms"><b>0xAX/go-algorithms</b></a><br><sub>Algorithms and data structures for golang</sub></td>
-<td align="right"><b>1,953</b></td>
-<td align="right">358</td>
+<td align="right"><b>1,954</b></td>
+<td align="right">359</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,647</b></td>
-<td align="right">177</td>
+<td align="right"><b>1,651</b></td>
+<td align="right">178</td>
 <td>JavaScript</td>
 </tr>
 <tr>

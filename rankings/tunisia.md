@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-rich-editor"><b>MohamedRejeb/compose-rich-editor</b></a><br><sub>A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Ma…</sub></td>
-<td align="right"><b>1,874</b></td>
+<td align="right"><b>1,877</b></td>
 <td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Calf"><b>MohamedRejeb/Calf</b></a><br><sub>Calf is a library that allows you to easily create adaptive UIs and access platform specific APIs with Compose Multipla…</sub></td>
-<td align="right"><b>1,762</b></td>
-<td align="right">97</td>
+<td align="right"><b>1,780</b></td>
+<td align="right">101</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/MD-This-Page"><b>Ademking/MD-This-Page</b></a><br><sub>Convert any web page to clean, readable Markdown with just one click.</sub></td>
-<td align="right"><b>1,676</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">173</td>
 <td>TypeScript</td>
 </tr>

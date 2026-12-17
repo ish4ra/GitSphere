@@ -339,157 +339,157 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/Meltingman-melting3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Meltingman-melting3d/flexytrack"><b>Meltingman-melting3d/flexytrack</b></a><br><sub># FlexyTrack FlexyTrack is a Blender extension that automatically applies chained Damped Track constraints from the act…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/cinemapedia"><b>racMart00/cinemapedia</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/racMart00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racMart00/widget_app"><b>racMart00/widget&#95;app</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/Guyana-News-Dataset"><b>V75inc/Guyana-News-Dataset</b></a><br><sub>A public repository of the Guyana News content processed and formatted for digital use.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/VincyaneBadouard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VincyaneBadouard/LoggingLab"><b>VincyaneBadouard/LoggingLab</b></a><br><sub>Forest logging simulator</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/codeli"><b>JoshuaKissoon/codeli</b></a><br><sub>A PHP REST Framework</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/The-Algorithm-Design-Manual-Programs---Java"><b>JoshuaKissoon/The-Algorithm-Design-Manual-Programs---Java</b></a><br><sub>Implementations of the Programs from &quot;The Algorithm Design Manual (2nd ed)&quot; by Steven S. Skiena in Java.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/VincyaneBadouard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VincyaneBadouard/My_courses"><b>VincyaneBadouard/My&#95;courses</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier"><b>aG00Dtime/Jellyfin.Plugin.NtfyNotifier</b></a><br><sub>Send notifications to ntfy when new media is added to your Jellyfin library.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Akanjiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akanjiro/larpsetup_download"><b>Akanjiro/larpsetup&#95;download</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/barnwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnwell/chatette"><b>barnwell/chatette</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/barnwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnwell/django_to_dreamhost_cd"><b>barnwell/django&#95;to&#95;dreamhost&#95;cd</b></a><br><sub>Scripts used to setup a Django app for Continuous Deployment Dreamhost via a Github Actions workflow</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/ClintonYounge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClintonYounge/Mobile-Tech-Financial-Digest"><b>ClintonYounge/Mobile-Tech-Financial-Digest</b></a><br><sub>Mobile Tech Financial Digest is a react redux project which allows users to go through financial data of Apple, Samsung…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/grepbase"><b>codedbychavez/grepbase</b></a><br><sub>GrepBase is a simple JSON file database with an express backend and a Vue.js frontend. It is handy for adding dummy dat…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/imagePro"><b>codedbychavez/imagePro</b></a><br><sub>An image processor app for manipulating and enhancing images</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/davidkothapally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidkothapally/nfsmw-idiot"><b>davidkothapally/nfsmw-idiot</b></a><br><sub>Save file for Need For Speed: Most Wanted game, named &#39;IDIOT&#39;.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Ddenobrega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ddenobrega/dotfiles"><b>Ddenobrega/dotfiles</b></a><br><sub>Dotfile Repository FREE FOR USE AND MODIFICATION</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Ddenobrega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ddenobrega/project-website"><b>Ddenobrega/project-website</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Ddenobrega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ddenobrega/whatsapp-bot-public"><b>Ddenobrega/whatsapp-bot-public</b></a><br><sub>Extremely inefficent whatsapp bot (public release)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/deonthomasgy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deonthomasgy/XPS8940-OpenCore"><b>deonthomasgy/XPS8940-OpenCore</b></a><br><sub>OpenCore EFI config for Dell XPS 8940</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/DSTitan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSTitan/E621-E926-Themes"><b>DSTitan/E621-E926-Themes</b></a><br><sub>Custom themes I made for e621 and e926 that you can use.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/Switch-Power-profile"><b>ktappdev/Switch-Power-profile</b></a><br><sub>The Automatic Power Manager for Windows 10 allows you to automatically switch to High Performance mode based on what ap…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/Meltingman-melting3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Meltingman-melting3d/flexytrack"><b>Meltingman-melting3d/flexytrack</b></a><br><sub># FlexyTrack FlexyTrack is a Blender extension that automatically applies chained Damped Track constraints from the act…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 16 | ████████ | 43 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| No language detected | 16 | ████████ | 44 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | Python | 11 | █████▌ | 37 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
@@ -746,7 +746,7 @@
 | QML | 2 | █ | 265 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
 | C | 2 | █ | 68 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
 | Shell | 2 | █ | 65 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
-| C# | 2 | █ | 4 | #53 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
+| C# | 2 | █ | 4 | #54 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
 | Liquid | 1 | ▌ | 149 | #4 <a href="https://github.com/panoply/syncify">panoply/syncify</a> |
 | BitBake | 1 | ▌ | 85 | #6 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |
 | Objective-C | 1 | ▌ | 48 | #10 <a href="https://github.com/rob-miller/rTracker">rob-miller/rTracker</a> |
@@ -755,8 +755,8 @@
 | Lua | 1 | ▌ | 5 | #25 <a href="https://github.com/ktappdev/diagnostic-comments.nvim">ktappdev/diagnostic-comments.nvim</a> |
 | GDScript | 1 | ▌ | 3 | #35 <a href="https://github.com/MelPeslier/Shader-It">MelPeslier/Shader-It</a> |
 | GDShader | 1 | ▌ | 3 | #36 <a href="https://github.com/MelPeslier/simple-dot-shader">MelPeslier/simple-dot-shader</a> |
-| R | 1 | ▌ | 2 | #49 <a href="https://github.com/VincyaneBadouard/LoggingLab">VincyaneBadouard/LoggingLab</a> |
-| Vue | 1 | ▌ | 2 | #58 <a href="https://github.com/codedbychavez/grepbase">codedbychavez/grepbase</a> |
+| R | 1 | ▌ | 2 | #50 <a href="https://github.com/VincyaneBadouard/LoggingLab">VincyaneBadouard/LoggingLab</a> |
+| Vue | 1 | ▌ | 2 | #59 <a href="https://github.com/codedbychavez/grepbase">codedbychavez/grepbase</a> |
 | Batchfile | 1 | ▌ | 1 | #88 <a href="https://github.com/Devon-Wintz/PythonExtensionInstaller">Devon-Wintz/PythonExtensionInstaller</a> |
 
 </details>

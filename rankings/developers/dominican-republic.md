@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1130,7 +1130,7 @@
 | 488 | [Axel Pina](https://github.com/axelpina) <sub>&#64;axelpina</sub> | **15** | 2 | <sub>Dominican Republic</sub> |
 | 489 | [Luis Sebastian Vasquez](https://github.com/wizsebastian) <sub>&#64;wizsebastian</sub> | **14** | 76 | <sub>Dominican Republic</sub> |
 | 490 | [Joe Nilson](https://github.com/joenilson) <sub>&#64;joenilson</sub> | **14** | 53 | <sub>Dominican Republic</sub> |
-| 491 | [CJ Garcia](https://github.com/cjgarcia) <sub>&#64;cjgarcia</sub> | **14** | 49 | <sub>Dominican Republic</sub> |
+| 491 | [CJ Garcia](https://github.com/cjgarcia) <sub>&#64;cjgarcia</sub> | **14** | 50 | <sub>Dominican Republic</sub> |
 | 492 | [Elbert Corniell](https://github.com/elberthcorniell) <sub>&#64;elberthcorniell</sub> | **14** | 49 | <sub>Dominican Republic</sub> |
 | 493 | [Estiven Padilla Santos](https://github.com/EstivenPad) <sub>&#64;EstivenPad</sub> | **14** | 43 | <sub>San Francisco de Macoris, Domin…</sub> |
 | 494 | [Winston Pichardo](https://github.com/winston142O) <sub>&#64;winston142O</sub> | **14** | 40 | <sub>Dominican Republic</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,686 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,692 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

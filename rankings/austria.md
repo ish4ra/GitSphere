@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/opensheetmusicdisplay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensheetmusicdisplay/opensheetmusicdisplay"><b>opensheetmusicdisplay/opensheetmusicdisplay</b></a><br><sub>OpenSheetMusicDisplay renders sheet music in MusicXML format in browsers and headless with NodeJS. Based on VexFlow, OS…</sub></td>
-<td align="right"><b>2,052</b></td>
+<td align="right"><b>2,054</b></td>
 <td align="right">391</td>
 <td>TypeScript</td>
 </tr>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,052 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,054 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

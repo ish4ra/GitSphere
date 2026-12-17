@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,42 +60,42 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>1,984</b></td>
-<td align="right">89</td>
+<td align="right"><b>1,997</b></td>
+<td align="right">90</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Stichoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stichoza/google-translate-php"><b>Stichoza/google-translate-php</b></a><br><sub>🔤 Free Google Translate API PHP Package. Translates totally free of charge.</sub></td>
-<td align="right"><b>1,941</b></td>
+<td align="right"><b>1,940</b></td>
 <td align="right">382</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EntityFramework.Exceptions"><b>Giorgi/EntityFramework.Exceptions</b></a><br><sub>Strongly typed exceptions for Entity Framework Core. Supports SQLServer, PostgreSQL, SQLite, Oracle and MySql.</sub></td>
-<td align="right"><b>1,746</b></td>
+<td align="right"><b>1,748</b></td>
 <td align="right">88</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Paxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paxa/postbird"><b>Paxa/postbird</b></a><br><sub>Open source PostgreSQL GUI client for macOS, Linux and Windows</sub></td>
-<td align="right"><b>1,734</b></td>
+<td align="right"><b>1,739</b></td>
 <td align="right">133</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,711</b></td>
+<td align="right"><b>1,714</b></td>
 <td align="right">344</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/imgdiff"><b>n7olkachev/imgdiff</b></a><br><sub>Faster than the fastest in the world pixel-by-pixel image difference tool.</sub></td>
-<td align="right"><b>1,700</b></td>
+<td align="right"><b>1,699</b></td>
 <td align="right">68</td>
 <td>Go</td>
 </tr>

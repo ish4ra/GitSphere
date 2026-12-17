@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ckissi"><img src="https://avatars.githubusercontent.com/u/5107590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckissi"><b>Csaba Kissi</b></a><br><sub>&#64;ckissi</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">78</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -1002,7 +1002,7 @@
 | 360 | [Mário Uhrík](https://github.com/MarioUhrik) <sub>&#64;MarioUhrik</sub> | **25** | 9 | <sub>Slovakia</sub> |
 | 361 | [Michal Bubnár](https://github.com/michalbb1) <sub>&#64;michalbb1</sub> | **25** | 2 | <sub>Bratislava</sub> |
 | 362 | [Marian Meres](https://github.com/marianmeres) <sub>&#64;marianmeres</sub> | **24** | 135 | <sub>Bratislava, Slovakia</sub> |
-| 363 | [NightMean](https://github.com/NightMean) <sub>&#64;NightMean</sub> | **24** | 49 | <sub>Slovakia</sub> |
+| 363 | [NightMean](https://github.com/NightMean) <sub>&#64;NightMean</sub> | **24** | 51 | <sub>Slovakia</sub> |
 | 364 | [Andrej Nano](https://github.com/andrejnano) <sub>&#64;andrejnano</sub> | **24** | 37 | <sub>Bratislava, Slovakia</sub> |
 | 365 | [Stanislav Valasek](https://github.com/valasek) <sub>&#64;valasek</sub> | **24** | 21 | <sub>Bratislava, Slovakia</sub> |
 | 366 | [Martin Krcho](https://github.com/martinkrcho) <sub>&#64;martinkrcho</sub> | **24** | 16 | <sub>Martin, Slovakia</sub> |

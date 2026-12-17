@@ -5,7 +5,7 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":824,"measuredAccounts":333,"measurementBacklog":491,"window":{"from":"2025-12-06T02:00:00Z","to":"2026-12-06T02:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":48,"terms":69,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":824,"measuredAccounts":341,"measurementBacklog":483,"window":{"from":"2025-12-06T02:00:00Z","to":"2026-12-06T02:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":48,"terms":69,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODF1i_w","login":"koromaalhajiabu","name":"Alhaji Abu Koroma","url":"https://github.com/koromaalhajiabu","avatarUrl":"https://avatars.githubusercontent.com/u/207446783?s=80&v=4","followers":0,"publicRepos":21,"location":"Freetown, Sierra Leone.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13","contributions":{"public":5263,"commits":4949,"pullRequests":293,"reviews":0,"issues":0,"repositories":21,"windowFrom":"2025-12-06T02:00:00Z","windowTo":"2026-12-06T02:00:00Z","measuredOn":"2026-12-06"}},
   {"rank":2,"id":"U_kgDOBcrMVQ","login":"HawaKallon","name":"Hawa Kallon","url":"https://github.com/HawaKallon","avatarUrl":"https://avatars.githubusercontent.com/u/97176661?s=80&v=4","followers":8,"publicRepos":45,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":2104,"commits":1930,"pullRequests":168,"reviews":0,"issues":0,"repositories":6,"windowFrom":"2025-12-14T14:00:00Z","windowTo":"2026-12-14T14:00:00Z","measuredOn":"2026-12-14"}},
@@ -252,8 +252,8 @@
   {"rank":243,"id":"U_kgDODJ34_g","login":"Lex2222774","name":"Edmondson_Alex_Bangura","url":"https://github.com/Lex2222774","avatarUrl":"https://avatars.githubusercontent.com/u/211679486?s=80&v=4","followers":0,"publicRepos":7,"location":"Sierra Leone, freetown","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T08:00:00Z","windowTo":"2026-12-17T08:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":244,"id":"MDQ6VXNlcjU5Nzc0Njgy","login":"SKamara84","name":"Sahid Kamara","url":"https://github.com/SKamara84","avatarUrl":"https://avatars.githubusercontent.com/u/59774682?s=80&v=4","followers":0,"publicRepos":5,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T16:00:00Z","windowTo":"2026-12-17T16:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "bc7a932fda549dff",
-"updatedAt": "2026-12-17T17:03:26.355Z",
+"contentHash": "c0578fcd37a95a86",
+"updatedAt": "2026-12-17T17:44:15.513Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-17T17:03:26.355Z"
+"generatedAt": "2026-12-17T17:44:15.513Z"
 }

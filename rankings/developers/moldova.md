@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1330,7 +1330,7 @@
 | 680 | [Alexandr Marcov](https://github.com/salmi3d) <sub>&#64;salmi3d</sub> | **4** | 41 | <sub>Moldova, Tiraspol</sub> |
 | 681 | [Vlad](https://github.com/Vladosc22) <sub>&#64;Vladosc22</sub> | **4** | 41 | <sub>Chisinau,Moldova</sub> |
 | 682 | [AlexGrig](https://github.com/alexfdo) <sub>&#64;alexfdo</sub> | **4** | 40 | <sub>Moldova</sub> |
-| 683 | [Ivan Badichan](https://github.com/Ibadichan) <sub>&#64;Ibadichan</sub> | **4** | 40 | <sub>Butuceni, Moldova</sub> |
+| 683 | [Ivan Badichan](https://github.com/Ibadichan) <sub>&#64;Ibadichan</sub> | **4** | 39 | <sub>Butuceni, Moldova</sub> |
 | 684 | [Cristian Cosneanu](https://github.com/ccosnean) <sub>&#64;ccosnean</sub> | **4** | 38 | <sub>Moldova, Chișinău</sub> |
 | 685 | [Max](https://github.com/maxmasner) <sub>&#64;maxmasner</sub> | **4** | 37 | <sub>Chisinau, Moldova</sub> |
 | 686 | [Qowevisa](https://github.com/Qowevisa) <sub>&#64;Qowevisa</sub> | **4** | 34 | <sub>Moldova</sub> |

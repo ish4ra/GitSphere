@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 364</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/cfrBernard"><img src="https://avatars.githubusercontent.com/u/153459846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cfrBernard"><b>C. Bernard</b></a><br><sub>&#64;cfrBernard</sub></td>
-<td align="right"><b>5,617</b></td>
+<td align="right"><b>5,618</b></td>
 <td align="right">44</td>
 <td><sub>France</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunglas"><b>Kévin Dunglas</b></a><br><sub>&#64;dunglas</sub></td>
-<td align="right"><b>4,665</b></td>
+<td align="right"><b>4,666</b></td>
 <td align="right">495</td>
 <td><sub>Lille, France</sub></td>
 </tr>
@@ -919,8 +919,8 @@
 | 277 | [Benoît Blanchon](https://github.com/bblanchon) <sub>&#64;bblanchon</sub> | **641** | 97 | <sub>France</sub> |
 | 278 | [Linda](https://github.com/lindaliukas) <sub>&#64;lindaliukas</sub> | **641** | 6 | <sub>Paris</sub> |
 | 279 | [Micode](https://github.com/xMicode) <sub>&#64;xMicode</sub> | **641** | 3 | <sub>France</sub> |
-| 280 | [Alexis Jacomy](https://github.com/jacomyal) <sub>&#64;jacomyal</sub> | **638** | 63 | <sub>Nantes, France</sub> |
-| 281 | [Daniel Meppiel](https://github.com/danielmeppiel) <sub>&#64;danielmeppiel</sub> | **636** | 70 | <sub>France</sub> |
+| 280 | [Daniel Meppiel](https://github.com/danielmeppiel) <sub>&#64;danielmeppiel</sub> | **638** | 70 | <sub>France</sub> |
+| 281 | [Alexis Jacomy](https://github.com/jacomyal) <sub>&#64;jacomyal</sub> | **638** | 63 | <sub>Nantes, France</sub> |
 | 282 | [Quentin Lhoest](https://github.com/lhoestq) <sub>&#64;lhoestq</sub> | **635** | 63 | <sub>Paris</sub> |
 | 283 | [Pierre Grimaud](https://github.com/pgrimaud) <sub>&#64;pgrimaud</sub> | **633** | 116 | <sub>Paris, France</sub> |
 | 284 | [Haroen Viaene](https://github.com/Haroenv) <sub>&#64;Haroenv</sub> | **632** | 806 | <sub>Paris, France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,012 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,013 attributed developers are tracked; the cutoff is 218 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -550,22 +550,22 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/groundcover-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groundcover-com/caretta"><b>groundcover-com/caretta</b></a><br><sub>Instant K8s service dependency map, right to your Grafana.</sub></td>
-<td align="right"><b>2,078</b></td>
+<td align="right"><b>2,081</b></td>
 <td align="right">81</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
-<td align="right"><b>2,047</b></td>
-<td align="right">190</td>
+<td align="right"><b>2,053</b></td>
+<td align="right">191</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/is-website-vulnerable"><b>lirantal/is-website-vulnerable</b></a><br><sub>finds publicly known security vulnerabilities in a website&#39;s frontend JavaScript libraries</sub></td>
-<td align="right"><b>2,044</b></td>
-<td align="right">127</td>
+<td align="right"><b>2,043</b></td>
+<td align="right">126</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -578,15 +578,15 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/MorDavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorDavid/BruteForceAI"><b>MorDavid/BruteForceAI</b></a><br><sub>Advanced LLM-powered brute-force tool combining AI intelligence with automated login attacks</sub></td>
-<td align="right"><b>1,953</b></td>
-<td align="right">395</td>
+<td align="right"><b>1,956</b></td>
+<td align="right">394</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/amantinband.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantinband/clean-architecture"><b>amantinband/clean-architecture</b></a><br><sub>The ultimate clean architecture template for .NET applications 💪</sub></td>
-<td align="right"><b>1,931</b></td>
-<td align="right">331</td>
+<td align="right"><b>1,932</b></td>
+<td align="right">330</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -599,21 +599,21 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/npq"><b>lirantal/npq</b></a><br><sub>safely install npm packages by auditing them pre-install stage</sub></td>
-<td align="right"><b>1,796</b></td>
-<td align="right">43</td>
+<td align="right"><b>1,797</b></td>
+<td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/1tayH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1tayH/noisy"><b>1tayH/noisy</b></a><br><sub>Simple random DNS, HTTP/S internet traffic noise generator</sub></td>
 <td align="right"><b>1,783</b></td>
-<td align="right">249</td>
+<td align="right">250</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/rosenpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenpin/fading-text-view"><b>rosenpin/fading-text-view</b></a><br><sub>A TextView that changes its content automatically every few seconds</sub></td>
-<td align="right"><b>1,712</b></td>
+<td align="right"><b>1,711</b></td>
 <td align="right">217</td>
 <td>Kotlin</td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/iddan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iddan/react-spreadsheet"><b>iddan/react-spreadsheet</b></a><br><sub>Simple, customizable yet performant spreadsheet for React</sub></td>
 <td align="right"><b>1,600</b></td>
-<td align="right">183</td>
+<td align="right">182</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
+<td align="right"><b>1,564</b></td>
+<td align="right">251</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/garrylachman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garrylachman/ElectroCRUD"><b>garrylachman/ElectroCRUD</b></a><br><sub>Database CRUD Application Built on Electron &#124; MySQL, Postgres, SQLite</sub></td>
 <td align="right"><b>1,550</b></td>
 <td align="right">302</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,547</b></td>
-<td align="right">249</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
-<td align="right"><b>1,482</b></td>
-<td align="right">214</td>
+<td align="right"><b>1,481</b></td>
+<td align="right">213</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/liady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liady/ChatGPT-pdf"><b>liady/ChatGPT-pdf</b></a><br><sub>A Chrome extension for downloading your ChatGPT history to PNG, PDF or a sharable link</sub></td>
-<td align="right"><b>1,474</b></td>
+<td align="right"><b>1,473</b></td>
 <td align="right">154</td>
 <td>JavaScript</td>
 </tr>

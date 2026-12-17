@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/Grld-Andy"><img src="https://avatars.githubusercontent.com/u/169835168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grld-Andy"><b>Andy Ansong</b></a><br><sub>&#64;Grld-Andy</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">53</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -847,10 +847,10 @@
 | 213 | [Romeo Agyemang](https://github.com/romeoagyemang) <sub>&#64;romeoagyemang</sub> | **79** | 63 | <sub>Accra, Ghana</sub> |
 | 214 | [Brilliant Kwakye](https://github.com/kwakyebrilliant) <sub>&#64;kwakyebrilliant</sub> | **78** | 125 | <sub>Accra, Ghana</sub> |
 | 215 | [Lawrence Aberba](https://github.com/aberba) <sub>&#64;aberba</sub> | **77** | 196 | <sub>Sunyani, Ghana</sub> |
-| 216 | [Richmond Adu-Kyere](https://github.com/assadounto) <sub>&#64;assadounto</sub> | **77** | 96 | <sub>Accra , Ghana</sub> |
-| 217 | [Linus-Tabari](https://github.com/Tabari-Linus) <sub>&#64;Tabari-Linus</sub> | **77** | 93 | <sub>Kumasi, Ghana</sub> |
-| 218 | [yussif mohammed](https://github.com/yussifm) <sub>&#64;yussifm</sub> | **76** | 214 | <sub>Wa, Ghana</sub> |
-| 219 | [kelvin obiri](https://github.com/obirikan) <sub>&#64;obirikan</sub> | **76** | 132 | <sub>Ghana</sub> |
+| 216 | [Linus-Tabari](https://github.com/Tabari-Linus) <sub>&#64;Tabari-Linus</sub> | **77** | 93 | <sub>Kumasi, Ghana</sub> |
+| 217 | [yussif mohammed](https://github.com/yussifm) <sub>&#64;yussifm</sub> | **76** | 214 | <sub>Wa, Ghana</sub> |
+| 218 | [kelvin obiri](https://github.com/obirikan) <sub>&#64;obirikan</sub> | **76** | 132 | <sub>Ghana</sub> |
+| 219 | [Richmond Adu-Kyere](https://github.com/assadounto) <sub>&#64;assadounto</sub> | **76** | 96 | <sub>Accra , Ghana</sub> |
 | 220 | [benacq](https://github.com/benacq) <sub>&#64;benacq</sub> | **76** | 52 | <sub>Accra, Ghana</sub> |
 | 221 | [Francis Hammond](https://github.com/iamkiddy) <sub>&#64;iamkiddy</sub> | **76** | 8 | <sub>Accra,Ghana</sub> |
 | 222 | [Emmanuel Opoku Ameyaw](https://github.com/Ameyaw-Salvatore) <sub>&#64;Ameyaw-Salvatore</sub> | **75** | 87 | <sub>Ghana</sub> |
@@ -1678,7 +1678,7 @@
 | Kumasi-Ghana | 4 | ▏ | #198 <a href="https://github.com/codingbagh">&#64;codingbagh</a> |
 | Cape Coast | 4 | ▏ | #305 <a href="https://github.com/georgeankumensah">&#64;georgeankumensah</a> |
 | Ghana Accra | 3 | ▏ | #144 <a href="https://github.com/jevisexcell024">&#64;jevisexcell024</a> |
-| Wa | 3 | ▏ | #218 <a href="https://github.com/yussifm">&#64;yussifm</a> |
+| Wa | 3 | ▏ | #217 <a href="https://github.com/yussifm">&#64;yussifm</a> |
 | Ghana - Accra | 3 | ▏ | #458 <a href="https://github.com/kwadw0">&#64;kwadw0</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

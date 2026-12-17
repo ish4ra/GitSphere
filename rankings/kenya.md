@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,004</b></td>
+<td align="right"><b>2,006</b></td>
 <td align="right">279</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/JohnTroony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnTroony/php-webshells"><b>JohnTroony/php-webshells</b></a><br><sub>Common PHP webshells you might need for your Penetration Testing assignments or CTF challenges. Do not host the file(s)…</sub></td>
-<td align="right"><b>1,963</b></td>
-<td align="right">749</td>
+<td align="right"><b>1,962</b></td>
+<td align="right">748</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a> <sub>archived</sub><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
-<td align="right"><b>1,695</b></td>
-<td align="right">83</td>
+<td align="right"><b>1,696</b></td>
+<td align="right">84</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,555</b></td>
-<td align="right">155</td>
+<td align="right"><b>1,560</b></td>
+<td align="right">156</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -869,18 +869,18 @@
 | 235 | [Joen A.](https://github.com/jasmussen) <sub>&#64;jasmussen</sub> | **159** | 12 | <sub>Denmark</sub> |
 | 236 | [Srđan Rašić](https://github.com/srdanrasic) <sub>&#64;srdanrasic</sub> | **158** | 29 | <sub>Copenhagen</sub> |
 | 237 | [Kim Jørgensen](https://github.com/KimJorgensen) <sub>&#64;KimJorgensen</sub> | **158** | 8 | <sub>Aarhus, Denmark</sub> |
-| 238 | [Isabelle Augenstein](https://github.com/isabelleaugenstein) <sub>&#64;isabelleaugenstein</sub> | **158** | 4 | <sub>Copenhagen, Denmark</sub> |
-| 239 | [Eduardo Sorribas](https://github.com/sorribas) <sub>&#64;sorribas</sub> | **157** | 119 | <sub>Copenhagen, Denmark</sub> |
-| 240 | [Mathias Sønderskov Schaltz](https://github.com/Sonderwoods) <sub>&#64;Sonderwoods</sub> | **157** | 33 | <sub>Copenhagen, Denmark</sub> |
-| 241 | [Mikkel Nygaard Ravn](https://github.com/mravn-google) <sub>&#64;mravn-google</sub> | **157** | 17 | <sub>Aarhus, Denmark</sub> |
+| 238 | [Eduardo Sorribas](https://github.com/sorribas) <sub>&#64;sorribas</sub> | **157** | 119 | <sub>Copenhagen, Denmark</sub> |
+| 239 | [Mathias Sønderskov Schaltz](https://github.com/Sonderwoods) <sub>&#64;Sonderwoods</sub> | **157** | 33 | <sub>Copenhagen, Denmark</sub> |
+| 240 | [Mikkel Nygaard Ravn](https://github.com/mravn-google) <sub>&#64;mravn-google</sub> | **157** | 17 | <sub>Aarhus, Denmark</sub> |
+| 241 | [Isabelle Augenstein](https://github.com/isabelleaugenstein) <sub>&#64;isabelleaugenstein</sub> | **157** | 4 | <sub>Copenhagen, Denmark</sub> |
 | 242 | [Reynir Björnsson](https://github.com/reynir) <sub>&#64;reynir</sub> | **156** | 200 | <sub>Denmark</sub> |
-| 243 | [Kenneth Skovhus](https://github.com/skovhus) <sub>&#64;skovhus</sub> | **156** | 109 | <sub>Copenhagen, Denmark</sub> |
-| 244 | [Kristian Høgsberg Kristensen](https://github.com/krh) <sub>&#64;krh</sub> | **156** | 25 | <sub>Aarhus, Denmark</sub> |
-| 245 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **155** | 117 | <sub>Aarhus, Denmark</sub> |
+| 243 | [Kristian Høgsberg Kristensen](https://github.com/krh) <sub>&#64;krh</sub> | **156** | 25 | <sub>Aarhus, Denmark</sub> |
+| 244 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **155** | 117 | <sub>Aarhus, Denmark</sub> |
+| 245 | [Kenneth Skovhus](https://github.com/skovhus) <sub>&#64;skovhus</sub> | **155** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 246 | [Niels Pilgaard Grøndahl](https://github.com/NielsPilgaard) <sub>&#64;NielsPilgaard</sub> | **155** | 91 | <sub>Denmark</sub> |
-| 247 | [Kevin McDonald](https://github.com/sudorandom) <sub>&#64;sudorandom</sub> | **155** | 77 | <sub>Copenhagen, Denmark</sub> |
-| 248 | [Nick Satterly](https://github.com/satterly) <sub>&#64;satterly</sub> | **155** | 38 | <sub>Copenhagen</sub> |
-| 249 | [Patrick Kofod Mogensen](https://github.com/pkofod) <sub>&#64;pkofod</sub> | **154** | 98 | <sub>Copenhagen, Denmark</sub> |
+| 247 | [Nick Satterly](https://github.com/satterly) <sub>&#64;satterly</sub> | **155** | 38 | <sub>Copenhagen</sub> |
+| 248 | [Patrick Kofod Mogensen](https://github.com/pkofod) <sub>&#64;pkofod</sub> | **154** | 98 | <sub>Copenhagen, Denmark</sub> |
+| 249 | [Kevin McDonald](https://github.com/sudorandom) <sub>&#64;sudorandom</sub> | **154** | 77 | <sub>Copenhagen, Denmark</sub> |
 | 250 | [Thomas T. Jarløv](https://github.com/ThomasTJdev) <sub>&#64;ThomasTJdev</sub> | **153** | 122 | <sub>Denmark</sub> |
 
 </details>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,877 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 1,913 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

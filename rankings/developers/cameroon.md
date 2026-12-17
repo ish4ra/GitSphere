@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Cmeroon,Bangante</sub></td>
 </tr>
 <tr>
@@ -749,12 +749,12 @@
 | 115 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **46** | 72 | <sub>Cameroon-Bamenda</sub> |
 | 116 | [Mih Frederick](https://github.com/FrederickMih) <sub>&#64;FrederickMih</sub> | **46** | 51 | <sub>Cameroon</sub> |
 | 117 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **45** | 127 | <sub>Cameroon</sub> |
-| 118 | [TIZIH MARK MARKO](https://github.com/TIZIHMARKP) <sub>&#64;TIZIHMARKP</sub> | **44** | 61 | <sub>Cameroon</sub> |
-| 119 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **44** | 60 | <sub>Yaounde , Cameroon</sub> |
-| 120 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **43** | 241 | <sub>Yaounde, Cameroon</sub> |
-| 121 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **43** | 100 | <sub>Cameroon</sub> |
-| 122 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
-| 123 | [Tambe Salome](https://github.com/giftcup) <sub>&#64;giftcup</sub> | **43** | 76 | <sub>Cameroon</sub> |
+| 118 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **44** | 60 | <sub>Yaounde , Cameroon</sub> |
+| 119 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **43** | 241 | <sub>Yaounde, Cameroon</sub> |
+| 120 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **43** | 100 | <sub>Cameroon</sub> |
+| 121 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
+| 122 | [Tambe Salome](https://github.com/giftcup) <sub>&#64;giftcup</sub> | **43** | 76 | <sub>Cameroon</sub> |
+| 123 | [TIZIH MARK MARKO](https://github.com/TIZIHMARKP) <sub>&#64;TIZIHMARKP</sub> | **43** | 62 | <sub>Cameroon</sub> |
 | 124 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **43** | 59 | <sub>Yaounde, Cameroon</sub> |
 | 125 | [&#95;Wrath&#95;](https://github.com/KENMOEmarc) <sub>&#64;KENMOEmarc</sub> | **43** | 45 | <sub>Cameroon</sub> |
 | 126 | [Daniel Kombou](https://github.com/Danielkombou) <sub>&#64;Danielkombou</sub> | **43** | 34 | <sub>Cameroon - Yaounde</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,556 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,578 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

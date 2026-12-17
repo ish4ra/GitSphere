@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1171,8 +1171,8 @@
 | 521 | [Raul Alvarez](https://github.com/Rauleinstein) <sub>&#64;Rauleinstein</sub> | **4** | 27 | <sub>Granada</sub> |
 | 522 | [José Manuel Pérez Lendínez](https://github.com/jmplz14) <sub>&#64;jmplz14</sub> | **4** | 26 | <sub>Granada</sub> |
 | 523 | [Miguel García del Moral](https://github.com/mgarmuno) <sub>&#64;mgarmuno</sub> | **4** | 26 | <sub>Granada</sub> |
-| 524 | [Nacho Carvajal](https://github.com/NachoCarher) <sub>&#64;NachoCarher</sub> | **4** | 23 | <sub>Granada</sub> |
-| 525 | [Eduardo](https://github.com/ealvarez1990) <sub>&#64;ealvarez1990</sub> | **4** | 22 | <sub>Granada</sub> |
+| 524 | [Eduardo](https://github.com/ealvarez1990) <sub>&#64;ealvarez1990</sub> | **4** | 23 | <sub>Granada</sub> |
+| 525 | [Nacho Carvajal](https://github.com/NachoCarher) <sub>&#64;NachoCarher</sub> | **4** | 23 | <sub>Granada</sub> |
 | 526 | [Enrique Casale Linde](https://github.com/Espectro123) <sub>&#64;Espectro123</sub> | **4** | 22 | <sub>Granada</sub> |
 | 527 | [JulianMendez](https://github.com/JulianMendezEdix) <sub>&#64;JulianMendezEdix</sub> | **4** | 22 | <sub>Granada</sub> |
 | 528 | [Pablo García Alvarado](https://github.com/pablovegood) <sub>&#64;pablovegood</sub> | **4** | 20 | <sub>Granada</sub> |

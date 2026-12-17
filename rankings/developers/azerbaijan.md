@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/WinChester1723"><img src="https://avatars.githubusercontent.com/u/70101584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WinChester1723"><b>Pasha</b></a><br><sub>&#64;WinChester1723</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">18</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/nihaddev"><img src="https://avatars.githubusercontent.com/u/61694826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihaddev"><b>Nihad</b></a><br><sub>&#64;nihaddev</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">119</td>
 <td><sub>Azerbaijan, Baku</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/WinChester1723"><img src="https://avatars.githubusercontent.com/u/70101584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WinChester1723"><b>Pasha</b></a><br><sub>&#64;WinChester1723</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">18</td>
+<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -935,7 +935,7 @@
 | 293 | [Bakhtiyar Babashli](https://github.com/bextla20) <sub>&#64;bextla20</sub> | **37** | 11 | <sub>Baku, Azerbaijan</sub> |
 | 294 | [Ramin Guliyev](https://github.com/ramin-guliyev) <sub>&#64;ramin-guliyev</sub> | **37** | 1 | <sub>Baku,Azerbaijan</sub> |
 | 295 | [AA](https://github.com/cfrv99) <sub>&#64;cfrv99</sub> | **36** | 163 | <sub>Baku Azerbaijan</sub> |
-| 296 | [Emin](https://github.com/EminImanverdiev) <sub>&#64;EminImanverdiev</sub> | **36** | 58 | <sub>Azerbaijan,Baku</sub> |
+| 296 | [Emin](https://github.com/EminImanverdiev) <sub>&#64;EminImanverdiev</sub> | **36** | 59 | <sub>Azerbaijan,Baku</sub> |
 | 297 | [Yusif Oruclu](https://github.com/ISnowFoxI) <sub>&#64;ISnowFoxI</sub> | **36** | 42 | <sub>Azerbaijan</sub> |
 | 298 | [Sabir Mehdiyev](https://github.com/SabirMehdiyev) <sub>&#64;SabirMehdiyev</sub> | **36** | 38 | <sub>Baku , Azerbaijan</sub> |
 | 299 | [Vugar Mammadli](https://github.com/l00pss) <sub>&#64;l00pss</sub> | **36** | 29 | <sub>Azerbaijan, Baku</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,836 attributed developers are tracked; the cutoff is 13 followers.
+- Organizations are excluded. 1,860 attributed developers are tracked; the cutoff is 13 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

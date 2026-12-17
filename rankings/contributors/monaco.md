@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 133</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 136</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>133</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–133
+### Ranks 101–136
 
 <details>
-<summary><b>Ranks 101–133</b></summary>
+<summary><b>Ranks 101–136</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -967,6 +967,9 @@
 | 131 | [Reni Bifamo von](https://github.com/producerrenivbifamo) <sub>&#64;producerrenivbifamo</sub> | **1** | 0 | 0 | 0 | 0 |
 | 132 | [17you](https://github.com/qlfyouu-design) <sub>&#64;qlfyouu-design</sub> | **1** | 0 | 0 | 0 | 0 |
 | 133 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Sergio Contaldo](https://github.com/skontald) <sub>&#64;skontald</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Sotitis Varoutsikos](https://github.com/sotivar) <sub>&#64;sotivar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Dmitry Kucherov](https://github.com/starsintheroof1010-max) <sub>&#64;starsintheroof1010-max</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1029,7 +1032,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 346 of 383 discovered developers (37 awaiting measurement).
+- **Measured:** 354 of 383 discovered developers (29 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

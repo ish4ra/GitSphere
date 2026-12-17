@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,546</b></td>
+<td align="right"><b>3,547</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jamezmca"><img src="https://avatars.githubusercontent.com/u/77163783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamezmca"><b>James</b></a><br><sub>&#64;jamezmca</sub></td>
-<td align="right"><b>2,233</b></td>
+<td align="right"><b>2,234</b></td>
 <td align="right">202</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -804,18 +804,18 @@
 | 170 | [Scott Mansell](https://github.com/phire) <sub>&#64;phire</sub> | **166** | 81 | <sub>New Zealand</sub> |
 | 171 | [David Pearce](https://github.com/DavePearce) <sub>&#64;DavePearce</sub> | **166** | 78 | <sub>New Zealand</sub> |
 | 172 | [Farley Farley (yes, really)](https://github.com/AndrewFarley) <sub>&#64;AndrewFarley</sub> | **165** | 105 | <sub>New Plymouth, New Zealand</sub> |
-| 173 | [MinChanSike](https://github.com/MinChanSike) <sub>&#64;MinChanSike</sub> | **164** | 43 | <sub>Auckland</sub> |
-| 174 | [Spike Don](https://github.com/yo-WASSUP) <sub>&#64;yo-WASSUP</sub> | **164** | 24 | <sub>New Zealand</sub> |
-| 175 | [Ameer&#95;105](https://github.com/AmeerBamigbayan) <sub>&#64;AmeerBamigbayan</sub> | **163** | 62 | <sub>New Zealand</sub> |
-| 176 | [Johnny Chan](https://github.com/jchanvfx) <sub>&#64;jchanvfx</sub> | **163** | 9 | <sub>Wellington, New Zealand</sub> |
+| 173 | [Spike Don](https://github.com/yo-WASSUP) <sub>&#64;yo-WASSUP</sub> | **164** | 24 | <sub>New Zealand</sub> |
+| 174 | [Ameer&#95;105](https://github.com/AmeerBamigbayan) <sub>&#64;AmeerBamigbayan</sub> | **163** | 62 | <sub>New Zealand</sub> |
+| 175 | [Johnny Chan](https://github.com/jchanvfx) <sub>&#64;jchanvfx</sub> | **163** | 9 | <sub>Wellington, New Zealand</sub> |
+| 176 | [MinChanSike](https://github.com/MinChanSike) <sub>&#64;MinChanSike</sub> | **162** | 43 | <sub>Auckland</sub> |
 | 177 | [Michael Robinson](https://github.com/faceleg) <sub>&#64;faceleg</sub> | **161** | 249 | <sub>Auckland, New Zealand</sub> |
 | 178 | [baptiste](https://github.com/baptiste) <sub>&#64;baptiste</sub> | **161** | 109 | <sub>Wellington, New Zealand</sub> |
-| 179 | [Utku Demir](https://github.com/utdemir) <sub>&#64;utdemir</sub> | **160** | 102 | <sub>Auckland</sub> |
+| 179 | [Utku Demir](https://github.com/utdemir) <sub>&#64;utdemir</sub> | **160** | 103 | <sub>Auckland</sub> |
 | 180 | [Phoenix](https://github.com/todofixthis) <sub>&#64;todofixthis</sub> | **159** | 31 | <sub>Auckland, New Zealand</sub> |
 | 181 | [Matt Bentley](https://github.com/mattreecebentley) <sub>&#64;mattreecebentley</sub> | **158** | 17 | <sub>New Zealand</sub> |
 | 182 | [Kaylyn](https://github.com/imsoroban) <sub>&#64;imsoroban</sub> | **158** | 16 | <sub>New Zealand</sub> |
 | 183 | [ENDESGA](https://github.com/ENDESGA) <sub>&#64;ENDESGA</sub> | **158** | 5 | <sub>New Zealand</sub> |
-| 184 | [Ted Feng](https://github.com/artisdom) <sub>&#64;artisdom</sub> | **157** | 2,533 | <sub>Auckland</sub> |
+| 184 | [Ted Feng](https://github.com/artisdom) <sub>&#64;artisdom</sub> | **157** | 2,535 | <sub>Auckland</sub> |
 | 185 | [Xiaodi Yan](https://github.com/yanxiaodi) <sub>&#64;yanxiaodi</sub> | **157** | 94 | <sub>Wellington, New Zealand</sub> |
 | 186 | [Jared Taylor](https://github.com/Vaei) <sub>&#64;Vaei</sub> | **157** | 81 | <sub>Orewa, Auckland, New Zealand</sub> |
 | 187 | [Dan Marsden](https://github.com/danmarsden) <sub>&#64;danmarsden</sub> | **156** | 102 | <sub>Christchurch, New Zealand</sub> |

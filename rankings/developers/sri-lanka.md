@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,14 +747,14 @@
 | 113 | [MohomedFarhan07](https://github.com/MohomedFarhan07) <sub>&#64;MohomedFarhan07</sub> | **165** | 19 | <sub>Sri Lanka</sub> |
 | 114 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **160** | 78 | <sub>Sri Lanka</sub> |
 | 115 | [Wickramaranga Abeygunawardhana](https://github.com/umstek) <sub>&#64;umstek</sub> | **159** | 88 | <sub>Sri Lanka</sub> |
-| 116 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **159** | 23 | <sub>Sri Lanka</sub> |
-| 117 | [sithi](https://github.com/Supersonic) <sub>&#64;Supersonic</sub> | **159** | 14 | <sub>Sri Lanka</sub> |
-| 118 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **158** | 100 | <sub>Colombo, Sri Lanka</sub> |
-| 119 | [Maneesha Gunawardhana](https://github.com/mgunawardhana) <sub>&#64;mgunawardhana</sub> | **157** | 103 | <sub>Sri Lanka</sub> |
+| 116 | [sithi](https://github.com/Supersonic) <sub>&#64;Supersonic</sub> | **159** | 14 | <sub>Sri Lanka</sub> |
+| 117 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **158** | 23 | <sub>Sri Lanka</sub> |
+| 118 | [Maneesha Gunawardhana](https://github.com/mgunawardhana) <sub>&#64;mgunawardhana</sub> | **157** | 103 | <sub>Sri Lanka</sub> |
+| 119 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **157** | 100 | <sub>Colombo, Sri Lanka</sub> |
 | 120 | [Malisha A.P.D.](https://github.com/Malisha4065) <sub>&#64;Malisha4065</sub> | **157** | 95 | <sub>Galle, Sri Lanka</sub> |
 | 121 | [Loki](https://github.com/Loki-TheGodOfMischief) <sub>&#64;Loki-TheGodOfMischief</sub> | **157** | 9 | <sub>Sri Lanka</sub> |
-| 122 | [Suhas Dissanayake](https://github.com/SuhasDissa) <sub>&#64;SuhasDissa</sub> | **156** | 79 | <sub>Sri Lanka</sub> |
-| 123 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **156** | 65 | <sub>Sri Lanka</sub> |
+| 122 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **156** | 65 | <sub>Sri Lanka</sub> |
+| 123 | [Suhas Dissanayake](https://github.com/SuhasDissa) <sub>&#64;SuhasDissa</sub> | **155** | 79 | <sub>Sri Lanka</sub> |
 | 124 | [Tharindu N. Madhusanka](https://github.com/truethari) <sub>&#64;truethari</sub> | **154** | 57 | <sub>Sri Lanka</sub> |
 | 125 | [kalana kt](https://github.com/kalanakt) <sub>&#64;kalanakt</sub> | **154** | 29 | <sub>Sri Lanka</sub> |
 | 126 | [Kavinda Dissanayake](https://github.com/kavinda44) <sub>&#64;kavinda44</sub> | **154** | 25 | <sub>Sri Lanka, Kandy</sub> |
@@ -1014,7 +1014,7 @@
 | 372 | [Devnith Wijesinghe](https://github.com/devnithw) <sub>&#64;devnithw</sub> | **74** | 29 | <sub>Sri Lanka</sub> |
 | 373 | [Heshan Thenura Kariyawasam](https://github.com/heshanthenura) <sub>&#64;heshanthenura</sub> | **73** | 114 | <sub>Sri Lanka</sub> |
 | 374 | [YASHURA](https://github.com/yanukadeneth99) <sub>&#64;yanukadeneth99</sub> | **73** | 112 | <sub>Sri Lanka</sub> |
-| 375 | [Gimnath Perera](https://github.com/gimnathperera) <sub>&#64;gimnathperera</sub> | **73** | 108 | <sub>Sri Lanka</sub> |
+| 375 | [Gimnath Perera](https://github.com/gimnathperera) <sub>&#64;gimnathperera</sub> | **73** | 109 | <sub>Sri Lanka</sub> |
 | 376 | [Sudesh Bandara](https://github.com/sudeshnb) <sub>&#64;sudeshnb</sub> | **73** | 71 | <sub>Sri Lanka</sub> |
 | 377 | [Mohammad Shabeer](https://github.com/moshdev2213) <sub>&#64;moshdev2213</sub> | **73** | 53 | <sub>Kurunegala , Sri Lanka</sub> |
 | 378 | [chaniru.lk](https://github.com/Chanirulk) <sub>&#64;Chanirulk</sub> | **73** | 36 | <sub>Sri Lanka</sub> |

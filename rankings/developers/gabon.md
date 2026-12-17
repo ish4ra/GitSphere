@@ -899,13 +899,13 @@
 | 257 | [onionkingmazayded](https://github.com/onionkingmazayded) <sub>&#64;onionkingmazayded</sub> | **0** | 6 | <sub>Gabon (GA)</sub> |
 | 258 | [brayane2025](https://github.com/brayane2025) <sub>&#64;brayane2025</sub> | **0** | 5 | <sub>GABON</sub> |
 | 259 | [MOUTSINGA MARLY DJEFFY](https://github.com/devprocess17) <sub>&#64;devprocess17</sub> | **0** | 5 | <sub>Gabon, Libreville</sub> |
-| 260 | [Krakenkira](https://github.com/Kiranorules) <sub>&#64;Kiranorules</sub> | **0** | 5 | <sub>Gabon</sub> |
-| 261 | [Revyll OGANDAGA](https://github.com/revyll2025) <sub>&#64;revyll2025</sub> | **0** | 5 | <sub>Gabon</sub> |
-| 262 | [CHRIST MAYOMBO](https://github.com/trianalyser-cmyk) <sub>&#64;trianalyser-cmyk</sub> | **0** | 5 | <sub>GABON</sub> |
-| 263 | [Victoria Ngoussi](https://github.com/victoria-ngoussi) <sub>&#64;victoria-ngoussi</sub> | **0** | 5 | <sub>Libreville, Gabon.</sub> |
-| 264 | [Moundouyouka Ange Bert](https://github.com/angewavyy) <sub>&#64;angewavyy</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
-| 265 | [Emmanuel Boulingui](https://github.com/emmanuelboulingui2016-glitch) <sub>&#64;emmanuelboulingui2016-glitch</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
-| 266 | [franckyessouba-ai](https://github.com/franckyessouba-ai) <sub>&#64;franckyessouba-ai</sub> | **0** | 4 | <sub>Libreville-Gabon</sub> |
+| 260 | [franckyessouba-ai](https://github.com/franckyessouba-ai) <sub>&#64;franckyessouba-ai</sub> | **0** | 5 | <sub>Libreville-Gabon</sub> |
+| 261 | [Krakenkira](https://github.com/Kiranorules) <sub>&#64;Kiranorules</sub> | **0** | 5 | <sub>Gabon</sub> |
+| 262 | [Revyll OGANDAGA](https://github.com/revyll2025) <sub>&#64;revyll2025</sub> | **0** | 5 | <sub>Gabon</sub> |
+| 263 | [CHRIST MAYOMBO](https://github.com/trianalyser-cmyk) <sub>&#64;trianalyser-cmyk</sub> | **0** | 5 | <sub>GABON</sub> |
+| 264 | [Victoria Ngoussi](https://github.com/victoria-ngoussi) <sub>&#64;victoria-ngoussi</sub> | **0** | 5 | <sub>Libreville, Gabon.</sub> |
+| 265 | [Moundouyouka Ange Bert](https://github.com/angewavyy) <sub>&#64;angewavyy</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
+| 266 | [Emmanuel Boulingui](https://github.com/emmanuelboulingui2016-glitch) <sub>&#64;emmanuelboulingui2016-glitch</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
 | 267 | [Priva EKORE MINANG](https://github.com/privaekoreminang) <sub>&#64;privaekoreminang</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
 | 268 | [EwiloGRH](https://github.com/ewilogrh) <sub>&#64;ewilogrh</sub> | **0** | 3 | <sub>Libreville, Gabon</sub> |
 | 269 | [jeremy](https://github.com/franklinSaint-jeremy) <sub>&#64;franklinSaint-jeremy</sub> | **0** | 3 | <sub>libreville/Gabon</sub> |

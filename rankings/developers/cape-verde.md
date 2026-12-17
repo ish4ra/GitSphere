@@ -528,24 +528,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/Rikinshah787"><img src="https://avatars.githubusercontent.com/u/87516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rikinshah787"><b>RIKIN SHAH , CSM</b></a><br><sub>&#64;Rikinshah787</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">71</td>
+<td><sub>SF, CA</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/rcostadev"><img src="https://avatars.githubusercontent.com/u/61021602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcostadev"><b>Ricardo Costa</b></a><br><sub>&#64;rcostadev</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Cabo verde</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Elvix10"><img src="https://avatars.githubusercontent.com/u/62935403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elvix10"><b>Elvix10</b></a><br><sub>&#64;Elvix10</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">14</td>
 <td><sub>cape verde, praia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Rikinshah787"><img src="https://avatars.githubusercontent.com/u/87516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rikinshah787"><b>RIKIN SHAH , CSM</b></a><br><sub>&#64;Rikinshah787</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">71</td>
-<td><sub>SF, CA</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1116,7 +1116,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 443 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 51 of 120 in round 1.
+- **Location discovery:** term 54 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

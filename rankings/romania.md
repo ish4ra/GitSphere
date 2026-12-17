@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,039</b></td>
+<td align="right"><b>2,058</b></td>
 <td align="right">153</td>
 <td>Rust</td>
 </tr>
@@ -291,36 +291,36 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
-<td align="right"><b>1,925</b></td>
+<td align="right"><b>1,924</b></td>
 <td align="right">222</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,917</b></td>
+<td align="right"><b>1,920</b></td>
 <td align="right">86</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/nano11"><b>ntdevlabs/nano11</b></a><br><sub>Script to build possibly the most trimmed-down Windows 11 experience.</sub></td>
-<td align="right"><b>1,851</b></td>
+<td align="right"><b>1,850</b></td>
 <td align="right">166</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/10-projects-10-hours"><b>florinpop17/10-projects-10-hours</b></a></td>
+<td><img src="https://github.com/mihaifm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mihaifm/linq"><b>mihaifm/linq</b></a><br><sub>linq.js - LINQ for JavaScript</sub></td>
 <td align="right"><b>1,724</b></td>
-<td align="right">629</td>
+<td align="right">230</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/mihaifm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mihaifm/linq"><b>mihaifm/linq</b></a><br><sub>linq.js - LINQ for JavaScript</sub></td>
-<td align="right"><b>1,724</b></td>
-<td align="right">230</td>
+<td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/10-projects-10-hours"><b>florinpop17/10-projects-10-hours</b></a></td>
+<td align="right"><b>1,723</b></td>
+<td align="right">629</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/high-performance-java-persistence"><b>vladmihalcea/high-performance-java-persistence</b></a><br><sub>The High-Performance Java Persistence book and video course code examples</sub></td>
-<td align="right"><b>1,507</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">520</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/flatris"><b>ovidiuch/flatris</b></a><br><sub>Fast-paced two-player web game</sub></td>
-<td align="right"><b>1,503</b></td>
+<td align="right"><b>1,504</b></td>
 <td align="right">5,639</td>
 <td>JavaScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | C++ | 3 | ▉ | 3.0k | #66 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |
 | C# | 2 | ▋ | 24k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
 | Vue | 2 | ▋ | 5.8k | #16 <a href="https://github.com/DavidHDev/vue-bits">DavidHDev/vue-bits</a> |
-| Rust | 2 | ▋ | 3.1k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |
+| Rust | 2 | ▋ | 3.2k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |
 | Go | 2 | ▋ | 2.1k | #74 <a href="https://github.com/bitpoke/mysql-operator">bitpoke/mysql-operator</a> |
 | Batchfile | 1 | ▎ | 8.9k | #9 <a href="https://github.com/ionuttbara/windows-defender-remover">ionuttbara/windows-defender-remover</a> |
 | CSS | 1 | ▎ | 5.4k | #14 <a href="https://github.com/froala/wysiwyg-editor">froala/wysiwyg-editor</a> |

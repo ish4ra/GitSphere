@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 299</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -863,8 +863,8 @@
 | 229 | [Benedict Lubembela](https://github.com/Benedict606) <sub>&#64;Benedict606</sub> | **6** | 17 | <sub>Bukavu</sub> |
 | 230 | [rolandslt](https://github.com/rolandslt) <sub>&#64;rolandslt</sub> | **6** | 15 | <sub>Eastern DRC / Kampala / Kigali…</sub> |
 | 231 | [Jun](https://github.com/Jutrid) <sub>&#64;Jutrid</sub> | **6** | 14 | <sub>Kisangani, République Démocrati…</sub> |
-| 232 | [SeLtsam](https://github.com/AnonymousUser007-Human) <sub>&#64;AnonymousUser007-Human</sub> | **6** | 9 | <sub>Congo Kinshasa</sub> |
-| 233 | [Kalala Nzaji](https://github.com/louis370) <sub>&#64;louis370</sub> | **6** | 9 | <sub>DR Congo</sub> |
+| 232 | [Kalala Nzaji](https://github.com/louis370) <sub>&#64;louis370</sub> | **6** | 10 | <sub>DR Congo</sub> |
+| 233 | [SeLtsam](https://github.com/AnonymousUser007-Human) <sub>&#64;AnonymousUser007-Human</sub> | **6** | 9 | <sub>Congo Kinshasa</sub> |
 | 234 | [Meda Mondonga](https://github.com/medamondonga) <sub>&#64;medamondonga</sub> | **6** | 8 | <sub>Kinshasa , DRC</sub> |
 | 235 | [Jérémie NDEKE](https://github.com/Jeremie25JDM) <sub>&#64;Jeremie25JDM</sub> | **6** | 7 | <sub>Bukavu / DRC</sub> |
 | 236 | [lzr](https://github.com/rick-lzr) <sub>&#64;rick-lzr</sub> | **6** | 0 | <sub>CD</sub> |

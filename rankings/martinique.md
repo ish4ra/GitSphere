@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;951 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;952 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
 
 </div>
 
@@ -290,395 +290,395 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/ethereum_ELT_pipeline"><b>Jb-Analytics/ethereum&#95;ELT&#95;pipeline</b></a><br><sub>A production-ready Ethereum data platform designed for high-throughput blockchain analytics. It ingests Parquet data fr…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/snowflake-dbt-tpch-medallion"><b>Jb-Analytics/snowflake-dbt-tpch-medallion</b></a><br><sub>End-to-end dbt project on Snowflake using TPC-H data. Implementing Medallion Architecture (Bronze, Silver, Gold) with d…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/jsrdescamps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsrdescamps/jpalette"><b>jsrdescamps/jpalette</b></a><br><sub>A small javascript library to generate a color palette.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Klere-Pitak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klere-Pitak/www"><b>Klere-Pitak/www</b></a><br><sub>Frise chronologique de la Martinique</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/kodzukye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodzukye/Seeds-of-Success-Godot"><b>kodzukye/Seeds-of-Success-Godot</b></a><br><sub>A hybrid farming simulation and tower defense game built with Godot 4.4.1. Rebuild your community after destruction by…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/LaTeamPrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaTeamPrep/The_Warthog_ECU"><b>LaTeamPrep/The&#95;Warthog&#95;ECU</b></a><br><sub>DIY after market ECU based on Speeduino &amp; TunerStudio compatible!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/MaslowCorporation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaslowCorporation/ArduinoGPTHex"><b>MaslowCorporation/ArduinoGPTHex</b></a><br><sub>A Arduino HEX Uploader for Android devices.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/mattari97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattari97/space-tourism-astro"><b>mattari97/space-tourism-astro</b></a><br><sub>Frontend Mentor Challenge &#124; Space tourism multi-page website &#124; Astro</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/my_django_tweaks"><b>ricard33/my&#95;django&#95;tweaks</b></a><br><sub>A collection of various tools used to improve django and django rest framework developments</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/Creer-moteur-recherche-full-text"><b>webmonster-community/Creer-moteur-recherche-full-text</b></a><br><sub>Comment créer un moteur de recherche</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/Guide-Mise-en-ligne"><b>webmonster-community/Guide-Mise-en-ligne</b></a><br><sub>Checklist des choses à faire pour une mise en ligne de projet web.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/head-generator"><b>webmonster-community/head-generator</b></a><br><sub>PHP class that generates an optimized &lt;head&gt; tag for search engine optimization (SEO)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/signalk-chiplog"><b>ricard33/signalk-chiplog</b></a><br><sub>An automated nautical logbook for Signal K.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/barbaracoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbaracoding/cours"><b>barbaracoding/cours</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/PrismVox"><b>blazux/PrismVox</b></a><br><sub>Open-source AI receptionist for your SIP phone system. Answer calls, search your knowledge base, transfer callers, and…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Calvindevelopinghere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calvindevelopinghere/Javascript-Audio-Analyser-Bars"><b>Calvindevelopinghere/Javascript-Audio-Analyser-Bars</b></a><br><sub>a basic animation of javascript html5 audio analyser bars in the browser</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/crazybuddharadio20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crazybuddharadio20/Crazy-Buddha-Radio-2.0"><b>crazybuddharadio20/Crazy-Buddha-Radio-2.0</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/driver"><b>diasjorge/driver</b></a><br><sub>A driver for your Passengers. Alternative to Passenger Preference Pane. Works on both Mac OS X and Linux</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/docVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docVoid/geoip-api-service"><b>docVoid/geoip-api-service</b></a><br><sub>Get GeoIP information with an API call</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/glefait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glefait/CVE-2023-25355-25356"><b>glefait/CVE-2023-25355-25356</b></a><br><sub>CVE-2023-25355 and CVE-2023-25356 with automated service reload</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/glefait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glefait/docker-nginx-geoip"><b>glefait/docker-nginx-geoip</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/optimal-system.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/optimal-system/motorVid28"><b>optimal-system/motorVid28</b></a><br><sub>Control a VID28 step motor connected directly to a Raspberry Pico with a microPython program.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/pyleglise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pyleglise/date-picker"><b>pyleglise/date-picker</b></a><br><sub>Simple date picker component nextjs compatible</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/vevedh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vevedh/mailnotifier"><b>vevedh/mailnotifier</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/yannou788.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yannou788/High-Availability-Cluster---DBRB-9---HeartBeat"><b>yannou788/High-Availability-Cluster---DBRB-9---HeartBeat</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/anthony-nosibor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthony-nosibor/LvClaude"><b>anthony-nosibor/LvClaude</b></a><br><sub>lettre de voiture généré par claude firebase ai</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/bcsirt"><b>bcsirt/bcsirt</b></a><br><sub>My personal repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/bettimes"><b>bcsirt/bettimes</b></a><br><sub>Bettimes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/ContactManager"><b>bcsirt/ContactManager</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/Dinosaures"><b>bcsirt/Dinosaures</b></a><br><sub>Site php dinosaures</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/EMS"><b>bcsirt/EMS</b></a><br><sub>Employee Management System</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/gti"><b>bcsirt/gti</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/Landing-page-Run"><b>bcsirt/Landing-page-Run</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/monblog"><b>bcsirt/monblog</b></a><br><sub>Création d&#39;un blog en Java et Angular</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/n3wiki"><b>bcsirt/n3wiki</b></a><br><sub>N3wiki</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/onepage"><b>bcsirt/onepage</b></a><br><sub>Création d&#39;un site web onepage</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/serverapp"><b>bcsirt/serverapp</b></a><br><sub>Front of ServerManager application</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/bcsirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcsirt/Snake-game"><b>bcsirt/Snake-game</b></a><br><sub>Snake game JavaScript</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/ims-lrf"><b>blazux/ims-lrf</b></a><br><sub>LRF server for IMS networks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/bolom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolom/UAG"><b>bolom/UAG</b></a><br><sub>Archive UAG - Histoire</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/cimiacybersecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cimiacybersecurity/CIMIA-OS-Baseline"><b>cimiacybersecurity/CIMIA-OS-Baseline</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/bashing-time"><b>diasjorge/bashing-time</b></a><br><sub>Talk for the Barcelona on Rails group about bash</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/bcnonrails-docker-talk"><b>diasjorge/bcnonrails-docker-talk</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/drupistrano"><b>diasjorge/drupistrano</b></a><br><sub>Capistrano Recipes for Drupal</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/mrdias-osx-apps"><b>diasjorge/mrdias-osx-apps</b></a><br><sub>Chef cookbook for osx apps</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/pair-programming-slides"><b>diasjorge/pair-programming-slides</b></a><br><sub>Slides for Talk on Madrid.rb</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/pylint-pmd"><b>diasjorge/pylint-pmd</b></a><br><sub>Generate PMD reports from pylint</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/serverless-codecamp"><b>diasjorge/serverless-codecamp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Djouko972.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Djouko972/Djouko972"><b>Djouko972/Djouko972</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/docVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docVoid/baas"><b>docVoid/baas</b></a><br><sub>Bible as a Service</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/docVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docVoid/offline-imposter-app"><b>docVoid/offline-imposter-app</b></a><br><sub>A simple offline game for groups where players try to find the imposter among them.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/docVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docVoid/OpenLiQ"><b>docVoid/OpenLiQ</b></a><br><sub>Real-time Quiz Game Platform.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/docVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docVoid/Single-Sign-On"><b>docVoid/Single-Sign-On</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/fabwice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabwice/docker-duniter-ts"><b>fabwice/docker-duniter-ts</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/freepiment.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freepiment/Piment-Css-Website"><b>freepiment/Piment-Css-Website</b></a><br><sub>Website form Piment CSS micro framework</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/glefait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glefait/public-data"><b>glefait/public-data</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/ethereum_ELT_pipeline"><b>Jb-Analytics/ethereum&#95;ELT&#95;pipeline</b></a><br><sub>A production-ready Ethereum data platform designed for high-throughput blockchain analytics. It ingests Parquet data fr…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -734,22 +734,22 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 19 | ████████ | 41 | #10 <a href="https://github.com/MaslowCorporation/GTA-VICE-CITY-VR">MaslowCorporation/GTA-VICE-CITY-VR</a> |
 | Ruby | 13 | █████▌ | 112 | #2 <a href="https://github.com/diasjorge/redmine-cli">diasjorge/redmine-cli</a> |
-| Python | 12 | █████ | 589 | #1 <a href="https://github.com/blazux/qwen3.8-Flash-DGX">blazux/qwen3.8-Flash-DGX</a> |
+| Python | 12 | █████ | 590 | #1 <a href="https://github.com/blazux/qwen3.8-Flash-DGX">blazux/qwen3.8-Flash-DGX</a> |
 | JavaScript | 11 | ████▋ | 18 | #19 <a href="https://github.com/b1nj/userscripts">b1nj/userscripts</a> |
 | Go | 7 | ███ | 38 | #7 <a href="https://github.com/blazux/prism">blazux/prism</a> |
 | HTML | 7 | ███ | 28 | #4 <a href="https://github.com/b1nj/b1njTimeline">b1nj/b1njTimeline</a> |
 | TypeScript | 6 | ██▌ | 34 | #6 <a href="https://github.com/esrid/colorterm">esrid/colorterm</a> |
 | PHP | 6 | ██▌ | 33 | #3 <a href="https://github.com/thetispro/laravel5-setting">thetispro/laravel5-setting</a> |
-| Java | 4 | █▋ | 5 | #44 <a href="https://github.com/MaslowCorporation/ArduinoGPTHex">MaslowCorporation/ArduinoGPTHex</a> |
+| Java | 4 | █▋ | 5 | #45 <a href="https://github.com/MaslowCorporation/ArduinoGPTHex">MaslowCorporation/ArduinoGPTHex</a> |
 | Emacs Lisp | 3 | █▎ | 26 | #11 <a href="https://github.com/diasjorge/emacs-load-env-vars">diasjorge/emacs-load-env-vars</a> |
 | CSS | 3 | █▎ | 15 | #8 <a href="https://github.com/freepiment/Piment-Css">freepiment/Piment-Css</a> |
 | Shell | 2 | ▉ | 3 | #33 <a href="https://github.com/blazux/omz-theme">blazux/omz-theme</a> |
-| Dockerfile | 2 | ▉ | 2 | #58 <a href="https://github.com/glefait/docker-nginx-geoip">glefait/docker-nginx-geoip</a> |
-| Astro | 1 | ▍ | 2 | #45 <a href="https://github.com/mattari97/space-tourism-astro">mattari97/space-tourism-astro</a> |
-| GDScript | 1 | ▍ | 2 | #42 <a href="https://github.com/kodzukye/Seeds-of-Success-Godot">kodzukye/Seeds-of-Success-Godot</a> |
-| C++ | 1 | ▍ | 1 | #88 <a href="https://github.com/docVoid/offline-imposter-app">docVoid/offline-imposter-app</a> |
-| Jinja | 1 | ▍ | 1 | #78 <a href="https://github.com/cimiacybersecurity/CIMIA-OS-Baseline">cimiacybersecurity/CIMIA-OS-Baseline</a> |
-| TeX | 1 | ▍ | 1 | #87 <a href="https://github.com/docVoid/baas">docVoid/baas</a> |
+| Dockerfile | 2 | ▉ | 2 | #59 <a href="https://github.com/glefait/docker-nginx-geoip">glefait/docker-nginx-geoip</a> |
+| Astro | 1 | ▍ | 2 | #46 <a href="https://github.com/mattari97/space-tourism-astro">mattari97/space-tourism-astro</a> |
+| GDScript | 1 | ▍ | 2 | #43 <a href="https://github.com/kodzukye/Seeds-of-Success-Godot">kodzukye/Seeds-of-Success-Godot</a> |
+| C++ | 1 | ▍ | 1 | #89 <a href="https://github.com/docVoid/offline-imposter-app">docVoid/offline-imposter-app</a> |
+| Jinja | 1 | ▍ | 1 | #79 <a href="https://github.com/cimiacybersecurity/CIMIA-OS-Baseline">cimiacybersecurity/CIMIA-OS-Baseline</a> |
+| TeX | 1 | ▍ | 1 | #88 <a href="https://github.com/docVoid/baas">docVoid/baas</a> |
 
 </details>
 

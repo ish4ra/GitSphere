@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,14 +242,14 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mgilangjanuar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgilangjanuar/teledrive"><b>mgilangjanuar/teledrive</b></a> <sub>archived</sub><br><sub>The Google Drive/OneDrive/etc alternative using Telegram API</sub></td>
-<td align="right"><b>2,035</b></td>
-<td align="right">895</td>
+<td align="right"><b>2,038</b></td>
+<td align="right">894</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,030</b></td>
+<td align="right"><b>2,035</b></td>
 <td align="right">416</td>
 <td>Python</td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
 <td align="right"><b>1,983</b></td>
-<td align="right">1,398</td>
+<td align="right">1,408</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -270,36 +270,36 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/refactory-id.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refactory-id/bootstrap-markdown"><b>refactory-id/bootstrap-markdown</b></a><br><sub>Bootstrap plugin for markdown editing</sub></td>
-<td align="right"><b>1,970</b></td>
+<td align="right"><b>1,969</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ctrlplusb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctrlplusb/react-sizeme"><b>ctrlplusb/react-sizeme</b></a><br><sub>Make your React Components aware of their width and height!</sub></td>
-<td align="right"><b>1,956</b></td>
+<td align="right"><b>1,955</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/guardian-cli"><b>zakirkun/guardian-cli</b></a><br><sub>Guardian is a production-ready AI-powered penetration testing automation CLI tool that leverages Google Gemini and Lang…</sub></td>
-<td align="right"><b>1,952</b></td>
+<td align="right"><b>1,953</b></td>
 <td align="right">380</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,944</b></td>
-<td align="right">215</td>
+<td align="right"><b>1,947</b></td>
+<td align="right">216</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
-<td align="right"><b>1,935</b></td>
-<td align="right">147</td>
+<td align="right"><b>1,937</b></td>
+<td align="right">149</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,893</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Aslam97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslam97/minimal-tiptap"><b>Aslam97/minimal-tiptap</b></a><br><sub>Minimal Tiptap Editor</sub></td>
-<td align="right"><b>1,799</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
@@ -368,15 +368,15 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/harsxv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harsxv/tinystatus"><b>harsxv/tinystatus</b></a><br><sub>Tiny status page generated by a Python script</sub></td>
-<td align="right"><b>1,588</b></td>
+<td align="right"><b>1,587</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/crlfuzz"><b>dwisiswant0/crlfuzz</b></a><br><sub>A fast tool to scan CRLF vulnerability written in Go</sub></td>
-<td align="right"><b>1,582</b></td>
-<td align="right">143</td>
+<td align="right"><b>1,583</b></td>
+<td align="right">144</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -389,15 +389,15 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/MadeBaruna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadeBaruna/paimon-moe"><b>MadeBaruna/paimon-moe</b></a><br><sub>Your best Genshin Impact companion! Help you plan what to farm with ascension calculator and database. Also track your…</sub></td>
-<td align="right"><b>1,544</b></td>
-<td align="right">278</td>
+<td align="right"><b>1,543</b></td>
+<td align="right">280</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stegripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stegripe/rawon"><b>stegripe/rawon</b></a><br><sub>A simple powerful Discord music (multi-)bot built to fulfill your production desires. Easy to use, with no coding requi…</sub></td>
-<td align="right"><b>1,533</b></td>
-<td align="right">1,619</td>
+<td align="right"><b>1,534</b></td>
+<td align="right">1,618</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -411,13 +411,13 @@
 <td align="right">56</td>
 <td><img src="https://github.com/hendisantika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendisantika/List-All-Programming-Telegram-Group"><b>hendisantika/List-All-Programming-Telegram-Group</b></a><br><sub>List of All Programming Telegram Group</sub></td>
 <td align="right"><b>1,496</b></td>
-<td align="right">362</td>
+<td align="right">360</td>
 <td>Crystal</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/dikiaap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dikiaap/dotfiles"><b>dikiaap/dotfiles</b></a><br><sub>Get ready for dotfiles. Contains i3, i3blocks, rofi, dunst, picom, vim, tmux, and zsh.</sub></td>
-<td align="right"><b>1,486</b></td>
+<td align="right"><b>1,488</b></td>
 <td align="right">172</td>
 <td>Shell</td>
 </tr>

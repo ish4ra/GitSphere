@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,57 +318,57 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
+<td align="right"><b>2,056</b></td>
+<td align="right">419</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/mezonai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mezonai/mezon"><b>mezonai/mezon</b></a><br><sub>Mezon is a new way to communicate with your team. It&#39;s faster, better organized, better for WFH.</sub></td>
-<td align="right"><b>2,051</b></td>
+<td align="right"><b>2,050</b></td>
 <td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,047</b></td>
-<td align="right">416</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">45</td>
-<td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
-<td align="right"><b>1,988</b></td>
-<td align="right">741</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>1,971</b></td>
-<td align="right">108</td>
+<td align="right"><b>1,996</b></td>
+<td align="right">109</td>
 <td>Kotlin</td>
 </tr>
 <tr>
+<td align="right">46</td>
+<td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
+<td align="right"><b>1,989</b></td>
+<td align="right">743</td>
+<td>Java</td>
+</tr>
+<tr>
 <td align="right">47</td>
+<td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
+<td align="right"><b>1,892</b></td>
+<td align="right">439</td>
+<td>PLpgSQL</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/angular-vietnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angular-vietnam/100-days-of-angular"><b>angular-vietnam/100-days-of-angular</b></a><br><sub>Series độc quyền cung cấp bởi thành viên của Angular Vietnam về các chủ đề liên quan tới Angular trong vòng 100 ngày.</sub></td>
 <td align="right"><b>1,889</b></td>
 <td align="right">774</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
-<td align="right"><b>1,888</b></td>
-<td align="right">439</td>
-<td>PLpgSQL</td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><img src="https://github.com/tungbq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tungbq/devops-basics"><b>tungbq/devops-basics</b></a><br><sub>🚀 Practical and document place for DevOps toolchain</sub></td>
-<td align="right"><b>1,875</b></td>
+<td align="right"><b>1,877</b></td>
 <td align="right">215</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_shimmer"><b>hnvn/flutter&#95;shimmer</b></a><br><sub>A package provides an easy way to add shimmer effect in Flutter project</sub></td>
-<td align="right"><b>1,861</b></td>
+<td align="right"><b>1,860</b></td>
 <td align="right">204</td>
 <td>Dart</td>
 </tr>
@@ -382,15 +382,15 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/kombai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kombai/freewall"><b>kombai/freewall</b></a><br><sub>Freewall is a cross-browser and responsive jQuery plugin to help you create grid, image and masonry layouts for desktop…</sub></td>
-<td align="right"><b>1,831</b></td>
-<td align="right">362</td>
+<td align="right"><b>1,832</b></td>
+<td align="right">363</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/undertheseanlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/undertheseanlp/underthesea"><b>undertheseanlp/underthesea</b></a><br><sub>Underthesea - AI Assistant</sub></td>
-<td align="right"><b>1,828</b></td>
-<td align="right">311</td>
+<td align="right"><b>1,831</b></td>
+<td align="right">310</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -402,30 +402,30 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
+<td align="right"><b>1,794</b></td>
+<td align="right">198</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/kirevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirevdokimov/Unity-UI-Rounded-Corners"><b>kirevdokimov/Unity-UI-Rounded-Corners</b></a><br><sub>These components and shaders allow you to add rounded corners to UI elements!</sub></td>
 <td align="right"><b>1,763</b></td>
 <td align="right">149</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
-<td align="right"><b>1,761</b></td>
-<td align="right">192</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">57</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
-<td align="right"><b>1,717</b></td>
-<td align="right">237</td>
+<td align="right"><b>1,731</b></td>
+<td align="right">236</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
-<td align="right"><b>1,669</b></td>
-<td align="right">251</td>
+<td align="right"><b>1,670</b></td>
+<td align="right">252</td>
 <td>—</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lelinhtinh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lelinhtinh/de4js"><b>lelinhtinh/de4js</b></a> <sub>archived</sub><br><sub>JavaScript Deobfuscator and Unpacker</sub></td>
-<td align="right"><b>1,579</b></td>
-<td align="right">364</td>
+<td align="right"><b>1,578</b></td>
+<td align="right">363</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -459,22 +459,22 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nduckmink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nduckmink/arkon"><b>nduckmink/arkon</b></a><br><sub>Arkon: Enterprise AI Knowledge Hub &amp; MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access po…</sub></td>
-<td align="right"><b>1,541</b></td>
-<td align="right">306</td>
+<td align="right"><b>1,542</b></td>
+<td align="right">307</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
-<td align="right"><b>1,513</b></td>
-<td align="right">118</td>
+<td><img src="https://github.com/serwist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serwist/serwist"><b>serwist/serwist</b></a><br><sub>A Swiss Army knife for service workers.</sub></td>
+<td align="right"><b>1,514</b></td>
+<td align="right">40</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/serwist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serwist/serwist"><b>serwist/serwist</b></a><br><sub>A Swiss Army knife for service workers.</sub></td>
-<td align="right"><b>1,513</b></td>
-<td align="right">40</td>
+<td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
+<td align="right"><b>1,512</b></td>
+<td align="right">119</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | TeX | 1 | ▌ | 14k | #6 <a href="https://github.com/tuhdo/os01">tuhdo/os01</a> |
 | SCSS | 1 | ▌ | 2.5k | #33 <a href="https://github.com/khang-nd/7.css">khang-nd/7.css</a> |
 | Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
-| PLpgSQL | 1 | ▌ | 1.9k | #48 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
+| PLpgSQL | 1 | ▌ | 1.9k | #47 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
 | Elixir | 1 | ▌ | 1.1k | #91 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
 | Svelte | 1 | ▌ | 1.0k | #96 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
 

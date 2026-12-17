@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1077,17 +1077,17 @@
 | 435 | [Zeno Popovici](https://github.com/zenopopovici) <sub>&#64;zenopopovici</sub> | **55** | 3 | <sub>Sibiu, Romania</sub> |
 | 436 | [Horațiu Mlendea](https://github.com/hmlendea) <sub>&#64;hmlendea</sub> | **54** | 218 | <sub>Romania 🇷🇴</sub> |
 | 437 | [Ovidiu (Ovi)](https://github.com/ovidiubute) <sub>&#64;ovidiubute</sub> | **54** | 79 | <sub>Bucharest, Romania</sub> |
-| 438 | [Ciprian Redinciuc](https://github.com/cyupa) <sub>&#64;cyupa</sub> | **54** | 66 | <sub>Iasi, Romania</sub> |
-| 439 | [Teodor Vecerdi](https://github.com/TeodorVecerdi) <sub>&#64;TeodorVecerdi</sub> | **54** | 63 | <sub>Brasov, Romania</sub> |
-| 440 | [Traian Florin Șerbănuță](https://github.com/traiansf) <sub>&#64;traiansf</sub> | **54** | 50 | <sub>Romania</sub> |
-| 441 | [Paul Catinean](https://github.com/PCatinean) <sub>&#64;PCatinean</sub> | **54** | 31 | <sub>Romania - Bucharest</sub> |
-| 442 | [Alexandru Guzinschi](https://github.com/vimishor) <sub>&#64;vimishor</sub> | **54** | 26 | <sub>Romania</sub> |
-| 443 | [Andrei](https://github.com/andreeib) <sub>&#64;andreeib</sub> | **54** | 23 | <sub>Romania</sub> |
-| 444 | [AndreiDuma](https://github.com/AndreiDuma) <sub>&#64;AndreiDuma</sub> | **54** | 5 | <sub>Romania</sub> |
-| 445 | [Raoul](https://github.com/raoulmoise) <sub>&#64;raoulmoise</sub> | **54** | 4 | <sub>Romania</sub> |
-| 446 | [Sabin Marcu](https://github.com/sabinmarcu) <sub>&#64;sabinmarcu</sub> | **53** | 185 | <sub>Bucharest, Romania</sub> |
-| 447 | [Andrei Cacio](https://github.com/andrei-cacio) <sub>&#64;andrei-cacio</sub> | **53** | 97 | <sub>Cluj-Napoca, Romania</sub> |
-| 448 | [Spiry](https://github.com/SPIRY-RO) <sub>&#64;SPIRY-RO</sub> | **53** | 77 | <sub>Romania</sub> |
+| 438 | [Teodor Vecerdi](https://github.com/TeodorVecerdi) <sub>&#64;TeodorVecerdi</sub> | **54** | 63 | <sub>Brasov, Romania</sub> |
+| 439 | [Traian Florin Șerbănuță](https://github.com/traiansf) <sub>&#64;traiansf</sub> | **54** | 50 | <sub>Romania</sub> |
+| 440 | [Paul Catinean](https://github.com/PCatinean) <sub>&#64;PCatinean</sub> | **54** | 31 | <sub>Romania - Bucharest</sub> |
+| 441 | [Alexandru Guzinschi](https://github.com/vimishor) <sub>&#64;vimishor</sub> | **54** | 26 | <sub>Romania</sub> |
+| 442 | [Andrei](https://github.com/andreeib) <sub>&#64;andreeib</sub> | **54** | 23 | <sub>Romania</sub> |
+| 443 | [AndreiDuma](https://github.com/AndreiDuma) <sub>&#64;AndreiDuma</sub> | **54** | 5 | <sub>Romania</sub> |
+| 444 | [Raoul](https://github.com/raoulmoise) <sub>&#64;raoulmoise</sub> | **54** | 4 | <sub>Romania</sub> |
+| 445 | [Sabin Marcu](https://github.com/sabinmarcu) <sub>&#64;sabinmarcu</sub> | **53** | 185 | <sub>Bucharest, Romania</sub> |
+| 446 | [Andrei Cacio](https://github.com/andrei-cacio) <sub>&#64;andrei-cacio</sub> | **53** | 97 | <sub>Cluj-Napoca, Romania</sub> |
+| 447 | [Spiry](https://github.com/SPIRY-RO) <sub>&#64;SPIRY-RO</sub> | **53** | 77 | <sub>Romania</sub> |
+| 448 | [Ciprian Redinciuc](https://github.com/cyupa) <sub>&#64;cyupa</sub> | **53** | 66 | <sub>Iasi, Romania</sub> |
 | 449 | [Alexandra Mihaela Bledea](https://github.com/AlexandraBledea) <sub>&#64;AlexandraBledea</sub> | **53** | 59 | <sub>Cluj-Napoca, Cluj, Romania</sub> |
 | 450 | [igdev](https://github.com/igdev0) <sub>&#64;igdev0</sub> | **53** | 47 | <sub>Romania</sub> |
 | 451 | [Calin Don](https://github.com/calind) <sub>&#64;calind</sub> | **53** | 37 | <sub>Timisoara, Romania</sub> |
@@ -1338,7 +1338,7 @@
 | 688 | [Andrei Vasilescu](https://github.com/vasyop) <sub>&#64;vasyop</sub> | **37** | 3 | <sub>Bucharest</sub> |
 | 689 | [Horea Popa](https://github.com/horeapopa) <sub>&#64;horeapopa</sub> | **37** | 0 | <sub>Romania</sub> |
 | 690 | [Marius Fersigan](https://github.com/algunion) <sub>&#64;algunion</sub> | **36** | 89 | <sub>Romania</sub> |
-| 691 | [Mihai Balint](https://github.com/MihaiBalint) <sub>&#64;MihaiBalint</sub> | **36** | 79 | <sub>Timisoara, Romania</sub> |
+| 691 | [Mihai Balint](https://github.com/MihaiBalint) <sub>&#64;MihaiBalint</sub> | **36** | 80 | <sub>Timisoara, Romania</sub> |
 | 692 | [Ștefan Suciu](https://github.com/stefansbv) <sub>&#64;stefansbv</sub> | **36** | 72 | <sub>Romania</sub> |
 | 693 | [Bogdan Cristea](https://github.com/cristeab) <sub>&#64;cristeab</sub> | **36** | 66 | <sub>Bucharest, Romania</sub> |
 | 694 | [Octavian Regatun](https://github.com/octavian-regatun) <sub>&#64;octavian-regatun</sub> | **36** | 56 | <sub>Iasi, Romania</sub> |

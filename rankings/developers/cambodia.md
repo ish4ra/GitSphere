@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -848,7 +848,7 @@
 | 214 | [Sobothty](https://github.com/Sobothty) <sub>&#64;Sobothty</sub> | **19** | 89 | <sub>Cambodia</sub> |
 | 215 | [Ramy](https://github.com/Remy2404) <sub>&#64;Remy2404</sub> | **19** | 82 | <sub>cambodia</sub> |
 | 216 | [Rin Sanom](https://github.com/RinSanom) <sub>&#64;RinSanom</sub> | **19** | 70 | <sub>Cambodia</sub> |
-| 217 | [Lu Channarak](https://github.com/NarakCODE) <sub>&#64;NarakCODE</sub> | **19** | 63 | <sub>Phnom Penh, Cambodia</sub> |
+| 217 | [Lu Channarak](https://github.com/NarakCODE) <sub>&#64;NarakCODE</sub> | **19** | 64 | <sub>Phnom Penh, Cambodia</sub> |
 | 218 | [Yut](https://github.com/NDarayut) <sub>&#64;NDarayut</sub> | **19** | 50 | <sub>Cambodia</sub> |
 | 219 | [Tadashi Hamada](https://github.com/Hengborann-Moul) <sub>&#64;Hengborann-Moul</sub> | **19** | 48 | <sub>Cambodia</sub> |
 | 220 | [Nel Sokchhunly](https://github.com/Nel-sokchhunly) <sub>&#64;Nel-sokchhunly</sub> | **19** | 40 | <sub>Cambodia</sub> |
@@ -877,7 +877,7 @@
 | 243 | [Piset Heang](https://github.com/iamcombo) <sub>&#64;iamcombo</sub> | **17** | 91 | <sub>Phnom Penh, Cambodia</sub> |
 | 244 | [DenSovan](https://github.com/Densovan) <sub>&#64;Densovan</sub> | **17** | 83 | <sub>Phnom Penh, Cambodia</sub> |
 | 245 | [HeroSony](https://github.com/HeroSony) <sub>&#64;HeroSony</sub> | **17** | 82 | <sub>Cambodia</sub> |
-| 246 | [Dita Rector](https://github.com/cod-itor) <sub>&#64;cod-itor</sub> | **17** | 64 | <sub>Phnom Penh, Cambodia</sub> |
+| 246 | [Dita Rector](https://github.com/cod-itor) <sub>&#64;cod-itor</sub> | **17** | 65 | <sub>Phnom Penh, Cambodia</sub> |
 | 247 | [Thulasi Rajan P](https://github.com/itsgeniuS) <sub>&#64;itsgeniuS</sub> | **17** | 63 | <sub>Cambodia</sub> |
 | 248 | [Siveing](https://github.com/siveing) <sub>&#64;siveing</sub> | **17** | 54 | <sub>Cambodia</sub> |
 | 249 | [តេ អេស អិន](https://github.com/Tsn168) <sub>&#64;Tsn168</sub> | **17** | 54 | <sub>Cambodia</sub> |

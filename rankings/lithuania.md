@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,43 +109,43 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-patterns"><b>mkobuolys/flutter-design-patterns</b></a><br><sub>Flutter Design Patterns application</sub></td>
-<td align="right"><b>1,842</b></td>
+<td align="right"><b>1,841</b></td>
 <td align="right">368</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/glsl-optimizer"><b>aras-p/glsl-optimizer</b></a><br><sub>GLSL optimizer based on Mesa&#39;s GLSL compiler. Originally developed for Unity purposes.</sub></td>
-<td align="right"><b>1,806</b></td>
-<td align="right">433</td>
+<td align="right"><b>1,807</b></td>
+<td align="right">434</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nosurf"><b>justinas/nosurf</b></a><br><sub>CSRF protection middleware for Go.</sub></td>
-<td align="right"><b>1,758</b></td>
+<td align="right"><b>1,757</b></td>
 <td align="right">135</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
-<td align="right"><b>1,739</b></td>
-<td align="right">270</td>
+<td align="right"><b>1,745</b></td>
+<td align="right">271</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,633</b></td>
-<td align="right">376</td>
+<td align="right"><b>1,635</b></td>
+<td align="right">377</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Almantask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almantask/CSharp-From-Zero-To-Hero"><b>Almantask/CSharp-From-Zero-To-Hero</b></a><br><sub>C# boot camp</sub></td>
 <td align="right"><b>1,572</b></td>
-<td align="right">559</td>
+<td align="right">558</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | TypeScript | 14 | ████████ | 16k | #3 <a href="https://github.com/ArnasDon/wacrm">ArnasDon/wacrm</a> |
 | PHP | 11 | ██████▎ | 9.7k | #10 <a href="https://github.com/DarkaOnLine/L5-Swagger">DarkaOnLine/L5-Swagger</a> |
 | C++ | 9 | █████▏ | 7.0k | #19 <a href="https://github.com/p12tic/libsimdpp">p12tic/libsimdpp</a> |
-| Java | 7 | ████ | 5.9k | #17 <a href="https://github.com/rkkr/simple-keyboard">rkkr/simple-keyboard</a> |
+| Java | 7 | ████ | 6.0k | #17 <a href="https://github.com/rkkr/simple-keyboard">rkkr/simple-keyboard</a> |
 | Python | 7 | ████ | 4.5k | #23 <a href="https://github.com/ivelum/djangoql">ivelum/djangoql</a> |
 | Go | 6 | ███▍ | 14k | #2 <a href="https://github.com/DATA-DOG/go-sqlmock">DATA-DOG/go-sqlmock</a> |
 | JavaScript | 6 | ███▍ | 5.2k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |

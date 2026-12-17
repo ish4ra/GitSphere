@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">9</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/ScriptHUBofficial"><img src="https://avatars.githubusercontent.com/u/106864876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptHUBofficial"><b>Script HUB</b></a><br><sub>&#64;ScriptHUBofficial</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">53</td>
 <td><sub>Cyprus , Limassol</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">9</td>
-<td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -822,9 +822,9 @@
 | 188 | [Andrey Surzhikov](https://github.com/Surzhikov) <sub>&#64;Surzhikov</sub> | **45** | 12 | <sub>Cyprus, Paphos</sub> |
 | 189 | [Christos Hadjioannou](https://github.com/ChrisXioannou) <sub>&#64;ChrisXioannou</sub> | **45** | 8 | <sub>Nicosia,Cyprus</sub> |
 | 190 | [Behnood Eghbali](https://github.com/behnood-eghbali) <sub>&#64;behnood-eghbali</sub> | **44** | 197 | <sub>Nicosia, Cyprus</sub> |
-| 191 | [Mustafa Guner](https://github.com/mustafa-guner) <sub>&#64;mustafa-guner</sub> | **44** | 46 | <sub>Aglantzia, Cyprus</sub> |
-| 192 | [Demetris Ierokipides](https://github.com/Ntemis) <sub>&#64;Ntemis</sub> | **44** | 29 | <sub>Limassol, Cyprus</sub> |
-| 193 | [Sergei Golishnikov](https://github.com/sergeymild) <sub>&#64;sergeymild</sub> | **43** | 132 | <sub>Cyprus</sub> |
+| 191 | [Demetris Ierokipides](https://github.com/Ntemis) <sub>&#64;Ntemis</sub> | **44** | 29 | <sub>Limassol, Cyprus</sub> |
+| 192 | [Sergei Golishnikov](https://github.com/sergeymild) <sub>&#64;sergeymild</sub> | **43** | 132 | <sub>Cyprus</sub> |
+| 193 | [Mustafa Guner](https://github.com/mustafa-guner) <sub>&#64;mustafa-guner</sub> | **43** | 46 | <sub>Aglantzia, Cyprus</sub> |
 | 194 | [Maksim Danilchenko](https://github.com/maximdanilchenko) <sub>&#64;maximdanilchenko</sub> | **43** | 42 | <sub>Limassol, Cyprus</sub> |
 | 195 | [Emad](https://github.com/Emadram) <sub>&#64;Emadram</sub> | **43** | 36 | <sub>Cyprus</sub> |
 | 196 | [MoonsDust](https://github.com/MoonsDusts) <sub>&#64;MoonsDusts</sub> | **43** | 27 | <sub>Cyprus</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,674 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,676 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

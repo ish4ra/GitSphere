@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Z4nzu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z4nzu/hackingtool"><b>Z4nzu/hackingtool</b></a><br><sub>ALL IN ONE Hacking Tool For Hackers</sub></td>
-<td align="right"><b>82,687</b></td>
-<td align="right">9,333</td>
+<td align="right"><b>82,755</b></td>
+<td align="right">9,337</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/anuraghazra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraghazra/github-readme-stats"><b>anuraghazra/github-readme-stats</b></a><br><sub>:zap: Dynamically generated stats for your github readmes</sub></td>
-<td align="right"><b>79,841</b></td>
-<td align="right">38,339</td>
+<td align="right"><b>79,845</b></td>
+<td align="right">38,349</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kovidgoyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovidgoyal/kitty"><b>kovidgoyal/kitty</b></a><br><sub>If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.</sub></td>
-<td align="right"><b>36,169</b></td>
-<td align="right">1,663</td>
+<td align="right"><b>36,120</b></td>
+<td align="right">1,665</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/iampawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iampawan/FlutterExampleApps"><b>iampawan/FlutterExampleApps</b></a><br><sub>&#91;Example APPS&#93; Basic Flutter apps, for flutter devs.</sub></td>
-<td align="right"><b>21,487</b></td>
+<td align="right"><b>21,486</b></td>
 <td align="right">3,745</td>
 <td>Dart</td>
 </tr>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/s0md3v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s0md3v/XSStrike"><b>s0md3v/XSStrike</b></a><br><sub>Most advanced XSS scanner.</sub></td>
-<td align="right"><b>15,312</b></td>
-<td align="right">2,102</td>
+<td align="right"><b>15,324</b></td>
+<td align="right">2,107</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/amitshekhariitbhu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amitshekhariitbhu/android-interview-questions"><b>amitshekhariitbhu/android-interview-questions</b></a><br><sub>Your Cheat Sheet For Android Interview - Android Interview Questions and Answers</sub></td>
-<td align="right"><b>12,361</b></td>
+<td align="right"><b>12,362</b></td>
 <td align="right">2,374</td>
 <td>Java</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/adi1090x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adi1090x/rofi"><b>adi1090x/rofi</b></a><br><sub>A huge collection of Rofi based custom Applets, Launchers &amp; Powermenus.</sub></td>
-<td align="right"><b>8,864</b></td>
+<td align="right"><b>8,867</b></td>
 <td align="right">402</td>
 <td>Shell</td>
 </tr>

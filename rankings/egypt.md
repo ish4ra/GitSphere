@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,28 +186,28 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/gaitco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaitco/quran-database"><b>gaitco/quran-database</b></a><br><sub>A complete, structured Quran database — verses, translations and metadata, free for any project.</sub></td>
-<td align="right"><b>1,960</b></td>
+<td align="right"><b>1,963</b></td>
 <td align="right">337</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/once-for-all"><b>mit-han-lab/once-for-all</b></a><br><sub>&#91;ICLR 2020&#93; Once for All: Train One Network and Specialize it for Efficient Deployment</sub></td>
-<td align="right"><b>1,954</b></td>
+<td align="right"><b>1,953</b></td>
 <td align="right">344</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/ahegazy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahegazy0/linux-basics-for-hackers-notes"><b>ahegazy0/linux-basics-for-hackers-notes</b></a><br><sub>A structured course built from personal study notes of the book Linux Basics for Hackers by OccupyTheWeb.</sub></td>
-<td align="right"><b>1,946</b></td>
-<td align="right">167</td>
+<td align="right"><b>1,948</b></td>
+<td align="right">166</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Abdelrhman-AK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelrhman-AK/WinPaletter"><b>Abdelrhman-AK/WinPaletter</b></a><br><sub>Advanced Windows Appearance Editor</sub></td>
-<td align="right"><b>1,931</b></td>
+<td align="right"><b>1,932</b></td>
 <td align="right">71</td>
 <td>C#</td>
 </tr>
@@ -228,21 +228,21 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
-<td align="right"><b>1,767</b></td>
-<td align="right">2,374</td>
+<td align="right"><b>1,768</b></td>
+<td align="right">2,380</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/smoothquant"><b>mit-han-lab/smoothquant</b></a><br><sub>&#91;ICML 2023&#93; SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models</sub></td>
-<td align="right"><b>1,707</b></td>
+<td align="right"><b>1,705</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchquantum"><b>mit-han-lab/torchquantum</b></a><br><sub>A PyTorch-based framework for Quantum Classical Simulation, Quantum Machine Learning, Quantum Neural Networks, Paramete…</sub></td>
-<td align="right"><b>1,687</b></td>
+<td align="right"><b>1,689</b></td>
 <td align="right">265</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchsparse"><b>mit-han-lab/torchsparse</b></a><br><sub>&#91;MICRO&#39;23, MLSys&#39;22&#93; TorchSparse: Efficient Training and Inference Framework for Sparse Convolution on GPUs.</sub></td>
-<td align="right"><b>1,477</b></td>
+<td align="right"><b>1,476</b></td>
 <td align="right">191</td>
 <td>Cuda</td>
 </tr>
@@ -737,7 +737,7 @@
 | JavaScript | 8 | █▊ | 11k | #9 <a href="https://github.com/TarekRaafat/autoComplete.js">TarekRaafat/autoComplete.js</a> |
 | TypeScript | 8 | █▊ | 9.1k | #17 <a href="https://github.com/moazbuilds/CodeMachine-CLI">moazbuilds/CodeMachine-CLI</a> |
 | C++ | 7 | █▌ | 16k | #5 <a href="https://github.com/moudey/Shell">moudey/Shell</a> |
-| Jupyter Notebook | 6 | █▎ | 6.3k | #32 <a href="https://github.com/mit-han-lab/torchquantum">mit-han-lab/torchquantum</a> |
+| Jupyter Notebook | 6 | █▎ | 6.4k | #32 <a href="https://github.com/mit-han-lab/torchquantum">mit-han-lab/torchquantum</a> |
 | C# | 5 | █▏ | 17k | #3 <a href="https://github.com/dodyg/practical-aspnetcore">dodyg/practical-aspnetcore</a> |
 | HTML | 4 | ▉ | 8.6k | #6 <a href="https://github.com/AhmadIbrahiim/Website-downloader">AhmadIbrahiim/Website-downloader</a> |
 | Java | 4 | ▉ | 5.5k | #18 <a href="https://github.com/AhmadElsagheer/Competitive-programming-library">AhmadElsagheer/Competitive-programming-…</a> |

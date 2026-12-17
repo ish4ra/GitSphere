@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/odrotbohm"><img src="https://avatars.githubusercontent.com/u/128577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odrotbohm"><b>Oliver Drotbohm</b></a><br><sub>&#64;odrotbohm</sub></td>
-<td align="right"><b>4,052</b></td>
+<td align="right"><b>4,053</b></td>
 <td align="right">132</td>
 <td><sub>Dresden, Germany</sub></td>
 </tr>
@@ -1242,8 +1242,8 @@
 | 592 | [Sebastian Raff](https://github.com/hobbyquaker) <sub>&#64;hobbyquaker</sub> | **526** | 269 | <sub>Stuttgart, Germany</sub> |
 | 593 | [Oliver Kopp](https://github.com/koppor) <sub>&#64;koppor</sub> | **525** | 555 | <sub>Germany</sub> |
 | 594 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **525** | 355 | <sub>Germany</sub> |
-| 595 | [Nuh Koca](https://github.com/nuhkoca) <sub>&#64;nuhkoca</sub> | **524** | 132 | <sub>Berlin, Germany</sub> |
-| 596 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **524** | 68 | <sub>Berlin</sub> |
+| 595 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **525** | 68 | <sub>Berlin</sub> |
+| 596 | [Nuh Koca](https://github.com/nuhkoca) <sub>&#64;nuhkoca</sub> | **524** | 132 | <sub>Berlin, Germany</sub> |
 | 597 | [Frank Bültge](https://github.com/bueltge) <sub>&#64;bueltge</sub> | **523** | 102 | <sub>Earth, Europe, Germany, Jena, S…</sub> |
 | 598 | [Reini Urban](https://github.com/rurban) <sub>&#64;rurban</sub> | **522** | 454 | <sub>Dresden, Germany</sub> |
 | 599 | [Tobias Pfeiffer](https://github.com/PragTob) <sub>&#64;PragTob</sub> | **520** | 235 | <sub>Berlin</sub> |
@@ -1271,8 +1271,8 @@
 | 621 | [Simone Amorim](https://github.com/simoneas02) <sub>&#64;simoneas02</sub> | **506** | 52 | <sub>Berlin-Germany</sub> |
 | 622 | [Simon](https://github.com/SimonDanisch) <sub>&#64;SimonDanisch</sub> | **505** | 283 | <sub>Berlin</sub> |
 | 623 | [Barış Güler](https://github.com/hwclass) <sub>&#64;hwclass</sub> | **504** | 190 | <sub>Berlin</sub> |
-| 624 | [Victoria Brekenfeld](https://github.com/Drakulix) <sub>&#64;Drakulix</sub> | **503** | 68 | <sub>Berlin</sub> |
-| 625 | [Florian Euchner](https://github.com/Jeija) <sub>&#64;Jeija</sub> | **502** | 79 | <sub>Nürtingen, Germany</sub> |
+| 624 | [Florian Euchner](https://github.com/Jeija) <sub>&#64;Jeija</sub> | **504** | 79 | <sub>Nürtingen, Germany</sub> |
+| 625 | [Victoria Brekenfeld](https://github.com/Drakulix) <sub>&#64;Drakulix</sub> | **503** | 68 | <sub>Berlin</sub> |
 | 626 | [Xaymar](https://github.com/Xaymar) <sub>&#64;Xaymar</sub> | **500** | 76 | <sub>Germany</sub> |
 | 627 | [Ethan Frey](https://github.com/ethanfrey) <sub>&#64;ethanfrey</sub> | **500** | 70 | <sub>Berlin, Germany</sub> |
 | 628 | [Shahriar Shahrabi](https://github.com/IRCSS) <sub>&#64;IRCSS</sub> | **500** | 43 | <sub>Berlin</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,078 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,101 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

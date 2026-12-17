@@ -496,7 +496,7 @@
 <td><img src="https://github.com/Pineapple-Dev-s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pineapple-Dev-s/oxidefox"><b>Pineapple-Dev-s/oxidefox</b></a><br><sub>Ultra-fast Rust + Gecko developer browser built for AI agents, vibe-coding, and deep web inspection.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>Rust</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 20 | ████████ | 46 | #5 <a href="https://github.com/LBreda/costituzione">LBreda/costituzione</a> |
+| JavaScript | 14 | █████▋ | 32 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
 | Python | 13 | █████▎ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
-| JavaScript | 13 | █████▎ | 31 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
 | PHP | 8 | ███▎ | 135 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
 | HTML | 5 | ██ | 3 | #43 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
-| Rust | 4 | █▋ | 5 | #23 <a href="https://github.com/Cosmic-Stars-Team/rebound-rs">Cosmic-Stars-Team/rebound-rs</a> |
 | C | 4 | █▋ | 4 | #24 <a href="https://github.com/Czuowuek-SOS/C-RidEdid">Czuowuek-SOS/C-RidEdid</a> |
 | C++ | 4 | █▋ | 2 | #46 <a href="https://github.com/Czuowuek-SOS/Arcflux">Czuowuek-SOS/Arcflux</a> |
+| Rust | 3 | █▎ | 4 | #23 <a href="https://github.com/Cosmic-Stars-Team/rebound-rs">Cosmic-Stars-Team/rebound-rs</a> |
 | TeX | 3 | █▎ | 4 | #22 <a href="https://github.com/LBreda/libretto-matrimonio">LBreda/libretto-matrimonio</a> |
 | TypeScript | 3 | █▎ | 4 | #19 <a href="https://github.com/Ventexx/rovyl-custom">Ventexx/rovyl-custom</a> |
 | C# | 3 | █▎ | 1 | #61 <a href="https://github.com/JumperLiu/Catalog-V1">JumperLiu/Catalog-V1</a> |

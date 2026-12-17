@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/PenguinMiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PenguinMiaou/awesome-claude-code-plugins"><b>PenguinMiaou/awesome-claude-code-plugins</b></a><br><sub>A curated, categorized directory of Claude Code plugins — with one-line install commands and community ratings.</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>—</td>
 </tr>
 <tr>

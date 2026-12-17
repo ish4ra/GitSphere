@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 260</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,45 +542,45 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafadev"><b>Christopher A. Flores</b></a><br><sub>&#64;cafadev</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">33</td>
-<td><sub>Tegucigalpa, Francisco Morazán, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/tommysvs"><img src="https://avatars.githubusercontent.com/u/13562412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommysvs"><b>Tommy Vega</b></a><br><sub>&#64;tommysvs</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">28</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/LuisValladaresC"><img src="https://avatars.githubusercontent.com/u/46798812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisValladaresC"><b>Luis Valladares</b></a><br><sub>&#64;LuisValladaresC</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/jamc96"><img src="https://avatars.githubusercontent.com/u/6460557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamc96"><b>Jose Mejia</b></a><br><sub>&#64;jamc96</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">99</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/danielzelayadev"><img src="https://avatars.githubusercontent.com/u/7264984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielzelayadev"><b>Daniel Zelaya</b></a><br><sub>&#64;danielzelayadev</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">53</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/hondusite"><img src="https://avatars.githubusercontent.com/u/44927996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hondusite"><b>German Solórzano</b></a><br><sub>&#64;hondusite</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">41</td>
 <td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/cafadev"><img src="https://avatars.githubusercontent.com/u/20230228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafadev"><b>Christopher A. Flores</b></a><br><sub>&#64;cafadev</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">33</td>
+<td><sub>Tegucigalpa, Francisco Morazán, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

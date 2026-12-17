@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;513k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;513k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
 
 </div>
 
@@ -564,44 +564,44 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/francoismassart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francoismassart/eslint-plugin-tailwindcss"><b>francoismassart/eslint-plugin-tailwindcss</b></a><br><sub>ESLint plugin for Tailwind CSS usage</sub></td>
-<td align="right"><b>2,069</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">117</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/imagehash"><b>jenssegers/imagehash</b></a><br><sub>🌄 Perceptual image hashing for PHP</sub></td>
-<td align="right"><b>2,059</b></td>
+<td align="right"><b>2,058</b></td>
 <td align="right">172</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/tcoopman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcoopman/image-webpack-loader"><b>tcoopman/image-webpack-loader</b></a> <sub>archived</sub><br><sub>Image loader module for webpack</sub></td>
-<td align="right"><b>2,007</b></td>
+<td align="right"><b>2,006</b></td>
 <td align="right">125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
+<td align="right"><b>1,984</b></td>
+<td align="right">139</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/neodev.nvim"><b>folke/neodev.nvim</b></a> <sub>archived</sub><br><sub>💻 Neovim setup for init.lua and plugin development with full signature help, docs and completion for the nvim lua API.</sub></td>
-<td align="right"><b>1,982</b></td>
+<td align="right"><b>1,981</b></td>
 <td align="right">47</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/AndrewRadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewRadev/splitjoin.vim"><b>AndrewRadev/splitjoin.vim</b></a><br><sub>Switch between single-line and multiline forms of code</sub></td>
 <td align="right"><b>1,974</b></td>
 <td align="right">91</td>
 <td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
-<td align="right"><b>1,973</b></td>
-<td align="right">135</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -620,35 +620,35 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-dotnet"><b>itext/itext-dotnet</b></a><br><sub>iText for .NET is the .NET version of the iText library, formerly known as iTextSharp, which it replaces. iText represe…</sub></td>
-<td align="right"><b>1,941</b></td>
+<td align="right"><b>1,940</b></td>
 <td align="right">343</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/sleeyax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sleeyax/burp-awesome-tls"><b>sleeyax/burp-awesome-tls</b></a><br><sub>Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.</sub></td>
-<td align="right"><b>1,926</b></td>
-<td align="right">122</td>
+<td align="right"><b>1,927</b></td>
+<td align="right">123</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-collection-macros"><b>spatie/laravel-collection-macros</b></a><br><sub>A set of useful Laravel collection macros</sub></td>
-<td align="right"><b>1,912</b></td>
-<td align="right">141</td>
+<td align="right"><b>1,911</b></td>
+<td align="right">142</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/TimefoldAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimefoldAI/timefold-solver"><b>TimefoldAI/timefold-solver</b></a><br><sub>The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, em…</sub></td>
-<td align="right"><b>1,903</b></td>
+<td align="right"><b>1,904</b></td>
 <td align="right">247</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/corelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corelan/mona"><b>corelan/mona</b></a> <sub>archived</sub><br><sub>Corelan Repository for mona.py</sub></td>
-<td align="right"><b>1,899</b></td>
+<td align="right"><b>1,903</b></td>
 <td align="right">602</td>
 <td>Python</td>
 </tr>
@@ -662,14 +662,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/kubb-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubb-labs/kubb"><b>kubb-labs/kubb</b></a><br><sub>🧡 Turn your API spec into type-safe code. Generate TypeScript types, API clients, hooks, validators and mocks from a s…</sub></td>
-<td align="right"><b>1,878</b></td>
+<td align="right"><b>1,879</b></td>
 <td align="right">153</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
-<td align="right"><b>1,868</b></td>
+<td align="right"><b>1,869</b></td>
 <td align="right">103</td>
 <td>—</td>
 </tr>
@@ -689,37 +689,37 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/RemiFM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9"><b>RemiFM/USB-LiDAR-VL53L9</b></a><br><sub>USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) &amp; 6-axis IMU</sub></td>
+<td align="right"><b>1,818</b></td>
+<td align="right">160</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-data"><b>spatie/laravel-data</b></a><br><sub>Powerful data objects for Laravel</sub></td>
 <td align="right"><b>1,803</b></td>
 <td align="right">300</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/belgattitude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belgattitude/nextjs-monorepo-example"><b>belgattitude/nextjs-monorepo-example</b></a><br><sub>Collection of monorepo tips &amp; tricks</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,799</b></td>
 <td align="right">226</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/date"><b>jenssegers/date</b></a><br><sub>🗓 A library to help you work with dates in multiple languages, based on Carbon.</sub></td>
 <td align="right"><b>1,794</b></td>
 <td align="right">248</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/intika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intika/Librefox"><b>intika/Librefox</b></a><br><sub>Librefox: Firefox with privacy enhancements</sub></td>
 <td align="right"><b>1,785</b></td>
 <td align="right">85</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Savjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Savjee/SavjeeCoin"><b>Savjee/SavjeeCoin</b></a><br><sub>A simple blockchain in Javascript. For educational purposes only.</sub></td>
-<td align="right"><b>1,772</b></td>
-<td align="right">732</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -735,7 +735,7 @@
 | PHP | 28 | ████████ | 101k | #5 <a href="https://github.com/spatie/laravel-permission">spatie/laravel-permission</a> |
 | Python | 11 | ███▏ | 139k | #1 <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning">CorentinJ/Real-Time-Voice-Cloning</a> |
 | Lua | 11 | ███▏ | 74k | #4 <a href="https://github.com/folke/lazy.nvim">folke/lazy.nvim</a> |
-| JavaScript | 10 | ██▉ | 36k | #13 <a href="https://github.com/RobinHerbots/Inputmask">RobinHerbots/Inputmask</a> |
+| JavaScript | 9 | ██▋ | 35k | #13 <a href="https://github.com/RobinHerbots/Inputmask">RobinHerbots/Inputmask</a> |
 | TypeScript | 8 | ██▎ | 22k | #21 <a href="https://github.com/useplunk/plunk">useplunk/plunk</a> |
 | Java | 6 | █▊ | 17k | #37 <a href="https://github.com/Athou/commafeed">Athou/commafeed</a> |
 | Go | 4 | █▏ | 32k | #3 <a href="https://github.com/JanDeDobbeleer/oh-my-posh">JanDeDobbeleer/oh-my-posh</a> |
@@ -744,6 +744,7 @@
 | C# | 3 | ▉ | 7.7k | #50 <a href="https://github.com/IgnaceMaes/MaterialSkin">IgnaceMaes/MaterialSkin</a> |
 | C++ | 2 | ▋ | 11k | #10 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | Swift | 2 | ▋ | 5.8k | #45 <a href="https://github.com/nicoverbruggen/phpmon">nicoverbruggen/phpmon</a> |
+| C | 2 | ▋ | 3.7k | #94 <a href="https://github.com/emweb/wt">emweb/wt</a> |
 | Jupyter Notebook | 1 | ▎ | 12k | #6 <a href="https://github.com/NielsRogge/Transformers-Tutorials">NielsRogge/Transformers-Tutorials</a> |
 | PowerShell | 1 | ▎ | 5.2k | #23 <a href="https://github.com/JanDeDobbeleer/oh-my-posh2">JanDeDobbeleer/oh-my-posh2</a> |
 | Kotlin | 1 | ▎ | 4.3k | #28 <a href="https://github.com/jarnedemeulemeester/findroid">jarnedemeulemeester/findroid</a> |
@@ -751,8 +752,7 @@
 | Stylus | 1 | ▎ | 3.5k | #41 <a href="https://github.com/probberechts/hexo-theme-cactus">probberechts/hexo-theme-cactus</a> |
 | Ruby | 1 | ▎ | 3.1k | #49 <a href="https://github.com/nathanvda/cocoon">nathanvda/cocoon</a> |
 | CSS | 1 | ▎ | 2.3k | #67 <a href="https://github.com/fniessen/org-html-themes">fniessen/org-html-themes</a> |
-| Vim Script | 1 | ▎ | 2.0k | #82 <a href="https://github.com/AndrewRadev/splitjoin.vim">AndrewRadev/splitjoin.vim</a> |
-| C | 1 | ▎ | 1.9k | #94 <a href="https://github.com/emweb/wt">emweb/wt</a> |
+| Vim Script | 1 | ▎ | 2.0k | #83 <a href="https://github.com/AndrewRadev/splitjoin.vim">AndrewRadev/splitjoin.vim</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,772 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,785 stars; 150 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;606k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;606k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
 
 </div>
 
@@ -619,23 +619,23 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/fantoccini"><b>jonhoo/fantoccini</b></a><br><sub>A high-level API for programmatically interacting with web pages through WebDriver.</sub></td>
-<td align="right"><b>2,041</b></td>
-<td align="right">137</td>
-<td>Rust</td>
+<td><img src="https://github.com/JackHack96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JackHack96/EasyEffects-Presets"><b>JackHack96/EasyEffects-Presets</b></a><br><sub>Collection of PulseEffects presets</sub></td>
+<td align="right"><b>2,044</b></td>
+<td align="right">147</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/JackHack96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JackHack96/EasyEffects-Presets"><b>JackHack96/EasyEffects-Presets</b></a><br><sub>Collection of PulseEffects presets</sub></td>
-<td align="right"><b>2,039</b></td>
-<td align="right">147</td>
-<td>Shell</td>
+<td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/fantoccini"><b>jonhoo/fantoccini</b></a><br><sub>A high-level API for programmatically interacting with web pages through WebDriver.</sub></td>
+<td align="right"><b>2,040</b></td>
+<td align="right">137</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/DeepDiff"><b>onmyway133/DeepDiff</b></a> <sub>archived</sub><br><sub>🦀Amazingly incredible extraordinary lightning fast diffing in Swift</sub></td>
 <td align="right"><b>2,020</b></td>
-<td align="right">143</td>
+<td align="right">142</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -648,21 +648,21 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/kimjoar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimjoar/writings"><b>kimjoar/writings</b></a><br><sub>My blog posts</sub></td>
-<td align="right"><b>1,975</b></td>
+<td align="right"><b>1,976</b></td>
 <td align="right">114</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Themaister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Themaister/Granite"><b>Themaister/Granite</b></a><br><sub>My personal Vulkan renderer</sub></td>
-<td align="right"><b>1,972</b></td>
+<td align="right"><b>1,973</b></td>
 <td align="right">176</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/atmoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atmoz/sftp"><b>atmoz/sftp</b></a><br><sub>Securely share your files</sub></td>
-<td align="right"><b>1,923</b></td>
+<td align="right"><b>1,924</b></td>
 <td align="right">830</td>
 <td>Shell</td>
 </tr>
@@ -690,21 +690,21 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">115</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
-<td align="right"><b>1,759</b></td>
-<td align="right">106</td>
+<td align="right"><b>1,760</b></td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/magnars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magnars/dash.el"><b>magnars/dash.el</b></a><br><sub>A modern list library for Emacs</sub></td>
-<td align="right"><b>1,746</b></td>
+<td align="right"><b>1,748</b></td>
 <td align="right">138</td>
 <td>Emacs Lisp</td>
 </tr>

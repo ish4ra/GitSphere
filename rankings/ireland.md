@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,28 +438,28 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/Keyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keyang/node-csvtojson"><b>Keyang/node-csvtojson</b></a><br><sub>Blazing fast and Comprehensive CSV Parser for Node.JS / Browser / Command Line.</sub></td>
-<td align="right"><b>2,029</b></td>
-<td align="right">268</td>
+<td align="right"><b>2,028</b></td>
+<td align="right">267</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/rbanffy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbanffy/3270font"><b>rbanffy/3270font</b></a><br><sub>A 3270 font in a modern format</sub></td>
-<td align="right"><b>2,024</b></td>
+<td align="right"><b>2,026</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/mp3guy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mp3guy/ElasticFusion"><b>mp3guy/ElasticFusion</b></a><br><sub>Real-time dense visual SLAM system</sub></td>
-<td align="right"><b>1,931</b></td>
+<td align="right"><b>1,932</b></td>
 <td align="right">593</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/elk"><b>cesanta/elk</b></a><br><sub>A low footprint JavaScript engine for embedded systems</sub></td>
-<td align="right"><b>1,908</b></td>
+<td align="right"><b>1,906</b></td>
 <td align="right">99</td>
 <td>C</td>
 </tr>
@@ -473,28 +473,28 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/nearform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nearform/graphql-hooks"><b>nearform/graphql-hooks</b></a><br><sub>🎣 Minimal hooks-first GraphQL client</sub></td>
-<td align="right"><b>1,885</b></td>
+<td align="right"><b>1,884</b></td>
 <td align="right">89</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
-<td align="right"><b>1,856</b></td>
-<td align="right">1,094</td>
+<td align="right"><b>1,857</b></td>
+<td align="right">1,093</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
-<td align="right"><b>1,843</b></td>
-<td align="right">81</td>
+<td align="right"><b>1,851</b></td>
+<td align="right">82</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/12Knocksinna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12Knocksinna/Office365itpros"><b>12Knocksinna/Office365itpros</b></a><br><sub>PowerShell examples for articles published on https://office365itpros.com and https://practical365.com. See https://o36…</sub></td>
-<td align="right"><b>1,814</b></td>
+<td align="right"><b>1,817</b></td>
 <td align="right">672</td>
 <td>PowerShell</td>
 </tr>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/libxlsxwriter"><b>jmcnamara/libxlsxwriter</b></a><br><sub>A C library for creating Excel XLSX files.</sub></td>
-<td align="right"><b>1,768</b></td>
+<td align="right"><b>1,769</b></td>
 <td align="right">390</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/npgall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npgall/cqengine"><b>npgall/cqengine</b></a><br><sub>Ultra-fast SQL-like queries on Java collections</sub></td>
-<td align="right"><b>1,764</b></td>
+<td align="right"><b>1,765</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/himawaripy"><b>boramalper/himawaripy</b></a> <sub>archived</sub><br><sub>Set near-realtime picture of Earth as your desktop background</sub></td>
-<td align="right"><b>1,679</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">236</td>
 <td>Python</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/finnvoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finnvoor/yap"><b>finnvoor/yap</b></a><br><sub>🗣️ A CLI for on-device speech transcription using Speech.framework on macOS 26</sub></td>
-<td align="right"><b>1,645</b></td>
+<td align="right"><b>1,646</b></td>
 <td align="right">69</td>
 <td>Swift</td>
 </tr>
@@ -606,15 +606,15 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/mdibaiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdibaiee/awesome-lite-websites"><b>mdibaiee/awesome-lite-websites</b></a><br><sub>A list of awesome lightweight websites without all the bloat</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">53</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,476</b></td>
-<td align="right">110</td>
+<td align="right"><b>1,483</b></td>
+<td align="right">111</td>
 <td>C</td>
 </tr>
 <tr>

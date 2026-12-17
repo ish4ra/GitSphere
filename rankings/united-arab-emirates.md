@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
+<td align="right"><b>1,893</b></td>
+<td align="right">156</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/mpatacchiola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpatacchiola/deepgaze"><b>mpatacchiola/deepgaze</b></a><br><sub>Computer Vision library for human-computer interaction. It implements Head Pose and Gaze Direction Estimation Using Con…</sub></td>
 <td align="right"><b>1,892</b></td>
 <td align="right">478</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,879</b></td>
-<td align="right">155</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">29</td>

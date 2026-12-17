@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maciejczyzewski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejczyzewski/libchaos"><b>maciejczyzewski/libchaos</b></a><br><sub>Advanced library for randomization, hashing and statistical analysis (devoted to chaos machines). :microscope:</sub></td>
-<td align="right"><b>1,596</b></td>
-<td align="right">157</td>
+<td align="right"><b>1,595</b></td>
+<td align="right">156</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -221,15 +221,15 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/tomialagbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomialagbe/flutter_ui_challenges"><b>tomialagbe/flutter&#95;ui&#95;challenges</b></a><br><sub>Flutter UI Challenges</sub></td>
-<td align="right"><b>1,513</b></td>
+<td align="right"><b>1,512</b></td>
 <td align="right">280</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
-<td align="right"><b>1,502</b></td>
-<td align="right">194</td>
+<td align="right"><b>1,500</b></td>
+<td align="right">195</td>
 <td>TypeScript</td>
 </tr>
 <tr>

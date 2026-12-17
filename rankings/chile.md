@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Lord-Kamina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lord-Kamina/SwiftDefaultApps"><b>Lord-Kamina/SwiftDefaultApps</b></a><br><sub>Replacement for RCDefaultApps, written in Swift.</sub></td>
-<td align="right"><b>1,765</b></td>
+<td align="right"><b>1,766</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
-<td align="right"><b>1,634</b></td>
-<td align="right">239</td>
+<td align="right"><b>1,633</b></td>
+<td align="right">242</td>
 <td>JavaScript</td>
 </tr>
 <tr>

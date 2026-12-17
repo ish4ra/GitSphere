@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 363</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 370</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,21 +193,21 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>// A Shell // now with less bloat and more stuff!</sub></td>
-<td align="right"><b>2,066</b></td>
-<td align="right">123</td>
+<td align="right"><b>2,070</b></td>
+<td align="right">126</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,927</b></td>
-<td align="right">131</td>
+<td align="right"><b>1,929</b></td>
+<td align="right">133</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/seppo0010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seppo0010/rsedis"><b>seppo0010/rsedis</b></a><br><sub>Redis re-implemented in Rust.</sub></td>
-<td align="right"><b>1,807</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">116</td>
 <td>Rust</td>
 </tr>
@@ -222,13 +222,13 @@
 <td align="right">29</td>
 <td><img src="https://github.com/goncy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goncy/interview-challenges"><b>goncy/interview-challenges</b></a><br><sub>A set of interview challenges excercises</sub></td>
 <td align="right"><b>1,761</b></td>
-<td align="right">451</td>
+<td align="right">450</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,714</b></td>
+<td align="right"><b>1,719</b></td>
 <td align="right">34</td>
 <td>Lua</td>
 </tr>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Logic-less and semantic Mustache templates with Java</sub></td>
+<td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Handlebars templates for the JVM</sub></td>
 <td align="right"><b>1,564</b></td>
 <td align="right">403</td>
 <td>Java</td>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ax-Shell"><b>Axenide/Ax-Shell</b></a> <sub>archived</sub><br><sub>A hackable shell for Hyprland, powered by Fabric.</sub></td>
 <td align="right"><b>1,559</b></td>
-<td align="right">127</td>
+<td align="right">126</td>
 <td>Python</td>
 </tr>
 <tr>

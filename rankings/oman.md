@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/truthofmatthew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truthofmatthew/ronevis"><b>truthofmatthew/ronevis</b></a><br><sub>Ronvis is an Android app for photo text creation, specializing in Persian and Arabic font rendering. It offers custom f…</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">12</td>
 <td>C</td>
 </tr>
@@ -748,7 +748,7 @@
 | Rust | 2 | ▋ | 50 | #48 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | C++ | 1 | ▎ | 320 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▎ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
-| C | 1 | ▎ | 99 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
+| C | 1 | ▎ | 100 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▎ | 76 | #21 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▎ | 59 | #27 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
 | Tree-sitter Query | 1 | ▎ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
-<td align="right"><b>2,015</b></td>
+<td align="right"><b>2,016</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,856</b></td>
+<td align="right"><b>1,857</b></td>
 <td align="right">863</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/efemkay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efemkay/obsidian-modular-css-layout"><b>efemkay/obsidian-modular-css-layout</b></a><br><sub>CSS Layout hack for Obsidian.md</sub></td>
-<td align="right"><b>1,838</b></td>
+<td align="right"><b>1,840</b></td>
 <td align="right">100</td>
 <td>CSS</td>
 </tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/mesolitica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesolitica/NLP-Models-Tensorflow"><b>mesolitica/NLP-Models-Tensorflow</b></a> <sub>archived</sub><br><sub>Gathers machine learning and Tensorflow deep learning models for NLP problems, 1.13 &lt; Tensorflow &lt; 2.0</sub></td>
-<td align="right"><b>1,775</b></td>
-<td align="right">710</td>
+<td align="right"><b>1,776</b></td>
+<td align="right">709</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

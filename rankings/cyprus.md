@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;196k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;196k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -110,29 +110,29 @@
 <td align="right">13</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/ustreamer"><b>pikvm/ustreamer</b></a><br><sub>µStreamer - Lightweight and fast MJPEG-HTTP streamer</sub></td>
 <td align="right"><b>2,049</b></td>
-<td align="right">288</td>
+<td align="right">290</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,990</b></td>
+<td align="right"><b>1,994</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
-<td align="right"><b>1,822</b></td>
+<td align="right"><b>1,824</b></td>
 <td align="right">91</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
-<td align="right"><b>1,738</b></td>
+<td align="right"><b>1,739</b></td>
 <td align="right">253</td>
-<td>Swift</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/iamolegga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamolegga/nestjs-pino"><b>iamolegga/nestjs-pino</b></a><br><sub>Platform agnostic logger for NestJS based on Pino with REQUEST CONTEXT IN EVERY LOG</sub></td>
-<td align="right"><b>1,550</b></td>
+<td align="right"><b>1,551</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge"><b>centrifugal/centrifuge</b></a><br><sub>Real-time messaging library for Go. The simplest way to add feature-rich and scalable WebSocket support to your applica…</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">128</td>
 <td>Go</td>
 </tr>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by No language detected (13 repositories)</summary>
+<summary><b>23 languages</b> — led by No language detected (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 13 | ████████ | 38k | #3 <a href="https://github.com/zakirullin/cognitive-load">zakirullin/cognitive-load</a> |
+| JavaScript | 12 | ███████▍ | 33k | #2 <a href="https://github.com/zloirock/core-js">zloirock/core-js</a> |
 | Go | 11 | ██████▊ | 34k | #4 <a href="https://github.com/centrifugal/centrifugo">centrifugal/centrifugo</a> |
-| JavaScript | 11 | ██████▊ | 31k | #2 <a href="https://github.com/zloirock/core-js">zloirock/core-js</a> |
 | TypeScript | 9 | █████▌ | 49k | #1 <a href="https://github.com/AdguardTeam/AdGuardHome">AdguardTeam/AdGuardHome</a> |
 | Python | 9 | █████▌ | 5.8k | #26 <a href="https://github.com/TezRomacH/python-package-template">TezRomacH/python-package-template</a> |
 | Emacs Lisp | 7 | ████▎ | 4.8k | #25 <a href="https://github.com/dgutov/diff-hl">dgutov/diff-hl</a> |
@@ -749,7 +749,6 @@
 | Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
 | Jupyter Notebook | 2 | █▎ | 920 | #61 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
 | Shell | 2 | █▎ | 767 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
-| Swift | 1 | ▋ | 1.7k | #16 <a href="https://github.com/AdguardTeam/AdguardForiOS">AdguardTeam/AdguardForiOS</a> |
 | Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 578 | #51 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 474 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |

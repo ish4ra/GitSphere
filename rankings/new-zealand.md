@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,50 +340,50 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/benhoyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benhoyt/goawk"><b>benhoyt/goawk</b></a><br><sub>A POSIX-compliant AWK interpreter written in Go, with CSV support</sub></td>
-<td align="right"><b>2,078</b></td>
+<td align="right"><b>2,079</b></td>
 <td align="right">113</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/brendon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendon/acts_as_list"><b>brendon/acts&#95;as&#95;list</b></a><br><sub>An ActiveRecord plugin for managing lists.</sub></td>
-<td align="right"><b>2,076</b></td>
+<td align="right"><b>2,077</b></td>
 <td align="right">358</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/ScenicFramework.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScenicFramework/scenic"><b>ScenicFramework/scenic</b></a><br><sub>Core Scenic library</sub></td>
-<td align="right"><b>2,061</b></td>
+<td align="right"><b>2,063</b></td>
 <td align="right">140</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/jsdecena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsdecena/laracom"><b>jsdecena/laracom</b></a><br><sub>Laravel FREE E-Commerce Software</sub></td>
-<td align="right"><b>2,039</b></td>
+<td align="right"><b>2,038</b></td>
 <td align="right">852</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/dominictarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominictarr/JSON.sh"><b>dominictarr/JSON.sh</b></a><br><sub>a pipeable JSON parser written in Bash</sub></td>
-<td align="right"><b>2,025</b></td>
+<td align="right"><b>2,024</b></td>
 <td align="right">264</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/severity1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/severity1/claude-code-prompt-improver"><b>severity1/claude-code-prompt-improver</b></a><br><sub>Intelligent prompt improver hook for Claude Code. Type vibes, ship precision.</sub></td>
-<td align="right"><b>1,980</b></td>
+<td align="right"><b>1,984</b></td>
 <td align="right">159</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/MEGAsync"><b>meganz/MEGAsync</b></a><br><sub>Easy automated syncing between your computers and your MEGA Cloud Drive</sub></td>
-<td align="right"><b>1,937</b></td>
-<td align="right">313</td>
+<td align="right"><b>1,941</b></td>
+<td align="right">314</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/android"><b>meganz/android</b></a><br><sub>MEGA Android App</sub></td>
-<td align="right"><b>1,919</b></td>
-<td align="right">409</td>
+<td align="right"><b>1,922</b></td>
+<td align="right">410</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -410,21 +410,21 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/yackermann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yackermann/awesome-webauthn"><b>yackermann/awesome-webauthn</b></a><br><sub>🔐 A curated list of awesome WebAuthn and Passkey resources</sub></td>
-<td align="right"><b>1,868</b></td>
+<td align="right"><b>1,867</b></td>
 <td align="right">159</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/jchanvfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchanvfx/NodeGraphQt"><b>jchanvfx/NodeGraphQt</b></a><br><sub>A node graph UI framework written in python using Qt.</sub></td>
-<td align="right"><b>1,851</b></td>
+<td align="right"><b>1,850</b></td>
 <td align="right">348</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/madeleineostoja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madeleineostoja/rucksack"><b>madeleineostoja/rucksack</b></a><br><sub>A little bag of CSS superpowers, built on PostCSS</sub></td>
-<td align="right"><b>1,816</b></td>
+<td align="right"><b>1,817</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/acaudwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acaudwell/Logstalgia"><b>acaudwell/Logstalgia</b></a><br><sub>replay or stream website access logs as a retro arcade game</sub></td>
 <td align="right"><b>1,807</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -446,20 +446,20 @@
 <td align="right">61</td>
 <td><img src="https://github.com/lukemurraynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukemurraynz/awesome-azure-architecture"><b>lukemurraynz/awesome-azure-architecture</b></a><br><sub>AWESOME-Azure-Architecture - https://aka.ms/AwesomeAzureArchitecture</sub></td>
 <td align="right"><b>1,741</b></td>
-<td align="right">366</td>
+<td align="right">367</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/jesselau76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesselau76/ebook-GPT-translator"><b>jesselau76/ebook-GPT-translator</b></a><br><sub>Enjoy reading with your favorite style.</sub></td>
-<td align="right"><b>1,737</b></td>
-<td align="right">204</td>
+<td align="right"><b>1,734</b></td>
+<td align="right">203</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Windos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Windos/BurntToast"><b>Windos/BurntToast</b></a> <sub>archived</sub><br><sub>Module for creating and displaying Toast Notifications on Microsoft Windows 10.</sub></td>
-<td align="right"><b>1,729</b></td>
+<td align="right"><b>1,727</b></td>
 <td align="right">125</td>
 <td>PowerShell</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/mikespook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikespook/gorbac"><b>mikespook/gorbac</b></a><br><sub>goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.</sub></td>
 <td align="right"><b>1,675</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -488,13 +488,13 @@
 <td align="right">67</td>
 <td><img src="https://github.com/avkonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avkonst/hookstate"><b>avkonst/hookstate</b></a><br><sub>The simple but very powerful and incredibly fast state management for React that is based on hooks</sub></td>
 <td align="right"><b>1,648</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,644</b></td>
+<td align="right"><b>1,647</b></td>
 <td align="right">164</td>
 <td>—</td>
 </tr>
@@ -502,27 +502,27 @@
 <td align="right">69</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
 <td align="right"><b>1,635</b></td>
-<td align="right">735</td>
+<td align="right">736</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/thenickdude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thenickdude/wacom-driver-fix"><b>thenickdude/wacom-driver-fix</b></a><br><sub>Fixes the Wacom Bamboo, Graphire, Intuos 1+2+3 and Cintiq 1st gen tablet drivers for macOS Catalina, Big Sur, Monterey…</sub></td>
-<td align="right"><b>1,620</b></td>
+<td align="right"><b>1,621</b></td>
 <td align="right">70</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/mwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwh/dragon"><b>mwh/dragon</b></a><br><sub>Drag and drop source/target for X</sub></td>
-<td align="right"><b>1,577</b></td>
+<td align="right"><b>1,576</b></td>
 <td align="right">51</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/yeungon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeungon/In-JavaScript-we-trust"><b>yeungon/In-JavaScript-we-trust</b></a><br><sub>Embrace JavaScript naturally and confidently with coding challenges crafted not only for beginners but for JavaScript l…</sub></td>
-<td align="right"><b>1,541</b></td>
+<td align="right"><b>1,540</b></td>
 <td align="right">313</td>
 <td>JavaScript</td>
 </tr>
@@ -535,29 +535,29 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/django-countries"><b>SmileyChris/django-countries</b></a><br><sub>A Django application that provides country choices for use with forms, flag icons static files, and a country field for…</sub></td>
+<td align="right"><b>1,528</b></td>
+<td align="right">297</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag</sub></td>
 <td align="right"><b>1,527</b></td>
 <td align="right">358</td>
 <td>ArkTS</td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/django-countries"><b>SmileyChris/django-countries</b></a><br><sub>A Django application that provides country choices for use with forms, flag icons static files, and a country field for…</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">298</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">76</td>
 <td><img src="https://github.com/hellodigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellodigua/code996-web"><b>hellodigua/code996-web</b></a> <sub>archived</sub><br><sub>code996 web端实现</sub></td>
-<td align="right"><b>1,526</b></td>
+<td align="right"><b>1,525</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
-<td align="right"><b>1,517</b></td>
+<td align="right"><b>1,520</b></td>
 <td align="right">165</td>
 <td>Ruby</td>
 </tr>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/denandz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denandz/sourcemapper"><b>denandz/sourcemapper</b></a><br><sub>Extract JavaScript source trees from Sourcemap files</sub></td>
-<td align="right"><b>1,476</b></td>
-<td align="right">145</td>
+<td align="right"><b>1,477</b></td>
+<td align="right">146</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Kotlin | 1 | ▋ | 1.9k | #54 <a href="https://github.com/meganz/android">meganz/android</a> |
 | PowerShell | 1 | ▋ | 1.7k | #63 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |
 | Makefile | 1 | ▋ | 1.6k | #70 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
-| ArkTS | 1 | ▋ | 1.5k | #74 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
+| ArkTS | 1 | ▋ | 1.5k | #75 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
 | Lua | 1 | ▋ | 1.4k | #82 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
 | Java | 1 | ▋ | 1.2k | #95 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
 | Solidity | 1 | ▋ | 1.2k | #99 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |

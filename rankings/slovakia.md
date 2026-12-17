@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/osx-re-101"><b>michalmalik/osx-re-101</b></a><br><sub>A collection of resources for OSX/iOS reverse engineering.</sub></td>
-<td align="right"><b>1,730</b></td>
+<td align="right"><b>1,731</b></td>
 <td align="right">242</td>
 <td>—</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
 <td align="right"><b>1,670</b></td>
-<td align="right">192</td>
+<td align="right">193</td>
 <td>—</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-File-Manager"><b>SimpleMobileTools/Simple-File-Manager</b></a><br><sub>Easy app for managing your files without ads, respecting your privacy &amp; security</sub></td>
-<td align="right"><b>1,583</b></td>
+<td align="right"><b>1,584</b></td>
 <td align="right">389</td>
 <td>Kotlin</td>
 </tr>

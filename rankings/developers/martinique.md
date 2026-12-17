@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>180</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;435 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>180</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;436 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
 
 </div>
 
@@ -220,44 +220,44 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">13</td>
+<td><sub>Martinique</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Artnforces"><img src="https://avatars.githubusercontent.com/u/2866191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artnforces"><b>SimpleFX</b></a><br><sub>&#64;Artnforces</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/mansfeny"><img src="https://avatars.githubusercontent.com/u/117489406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansfeny"><b>kreyogene</b></a><br><sub>&#64;mansfeny</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>martinique</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/jhonore"><img src="https://avatars.githubusercontent.com/u/18578614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonore"><b>Judes HONORE</b></a><br><sub>&#64;jhonore</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">45</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/ricard33"><img src="https://avatars.githubusercontent.com/u/1162576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard33"><b>Cédric RICARD</b></a><br><sub>&#64;ricard33</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">41</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/TCox972"><img src="https://avatars.githubusercontent.com/u/83649868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TCox972"><b>Jean-Jérôme</b></a><br><sub>&#64;TCox972</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">15</td>
-<td><sub>Martinique</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">13</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

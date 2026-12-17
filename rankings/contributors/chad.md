@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟡 337</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 154</sub> |
+| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟡 337</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 155</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>155</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–154
+### Ranks 101–155
 
 <details>
-<summary><b>Ranks 101–154</b></summary>
+<summary><b>Ranks 101–155</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -953,41 +953,42 @@
 | 117 | [Bemadji Arsene](https://github.com/Bemadji) <sub>&#64;Bemadji</sub> | **2** | 2 | 0 | 0 | 0 |
 | 118 | [Mahamat Ali Youssouf](https://github.com/mahamat-ali) <sub>&#64;mahamat-ali</sub> | **2** | 1 | 0 | 0 | 0 |
 | 119 | [Florian Ndjerie Marazi](https://github.com/fmarazi) <sub>&#64;fmarazi</sub> | **2** | 1 | 0 | 0 | 0 |
-| 120 | [OUSMANE YAYA](https://github.com/Oussamn) <sub>&#64;Oussamn</sub> | **2** | 1 | 0 | 0 | 0 |
-| 121 | [Abakar Abdoulaye Adam](https://github.com/kedela-del) <sub>&#64;kedela-del</sub> | **2** | 1 | 0 | 0 | 0 |
-| 122 | [Nguiramdara Emmanuel](https://github.com/emmanuelnguiramdara-droid) <sub>&#64;emmanuelnguiramdara-droid</sub> | **2** | 0 | 0 | 0 | 0 |
-| 123 | [Mahamat Adam Ibrahim](https://github.com/Mht-Adam) <sub>&#64;Mht-Adam</sub> | **2** | 0 | 0 | 0 | 0 |
-| 124 | [Mahamat Ali Youssouf](https://github.com/nouahlabs) <sub>&#64;nouahlabs</sub> | **2** | 0 | 0 | 0 | 0 |
-| 125 | [KOSSADI KLAMADJI CYRIL](https://github.com/2k-cyril) <sub>&#64;2k-cyril</sub> | **1** | 1 | 0 | 0 | 0 |
-| 126 | [Moukhtar Ben Ali](https://github.com/zepekenhio) <sub>&#64;zepekenhio</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Mahamat Hassane Itnene](https://github.com/DevItnene) <sub>&#64;DevItnene</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [th0mass](https://github.com/th-huese) <sub>&#64;th-huese</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [Nany?](https://github.com/Nankler) <sub>&#64;Nankler</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [wolframe](https://github.com/wol-framio) <sub>&#64;wol-framio</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [Davy Mahamat Belna](https://github.com/007Belna) <sub>&#64;007Belna</sub> | **1** | 0 | 0 | 0 | 0 |
-| 132 | [ABDOULAYE MAHAMAT](https://github.com/aabdoulayemahamat04-arch) <sub>&#64;aabdoulayemahamat04-arch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Abdelkhalid-Kadadé-bioinfo](https://github.com/abdelkhalidkadadebao-beep) <sub>&#64;abdelkhalidkadadebao-beep</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [ABAKAR ALI AGUID](https://github.com/Aguid87) <sub>&#64;Aguid87</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Ahmad Mahmoud Oumar Ngare](https://github.com/ahmadmahmoudoumar) <sub>&#64;ahmadmahmoudoumar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 136 | [Alkhassim](https://github.com/alkhassimking) <sub>&#64;alkhassimking</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [Ahmat hassane](https://github.com/amahaniahmathassane-creator) <sub>&#64;amahaniahmathassane-creator</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Chad Innovation](https://github.com/chadinnovation) <sub>&#64;chadinnovation</sub> | **1** | 0 | 0 | 0 | 0 |
-| 139 | [aigle-One](https://github.com/choromafils92) <sub>&#64;choromafils92</sub> | **1** | 0 | 0 | 0 | 0 |
-| 140 | [Génial Reounodji](https://github.com/genialreounodji60-blip) <sub>&#64;genialreounodji60-blip</sub> | **1** | 0 | 0 | 0 | 0 |
-| 141 | [Jeudi Mala](https://github.com/Jmala27) <sub>&#64;Jmala27</sub> | **1** | 0 | 0 | 0 | 0 |
-| 142 | [sloth](https://github.com/kairos1778) <sub>&#64;kairos1778</sub> | **1** | 0 | 0 | 0 | 0 |
-| 143 | [Adoum Francis Logamou](https://github.com/Lafman-2025) <sub>&#64;Lafman-2025</sub> | **1** | 0 | 0 | 0 | 0 |
-| 144 | [MAHAMAT](https://github.com/mahamatahmatoumar1995-cell) <sub>&#64;mahamatahmatoumar1995-cell</sub> | **1** | 0 | 0 | 0 | 0 |
-| 145 | [mahamatbrahimdjibrine](https://github.com/mahamatbrahimdjibrine) <sub>&#64;mahamatbrahimdjibrine</sub> | **1** | 0 | 0 | 0 | 0 |
-| 146 | [Manso Empire](https://github.com/mansoempire) <sub>&#64;mansoempire</sub> | **1** | 0 | 0 | 0 | 0 |
-| 147 | [MBC-235](https://github.com/martybabacisse-collab) <sub>&#64;martybabacisse-collab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 148 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **1** | 0 | 0 | 0 | 0 |
-| 149 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **1** | 0 | 0 | 0 | 0 |
-| 150 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **1** | 0 | 0 | 0 | 0 |
-| 154 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 120 | [Rondouba Rochto](https://github.com/Rondouba) <sub>&#64;Rondouba</sub> | **2** | 1 | 0 | 0 | 0 |
+| 121 | [OUSMANE YAYA](https://github.com/Oussamn) <sub>&#64;Oussamn</sub> | **2** | 1 | 0 | 0 | 0 |
+| 122 | [Abakar Abdoulaye Adam](https://github.com/kedela-del) <sub>&#64;kedela-del</sub> | **2** | 1 | 0 | 0 | 0 |
+| 123 | [Nguiramdara Emmanuel](https://github.com/emmanuelnguiramdara-droid) <sub>&#64;emmanuelnguiramdara-droid</sub> | **2** | 0 | 0 | 0 | 0 |
+| 124 | [Mahamat Adam Ibrahim](https://github.com/Mht-Adam) <sub>&#64;Mht-Adam</sub> | **2** | 0 | 0 | 0 | 0 |
+| 125 | [Mahamat Ali Youssouf](https://github.com/nouahlabs) <sub>&#64;nouahlabs</sub> | **2** | 0 | 0 | 0 | 0 |
+| 126 | [KOSSADI KLAMADJI CYRIL](https://github.com/2k-cyril) <sub>&#64;2k-cyril</sub> | **1** | 1 | 0 | 0 | 0 |
+| 127 | [Moukhtar Ben Ali](https://github.com/zepekenhio) <sub>&#64;zepekenhio</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [Mahamat Hassane Itnene](https://github.com/DevItnene) <sub>&#64;DevItnene</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [th0mass](https://github.com/th-huese) <sub>&#64;th-huese</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Nany?](https://github.com/Nankler) <sub>&#64;Nankler</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [wolframe](https://github.com/wol-framio) <sub>&#64;wol-framio</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [Davy Mahamat Belna](https://github.com/007Belna) <sub>&#64;007Belna</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [ABDOULAYE MAHAMAT](https://github.com/aabdoulayemahamat04-arch) <sub>&#64;aabdoulayemahamat04-arch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Abdelkhalid-Kadadé-bioinfo](https://github.com/abdelkhalidkadadebao-beep) <sub>&#64;abdelkhalidkadadebao-beep</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [ABAKAR ALI AGUID](https://github.com/Aguid87) <sub>&#64;Aguid87</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Ahmad Mahmoud Oumar Ngare](https://github.com/ahmadmahmoudoumar) <sub>&#64;ahmadmahmoudoumar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [Alkhassim](https://github.com/alkhassimking) <sub>&#64;alkhassimking</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [Ahmat hassane](https://github.com/amahaniahmathassane-creator) <sub>&#64;amahaniahmathassane-creator</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [Chad Innovation](https://github.com/chadinnovation) <sub>&#64;chadinnovation</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [aigle-One](https://github.com/choromafils92) <sub>&#64;choromafils92</sub> | **1** | 0 | 0 | 0 | 0 |
+| 141 | [Génial Reounodji](https://github.com/genialreounodji60-blip) <sub>&#64;genialreounodji60-blip</sub> | **1** | 0 | 0 | 0 | 0 |
+| 142 | [Jeudi Mala](https://github.com/Jmala27) <sub>&#64;Jmala27</sub> | **1** | 0 | 0 | 0 | 0 |
+| 143 | [sloth](https://github.com/kairos1778) <sub>&#64;kairos1778</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Adoum Francis Logamou](https://github.com/Lafman-2025) <sub>&#64;Lafman-2025</sub> | **1** | 0 | 0 | 0 | 0 |
+| 145 | [MAHAMAT](https://github.com/mahamatahmatoumar1995-cell) <sub>&#64;mahamatahmatoumar1995-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 146 | [mahamatbrahimdjibrine](https://github.com/mahamatbrahimdjibrine) <sub>&#64;mahamatbrahimdjibrine</sub> | **1** | 0 | 0 | 0 | 0 |
+| 147 | [Manso Empire](https://github.com/mansoempire) <sub>&#64;mansoempire</sub> | **1** | 0 | 0 | 0 | 0 |
+| 148 | [MBC-235](https://github.com/martybabacisse-collab) <sub>&#64;martybabacisse-collab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 149 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **1** | 0 | 0 | 0 | 0 |
+| 150 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **1** | 0 | 0 | 0 | 0 |
+| 151 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **1** | 0 | 0 | 0 | 0 |
+| 152 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **1** | 0 | 0 | 0 | 0 |
+| 155 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

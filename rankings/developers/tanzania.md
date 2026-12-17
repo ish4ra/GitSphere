@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/SamSpeedX"><img src="https://avatars.githubusercontent.com/u/109700174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSpeedX"><b>SAM OCHU</b></a><br><sub>&#64;SamSpeedX</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">86</td>
 <td><sub>Dodoma Tanzania</sub></td>
 </tr>
@@ -500,24 +500,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ngusadeep"><img src="https://avatars.githubusercontent.com/u/119796466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngusadeep"><b>Samwel Ngusa</b></a><br><sub>&#64;ngusadeep</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">55</td>
-<td><sub>Dar es salaam , Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/innocentmasuki"><img src="https://avatars.githubusercontent.com/u/40557241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmasuki"><b>Innocent Masuki</b></a><br><sub>&#64;innocentmasuki</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">40</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/mRanonyMousTZ"><img src="https://avatars.githubusercontent.com/u/38766899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mRanonyMousTZ"><b>mRanonyMousTZ</b></a><br><sub>&#64;mRanonyMousTZ</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">13</td>
 <td><sub>TANZANIA</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/ngusadeep"><img src="https://avatars.githubusercontent.com/u/119796466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngusadeep"><b>Samwel Ngusa</b></a><br><sub>&#64;ngusadeep</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">55</td>
+<td><sub>Dar es salaam , Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -751,12 +751,12 @@
 | 117 | [vincent laizer](https://github.com/vincent-laizer) <sub>&#64;vincent-laizer</sub> | **61** | 20 | <sub>Arusha, Tanzania</sub> |
 | 118 | [elineka](https://github.com/elineka) <sub>&#64;elineka</sub> | **61** | 14 | <sub>Tanzania</sub> |
 | 119 | [eDDie](https://github.com/eDDie-05) <sub>&#64;eDDie-05</sub> | **60** | 114 | <sub>Tanzania</sub> |
-| 120 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **60** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
-| 121 | [Drac Zihper](https://github.com/draczihper) <sub>&#64;draczihper</sub> | **59** | 59 | <sub>Tanzania</sub> |
-| 122 | [Super&#95;Mtiifu](https://github.com/mahmudhaji) <sub>&#64;mahmudhaji</sub> | **59** | 59 | <sub>Tunguu : Zanzibar-Tanzania</sub> |
-| 123 | [Karim](https://github.com/karimkawambwa) <sub>&#64;karimkawambwa</sub> | **59** | 53 | <sub>Bagamoyo, Tanzania</sub> |
-| 124 | [Gordon Nchy](https://github.com/gordonnchy) <sub>&#64;gordonnchy</sub> | **59** | 15 | <sub>Tanzania</sub> |
-| 125 | [Samweli Mwakisambwe](https://github.com/Samweli) <sub>&#64;Samweli</sub> | **58** | 90 | <sub>Dar es salaam, Tanzania</sub> |
+| 120 | [Drac Zihper](https://github.com/draczihper) <sub>&#64;draczihper</sub> | **59** | 59 | <sub>Tanzania</sub> |
+| 121 | [Super&#95;Mtiifu](https://github.com/mahmudhaji) <sub>&#64;mahmudhaji</sub> | **59** | 59 | <sub>Tunguu : Zanzibar-Tanzania</sub> |
+| 122 | [Karim](https://github.com/karimkawambwa) <sub>&#64;karimkawambwa</sub> | **59** | 53 | <sub>Bagamoyo, Tanzania</sub> |
+| 123 | [Gordon Nchy](https://github.com/gordonnchy) <sub>&#64;gordonnchy</sub> | **59** | 15 | <sub>Tanzania</sub> |
+| 124 | [Samweli Mwakisambwe](https://github.com/Samweli) <sub>&#64;Samweli</sub> | **58** | 90 | <sub>Dar es salaam, Tanzania</sub> |
+| 125 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **58** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
 | 126 | [WALTER KIMARO](https://github.com/jestrux) <sub>&#64;jestrux</sub> | **56** | 118 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 127 | [fridolinmpiza, Msc.](https://github.com/fmpiza) <sub>&#64;fmpiza</sub> | **56** | 91 | <sub>Tanzania</sub> |
 | 128 | [Fatma Nassib](https://github.com/fatma-nassib) <sub>&#64;fatma-nassib</sub> | **56** | 35 | <sub>Dar es Salaam, Tanzania</sub> |

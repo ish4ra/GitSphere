@@ -5,9 +5,9 @@
 "country": {"code":"CR","name":"Costa Rica","slug":"costa-rica"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1805,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1837,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjM0Mzg1MDM=","login":"Klerith","name":"Fernando Herrera","url":"https://github.com/Klerith","avatarUrl":"https://avatars.githubusercontent.com/u/3438503?s=80&v=4","followers":15664,"publicRepos":579,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":1,"id":"MDQ6VXNlcjM0Mzg1MDM=","login":"Klerith","name":"Fernando Herrera","url":"https://github.com/Klerith","avatarUrl":"https://avatars.githubusercontent.com/u/3438503?s=80&v=4","followers":15665,"publicRepos":579,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"U_kgDOCxYo9w","login":"glittercowboy","name":"TÂCHES","url":"https://github.com/glittercowboy","avatarUrl":"https://avatars.githubusercontent.com/u/186001655?s=80&v=4","followers":1288,"publicRepos":28,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":3,"id":"MDQ6VXNlcjMwMTY0NDQ3","login":"jorneycr","name":"Jorney Lopez","url":"https://github.com/jorneycr","avatarUrl":"https://avatars.githubusercontent.com/u/30164447?s=80&v=4","followers":767,"publicRepos":111,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"MDQ6VXNlcjM3OTA0","login":"tito","name":"Mathieu Virbel","url":"https://github.com/tito","avatarUrl":"https://avatars.githubusercontent.com/u/37904?s=80&v=4","followers":537,"publicRepos":132,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -133,7 +133,7 @@
   {"rank":124,"id":"MDQ6VXNlcjE0MDQyMzU2","login":"gabygarro","name":"Gaby Garro Abdykerimov","url":"https://github.com/gabygarro","avatarUrl":"https://avatars.githubusercontent.com/u/14042356?s=80&v=4","followers":43,"publicRepos":16,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":125,"id":"MDQ6VXNlcjYyOTkyOTc=","login":"paroque28","name":"Pablo Rodriguez","url":"https://github.com/paroque28","avatarUrl":"https://avatars.githubusercontent.com/u/6299297?s=80&v=4","followers":42,"publicRepos":112,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":126,"id":"MDQ6VXNlcjkwMTczMg==","login":"multiwebinc","name":"Mike Robinson","url":"https://github.com/multiwebinc","avatarUrl":"https://avatars.githubusercontent.com/u/901732?s=80&v=4","followers":42,"publicRepos":69,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":127,"id":"MDQ6VXNlcjk1MTEzMw==","login":"hybrisCole","name":"Alberto Cole","url":"https://github.com/hybrisCole","avatarUrl":"https://avatars.githubusercontent.com/u/951133?s=80&v=4","followers":42,"publicRepos":57,"location":"Osa, Puntarenas, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
+  {"rank":127,"id":"MDQ6VXNlcjk1MTEzMw==","login":"hybrisCole","name":"Alberto Cole","url":"https://github.com/hybrisCole","avatarUrl":"https://avatars.githubusercontent.com/u/951133?s=80&v=4","followers":42,"publicRepos":57,"location":"Osa, Puntarenas, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":128,"id":"MDQ6VXNlcjE4OTcwMQ==","login":"mem","name":"Marcelo Magallon","url":"https://github.com/mem","avatarUrl":"https://avatars.githubusercontent.com/u/189701?s=80&v=4","followers":42,"publicRepos":56,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":129,"id":"U_kgDOCfvGaQ","login":"oramirez13","name":"ORAMI","url":"https://github.com/oramirez13","avatarUrl":"https://avatars.githubusercontent.com/u/167495273?s=80&v=4","followers":42,"publicRepos":40,"location":"San José, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":130,"id":"MDQ6VXNlcjE1MjQ2MjA2","login":"kstaats","name":"Kai Staats","url":"https://github.com/kstaats","avatarUrl":"https://avatars.githubusercontent.com/u/15246206?s=80&v=4","followers":42,"location":"Cascabel, Arizona","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODdJM7w","login":"Finn-McNamara","name":"ｎａｃｈ 𑄝 ｓ ᵎᵎ","url":"https://github.com/Finn-McNamara","avatarUrl":"https://avatars.githubusercontent.com/u/231886063?s=80&v=4","followers":8,"publicRepos":0,"location":"Beach House in Costa-Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjc0OTI4MTA=","login":"handmilkingsoftware","name":"Andres Murillo","url":"https://github.com/handmilkingsoftware","avatarUrl":"https://avatars.githubusercontent.com/u/7492810?s=80&v=4","followers":8,"publicRepos":0,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "104e8872556f7af9",
-"updatedAt": "2026-12-17T17:03:26.355Z",
+"contentHash": "dcc54a58bfe5cc19",
+"updatedAt": "2026-12-17T17:44:15.513Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T17:03:26.355Z"
+"generatedAt": "2026-12-17T17:44:15.513Z"
 }

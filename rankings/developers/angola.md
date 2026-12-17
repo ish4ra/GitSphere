@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -778,11 +778,11 @@
 | 144 | [João Jamba](https://github.com/JambaGoDevCode) <sub>&#64;JambaGoDevCode</sub> | **38** | 116 | <sub>Angola, Luanda</sub> |
 | 145 | [Inocencio Cordeiro Armando](https://github.com/InocencioC) <sub>&#64;InocencioC</sub> | **38** | 76 | <sub>Angola,luanda</sub> |
 | 146 | [Jormaedes Luís](https://github.com/jormaedes) <sub>&#64;jormaedes</sub> | **38** | 53 | <sub>Angola</sub> |
-| 147 | [Gildo Komba](https://github.com/gkomba) <sub>&#64;gkomba</sub> | **38** | 37 | <sub>Luanda/Angola</sub> |
-| 148 | [Bernardo Martins](https://github.com/bernardo630) <sub>&#64;bernardo630</sub> | **38** | 34 | <sub>Luanda, Angola</sub> |
-| 149 | [Sedrac Calupeteca](https://github.com/sedrac-slc) <sub>&#64;sedrac-slc</sub> | **38** | 8 | <sub>Angola</sub> |
-| 150 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **37** | 43 | <sub>Moçâmedes, Namibe, Angola</sub> |
-| 151 | [José Lopes](https://github.com/curioussdev) <sub>&#64;curioussdev</sub> | **37** | 43 | <sub>Luanda -Angola</sub> |
+| 147 | [Bernardo Martins](https://github.com/bernardo630) <sub>&#64;bernardo630</sub> | **38** | 34 | <sub>Luanda, Angola</sub> |
+| 148 | [Sedrac Calupeteca](https://github.com/sedrac-slc) <sub>&#64;sedrac-slc</sub> | **38** | 8 | <sub>Angola</sub> |
+| 149 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **37** | 43 | <sub>Moçâmedes, Namibe, Angola</sub> |
+| 150 | [José Lopes](https://github.com/curioussdev) <sub>&#64;curioussdev</sub> | **37** | 43 | <sub>Luanda -Angola</sub> |
+| 151 | [Gildo Komba](https://github.com/gkomba) <sub>&#64;gkomba</sub> | **37** | 37 | <sub>Luanda/Angola</sub> |
 | 152 | [manuel](https://github.com/nuelst) <sub>&#64;nuelst</sub> | **37** | 35 | <sub>Angola</sub> |
 | 153 | [Enoque Rogério](https://github.com/enoquerogerio) <sub>&#64;enoquerogerio</sub> | **37** | 17 | <sub>Luanda, Angola</sub> |
 | 154 | [Luciano Alfredo](https://github.com/lucianalfred) <sub>&#64;lucianalfred</sub> | **36** | 67 | <sub>Luanda-Angola</sub> |
@@ -1178,8 +1178,8 @@
 | 528 | [Hecroesmo De Jesus](https://github.com/Hecroesmo) <sub>&#64;Hecroesmo</sub> | **11** | 57 | <sub>Angola, Luanda</sub> |
 | 529 | [Arsénio Muanda](https://github.com/arseniomuanda) <sub>&#64;arseniomuanda</sub> | **11** | 52 | <sub>Luanda, Angola</sub> |
 | 530 | [MauricioRomao](https://github.com/MauricioRomao) <sub>&#64;MauricioRomao</sub> | **11** | 45 | <sub>Angola</sub> |
-| 531 | [Inácio Rodrigues](https://github.com/InacioRodrigues) <sub>&#64;InacioRodrigues</sub> | **11** | 38 | <sub>Angola,Luanda</sub> |
-| 532 | [Rubém André](https://github.com/Ruben374) <sub>&#64;Ruben374</sub> | **11** | 38 | <sub>Angola/Luanda/Camama</sub> |
+| 531 | [Rubém André](https://github.com/Ruben374) <sub>&#64;Ruben374</sub> | **11** | 38 | <sub>Angola/Luanda/Camama</sub> |
+| 532 | [Inácio Rodrigues](https://github.com/InacioRodrigues) <sub>&#64;InacioRodrigues</sub> | **11** | 37 | <sub>Angola,Luanda</sub> |
 | 533 | [Mário Costa](https://github.com/mariocosta-ao) <sub>&#64;mariocosta-ao</sub> | **11** | 33 | <sub>Luanda, Angola</sub> |
 | 534 | [Alberto Kitumba](https://github.com/TheKitumba) <sub>&#64;TheKitumba</sub> | **11** | 33 | <sub>Angola, Luanda</sub> |
 | 535 | [Aldair André](https://github.com/aldairandre99) <sub>&#64;aldairandre99</sub> | **11** | 31 | <sub>Angola</sub> |

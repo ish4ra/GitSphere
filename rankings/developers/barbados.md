@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 368</sub> | <a href="../contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟢 136</sub></a> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 368</sub> | <a href="../contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟢 137</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/stojan211287"><img src="https://avatars.githubusercontent.com/u/8721496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojan211287"><b>Stan Jardani</b></a><br><sub>&#64;stojan211287</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
@@ -178,16 +178,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/paulamelrz"><img src="https://avatars.githubusercontent.com/u/55035860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulamelrz"><b>Paula Melero</b></a><br><sub>&#64;paulamelrz</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">11</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/paulamelrz"><img src="https://avatars.githubusercontent.com/u/55035860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulamelrz"><b>Paula Melero</b></a><br><sub>&#64;paulamelrz</sub></td>
+<td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">11</td>
+<td align="right">28</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/EventBus"><b>asaskevich/EventBus</b></a><br><sub>&#91;Go&#93; Lightweight eventbus with async compatibility for Go</sub></td>
-<td align="right"><b>1,983</b></td>
-<td align="right">244</td>
+<td align="right"><b>1,984</b></td>
+<td align="right">243</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/php-imap"><b>barbushin/php-imap</b></a><br><sub>Manage mailboxes, filter/get/delete emails in PHP (supports IMAP/POP3/NNTP)</sub></td>
-<td align="right"><b>1,697</b></td>
+<td align="right"><b>1,696</b></td>
 <td align="right">451</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/compose-cupertino"><b>alexzhirkevich/compose-cupertino</b></a><br><sub>Compose Multiplatform UI components for iOS (Cupertino Widgets)</sub></td>
-<td align="right"><b>1,676</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">65</td>
 <td>Kotlin</td>
 </tr>

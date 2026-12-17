@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/dotpals"><b>Rikinshah787/dotpals</b></a><br><sub>See what your coding agent actually did. A desktop pal and notch for Claude Code, Codex, Cursor, Gemini CLI and any age…</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 120 in round 1.
+- **Location discovery:** term 54 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

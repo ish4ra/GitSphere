@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 778</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 778</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;501 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;501 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
 
 </div>
 
@@ -710,14 +710,14 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/guindoallayecontact7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindoallayecontact7/batiscan-qgis"><b>guindoallayecontact7/batiscan-qgis</b></a><br><sub>Extension QGIS : cartographie des bâtiments par IA (détection automatique sur image satellite, ou points de terrain tra…</sub></td>
+<td><img src="https://github.com/diarray-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diarray-hub/ubuntu-sway"><b>diarray-hub/ubuntu-sway</b></a><br><sub>A minimalist yet ELEGANTO sway desktop configuation for ubuntu.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
-<td>Python</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/MrSakine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSakine/AirBnB_clone_v3"><b>MrSakine/AirBnB&#95;clone&#95;v3</b></a><br><sub>AirBnB clone - RESTful API</sub></td>
+<td><img src="https://github.com/guindoallayecontact7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindoallayecontact7/batiscan-qgis"><b>guindoallayecontact7/batiscan-qgis</b></a><br><sub>Extension QGIS : cartographie des bâtiments par IA (détection automatique sur image satellite, ou points de terrain tra…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (24 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 24 | ████████ | 102 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
-| Dart | 15 | █████ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
-| TypeScript | 10 | ███▍ | 49 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
-| JavaScript | 9 | ███ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
-| HTML | 8 | ██▋ | 31 | #12 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
+| Python | 23 | ████████ | 100 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
+| Dart | 15 | █████▎ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
+| TypeScript | 10 | ███▌ | 49 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
+| JavaScript | 9 | ███▏ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
+| HTML | 8 | ██▊ | 31 | #12 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
 | Java | 7 | ██▍ | 21 | #45 <a href="https://github.com/IvinoDev/GestionRegionsAPI">IvinoDev/GestionRegionsAPI</a> |
-| PHP | 6 | ██ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
+| PHP | 6 | ██▏ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
 | No language detected | 4 | █▍ | 18 | #18 <a href="https://github.com/sudoping01/sudoping01">sudoping01/sudoping01</a> |
+| Shell | 4 | █▍ | 13 | #44 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
 | C | 3 | █ | 16 | #6 <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">sudoping01/aws-kvs-webrtc-stream-docker…</a> |
-| Shell | 3 | █ | 11 | #44 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
-| Jupyter Notebook | 2 | ▋ | 8 | #31 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
-| Ruby | 2 | ▋ | 8 | #32 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
-| CSS | 2 | ▋ | 6 | #65 <a href="https://github.com/touredri/Portfolio">touredri/Portfolio</a> |
+| Jupyter Notebook | 2 | ▊ | 8 | #31 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
+| Ruby | 2 | ▊ | 8 | #32 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
+| CSS | 2 | ▊ | 6 | #65 <a href="https://github.com/touredri/Portfolio">touredri/Portfolio</a> |
 | C# | 1 | ▍ | 26 | #1 <a href="https://github.com/mkantem/tikzedt">mkantem/tikzedt</a> |
 | Rust | 1 | ▍ | 9 | #8 <a href="https://github.com/Ifiboys/rust-envsafe-cli">Ifiboys/rust-envsafe-cli</a> |
 | MATLAB | 1 | ▍ | 5 | #26 <a href="https://github.com/esch3r/Matlab-Proj">esch3r/Matlab-Proj</a> |

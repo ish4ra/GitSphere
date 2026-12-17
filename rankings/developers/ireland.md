@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/padraic"><img src="https://avatars.githubusercontent.com/u/19780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padraic"><b>Pádraic Brady</b></a><br><sub>&#64;padraic</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">54</td>
-<td><sub>Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/ahmedadeltito"><img src="https://avatars.githubusercontent.com/u/7061888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedadeltito"><b>Ahmed Mohamed</b></a><br><sub>&#64;ahmedadeltito</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">44</td>
 <td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/padraic"><img src="https://avatars.githubusercontent.com/u/19780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padraic"><b>Pádraic Brady</b></a><br><sub>&#64;padraic</sub></td>
+<td align="right"><b>596</b></td>
+<td align="right">54</td>
+<td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -842,9 +842,9 @@
 | 208 | [Deep Bhattacharyya](https://github.com/coderick14) <sub>&#64;coderick14</sub> | **164** | 23 | <sub>Dublin</sub> |
 | 209 | [Ruben Bartelink](https://github.com/bartelink) <sub>&#64;bartelink</sub> | **163** | 84 | <sub>Dublin, Ireland</sub> |
 | 210 | [Brian Quinn](https://github.com/BDQ) <sub>&#64;BDQ</sub> | **163** | 79 | <sub>Dublin, Ireland</sub> |
-| 211 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **163** | 72 | <sub>Tuam, Ireland</sub> |
-| 212 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
-| 213 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
+| 211 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
+| 212 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
+| 213 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **162** | 73 | <sub>Tuam, Ireland</sub> |
 | 214 | [Harry van Haaren](https://github.com/harryhaaren) <sub>&#64;harryhaaren</sub> | **162** | 59 | <sub>Ireland</sub> |
 | 215 | [Steffen Müller](https://github.com/tsee) <sub>&#64;tsee</sub> | **161** | 115 | <sub>Dublin, Ireland</sub> |
 | 216 | [Andrew Pruski](https://github.com/dbafromthecold) <sub>&#64;dbafromthecold</sub> | **161** | 53 | <sub>Ireland</sub> |
@@ -855,7 +855,7 @@
 | 221 | [Michel Lind](https://github.com/michel-slm) <sub>&#64;michel-slm</sub> | **157** | 322 | <sub>Dublin, Ireland</sub> |
 | 222 | [Robert James Gabriel](https://github.com/RobertJGabriel) <sub>&#64;RobertJGabriel</sub> | **157** | 45 | <sub>Ireland</sub> |
 | 223 | [Dan Kerimdzhanov](https://github.com/kerimdzhanov) <sub>&#64;kerimdzhanov</sub> | **157** | 21 | <sub>Dublin, Ireland</sub> |
-| 224 | [tsk](https://github.com/thesimplekid) <sub>&#64;thesimplekid</sub> | **155** | 149 | <sub>Dublin, Ireland</sub> |
+| 224 | [tsk](https://github.com/thesimplekid) <sub>&#64;thesimplekid</sub> | **155** | 150 | <sub>Dublin, Ireland</sub> |
 | 225 | [Senan Kelly](https://github.com/sentriz) <sub>&#64;sentriz</sub> | **155** | 100 | <sub>Republic of Ireland</sub> |
 | 226 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **155** | 77 | <sub>Ireland</sub> |
 | 227 | [Cathal McCabe](https://github.com/cathalmccabe) <sub>&#64;cathalmccabe</sub> | **155** | 75 | <sub>Dublin, Ireland</sub> |

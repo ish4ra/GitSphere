@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 790</sub> | <a href="../contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 790</sub> | <a href="../contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1056,39 +1056,39 @@
 | 414 | [Deepak Ghalley](https://github.com/DeepakGhalley) <sub>&#64;DeepakGhalley</sub> | **0** | 4 | <sub>Paro , Bhutan</sub> |
 | 415 | [Tandin Wangchuk](https://github.com/Gizzy-coder) <sub>&#64;Gizzy-coder</sub> | **0** | 4 | <sub>Thimphu</sub> |
 | 416 | [Chencho Pasang](https://github.com/iamchencho87) <sub>&#64;iamchencho87</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 417 | [Sonam Jamtsho](https://github.com/jamsok) <sub>&#64;jamsok</sub> | **0** | 4 | <sub>Thimphu</sub> |
-| 418 | [Jigme Tshewang Yoezer](https://github.com/JigmeTshewangYoezer) <sub>&#64;JigmeTshewangYoezer</sub> | **0** | 4 | <sub>Phuentsholing, Bhutan</sub> |
-| 419 | [Kalpana Rai](https://github.com/Kapu13) <sub>&#64;Kapu13</sub> | **0** | 4 | <sub>Kabesa, Thimphu</sub> |
-| 420 | [Karma Dorji](https://github.com/karmadorjibhutan) <sub>&#64;karmadorjibhutan</sub> | **0** | 4 | <sub>Thimphu</sub> |
-| 421 | [Karma Deki](https://github.com/KayDee-design) <sub>&#64;KayDee-design</sub> | **0** | 4 | <sub>Kabjisa, Thimphu</sub> |
-| 422 | [Kiran&#95;Gurung](https://github.com/KearnGurung) <sub>&#64;KearnGurung</sub> | **0** | 4 | <sub>Bhutan</sub> |
-| 423 | [Rinzin Dema](https://github.com/Rinzin4871) <sub>&#64;Rinzin4871</sub> | **0** | 4 | <sub>Bhutan</sub> |
-| 424 | [Sandip Biswa](https://github.com/sandip2027) <sub>&#64;sandip2027</sub> | **0** | 4 | <sub>Thimphu</sub> |
-| 425 | [Sangay](https://github.com/sangaywangchenofficial) <sub>&#64;sangaywangchenofficial</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 426 | [SanQ](https://github.com/SanQ-368) <sub>&#64;SanQ-368</sub> | **0** | 4 | <sub>BHUTAN</sub> |
-| 427 | [SirKumferenceguy](https://github.com/SirKumferenceguy) <sub>&#64;SirKumferenceguy</sub> | **0** | 4 | <sub>Bhutan</sub> |
-| 428 | [sourav rai](https://github.com/souravdungbung) <sub>&#64;souravdungbung</sub> | **0** | 4 | <sub>mongar</sub> |
-| 429 | [Padmalal Subba](https://github.com/subbaonlinebussinessgroup) <sub>&#64;subbaonlinebussinessgroup</sub> | **0** | 4 | <sub>Thimphu</sub> |
-| 430 | [Tashi Wangdi](https://github.com/tashey1107) <sub>&#64;tashey1107</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 431 | [Tej Kumar Nepal](https://github.com/tejkumarnepal) <sub>&#64;tejkumarnepal</sub> | **0** | 4 | <sub>Bhutan</sub> |
-| 432 | [Thukten Dendup](https://github.com/ThuktenDendup) <sub>&#64;ThuktenDendup</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 433 | [Tashi Namgay](https://github.com/torcoxk) <sub>&#64;torcoxk</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 434 | [travispidoras](https://github.com/travispidoras) <sub>&#64;travispidoras</sub> | **0** | 4 | <sub>Bhutan (BT)</sub> |
-| 435 | [Tsheringe102](https://github.com/Tsheringe102) <sub>&#64;Tsheringe102</sub> | **0** | 4 | <sub>phuntsholing</sub> |
-| 436 | [Tshering Gyeltshen](https://github.com/TsheringGyeltshenNDI) <sub>&#64;TsheringGyeltshenNDI</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 437 | [TWang](https://github.com/twangchen123) <sub>&#64;twangchen123</sub> | **0** | 4 | <sub>Thimphu</sub> |
-| 438 | [Ugyen Tsho](https://github.com/ugyen1998) <sub>&#64;ugyen1998</sub> | **0** | 4 | <sub>Thimphu</sub> |
-| 439 | [Ugyen Wangchuk](https://github.com/Ugyen497) <sub>&#64;Ugyen497</sub> | **0** | 4 | <sub>Bhutan</sub> |
-| 440 | [Bivek Rai](https://github.com/vek07) <sub>&#64;vek07</sub> | **0** | 4 | <sub>phuentsholing, Bhutan</sub> |
-| 441 | [Yeshi Wangmo](https://github.com/yeshey98) <sub>&#64;yeshey98</sub> | **0** | 4 | <sub>Lingmethang, Mongar</sub> |
-| 442 | [Arjun Mothey](https://github.com/ArjunMothey) <sub>&#64;ArjunMothey</sub> | **0** | 3 | <sub>Thimphu</sub> |
-| 443 | [Arpana&#95;P](https://github.com/arpanapradhan62-design) <sub>&#64;arpanapradhan62-design</sub> | **0** | 3 | <sub>Bhutan</sub> |
-| 444 | [Asith Mahat](https://github.com/asithmahat) <sub>&#64;asithmahat</sub> | **0** | 3 | <sub>Bhutan</sub> |
-| 445 | [Candase Neidra](https://github.com/CandaseNeidra) <sub>&#64;CandaseNeidra</sub> | **0** | 3 | <sub>Bhutan</sub> |
-| 446 | [Deepak Kumar Ghalley](https://github.com/deepakkumarghalley) <sub>&#64;deepakkumarghalley</sub> | **0** | 3 | <sub>Thimphu</sub> |
-| 447 | [designbhutan](https://github.com/designbhutan) <sub>&#64;designbhutan</sub> | **0** | 3 | <sub>Bhutan</sub> |
-| 448 | [Phunstho Namgay](https://github.com/Finsok333) <sub>&#64;Finsok333</sub> | **0** | 3 | <sub>Bhutan</sub> |
-| 449 | [Namgay Wangchuk](https://github.com/Jabbhai) <sub>&#64;Jabbhai</sub> | **0** | 3 | <sub>Bhutan</sub> |
+| 417 | [Namgay Wangchuk](https://github.com/Jabbhai) <sub>&#64;Jabbhai</sub> | **0** | 4 | <sub>Bhutan</sub> |
+| 418 | [Sonam Jamtsho](https://github.com/jamsok) <sub>&#64;jamsok</sub> | **0** | 4 | <sub>Thimphu</sub> |
+| 419 | [Jigme Tshewang Yoezer](https://github.com/JigmeTshewangYoezer) <sub>&#64;JigmeTshewangYoezer</sub> | **0** | 4 | <sub>Phuentsholing, Bhutan</sub> |
+| 420 | [Kalpana Rai](https://github.com/Kapu13) <sub>&#64;Kapu13</sub> | **0** | 4 | <sub>Kabesa, Thimphu</sub> |
+| 421 | [Karma Dorji](https://github.com/karmadorjibhutan) <sub>&#64;karmadorjibhutan</sub> | **0** | 4 | <sub>Thimphu</sub> |
+| 422 | [Karma Deki](https://github.com/KayDee-design) <sub>&#64;KayDee-design</sub> | **0** | 4 | <sub>Kabjisa, Thimphu</sub> |
+| 423 | [Kiran&#95;Gurung](https://github.com/KearnGurung) <sub>&#64;KearnGurung</sub> | **0** | 4 | <sub>Bhutan</sub> |
+| 424 | [Rinzin Dema](https://github.com/Rinzin4871) <sub>&#64;Rinzin4871</sub> | **0** | 4 | <sub>Bhutan</sub> |
+| 425 | [Sandip Biswa](https://github.com/sandip2027) <sub>&#64;sandip2027</sub> | **0** | 4 | <sub>Thimphu</sub> |
+| 426 | [Sangay](https://github.com/sangaywangchenofficial) <sub>&#64;sangaywangchenofficial</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 427 | [SanQ](https://github.com/SanQ-368) <sub>&#64;SanQ-368</sub> | **0** | 4 | <sub>BHUTAN</sub> |
+| 428 | [SirKumferenceguy](https://github.com/SirKumferenceguy) <sub>&#64;SirKumferenceguy</sub> | **0** | 4 | <sub>Bhutan</sub> |
+| 429 | [sourav rai](https://github.com/souravdungbung) <sub>&#64;souravdungbung</sub> | **0** | 4 | <sub>mongar</sub> |
+| 430 | [Padmalal Subba](https://github.com/subbaonlinebussinessgroup) <sub>&#64;subbaonlinebussinessgroup</sub> | **0** | 4 | <sub>Thimphu</sub> |
+| 431 | [Tashi Wangdi](https://github.com/tashey1107) <sub>&#64;tashey1107</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 432 | [Tej Kumar Nepal](https://github.com/tejkumarnepal) <sub>&#64;tejkumarnepal</sub> | **0** | 4 | <sub>Bhutan</sub> |
+| 433 | [Thukten Dendup](https://github.com/ThuktenDendup) <sub>&#64;ThuktenDendup</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 434 | [Tashi Namgay](https://github.com/torcoxk) <sub>&#64;torcoxk</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 435 | [travispidoras](https://github.com/travispidoras) <sub>&#64;travispidoras</sub> | **0** | 4 | <sub>Bhutan (BT)</sub> |
+| 436 | [Tsheringe102](https://github.com/Tsheringe102) <sub>&#64;Tsheringe102</sub> | **0** | 4 | <sub>phuntsholing</sub> |
+| 437 | [Tshering Gyeltshen](https://github.com/TsheringGyeltshenNDI) <sub>&#64;TsheringGyeltshenNDI</sub> | **0** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 438 | [TWang](https://github.com/twangchen123) <sub>&#64;twangchen123</sub> | **0** | 4 | <sub>Thimphu</sub> |
+| 439 | [Ugyen Tsho](https://github.com/ugyen1998) <sub>&#64;ugyen1998</sub> | **0** | 4 | <sub>Thimphu</sub> |
+| 440 | [Ugyen Wangchuk](https://github.com/Ugyen497) <sub>&#64;Ugyen497</sub> | **0** | 4 | <sub>Bhutan</sub> |
+| 441 | [Bivek Rai](https://github.com/vek07) <sub>&#64;vek07</sub> | **0** | 4 | <sub>phuentsholing, Bhutan</sub> |
+| 442 | [Yeshi Wangmo](https://github.com/yeshey98) <sub>&#64;yeshey98</sub> | **0** | 4 | <sub>Lingmethang, Mongar</sub> |
+| 443 | [Arjun Mothey](https://github.com/ArjunMothey) <sub>&#64;ArjunMothey</sub> | **0** | 3 | <sub>Thimphu</sub> |
+| 444 | [Arpana&#95;P](https://github.com/arpanapradhan62-design) <sub>&#64;arpanapradhan62-design</sub> | **0** | 3 | <sub>Bhutan</sub> |
+| 445 | [Asith Mahat](https://github.com/asithmahat) <sub>&#64;asithmahat</sub> | **0** | 3 | <sub>Bhutan</sub> |
+| 446 | [Candase Neidra](https://github.com/CandaseNeidra) <sub>&#64;CandaseNeidra</sub> | **0** | 3 | <sub>Bhutan</sub> |
+| 447 | [Deepak Kumar Ghalley](https://github.com/deepakkumarghalley) <sub>&#64;deepakkumarghalley</sub> | **0** | 3 | <sub>Thimphu</sub> |
+| 448 | [designbhutan](https://github.com/designbhutan) <sub>&#64;designbhutan</sub> | **0** | 3 | <sub>Bhutan</sub> |
+| 449 | [Phunstho Namgay](https://github.com/Finsok333) <sub>&#64;Finsok333</sub> | **0** | 3 | <sub>Bhutan</sub> |
 | 450 | [Jigme Choden](https://github.com/jchoden) <sub>&#64;jchoden</sub> | **0** | 3 | <sub>Bhutan</sub> |
 | 451 | [Guna Raj Kuikel](https://github.com/jeearkay) <sub>&#64;jeearkay</sub> | **0** | 3 | <sub>Bhutan</sub> |
 | 452 | [Jigme Choden](https://github.com/jigme1234choden) <sub>&#64;jigme1234choden</sub> | **0** | 3 | <sub>Thimphu, Bhutan</sub> |

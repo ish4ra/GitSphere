@@ -6,9 +6,9 @@
 "terms": {"count":125,"fingerprint":"125:83db622c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Spain","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:21.437Z","stats":{"splits":25,"leaves":24,"pages":89}},
+"active": {"term":"Spain","kind":"users","queue":[{"metric":[30,35],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[24,29],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:21.437Z","stats":{"splits":26,"leaves":24,"pages":94}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":114,"pages":89,"accounts":3514},
+"stats": {"requests":120,"pages":94,"accounts":3764},
 "updatedAt": "2026-11-22T22:04:21.437Z"
 }

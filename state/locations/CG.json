@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T21:59:45.933Z",
 "terms": {"count":46,"fingerprint":"46:b2929e03"},
-"termIndex": 7,
+"termIndex": 9,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Brazzaville","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T17:22:06.760Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":112,"pages":85,"accounts":2523},
-"updatedAt": "2026-12-17T14:32:08.227Z"
+"stats": {"requests":118,"pages":91,"accounts":2624},
+"updatedAt": "2026-12-17T17:22:06.760Z"
 }

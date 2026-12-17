@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,114 +598,114 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/R0LM0"><img src="https://avatars.githubusercontent.com/u/42628146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R0LM0"><b>r0lm0</b></a><br><sub>&#64;R0LM0</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">34</td>
+<td><sub>Managua, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/mayorgacdev"><img src="https://avatars.githubusercontent.com/u/76973247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayorgacdev"><b>Paulo Jirón</b></a><br><sub>&#64;mayorgacdev</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">33</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Herald-Flores"><img src="https://avatars.githubusercontent.com/u/26610741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Herald-Flores"><b>Herald Flores</b></a><br><sub>&#64;Herald-Flores</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">30</td>
 <td><sub>Estelí, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Drakenwolf"><img src="https://avatars.githubusercontent.com/u/33808109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drakenwolf"><b>Hans Haar</b></a><br><sub>&#64;Drakenwolf</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">27</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Eduardo6446"><img src="https://avatars.githubusercontent.com/u/74506004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eduardo6446"><b>Eduardo Antonio Orozco</b></a><br><sub>&#64;Eduardo6446</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">12</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/xSarscov"><img src="https://avatars.githubusercontent.com/u/110932159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSarscov"><b>Ernesto</b></a><br><sub>&#64;xSarscov</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/staFF6773"><img src="https://avatars.githubusercontent.com/u/108166164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staFF6773"><b>Not&#95;staff</b></a><br><sub>&#64;staFF6773</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">99</td>
 <td><sub>República de Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/sald19"><img src="https://avatars.githubusercontent.com/u/1674971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sald19"><b>Carlos Saldaña</b></a><br><sub>&#64;sald19</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">53</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/amezal"><img src="https://avatars.githubusercontent.com/u/83527828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amezal"><b>Armando Meza</b></a><br><sub>&#64;amezal</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">30</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Lois-mttr"><img src="https://avatars.githubusercontent.com/u/110619581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lois-mttr"><b>Luisa Téllez</b></a><br><sub>&#64;Lois-mttr</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">30</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/TonnyMontenegro"><img src="https://avatars.githubusercontent.com/u/52424785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonnyMontenegro"><b>Ricardo Antonio Montenegro Noguera</b></a><br><sub>&#64;TonnyMontenegro</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">19</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Xepe"><img src="https://avatars.githubusercontent.com/u/2806076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xepe"><b>Jose Blanco</b></a><br><sub>&#64;Xepe</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">15</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/JeansReal"><img src="https://avatars.githubusercontent.com/u/6005082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeansReal"><b>Jeans K. Real</b></a><br><sub>&#64;JeansReal</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/DanildZambrana"><img src="https://avatars.githubusercontent.com/u/42362162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanildZambrana"><b>Danild Zambrana</b></a><br><sub>&#64;DanildZambrana</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">34</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Anneke-01"><img src="https://avatars.githubusercontent.com/u/52300295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anneke-01"><b>Anneke Morales</b></a><br><sub>&#64;Anneke-01</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">11</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/LuisGonzalez321"><img src="https://avatars.githubusercontent.com/u/36426172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisGonzalez321"><b>Luis Gabriel</b></a><br><sub>&#64;LuisGonzalez321</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">47</td>
-<td><sub>Managua, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/R0LM0"><img src="https://avatars.githubusercontent.com/u/42628146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R0LM0"><b>r0lm0</b></a><br><sub>&#64;R0LM0</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">34</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>

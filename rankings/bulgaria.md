@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/dev-labs-bg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-labs-bg/transitioner"><b>dev-labs-bg/transitioner</b></a><br><sub>A library for dynamic view-to-view transitions</sub></td>
-<td align="right"><b>2,042</b></td>
+<td align="right"><b>2,041</b></td>
 <td align="right">141</td>
 <td>Kotlin</td>
 </tr>
@@ -264,14 +264,14 @@
 <td align="right">35</td>
 <td><img src="https://github.com/yyyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yyyar/gobetween"><b>yyyar/gobetween</b></a><br><sub>:cloud: Modern &amp; minimalistic load balancer for the Сloud era</sub></td>
 <td align="right"><b>1,989</b></td>
-<td align="right">225</td>
+<td align="right">226</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">66</td>
+<td align="right"><b>1,958</b></td>
+<td align="right">67</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -291,21 +291,21 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc"><b>ivaylokenov/MyTested.AspNetCore.Mvc</b></a><br><sub>Fluent testing library for ASP.NET Core MVC.</sub></td>
-<td align="right"><b>1,708</b></td>
+<td align="right"><b>1,707</b></td>
 <td align="right">174</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
-<td align="right"><b>1,637</b></td>
+<td align="right"><b>1,638</b></td>
 <td align="right">111</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gigobyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gigobyte/purify"><b>gigobyte/purify</b></a><br><sub>Functional programming library for TypeScript - https://gigobyte.github.io/purify/</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,510</b></td>
 <td align="right">767</td>
 <td>C</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -743,11 +743,11 @@
 | 109 | [Diego Calderón de Leon](https://github.com/diegocdl) <sub>&#64;diegocdl</sub> | **36** | 39 | <sub>Guatemala</sub> |
 | 110 | [Christian Mazariegos](https://github.com/cxvmz) <sub>&#64;cxvmz</sub> | **36** | 12 | <sub>Guatemala</sub> |
 | 111 | [Jacob Solis](https://github.com/surizar) <sub>&#64;surizar</sub> | **36** | 12 | <sub>Guatemala</sub> |
-| 112 | [Guillermo](https://github.com/Guitlle) <sub>&#64;Guitlle</sub> | **35** | 72 | <sub>Guatemala</sub> |
-| 113 | [Sergio Ovalle](https://github.com/xemuj) <sub>&#64;xemuj</sub> | **35** | 47 | <sub>Guatemala</sub> |
-| 114 | [Ivan Garcia](https://github.com/ivanglpz) <sub>&#64;ivanglpz</sub> | **35** | 41 | <sub>Guatemala</sub> |
-| 115 | [Gerson Altamirano](https://github.com/Gersonaltamirano) <sub>&#64;Gersonaltamirano</sub> | **35** | 22 | <sub>Guatemala</sub> |
-| 116 | [Isaak](https://github.com/isaak-ordonez) <sub>&#64;isaak-ordonez</sub> | **35** | 6 | <sub>Guatemala</sub> |
+| 112 | [Sergio Ovalle](https://github.com/xemuj) <sub>&#64;xemuj</sub> | **35** | 47 | <sub>Guatemala</sub> |
+| 113 | [Ivan Garcia](https://github.com/ivanglpz) <sub>&#64;ivanglpz</sub> | **35** | 41 | <sub>Guatemala</sub> |
+| 114 | [Gerson Altamirano](https://github.com/Gersonaltamirano) <sub>&#64;Gersonaltamirano</sub> | **35** | 22 | <sub>Guatemala</sub> |
+| 115 | [Isaak](https://github.com/isaak-ordonez) <sub>&#64;isaak-ordonez</sub> | **35** | 6 | <sub>Guatemala</sub> |
+| 116 | [Guillermo](https://github.com/Guitlle) <sub>&#64;Guitlle</sub> | **34** | 72 | <sub>Guatemala</sub> |
 | 117 | [Jose Carlos Jimenez](https://github.com/Jose-Carlos-Jimenez) <sub>&#64;Jose-Carlos-Jimenez</sub> | **34** | 33 | <sub>Guatemala, GT</sub> |
 | 118 | [Jossue Fuentes](https://github.com/ROCKEMMA) <sub>&#64;ROCKEMMA</sub> | **34** | 14 | <sub>Earth, America, Guatemala</sub> |
 | 119 | [ATAKAN&#95;AYDIN&#95;Observer^^](https://github.com/SHAdd0WTAka) <sub>&#64;SHAdd0WTAka</sub> | **34** | 0 | <sub>WSL-KALi-Terminal-Mount-evrythi…</sub> |

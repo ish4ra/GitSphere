@@ -3,9 +3,9 @@
 "mode": "contributors",
 "methodologyVersion": "1.0.0",
 "country": {"code":"IM","name":"Isle of Man","slug":"isle-of-man"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":364,"measuredAccounts":356,"measurementBacklog":8,"window":{"from":"2025-12-13T22:00:00Z","to":"2026-12-13T22:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":39,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":364,"measuredAccounts":364,"measurementBacklog":0,"window":{"from":"2025-12-13T22:00:00Z","to":"2026-12-13T22:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":39,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc0MTE4Nzg1","login":"bengris32","name":"Ben","url":"https://github.com/bengris32","avatarUrl":"https://avatars.githubusercontent.com/u/74118785?s=80&v=4","followers":241,"publicRepos":47,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":6727,"commits":6716,"pullRequests":4,"reviews":0,"issues":0,"repositories":5,"windowFrom":"2025-12-13T22:00:00Z","windowTo":"2026-12-13T22:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOC-Hc7w","login":"PurpleSentinel","name":"Mark Rodman","url":"https://github.com/PurpleSentinel","avatarUrl":"https://avatars.githubusercontent.com/u/199351535?s=80&v=4","followers":1,"publicRepos":10,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1515,"commits":846,"pullRequests":347,"reviews":0,"issues":307,"repositories":10,"windowFrom":"2025-12-15T11:00:00Z","windowTo":"2026-12-15T11:00:00Z","measuredOn":"2026-12-15"}},
@@ -146,10 +146,11 @@
   {"rank":137,"id":"U_kgDOElwDfA","login":"robotchr-flutterint","name":"Chris Robottom","url":"https://github.com/robotchr-flutterint","avatarUrl":"https://avatars.githubusercontent.com/u/308020092?s=80&v=4","followers":0,"publicRepos":0,"location":"Onchan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T16:00:00Z","windowTo":"2026-12-17T16:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":138,"id":"U_kgDOD2d2gw","login":"Starbug-Class-II","name":"Cheryl Alice","url":"https://github.com/Starbug-Class-II","avatarUrl":"https://avatars.githubusercontent.com/u/258438787?s=80&v=4","followers":0,"publicRepos":0,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T16:00:00Z","windowTo":"2026-12-17T16:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":139,"id":"U_kgDOEOpePA","login":"subhashgupta349","name":null,"url":"https://github.com/subhashgupta349","avatarUrl":"https://avatars.githubusercontent.com/u/283795004?s=80&v=4","followers":0,"publicRepos":0,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T16:00:00Z","windowTo":"2026-12-17T16:00:00Z","measuredOn":"2026-12-17"}},
-  {"rank":140,"id":"MDQ6VXNlcjI3ODMyOTUw","login":"vis0","name":"Gregorio O. DeMojeca","url":"https://github.com/vis0","avatarUrl":"https://avatars.githubusercontent.com/u/27832950?s=80&v=4","followers":0,"publicRepos":2,"location":"The Isle of Man(hattan)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}}
+  {"rank":140,"id":"U_kgDOFWLXOg","login":"timg-flutterint","name":"Tim Goldy","url":"https://github.com/timg-flutterint","avatarUrl":"https://avatars.githubusercontent.com/u/358799162?s=80&v=4","followers":0,"publicRepos":0,"location":"Onchan, Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T17:00:00Z","windowTo":"2026-12-17T17:00:00Z","measuredOn":"2026-12-17"}},
+  {"rank":141,"id":"MDQ6VXNlcjI3ODMyOTUw","login":"vis0","name":"Gregorio O. DeMojeca","url":"https://github.com/vis0","avatarUrl":"https://avatars.githubusercontent.com/u/27832950?s=80&v=4","followers":0,"publicRepos":2,"location":"The Isle of Man(hattan)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}}
 ],
-"contentHash": "845c6f61e128ae5e",
-"updatedAt": "2026-12-17T17:03:26.355Z",
+"contentHash": "f4b6862088cd44f9",
+"updatedAt": "2026-12-17T17:44:15.513Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-17T17:03:26.355Z"
+"generatedAt": "2026-12-17T17:44:15.513Z"
 }
