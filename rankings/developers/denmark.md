@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ly4k"><img src="https://avatars.githubusercontent.com/u/53348818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly4k"><b>Oliver Lyak</b></a><br><sub>&#64;ly4k</sub></td>
-<td align="right"><b>1,765</b></td>
+<td align="right"><b>1,767</b></td>
 <td align="right">15</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>

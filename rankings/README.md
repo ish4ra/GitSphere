@@ -11,7 +11,7 @@ Discover the most-starred GitHub repositories by country.
 
 **250** countries and territories · **24,226** repositories ranked
 
-<sub>🟢 133 published · 🟡 117 provisional</sub>
+<sub>🟢 134 published · 🟡 116 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -96,7 +96,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 667 | <sub>ntu-aris/MMAUD · ★ 300</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 624 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 583 | <sub>tshakalekholoane/bat · ★ 379</sub> |
-| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 509 | <sub>alidi-hassani/IMEI-Tracker · ★ 14</sub> |
+| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 510 | <sub>alidi-hassani/IMEI-Tracker · ★ 15</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 502 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 417 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 92 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
@@ -230,7 +230,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌎 North America
 
-<sub>41 countries and territories · 41 with results · 🟢 20 published · 🟡 21 provisional · <a href="./regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>41 countries and territories · 41 with results · 🟢 21 published · 🟡 20 provisional · <a href="./regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -249,7 +249,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 13 | 🇵🇦 [Panama](./panama.md) | 🟡 100 | 12k | <sub>vAPI-Network/vapi-network · ★ 6.6k</sub> |
 | 14 | 🇭🇹 [Haiti](./haiti.md) | 🟡 100 | 9.4k | <sub>drgullin/icheck · ★ 7.3k</sub> |
 | 15 | 🇧🇲 [Bermuda](./bermuda.md) | 🟡 100 | 8.4k | <sub>OwshenNetwork/owshen · ★ 2.0k</sub> |
-| 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟡 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
+| 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.7k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.7k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
 | 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.3k | <sub>miaru3d/FacebookBot · ★ 413</sub> |

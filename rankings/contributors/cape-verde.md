@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 176</sub> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 177</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>176</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–176
+### Ranks 101–177
 
 <details>
-<summary><b>Ranks 101–176</b></summary>
+<summary><b>Ranks 101–177</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -989,27 +989,28 @@
 | 153 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **3** | 0 | 0 | 0 | 0 |
 | 154 | [Celestino Landim Moreira](https://github.com/celestino03) <sub>&#64;celestino03</sub> | **3** | 0 | 0 | 0 | 0 |
 | 155 | [David Kettler](https://github.com/21echoes) <sub>&#64;21echoes</sub> | **2** | 2 | 0 | 0 | 0 |
-| 156 | [Ricardo Lima](https://github.com/rocharlima) <sub>&#64;rocharlima</sub> | **2** | 1 | 0 | 0 | 0 |
-| 157 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **2** | 1 | 0 | 0 | 0 |
-| 158 | [João Carlos Cunha Fidalgo](https://github.com/Brutosippon) <sub>&#64;Brutosippon</sub> | **2** | 0 | 1 | 0 | 0 |
-| 159 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **2** | 0 | 0 | 0 | 0 |
-| 160 | [David Nunes](https://github.com/Dnuns) <sub>&#64;Dnuns</sub> | **1** | 1 | 0 | 0 | 0 |
-| 161 | [Vandinelson Rocha](https://github.com/vandinelsonrocha) <sub>&#64;vandinelsonrocha</sub> | **1** | 1 | 0 | 0 | 0 |
-| 162 | [Tânia dos Santos](https://github.com/TaniaDosSantos) <sub>&#64;TaniaDosSantos</sub> | **1** | 1 | 0 | 0 | 0 |
-| 163 | [01100011100100100011100](https://github.com/01010110001001000) <sub>&#64;01010110001001000</sub> | **1** | 1 | 0 | 0 | 0 |
-| 164 | [João Cláudio Soares](https://github.com/joao-claudio1) <sub>&#64;joao-claudio1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Héricles](https://github.com/hacles100) <sub>&#64;hacles100</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [Kelton Furtado](https://github.com/kcfurtado) <sub>&#64;kcfurtado</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [crispiniano](https://github.com/crispadjas) <sub>&#64;crispadjas</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [Clóvis Graça](https://github.com/cloviscbg) <sub>&#64;cloviscbg</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Wilson Santos](https://github.com/wydewilson) <sub>&#64;wydewilson</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [antonio031](https://github.com/antonio031) <sub>&#64;antonio031</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Nuno Miguel](https://github.com/nunonux) <sub>&#64;nunonux</sub> | **1** | 0 | 0 | 0 | 1 |
-| 172 | [Ivan Lopes](https://github.com/ivex001) <sub>&#64;ivex001</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Augusto Correia](https://github.com/AugustoGugu94) <sub>&#64;AugustoGugu94</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **1** | 0 | 0 | 0 | 0 |
-| 176 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [Cláudio Michael](https://github.com/claud10-m) <sub>&#64;claud10-m</sub> | **2** | 2 | 0 | 0 | 0 |
+| 157 | [Ricardo Lima](https://github.com/rocharlima) <sub>&#64;rocharlima</sub> | **2** | 1 | 0 | 0 | 0 |
+| 158 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **2** | 1 | 0 | 0 | 0 |
+| 159 | [João Carlos Cunha Fidalgo](https://github.com/Brutosippon) <sub>&#64;Brutosippon</sub> | **2** | 0 | 1 | 0 | 0 |
+| 160 | [Saturnino Moreira Mendes](https://github.com/Saturnino4) <sub>&#64;Saturnino4</sub> | **2** | 0 | 0 | 0 | 0 |
+| 161 | [David Nunes](https://github.com/Dnuns) <sub>&#64;Dnuns</sub> | **1** | 1 | 0 | 0 | 0 |
+| 162 | [Vandinelson Rocha](https://github.com/vandinelsonrocha) <sub>&#64;vandinelsonrocha</sub> | **1** | 1 | 0 | 0 | 0 |
+| 163 | [Tânia dos Santos](https://github.com/TaniaDosSantos) <sub>&#64;TaniaDosSantos</sub> | **1** | 1 | 0 | 0 | 0 |
+| 164 | [01100011100100100011100](https://github.com/01010110001001000) <sub>&#64;01010110001001000</sub> | **1** | 1 | 0 | 0 | 0 |
+| 165 | [João Cláudio Soares](https://github.com/joao-claudio1) <sub>&#64;joao-claudio1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Héricles](https://github.com/hacles100) <sub>&#64;hacles100</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [Kelton Furtado](https://github.com/kcfurtado) <sub>&#64;kcfurtado</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [crispiniano](https://github.com/crispadjas) <sub>&#64;crispadjas</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Clóvis Graça](https://github.com/cloviscbg) <sub>&#64;cloviscbg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Wilson Santos](https://github.com/wydewilson) <sub>&#64;wydewilson</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [antonio031](https://github.com/antonio031) <sub>&#64;antonio031</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Nuno Miguel](https://github.com/nunonux) <sub>&#64;nunonux</sub> | **1** | 0 | 0 | 0 | 1 |
+| 173 | [Ivan Lopes](https://github.com/ivex001) <sub>&#64;ivex001</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [Augusto Correia](https://github.com/AugustoGugu94) <sub>&#64;AugustoGugu94</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1073,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 295 of 442 discovered developers (147 awaiting measurement).
+- **Measured:** 301 of 442 discovered developers (141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 45 of 120 in round 1.

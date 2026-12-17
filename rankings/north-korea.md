@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 121</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/Antigravity-TG-Big-Bro"><b>sunyuchentrx/Antigravity-TG-Big-Bro</b></a><br><sub>别发广告了，Big Bro is Watching You</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -388,59 +388,59 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/GunZ-The-Duel-Items"><b>Duzopy/GunZ-The-Duel-Items</b></a><br><sub>GunZ The Duel Items</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/OrangePi-Zero-3"><b>aMiscreant/OrangePi-Zero-3</b></a><br><sub>Orange Pi Zero 3, including peripherals like TFT screens, sensors, and other essential hardware. It provides a collecti…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/uvr5-cli"><b>dddqmmx/uvr5-cli</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/nmapscan"><b>norksec/nmapscan</b></a><br><sub>Simple python nmap scanner</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/PIIscout"><b>0x4f53/PIIscout</b></a><br><sub>Continuous PII classification and reporting on the internet, powered by AI!</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/so-vits-svc-cover"><b>dddqmmx/so-vits-svc-cover</b></a><br><sub>这是一个使用so-vits-svc进行ai翻唱的mirai插件</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/Sanitizr"><b>aMiscreant/Sanitizr</b></a><br><sub>Sanitizr is a powerful Android utility app for cleaning metadata and timestamps from various file types including image…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/GunZ-The-Duel-Items"><b>Duzopy/GunZ-The-Duel-Items</b></a><br><sub>GunZ The Duel Items</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
-| No language detected | 16 | ████▊ | 923 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| No language detected | 16 | ████▊ | 924 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
 | Go | 10 | ███ | 861 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | Java | 6 | █▊ | 34 | #36 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
@@ -768,7 +768,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 40 of 130 in round 1.
+- **Location discovery:** term 43 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

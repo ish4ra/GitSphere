@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/faridun-dev"><img src="https://avatars.githubusercontent.com/u/121972180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faridun-dev"><b>Faridun Fatkhullozoda</b></a><br><sub>&#64;faridun-dev</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">19</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
@@ -388,24 +388,24 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Jony-2002"><img src="https://avatars.githubusercontent.com/u/103990014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jony-2002"><b>Niyozbekov Jahongir</b></a><br><sub>&#64;Jony-2002</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">15</td>
-<td><sub>Tajikistan, GBAO, Khorog</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/islom-sattorov"><img src="https://avatars.githubusercontent.com/u/92604583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islom-sattorov"><b>islom-sattorov</b></a><br><sub>&#64;islom-sattorov</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">14</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/MirsaidovUmed"><img src="https://avatars.githubusercontent.com/u/100332870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MirsaidovUmed"><b>OskarIT</b></a><br><sub>&#64;MirsaidovUmed</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">23</td>
 <td><sub>Dushanbe,Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/Jony-2002"><img src="https://avatars.githubusercontent.com/u/103990014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jony-2002"><b>Niyozbekov Jahongir</b></a><br><sub>&#64;Jony-2002</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">15</td>
+<td><sub>Tajikistan, GBAO, Khorog</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -819,7 +819,7 @@
 | 185 | [Aiyom](https://github.com/Aiyom) <sub>&#64;Aiyom</sub> | **10** | 32 | <sub>Tajikistan</sub> |
 | 186 | [Mehrob Davlatov](https://github.com/mdavlatov) <sub>&#64;mdavlatov</sub> | **10** | 22 | <sub>Dushanbe, Tajikistan</sub> |
 | 187 | [Komron1101](https://github.com/Komron1101) <sub>&#64;Komron1101</sub> | **10** | 18 | <sub>Tajikistan, Dushanbe</sub> |
-| 188 | [Shodmon Inoyatzoda](https://github.com/Shodmon0406) <sub>&#64;Shodmon0406</sub> | **10** | 15 | <sub>Dushanbe, Tajikistan</sub> |
+| 188 | [Shodmon Inoyatzoda](https://github.com/Shodmon0406) <sub>&#64;Shodmon0406</sub> | **10** | 16 | <sub>Dushanbe, Tajikistan</sub> |
 | 189 | [Shahrom Sharipov](https://github.com/shahrom123) <sub>&#64;shahrom123</sub> | **10** | 14 | <sub>Tajikistan, Dushanbe</sub> |
 | 190 | [azimjon-nematov](https://github.com/azimjon-nematov) <sub>&#64;azimjon-nematov</sub> | **10** | 13 | <sub>Tajikistan</sub> |
 | 191 | [George](https://github.com/OdinManiac) <sub>&#64;OdinManiac</sub> | **10** | 11 | <sub>Tajikistan</sub> |

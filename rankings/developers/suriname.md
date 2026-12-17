@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/pawiromitchel"><img src="https://avatars.githubusercontent.com/u/11035568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pawiromitchel"><b>Mitchel</b></a><br><sub>&#64;pawiromitchel</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>92</b></td>
 <td align="right">146</td>
 <td><sub>Suriname</sub></td>
 </tr>

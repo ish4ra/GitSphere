@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/NeuralNine"><img src="https://avatars.githubusercontent.com/u/49538132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeuralNine"><b>Florian Dedov</b></a><br><sub>&#64;NeuralNine</sub></td>
-<td align="right"><b>11,138</b></td>
+<td align="right"><b>11,140</b></td>
 <td align="right">21</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrousavy"><b>Marc Rousavy</b></a><br><sub>&#64;mrousavy</sub></td>
-<td align="right"><b>5,333</b></td>
+<td align="right"><b>5,334</b></td>
 <td align="right">179</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -1158,14 +1158,14 @@
 | 508 | [Philipp A. Hartmann](https://github.com/pah) <sub>&#64;pah</sub> | **106** | 12 | <sub>Linz, Austria</sub> |
 | 509 | [Marius-Constantin Dinu](https://github.com/Xpitfire) <sub>&#64;Xpitfire</sub> | **105** | 72 | <sub>Linz, Austria</sub> |
 | 510 | [Ograh Joshua Oghenerukevwe](https://github.com/JasperMyles) <sub>&#64;JasperMyles</sub> | **105** | 35 | <sub>Graz, Austria.</sub> |
-| 511 | [Lukas Bachschwell](https://github.com/s00500) <sub>&#64;s00500</sub> | **104** | 115 | <sub>Vienna</sub> |
-| 512 | [Atrox](https://github.com/Atrox) <sub>&#64;Atrox</sub> | **104** | 84 | <sub>Austria</sub> |
-| 513 | [Flo Lee](https://github.com/Flohack74) <sub>&#64;Flohack74</sub> | **104** | 74 | <sub>Vienna, Austria</sub> |
-| 514 | [Sina Sadeghi](https://github.com/Cimorexave) <sub>&#64;Cimorexave</sub> | **104** | 71 | <sub>Austria, Vienna</sub> |
-| 515 | [Fabian Pimminger](https://github.com/fabianpimminger) <sub>&#64;fabianpimminger</sub> | **104** | 22 | <sub>Vienna, Austria</sub> |
-| 516 | [Philipp Normann](https://github.com/philippnormann) <sub>&#64;philippnormann</sub> | **104** | 19 | <sub>Vienna, Austria</sub> |
-| 517 | [Admiral H. Curtiss](https://github.com/AdmiralCurtiss) <sub>&#64;AdmiralCurtiss</sub> | **103** | 170 | <sub>Austria</sub> |
-| 518 | [Herbert Poul](https://github.com/hpoul) <sub>&#64;hpoul</sub> | **103** | 142 | <sub>Vienna, Austria</sub> |
+| 511 | [Atrox](https://github.com/Atrox) <sub>&#64;Atrox</sub> | **104** | 84 | <sub>Austria</sub> |
+| 512 | [Flo Lee](https://github.com/Flohack74) <sub>&#64;Flohack74</sub> | **104** | 74 | <sub>Vienna, Austria</sub> |
+| 513 | [Sina Sadeghi](https://github.com/Cimorexave) <sub>&#64;Cimorexave</sub> | **104** | 71 | <sub>Austria, Vienna</sub> |
+| 514 | [Fabian Pimminger](https://github.com/fabianpimminger) <sub>&#64;fabianpimminger</sub> | **104** | 22 | <sub>Vienna, Austria</sub> |
+| 515 | [Philipp Normann](https://github.com/philippnormann) <sub>&#64;philippnormann</sub> | **104** | 19 | <sub>Vienna, Austria</sub> |
+| 516 | [Admiral H. Curtiss](https://github.com/AdmiralCurtiss) <sub>&#64;AdmiralCurtiss</sub> | **103** | 170 | <sub>Austria</sub> |
+| 517 | [Herbert Poul](https://github.com/hpoul) <sub>&#64;hpoul</sub> | **103** | 142 | <sub>Vienna, Austria</sub> |
+| 518 | [Lukas Bachschwell](https://github.com/s00500) <sub>&#64;s00500</sub> | **103** | 115 | <sub>Vienna</sub> |
 | 519 | [Rob Axelsen](https://github.com/robaxelsen) <sub>&#64;robaxelsen</sub> | **103** | 93 | <sub>Vienna, Austria</sub> |
 | 520 | [Dieter Komendera](https://github.com/kommen) <sub>&#64;kommen</sub> | **103** | 63 | <sub>Vienna, Austria</sub> |
 | 521 | [Michael](https://github.com/tonka3000) <sub>&#64;tonka3000</sub> | **103** | 52 | <sub>Austria</sub> |

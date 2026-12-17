@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/djvelimir"><img src="https://avatars.githubusercontent.com/u/20823832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djvelimir"><b>Velimir Đurković</b></a><br><sub>&#64;djvelimir</sub></td>
-<td align="right"><b>11,002</b></td>
+<td align="right"><b>11,005</b></td>
 <td align="right">33</td>
 <td><sub>Novi Sad, Vojvodina, Serbia</sub></td>
 </tr>
@@ -793,7 +793,7 @@
 | 159 | [DreyAnd](https://github.com/DreyAnd) <sub>&#64;DreyAnd</sub> | **106** | 17 | <sub>Serbia</sub> |
 | 160 | [Nikita Rusetskii](https://github.com/xtenzQ) <sub>&#64;xtenzQ</sub> | **105** | 72 | <sub>Belgrade</sub> |
 | 161 | [cryptoniknik](https://github.com/cryptoniknik) <sub>&#64;cryptoniknik</sub> | **105** | 1 | <sub>Belgrad</sub> |
-| 162 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **104** | 188 | <sub>Kikinda</sub> |
+| 162 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **103** | 188 | <sub>Kikinda</sub> |
 | 163 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **103** | 115 | <sub>Novi Sad, Serbia</sub> |
 | 164 | [Marko Anić](https://github.com/anicmarko9) <sub>&#64;anicmarko9</sub> | **103** | 4 | <sub>Belgrade</sub> |
 | 165 | [Nikola Ubavić](https://github.com/ubavic) <sub>&#64;ubavic</sub> | **102** | 36 | <sub>Serbia</sub> |

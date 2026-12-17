@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 101</sub> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 102</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>101</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>102</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -917,24 +917,25 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/RedBlueCrown"><img src="https://avatars.githubusercontent.com/u/174655627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedBlueCrown"><b>MaGra</b></a><br><sub>&#64;RedBlueCrown · 0 followers</sub></td>
+<td><a href="https://github.com/Plectar"><img src="https://avatars.githubusercontent.com/u/116709062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Plectar"><b>Plectar</b></a><br><sub>&#64;Plectar · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 </tbody>
 </table>
 
-### Ranks 101–101
+### Ranks 101–102
 
 <details>
-<summary><b>Ranks 101–101</b></summary>
+<summary><b>Ranks 101–102</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [雷喵嗷呜](https://github.com/ThunderBiltz) <sub>&#64;ThunderBiltz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [MaGra](https://github.com/RedBlueCrown) <sub>&#64;RedBlueCrown</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [雷喵嗷呜](https://github.com/ThunderBiltz) <sub>&#64;ThunderBiltz</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -998,7 +999,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 267 of 288 discovered developers (21 awaiting measurement).
+- **Measured:** 273 of 288 discovered developers (15 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1059,8 +1059,8 @@
 | 417 | [Charlie P Dionisi](https://github.com/kranelox) <sub>&#64;kranelox</sub> | **15** | 2 | <sub>Asuncion, Paraguay</sub> |
 | 418 | [fernicar](https://github.com/fernicar) <sub>&#64;fernicar</sub> | **14** | 229 | <sub>Paraguay</sub> |
 | 419 | [Meliton Levy](https://github.com/LevyDeSales) <sub>&#64;LevyDeSales</sub> | **14** | 87 | <sub>Asunción, Paraguay</sub> |
-| 420 | [Irvin Cardozo](https://github.com/irvinmarceloc) <sub>&#64;irvinmarceloc</sub> | **14** | 52 | <sub>Paraguay</sub> |
-| 421 | [Enrique Chenu](https://github.com/enchenu) <sub>&#64;enchenu</sub> | **14** | 51 | <sub>Ciudad del Este - Paraguay</sub> |
+| 420 | [Enrique Chenu](https://github.com/enchenu) <sub>&#64;enchenu</sub> | **14** | 52 | <sub>Ciudad del Este - Paraguay</sub> |
+| 421 | [Irvin Cardozo](https://github.com/irvinmarceloc) <sub>&#64;irvinmarceloc</sub> | **14** | 52 | <sub>Paraguay</sub> |
 | 422 | [Jorge Enciso](https://github.com/Jorgedavyd) <sub>&#64;Jorgedavyd</sub> | **14** | 49 | <sub>Asunción, Paraguay</sub> |
 | 423 | [Silvio](https://github.com/silviosisa) <sub>&#64;silviosisa</sub> | **14** | 37 | <sub>Paraguay</sub> |
 | 424 | [Arturo Sosa Bagnoli](https://github.com/Bagnoli95) <sub>&#64;Bagnoli95</sub> | **14** | 34 | <sub>Paraguay</sub> |

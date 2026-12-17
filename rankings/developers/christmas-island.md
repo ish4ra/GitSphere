@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;258 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;259 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CX.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">48</td>
 <td><sub>Christmas Island</sub></td>
 </tr>

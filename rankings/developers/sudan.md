@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/YahyaAtta"><img src="https://avatars.githubusercontent.com/u/109026844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahyaAtta"><b>YAHYA ATTA</b></a><br><sub>&#64;YahyaAtta</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
+<td><sub>Sudan Khartoum</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/harranali"><img src="https://avatars.githubusercontent.com/u/28562302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harranali"><b>harranali</b></a><br><sub>&#64;harranali</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Mohamad-Isam"><img src="https://avatars.githubusercontent.com/u/116897631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamad-Isam"><b>Mohamed Isam</b></a><br><sub>&#64;Mohamad-Isam</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td><sub>Khartoum / Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/YahyaAtta"><img src="https://avatars.githubusercontent.com/u/109026844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahyaAtta"><b>YAHYA ATTA</b></a><br><sub>&#64;YahyaAtta</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">20</td>
-<td><sub>Sudan Khartoum</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1054,7 +1054,7 @@
 | 412 | [Mohamed Sulieman Alomda](https://github.com/hamadax2) <sub>&#64;hamadax2</sub> | **2** | 30 | <sub>Sudan</sub> |
 | 413 | [https://github.com/mohammedmatar](https://github.com/jmatar-sd) <sub>&#64;jmatar-sd</sub> | **2** | 28 | <sub>Sudan</sub> |
 | 414 | [Nader Nageeb](https://github.com/NaderNageeb) <sub>&#64;NaderNageeb</sub> | **2** | 22 | <sub>Sudan , KH</sub> |
-| 415 | [Omer Abdelaziz](https://github.com/OmerAbdel-aziz) <sub>&#64;OmerAbdel-aziz</sub> | **2** | 21 | <sub>Sudan</sub> |
+| 415 | [Omer Abdelaziz](https://github.com/OmerAbdel-aziz) <sub>&#64;OmerAbdel-aziz</sub> | **2** | 22 | <sub>Sudan</sub> |
 | 416 | [Abdullah mosa](https://github.com/abdallla-mosa) <sub>&#64;abdallla-mosa</sub> | **2** | 20 | <sub>Sudan Khartoum</sub> |
 | 417 | [mohammed kamal](https://github.com/Mohammed11441290) <sub>&#64;Mohammed11441290</sub> | **2** | 19 | <sub>sudan</sub> |
 | 418 | [Rajaa Abdelaati](https://github.com/RajaaAbdelaati) <sub>&#64;RajaaAbdelaati</sub> | **2** | 19 | <sub>Sudan</sub> |

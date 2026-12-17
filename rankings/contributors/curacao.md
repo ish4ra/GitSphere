@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/weyert"><img src="https://avatars.githubusercontent.com/u/7049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weyert"><b>Weyert de Boer</b></a><br><sub>&#64;weyert · 43 followers</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">70</td>
 <td align="right">6</td>
-<td align="right">10</td>
+<td align="right">8</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -386,7 +386,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **38** | #1 |
-| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **10** | #6 |
+| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **8** | #6 |
 | 🥉 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **1** | #2 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **1** | #7 |
 

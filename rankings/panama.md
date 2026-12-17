@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/Jcanotorr06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jcanotorr06/solid-marquee"><b>Jcanotorr06/solid-marquee</b></a><br><sub>A lightweight Solid component that utilizes the power of CSS animations to create silky smooth marquees.</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><img src="https://github.com/xiloss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiloss/harbor-workshop"><b>xiloss/harbor-workshop</b></a><br><sub>A workshop with Harbor registry</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/shogoki-vnz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages"><b>shogoki-vnz/SynthRiders-CustomStages</b></a><br><sub>Unity project template for the making of SynthRiders Custom Stages</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Commandtechno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Commandtechno/Scarbon"><b>Commandtechno/Scarbon</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Jcanotorr06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jcanotorr06/solid-marquee"><b>Jcanotorr06/solid-marquee</b></a><br><sub>A lightweight Solid component that utilizes the power of CSS animations to create silky smooth marquees.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -744,7 +744,7 @@
 | Ruby | 3 | █▏ | 151 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
 | Swift | 2 | ▊ | 357 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | HTML | 2 | ▊ | 68 | #38 <a href="https://github.com/CMBill/lxgw-wenkai-web">CMBill/lxgw-wenkai-web</a> |
-| Shell | 2 | ▊ | 29 | #80 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
+| Shell | 2 | ▊ | 29 | #79 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
 | Cuda | 1 | ▍ | 367 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
 | Perl | 1 | ▍ | 115 | #14 <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox">Digital-Naturalism-Laboratories/Mothbox</a> |
 | CMake | 1 | ▍ | 96 | #17 <a href="https://github.com/issaiass/realsense2_description">issaiass/realsense2&#95;description</a> |
@@ -755,7 +755,7 @@
 | Dart | 1 | ▍ | 23 | #63 <a href="https://github.com/globalmpc/rwa-kit-flutter">globalmpc/rwa-kit-flutter</a> |
 | PLSQL | 1 | ▍ | 20 | #66 <a href="https://github.com/aldocano29/AmandaDocxPrinter">aldocano29/AmandaDocxPrinter</a> |
 | TeX | 1 | ▍ | 16 | #78 <a href="https://github.com/linkmoises/dnd-oneshots">linkmoises/dnd-oneshots</a> |
-| C# | 1 | ▍ | 15 | #81 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
+| C# | 1 | ▍ | 15 | #80 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
 | CSS | 1 | ▍ | 14 | #87 <a href="https://github.com/Yizack/embeddable-music-player">Yizack/embeddable-music-player</a> |
 
 </details>

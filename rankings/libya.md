@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,94 +423,94 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/K4PS3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker"><b>K4PS3/ps4-dlc-unlocker-maker</b></a><br><sub>Create PS4 dlc unlocker fpkg</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td>Batchfile</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Library-Managements-System"><b>Nojaid-Ad/Library-Managements-System</b></a><br><sub>IDE Netbeans 24 (Java) + Sqlite</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad"><b>Nojaid-Ad/Nojaid-Ad</b></a><br><sub>Welcome to my GitHub profile. Take your time exploring my work and projects.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad.github.io"><b>Nojaid-Ad/Nojaid-Ad.github.io</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad.QuickChat.io"><b>Nojaid-Ad/Nojaid-Ad.QuickChat.io</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day"><b>Nojaid-Ad/Perfect-Day</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day-Informtaion-Technology-Aljmeel"><b>Nojaid-Ad/Perfect-Day-Informtaion-Technology-Aljmeel</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day-WebSite"><b>Nojaid-Ad/Perfect-Day-WebSite</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day.github.io"><b>Nojaid-Ad/Perfect-Day.github.io</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Taskly"><b>Nojaid-Ad/Taskly</b></a><br><sub>Taskly app source code developed by Nojaid-Ad</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/TypingSpeedTest_ZIP"><b>Nojaid-Ad/TypingSpeedTest&#95;ZIP</b></a><br><sub>in NetBeans press file on tool bar and chose import From ZIP and chose TypingSpeedText&#95;ZIP.zip</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/CVE-2024-44000-LiteSpeed-Cache"><b>absholi7ly/CVE-2024-44000-LiteSpeed-Cache</b></a><br><sub>CVE-2024-44000 is a vulnerability in the LiteSpeed Cache plugin, a popular WordPress plugin. This vulnerability affects…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/Apache-OFBiz-Directory-Traversal-exploit"><b>absholi7ly/Apache-OFBiz-Directory-Traversal-exploit</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/K4PS3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker"><b>K4PS3/ps4-dlc-unlocker-maker</b></a><br><sub>Create PS4 dlc unlocker fpkg</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/BADR-DEEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BADR-DEEV/Fault-Detection-in-Motors"><b>BADR-DEEV/Fault-Detection-in-Motors</b></a><br><sub>fault diagnosis using vibration analysis, Machine Learning, Deep Learning, Explainable AI (XAI), data visualisation, an…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/risc-vee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/risc-vee/Pulsr"><b>risc-vee/Pulsr</b></a><br><sub>An in-process pub-sub broadcaster</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Alashiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alashiq/Flutter-GetX-Auth-Api-Starter"><b>Alashiq/Flutter-GetX-Auth-Api-Starter</b></a><br><sub>Starter Flutter Project (Authentication System with GetX and Restful API)</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/-CVE-2024-21683-RCE-in-Confluence-Data-Center-and-Server"><b>absholi7ly/-CVE-2024-21683-RCE-in-Confluence-Data-Center-and-Server</b></a><br><sub>This vulnerability could allow an attacker to take complete control of a vulnerable Confluence server. This could allow…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,16 +733,16 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 20 | ████████ | 653 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
-| No language detected | 15 | ██████ | 298 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
+| No language detected | 14 | █████▋ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
 | Dart | 9 | ███▋ | 146 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | Kotlin | 8 | ███▎ | 533 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | JavaScript | 7 | ██▊ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | PHP | 7 | ██▊ | 136 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
+| HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | Java | 4 | █▋ | 80 | #31 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
-| HTML | 3 | █▎ | 116 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
 | C++ | 2 | ▊ | 31 | #57 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
 | CSS | 2 | ▊ | 30 | #49 <a href="https://github.com/Nojaid-Ad/Portfolio">Nojaid-Ad/Portfolio</a> |
@@ -750,7 +750,7 @@
 | GLSL | 1 | ▍ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▍ | 46 | #17 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
 | Dockerfile | 1 | ▍ | 22 | #35 <a href="https://github.com/sdekna/sveltekit-dockerfiles">sdekna/sveltekit-dockerfiles</a> |
-| Batchfile | 1 | ▍ | 17 | #58 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
+| Batchfile | 1 | ▍ | 16 | #70 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▍ | 14 | #75 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
 | Jupyter Notebook | 1 | ▍ | 12 | #86 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
 | GDScript | 1 | ▍ | 11 | #94 <a href="https://github.com/ibrahimelaradi/Neural-Network-demo">ibrahimelaradi/Neural-Network-demo</a> |

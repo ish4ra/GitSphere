@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | <a href="./contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | <a href="./contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/jattanjie21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jattanjie21/awesome-tools"><b>jattanjie21/awesome-tools</b></a><br><sub>Essential open source software and AI tools for building faster. No fluff, just tools that solve real problems.</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">4</td>
+<td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 115 multi-repository owners are queued for expansion.
-- **Location discovery:** term 43 of 108 in round 1.
+- **Location discovery:** term 46 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

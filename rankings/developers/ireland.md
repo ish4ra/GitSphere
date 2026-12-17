@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">110</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -774,8 +774,8 @@
 | 140 | [David Coallier](https://github.com/davidcoallier) <sub>&#64;davidcoallier</sub> | **231** | 149 | <sub>Cork, Ireland</sub> |
 | 141 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **230** | 246 | <sub>Ireland</sub> |
 | 142 | [Owen Shepherd](https://github.com/414owen) <sub>&#64;414owen</sub> | **227** | 193 | <sub>Ireland</sub> |
-| 143 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **227** | 117 | <sub>Ireland, Clonmel</sub> |
-| 144 | [Pablo Gonzalez](https://github.com/pgonzaleznetwork) <sub>&#64;pgonzaleznetwork</sub> | **227** | 75 | <sub>Ireland</sub> |
+| 143 | [Pablo Gonzalez](https://github.com/pgonzaleznetwork) <sub>&#64;pgonzaleznetwork</sub> | **227** | 75 | <sub>Ireland</sub> |
+| 144 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **226** | 117 | <sub>Ireland, Clonmel</sub> |
 | 145 | [Ashteya Biharisingh](https://github.com/ashteya) <sub>&#64;ashteya</sub> | **224** | 19 | <sub>Cork, Ireland</sub> |
 | 146 | [Ranga Vadhineni](https://github.com/rangav) <sub>&#64;rangav</sub> | **219** | 58 | <sub>Dublin, Ireland</sub> |
 | 147 | [Ian Duffy](https://github.com/imduffy15) <sub>&#64;imduffy15</sub> | **218** | 245 | <sub>Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,730 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 1,776 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

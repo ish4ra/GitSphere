@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -849,7 +849,7 @@
 | 215 | [Gabriel Fernandez](https://github.com/GABETROLL) <sub>&#64;GABETROLL</sub> | **12** | 46 | <sub>Puerto Rico</sub> |
 | 216 | [Abdiel Aviles](https://github.com/abdielou) <sub>&#64;abdielou</sub> | **12** | 43 | <sub>Puerto Rico</sub> |
 | 217 | [Jose J. Mendez Rodriguez](https://github.com/jjmendezrodriguez) <sub>&#64;jjmendezrodriguez</sub> | **12** | 38 | <sub>Puerto Rico</sub> |
-| 218 | [Pedro Lorenzo Rosario](https://github.com/PALR-DEV) <sub>&#64;PALR-DEV</sub> | **12** | 37 | <sub>Puerto Rico</sub> |
+| 218 | [Pedro Lorenzo Rosario](https://github.com/PALR-DEV) <sub>&#64;PALR-DEV</sub> | **12** | 38 | <sub>Puerto Rico</sub> |
 | 219 | [Yadiel Abner Rodríguez Jorge](https://github.com/neokuze) <sub>&#64;neokuze</sub> | **12** | 28 | <sub>Puerto Rico</sub> |
 | 220 | [María E. Ramos Morales](https://github.com/meramos) <sub>&#64;meramos</sub> | **12** | 25 | <sub>San Juan, Puerto Rico</sub> |
 | 221 | [Anthony Encarnacion](https://github.com/AntEncarnacion) <sub>&#64;AntEncarnacion</sub> | **12** | 23 | <sub>Puerto Rico</sub> |

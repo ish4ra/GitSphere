@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟢 85</sub></a> | <a href="../developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 10</sub> |
+| <a href="../anguilla.md">⭐<br><sub>Repositories</sub><br><sub>🟢 85</sub></a> | <a href="../developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 9</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;668 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>9</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;667 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AI.json">JSON</a>
 
 </div>
 
@@ -89,15 +89,6 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/anguillavacation"><img src="https://avatars.githubusercontent.com/u/250006936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anguillavacation"><b>anguilla</b></a><br><sub>&#64;anguillavacation · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/MindBreaker096"><img src="https://avatars.githubusercontent.com/u/113501418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MindBreaker096"><b>Huazhe Wang</b></a><br><sub>&#64;MindBreaker096 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -106,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/vidamarkets"><img src="https://avatars.githubusercontent.com/u/249591748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vidamarkets"><b>Vida Markets</b></a><br><sub>&#64;vidamarkets · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

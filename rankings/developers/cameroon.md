@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/CarlTeclancing"><img src="https://avatars.githubusercontent.com/u/89694441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlTeclancing"><b>Yuven Carlson D</b></a><br><sub>&#64;CarlTeclancing</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">180</td>
-<td><sub>Yaounde cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/Starland9"><img src="https://avatars.githubusercontent.com/u/86841267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starland9"><b>Landry Simo</b></a><br><sub>&#64;Starland9</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">148</td>
 <td><sub>Douala, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/CarlTeclancing"><img src="https://avatars.githubusercontent.com/u/89694441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlTeclancing"><b>Yuven Carlson D</b></a><br><sub>&#64;CarlTeclancing</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">180</td>
+<td><sub>Yaounde cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

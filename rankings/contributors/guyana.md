@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 281</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 102</sub> |
+| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 281</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 106</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>102</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -927,15 +927,19 @@
 </tbody>
 </table>
 
-### Ranks 101–102
+### Ranks 101–106
 
 <details>
-<summary><b>Ranks 101–102</b></summary>
+<summary><b>Ranks 101–106</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Renz](https://github.com/RenzNilez1) <sub>&#64;RenzNilez1</sub> | **1** | 0 | 0 | 0 | 0 |
 | 102 | [Ricardo Wilson](https://github.com/ricardowilson592) <sub>&#64;ricardowilson592</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [Thamesh Bharrat](https://github.com/Tbharrat) <sub>&#64;Tbharrat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 104 | [Masto thelemarque](https://github.com/tcresviteltechnologiedigital-ops) <sub>&#64;tcresviteltechnologiedigital-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Remy](https://github.com/tortu-SEC) <sub>&#64;tortu-SEC</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [VmeSportsBar](https://github.com/VmeSportsBar) <sub>&#64;VmeSportsBar</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -994,7 +998,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 274 of 281 discovered developers (7 awaiting measurement).
+- **Measured:** 280 of 281 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 15 Dec 2026.

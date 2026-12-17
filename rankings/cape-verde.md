@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | <a href="./contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | <a href="./contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/hubdigital"><b>NunoLima10/hubdigital</b></a><br><sub>🎉Um Hub digital de código aberto para impulsionar a inovação em Cabo Verde, descobrir, partilhar e apoiar projetos e p…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">7</td>
+<td align="right"><b>32</b></td>
+<td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/spec-drop"><b>NunoLima10/spec-drop</b></a><br><sub>Open-source developer tool for turning Markdown technical docs into polished, mobile-friendly pages you can share insta…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/programmingGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programmingGames/Minotroll"><b>programmingGames/Minotroll</b></a><br><sub>Making a game whit pygame.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/spec-drop"><b>NunoLima10/spec-drop</b></a><br><sub>Open-source developer tool for turning Markdown technical docs into polished, mobile-friendly pages you can share insta…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 1.8k | #4 <a href="https://github.com/amazingandyyy/mern">amazingandyyy/mern</a> |
 | Python | 15 | █████▊ | 2.7k | #1 <a href="https://github.com/blockcypher/explorer">blockcypher/explorer</a> |
-| TypeScript | 14 | █████▍ | 541 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
+| TypeScript | 14 | █████▍ | 543 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ███ | 98 | #37 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▎ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
 | Java | 5 | █▉ | 15 | #91 <a href="https://github.com/kaffonso/MindelPharma">kaffonso/MindelPharma</a> |

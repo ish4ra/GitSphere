@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit · 11 followers</sub></td>
+<td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit · 12 followers</sub></td>
 <td align="right"><b>577</b></td>
 <td align="right">542</td>
 <td align="right">2</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 790</sub> | <a href="../contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 790</sub> | <a href="../contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/tsheringdendup77"><img src="https://avatars.githubusercontent.com/u/126681788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsheringdendup77"><b>Tshering Dendup</b></a><br><sub>&#64;tsheringdendup77</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">2</td>
+<td align="right"><b>102</b></td>
+<td align="right">3</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>

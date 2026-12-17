@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter · 0 followers</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">103</td>
-<td align="right">12</td>
+<td align="right"><b>157</b></td>
+<td align="right">117</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -198,7 +198,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
 | 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #5 |
-| 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **12** | #4 |
+| 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **16** | #4 |
 | 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **8** | #9 |
 | 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #2 |
 

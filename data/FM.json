@@ -5,7 +5,7 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":104,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":48,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":104,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":51,"terms":59,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOVhzdWw","name":"NIKKE-Launcher-Check","nameWithOwner":"MotherSphere/NIKKE-Launcher-Check","url":"https://github.com/MotherSphere/NIKKE-Launcher-Check","description":"Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and macOS.","stars":120,"forks":4,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-11-03T19:19:24Z","pushedAt":"2026-11-09T18:00:56Z","archived":false,"owner":{"login":"MotherSphere","name":"MotherSphere","type":"User","url":"https://github.com/MotherSphere","location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"R_kgDOG8HsQw","name":"Argoniano","nameWithOwner":"Cassonetto/Argoniano","url":"https://github.com/Cassonetto/Argoniano","description":"Visualizzatore backup piattaforma Argo","stars":2,"forks":0,"primaryLanguage":"Visual Basic .NET","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-03-03T11:36:57Z","pushedAt":"2023-04-08T23:26:11Z","archived":false,"owner":{"login":"Cassonetto","name":"Cestino personale","type":"Organization","url":"https://github.com/Cassonetto","location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNjE4NDQ0OTM=","name":"leaflet-travel-mapper","nameWithOwner":"toshioue/leaflet-travel-mapper","url":"https://github.com/toshioue/leaflet-travel-mapper","description":"This repo implements the leaflet js library. A web app that allows to plot travel points on a map and create an infographic travel map story.","stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2021-04-26T17:55:31Z","pushedAt":"2021-05-11T00:42:30Z","archived":false,"owner":{"login":"toshioue","name":"Hitoshi Oue","type":"User","url":"https://github.com/toshioue","location":"Pohnpei, Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOMQQI4Q","name":"nc-lib-gui","nameWithOwner":"toshioue/nc-lib-gui","url":"https://github.com/toshioue/nc-lib-gui","description":"the compiled version of modified NOCODB - UI","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-07-01T01:16:12Z","pushedAt":"2024-11-02T16:01:17Z","archived":false,"owner":{"login":"toshioue","name":"Hitoshi Oue","type":"User","url":"https://github.com/toshioue","location":"Pohnpei, Micronesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "e1b17b2ace3a7d9f",
-"updatedAt": "2026-12-17T06:29:00.847Z",
+"contentHash": "ce2b4c5fa83baa37",
+"updatedAt": "2026-12-17T07:10:43.160Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-17T06:29:00.847Z"
+"generatedAt": "2026-12-17T07:10:43.160Z"
 }

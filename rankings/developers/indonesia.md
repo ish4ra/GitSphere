@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
+| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendisantika"><b>Hendi Santika</b></a><br><sub>&#64;hendisantika</sub></td>
-<td align="right"><b>2,072</b></td>
+<td align="right"><b>2,075</b></td>
 <td align="right">2,349</td>
 <td><sub>Bandung Jawa Barat - Indonesia</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/r17x"><img src="https://avatars.githubusercontent.com/u/16365952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r17x"><b>RiN</b></a><br><sub>&#64;r17x</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">310</td>
 <td><sub>Jakarta, Indonesia</sub></td>
 </tr>
@@ -754,8 +754,8 @@
 | 120 | [Rasya Rayhan](https://github.com/RasyaaDev) <sub>&#64;RasyaaDev</sub> | **518** | 54 | <sub>Indonesia, East Java , Sidoarjo…</sub> |
 | 121 | [izzalDev](https://github.com/izzalDev) <sub>&#64;izzalDev</sub> | **517** | 119 | <sub>Indonesia</sub> |
 | 122 | [iBNu Maksum](https://github.com/ibnux) <sub>&#64;ibnux</sub> | **514** | 114 | <sub>Kota Serang, Banten, Indonesia</sub> |
-| 123 | [Naufal Rabbani](https://github.com/BosNaufal) <sub>&#64;BosNaufal</sub> | **512** | 74 | <sub>Sidoarjo</sub> |
-| 124 | [Sandikha Rahardi](https://github.com/kuldii) <sub>&#64;kuldii</sub> | **511** | 84 | <sub>Indonesia</sub> |
+| 123 | [Sandikha Rahardi](https://github.com/kuldii) <sub>&#64;kuldii</sub> | **511** | 84 | <sub>Indonesia</sub> |
+| 124 | [Naufal Rabbani](https://github.com/BosNaufal) <sub>&#64;BosNaufal</sub> | **511** | 74 | <sub>Sidoarjo</sub> |
 | 125 | [Elvira Firmansyah](https://github.com/elvirafimansyah) <sub>&#64;elvirafimansyah</sub> | **511** | 26 | <sub>Indonesia</sub> |
 | 126 | [Nurutomo](https://github.com/Nurutomo) <sub>&#64;Nurutomo</sub> | **510** | 51 | <sub>Mojokerto, Indonesia</sub> |
 | 127 | [Ayra Hikari](https://github.com/AyraHikari) <sub>&#64;AyraHikari</sub> | **506** | 137 | <sub>Indonesia</sub> |
@@ -994,13 +994,13 @@
 | 352 | [Faisal L](https://github.com/salluthdev) <sub>&#64;salluthdev</sub> | **247** | 5 | <sub>Medan, Indonesia</sub> |
 | 353 | [aim](https://github.com/aimeliala) <sub>&#64;aimeliala</sub> | **246** | 249 | <sub>Indonesia</sub> |
 | 354 | [Diky Arga](https://github.com/dikyarga) <sub>&#64;dikyarga</sub> | **246** | 116 | <sub>Indonesia</sub> |
-| 355 | [Arlan Tri Handika](https://github.com/handikatriarlan) <sub>&#64;handikatriarlan</sub> | **244** | 122 | <sub>Indonesia</sub> |
-| 356 | [Adam Rahmat Ilahi](https://github.com/adamjatim) <sub>&#64;adamjatim</sub> | **244** | 84 | <sub>Surabaya, East Java, Indonesia</sub> |
-| 357 | [Muhammad Syifa](https://github.com/emsifa) <sub>&#64;emsifa</sub> | **244** | 82 | <sub>Jakarta, Indonesia</sub> |
-| 358 | [Widhyatma](https://github.com/widhyatma) <sub>&#64;widhyatma</sub> | **244** | 46 | <sub>Indonesia</sub> |
-| 359 | [Ce](https://github.com/UrSourceCode) <sub>&#64;UrSourceCode</sub> | **244** | 21 | <sub>Surabaya, Indonesia</sub> |
-| 360 | [Muhammad Muhajir](https://github.com/muhajirdev) <sub>&#64;muhajirdev</sub> | **243** | 187 | <sub>Indonesia</sub> |
-| 361 | [Abdul Fattah Ikhsan](https://github.com/ikhsanalatsary) <sub>&#64;ikhsanalatsary</sub> | **243** | 157 | <sub>Indonesia</sub> |
+| 355 | [Abdul Fattah Ikhsan](https://github.com/ikhsanalatsary) <sub>&#64;ikhsanalatsary</sub> | **244** | 157 | <sub>Indonesia</sub> |
+| 356 | [Arlan Tri Handika](https://github.com/handikatriarlan) <sub>&#64;handikatriarlan</sub> | **244** | 122 | <sub>Indonesia</sub> |
+| 357 | [Adam Rahmat Ilahi](https://github.com/adamjatim) <sub>&#64;adamjatim</sub> | **244** | 84 | <sub>Surabaya, East Java, Indonesia</sub> |
+| 358 | [Muhammad Syifa](https://github.com/emsifa) <sub>&#64;emsifa</sub> | **244** | 82 | <sub>Jakarta, Indonesia</sub> |
+| 359 | [Widhyatma](https://github.com/widhyatma) <sub>&#64;widhyatma</sub> | **244** | 46 | <sub>Indonesia</sub> |
+| 360 | [Ce](https://github.com/UrSourceCode) <sub>&#64;UrSourceCode</sub> | **244** | 21 | <sub>Surabaya, Indonesia</sub> |
+| 361 | [Muhammad Muhajir](https://github.com/muhajirdev) <sub>&#64;muhajirdev</sub> | **243** | 187 | <sub>Indonesia</sub> |
 | 362 | [Farhan Rivaldy](https://github.com/HaradaKumiko) <sub>&#64;HaradaKumiko</sub> | **243** | 148 | <sub>Balikpapan, Indonesia</sub> |
 | 363 | [Rayhan Kinan Muhannad](https://github.com/rayhankinan) <sub>&#64;rayhankinan</sub> | **243** | 116 | <sub>Bandung, West Java</sub> |
 | 364 | [Aldi Kurniawan](https://github.com/aldiii111) <sub>&#64;aldiii111</sub> | **243** | 32 | <sub>Klaten, Jawa Tengah</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,851 attributed developers are tracked; the cutoff is 119 followers.
+- Organizations are excluded. 1,865 attributed developers are tracked; the cutoff is 119 followers.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

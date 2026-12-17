@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/winter0x11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winter0x11/dotfiles"><b>winter0x11/dotfiles</b></a></td>
+<td><img src="https://github.com/winter0x11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winter0x11/dotfiles"><b>winter0x11/dotfiles</b></a><br><sub>My i3/sway config</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
-- **Location discovery:** term 39 of 39 in round 1.
+- **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

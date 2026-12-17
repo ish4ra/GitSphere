@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">20</td>
+<td><sub>Madagascar, Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/tokiniaina9"><img src="https://avatars.githubusercontent.com/u/49941500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokiniaina9"><b>Toky</b></a><br><sub>&#64;tokiniaina9</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">20</td>
-<td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -668,31 +668,31 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">84</td>
+<td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/Landris18"><img src="https://avatars.githubusercontent.com/u/47665507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Landris18"><b>Landry Manankoraisina</b></a><br><sub>&#64;Landris18</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo 101, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/thonymg"><img src="https://avatars.githubusercontent.com/u/8509486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thonymg"><b>Thony M</b></a><br><sub>&#64;thonymg</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">137</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/starjardin"><img src="https://avatars.githubusercontent.com/u/60210112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starjardin"><b>Tantely Andrianarivola</b></a><br><sub>&#64;starjardin</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">99</td>
 <td><sub>Toamasina/Tamatave (Madagascar)</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">84</td>
-<td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1100,7 +1100,7 @@
 | 458 | [sws2apps-admin](https://github.com/sws2apps-admin) <sub>&#64;sws2apps-admin</sub> | **10** | 1 | <sub>Madagascar</sub> |
 | 459 | [0xIsha27](https://github.com/fabienrak) <sub>&#64;fabienrak</sub> | **9** | 97 | <sub>Madagascar</sub> |
 | 460 | [GASIMIARO Herimana Mandimby](https://github.com/gasimiaro) <sub>&#64;gasimiaro</sub> | **9** | 54 | <sub>MADAGASCAR</sub> |
-| 461 | [Iloniaina](https://github.com/Ilo06) <sub>&#64;Ilo06</sub> | **9** | 53 | <sub>Madagascar</sub> |
+| 461 | [Iloniaina](https://github.com/Ilo06) <sub>&#64;Ilo06</sub> | **9** | 54 | <sub>Madagascar</sub> |
 | 462 | [Tiana Kaleba Andriamanaja](https://github.com/calebandria) <sub>&#64;calebandria</sub> | **9** | 50 | <sub>Madagascar</sub> |
 | 463 | [Patrick](https://github.com/Patricklalaina) <sub>&#64;Patricklalaina</sub> | **9** | 44 | <sub>Madagascar</sub> |
 | 464 | [Bodo Hugo Barwich](https://github.com/bodo-hugo-barwich) <sub>&#64;bodo-hugo-barwich</sub> | **9** | 41 | <sub>Antananarivo, Madagascar</sub> |

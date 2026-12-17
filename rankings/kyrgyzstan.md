@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">3</td>
+<td align="right"><b>73</b></td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | Objective-C | 3 | ▉ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
 | Swift | 3 | ▉ | 73 | #53 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
 | Rust | 2 | ▋ | 375 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
-| TypeScript | 2 | ▋ | 86 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
+| TypeScript | 2 | ▋ | 87 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | Vim Script | 1 | ▎ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
 | Clojure | 1 | ▎ | 117 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |

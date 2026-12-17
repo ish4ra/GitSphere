@@ -5,7 +5,7 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":26,"measuredAccounts":26,"measurementBacklog":0,"window":{"from":"2025-12-14T18:00:00Z","to":"2026-12-14T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":48,"terms":59,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":26,"measuredAccounts":26,"measurementBacklog":0,"window":{"from":"2025-12-14T18:00:00Z","to":"2026-12-14T18:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":51,"terms":59,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODgxtQw","login":"MotherSphere","name":"MotherSphere","url":"https://github.com/MotherSphere","avatarUrl":"https://avatars.githubusercontent.com/u/235695427?s=80&v=4","followers":60,"publicRepos":75,"location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15","contributions":{"public":8130,"commits":7176,"pullRequests":722,"reviews":3,"issues":154,"repositories":68,"windowFrom":"2025-12-14T18:00:00Z","windowTo":"2026-12-14T18:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"MDQ6VXNlcjY5NTYwNzAy","login":"micronesianmacarthur","name":"Mac","url":"https://github.com/micronesianmacarthur","avatarUrl":"https://avatars.githubusercontent.com/u/69560702?s=80&v=4","followers":0,"publicRepos":40,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":53,"commits":6,"pullRequests":1,"reviews":0,"issues":30,"repositories":16,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}},
@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDQ6VXNlcjI2NzE4NjAz","login":"Retrakor","name":"Retrakor","url":"https://github.com/Retrakor","avatarUrl":"https://avatars.githubusercontent.com/u/26718603?s=80&v=4","followers":1,"publicRepos":3,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1,"commits":1,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
   {"rank":5,"id":"U_kgDOEBbicA","login":"K3rryY9teM0","name":"K3rry_Y9te_M0","url":"https://github.com/K3rryY9teM0","avatarUrl":"https://avatars.githubusercontent.com/u/269935216?s=80&v=4","followers":0,"publicRepos":0,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-12T03:00:00Z","windowTo":"2026-12-12T03:00:00Z","measuredOn":"2026-12-12"}}
 ],
-"contentHash": "7a6017b9af457a8c",
-"updatedAt": "2026-12-17T06:29:00.847Z",
+"contentHash": "51a9c59c4a5d2173",
+"updatedAt": "2026-12-17T07:10:43.160Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-17T06:29:00.847Z"
+"generatedAt": "2026-12-17T07:10:43.160Z"
 }

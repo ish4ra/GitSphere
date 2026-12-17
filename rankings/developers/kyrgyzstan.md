@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Toktorov"><img src="https://avatars.githubusercontent.com/u/80959454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toktorov"><b>Toktorov Kurmanbek</b></a><br><sub>&#64;Toktorov</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">60</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Maksbicoin"><img src="https://avatars.githubusercontent.com/u/55776817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maksbicoin"><b>Cryptopunk13(soon1)</b></a><br><sub>&#64;Maksbicoin</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">16</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
@@ -810,20 +810,20 @@
 | 176 | [esenturDev](https://github.com/esenturDev) <sub>&#64;esenturDev</sub> | **18** | 94 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 177 | [Kunduz-rahat](https://github.com/Kunduz-rahat) <sub>&#64;Kunduz-rahat</sub> | **18** | 80 | <sub>Kyrgyzstan</sub> |
 | 178 | [Muhammadaziz Akbarov](https://github.com/muhammadaziz01-dev) <sub>&#64;muhammadaziz01-dev</sub> | **18** | 79 | <sub>Kyrgyzstan , Osh</sub> |
-| 179 | [Sergey Zaborovsky](https://github.com/Seryiza) <sub>&#64;Seryiza</sub> | **18** | 48 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 180 | [AmanturDev11](https://github.com/AmanturDev11) <sub>&#64;AmanturDev11</sub> | **18** | 46 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 181 | [Aibek](https://github.com/Aibek2005osh) <sub>&#64;Aibek2005osh</sub> | **18** | 41 | <sub>Bishkek , Kyrgyzstan</sub> |
-| 182 | [Azimbek Toktosunov](https://github.com/azimust) <sub>&#64;azimust</sub> | **18** | 35 | <sub>Kyrgyzstan</sub> |
-| 183 | [Dmitrii Tsyganov](https://github.com/sylvix) <sub>&#64;sylvix</sub> | **18** | 32 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 184 | [erlan](https://github.com/ErlanBazarov) <sub>&#64;ErlanBazarov</sub> | **18** | 25 | <sub>Kyrgyzstan, Naryn</sub> |
-| 185 | [Tansuluu25](https://github.com/tansuluu) <sub>&#64;tansuluu</sub> | **18** | 20 | <sub>Bishkek,Kyrgyzstan</sub> |
-| 186 | [Ramzi Abdulalishoev](https://github.com/Ramzi-444) <sub>&#64;Ramzi-444</sub> | **18** | 13 | <sub>Naryn, Kyrgyzstan</sub> |
-| 187 | [Karina ★彡](https://github.com/corianderr) <sub>&#64;corianderr</sub> | **18** | 9 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 188 | [DIOR](https://github.com/dioritdev) <sub>&#64;dioritdev</sub> | **18** | 1 | <sub>Kyrgyzstan/Osh</sub> |
-| 189 | [bezbak](https://github.com/bezbak) <sub>&#64;bezbak</sub> | **17** | 77 | <sub>Osh kyrgyzstan</sub> |
-| 190 | [Jura Gorohovsky](https://github.com/gorohoroh) <sub>&#64;gorohoroh</sub> | **17** | 62 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 191 | [Kubanych Asanov](https://github.com/kuba-asanov) <sub>&#64;kuba-asanov</sub> | **17** | 55 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 192 | [Emirlan Rasulov](https://github.com/rasulov-emirlan) <sub>&#64;rasulov-emirlan</sub> | **17** | 49 | <sub>Kyrgyzstan</sub> |
+| 179 | [AmanturDev11](https://github.com/AmanturDev11) <sub>&#64;AmanturDev11</sub> | **18** | 46 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 180 | [Aibek](https://github.com/Aibek2005osh) <sub>&#64;Aibek2005osh</sub> | **18** | 41 | <sub>Bishkek , Kyrgyzstan</sub> |
+| 181 | [Azimbek Toktosunov](https://github.com/azimust) <sub>&#64;azimust</sub> | **18** | 35 | <sub>Kyrgyzstan</sub> |
+| 182 | [Dmitrii Tsyganov](https://github.com/sylvix) <sub>&#64;sylvix</sub> | **18** | 32 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 183 | [erlan](https://github.com/ErlanBazarov) <sub>&#64;ErlanBazarov</sub> | **18** | 25 | <sub>Kyrgyzstan, Naryn</sub> |
+| 184 | [Tansuluu25](https://github.com/tansuluu) <sub>&#64;tansuluu</sub> | **18** | 20 | <sub>Bishkek,Kyrgyzstan</sub> |
+| 185 | [Ramzi Abdulalishoev](https://github.com/Ramzi-444) <sub>&#64;Ramzi-444</sub> | **18** | 13 | <sub>Naryn, Kyrgyzstan</sub> |
+| 186 | [Karina ★彡](https://github.com/corianderr) <sub>&#64;corianderr</sub> | **18** | 9 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 187 | [DIOR](https://github.com/dioritdev) <sub>&#64;dioritdev</sub> | **18** | 1 | <sub>Kyrgyzstan/Osh</sub> |
+| 188 | [bezbak](https://github.com/bezbak) <sub>&#64;bezbak</sub> | **17** | 77 | <sub>Osh kyrgyzstan</sub> |
+| 189 | [Jura Gorohovsky](https://github.com/gorohoroh) <sub>&#64;gorohoroh</sub> | **17** | 62 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 190 | [Kubanych Asanov](https://github.com/kuba-asanov) <sub>&#64;kuba-asanov</sub> | **17** | 55 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 191 | [Emirlan Rasulov](https://github.com/rasulov-emirlan) <sub>&#64;rasulov-emirlan</sub> | **17** | 49 | <sub>Kyrgyzstan</sub> |
+| 192 | [Sergey Zaborovsky](https://github.com/Seryiza) <sub>&#64;Seryiza</sub> | **17** | 48 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 193 | [Zhamal Amazalieva](https://github.com/zhamalamazalieva) <sub>&#64;zhamalamazalieva</sub> | **17** | 33 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 194 | [Amaymon](https://github.com/Maksat-luci) <sub>&#64;Maksat-luci</sub> | **17** | 30 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 195 | [Urmat Sagynbaev](https://github.com/jsma3005) <sub>&#64;jsma3005</sub> | **17** | 26 | <sub>Kyrgyzstan</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,571 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,598 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

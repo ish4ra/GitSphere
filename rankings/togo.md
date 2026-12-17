@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,45 +220,45 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/nyawuwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyawuwe/williams"><b>nyawuwe/williams</b></a><br><sub>Williams : un buste lumineux qui donne un visage à vos conversations. Page statique, sans dépendance.</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/frus-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frus-rs/frus"><b>frus-rs/frus</b></a><br><sub>Frus — a Rust-native, mobile-first and declarative UI framework</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/gausoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gausoft/awesome-TgTech-communities"><b>gausoft/awesome-TgTech-communities</b></a> <sub>archived</sub><br><sub>A collection of Togolese Dev and Tech Communities</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/bernadinkele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernadinkele/flash_food"><b>bernadinkele/flash&#95;food</b></a><br><sub>Flash Food is a Flutter food delivery app that allows users to order food from a variety of local restaurants. The app…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/PytDm"><b>Docteur-Parfait/PytDm</b></a><br><sub>Un gestionnaire de téléchargement moderne et intuitif</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/developerandre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developerandre/strophe-dart"><b>developerandre/strophe-dart</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/nyawuwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyawuwe/williams"><b>nyawuwe/williams</b></a><br><sub>Williams : un buste lumineux qui donne un visage à vos conversations. Page statique, sans dépendance.</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">1</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/MaximeKELI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaximeKELI/AFRILANG"><b>MaximeKELI/AFRILANG</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/Ryx"><b>AllDotPy/Ryx</b></a><br><sub>Ryx gives you the ergonomic query API of Django&#39;s ORM while running SQL execution through a compiled Rust core — giving…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/bernadinkele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernadinkele/flutter-ui-card-collections"><b>bernadinkele/flutter-ui-card-collections</b></a><br><sub>A collection of Flutter UI Kits. Star⭐ the repository and follow me.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Godwinh19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwinh19/gotorch"><b>Godwinh19/gotorch</b></a><br><sub>Pytorch - Python + Golang = Gotorch</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/MaximeKELI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaximeKELI/AFRILANG"><b>MaximeKELI/AFRILANG</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -353,52 +353,52 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/Gildas29-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gildas29-tech/nasa_spaceAPP_2026"><b>Gildas29-tech/nasa&#95;spaceAPP&#95;2026</b></a><br><sub>FieldShift est une plateforme mondiale d’intelligence agricole qui combine données satellitaires, climatiques et géospa…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/Godwin-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwin-creator/Neon-survival"><b>Godwin-creator/Neon-survival</b></a><br><sub>A minimalist, high-speed survival game built in 60 minutes using Cursor AI.</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/goflix"><b>kosher9/goflix</b></a><br><sub>A web service that allows you to view movies. Using MySQL as database to store your data</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">49</td>
 <td><img src="https://github.com/tchallaStephanie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchallaStephanie/JavaBankProject"><b>tchallaStephanie/JavaBankProject</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">50</td>
 <td><img src="https://github.com/amk-7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amk-7/WETUBE"><b>amk-7/WETUBE</b></a><br><sub>Clone de Youtube en nodejs</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">51</td>
 <td><img src="https://github.com/KDAVID9h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KDAVID9h/localisation_with_python"><b>KDAVID9h/localisation&#95;with&#95;python</b></a><br><sub>Localiser un téléphone à partir de du numéro de téléphone</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">52</td>
 <td><img src="https://github.com/maxolex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxolex/Facemash"><b>maxolex/Facemash</b></a><br><sub>Facemash is a website created by Mark Zuckerberg in 2003, where people had to choose between two photos. This is clone…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/Gildas29-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gildas29-tech/nasa_spaceAPP_2026"><b>Gildas29-tech/nasa&#95;spaceAPP&#95;2026</b></a><br><sub>FieldShift est une plateforme mondiale d’intelligence agricole qui combine données satellitaires, climatiques et géospa…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/Godwin-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwin-creator/Neon-survival"><b>Godwin-creator/Neon-survival</b></a><br><sub>A minimalist, high-speed survival game built in 60 minutes using Cursor AI.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -733,18 +733,18 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 17 | ████████ | 252 | #16 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
-| JavaScript | 14 | ██████▋ | 193 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| JavaScript | 14 | ██████▋ | 192 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 179 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 293 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
-| TypeScript | 7 | ███▎ | 134 | #15 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
-| Java | 4 | █▉ | 105 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
+| TypeScript | 7 | ███▎ | 133 | #15 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| Java | 4 | █▉ | 109 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | HTML | 4 | █▉ | 80 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | Kotlin | 4 | █▉ | 60 | #13 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
-| C++ | 4 | █▉ | 53 | #26 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
-| Go | 4 | █▉ | 47 | #40 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
+| C++ | 4 | █▉ | 54 | #26 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
+| Go | 4 | █▉ | 47 | #41 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
 | CSS | 4 | █▉ | 34 | #64 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | Rust | 3 | █▍ | 443 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
-| PHP | 3 | █▍ | 28 | #54 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
+| PHP | 3 | █▍ | 28 | #52 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | Shell | 2 | █ | 91 | #9 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
 | C | 1 | ▌ | 236 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
 | GDScript | 1 | ▌ | 186 | #3 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |

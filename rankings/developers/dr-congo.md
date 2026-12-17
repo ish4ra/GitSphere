@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">22</td>
 <td><sub>DRC,goma</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/IronOnet"><img src="https://avatars.githubusercontent.com/u/17996611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IronOnet"><b>Arnaud Wanet</b></a><br><sub>&#64;IronOnet</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">456</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/GUELORD-MWENDERWA"><img src="https://avatars.githubusercontent.com/u/177535461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUELORD-MWENDERWA"><b>Guelord Mwenderwa</b></a><br><sub>&#64;GUELORD-MWENDERWA</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">28</td>
-<td><sub>Goma, DR Congo</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/alexskapene"><img src="https://avatars.githubusercontent.com/u/188174850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexskapene"><b>alexsKapene</b></a><br><sub>&#64;alexskapene</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">25</td>
 <td><sub>Goma/Drc</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Annette-Bwemere-Salama"><img src="https://avatars.githubusercontent.com/u/74765874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Annette-Bwemere-Salama"><b>Annette</b></a><br><sub>&#64;Annette-Bwemere-Salama</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">65</td>
 <td><sub>Goma,DRC</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/GUELORD-MWENDERWA"><img src="https://avatars.githubusercontent.com/u/177535461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUELORD-MWENDERWA"><b>Guelord Mwenderwa</b></a><br><sub>&#64;GUELORD-MWENDERWA</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">28</td>
+<td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/kalemadaniel"><img src="https://avatars.githubusercontent.com/u/51014164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalemadaniel"><b>Kalema Daniel Jonathan</b></a><br><sub>&#64;kalemadaniel</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">31</td>
+<td><sub>Democratic Republic of the Congo, Goma</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/ChengenH"><img src="https://avatars.githubusercontent.com/u/36215014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChengenH"><b>Andi</b></a><br><sub>&#64;ChengenH</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>CD</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/kalemadaniel"><img src="https://avatars.githubusercontent.com/u/51014164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalemadaniel"><b>Kalema Daniel Jonathan</b></a><br><sub>&#64;kalemadaniel</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">31</td>
-<td><sub>Democratic Republic of the Congo, Goma</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

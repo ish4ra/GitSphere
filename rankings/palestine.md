@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/iMumd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iMumd/mcicons"><b>iMumd/mcicons</b></a> <sub>archived</sub><br><sub>Minecraft UI icon set — 1300+ PNG icons with CSS classes. Laravel-ready and Composer-installable.</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>

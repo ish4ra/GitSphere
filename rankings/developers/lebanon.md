@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,7 +736,7 @@
 | 102 | [Jad Yahya](https://github.com/18jad) <sub>&#64;18jad</sub> | **33** | 33 | <sub>Lebanon</sub> |
 | 103 | [Mohammad Ali Ibrahim](https://github.com/Mohamadaliibrahim) <sub>&#64;Mohamadaliibrahim</sub> | **33** | 21 | <sub>Lebanon/Beirut</sub> |
 | 104 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **32** | 38 | <sub>Lebanon</sub> |
-| 105 | [AL](https://github.com/AAVision) <sub>&#64;AAVision</sub> | **31** | 48 | <sub>Lebanon</sub> |
+| 105 | [AL](https://github.com/AAVision) <sub>&#64;AAVision</sub> | **31** | 49 | <sub>Lebanon</sub> |
 | 106 | [Miled issa](https://github.com/M677871) <sub>&#64;M677871</sub> | **31** | 22 | <sub>Lebanon</sub> |
 | 107 | [Nour Mshawrab](https://github.com/nour-msh) <sub>&#64;nour-msh</sub> | **31** | 17 | <sub>Lebanon,Beirut</sub> |
 | 108 | [Aura Development](https://github.com/auradevelopment5m) <sub>&#64;auradevelopment5m</sub> | **31** | 11 | <sub>Lebanon</sub> |

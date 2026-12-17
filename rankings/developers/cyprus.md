@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,10 +764,10 @@
 | 130 | [Rafael Papallas](https://github.com/rpapallas) <sub>&#64;rpapallas</sub> | **64** | 37 | <sub>Pafos, Cyprus</sub> |
 | 131 | [ClevCode Ltd](https://github.com/clevcode) <sub>&#64;clevcode</sub> | **64** | 20 | <sub>Limassol, Cyprus</sub> |
 | 132 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **63** | 280 | <sub>Cyprus</sub> |
-| 133 | [alepop](https://github.com/alepop) <sub>&#64;alepop</sub> | **63** | 61 | <sub>Cyprus</sub> |
-| 134 | [Denis Bezrukov](https://github.com/denbezrukov) <sub>&#64;denbezrukov</sub> | **63** | 28 | <sub>Cyprus</sub> |
-| 135 | [Anton Sukhachev](https://github.com/mrsuh) <sub>&#64;mrsuh</sub> | **62** | 77 | <sub>Cyprus</sub> |
-| 136 | [Görkem Alyağut](https://github.com/gorkemalyagut) <sub>&#64;gorkemalyagut</sub> | **62** | 71 | <sub>Cyprus</sub> |
+| 133 | [Denis Bezrukov](https://github.com/denbezrukov) <sub>&#64;denbezrukov</sub> | **63** | 28 | <sub>Cyprus</sub> |
+| 134 | [Anton Sukhachev](https://github.com/mrsuh) <sub>&#64;mrsuh</sub> | **62** | 77 | <sub>Cyprus</sub> |
+| 135 | [Görkem Alyağut](https://github.com/gorkemalyagut) <sub>&#64;gorkemalyagut</sub> | **62** | 71 | <sub>Cyprus</sub> |
+| 136 | [alepop](https://github.com/alepop) <sub>&#64;alepop</sub> | **62** | 61 | <sub>Cyprus</sub> |
 | 137 | [Jonas Bröms](https://github.com/bromso) <sub>&#64;bromso</sub> | **62** | 51 | <sub>Cyprus</sub> |
 | 138 | [Sandro Trianni](https://github.com/5andr0) <sub>&#64;5andr0</sub> | **62** | 48 | <sub>Cyprus</sub> |
 | 139 | [Ivan Agarkov](https://github.com/annmuor) <sub>&#64;annmuor</sub> | **62** | 43 | <sub>Nicosia, Cyprus</sub> |

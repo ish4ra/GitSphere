@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/kevin-dev71"><img src="https://avatars.githubusercontent.com/u/39138605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-dev71"><b>Kevin Dev</b></a><br><sub>&#64;kevin-dev71</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">85</td>
-<td><sub>Valencia, Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/gesifred"><img src="https://avatars.githubusercontent.com/u/6007031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gesifred"><b>Wilfred V</b></a><br><sub>&#64;gesifred</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">32</td>
 <td><sub>Maracay</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/DIEGO-OFC"><img src="https://avatars.githubusercontent.com/u/107585310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIEGO-OFC"><b>DIEGO-OFC</b></a><br><sub>&#64;DIEGO-OFC</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">15</td>
 <td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/kevin-dev71"><img src="https://avatars.githubusercontent.com/u/39138605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin-dev71"><b>Kevin Dev</b></a><br><sub>&#64;kevin-dev71</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">85</td>
+<td><sub>Valencia, Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Caracas | 159 | ████████ | #7 <a href="https://github.com/joakor89">&#64;joakor89</a> |
 | Maracaibo | 25 | █▎ | #28 <a href="https://github.com/rockcesar">&#64;rockcesar</a> |
-| Valencia | 19 | █ | #50 <a href="https://github.com/kevin-dev71">&#64;kevin-dev71</a> |
+| Valencia | 19 | █ | #52 <a href="https://github.com/kevin-dev71">&#64;kevin-dev71</a> |
 | Caracas - Venezuela | 14 | ▊ | #2 <a href="https://github.com/lalan21j">&#64;lalan21j</a> |
 | Barquisimeto | 12 | ▋ | #10 <a href="https://github.com/AlexR1712">&#64;AlexR1712</a> |
 | Mérida | 11 | ▌ | #27 <a href="https://github.com/map0logo">&#64;map0logo</a> |

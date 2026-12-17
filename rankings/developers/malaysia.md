@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -828,9 +828,9 @@
 | 194 | [Salimi](https://github.com/salimi-my) <sub>&#64;salimi-my</sub> | **103** | 39 | <sub>Malaysia</sub> |
 | 195 | [Abhishek Prasad](https://github.com/abhishek71994) <sub>&#64;abhishek71994</sub> | **102** | 79 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 196 | [Theodore Galanos](https://github.com/TheodoreGalanos) <sub>&#64;TheodoreGalanos</sub> | **102** | 41 | <sub>Kuala Lumpur</sub> |
-| 197 | [Indra Gunawan](https://github.com/feedsbrain) <sub>&#64;feedsbrain</sub> | **101** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 198 | [Christopher Hu](https://github.com/christopher192) <sub>&#64;christopher192</sub> | **101** | 16 | <sub>Malaysia</sub> |
-| 199 | [Aisha K.](https://github.com/ahassanjiqx) <sub>&#64;ahassanjiqx</sub> | **101** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 197 | [Aisha K.](https://github.com/ahassanjiqx) <sub>&#64;ahassanjiqx</sub> | **102** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 198 | [Indra Gunawan](https://github.com/feedsbrain) <sub>&#64;feedsbrain</sub> | **101** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 199 | [Christopher Hu](https://github.com/christopher192) <sub>&#64;christopher192</sub> | **101** | 16 | <sub>Malaysia</sub> |
 | 200 | [Muaz Hazali](https://github.com/muazhazali) <sub>&#64;muazhazali</sub> | **100** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 201 | [Zi Nean Teoh](https://github.com/zineanteoh) <sub>&#64;zineanteoh</sub> | **100** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 202 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **99** | 70 | <sub>Malaysia</sub> |
@@ -842,11 +842,11 @@
 | 208 | [Dabi](https://github.com/g3nj1z) <sub>&#64;g3nj1z</sub> | **97** | 4 | <sub>Malaysia</sub> |
 | 209 | [(Holloway) Chew, Kean Ho](https://github.com/hollowaykeanho) <sub>&#64;hollowaykeanho</sub> | **96** | 13 | <sub>Malaysia, South East Asia</sub> |
 | 210 | [Gan Jun Kai](https://github.com/jk-gan) <sub>&#64;jk-gan</sub> | **94** | 116 | <sub>Malaysia</sub> |
-| 211 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **94** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 212 | [longyap](https://github.com/longyap) <sub>&#64;longyap</sub> | **93** | 115 | <sub>Malaysia</sub> |
+| 211 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **94** | 54 | <sub>Malaysia</sub> |
+| 212 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **94** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 213 | [Oyster Lee](https://github.com/OysterD3) <sub>&#64;OysterD3</sub> | **93** | 60 | <sub>Melaka, Malaysia</sub> |
-| 214 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **93** | 54 | <sub>Malaysia</sub> |
-| 215 | [WK](https://github.com/cwkang1998) <sub>&#64;cwkang1998</sub> | **92** | 165 | <sub>Malaysia</sub> |
+| 214 | [WK](https://github.com/cwkang1998) <sub>&#64;cwkang1998</sub> | **92** | 165 | <sub>Malaysia</sub> |
+| 215 | [longyap](https://github.com/longyap) <sub>&#64;longyap</sub> | **92** | 115 | <sub>Malaysia</sub> |
 | 216 | [Chee-Yang, Chau](https://github.com/ccy) <sub>&#64;ccy</sub> | **92** | 36 | <sub>Malaysia</sub> |
 | 217 | [Teo Bee Guan](https://github.com/teobeeguan) <sub>&#64;teobeeguan</sub> | **92** | 21 | <sub>Selangor, Malaysia</sub> |
 | 218 | [Kevin H.A Tan](https://github.com/kevintanhongann) <sub>&#64;kevintanhongann</sub> | **92** | 0 | <sub>Petaling Jaya</sub> |

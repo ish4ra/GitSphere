@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/hylianfin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hylianfin/Aliro-homekey"><b>hylianfin/Aliro-homekey</b></a><br><sub>ESP32 firmware implementing the CSA Aliro access control protocol for smart locks.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">4</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/KryeKuzhinieri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KryeKuzhinieri/predicting-driver-stress-using-deep-learning"><b>KryeKuzhinieri/predicting-driver-stress-using-deep-learning</b></a><br><sub>Predicting driver stress levels using Physionet&#39;s SRAD (drivedb) dataset with methods such as LSTMs, RNNs, CNNs</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/vjanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vjanz/questionnaire-laravel"><b>vjanz/questionnaire-laravel</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/hylianfin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hylianfin/Aliro-homekey"><b>hylianfin/Aliro-homekey</b></a><br><sub>ESP32 firmware implementing the CSA Aliro access control protocol for smart locks.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">4</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -746,8 +746,8 @@
 | C++ | 3 | █▍ | 72 | #49 <a href="https://github.com/YyepPo/Data_Driven_Projectile">YyepPo/Data&#95;Driven&#95;Projectile</a> |
 | HTML | 2 | ▉ | 68 | #42 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | ▉ | 39 | #62 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
+| C | 2 | ▉ | 36 | #68 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
 | Lua | 2 | ▉ | 36 | #66 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
-| C | 2 | ▉ | 35 | #70 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
 | Rust | 1 | ▌ | 237 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
 | Verilog | 1 | ▌ | 23 | #57 <a href="https://github.com/lorentsinani/16bitCPU-Verilog">lorentsinani/16bitCPU-Verilog</a> |
 | Shell | 1 | ▌ | 22 | #61 <a href="https://github.com/dionmulaj/EnumVolcano">dionmulaj/EnumVolcano</a> |

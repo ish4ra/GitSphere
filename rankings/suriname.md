@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/pawiromitchel.com"><b>pawiromitchel/pawiromitchel.com</b></a><br><sub>Pouring all of my knowledge and passion into this website 🪄</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/Blogger"><b>shayant98/Blogger</b></a><br><sub>UNASAT Semester 3 Blok 2 BP</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/dwnity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwnity/dfuse"><b>dwnity/dfuse</b></a><br><sub>dmenu commandline interface</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/extensionsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/extensionsapp/filmego-firefox"><b>extensionsapp/filmego-firefox</b></a><br><sub>Заходите на любой кино-сайт, кликаете на иконку расширения, смотрите или скачиваете фильм.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/mwirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwirjo/SleepOutside-Team14-WDD330"><b>mwirjo/SleepOutside-Team14-WDD330</b></a><br><sub>team repository for team 14 wdd 330</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 31 | ████████ | 236 | #3 <a href="https://github.com/extensionsapp/translatte">extensionsapp/translatte</a> |
-| TypeScript | 13 | ███▍ | 98 | #11 <a href="https://github.com/nerkarso/directus-extensions">nerkarso/directus-extensions</a> |
+| TypeScript | 12 | ███▏ | 96 | #11 <a href="https://github.com/nerkarso/directus-extensions">nerkarso/directus-extensions</a> |
 | Python | 9 | ██▍ | 96 | #7 <a href="https://github.com/lheijst/weewx-rtldavis">lheijst/weewx-rtldavis</a> |
 | PHP | 9 | ██▍ | 57 | #6 <a href="https://github.com/divengine/div">divengine/div</a> |
 | No language detected | 7 | █▊ | 48 | #9 <a href="https://github.com/CreativeYudai/yudai-h-twitter-threads">CreativeYudai/yudai-h-twitter-threads</a> |
 | Shell | 6 | █▌ | 86 | #5 <a href="https://github.com/extensionsapp/progre.sh">extensionsapp/progre.sh</a> |
+| HTML | 5 | █▎ | 16 | #36 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
 | Dart | 4 | █ | 17 | #39 <a href="https://github.com/shayant98/RecyclePointLocator">shayant98/RecyclePointLocator</a> |
-| HTML | 4 | █ | 14 | #36 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
 | Vue | 3 | ▊ | 8 | #71 <a href="https://github.com/divergentvisiontechnologies/swarv">divergentvisiontechnologies/swarv</a> |
 | C++ | 2 | ▌ | 190 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
 | Lua | 2 | ▌ | 26 | #10 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |
@@ -750,7 +750,7 @@
 | CSS | 1 | ▎ | 8 | #25 <a href="https://github.com/pawiromitchel/codecourse-authentication-with-slim">pawiromitchel/codecourse-authentication…</a> |
 | Swift | 1 | ▎ | 5 | #45 <a href="https://github.com/ragnarok22/ChimeDock">ragnarok22/ChimeDock</a> |
 | VBScript | 1 | ▎ | 4 | #56 <a href="https://github.com/eSaniello/MT4-Batch-Backtester">eSaniello/MT4-Batch-Backtester</a> |
-| C | 1 | ▎ | 2 | #99 <a href="https://github.com/dwnity/dfuse">dwnity/dfuse</a> |
+| C | 1 | ▎ | 2 | #98 <a href="https://github.com/dwnity/dfuse">dwnity/dfuse</a> |
 
 </details>
 

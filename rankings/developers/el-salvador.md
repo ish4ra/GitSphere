@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/juliusberner"><img src="https://avatars.githubusercontent.com/u/37328030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusberner"><b>Julius Berner</b></a><br><sub>&#64;juliusberner</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">37</td>
+<td><sub>Santa Clara, US</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/heycesar"><img src="https://avatars.githubusercontent.com/u/12446271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heycesar"><b>César A. Ramírez</b></a><br><sub>&#64;heycesar</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">3</td>
 <td><sub>El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/juliusberner"><img src="https://avatars.githubusercontent.com/u/37328030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusberner"><b>Julius Berner</b></a><br><sub>&#64;juliusberner</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">37</td>
-<td><sub>Santa Clara, US</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -818,15 +818,15 @@
 | 184 | [Mario Calderon](https://github.com/marcalwestf) <sub>&#64;marcalwestf</sub> | **24** | 8 | <sub>El Salvador</sub> |
 | 185 | [Erik Chacón](https://github.com/erikwco) <sub>&#64;erikwco</sub> | **23** | 177 | <sub>El Salvador</sub> |
 | 186 | [irvin pineda](https://github.com/IPineda24) <sub>&#64;IPineda24</sub> | **23** | 127 | <sub>La libertad, El Salvador</sub> |
-| 187 | [Wilson Gutiérrez](https://github.com/wilsongutierrez-01) <sub>&#64;wilsongutierrez-01</sub> | **23** | 44 | <sub>El Salvador</sub> |
-| 188 | [Mauricio Martínez](https://github.com/moudev) <sub>&#64;moudev</sub> | **23** | 43 | <sub>El Salvador</sub> |
-| 189 | [Michael Rodríguez](https://github.com/xMichaelRodriguez) <sub>&#64;xMichaelRodriguez</sub> | **23** | 42 | <sub>El salvador</sub> |
-| 190 | [Fredy Martinez](https://github.com/Freduart) <sub>&#64;Freduart</sub> | **23** | 13 | <sub>San Salvador - El Salvador</sub> |
-| 191 | [Warren Bell](https://github.com/warrenbell) <sub>&#64;warrenbell</sub> | **23** | 0 | <sub>So California, US</sub> |
-| 192 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **22** | 103 | <sub>El Salvador</sub> |
-| 193 | [Ackerize](https://github.com/Ackerize) <sub>&#64;Ackerize</sub> | **22** | 89 | <sub>El Salvador</sub> |
-| 194 | [Jaime Fernando Berrios Ortiz](https://github.com/JaimeBerrios) <sub>&#64;JaimeBerrios</sub> | **22** | 83 | <sub>El Salvador</sub> |
-| 195 | [AlexDev07](https://github.com/AlexGameDev07) <sub>&#64;AlexGameDev07</sub> | **22** | 64 | <sub>San Salvador, El Salvador</sub> |
+| 187 | [AlexDev07](https://github.com/AlexGameDev07) <sub>&#64;AlexGameDev07</sub> | **23** | 64 | <sub>San Salvador, El Salvador</sub> |
+| 188 | [Wilson Gutiérrez](https://github.com/wilsongutierrez-01) <sub>&#64;wilsongutierrez-01</sub> | **23** | 44 | <sub>El Salvador</sub> |
+| 189 | [Mauricio Martínez](https://github.com/moudev) <sub>&#64;moudev</sub> | **23** | 43 | <sub>El Salvador</sub> |
+| 190 | [Michael Rodríguez](https://github.com/xMichaelRodriguez) <sub>&#64;xMichaelRodriguez</sub> | **23** | 42 | <sub>El salvador</sub> |
+| 191 | [Fredy Martinez](https://github.com/Freduart) <sub>&#64;Freduart</sub> | **23** | 13 | <sub>San Salvador - El Salvador</sub> |
+| 192 | [Warren Bell](https://github.com/warrenbell) <sub>&#64;warrenbell</sub> | **23** | 0 | <sub>So California, US</sub> |
+| 193 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **22** | 103 | <sub>El Salvador</sub> |
+| 194 | [Ackerize](https://github.com/Ackerize) <sub>&#64;Ackerize</sub> | **22** | 89 | <sub>El Salvador</sub> |
+| 195 | [Jaime Fernando Berrios Ortiz](https://github.com/JaimeBerrios) <sub>&#64;JaimeBerrios</sub> | **22** | 83 | <sub>El Salvador</sub> |
 | 196 | [Jorge Alberto Gómez López](https://github.com/jrg96) <sub>&#64;jrg96</sub> | **22** | 54 | <sub>El Salvador</sub> |
 | 197 | [Héctor Zelaya](https://github.com/nuxero) <sub>&#64;nuxero</sub> | **22** | 45 | <sub>El Salvador</sub> |
 | 198 | [Angie Espinoza](https://github.com/arashiyouni) <sub>&#64;arashiyouni</sub> | **22** | 33 | <sub>El Salvador</sub> |

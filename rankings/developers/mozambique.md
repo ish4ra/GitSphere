@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/themisterpaps"><img src="https://avatars.githubusercontent.com/u/50568515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themisterpaps"><b>Mister Paps</b></a><br><sub>&#64;themisterpaps</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">26</td>
-<td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/HenkBeula"><img src="https://avatars.githubusercontent.com/u/57590260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenkBeula"><b>Henk Beula</b></a><br><sub>&#64;HenkBeula</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">16</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/MelvinNunes"><img src="https://avatars.githubusercontent.com/u/100516506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelvinNunes"><b>Melvin Nunes</b></a><br><sub>&#64;MelvinNunes</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">12</td>
 <td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/themisterpaps"><img src="https://avatars.githubusercontent.com/u/50568515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themisterpaps"><b>Mister Paps</b></a><br><sub>&#64;themisterpaps</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">26</td>
+<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

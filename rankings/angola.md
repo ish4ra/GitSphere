@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,37 +311,37 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/manuelbento19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelbento19/piettro"><b>manuelbento19/piettro</b></a><br><sub>An open-source desktop application for orchestrating multiple AI agents working collaboratively on software projects.</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/manuelernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelernesto/devfest_kotlin"><b>manuelernesto/devfest&#95;kotlin</b></a><br><sub>The design of this project is based on GDG Devfest App Template made by Pawan Kumar</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/MarcioQuimbundo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcioQuimbundo/bookshare"><b>MarcioQuimbundo/bookshare</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/ortizdavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ortizdavid/golang-pocs"><b>ortizdavid/golang-pocs</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/stackswithans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackswithans/akkorder"><b>stackswithans/akkorder</b></a><br><sub>A Typescript port of Adam Stark&#39;s C++ implementation of the chord recognition algorithm described in the paper : Real-T…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/manuelbento19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelbento19/piettro"><b>manuelbento19/piettro</b></a><br><sub>An open-source desktop application for orchestrating multiple AI agents working collaboratively on software projects.</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
-| TypeScript | 12 | ███▎ | 329 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| TypeScript | 12 | ███▎ | 331 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
 | Python | 10 | ██▊ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
 | JavaScript | 9 | ██▌ | 235 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
 | No language detected | 6 | █▋ | 458 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |

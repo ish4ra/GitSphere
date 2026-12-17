@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">158</td>
-<td><sub>Comayagua, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/RoyGeova07"><img src="https://avatars.githubusercontent.com/u/169411859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoyGeova07"><b>Roy Umaña</b></a><br><sub>&#64;RoyGeova07</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">45</td>
 <td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">158</td>
+<td><sub>Comayagua, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -880,7 +880,7 @@
 | 246 | [Ricardo Corrales](https://github.com/CMRicardo) <sub>&#64;CMRicardo</sub> | **9** | 58 | <sub>Honduras</sub> |
 | 247 | [Alejandro Landaverde](https://github.com/landaverde1196) <sub>&#64;landaverde1196</sub> | **9** | 55 | <sub>San Pedro Sula, Honduras</sub> |
 | 248 | [Luigi Campagnola](https://github.com/luigicampagnola) <sub>&#64;luigicampagnola</sub> | **9** | 49 | <sub>San Pedro Sula / Honduras</sub> |
-| 249 | [Claudio Vasquez](https://github.com/crafael23) <sub>&#64;crafael23</sub> | **9** | 46 | <sub>San Pedro Sula, Honduras</sub> |
+| 249 | [Claudio Vasquez](https://github.com/crafael23) <sub>&#64;crafael23</sub> | **9** | 47 | <sub>San Pedro Sula, Honduras</sub> |
 | 250 | [César Morgan](https://github.com/TheXDS) <sub>&#64;TheXDS</sub> | **9** | 41 | <sub>Honduras</sub> |
 
 </details>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Tegucigalpa | 183 | ████████ | #8 <a href="https://github.com/DavidBrionesFF">&#64;DavidBrionesFF</a> |
 | San Pedro Sula | 89 | ███▉ | #4 <a href="https://github.com/Turupawn">&#64;Turupawn</a> |
-| Comayagua | 12 | ▌ | #27 <a href="https://github.com/ajomuch92">&#64;ajomuch92</a> |
+| Comayagua | 12 | ▌ | #28 <a href="https://github.com/ajomuch92">&#64;ajomuch92</a> |
 | La Ceiba | 8 | ▍ | #140 <a href="https://github.com/erivera23">&#64;erivera23</a> |
 | Tegucigalpa Honduras | 7 | ▎ | #6 <a href="https://github.com/obetancourthunicah">&#64;obetancourthunicah</a> |
 | Siguatepeque | 7 | ▎ | #108 <a href="https://github.com/IngCaf">&#64;IngCaf</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,491 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,556 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

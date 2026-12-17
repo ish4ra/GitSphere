@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mecid"><img src="https://avatars.githubusercontent.com/u/324372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecid"><b>Majid Jabrayilov</b></a><br><sub>&#64;mecid</sub></td>
-<td align="right"><b>2,114</b></td>
+<td align="right"><b>2,113</b></td>
 <td align="right">26</td>
 <td><sub>Dynamic Island</sub></td>
 </tr>
@@ -943,19 +943,19 @@
 | 301 | [Kári Snær Kárason](https://github.com/kariskarason) <sub>&#64;kariskarason</sub> | **18** | 6 | <sub>Kópavogur, Iceland</sub> |
 | 302 | [Ragnar Thrastarson](https://github.com/ragnarheidar) <sub>&#64;ragnarheidar</sub> | **18** | 5 | <sub>Reykjavik, Iceland</sub> |
 | 303 | [Baldvin Dagur Rúnarsson](https://github.com/baldvin) <sub>&#64;baldvin</sub> | **18** | 3 | <sub>Akureyri, Iceland</sub> |
-| 304 | [Helga Ingimundardóttir](https://github.com/tungufoss) <sub>&#64;tungufoss</sub> | **17** | 35 | <sub>Iceland</sub> |
-| 305 | [N0rther](https://github.com/N0rther) <sub>&#64;N0rther</sub> | **17** | 28 | <sub>Iceland</sub> |
-| 306 | [Guðrún Ísabella Kjartansdóttir](https://github.com/gudrunisabella777) <sub>&#64;gudrunisabella777</sub> | **17** | 23 | <sub>Iceland</sub> |
-| 307 | [Sigurður Árni Svanbergsson](https://github.com/siggiarni) <sub>&#64;siggiarni</sub> | **17** | 17 | <sub>Iceland</sub> |
-| 308 | [Jón Trausti](https://github.com/raRaRa) <sub>&#64;raRaRa</sub> | **17** | 15 | <sub>Iceland</sub> |
-| 309 | [Arnór G. Hauksson](https://github.com/arnorhaux) <sub>&#64;arnorhaux</sub> | **17** | 11 | <sub>Reykjavik, Iceland</sub> |
-| 310 | [VASP Holdings](https://github.com/vaspholdings) <sub>&#64;vaspholdings</sub> | **17** | 6 | <sub>Iceland</sub> |
-| 311 | [Jon Dal Kristbjornsson](https://github.com/jondal) <sub>&#64;jondal</sub> | **17** | 4 | <sub>Reykjavik, Iceland</sub> |
-| 312 | [akzinn](https://github.com/akijon) <sub>&#64;akijon</sub> | **17** | 2 | <sub>Iceland</sub> |
-| 313 | [Ethan](https://github.com/thegamershollow) <sub>&#64;thegamershollow</sub> | **16** | 138 | <sub>Reyjavik, Iceland</sub> |
-| 314 | [Svenni Dal](https://github.com/svennidal) <sub>&#64;svennidal</sub> | **16** | 56 | <sub>Iceland</sub> |
-| 315 | [Hrólfur](https://github.com/hrolfurgylfa) <sub>&#64;hrolfurgylfa</sub> | **16** | 50 | <sub>Iceland</sub> |
-| 316 | [Dagur Páll Ammendrup](https://github.com/Dagur) <sub>&#64;Dagur</sub> | **16** | 35 | <sub>Iceland</sub> |
+| 304 | [N0rther](https://github.com/N0rther) <sub>&#64;N0rther</sub> | **17** | 28 | <sub>Iceland</sub> |
+| 305 | [Guðrún Ísabella Kjartansdóttir](https://github.com/gudrunisabella777) <sub>&#64;gudrunisabella777</sub> | **17** | 23 | <sub>Iceland</sub> |
+| 306 | [Sigurður Árni Svanbergsson](https://github.com/siggiarni) <sub>&#64;siggiarni</sub> | **17** | 17 | <sub>Iceland</sub> |
+| 307 | [Jón Trausti](https://github.com/raRaRa) <sub>&#64;raRaRa</sub> | **17** | 15 | <sub>Iceland</sub> |
+| 308 | [Arnór G. Hauksson](https://github.com/arnorhaux) <sub>&#64;arnorhaux</sub> | **17** | 11 | <sub>Reykjavik, Iceland</sub> |
+| 309 | [VASP Holdings](https://github.com/vaspholdings) <sub>&#64;vaspholdings</sub> | **17** | 6 | <sub>Iceland</sub> |
+| 310 | [Jon Dal Kristbjornsson](https://github.com/jondal) <sub>&#64;jondal</sub> | **17** | 4 | <sub>Reykjavik, Iceland</sub> |
+| 311 | [akzinn](https://github.com/akijon) <sub>&#64;akijon</sub> | **17** | 2 | <sub>Iceland</sub> |
+| 312 | [Ethan](https://github.com/thegamershollow) <sub>&#64;thegamershollow</sub> | **16** | 138 | <sub>Reyjavik, Iceland</sub> |
+| 313 | [Svenni Dal](https://github.com/svennidal) <sub>&#64;svennidal</sub> | **16** | 56 | <sub>Iceland</sub> |
+| 314 | [Hrólfur](https://github.com/hrolfurgylfa) <sub>&#64;hrolfurgylfa</sub> | **16** | 50 | <sub>Iceland</sub> |
+| 315 | [Dagur Páll Ammendrup](https://github.com/Dagur) <sub>&#64;Dagur</sub> | **16** | 35 | <sub>Iceland</sub> |
+| 316 | [Helga Ingimundardóttir](https://github.com/tungufoss) <sub>&#64;tungufoss</sub> | **16** | 35 | <sub>Iceland</sub> |
 | 317 | [Hallgrímur Davíð Egilsson](https://github.com/hallgrimur1471) <sub>&#64;hallgrimur1471</sub> | **16** | 31 | <sub>Reykjavík, Iceland</sub> |
 | 318 | [Mars](https://github.com/darksc) <sub>&#64;darksc</sub> | **16** | 30 | <sub>Iceland</sub> |
 | 319 | [mikael hannes](https://github.com/SkateFish) <sub>&#64;SkateFish</sub> | **16** | 29 | <sub>reykjavik iceland</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,502 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,529 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

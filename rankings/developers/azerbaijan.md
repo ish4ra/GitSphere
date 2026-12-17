@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,24 +563,24 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">86</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/mahmudfrzl"><img src="https://avatars.githubusercontent.com/u/76992093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmudfrzl"><b>Mahmud Fərzəli</b></a><br><sub>&#64;mahmudfrzl</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">68</td>
 <td><sub>Baku/Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/nihat417"><img src="https://avatars.githubusercontent.com/u/106085616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihat417"><b>Nihat Akremi</b></a><br><sub>&#64;nihat417</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">106</td>
 <td><sub>Azerbaijan, Baku</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">86</td>
+<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1632,7 +1632,7 @@
 | 974 | [Tahir Tahirli](https://github.com/TAHiRLI) <sub>&#64;TAHiRLI</sub> | **13** | 84 | <sub>Baku Azerbaijan</sub> |
 | 975 | [Gulnar Hagverdiyeva](https://github.com/gulnar-hqvrd) <sub>&#64;gulnar-hqvrd</sub> | **13** | 81 | <sub>Azerbaijan</sub> |
 | 976 | [Tehran Guluzade](https://github.com/tehran) <sub>&#64;tehran</sub> | **13** | 76 | <sub>Baku, Azerbaijan</sub> |
-| 977 | [Zakir Aliyev](https://github.com/ZakirAliyev) <sub>&#64;ZakirAliyev</sub> | **13** | 71 | <sub>Baku Azerbaijan</sub> |
+| 977 | [Zakir Aliyev](https://github.com/ZakirAliyev) <sub>&#64;ZakirAliyev</sub> | **13** | 72 | <sub>Baku Azerbaijan</sub> |
 | 978 | [Vagif İbrahimov](https://github.com/Vagifidrak) <sub>&#64;Vagifidrak</sub> | **13** | 68 | <sub>Baku Azerbaijan</sub> |
 | 979 | [Hilal Mammadov](https://github.com/Hilalmdv) <sub>&#64;Hilalmdv</sub> | **13** | 58 | <sub>Azerbaijan, Baku</sub> |
 | 980 | [Kamran Mammadov](https://github.com/MammadovKamran) <sub>&#64;MammadovKamran</sub> | **13** | 51 | <sub>Baku, Azerbaijan</sub> |

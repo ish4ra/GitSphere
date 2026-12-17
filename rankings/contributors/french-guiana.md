@@ -62,9 +62,9 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 447 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">84</td>
+<td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 446 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">81</td>
 <td align="right">35</td>
 <td align="right">3</td>
 <td align="right">1</td>

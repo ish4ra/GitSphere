@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/BiteTheDDDDt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiteTheDDDDt/LysBot"><b>BiteTheDDDDt/LysBot</b></a></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | Java | 10 | ████▌ | 21 | #14 <a href="https://github.com/SleekCC/leaked-builds">SleekCC/leaked-builds</a> |
 | TypeScript | 10 | ████▌ | 14 | #13 <a href="https://github.com/packd-core/packs-hackathon">packd-core/packs-hackathon</a> |
 | C++ | 9 | ████ | 14 | #19 <a href="https://github.com/Altidias/reforger-internal-hook-example">Altidias/reforger-internal-hook-example</a> |
-| Python | 9 | ████ | 12 | #15 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |
+| Python | 9 | ████ | 13 | #15 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |
 | Kotlin | 8 | ███▌ | 2.3k | #1 <a href="https://github.com/MateriiApps/OpenCord">MateriiApps/OpenCord</a> |
 | Rust | 6 | ██▋ | 19 | #10 <a href="https://github.com/ElectronicWave/Elemental">ElectronicWave/Elemental</a> |
 | Shell | 3 | █▍ | 113 | #5 <a href="https://github.com/j0nk0/GetRoot-Android-DirtyCow">j0nk0/GetRoot-Android-DirtyCow</a> |

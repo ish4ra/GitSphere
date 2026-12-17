@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
 <td align="right"><b>37,588</b></td>
-<td align="right">173</td>
+<td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sasa1977"><img src="https://avatars.githubusercontent.com/u/202498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasa1977"><b>Saša Jurić</b></a><br><sub>&#64;sasa1977</sub></td>
-<td align="right"><b>1,862</b></td>
+<td align="right"><b>1,861</b></td>
 <td align="right">56</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/allixsenos"><img src="https://avatars.githubusercontent.com/u/752893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allixsenos"><b>Luka Kladarić</b></a><br><sub>&#64;allixsenos</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Zagreb</sub></td>
 </tr>
 <tr>
@@ -841,12 +841,12 @@
 | 207 | [prasimix](https://github.com/prasimix) <sub>&#64;prasimix</sub> | **48** | 7 | <sub>Croatia</sub> |
 | 208 | [TypicalHog](https://github.com/TypicalHog) <sub>&#64;TypicalHog</sub> | **48** | 7 | <sub>Croatia</sub> |
 | 209 | [Martin Erlic](https://github.com/SeloSlav) <sub>&#64;SeloSlav</sub> | **47** | 44 | <sub>Zagreb</sub> |
-| 210 | [Matija Novosel](https://github.com/MatijaNovosel) <sub>&#64;MatijaNovosel</sub> | **47** | 32 | <sub>Zagreb metropolitan area, Croat…</sub> |
-| 211 | [Dorijan Covran](https://github.com/chorijan) <sub>&#64;chorijan</sub> | **47** | 19 | <sub>Croatia</sub> |
-| 212 | [Luka Brecic](https://github.com/lbrecic) <sub>&#64;lbrecic</sub> | **47** | 12 | <sub>Osijek, Croatia</sub> |
-| 213 | [Toni Grzinic](https://github.com/tgrzinic) <sub>&#64;tgrzinic</sub> | **47** | 9 | <sub>Croatia</sub> |
-| 214 | [Jakov Glavina](https://github.com/fobos531) <sub>&#64;fobos531</sub> | **46** | 91 | <sub>Prelog, Croatia</sub> |
-| 215 | [Mislav Cimperšak](https://github.com/mislavcimpersak) <sub>&#64;mislavcimpersak</sub> | **46** | 47 | <sub>Zagreb, Croatia</sub> |
+| 210 | [Dorijan Covran](https://github.com/chorijan) <sub>&#64;chorijan</sub> | **47** | 19 | <sub>Croatia</sub> |
+| 211 | [Luka Brecic](https://github.com/lbrecic) <sub>&#64;lbrecic</sub> | **47** | 12 | <sub>Osijek, Croatia</sub> |
+| 212 | [Toni Grzinic](https://github.com/tgrzinic) <sub>&#64;tgrzinic</sub> | **47** | 9 | <sub>Croatia</sub> |
+| 213 | [Jakov Glavina](https://github.com/fobos531) <sub>&#64;fobos531</sub> | **46** | 91 | <sub>Prelog, Croatia</sub> |
+| 214 | [Mislav Cimperšak](https://github.com/mislavcimpersak) <sub>&#64;mislavcimpersak</sub> | **46** | 47 | <sub>Zagreb, Croatia</sub> |
+| 215 | [Matija Novosel](https://github.com/MatijaNovosel) <sub>&#64;MatijaNovosel</sub> | **46** | 32 | <sub>Zagreb metropolitan area, Croat…</sub> |
 | 216 | [Borna Krpan](https://github.com/xikodev) <sub>&#64;xikodev</sub> | **46** | 18 | <sub>Zagreb, Croatia</sub> |
 | 217 | [Benjamin Alijagić](https://github.com/benpixel) <sub>&#64;benpixel</sub> | **46** | 9 | <sub>Rijeka, Croatia</sub> |
 | 218 | [Matija Nalis](https://github.com/mnalis) <sub>&#64;mnalis</sub> | **45** | 135 | <sub>Zagreb, Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,607 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,666 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

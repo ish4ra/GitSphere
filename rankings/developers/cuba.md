@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/CJPD00"><img src="https://avatars.githubusercontent.com/u/126727599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJPD00"><b>CJPD00</b></a><br><sub>&#64;CJPD00</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">26</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/blacknoize404"><img src="https://avatars.githubusercontent.com/u/43705332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blacknoize404"><b>Barnés</b></a><br><sub>&#64;blacknoize404</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">24</td>
+<td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/leoGlez01"><img src="https://avatars.githubusercontent.com/u/121408637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoGlez01"><b>Leandro González</b></a><br><sub>&#64;leoGlez01</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">27</td>
 <td><sub>La Habana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/blacknoize404"><img src="https://avatars.githubusercontent.com/u/43705332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blacknoize404"><b>Barnés</b></a><br><sub>&#64;blacknoize404</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">24</td>
-<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">14</td>
 <td><sub>Habana,Cuba</sub></td>
 </tr>
@@ -402,24 +402,24 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/reneespinosa"><img src="https://avatars.githubusercontent.com/u/130246934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneespinosa"><b>René Espinosa Arteaga</b></a><br><sub>&#64;reneespinosa</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">12</td>
-<td><sub>Santa Clara , Villa Clara , Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/Alejandra1113"><img src="https://avatars.githubusercontent.com/u/69020655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandra1113"><b>Alejandra Monzón</b></a><br><sub>&#64;Alejandra1113</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td><sub>Havana- Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Zykl0pz"><img src="https://avatars.githubusercontent.com/u/205447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zykl0pz"><b>Leonardo David Guirado García</b></a><br><sub>&#64;Zykl0pz</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">15</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/reneespinosa"><img src="https://avatars.githubusercontent.com/u/130246934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneespinosa"><b>René Espinosa Arteaga</b></a><br><sub>&#64;reneespinosa</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">12</td>
+<td><sub>Santa Clara , Villa Clara , Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1670,7 +1670,7 @@
 | La Habana | 144 | ███████▊ | #7 <a href="https://github.com/LFrench03">&#64;LFrench03</a> |
 | Habana | 36 | █▉ | #5 <a href="https://github.com/Aran-tm">&#64;Aran-tm</a> |
 | Matanzas | 17 | ▉ | #93 <a href="https://github.com/melisapo">&#64;melisapo</a> |
-| Santa Clara | 15 | ▊ | #55 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
+| Santa Clara | 15 | ▊ | #57 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
 | Santiago de Cuba | 14 | ▊ | #27 <a href="https://github.com/RoldanIsaac">&#64;RoldanIsaac</a> |
 | Holguín | 12 | ▋ | #16 <a href="https://github.com/saulin18">&#64;saulin18</a> |
 | Cienfuegos | 12 | ▋ | #67 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |

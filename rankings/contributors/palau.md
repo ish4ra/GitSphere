@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;96 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PW.json">JSON</a>
 
 </div>
 
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yukihikohatta"><img src="https://avatars.githubusercontent.com/u/281943744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yukihikohatta"><b>Yukihiko Hatta</b></a><br><sub>&#64;yukihikohatta · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">21</td>
-<td align="right">0</td>
+<td align="right"><b>42</b></td>
+<td align="right">32</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -70,7 +70,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lu Ca St](https://github.com/lustrecker-lang) <sub>&#64;lustrecker-lang</sub> | **1** | #1 |
+| 🥇 | [Yukihiko Hatta](https://github.com/yukihikohatta) <sub>&#64;yukihikohatta</sub> | **4** | #2 |
+| 🥈 | [Lu Ca St](https://github.com/lustrecker-lang) <sub>&#64;lustrecker-lang</sub> | **1** | #1 |
 
 </details>
 

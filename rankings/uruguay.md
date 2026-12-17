@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/kohesive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kohesive/kovert"><b>kohesive/kovert</b></a><br><sub>The invisible REST and web framework</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">10</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/cyanogilvie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyanogilvie/Tcl.js"><b>cyanogilvie/Tcl.js</b></a><br><sub>Javascript implementation of the Tcl language</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>

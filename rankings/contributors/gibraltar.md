@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/dgdevops"><img src="https://avatars.githubusercontent.com/u/61938162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgdevops"><b>dgdevops</b></a><br><sub>&#64;dgdevops · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/rogaaicom"><img src="https://avatars.githubusercontent.com/u/258573852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogaaicom"><b>ROGA AI</b></a><br><sub>&#64;rogaaicom · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -502,22 +511,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/vikadzk"><img src="https://avatars.githubusercontent.com/u/287944843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikadzk"><b>Victoria Zduniak</b></a><br><sub>&#64;vikadzk · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/dgdevops"><img src="https://avatars.githubusercontent.com/u/61938162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgdevops"><b>dgdevops</b></a><br><sub>&#64;dgdevops · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">56</td>

@@ -741,9 +741,9 @@
 | 107 | [Fredrik Lundberg](https://github.com/flundberg81) <sub>&#64;flundberg81</sub> | **0** | 1 | <sub>Åland</sub> |
 | 108 | [Johan Westling](https://github.com/paf-johanwestling) <sub>&#64;paf-johanwestling</sub> | **0** | 1 | <sub>Mariehamn</sub> |
 | 109 | [Perham](https://github.com/Perham-Student) <sub>&#64;Perham-Student</sub> | **0** | 1 | <sub>Mariehamn</sub> |
-| 110 | [Rajesh Kumar](https://github.com/rajkum-paf) <sub>&#64;rajkum-paf</sub> | **0** | 1 | <sub>Mariehamn</sub> |
-| 111 | [Samuel Lindblom](https://github.com/samlinpaf) <sub>&#64;samlinpaf</sub> | **0** | 1 | <sub>Mariehamn</sub> |
-| 112 | [Petra Olausson](https://github.com/silvervinge) <sub>&#64;silvervinge</sub> | **0** | 1 | <sub>Mariehamn, Åland</sub> |
+| 110 | [Petra Olausson](https://github.com/petraolausson) <sub>&#64;petraolausson</sub> | **0** | 1 | <sub>Mariehamn, Åland</sub> |
+| 111 | [Rajesh Kumar](https://github.com/rajkum-paf) <sub>&#64;rajkum-paf</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 112 | [Samuel Lindblom](https://github.com/samlinpaf) <sub>&#64;samlinpaf</sub> | **0** | 1 | <sub>Mariehamn</sub> |
 | 113 | [Simon Blomsterlund](https://github.com/simonblundPAF) <sub>&#64;simonblundPAF</sub> | **0** | 1 | <sub>Mariehamn</sub> |
 | 114 | [Leif Hammar](https://github.com/SimuLeif) <sub>&#64;SimuLeif</sub> | **0** | 1 | <sub>Mariehamn</sub> |
 | 115 | [ra pun](https://github.com/TheKannabisKannibal) <sub>&#64;TheKannabisKannibal</sub> | **0** | 1 | <sub>Åland</sub> |

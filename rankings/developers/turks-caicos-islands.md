@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/haktanpolatt"><img src="https://avatars.githubusercontent.com/u/101014945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haktanpolatt"><b>haktan</b></a><br><sub>&#64;haktanpolatt</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Turks and Caicos Islands</sub></td>
 </tr>
 <tr>

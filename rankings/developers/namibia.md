@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/afroGeM7"><img src="https://avatars.githubusercontent.com/u/27677155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afroGeM7"><b>Gemma Usiku</b></a><br><sub>&#64;afroGeM7</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">35</td>
 <td><sub>Namibia</sub></td>
 </tr>
@@ -199,31 +199,31 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/sadbunny3000"><img src="https://avatars.githubusercontent.com/u/251586325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadbunny3000"><b>Natangwe Martin</b></a><br><sub>&#64;sadbunny3000</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">7</td>
+<td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/Tusneld"><img src="https://avatars.githubusercontent.com/u/109280117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tusneld"><b>Tusnelde Endjala</b></a><br><sub>&#64;Tusneld</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">110</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/rtonata88"><img src="https://avatars.githubusercontent.com/u/18032597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtonata88"><b>Richard Chambula</b></a><br><sub>&#64;rtonata88</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">46</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Matiastomas"><img src="https://avatars.githubusercontent.com/u/16385746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matiastomas"><b>Matias Tomás</b></a><br><sub>&#64;Matiastomas</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
 <td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/sadbunny3000"><img src="https://avatars.githubusercontent.com/u/251586325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadbunny3000"><b>Natangwe Martin</b></a><br><sub>&#64;sadbunny3000</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">7</td>
-<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

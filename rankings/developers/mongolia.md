@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/temujin6"><img src="https://avatars.githubusercontent.com/u/102584968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temujin6"><b>temujin6</b></a><br><sub>&#64;temujin6</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">25</td>
+<td align="right">22</td>
 <td><sub>Mongolia, Ulaanbaatar</sub></td>
 </tr>
 <tr>

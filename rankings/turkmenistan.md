@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 784</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 784</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,31 +423,31 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/vue-shortcut-manager"><b>orazchollaev/vue-shortcut-manager</b></a><br><sub>Zero-config keyboard shortcut manager for Vue 3. No plugin, no main.ts setup.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/Hojagulyyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hojagulyyev/rp2"><b>Hojagulyyev/rp2</b></a><br><sub>RP2 is a rapidly-growing open-source next generation project and task management system! Work with your team members an…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/untrack-url"><b>vbauerster/untrack-url</b></a><br><sub>cmd tool for removing track query params from ref urls</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/azatmuhammetamanov01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azatmuhammetamanov01/url-shortener"><b>azatmuhammetamanov01/url-shortener</b></a><br><sub>A lightweight URL shortener built with Go for high performance and simplicity.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/vue-shortcut-manager"><b>orazchollaev/vue-shortcut-manager</b></a><br><sub>Zero-config keyboard shortcut manager for Vue 3. No plugin, no main.ts setup.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 296 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| TypeScript | 13 | ████████ | 297 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
 | Python | 13 | ████████ | 202 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
 | Go | 12 | ███████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
 | JavaScript | 12 | ███████▍ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |

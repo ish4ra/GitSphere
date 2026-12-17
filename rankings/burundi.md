@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 682</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 682</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;509 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;510 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/alidi-hassani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alidi-hassani/IMEI-Tracker"><b>alidi-hassani/IMEI-Tracker</b></a><br><sub>🇨🇩🇺🇲Educational IMEI Tracker v2.0 — A Python-based project that teaches real-world device tracking concepts through…</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 32 | ████████ | 159 | #6 <a href="https://github.com/joffreynk/loaderboard">joffreynk/loaderboard</a> |
 | HTML | 17 | ████▎ | 86 | #5 <a href="https://github.com/Ace7260/vente_tickets">Ace7260/vente&#95;tickets</a> |
 | No language detected | 13 | ███▎ | 66 | #3 <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data">Ijwi-ry-Ikirundi-AI/burundi-geo-data</a> |
-| Python | 12 | ███ | 78 | #1 <a href="https://github.com/alidi-hassani/IMEI-Tracker">alidi-hassani/IMEI-Tracker</a> |
+| Python | 12 | ███ | 79 | #1 <a href="https://github.com/alidi-hassani/IMEI-Tracker">alidi-hassani/IMEI-Tracker</a> |
 | Ruby | 9 | ██▎ | 39 | #12 <a href="https://github.com/Guy-Gustave/cap-twitter">Guy-Gustave/cap-twitter</a> |
 | CSS | 4 | █ | 21 | #18 <a href="https://github.com/ndikumanaisaie/portfolio_ndikumana">ndikumanaisaie/portfolio&#95;ndikumana</a> |
 | Dart | 3 | ▊ | 13 | #23 <a href="https://github.com/Janeirohurley/umuragizi">Janeirohurley/umuragizi</a> |

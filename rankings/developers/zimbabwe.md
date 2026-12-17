@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/tonderaikawere"><img src="https://avatars.githubusercontent.com/u/176799652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonderaikawere"><b>Tonderai Kawere</b></a><br><sub>&#64;tonderaikawere</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><sub>Bulawayo, Zimbabwe</sub></td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/alecmus"><img src="https://avatars.githubusercontent.com/u/5188477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alecmus"><b>Alec Musasa</b></a><br><sub>&#64;alecmus</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">38</td>
+<td><sub>Bulawayo, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/immachakata"><img src="https://avatars.githubusercontent.com/u/108731754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/immachakata"><b>Isaac Machakata</b></a><br><sub>&#64;immachakata</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">27</td>
 <td><sub>Masvingo, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Bongani-io"><img src="https://avatars.githubusercontent.com/u/90420534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bongani-io"><b>Bongani Ncube</b></a><br><sub>&#64;Bongani-io</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">11</td>
-<td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Anotida&#95;Pasi](https://github.com/FRESHKID105) <sub>&#64;FRESHKID105</sub> | **33** | 9 | <sub>Zimbabwe</sub> |
-| 102 | [Brian T. Nyarambi](https://github.com/engbnyarambi) <sub>&#64;engbnyarambi</sub> | **33** | 8 | <sub>Harare, Zimbabwe</sub> |
-| 103 | [Alec Musasa](https://github.com/alecmus) <sub>&#64;alecmus</sub> | **32** | 38 | <sub>Bulawayo, Zimbabwe</sub> |
+| 101 | [Bongani Ncube](https://github.com/Bongani-io) <sub>&#64;Bongani-io</sub> | **33** | 11 | <sub>Harare, Zimbabwe</sub> |
+| 102 | [Anotida&#95;Pasi](https://github.com/FRESHKID105) <sub>&#64;FRESHKID105</sub> | **33** | 9 | <sub>Zimbabwe</sub> |
+| 103 | [Brian T. Nyarambi](https://github.com/engbnyarambi) <sub>&#64;engbnyarambi</sub> | **33** | 8 | <sub>Harare, Zimbabwe</sub> |
 | 104 | [Blessing Sibanda](https://github.com/banQomania) <sub>&#64;banQomania</sub> | **31** | 65 | <sub>Harare, Zimbabwe</sub> |
 | 105 | [Kudzai Munyaradzi Sungai](https://github.com/paulshaun-kdtk) <sub>&#64;paulshaun-kdtk</sub> | **31** | 35 | <sub>Harare, Zimbabwe, Southern Afri…</sub> |
 | 106 | [Henrix B Moyo](https://github.com/Henrix06) <sub>&#64;Henrix06</sub> | **31** | 25 | <sub>Zimbabwe</sub> |

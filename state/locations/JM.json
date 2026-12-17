@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:03:01.015Z",
 "terms": {"count":70,"fingerprint":"70:c127a291"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Jamaica","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T23:42:36.019Z","stats":{"pages":3}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":96,"pages":68,"accounts":2151},
-"updatedAt": "2026-12-16T23:42:36.019Z"
+"stats": {"requests":102,"pages":74,"accounts":2239},
+"updatedAt": "2026-12-17T06:50:23.966Z"
 }

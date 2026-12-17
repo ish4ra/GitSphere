@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 716</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 716</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -815,59 +815,59 @@
 | 181 | [YONLI Limaaba](https://github.com/limaaba) <sub>&#64;limaaba</sub> | **3** | 8 | <sub>Burkina Faso</sub> |
 | 182 | [DEGBEY C. David](https://github.com/degbeydavid) <sub>&#64;degbeydavid</sub> | **3** | 6 | <sub>Burkina Faso</sub> |
 | 183 | [ODHL](https://github.com/ODHL-dev) <sub>&#64;ODHL-dev</sub> | **3** | 6 | <sub>Burkina Faso</sub> |
-| 184 | [Woumtana](https://github.com/woumtana) <sub>&#64;woumtana</sub> | **3** | 6 | <sub>Burkina Faso, Ouagadougou</sub> |
-| 185 | [Fatao OUEDRAOGO](https://github.com/FataoDev) <sub>&#64;FataoDev</sub> | **3** | 5 | <sub>Burkina Faso</sub> |
-| 186 | [INGENIEUR EVRARD TONDE](https://github.com/tondeevrard2023-hub) <sub>&#64;tondeevrard2023-hub</sub> | **3** | 5 | <sub>Ouagadougou , Burkina Faso</sub> |
-| 187 | [ZARANI M. Abdoul-Kader](https://github.com/zmak5) <sub>&#64;zmak5</sub> | **3** | 5 | <sub>Burkina Faso</sub> |
-| 188 | [Mouhammad Amine NAPON](https://github.com/Nepturn-ux) <sub>&#64;Nepturn-ux</sub> | **3** | 4 | <sub>Burkina Faso</sub> |
-| 189 | [Zidama A. SOULAMA](https://github.com/zidama) <sub>&#64;zidama</sub> | **3** | 4 | <sub>Burkina Faso</sub> |
-| 190 | [zangaflex](https://github.com/zangaflexdev) <sub>&#64;zangaflexdev</sub> | **3** | 3 | <sub>Burkina Faso</sub> |
-| 191 | [Fastream](https://github.com/Fastream226) <sub>&#64;Fastream226</sub> | **3** | 1 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 192 | [PHILLIP KWAME AKOTO](https://github.com/phillippesco75) <sub>&#64;phillippesco75</sub> | **3** | 1 | <sub>BURKINA FASO - WEST- AFRICA</sub> |
-| 193 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **3** | 1 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 194 | [Othniel](https://github.com/Zokou2) <sub>&#64;Zokou2</sub> | **3** | 1 | <sub>Burkina Faso</sub> |
-| 195 | [Aleksei](https://github.com/b0rdra1) <sub>&#64;b0rdra1</sub> | **3** | 0 | <sub>Burkina Faso</sub> |
-| 196 | [Kelly Adediha](https://github.com/KellyAdediha) <sub>&#64;KellyAdediha</sub> | **3** | 0 | <sub>Ouagadougou, BURKINA FASO</sub> |
-| 197 | [Salam Ouedraogo](https://github.com/ouedraogo-salam) <sub>&#64;ouedraogo-salam</sub> | **2** | 53 | <sub>Burkina Faso</sub> |
-| 198 | [Sigmales](https://github.com/Sigmales) <sub>&#64;Sigmales</sub> | **2** | 41 | <sub>Burkina-Faso</sub> |
-| 199 | [Jean-Francois Zouba](https://github.com/Shazam72) <sub>&#64;Shazam72</sub> | **2** | 34 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 200 | [Ouedraogo Bonaventure Cheick Hamed](https://github.com/CheickOuedraogo) <sub>&#64;CheickOuedraogo</sub> | **2** | 24 | <sub>Burkina Faso</sub> |
-| 201 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **2** | 24 | <sub>Burkina Faso</sub> |
-| 202 | [Abdoulaye Ouattara](https://github.com/abouattara) <sub>&#64;abouattara</sub> | **2** | 22 | <sub>Bobo Dioulasso</sub> |
-| 203 | [Christopher KALMOGO](https://github.com/Benewend) <sub>&#64;Benewend</sub> | **2** | 19 | <sub>Burkina faso</sub> |
-| 204 | [Abdoul Fataho NIAMPA](https://github.com/niampa-abdoulfataho) <sub>&#64;niampa-abdoulfataho</sub> | **2** | 18 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 205 | [Valentin ZONGO](https://github.com/Valentin327) <sub>&#64;Valentin327</sub> | **2** | 18 | <sub>Burkina Faso</sub> |
-| 206 | [Fiacre Sankara](https://github.com/FiacreGH) <sub>&#64;FiacreGH</sub> | **2** | 16 | <sub>Burkina Faso</sub> |
-| 207 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
-| 208 | [Sidnooma Christian Kabore](https://github.com/chriskabore) <sub>&#64;chriskabore</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
-| 209 | [Tougma Wifried](https://github.com/daltonnightmare) <sub>&#64;daltonnightmare</sub> | **2** | 14 | <sub>BURKINA FASO/ OUAGADOUGOU</sub> |
-| 210 | [NANA MARC](https://github.com/NANA-MARC) <sub>&#64;NANA-MARC</sub> | **2** | 14 | <sub>Burkina faso</sub> |
-| 211 | [Boureima ZABRE](https://github.com/outis62) <sub>&#64;outis62</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
-| 212 | [Soufiane BELLA](https://github.com/soufianebella) <sub>&#64;soufianebella</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
-| 213 | [Tsuna](https://github.com/christopharus) <sub>&#64;christopharus</sub> | **2** | 13 | <sub>Burkina Faso</sub> |
-| 214 | [Swabo Hamadou](https://github.com/Zap-ai-make) <sub>&#64;Zap-ai-make</sub> | **2** | 13 | <sub>Burkina-Faso</sub> |
-| 215 | [Haalem](https://github.com/haalemtic) <sub>&#64;haalemtic</sub> | **2** | 12 | <sub>Ouagadougou,Burkina Faso</sub> |
-| 216 | [Adama OUEDRAOGO](https://github.com/Adamakeleguem) <sub>&#64;Adamakeleguem</sub> | **2** | 11 | <sub>Burkina Faso</sub> |
-| 217 | [BITIBALY Marc enzo](https://github.com/en-999) <sub>&#64;en-999</sub> | **2** | 10 | <sub>ouagadougou , Burkina Faso</sub> |
-| 218 | [Banissi Basile](https://github.com/Basilebanissi) <sub>&#64;Basilebanissi</sub> | **2** | 9 | <sub>Burkina Faso, Ouagadougou</sub> |
-| 219 | [Evrard](https://github.com/Evrard01) <sub>&#64;Evrard01</sub> | **2** | 9 | <sub>Burkina faso</sub> |
-| 220 | [Midan Hamidou SAWADOGO](https://github.com/MIDANDEV) <sub>&#64;MIDANDEV</sub> | **2** | 9 | <sub>Burkina Faso</sub> |
-| 221 | [ZONGO Olivier](https://github.com/Olivier659) <sub>&#64;Olivier659</sub> | **2** | 9 | <sub>Burkina- Faso</sub> |
-| 222 | [Adama NIADA](https://github.com/rakitin3201) <sub>&#64;rakitin3201</sub> | **2** | 9 | <sub>Burkina Faso</sub> |
-| 223 | [Ludovic Moyenga](https://github.com/villeg300) <sub>&#64;villeg300</sub> | **2** | 9 | <sub>burkina faso</sub> |
-| 224 | [celestin zongo](https://github.com/zcelestin) <sub>&#64;zcelestin</sub> | **2** | 9 | <sub>Burkina Faso</sub> |
-| 225 | [ZOMA Rodrigue](https://github.com/rodriguezoma) <sub>&#64;rodriguezoma</sub> | **2** | 8 | <sub>Burkina faso</sub> |
-| 226 | [BONKOUNGOU Benewende Pierre](https://github.com/B6WP2) <sub>&#64;B6WP2</sub> | **2** | 7 | <sub>Burkina Faso</sub> |
-| 227 | [François d&#39;Assise KABORE](https://github.com/kaborefrancoisdassise) <sub>&#64;kaborefrancoisdassise</sub> | **2** | 7 | <sub>Burkina Faso</sub> |
-| 228 | [Pombe Weakbo Bopan](https://github.com/pombe) <sub>&#64;pombe</sub> | **2** | 7 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 229 | [Romaric OUEDRAOGO](https://github.com/RomaFirst) <sub>&#64;RomaFirst</sub> | **2** | 7 | <sub>BURKINA FASO</sub> |
-| 230 | [Fabien Thiombiano](https://github.com/ThiombianoFabien) <sub>&#64;ThiombianoFabien</sub> | **2** | 7 | <sub>Burkina Faso</sub> |
-| 231 | [Seydou TOGUIYENI](https://github.com/TOGUIYENI) <sub>&#64;TOGUIYENI</sub> | **2** | 7 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 232 | [ben](https://github.com/benibeniben) <sub>&#64;benibeniben</sub> | **2** | 6 | <sub>Burkina Faso</sub> |
-| 233 | [MAMANI CLAUDE PATRICK ARNAULD COULIBALY](https://github.com/Coularnauld) <sub>&#64;Coularnauld</sub> | **2** | 6 | <sub>Ouagadougou-Burkina Faso</sub> |
-| 234 | [Gyslain OUEDRAOGO](https://github.com/Mcfree7) <sub>&#64;Mcfree7</sub> | **2** | 6 | <sub>Burkina Faso</sub> |
-| 235 | [OsW9](https://github.com/OsW9) <sub>&#64;OsW9</sub> | **2** | 6 | <sub>burkina faso</sub> |
-| 236 | [INGENIEUR Z K R S](https://github.com/Reg226) <sub>&#64;Reg226</sub> | **2** | 6 | <sub>Burkina Faso</sub> |
+| 184 | [INGENIEUR Z K R S](https://github.com/Reg226) <sub>&#64;Reg226</sub> | **3** | 6 | <sub>Burkina Faso</sub> |
+| 185 | [Woumtana](https://github.com/woumtana) <sub>&#64;woumtana</sub> | **3** | 6 | <sub>Burkina Faso, Ouagadougou</sub> |
+| 186 | [Fatao OUEDRAOGO](https://github.com/FataoDev) <sub>&#64;FataoDev</sub> | **3** | 5 | <sub>Burkina Faso</sub> |
+| 187 | [INGENIEUR EVRARD TONDE](https://github.com/tondeevrard2023-hub) <sub>&#64;tondeevrard2023-hub</sub> | **3** | 5 | <sub>Ouagadougou , Burkina Faso</sub> |
+| 188 | [ZARANI M. Abdoul-Kader](https://github.com/zmak5) <sub>&#64;zmak5</sub> | **3** | 5 | <sub>Burkina Faso</sub> |
+| 189 | [Mouhammad Amine NAPON](https://github.com/Nepturn-ux) <sub>&#64;Nepturn-ux</sub> | **3** | 4 | <sub>Burkina Faso</sub> |
+| 190 | [Zidama A. SOULAMA](https://github.com/zidama) <sub>&#64;zidama</sub> | **3** | 4 | <sub>Burkina Faso</sub> |
+| 191 | [zangaflex](https://github.com/zangaflexdev) <sub>&#64;zangaflexdev</sub> | **3** | 3 | <sub>Burkina Faso</sub> |
+| 192 | [Fastream](https://github.com/Fastream226) <sub>&#64;Fastream226</sub> | **3** | 1 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 193 | [PHILLIP KWAME AKOTO](https://github.com/phillippesco75) <sub>&#64;phillippesco75</sub> | **3** | 1 | <sub>BURKINA FASO - WEST- AFRICA</sub> |
+| 194 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **3** | 1 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 195 | [Othniel](https://github.com/Zokou2) <sub>&#64;Zokou2</sub> | **3** | 1 | <sub>Burkina Faso</sub> |
+| 196 | [Aleksei](https://github.com/b0rdra1) <sub>&#64;b0rdra1</sub> | **3** | 0 | <sub>Burkina Faso</sub> |
+| 197 | [Kelly Adediha](https://github.com/KellyAdediha) <sub>&#64;KellyAdediha</sub> | **3** | 0 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 198 | [Salam Ouedraogo](https://github.com/ouedraogo-salam) <sub>&#64;ouedraogo-salam</sub> | **2** | 53 | <sub>Burkina Faso</sub> |
+| 199 | [Sigmales](https://github.com/Sigmales) <sub>&#64;Sigmales</sub> | **2** | 41 | <sub>Burkina-Faso</sub> |
+| 200 | [Jean-Francois Zouba](https://github.com/Shazam72) <sub>&#64;Shazam72</sub> | **2** | 34 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 201 | [Ouedraogo Bonaventure Cheick Hamed](https://github.com/CheickOuedraogo) <sub>&#64;CheickOuedraogo</sub> | **2** | 24 | <sub>Burkina Faso</sub> |
+| 202 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **2** | 24 | <sub>Burkina Faso</sub> |
+| 203 | [Abdoulaye Ouattara](https://github.com/abouattara) <sub>&#64;abouattara</sub> | **2** | 22 | <sub>Bobo Dioulasso</sub> |
+| 204 | [Christopher KALMOGO](https://github.com/Benewend) <sub>&#64;Benewend</sub> | **2** | 19 | <sub>Burkina faso</sub> |
+| 205 | [Abdoul Fataho NIAMPA](https://github.com/niampa-abdoulfataho) <sub>&#64;niampa-abdoulfataho</sub> | **2** | 18 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 206 | [Valentin ZONGO](https://github.com/Valentin327) <sub>&#64;Valentin327</sub> | **2** | 18 | <sub>Burkina Faso</sub> |
+| 207 | [Fiacre Sankara](https://github.com/FiacreGH) <sub>&#64;FiacreGH</sub> | **2** | 16 | <sub>Burkina Faso</sub> |
+| 208 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
+| 209 | [Sidnooma Christian Kabore](https://github.com/chriskabore) <sub>&#64;chriskabore</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
+| 210 | [Tougma Wifried](https://github.com/daltonnightmare) <sub>&#64;daltonnightmare</sub> | **2** | 14 | <sub>BURKINA FASO/ OUAGADOUGOU</sub> |
+| 211 | [NANA MARC](https://github.com/NANA-MARC) <sub>&#64;NANA-MARC</sub> | **2** | 14 | <sub>Burkina faso</sub> |
+| 212 | [Boureima ZABRE](https://github.com/outis62) <sub>&#64;outis62</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
+| 213 | [Soufiane BELLA](https://github.com/soufianebella) <sub>&#64;soufianebella</sub> | **2** | 14 | <sub>Burkina Faso</sub> |
+| 214 | [Tsuna](https://github.com/christopharus) <sub>&#64;christopharus</sub> | **2** | 13 | <sub>Burkina Faso</sub> |
+| 215 | [Swabo Hamadou](https://github.com/Zap-ai-make) <sub>&#64;Zap-ai-make</sub> | **2** | 13 | <sub>Burkina-Faso</sub> |
+| 216 | [Haalem](https://github.com/haalemtic) <sub>&#64;haalemtic</sub> | **2** | 12 | <sub>Ouagadougou,Burkina Faso</sub> |
+| 217 | [Adama OUEDRAOGO](https://github.com/Adamakeleguem) <sub>&#64;Adamakeleguem</sub> | **2** | 11 | <sub>Burkina Faso</sub> |
+| 218 | [BITIBALY Marc enzo](https://github.com/en-999) <sub>&#64;en-999</sub> | **2** | 10 | <sub>ouagadougou , Burkina Faso</sub> |
+| 219 | [Banissi Basile](https://github.com/Basilebanissi) <sub>&#64;Basilebanissi</sub> | **2** | 9 | <sub>Burkina Faso, Ouagadougou</sub> |
+| 220 | [Evrard](https://github.com/Evrard01) <sub>&#64;Evrard01</sub> | **2** | 9 | <sub>Burkina faso</sub> |
+| 221 | [Midan Hamidou SAWADOGO](https://github.com/MIDANDEV) <sub>&#64;MIDANDEV</sub> | **2** | 9 | <sub>Burkina Faso</sub> |
+| 222 | [ZONGO Olivier](https://github.com/Olivier659) <sub>&#64;Olivier659</sub> | **2** | 9 | <sub>Burkina- Faso</sub> |
+| 223 | [Adama NIADA](https://github.com/rakitin3201) <sub>&#64;rakitin3201</sub> | **2** | 9 | <sub>Burkina Faso</sub> |
+| 224 | [Ludovic Moyenga](https://github.com/villeg300) <sub>&#64;villeg300</sub> | **2** | 9 | <sub>burkina faso</sub> |
+| 225 | [celestin zongo](https://github.com/zcelestin) <sub>&#64;zcelestin</sub> | **2** | 9 | <sub>Burkina Faso</sub> |
+| 226 | [ZOMA Rodrigue](https://github.com/rodriguezoma) <sub>&#64;rodriguezoma</sub> | **2** | 8 | <sub>Burkina faso</sub> |
+| 227 | [BONKOUNGOU Benewende Pierre](https://github.com/B6WP2) <sub>&#64;B6WP2</sub> | **2** | 7 | <sub>Burkina Faso</sub> |
+| 228 | [François d&#39;Assise KABORE](https://github.com/kaborefrancoisdassise) <sub>&#64;kaborefrancoisdassise</sub> | **2** | 7 | <sub>Burkina Faso</sub> |
+| 229 | [Pombe Weakbo Bopan](https://github.com/pombe) <sub>&#64;pombe</sub> | **2** | 7 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 230 | [Romaric OUEDRAOGO](https://github.com/RomaFirst) <sub>&#64;RomaFirst</sub> | **2** | 7 | <sub>BURKINA FASO</sub> |
+| 231 | [Fabien Thiombiano](https://github.com/ThiombianoFabien) <sub>&#64;ThiombianoFabien</sub> | **2** | 7 | <sub>Burkina Faso</sub> |
+| 232 | [Seydou TOGUIYENI](https://github.com/TOGUIYENI) <sub>&#64;TOGUIYENI</sub> | **2** | 7 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 233 | [ben](https://github.com/benibeniben) <sub>&#64;benibeniben</sub> | **2** | 6 | <sub>Burkina Faso</sub> |
+| 234 | [MAMANI CLAUDE PATRICK ARNAULD COULIBALY](https://github.com/Coularnauld) <sub>&#64;Coularnauld</sub> | **2** | 6 | <sub>Ouagadougou-Burkina Faso</sub> |
+| 235 | [Gyslain OUEDRAOGO](https://github.com/Mcfree7) <sub>&#64;Mcfree7</sub> | **2** | 6 | <sub>Burkina Faso</sub> |
+| 236 | [OsW9](https://github.com/OsW9) <sub>&#64;OsW9</sub> | **2** | 6 | <sub>burkina faso</sub> |
 | 237 | [Mahamadi ROUAMBA](https://github.com/Mahamadi) <sub>&#64;Mahamadi</sub> | **2** | 5 | <sub>Burkina Faso</sub> |
 | 238 | [Oula Emmanuel OUATTARA](https://github.com/OulaOuattara) <sub>&#64;OulaOuattara</sub> | **2** | 5 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 239 | [Sam Corporation](https://github.com/sam-corp) <sub>&#64;sam-corp</sub> | **2** | 5 | <sub>Ouagadougou, Burkina Faso</sub> |

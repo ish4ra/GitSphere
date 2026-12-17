@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/guloff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guloff/folio-firmware"><b>guloff/folio-firmware</b></a><br><sub>Folio — personal firmware for Xteink X4 Pro (CrossPoint Reader fork) with the InkLink iOS companion</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>

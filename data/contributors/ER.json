@@ -12,10 +12,10 @@
   {"rank":3,"id":"U_kgDOE0AFZQ","login":"SiemMeb","name":"Siem Mebrahtu","url":"https://github.com/SiemMeb","avatarUrl":"https://avatars.githubusercontent.com/u/322962789?s=80&v=4","followers":0,"publicRepos":2,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":14,"commits":10,"pullRequests":0,"reviews":0,"issues":0,"repositories":2,"windowFrom":"2025-12-17T06:00:00Z","windowTo":"2026-12-17T06:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":4,"id":"U_kgDOCICS8Q","login":"Utikeles","name":null,"url":"https://github.com/Utikeles","avatarUrl":"https://avatars.githubusercontent.com/u/142643953?s=80&v=4","followers":0,"publicRepos":7,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":8,"commits":8,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}},
   {"rank":5,"id":"U_kgDODlK62g","login":"maryosu","name":"Mary","url":"https://github.com/maryosu","avatarUrl":"https://avatars.githubusercontent.com/u/240302810?s=80&v=4","followers":0,"publicRepos":1,"location":"Eritrea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":5,"commits":5,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
-  {"rank":6,"id":"U_kgDOB7kx_A","login":"elpewpew","name":null,"url":"https://github.com/elpewpew","avatarUrl":"https://avatars.githubusercontent.com/u/129577468?s=80&v=4","followers":0,"publicRepos":2,"location":"Eritrea, papua nueva guinea 3","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":4,"commits":3,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-10T03:00:00Z","windowTo":"2026-12-10T03:00:00Z","measuredOn":"2026-12-10"}}
+  {"rank":6,"id":"U_kgDOB7kx_A","login":"elpewpew","name":null,"url":"https://github.com/elpewpew","avatarUrl":"https://avatars.githubusercontent.com/u/129577468?s=80&v=4","followers":0,"publicRepos":2,"location":"Eritrea, papua nueva guinea 3","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":4,"commits":3,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T07:00:00Z","windowTo":"2026-12-17T07:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "817c78725b951419",
-"updatedAt": "2026-12-17T06:29:00.847Z",
-"verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T06:29:00.847Z"
+"contentHash": "7eaba06838a81f03",
+"updatedAt": "2026-12-17T07:10:43.160Z",
+"verifiedOn": "2026-12-11",
+"generatedAt": "2026-12-17T07:10:43.160Z"
 }

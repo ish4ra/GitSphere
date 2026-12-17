@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/a-crash-course-on-serverless-auth"><b>adnanrahic/a-crash-course-on-serverless-auth</b></a><br><sub>A short and easy boilerplate showcasing JWT auth with Nodejs, the Serverless framework, MongoDB and AWS Lambda.</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">38</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><img src="https://github.com/xiprox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiprox/SimpleRatingView"><b>xiprox/SimpleRatingView</b></a><br><sub>A rating toggle for Android which switches between 3 rating levels: positive, neutral, and negative.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">27</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/adnanrahic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanrahic/a-crash-course-on-serverless-auth"><b>adnanrahic/a-crash-course-on-serverless-auth</b></a><br><sub>A short and easy boilerplate showcasing JWT auth with Nodejs, the Serverless framework, MongoDB and AWS Lambda.</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">38</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>

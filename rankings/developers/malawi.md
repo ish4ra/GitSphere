@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,23 +193,23 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/VincentBanda010"><img src="https://avatars.githubusercontent.com/u/97193036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentBanda010"><b>Vincent Banda</b></a><br><sub>&#64;VincentBanda010</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">11</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Kimberley-saka"><img src="https://avatars.githubusercontent.com/u/98763503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kimberley-saka"><b>Kimberley saka</b></a><br><sub>&#64;Kimberley-saka</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">30</td>
-<td><sub>Lilongwe, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/Pitson3"><img src="https://avatars.githubusercontent.com/u/38654407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pitson3"><b>Pitson Mwakabila</b></a><br><sub>&#64;Pitson3</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">80</td>
 <td><sub>Lilongwe</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/Kimberley-saka"><img src="https://avatars.githubusercontent.com/u/98763503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kimberley-saka"><b>Kimberley saka</b></a><br><sub>&#64;Kimberley-saka</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">30</td>
+<td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
