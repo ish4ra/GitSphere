@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/aivarsk"><img src="https://avatars.githubusercontent.com/u/103240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarsk"><b>Aivars Kalvāns</b></a><br><sub>&#64;aivarsk</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><sub>Jelgava, Latvia</sub></td>
 </tr>
 <tr>

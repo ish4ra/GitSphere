@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1230,7 +1230,7 @@
 | 580 | [Medina Ferhatović](https://github.com/MedinaFerhatovic) <sub>&#64;MedinaFerhatovic</sub> | **4** | 20 | <sub>Zenica, Bosnia and Herzegovina</sub> |
 | 581 | [Aldin Smajkan](https://github.com/Smajkan) <sub>&#64;Smajkan</sub> | **4** | 20 | <sub>Bosnia and Herzegovina, Sarajevo</sub> |
 | 582 | [Belmin Haračić](https://github.com/BelminHaracic) <sub>&#64;BelminHaracic</sub> | **4** | 19 | <sub>Kakanj, Bosnia and Herzegovina</sub> |
-| 583 | [Eldar Hadžović](https://github.com/eldarhadzi) <sub>&#64;eldarhadzi</sub> | **4** | 19 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 583 | [Eldar Hadžović](https://github.com/eldarhadzi) <sub>&#64;eldarhadzi</sub> | **4** | 18 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 584 | [Vedran R.](https://github.com/ElectroBuddha) <sub>&#64;ElectroBuddha</sub> | **4** | 18 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
 | 585 | [Dejan Grubešić](https://github.com/putolov) <sub>&#64;putolov</sub> | **4** | 18 | <sub>Gradiška, Bosnia and Herzegovina</sub> |
 | 586 | [Selma Sorguč](https://github.com/ssorguc) <sub>&#64;ssorguc</sub> | **4** | 18 | <sub>Bosnia and Herzegovina</sub> |

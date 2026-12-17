@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -901,13 +901,13 @@
 | 259 | [Jaseemakhtar](https://github.com/Jaseemakhtar) <sub>&#64;Jaseemakhtar</sub> | **56** | 31 | <sub>Riyadh, Saudi Arabia</sub> |
 | 260 | [MinhBau](https://github.com/minhbau) <sub>&#64;minhbau</sub> | **55** | 471 | <sub>Saudi Arabia (KSA)</sub> |
 | 261 | [Shakir Abdo](https://github.com/shakir-abdo) <sub>&#64;shakir-abdo</sub> | **55** | 366 | <sub>Riyadh Saudi Arabia</sub> |
-| 262 | [Hassan Jameel Ahmed](https://github.com/HassanJamel) <sub>&#64;HassanJamel</sub> | **55** | 75 | <sub>Saudi Arabia - Makkah - Jeddah</sub> |
-| 263 | [Ahmad Al Haddad](https://github.com/cdes) <sub>&#64;cdes</sub> | **55** | 58 | <sub>Saudi Arabia, Riyadh</sub> |
-| 264 | [Radwan Albahrani](https://github.com/Radwan-Albahrani) <sub>&#64;Radwan-Albahrani</sub> | **55** | 32 | <sub>Saudi Arabia</sub> |
-| 265 | [ahmed bahaj](https://github.com/ahmedbahaj) <sub>&#64;ahmedbahaj</sub> | **55** | 25 | <sub>Jeddah, Saudi Arabia</sub> |
-| 266 | [amjad alqasemi](https://github.com/aqasemi) <sub>&#64;aqasemi</sub> | **55** | 19 | <sub>Saudi Arabia</sub> |
-| 267 | [YASSER AL-HARBI](https://github.com/3-pr) <sub>&#64;3-pr</sub> | **55** | 14 | <sub>saudi arabia</sub> |
-| 268 | [Asim Altayb](https://github.com/asim-altayb) <sub>&#64;asim-altayb</sub> | **54** | 151 | <sub>Riyadh, Saudi Arabia</sub> |
+| 262 | [Ahmad Al Haddad](https://github.com/cdes) <sub>&#64;cdes</sub> | **55** | 58 | <sub>Saudi Arabia, Riyadh</sub> |
+| 263 | [Radwan Albahrani](https://github.com/Radwan-Albahrani) <sub>&#64;Radwan-Albahrani</sub> | **55** | 32 | <sub>Saudi Arabia</sub> |
+| 264 | [ahmed bahaj](https://github.com/ahmedbahaj) <sub>&#64;ahmedbahaj</sub> | **55** | 25 | <sub>Jeddah, Saudi Arabia</sub> |
+| 265 | [amjad alqasemi](https://github.com/aqasemi) <sub>&#64;aqasemi</sub> | **55** | 19 | <sub>Saudi Arabia</sub> |
+| 266 | [YASSER AL-HARBI](https://github.com/3-pr) <sub>&#64;3-pr</sub> | **55** | 14 | <sub>saudi arabia</sub> |
+| 267 | [Asim Altayb](https://github.com/asim-altayb) <sub>&#64;asim-altayb</sub> | **54** | 151 | <sub>Riyadh, Saudi Arabia</sub> |
+| 268 | [Hassan Jameel Ahmed](https://github.com/HassanJamel) <sub>&#64;HassanJamel</sub> | **54** | 75 | <sub>Saudi Arabia - Makkah - Jeddah</sub> |
 | 269 | [Khalid Alharbi](https://github.com/kalharbi) <sub>&#64;kalharbi</sub> | **54** | 35 | <sub>Saudi Arabia</sub> |
 | 270 | [Ahmed Elsayed Molahez](https://github.com/molahez) <sub>&#64;molahez</sub> | **54** | 11 | <sub>Riyadh, Saudi Arabia</sub> |
 | 271 | [Mohammad Alhobayyeb](https://github.com/malhobayyeb) <sub>&#64;malhobayyeb</sub> | **54** | 2 | <sub>Riyadh, Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,708 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,742 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 276</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/eddieoz"><img src="https://avatars.githubusercontent.com/u/3277320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddieoz"><b>Edilson Osorio Jr</b></a><br><sub>&#64;eddieoz</sub></td>
 <td align="right"><b>309</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><sub>Tallinn - Estonia</sub></td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/bepitulaz"><img src="https://avatars.githubusercontent.com/u/313962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bepitulaz"><b>Asep Bagja Priandana</b></a><br><sub>&#64;bepitulaz</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">96</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -808,12 +808,12 @@
 | 174 | [Olumide](https://github.com/lumie31) <sub>&#64;lumie31</sub> | **63** | 78 | <sub>Tallinn, Estonia</sub> |
 | 175 | [Karl Sutt](https://github.com/karls) <sub>&#64;karls</sub> | **63** | 66 | <sub>Estonia</sub> |
 | 176 | [Toomas Romer](https://github.com/toomasr) <sub>&#64;toomasr</sub> | **63** | 38 | <sub>Tartu, Estonia</sub> |
-| 177 | [Dmitri Korobtsov](https://github.com/dkorobtsov) <sub>&#64;dkorobtsov</sub> | **63** | 15 | <sub>Estonia</sub> |
-| 178 | [RocketAPI](https://github.com/rocketapi-io) <sub>&#64;rocketapi-io</sub> | **63** | 2 | <sub>Estonia</sub> |
-| 179 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **62** | 110 | <sub>Tallinn, Estonia</sub> |
-| 180 | [Kristjan](https://github.com/pepzwee) <sub>&#64;pepzwee</sub> | **62** | 42 | <sub>Estonia</sub> |
-| 181 | [Emre](https://github.com/memishood) <sub>&#64;memishood</sub> | **62** | 17 | <sub>Tallinn, Estonia</sub> |
-| 182 | [Rene Korss](https://github.com/renekorss) <sub>&#64;renekorss</sub> | **61** | 30 | <sub>Tartu, Estonia</sub> |
+| 177 | [RocketAPI](https://github.com/rocketapi-io) <sub>&#64;rocketapi-io</sub> | **63** | 2 | <sub>Estonia</sub> |
+| 178 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **62** | 110 | <sub>Tallinn, Estonia</sub> |
+| 179 | [Kristjan](https://github.com/pepzwee) <sub>&#64;pepzwee</sub> | **62** | 42 | <sub>Estonia</sub> |
+| 180 | [Emre](https://github.com/memishood) <sub>&#64;memishood</sub> | **62** | 17 | <sub>Tallinn, Estonia</sub> |
+| 181 | [Rene Korss](https://github.com/renekorss) <sub>&#64;renekorss</sub> | **61** | 30 | <sub>Tartu, Estonia</sub> |
+| 182 | [Dmitri Korobtsov](https://github.com/dkorobtsov) <sub>&#64;dkorobtsov</sub> | **61** | 15 | <sub>Estonia</sub> |
 | 183 | [Marti Raudsepp](https://github.com/intgr) <sub>&#64;intgr</sub> | **60** | 129 | <sub>Estonia</sub> |
 | 184 | [Ahmed Khaled MOhamed](https://github.com/aa-ahmed-aa) <sub>&#64;aa-ahmed-aa</sub> | **60** | 69 | <sub>Tallin Estonia</sub> |
 | 185 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **60** | 58 | <sub>Sauna</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,16 +507,16 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,054</b></td>
-<td align="right">69</td>
+<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
+<td align="right"><b>1,060</b></td>
+<td align="right">264</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
-<td align="right"><b>1,049</b></td>
-<td align="right">263</td>
+<td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
+<td align="right"><b>1,054</b></td>
+<td align="right">69</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 597 stars; 150 attributed candidates are tracked.
-- 118 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

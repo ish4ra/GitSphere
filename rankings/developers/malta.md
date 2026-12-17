@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/paulera"><img src="https://avatars.githubusercontent.com/u/2051955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulera"><b>Paulo Amaral</b></a><br><sub>&#64;paulera</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -752,15 +752,15 @@
 | 118 | [Dan](https://github.com/danielefavi) <sub>&#64;danielefavi</sub> | **26** | 40 | <sub>Malta</sub> |
 | 119 | [spyesx](https://github.com/spyesx) <sub>&#64;spyesx</sub> | **26** | 38 | <sub>Malta</sub> |
 | 120 | [Kashif Sohail](https://github.com/kashif-se) <sub>&#64;kashif-se</sub> | **26** | 34 | <sub>Malta</sub> |
-| 121 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **26** | 29 | <sub>Malta</sub> |
-| 122 | [Samuel Menigat](https://github.com/SMenigat) <sub>&#64;SMenigat</sub> | **26** | 22 | <sub>Malta</sub> |
-| 123 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
-| 124 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
-| 125 | [Digitelektro](https://github.com/Digitelektro) <sub>&#64;Digitelektro</sub> | **25** | 15 | <sub>Malta</sub> |
-| 126 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 316 | <sub>Malta</sub> |
-| 127 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
-| 128 | [Carmel Gafa](https://github.com/carmelgafa) <sub>&#64;carmelgafa</sub> | **24** | 36 | <sub>Malta</sub> |
-| 129 | [Marcio Matos](https://github.com/mvitor) <sub>&#64;mvitor</sub> | **24** | 35 | <sub>Malta</sub> |
+| 121 | [Samuel Menigat](https://github.com/SMenigat) <sub>&#64;SMenigat</sub> | **26** | 22 | <sub>Malta</sub> |
+| 122 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
+| 123 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
+| 124 | [Digitelektro](https://github.com/Digitelektro) <sub>&#64;Digitelektro</sub> | **25** | 15 | <sub>Malta</sub> |
+| 125 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 316 | <sub>Malta</sub> |
+| 126 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
+| 127 | [Carmel Gafa](https://github.com/carmelgafa) <sub>&#64;carmelgafa</sub> | **24** | 36 | <sub>Malta</sub> |
+| 128 | [Marcio Matos](https://github.com/mvitor) <sub>&#64;mvitor</sub> | **24** | 35 | <sub>Malta</sub> |
+| 129 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **24** | 29 | <sub>Malta</sub> |
 | 130 | [Jake Sant](https://github.com/jakesant) <sub>&#64;jakesant</sub> | **24** | 22 | <sub>Malta</sub> |
 | 131 | [Angus Girvan](https://github.com/angusgee) <sub>&#64;angusgee</sub> | **24** | 14 | <sub>Malta</sub> |
 | 132 | [Marco Lenzo](https://github.com/marcolenzo) <sub>&#64;marcolenzo</sub> | **23** | 32 | <sub>Malta</sub> |
@@ -781,17 +781,17 @@
 | 147 | [Jonathan Mifsud](https://github.com/jonmifsud) <sub>&#64;jonmifsud</sub> | **21** | 61 | <sub>Malta</sub> |
 | 148 | [Jean Azzopardi](https://github.com/JeanAzzopardi) <sub>&#64;JeanAzzopardi</sub> | **21** | 60 | <sub>Malta</sub> |
 | 149 | [Clément Guerin](https://github.com/ClementGuerin) <sub>&#64;ClementGuerin</sub> | **21** | 58 | <sub>Malta</sub> |
-| 150 | [Andrea Bugeja](https://github.com/arogan178) <sub>&#64;arogan178</sub> | **21** | 29 | <sub>Malta</sub> |
-| 151 | [Heini-Maria Kotipelto](https://github.com/Heini-Maria) <sub>&#64;Heini-Maria</sub> | **21** | 24 | <sub>Malta</sub> |
-| 152 | [Matthew Nessworthy](https://github.com/matthewnessworthy) <sub>&#64;matthewnessworthy</sub> | **21** | 11 | <sub>Gozo, Malta</sub> |
-| 153 | [Gianmarco Alberti](https://github.com/gianmarcoalberti) <sub>&#64;gianmarcoalberti</sub> | **21** | 9 | <sub>Malta</sub> |
-| 154 | [A.Onur Özcan](https://github.com/aonurozcan) <sub>&#64;aonurozcan</sub> | **21** | 8 | <sub>Malta</sub> |
-| 155 | [Esra A.](https://github.com/esraspages) <sub>&#64;esraspages</sub> | **21** | 6 | <sub>Malta</sub> |
-| 156 | [Ryan Walker](https://github.com/theryanwalker) <sub>&#64;theryanwalker</sub> | **21** | 4 | <sub>Valletta, Malta</sub> |
-| 157 | [Garfield](https://github.com/Garfield-Chen) <sub>&#64;Garfield-Chen</sub> | **20** | 605 | <sub>Malta</sub> |
-| 158 | [IdotMaster1](https://github.com/IdotMaster1) <sub>&#64;IdotMaster1</sub> | **20** | 65 | <sub>Malta</sub> |
-| 159 | [Sean Ellul](https://github.com/seanellul) <sub>&#64;seanellul</sub> | **20** | 64 | <sub>Malta</sub> |
-| 160 | [Sean](https://github.com/SijanC147) <sub>&#64;SijanC147</sub> | **20** | 59 | <sub>Malta</sub> |
+| 150 | [Heini-Maria Kotipelto](https://github.com/Heini-Maria) <sub>&#64;Heini-Maria</sub> | **21** | 24 | <sub>Malta</sub> |
+| 151 | [Matthew Nessworthy](https://github.com/matthewnessworthy) <sub>&#64;matthewnessworthy</sub> | **21** | 11 | <sub>Gozo, Malta</sub> |
+| 152 | [Gianmarco Alberti](https://github.com/gianmarcoalberti) <sub>&#64;gianmarcoalberti</sub> | **21** | 9 | <sub>Malta</sub> |
+| 153 | [A.Onur Özcan](https://github.com/aonurozcan) <sub>&#64;aonurozcan</sub> | **21** | 8 | <sub>Malta</sub> |
+| 154 | [Esra A.](https://github.com/esraspages) <sub>&#64;esraspages</sub> | **21** | 6 | <sub>Malta</sub> |
+| 155 | [Ryan Walker](https://github.com/theryanwalker) <sub>&#64;theryanwalker</sub> | **21** | 4 | <sub>Valletta, Malta</sub> |
+| 156 | [Garfield](https://github.com/Garfield-Chen) <sub>&#64;Garfield-Chen</sub> | **20** | 605 | <sub>Malta</sub> |
+| 157 | [IdotMaster1](https://github.com/IdotMaster1) <sub>&#64;IdotMaster1</sub> | **20** | 65 | <sub>Malta</sub> |
+| 158 | [Sean Ellul](https://github.com/seanellul) <sub>&#64;seanellul</sub> | **20** | 64 | <sub>Malta</sub> |
+| 159 | [Sean](https://github.com/SijanC147) <sub>&#64;SijanC147</sub> | **20** | 59 | <sub>Malta</sub> |
+| 160 | [Andrea Bugeja](https://github.com/arogan178) <sub>&#64;arogan178</sub> | **20** | 29 | <sub>Malta</sub> |
 | 161 | [Isaac Cilia Attard](https://github.com/ica574) <sub>&#64;ica574</sub> | **20** | 12 | <sub>Malta</sub> |
 | 162 | [STASIS](https://github.com/STASISNET) <sub>&#64;STASISNET</sub> | **20** | 2 | <sub>Malta</sub> |
 | 163 | [Giosuè Santoro](https://github.com/giosue-santoro) <sub>&#64;giosue-santoro</sub> | **20** | 1 | <sub>Malta</sub> |
@@ -1670,7 +1670,7 @@
 | Valletta | 10 | ██████▋ | #117 <a href="https://github.com/tailorvj">&#64;tailorvj</a> |
 | Msida | 8 | █████▍ | #31 <a href="https://github.com/osuobiem">&#64;osuobiem</a> |
 | Naxxar | 5 | ███▍ | #173 <a href="https://github.com/ranareehanaslam">&#64;ranareehanaslam</a> |
-| Gozo | 4 | ██▋ | #152 <a href="https://github.com/matthewnessworthy">&#64;matthewnessworthy</a> |
+| Gozo | 4 | ██▋ | #151 <a href="https://github.com/matthewnessworthy">&#64;matthewnessworthy</a> |
 | Luqa | 3 | ██ | #12 <a href="https://github.com/jirevwe">&#64;jirevwe</a> |
 | Pieta | 3 | ██ | #26 <a href="https://github.com/cybernerdie">&#64;cybernerdie</a> |
 

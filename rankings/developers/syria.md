@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">49</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Rakwan007"><img src="https://avatars.githubusercontent.com/u/118732869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakwan007"><b>Rakwan</b></a><br><sub>&#64;Rakwan007</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">3</td>
 <td><sub>syria</sub></td>
 </tr>
@@ -755,7 +755,7 @@
 | 121 | [Eng.Mahmoud Tarraf](https://github.com/MahmoudTarraf) <sub>&#64;MahmoudTarraf</sub> | **21** | 21 | <sub>Syria, Latakia</sub> |
 | 122 | [Mohmad Al Kahal](https://github.com/Mohmadkahal22) <sub>&#64;Mohmadkahal22</sub> | **21** | 9 | <sub>Syria</sub> |
 | 123 | [Wajd Heshme](https://github.com/WajdMHeshme) <sub>&#64;WajdMHeshme</sub> | **20** | 38 | <sub>Lattakia, Syria</sub> |
-| 124 | [Bayan Shehadeh](https://github.com/BayanShehadeh) <sub>&#64;BayanShehadeh</sub> | **20** | 32 | <sub>Syria</sub> |
+| 124 | [Bayan Shehadeh](https://github.com/BayanShehadeh) <sub>&#64;BayanShehadeh</sub> | **20** | 33 | <sub>Syria</sub> |
 | 125 | [Khaled Sukkar](https://github.com/khaledsukkar2) <sub>&#64;khaledsukkar2</sub> | **20** | 17 | <sub>Damascus, Syria</sub> |
 | 126 | [Muhammad Sayyah Ghunaim](https://github.com/Muhammad-S-Gh) <sub>&#64;Muhammad-S-Gh</sub> | **20** | 12 | <sub>Damascus, Syria</sub> |
 | 127 | [Iyad Alanssary](https://github.com/IyadAlanssary) <sub>&#64;IyadAlanssary</sub> | **20** | 6 | <sub>Damascus, Syria</sub> |

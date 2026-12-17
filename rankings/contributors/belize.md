@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 123</sub> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>123</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–123
+### Ranks 101–126
 
 <details>
-<summary><b>Ranks 101–123</b></summary>
+<summary><b>Ranks 101–126</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -955,8 +955,11 @@
 | 119 | [Lotus Onpoint IT](https://github.com/lotusonpointit) <sub>&#64;lotusonpointit</sub> | **1** | 0 | 0 | 0 | 0 |
 | 120 | [Manolo Lizarraga](https://github.com/ManoloBelize) <sub>&#64;ManoloBelize</sub> | **1** | 0 | 0 | 0 | 0 |
 | 121 | [Michael Bardalez](https://github.com/MichaelBardalez) <sub>&#64;MichaelBardalez</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [MXavier1001](https://github.com/MXavier1001) <sub>&#64;MXavier1001</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Niri Centeno](https://github.com/niri-tech) <sub>&#64;niri-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Reef Haven Belize](https://github.com/reefhavenbelize) <sub>&#64;reefhavenbelize</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1016,7 +1019,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 344 of 374 discovered developers (30 awaiting measurement).
+- **Measured:** 352 of 374 discovered developers (22 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

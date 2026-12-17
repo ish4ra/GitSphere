@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/matryer"><img src="https://avatars.githubusercontent.com/u/101659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matryer"><b>Mat Ryer</b></a><br><sub>&#64;matryer</sub></td>
-<td align="right"><b>4,165</b></td>
+<td align="right"><b>4,166</b></td>
 <td align="right">112</td>
 <td><sub>London</sub></td>
 </tr>
@@ -741,7 +741,7 @@
 | 107 | [Sefik Ilkin Serengil](https://github.com/serengil) <sub>&#64;serengil</sub> | **2,194** | 37 | <sub>London</sub> |
 | 108 | [Marc Gravell](https://github.com/mgravell) <sub>&#64;mgravell</sub> | **2,168** | 84 | <sub>UK</sub> |
 | 109 | [Robin Cole](https://github.com/robmarkcole) <sub>&#64;robmarkcole</sub> | **2,126** | 410 | <sub>London, UK</sub> |
-| 110 | [Oliver](https://github.com/whitakeroliver) <sub>&#64;whitakeroliver</sub> | **2,103** | 78 | <sub>Manchester, United Kingdom</sub> |
+| 110 | [Oliver](https://github.com/whitakeroliver) <sub>&#64;whitakeroliver</sub> | **2,102** | 78 | <sub>Manchester, United Kingdom</sub> |
 | 111 | [Praveen Kumar Purushothaman](https://github.com/praveenscience) <sub>&#64;praveenscience</sub> | **2,101** | 664 | <sub>London, England, United Kingdom</sub> |
 | 112 | [mohammad](https://github.com/VagrantStory) <sub>&#64;VagrantStory</sub> | **2,056** | 9 | <sub>London, UK</sub> |
 | 113 | [Ben Trevett](https://github.com/bentrevett) <sub>&#64;bentrevett</sub> | **2,052** | 74 | <sub>UK</sub> |
@@ -779,7 +779,7 @@
 | 145 | [Khushboo Verma](https://github.com/vermakhushboo) <sub>&#64;vermakhushboo</sub> | **1,773** | 108 | <sub>London</sub> |
 | 146 | [Mohamad Lawand](https://github.com/mohamadlawand087) <sub>&#64;mohamadlawand087</sub> | **1,772** | 8 | <sub>Manchester, UK</sub> |
 | 147 | [Lovell Fuller](https://github.com/lovell) <sub>&#64;lovell</sub> | **1,768** | 78 | <sub>London, UK</sub> |
-| 148 | [Oliver](https://github.com/zmxdhc) <sub>&#64;zmxdhc</sub> | **1,765** | 59 | <sub>Manchester, United Kingdom</sub> |
+| 148 | [Oliver](https://github.com/zmxdhc) <sub>&#64;zmxdhc</sub> | **1,764** | 59 | <sub>Manchester, United Kingdom</sub> |
 | 149 | [Fadhaa Ali](https://github.com/Fadhaa) <sub>&#64;Fadhaa</sub> | **1,761** | 15 | <sub>London-United Kingdom</sub> |
 | 150 | [CryptoCat](https://github.com/Crypto-Cat) <sub>&#64;Crypto-Cat</sub> | **1,753** | 9 | <sub>Belfast, Northern Ireland</sub> |
 | 151 | [Alex Jones](https://github.com/AlexsJones) <sub>&#64;AlexsJones</sub> | **1,707** | 277 | <sub>London</sub> |

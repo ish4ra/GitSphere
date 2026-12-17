@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -839,12 +839,12 @@
 | 205 | [anstylian](https://github.com/anstylian) <sub>&#64;anstylian</sub> | **41** | 36 | <sub>Cyprus</sub> |
 | 206 | [lodz](https://github.com/loiclaudet) <sub>&#64;loiclaudet</sub> | **41** | 32 | <sub>cyprus</sub> |
 | 207 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **40** | 74 | <sub>Northern Cyprus</sub> |
-| 208 | [Ahad Ahmadi](https://github.com/codewithahad01) <sub>&#64;codewithahad01</sub> | **40** | 52 | <sub>Limassol, Cyprus</sub> |
-| 209 | [Christos Constantinou](https://github.com/snez) <sub>&#64;snez</sub> | **40** | 37 | <sub>Cyprus</sub> |
-| 210 | [Zakhar Rodionov](https://github.com/zakrodionov) <sub>&#64;zakrodionov</sub> | **40** | 24 | <sub>Cyprus, Nicosia</sub> |
-| 211 | [Vitalii](https://github.com/Ravvioli) <sub>&#64;Ravvioli</sub> | **40** | 20 | <sub>Cyprus</sub> |
-| 212 | [Sergei Lepinin (Сергей Лепинин)](https://github.com/SergioPerm) <sub>&#64;SergioPerm</sub> | **40** | 17 | <sub>Paphos, Cyprus</sub> |
-| 213 | [Pavlos Nicolaou](https://github.com/p4vlos) <sub>&#64;p4vlos</sub> | **39** | 125 | <sub>Cyprus</sub> |
+| 208 | [Christos Constantinou](https://github.com/snez) <sub>&#64;snez</sub> | **40** | 37 | <sub>Cyprus</sub> |
+| 209 | [Zakhar Rodionov](https://github.com/zakrodionov) <sub>&#64;zakrodionov</sub> | **40** | 24 | <sub>Cyprus, Nicosia</sub> |
+| 210 | [Vitalii](https://github.com/Ravvioli) <sub>&#64;Ravvioli</sub> | **40** | 20 | <sub>Cyprus</sub> |
+| 211 | [Sergei Lepinin (Сергей Лепинин)](https://github.com/SergioPerm) <sub>&#64;SergioPerm</sub> | **40** | 17 | <sub>Paphos, Cyprus</sub> |
+| 212 | [Pavlos Nicolaou](https://github.com/p4vlos) <sub>&#64;p4vlos</sub> | **39** | 125 | <sub>Cyprus</sub> |
+| 213 | [Ahad Ahmadi](https://github.com/codewithahad01) <sub>&#64;codewithahad01</sub> | **39** | 52 | <sub>Limassol, Cyprus</sub> |
 | 214 | [Aytac Güley](https://github.com/aytacg26) <sub>&#64;aytacg26</sub> | **39** | 45 | <sub>Nicosia, Cyprus</sub> |
 | 215 | [pealarggj](https://github.com/pealarggj) <sub>&#64;pealarggj</sub> | **39** | 16 | <sub>Cyprus</sub> |
 | 216 | [Richard Solomou](https://github.com/richardsolomou) <sub>&#64;richardsolomou</sub> | **38** | 56 | <sub>Cyprus</sub> |

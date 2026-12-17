@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1107,7 +1107,7 @@
 | 465 | [Albert Borsos](https://github.com/albertborsos) <sub>&#64;albertborsos</sub> | **35** | 112 | <sub>Hungary, Budapest</sub> |
 | 466 | [Metál Ádám](https://github.com/devmetal) <sub>&#64;devmetal</sub> | **35** | 92 | <sub>Hungary</sub> |
 | 467 | [Gazder Bence](https://github.com/gazben) <sub>&#64;gazben</sub> | **35** | 88 | <sub>Hungary</sub> |
-| 468 | [TheClashFruit](https://github.com/TheClashFruit) <sub>&#64;TheClashFruit</sub> | **35** | 78 | <sub>Hungary</sub> |
+| 468 | [TheClashFruit](https://github.com/TheClashFruit) <sub>&#64;TheClashFruit</sub> | **35** | 79 | <sub>Hungary</sub> |
 | 469 | [infeeeee](https://github.com/infeeeee) <sub>&#64;infeeeee</sub> | **35** | 66 | <sub>Budapest, Hungary</sub> |
 | 470 | [masterdesky](https://github.com/masterdesky) <sub>&#64;masterdesky</sub> | **35** | 56 | <sub>Hungary</sub> |
 | 471 | [foxtran](https://github.com/foxtran) <sub>&#64;foxtran</sub> | **35** | 54 | <sub>Budapest, Hungary</sub> |

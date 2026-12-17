@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,29 +304,29 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/WALID1618Y"><img src="https://avatars.githubusercontent.com/u/94389801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WALID1618Y"><b>dedsec</b></a><br><sub>&#64;WALID1618Y</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">5</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/ahmed-amo"><img src="https://avatars.githubusercontent.com/u/101888701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-amo"><b>Ahmed Amokrane</b></a><br><sub>&#64;ahmed-amo</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">10</td>
 <td><sub>Algeria, Constantine</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/0xHadyy"><img src="https://avatars.githubusercontent.com/u/109419767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xHadyy"><b>hadyy</b></a><br><sub>&#64;0xHadyy</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">17</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><a href="https://github.com/WALID1618Y"><img src="https://avatars.githubusercontent.com/u/94389801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WALID1618Y"><b>dedsec</b></a><br><sub>&#64;WALID1618Y</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">4</td>
-<td><sub>Algeria</sub></td>
-</tr>
-<tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Hanaa-22"><img src="https://avatars.githubusercontent.com/u/101363603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaa-22"><b>Hanaa</b></a><br><sub>&#64;Hanaa-22</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">19</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/badach6199"><img src="https://avatars.githubusercontent.com/u/273378259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badach6199"><b>Joe</b></a><br><sub>&#64;badach6199</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">15</td>
 <td><sub>Algeria</sub></td>
 </tr>

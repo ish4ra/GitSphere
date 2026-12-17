@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1022,7 +1022,7 @@
 | 380 | [Tibor Zimányi](https://github.com/baldimir) <sub>&#64;baldimir</sub> | **23** | 120 | <sub>Levice, Slovakia</sub> |
 | 381 | [Jakub Pelák](https://github.com/lemmon) <sub>&#64;lemmon</sub> | **23** | 91 | <sub>Bardejov, Slovakia</sub> |
 | 382 | [Daniel Radosa](https://github.com/danielradosa) <sub>&#64;danielradosa</sub> | **23** | 74 | <sub>Slovakia</sub> |
-| 383 | [Tatesa Uradnik](https://github.com/janTatesa) <sub>&#64;janTatesa</sub> | **23** | 54 | <sub>Slovakia</sub> |
+| 383 | [Tatesa Uradnik](https://github.com/janTatesa) <sub>&#64;janTatesa</sub> | **23** | 55 | <sub>Slovakia</sub> |
 | 384 | [Patrick Obrtal](https://github.com/khons-hu) <sub>&#64;khons-hu</sub> | **23** | 46 | <sub>Slovakia</sub> |
 | 385 | [Barham Farraj](https://github.com/Farraj007) <sub>&#64;Farraj007</sub> | **23** | 43 | <sub>Kolárovo,Slovakia</sub> |
 | 386 | [Miloš Mošovský](https://github.com/MilosMosovsky) <sub>&#64;MilosMosovsky</sub> | **23** | 43 | <sub>Bratislava, Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,673 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,699 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

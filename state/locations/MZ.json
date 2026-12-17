@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:51:54.240Z",
 "terms": {"count":92,"fingerprint":"92:89775872"},
-"termIndex": 1,
+"termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Moçambique","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T07:29:56.076Z","stats":{"pages":6}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":75,"accounts":2568},
-"updatedAt": "2026-12-17T00:22:26.813Z"
+"stats": {"requests":108,"pages":81,"accounts":2817},
+"updatedAt": "2026-12-17T13:10:45.982Z"
 }

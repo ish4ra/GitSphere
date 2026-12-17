@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -958,7 +958,7 @@
 | 316 | [Marcial Cabrera](https://github.com/vmetal123) <sub>&#64;vmetal123</sub> | **9** | 65 | <sub>Nicaragua</sub> |
 | 317 | [Ezone](https://github.com/ErvingMiranda) <sub>&#64;ErvingMiranda</sub> | **9** | 62 | <sub>Nicaragua</sub> |
 | 318 | [Jezer Mejía](https://github.com/JezerMejia) <sub>&#64;JezerMejia</sub> | **9** | 47 | <sub>Nicaragua</sub> |
-| 319 | [Edwin Antonio Dávila Osorio](https://github.com/ed031104) <sub>&#64;ed031104</sub> | **9** | 42 | <sub>Nicaragua</sub> |
+| 319 | [Edwin Antonio Dávila Osorio](https://github.com/ed031104) <sub>&#64;ed031104</sub> | **9** | 43 | <sub>Nicaragua</sub> |
 | 320 | [Rodian Matey](https://github.com/mateyr) <sub>&#64;mateyr</sub> | **9** | 38 | <sub>Managua, Nicaragua</sub> |
 | 321 | [Ali Sequeira](https://github.com/alisequeira) <sub>&#64;alisequeira</sub> | **9** | 36 | <sub>Managua, Nicaragua</sub> |
 | 322 | [Yesner Salgado](https://github.com/Yesner) <sub>&#64;Yesner</sub> | **9** | 35 | <sub>Nicaragua</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,498 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,544 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

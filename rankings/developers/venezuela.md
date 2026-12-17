@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -800,12 +800,12 @@
 | 166 | [Roberto Chang](https://github.com/ticojch) <sub>&#64;ticojch</sub> | **45** | 16 | <sub>Venezuela</sub> |
 | 167 | [laralq](https://github.com/laralq) <sub>&#64;laralq</sub> | **45** | 3 | <sub>Venezuela</sub> |
 | 168 | [Nimrod Acosta](https://github.com/nimplay) <sub>&#64;nimplay</sub> | **44** | 86 | <sub>Los Teques Venezuela</sub> |
-| 169 | [JhonnyPrz](https://github.com/Yusuke1998) <sub>&#64;Yusuke1998</sub> | **44** | 77 | <sub>Venezuela</sub> |
-| 170 | [willian](https://github.com/williann) <sub>&#64;williann</sub> | **44** | 25 | <sub>barcelona, venezuela</sub> |
-| 171 | [Carl Lewis Castillo](https://github.com/carllewisc) <sub>&#64;carllewisc</sub> | **44** | 20 | <sub>Caracas, Venezuela</sub> |
-| 172 | [Diegø P.](https://github.com/Grimcall) <sub>&#64;Grimcall</sub> | **44** | 16 | <sub>Venezuela</sub> |
-| 173 | [Gabriel Garcia](https://github.com/gabitodev) <sub>&#64;gabitodev</sub> | **44** | 4 | <sub>Venezuela</sub> |
-| 174 | [Francisco Rubial](https://github.com/franjorub) <sub>&#64;franjorub</sub> | **43** | 133 | <sub>Venezuela</sub> |
+| 169 | [willian](https://github.com/williann) <sub>&#64;williann</sub> | **44** | 25 | <sub>barcelona, venezuela</sub> |
+| 170 | [Carl Lewis Castillo](https://github.com/carllewisc) <sub>&#64;carllewisc</sub> | **44** | 20 | <sub>Caracas, Venezuela</sub> |
+| 171 | [Diegø P.](https://github.com/Grimcall) <sub>&#64;Grimcall</sub> | **44** | 16 | <sub>Venezuela</sub> |
+| 172 | [Gabriel Garcia](https://github.com/gabitodev) <sub>&#64;gabitodev</sub> | **44** | 4 | <sub>Venezuela</sub> |
+| 173 | [Francisco Rubial](https://github.com/franjorub) <sub>&#64;franjorub</sub> | **43** | 133 | <sub>Venezuela</sub> |
+| 174 | [JhonnyPrz](https://github.com/Yusuke1998) <sub>&#64;Yusuke1998</sub> | **43** | 77 | <sub>Venezuela</sub> |
 | 175 | [David Brito](https://github.com/davbrito) <sub>&#64;davbrito</sub> | **43** | 34 | <sub>Puerto Ordaz, Venezuela</sub> |
 | 176 | [Clemir Rondón](https://github.com/clemir) <sub>&#64;clemir</sub> | **43** | 31 | <sub>Venezuela</sub> |
 | 177 | [Jesus Rodolfo Gil farias](https://github.com/Jrgil20) <sub>&#64;Jrgil20</sub> | **42** | 158 | <sub>Caracas Venezuela</sub> |

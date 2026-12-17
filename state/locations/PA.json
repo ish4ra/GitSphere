@@ -6,9 +6,9 @@
 "terms": {"count":81,"fingerprint":"81:7c574f10"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Panama","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T00:32:55Z","2022-02-09T12:49:21Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:48.044Z","stats":{"splits":29,"leaves":28,"pages":73}},
+"active": {"term":"Panama","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:48.044Z","stats":{"splits":29,"leaves":29,"pages":79}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":73,"accounts":2460},
+"stats": {"requests":108,"pages":79,"accounts":2757},
 "updatedAt": "2026-11-24T01:05:48.044Z"
 }

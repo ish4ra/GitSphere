@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 299</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">18</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">108</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -794,10 +794,10 @@
 | 160 | [Afuh Flynn](https://github.com/afuhflynn) <sub>&#64;afuhflynn</sub> | **35** | 185 | <sub>Yaounde, Cameroon</sub> |
 | 161 | [Frank kamgang](https://github.com/FrankamDev) <sub>&#64;FrankamDev</sub> | **35** | 176 | <sub>cameroon</sub> |
 | 162 | [Mihndim Julius](https://github.com/Mihndim2020) <sub>&#64;Mihndim2020</sub> | **35** | 141 | <sub>Cameroon</sub> |
-| 163 | [Yaya Mamoudou](https://github.com/yaya-mamoudou) <sub>&#64;yaya-mamoudou</sub> | **35** | 69 | <sub>Buea-Cameroon</sub> |
-| 164 | [Descartes Fowo](https://github.com/Descartes310) <sub>&#64;Descartes310</sub> | **35** | 6 | <sub>Douala, Cameroon</sub> |
-| 165 | [fanyui harisu](https://github.com/fanyui) <sub>&#64;fanyui</sub> | **34** | 73 | <sub>Buea, Cameroon</sub> |
-| 166 | [Delia Ayoko](https://github.com/de-lia) <sub>&#64;de-lia</sub> | **34** | 72 | <sub>Bambili, North West, Cameroon</sub> |
+| 163 | [Descartes Fowo](https://github.com/Descartes310) <sub>&#64;Descartes310</sub> | **35** | 6 | <sub>Douala, Cameroon</sub> |
+| 164 | [fanyui harisu](https://github.com/fanyui) <sub>&#64;fanyui</sub> | **34** | 73 | <sub>Buea, Cameroon</sub> |
+| 165 | [Delia Ayoko](https://github.com/de-lia) <sub>&#64;de-lia</sub> | **34** | 72 | <sub>Bambili, North West, Cameroon</sub> |
+| 166 | [Yaya Mamoudou](https://github.com/yaya-mamoudou) <sub>&#64;yaya-mamoudou</sub> | **34** | 69 | <sub>Buea-Cameroon</sub> |
 | 167 | [Stephanie&#95;nkwatoh](https://github.com/steph237) <sub>&#64;steph237</sub> | **34** | 62 | <sub>Bamenda Cameroon</sub> |
 | 168 | [Larry Akah H N](https://github.com/larrytech7) <sub>&#64;larrytech7</sub> | **34** | 60 | <sub>Douala, Cameroon</sub> |
 | 169 | [Acha Bill](https://github.com/acha-bill) <sub>&#64;acha-bill</sub> | **34** | 46 | <sub>Douala, Cameroon</sub> |
@@ -1677,7 +1677,7 @@
 | Douala-Cameroon | 10 | ▋ | #76 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
 | Bamenda Cameroon | 9 | ▋ | #71 <a href="https://github.com/fais2017">&#64;fais2017</a> |
 | Yaoundé - Cameroon | 7 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
-| Buea-Cameroon | 5 | ▍ | #163 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
+| Buea-Cameroon | 5 | ▍ | #166 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
 | Maroua | 5 | ▍ | #640 <a href="https://github.com/bounyamine">&#64;bounyamine</a> |
 | West | 4 | ▎ | #16 <a href="https://github.com/revbukola">&#64;revbukola</a> |
 | Dschang | 4 | ▎ | #140 <a href="https://github.com/Yvan2XEro">&#64;Yvan2XEro</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,21 +733,21 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Marko Niiranen](https://github.com/Gruffyy) <sub>&#64;Gruffyy</sub> | **305** | 6 | <sub>Finland</sub> |
-| 102 | [Jarno Rantanen](https://github.com/jareware) <sub>&#64;jareware</sub> | **303** | 71 | <sub>Helsinki, Finland</sub> |
+| 102 | [Jarno Rantanen](https://github.com/jareware) <sub>&#64;jareware</sub> | **302** | 71 | <sub>Helsinki, Finland</sub> |
 | 103 | [Jose Lado](https://github.com/joselado) <sub>&#64;joselado</sub> | **301** | 35 | <sub>Finland</sub> |
-| 104 | [Krister Kari](https://github.com/kristerkari) <sub>&#64;kristerkari</sub> | **298** | 132 | <sub>Helsinki, Finland</sub> |
-| 105 | [Vito Botta](https://github.com/vitobotta) <sub>&#64;vitobotta</sub> | **297** | 90 | <sub>Espoo, Finland</sub> |
+| 104 | [Vito Botta](https://github.com/vitobotta) <sub>&#64;vitobotta</sub> | **297** | 90 | <sub>Espoo, Finland</sub> |
+| 105 | [Krister Kari](https://github.com/kristerkari) <sub>&#64;kristerkari</sub> | **296** | 132 | <sub>Helsinki, Finland</sub> |
 | 106 | [Jari Komppa](https://github.com/jarikomppa) <sub>&#64;jarikomppa</sub> | **290** | 40 | <sub>Finland</sub> |
 | 107 | [Markku-Juhani O. Saarinen](https://github.com/mjosaarinen) <sub>&#64;mjosaarinen</sub> | **289** | 43 | <sub>Tampere, Finland</sub> |
-| 108 | [Egor Turchinovich](https://github.com/jieggii) <sub>&#64;jieggii</sub> | **289** | 30 | <sub>Helsinki, Finland</sub> |
-| 109 | [Vesa Karvonen](https://github.com/polytypic) <sub>&#64;polytypic</sub> | **288** | 56 | <sub>Helsinki, Finland</sub> |
+| 108 | [Egor Turchinovich](https://github.com/jieggii) <sub>&#64;jieggii</sub> | **288** | 30 | <sub>Helsinki, Finland</sub> |
+| 109 | [Vesa Karvonen](https://github.com/polytypic) <sub>&#64;polytypic</sub> | **287** | 56 | <sub>Helsinki, Finland</sub> |
 | 110 | [Lari Hotari](https://github.com/lhotari) <sub>&#64;lhotari</sub> | **283** | 261 | <sub>Espoo, Finland</sub> |
 | 111 | [Hana Belay](https://github.com/earthcomfy) <sub>&#64;earthcomfy</sub> | **281** | 46 | <sub>Finland</sub> |
 | 112 | [Ville Skyttä](https://github.com/scop) <sub>&#64;scop</sub> | **279** | 214 | <sub>Finland</sub> |
 | 113 | [Harri Smått](https://github.com/harism) <sub>&#64;harism</sub> | **276** | 10 | <sub>Vaasa, Finland</sub> |
 | 114 | [Lars Eggert](https://github.com/larseggert) <sub>&#64;larseggert</sub> | **274** | 123 | <sub>Finland</sub> |
 | 115 | [Jordane Angelo Gengo](https://github.com/jgengo) <sub>&#64;jgengo</sub> | **274** | 50 | <sub>Finland</sub> |
-| 116 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **273** | 86 | <sub>Finland</sub> |
+| 116 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **273** | 85 | <sub>Finland</sub> |
 | 117 | [Dolores Portalatin](https://github.com/meskarune) <sub>&#64;meskarune</sub> | **273** | 49 | <sub>Helsinki, Finland</sub> |
 | 118 | [Dmitry Sergeyev](https://github.com/DmitrySerg) <sub>&#64;DmitrySerg</sub> | **273** | 48 | <sub>Helsinki</sub> |
 | 119 | [Juha Paananen](https://github.com/raimohanska) <sub>&#64;raimohanska</sub> | **272** | 193 | <sub>Helsinki, Finland</sub> |

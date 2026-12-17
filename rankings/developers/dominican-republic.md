@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 260</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1635,7 +1635,7 @@
 | 977 | [Eliaquín Encarnación](https://github.com/eliaquin) <sub>&#64;eliaquin</sub> | **6** | 66 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 978 | [Argenis Jose Gonzalez](https://github.com/ArgenisGonzalez) <sub>&#64;ArgenisGonzalez</sub> | **6** | 64 | <sub>Dominican Republic</sub> |
 | 979 | [David Mateo](https://github.com/david-mateogit) <sub>&#64;david-mateogit</sub> | **6** | 64 | <sub>Dominican Republic</sub> |
-| 980 | [Sacha Lujan](https://github.com/TauPhi33) <sub>&#64;TauPhi33</sub> | **6** | 57 | <sub>Dominican Republic ;D</sub> |
+| 980 | [Sacha Lujan](https://github.com/TauPhi33) <sub>&#64;TauPhi33</sub> | **6** | 58 | <sub>Dominican Republic ;D</sub> |
 | 981 | [Alxander Polanco](https://github.com/AlexanderPM11) <sub>&#64;AlexanderPM11</sub> | **6** | 54 | <sub>Dominican Republic</sub> |
 | 982 | [Joel Germán](https://github.com/joel-pcg) <sub>&#64;joel-pcg</sub> | **6** | 47 | <sub>Dominican Republic</sub> |
 | 983 | [Jose Martinez](https://github.com/ElJosecito) <sub>&#64;ElJosecito</sub> | **6** | 45 | <sub>Dominican Republic</sub> |

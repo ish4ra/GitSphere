@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 90</sub> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 94</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>94</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/edulearnconnect"><img src="https://avatars.githubusercontent.com/u/52224067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edulearnconnect"><b>EduLearn Connect</b></a><br><sub>&#64;edulearnconnect · 0 followers</sub></td>
+<td><a href="https://github.com/axeman68-sketch"><img src="https://avatars.githubusercontent.com/u/260268612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axeman68-sketch"><b>Ted</b></a><br><sub>&#64;axeman68-sketch · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/gmr0780"><img src="https://avatars.githubusercontent.com/u/10449713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmr0780"><b>Greg</b></a><br><sub>&#64;gmr0780 · 0 followers</sub></td>
+<td><a href="https://github.com/bahamasmultinational"><img src="https://avatars.githubusercontent.com/u/300684876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahamasmultinational"><b>Bahamas Multinational</b></a><br><sub>&#64;bahamasmultinational · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -818,6 +818,42 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/clawedcards"><img src="https://avatars.githubusercontent.com/u/296988200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawedcards"><b>ClawedCards</b></a><br><sub>&#64;clawedcards · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/cooper-btvi"><img src="https://avatars.githubusercontent.com/u/311098919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cooper-btvi"><b>Cooper</b></a><br><sub>&#64;cooper-btvi · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/edulearnconnect"><img src="https://avatars.githubusercontent.com/u/52224067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edulearnconnect"><b>EduLearn Connect</b></a><br><sub>&#64;edulearnconnect · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/gmr0780"><img src="https://avatars.githubusercontent.com/u/10449713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmr0780"><b>Greg</b></a><br><sub>&#64;gmr0780 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/Scott-CloudCarib"><img src="https://avatars.githubusercontent.com/u/19366152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scott-CloudCarib"><b>CloudCarib</b></a><br><sub>&#64;Scott-CloudCarib · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -826,7 +862,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><a href="https://github.com/TsarMario-bot"><img src="https://avatars.githubusercontent.com/u/227642876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsarMario-bot"><b>TsarMario</b></a><br><sub>&#64;TsarMario-bot · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -890,7 +926,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 345 of 416 discovered developers (71 awaiting measurement).
+- **Measured:** 353 of 416 discovered developers (63 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 49 of 61 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 281</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 107</sub></a> |
+| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 281</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frillette"><img src="https://avatars.githubusercontent.com/u/213782635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frillette"><b>ᶠʳⁱˡˡʸ</b></a><br><sub>&#64;frillette</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">0</td>
 <td><sub>𝘔𝘏𝘈 𝘢𝘳𝘦𝘢, 𝘸/ 𝘧𝘳𝘪𝘦𝘯𝘥𝘴, 𝘢𝘯𝘥, 𝘰…</sub></td>
 </tr>

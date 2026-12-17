@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,45 +269,45 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7ammedXD"><b>MOHAMMED&#95;XD</b></a><br><sub>&#64;Mo7ammedXD</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">11</td>
-<td><sub>Libya</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/getplutu"><img src="https://avatars.githubusercontent.com/u/126381629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getplutu"><b>Plutu</b></a><br><sub>&#64;getplutu</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">2</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/abdelsalamshahlol"><img src="https://avatars.githubusercontent.com/u/33252764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelsalamshahlol"><b>Abdelsalam A. Shahlol</b></a><br><sub>&#64;abdelsalamshahlol</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">86</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">62</td>
 <td><sub>Tripoli, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Ali-alshreef"><img src="https://avatars.githubusercontent.com/u/38101610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-alshreef"><b>Ali-Alshareef</b></a><br><sub>&#64;Ali-alshreef</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">17</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/elfizga"><img src="https://avatars.githubusercontent.com/u/45468154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfizga"><b>Lazord El-Fizga</b></a><br><sub>&#64;elfizga</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td><sub>Tripoli , Libya</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7ammedXD"><b>MOHAMMED&#95;XD</b></a><br><sub>&#64;Mo7ammedXD</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">11</td>
+<td><sub>Libya</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,7 +780,7 @@
 | 146 | [Waseem Almoliky](https://github.com/Waseem-Almoliky) <sub>&#64;Waseem-Almoliky</sub> | **26** | 3 | <sub>Sana&#39;a , Yemen</sub> |
 | 147 | [ye&#95;hack](https://github.com/yehack) <sub>&#64;yehack</sub> | **26** | 3 | <sub>Yemen</sub> |
 | 148 | [Hamzah A.A Amir](https://github.com/HamzaAmir97) <sub>&#64;HamzaAmir97</sub> | **25** | 46 | <sub>Yemen</sub> |
-| 149 | [Hamza Mughales](https://github.com/Hamza-Mughales) <sub>&#64;Hamza-Mughales</sub> | **25** | 39 | <sub>Yemen</sub> |
+| 149 | [Hamza Mughales](https://github.com/Hamza-Mughales) <sub>&#64;Hamza-Mughales</sub> | **25** | 40 | <sub>Yemen</sub> |
 | 150 | [Majed Amin](https://github.com/majed-amin) <sub>&#64;majed-amin</sub> | **25** | 37 | <sub>Yemen</sub> |
 | 151 | [Mohammed Alkadas](https://github.com/MKAlkadas) <sub>&#64;MKAlkadas</sub> | **25** | 32 | <sub>Sana&#39;a, Yemen</sub> |
 | 152 | [Ahmad Osama Mayad](https://github.com/AhmadOsaMayad) <sub>&#64;AhmadOsaMayad</sub> | **25** | 21 | <sub>Sana&#39;a , Yemen</sub> |

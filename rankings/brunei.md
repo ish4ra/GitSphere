@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 104</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

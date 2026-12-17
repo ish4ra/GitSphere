@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Tyrrrz"><img src="https://avatars.githubusercontent.com/u/1935960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tyrrrz"><b>Oleksii Holub</b></a><br><sub>&#64;Tyrrrz</sub></td>
-<td align="right"><b>2,974</b></td>
+<td align="right"><b>2,975</b></td>
 <td align="right">42</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/BloodAxe"><img src="https://avatars.githubusercontent.com/u/532320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BloodAxe"><b>Eugene Khvedchenya</b></a><br><sub>&#64;BloodAxe</sub></td>
-<td align="right"><b>789</b></td>
+<td align="right"><b>788</b></td>
 <td align="right">67</td>
 <td><sub>Odesa, Ukraine</sub></td>
 </tr>
@@ -760,29 +760,29 @@
 | 126 | [Oleksii Nikiforov](https://github.com/NikiforovAll) <sub>&#64;NikiforovAll</sub> | **315** | 182 | <sub>Odesa, Ukraine</sub> |
 | 127 | [Ed Baev](https://github.com/edBaev) <sub>&#64;edBaev</sub> | **314** | 4 | <sub>Ukraine</sub> |
 | 128 | [Yuriy Glukhov](https://github.com/yglukhov) <sub>&#64;yglukhov</sub> | **312** | 142 | <sub>Ukraine</sub> |
-| 129 | [Vladyslav Hrytsenko](https://github.com/inlife) <sub>&#64;inlife</sub> | **312** | 48 | <sub>Kyiv, Ukraine</sub> |
-| 130 | [Dmytro Karaush](https://github.com/dkaraush) <sub>&#64;dkaraush</sub> | **311** | 63 | <sub>Ukraine</sub> |
+| 129 | [Dmytro Karaush](https://github.com/dkaraush) <sub>&#64;dkaraush</sub> | **312** | 63 | <sub>Ukraine</sub> |
+| 130 | [Vladyslav Hrytsenko](https://github.com/inlife) <sub>&#64;inlife</sub> | **311** | 48 | <sub>Kyiv, Ukraine</sub> |
 | 131 | [Oleksandr Kaleniuk](https://github.com/akalenuk) <sub>&#64;akalenuk</sub> | **309** | 60 | <sub>Ukraine</sub> |
 | 132 | [kefzce](https://github.com/kefzce) <sub>&#64;kefzce</sub> | **309** | 16 | <sub>Kyiv/Ukraine</sub> |
 | 133 | [Yakiv Kramarenko](https://github.com/yashaka) <sub>&#64;yashaka</sub> | **304** | 61 | <sub>Ukraine</sub> |
 | 134 | [olegkatrichuk](https://github.com/olegkatrichuk) <sub>&#64;olegkatrichuk</sub> | **301** | 25 | <sub>Ukraine</sub> |
 | 135 | [Yevhenii Lukashov](https://github.com/EuJinnLucaShow) <sub>&#64;EuJinnLucaShow</sub> | **300** | 135 | <sub>Ukraine</sub> |
-| 136 | [Hlib Tataryntsev](https://github.com/Heir-of-God) <sub>&#64;Heir-of-God</sub> | **300** | 7 | <sub>Kyiv, Ukraine</sub> |
+| 136 | [Hlib Tataryntsev](https://github.com/Heir-of-God) <sub>&#64;Heir-of-God</sub> | **299** | 7 | <sub>Kyiv, Ukraine</sub> |
 | 137 | [Oleksandr Pustovalov](https://github.com/ipselon) <sub>&#64;ipselon</sub> | **293** | 33 | <sub>Kyiv, Ukraine</sub> |
 | 138 | [Dan Kochetov](https://github.com/dankochetov) <sub>&#64;dankochetov</sub> | **288** | 34 | <sub>Kiev, Ukraine</sub> |
 | 139 | [advyrk](https://github.com/advyrk) <sub>&#64;advyrk</sub> | **288** | 20 | <sub>Ukraine</sub> |
-| 140 | [Arthur Tkachenko](https://github.com/atherdon) <sub>&#64;atherdon</sub> | **285** | 136 | <sub>Europe, Ukraine</sub> |
+| 140 | [Arthur Tkachenko](https://github.com/atherdon) <sub>&#64;atherdon</sub> | **284** | 136 | <sub>Europe, Ukraine</sub> |
 | 141 | [Oleksandr Yakushev](https://github.com/alexander-yakushev) <sub>&#64;alexander-yakushev</sub> | **284** | 36 | <sub>Kyiv, Ukraine</sub> |
 | 142 | [Oleksandr Redko](https://github.com/alexandear) <sub>&#64;alexandear</sub> | **284** | 34 | <sub>🇺🇦 Ukraine, Kyiv</sub> |
 | 143 | [Roman](https://github.com/StadnykRoman) <sub>&#64;StadnykRoman</sub> | **283** | 4 | <sub>Lviv</sub> |
-| 144 | [Quantower](https://github.com/Quantower) <sub>&#64;Quantower</sub> | **281** | 7 | <sub>Ukraine</sub> |
+| 144 | [Quantower](https://github.com/Quantower) <sub>&#64;Quantower</sub> | **282** | 7 | <sub>Ukraine</sub> |
 | 145 | [Aleksandr Blokh](https://github.com/AlexBlokh) <sub>&#64;AlexBlokh</sub> | **280** | 19 | <sub>Ukraine, Dnipropetrovsk</sub> |
 | 146 | [Oleksii](https://github.com/shliama) <sub>&#64;shliama</sub> | **279** | 19 | <sub>Ukraine</sub> |
 | 147 | [fatkodima](https://github.com/fatkodima) <sub>&#64;fatkodima</sub> | **278** | 97 | <sub>Ukraine</sub> |
 | 148 | [Aliiev-Lomach Maxim](https://github.com/AliievLomach-Maxim) <sub>&#64;AliievLomach-Maxim</sub> | **277** | 42 | <sub>Ukraine</sub> |
-| 149 | [Ivan Ivanenko](https://github.com/foobnix) <sub>&#64;foobnix</sub> | **275** | 29 | <sub>Ukraine, Kyiv</sub> |
-| 150 | [Valera Rozuvan](https://github.com/valera-rozuvan) <sub>&#64;valera-rozuvan</sub> | **274** | 33 | <sub>Ukraine</sub> |
-| 151 | [Vladislav Herasymenko](https://github.com/ifeelBALANCED) <sub>&#64;ifeelBALANCED</sub> | **273** | 152 | <sub>Kyiv, Ukraine</sub> |
+| 149 | [Ivan Ivanenko](https://github.com/foobnix) <sub>&#64;foobnix</sub> | **276** | 29 | <sub>Ukraine, Kyiv</sub> |
+| 150 | [Vladislav Herasymenko](https://github.com/ifeelBALANCED) <sub>&#64;ifeelBALANCED</sub> | **273** | 152 | <sub>Kyiv, Ukraine</sub> |
+| 151 | [Valera Rozuvan](https://github.com/valera-rozuvan) <sub>&#64;valera-rozuvan</sub> | **273** | 33 | <sub>Ukraine</sub> |
 | 152 | [Igor Babko](https://github.com/igorbabko) <sub>&#64;igorbabko</sub> | **272** | 100 | <sub>Odesa, Ukraine</sub> |
 | 153 | [Roman Hotsiy](https://github.com/RomanHotsiy) <sub>&#64;RomanHotsiy</sub> | **272** | 54 | <sub>Lviv, Ukraine</sub> |
 | 154 | [Herhel Horvat](https://github.com/GregorHorvatH) <sub>&#64;GregorHorvatH</sub> | **270** | 97 | <sub>Kyiv</sub> |

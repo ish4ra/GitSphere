@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,14 +749,14 @@
 | 115 | [Agustina Rojas](https://github.com/agusrnfr) <sub>&#64;agusrnfr</sub> | **317** | 29 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
 | 116 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **315** | 371 | <sub>Córdoba, Argentina</sub> |
 | 117 | [Julia Medina](https://github.com/curita) <sub>&#64;curita</sub> | **315** | 10 | <sub>Córdoba, Argentina</sub> |
-| 118 | [Camilo Manuel Cangaro](https://github.com/Ccangaro747) <sub>&#64;Ccangaro747</sub> | **314** | 14 | <sub>Buenos Aires (AR)</sub> |
-| 119 | [Belu Camandone](https://github.com/bcamandone) <sub>&#64;bcamandone</sub> | **313** | 13 | <sub>Santa fe, Argentina</sub> |
-| 120 | [vexislinki57](https://github.com/leandrogallo-dev) <sub>&#64;leandrogallo-dev</sub> | **308** | 10 | <sub>Argentina</sub> |
+| 118 | [Belu Camandone](https://github.com/bcamandone) <sub>&#64;bcamandone</sub> | **313** | 13 | <sub>Santa fe, Argentina</sub> |
+| 119 | [Camilo Manuel Cangaro](https://github.com/Ccangaro747) <sub>&#64;Ccangaro747</sub> | **312** | 14 | <sub>Buenos Aires (AR)</sub> |
+| 120 | [vexislinki57](https://github.com/leandrogallo-dev) <sub>&#64;leandrogallo-dev</sub> | **310** | 10 | <sub>Argentina</sub> |
 | 121 | [Omnibus-Type](https://github.com/Omnibus-Type) <sub>&#64;Omnibus-Type</sub> | **305** | 29 | <sub>Buenos Aires</sub> |
-| 122 | [Mathias Gatti](https://github.com/mathigatti) <sub>&#64;mathigatti</sub> | **291** | 101 | <sub>Buenos Aires, Argentina</sub> |
+| 122 | [Mathias Gatti](https://github.com/mathigatti) <sub>&#64;mathigatti</sub> | **292** | 101 | <sub>Buenos Aires, Argentina</sub> |
 | 123 | [Juan Manuel Landa](https://github.com/jlandaa) <sub>&#64;jlandaa</sub> | **291** | 16 | <sub>Quilmes, Buenos Aires, Argentina</sub> |
 | 124 | [Mariano Reingart](https://github.com/reingart) <sub>&#64;reingart</sub> | **289** | 67 | <sub>Buenos Aires, Argentina</sub> |
-| 125 | [Enzo Davico](https://github.com/envico801) <sub>&#64;envico801</sub> | **288** | 44 | <sub>Buenos Aires, Argentina.</sub> |
+| 125 | [Enzo Davico](https://github.com/envico801) <sub>&#64;envico801</sub> | **289** | 44 | <sub>Buenos Aires, Argentina.</sub> |
 | 126 | [Damian Janowski](https://github.com/djanowski) <sub>&#64;djanowski</sub> | **287** | 172 | <sub>Buenos Aires, Argentina</sub> |
 | 127 | [Cancu Rodriguez](https://github.com/jcrodriguez1989) <sub>&#64;jcrodriguez1989</sub> | **287** | 83 | <sub>Cordoba, Argentina</sub> |
 | 128 | [Cesar Gimenez Lascano](https://github.com/cgldev) <sub>&#64;cgldev</sub> | **287** | 35 | <sub>Mar del Plata, Argentina</sub> |
@@ -794,7 +794,7 @@
 | 160 | [Juan Bono](https://github.com/juanbono) <sub>&#64;juanbono</sub> | **252** | 171 | <sub>Buenos Aires, Argentina</sub> |
 | 161 | [Ezequiel Maraschio](https://github.com/emaraschio) <sub>&#64;emaraschio</sub> | **251** | 58 | <sub>Buenos Aires, Argentina</sub> |
 | 162 | [ángel](https://github.com/abr4xas) <sub>&#64;abr4xas</sub> | **250** | 79 | <sub>Buenos Aires, Argentina</sub> |
-| 163 | [Mariano Montone](https://github.com/mmontone) <sub>&#64;mmontone</sub> | **249** | 104 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
+| 163 | [Mariano Montone](https://github.com/mmontone) <sub>&#64;mmontone</sub> | **247** | 104 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
 | 164 | [Agustin Fiordelisi](https://github.com/agustinfiorde) <sub>&#64;agustinfiorde</sub> | **244** | 35 | <sub>Argentina, Mendoza</sub> |
 | 165 | [Matías Guaymas](https://github.com/MatiasGuaymas) <sub>&#64;MatiasGuaymas</sub> | **243** | 35 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
 | 166 | [Julian Benegas](https://github.com/julianbenegas) <sub>&#64;julianbenegas</sub> | **242** | 78 | <sub>Buenos Aires, Argentina</sub> |
@@ -1607,29 +1607,29 @@
 | 949 | [Fabrizio Carlassara](https://github.com/carlassaraf) <sub>&#64;carlassaraf</sub> | **58** | 50 | <sub>Argentina</sub> |
 | 950 | [Juan Carlos Christensen](https://github.com/juanchristensen) <sub>&#64;juanchristensen</sub> | **58** | 46 | <sub>Buenos Aires, Argentina</sub> |
 | 951 | [Nahuel Alejandro Veron](https://github.com/nalejandroveron) <sub>&#64;nalejandroveron</sub> | **58** | 44 | <sub>Mar Del Plata, Argentina</sub> |
-| 952 | [gale](https://github.com/mgastonportillo) <sub>&#64;mgastonportillo</sub> | **58** | 41 | <sub>Formosa, Argentina</sub> |
-| 953 | [Cristian Mariño](https://github.com/cristianemm96) <sub>&#64;cristianemm96</sub> | **58** | 39 | <sub>Buenos Aires, Argentina</sub> |
-| 954 | [Hernán Ordiales](https://github.com/hordiales) <sub>&#64;hordiales</sub> | **58** | 37 | <sub>Buenos Aires, Argentina</sub> |
-| 955 | [Juan Torres](https://github.com/juantor16) <sub>&#64;juantor16</sub> | **58** | 30 | <sub>Argentina</sub> |
-| 956 | [Cristian Dominguez](https://github.com/cristiand391) <sub>&#64;cristiand391</sub> | **58** | 25 | <sub>Argentina</sub> |
-| 957 | [Gianmarco Cafferata](https://github.com/jian01) <sub>&#64;jian01</sub> | **58** | 24 | <sub>Buenos Aires, Argentina</sub> |
-| 958 | [Val](https://github.com/valencorrea) <sub>&#64;valencorrea</sub> | **58** | 23 | <sub>Buenos Aires, Argentina</sub> |
-| 959 | [Stephanieizquierdo](https://github.com/stephanieizquierdo) <sub>&#64;stephanieizquierdo</sub> | **58** | 20 | <sub>Capital Federal, Buenos Aires,…</sub> |
-| 960 | [Facunesh](https://github.com/facundocabrera) <sub>&#64;facundocabrera</sub> | **58** | 19 | <sub>Tandil, Buenos Aires, Argentina</sub> |
-| 961 | [César I. Tello](https://github.com/Cesar-Ignacio) <sub>&#64;Cesar-Ignacio</sub> | **58** | 18 | <sub>Buenos Aires, Argentina</sub> |
-| 962 | [imsroch](https://github.com/imsroch) <sub>&#64;imsroch</sub> | **58** | 17 | <sub>argentina</sub> |
-| 963 | [Luca](https://github.com/LucaCuello) <sub>&#64;LucaCuello</sub> | **58** | 16 | <sub>Argentina</sub> |
-| 964 | [Jerónimo Brave](https://github.com/BraveJero) <sub>&#64;BraveJero</sub> | **58** | 10 | <sub>Buenos Aires, Argentina</sub> |
-| 965 | [Marcos Gonzalez](https://github.com/Marcos7485) <sub>&#64;Marcos7485</sub> | **58** | 5 | <sub>Buenos aires, Argentina</sub> |
-| 966 | [Joan Manuel](https://github.com/TheHackLife) <sub>&#64;TheHackLife</sub> | **58** | 4 | <sub>Buenos Aires, Argentina</sub> |
-| 967 | [Sergio Schvezov](https://github.com/sergiusens) <sub>&#64;sergiusens</sub> | **57** | 163 | <sub>Argentina</sub> |
-| 968 | [Ramiro Silveyra d&#39;Avila](https://github.com/ramasilveyra) <sub>&#64;ramasilveyra</sub> | **57** | 134 | <sub>Paraná, Argentina</sub> |
-| 969 | [Cristian Molina](https://github.com/megatux) <sub>&#64;megatux</sub> | **57** | 128 | <sub>Merlo, San Luis, Argentina</sub> |
-| 970 | [Sebastian Javier Marchano](https://github.com/sebasjm) <sub>&#64;sebasjm</sub> | **57** | 113 | <sub>Buenos Aires, Argentina</sub> |
-| 971 | [Waldo](https://github.com/SidVal) <sub>&#64;SidVal</sub> | **57** | 58 | <sub>Argentina</sub> |
-| 972 | [programador.promedio](https://github.com/mathiasbarbosa) <sub>&#64;mathiasbarbosa</sub> | **57** | 51 | <sub>Argentina</sub> |
-| 973 | [Cristian Dominguez](https://github.com/itscrisu) <sub>&#64;itscrisu</sub> | **57** | 47 | <sub>Córdoba, Argentina</sub> |
-| 974 | [Sebastián Cruz](https://github.com/sebacruz) <sub>&#64;sebacruz</sub> | **57** | 47 | <sub>Buenos Aires, Argentina</sub> |
+| 952 | [Cristian Mariño](https://github.com/cristianemm96) <sub>&#64;cristianemm96</sub> | **58** | 39 | <sub>Buenos Aires, Argentina</sub> |
+| 953 | [Hernán Ordiales](https://github.com/hordiales) <sub>&#64;hordiales</sub> | **58** | 37 | <sub>Buenos Aires, Argentina</sub> |
+| 954 | [Juan Torres](https://github.com/juantor16) <sub>&#64;juantor16</sub> | **58** | 30 | <sub>Argentina</sub> |
+| 955 | [Cristian Dominguez](https://github.com/cristiand391) <sub>&#64;cristiand391</sub> | **58** | 25 | <sub>Argentina</sub> |
+| 956 | [Gianmarco Cafferata](https://github.com/jian01) <sub>&#64;jian01</sub> | **58** | 24 | <sub>Buenos Aires, Argentina</sub> |
+| 957 | [Val](https://github.com/valencorrea) <sub>&#64;valencorrea</sub> | **58** | 23 | <sub>Buenos Aires, Argentina</sub> |
+| 958 | [Stephanieizquierdo](https://github.com/stephanieizquierdo) <sub>&#64;stephanieizquierdo</sub> | **58** | 20 | <sub>Capital Federal, Buenos Aires,…</sub> |
+| 959 | [Facunesh](https://github.com/facundocabrera) <sub>&#64;facundocabrera</sub> | **58** | 19 | <sub>Tandil, Buenos Aires, Argentina</sub> |
+| 960 | [César I. Tello](https://github.com/Cesar-Ignacio) <sub>&#64;Cesar-Ignacio</sub> | **58** | 18 | <sub>Buenos Aires, Argentina</sub> |
+| 961 | [imsroch](https://github.com/imsroch) <sub>&#64;imsroch</sub> | **58** | 17 | <sub>argentina</sub> |
+| 962 | [Luca](https://github.com/LucaCuello) <sub>&#64;LucaCuello</sub> | **58** | 16 | <sub>Argentina</sub> |
+| 963 | [Jerónimo Brave](https://github.com/BraveJero) <sub>&#64;BraveJero</sub> | **58** | 10 | <sub>Buenos Aires, Argentina</sub> |
+| 964 | [Marcos Gonzalez](https://github.com/Marcos7485) <sub>&#64;Marcos7485</sub> | **58** | 5 | <sub>Buenos aires, Argentina</sub> |
+| 965 | [Joan Manuel](https://github.com/TheHackLife) <sub>&#64;TheHackLife</sub> | **58** | 4 | <sub>Buenos Aires, Argentina</sub> |
+| 966 | [Sergio Schvezov](https://github.com/sergiusens) <sub>&#64;sergiusens</sub> | **57** | 163 | <sub>Argentina</sub> |
+| 967 | [Ramiro Silveyra d&#39;Avila](https://github.com/ramasilveyra) <sub>&#64;ramasilveyra</sub> | **57** | 134 | <sub>Paraná, Argentina</sub> |
+| 968 | [Cristian Molina](https://github.com/megatux) <sub>&#64;megatux</sub> | **57** | 128 | <sub>Merlo, San Luis, Argentina</sub> |
+| 969 | [Sebastian Javier Marchano](https://github.com/sebasjm) <sub>&#64;sebasjm</sub> | **57** | 113 | <sub>Buenos Aires, Argentina</sub> |
+| 970 | [Waldo](https://github.com/SidVal) <sub>&#64;SidVal</sub> | **57** | 58 | <sub>Argentina</sub> |
+| 971 | [programador.promedio](https://github.com/mathiasbarbosa) <sub>&#64;mathiasbarbosa</sub> | **57** | 51 | <sub>Argentina</sub> |
+| 972 | [Cristian Dominguez](https://github.com/itscrisu) <sub>&#64;itscrisu</sub> | **57** | 47 | <sub>Córdoba, Argentina</sub> |
+| 973 | [Sebastián Cruz](https://github.com/sebacruz) <sub>&#64;sebacruz</sub> | **57** | 47 | <sub>Buenos Aires, Argentina</sub> |
+| 974 | [gale](https://github.com/mgastonportillo) <sub>&#64;mgastonportillo</sub> | **57** | 41 | <sub>Formosa, Argentina</sub> |
 | 975 | [Jesus Jerez](https://github.com/jhuss) <sub>&#64;jhuss</sub> | **57** | 30 | <sub>Buenos Aires, Argentina</sub> |
 | 976 | [Maria Ilse Dovale](https://github.com/maildovale) <sub>&#64;maildovale</sub> | **57** | 29 | <sub>Córdoba, Argentina</sub> |
 | 977 | [Franco Borrelli](https://github.com/francoborrelli) <sub>&#64;francoborrelli</sub> | **57** | 22 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
@@ -1673,7 +1673,7 @@
 | Mendoza | 16 | ▍ | #3 <a href="https://github.com/pablokbs">&#64;pablokbs</a> |
 | Buenos Aires - Argentina | 14 | ▍ | #38 <a href="https://github.com/galva-dev">&#64;galva-dev</a> |
 | Cordoba | 11 | ▎ | #77 <a href="https://github.com/alanrios21">&#64;alanrios21</a> |
-| Santa Fe | 9 | ▎ | #119 <a href="https://github.com/bcamandone">&#64;bcamandone</a> |
+| Santa Fe | 9 | ▎ | #118 <a href="https://github.com/bcamandone">&#64;bcamandone</a> |
 | Ciudad Autónoma de Buenos Aires | 9 | ▎ | #228 <a href="https://github.com/G4sp4rCS">&#64;G4sp4rCS</a> |
 | Buenos Aires Argentina | 8 | ▎ | #150 <a href="https://github.com/JoseAlz">&#64;JoseAlz</a> |
 | Mar del Plata | 7 | ▏ | #128 <a href="https://github.com/cgldev">&#64;cgldev</a> |

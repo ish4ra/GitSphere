@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/ataber"><img src="https://avatars.githubusercontent.com/u/1509787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ataber"><b>Andrew Taber</b></a><br><sub>&#64;ataber</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">0</td>
+<td align="right">92</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/raphaelvigee"><img src="https://avatars.githubusercontent.com/u/6249491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelvigee"><b>Raphaël Vigée</b></a><br><sub>&#64;raphaelvigee</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">0</td>
+<td align="right">33</td>
 <td><sub>SF / Paris</sub></td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/cliffcrosland"><img src="https://avatars.githubusercontent.com/u/581562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffcrosland"><b>Cliff Crosland</b></a><br><sub>&#64;cliffcrosland</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">0</td>
+<td align="right">35</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/bmarini"><img src="https://avatars.githubusercontent.com/u/13173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmarini"><b>Ben Marini</b></a><br><sub>&#64;bmarini</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">0</td>
+<td align="right">85</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/aakatev"><img src="https://avatars.githubusercontent.com/u/38078131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aakatev"><b>Artem</b></a><br><sub>&#64;aakatev</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">0</td>
+<td align="right">50</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/bdbergeron"><img src="https://avatars.githubusercontent.com/u/4922613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdbergeron"><b>Brad Bergeron</b></a><br><sub>&#64;bdbergeron</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">0</td>
+<td align="right">16</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/AlexsanderHamir"><img src="https://avatars.githubusercontent.com/u/98370540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexsanderHamir"><b>Alexsander Hamir</b></a><br><sub>&#64;AlexsanderHamir</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">63</td>
+<td><sub>CA, SF</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/B1NT0N"><img src="https://avatars.githubusercontent.com/u/71524789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B1NT0N"><b>Kleiton Andrade</b></a><br><sub>&#64;B1NT0N</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">23</td>
 <td><sub>Praia, Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/AlexsanderHamir"><img src="https://avatars.githubusercontent.com/u/98370540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexsanderHamir"><b>Alexsander Hamir</b></a><br><sub>&#64;AlexsanderHamir</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>CA, SF</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/gplasky"><img src="https://avatars.githubusercontent.com/u/1630311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gplasky"><b>Garrett Plasky</b></a><br><sub>&#64;gplasky</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">34</td>
+<td><sub>SF, CA</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/Yannick-Martins"><img src="https://avatars.githubusercontent.com/u/106596993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yannick-Martins"><b>Yannick Martins</b></a><br><sub>&#64;Yannick-Martins</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td><sub>Cape Verde</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/gplasky"><img src="https://avatars.githubusercontent.com/u/1630311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gplasky"><b>Garrett Plasky</b></a><br><sub>&#64;gplasky</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td><sub>SF, CA</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
