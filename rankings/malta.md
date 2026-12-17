@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/48Club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/48Club/bsc-snapshots"><b>48Club/bsc-snapshots</b></a><br><sub>bsc daily snapshot</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">23</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/zammitjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zammitjames/JZStackedView"><b>zammitjames/JZStackedView</b></a><br><sub>3D Stacked View control for iOS</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">26</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/48Club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/48Club/bsc-snapshots"><b>48Club/bsc-snapshots</b></a><br><sub>bsc daily snapshot</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">23</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -741,7 +741,7 @@
 | Shell | 6 | ██▉ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
 | C | 5 | ██▍ | 1.0k | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
 | HTML | 3 | █▍ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| Rust | 3 | █▍ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
+| Rust | 3 | █▍ | 742 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
 | Java | 3 | █▍ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
 | Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
 | C# | 2 | █ | 457 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
@@ -749,7 +749,7 @@
 | CSS | 1 | ▌ | 749 | #4 <a href="https://github.com/ripienaar/gdash">ripienaar/gdash</a> |
 | Dockerfile | 1 | ▌ | 286 | #20 <a href="https://github.com/CM2Walki/steamcmd">CM2Walki/steamcmd</a> |
 | Solidity | 1 | ▌ | 217 | #34 <a href="https://github.com/ethernity-cloud/pox-smart-contract">ethernity-cloud/pox-smart-contract</a> |
-| Objective-C | 1 | ▌ | 204 | #37 <a href="https://github.com/zammitjames/JZStackedView">zammitjames/JZStackedView</a> |
+| Objective-C | 1 | ▌ | 204 | #38 <a href="https://github.com/zammitjames/JZStackedView">zammitjames/JZStackedView</a> |
 | Haskell | 1 | ▌ | 170 | #47 <a href="https://github.com/mbj/stratosphere">mbj/stratosphere</a> |
 | AutoHotkey | 1 | ▌ | 156 | #51 <a href="https://github.com/Stefan-Z-Camilleri-zz/Windows-Cursor-Hider">Stefan-Z-Camilleri-zz/Windows-Cursor-Hi…</a> |
 | Scala | 1 | ▌ | 146 | #53 <a href="https://github.com/cloudmark/cats-actors">cloudmark/cats-actors</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 69 stars; 150 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 387</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 166</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 387</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 169</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>166</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>169</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–166
+### Ranks 101–169
 
 <details>
-<summary><b>Ranks 101–166</b></summary>
+<summary><b>Ranks 101–169</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -997,9 +997,12 @@
 | 161 | [Garang Dut Akol](https://github.com/garangdut257-hue) <sub>&#64;garangdut257-hue</sub> | **1** | 0 | 0 | 0 | 0 |
 | 162 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **1** | 0 | 0 | 0 | 0 |
 | 163 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1060,7 +1063,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 345 of 387 discovered developers (42 awaiting measurement).
+- **Measured:** 353 of 387 discovered developers (34 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

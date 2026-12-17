@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
+| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1251,9 +1251,9 @@
 | 601 | [Patryk Budzyński](https://github.com/PsichiX) <sub>&#64;PsichiX</sub> | **143** | 102 | <sub>Cracov, Poland</sub> |
 | 602 | [Kuba Ellwart](https://github.com/pxseu) <sub>&#64;pxseu</sub> | **143** | 44 | <sub>🌊/🧜, 🇵🇱</sub> |
 | 603 | [mulander](https://github.com/mulander) <sub>&#64;mulander</sub> | **143** | 43 | <sub>Poland, Warsaw</sub> |
-| 604 | [Anna Migas](https://github.com/szynszyliszys) <sub>&#64;szynszyliszys</sub> | **143** | 9 | <sub>Kraków, Poland</sub> |
-| 605 | [Aleksander Machniak](https://github.com/alecpl) <sub>&#64;alecpl</sub> | **142** | 20 | <sub>Poland</sub> |
-| 606 | [Bartłomiej Jamiołkowski](https://github.com/bjamiolkowski) <sub>&#64;bjamiolkowski</sub> | **142** | 18 | <sub>Kraków, Poland</sub> |
+| 604 | [Aleksander Machniak](https://github.com/alecpl) <sub>&#64;alecpl</sub> | **143** | 20 | <sub>Poland</sub> |
+| 605 | [Bartłomiej Jamiołkowski](https://github.com/bjamiolkowski) <sub>&#64;bjamiolkowski</sub> | **143** | 18 | <sub>Kraków, Poland</sub> |
+| 606 | [Anna Migas](https://github.com/szynszyliszys) <sub>&#64;szynszyliszys</sub> | **143** | 9 | <sub>Kraków, Poland</sub> |
 | 607 | [Piotr Wasilewski](https://github.com/klonyyy) <sub>&#64;klonyyy</sub> | **142** | 9 | <sub>Poland</sub> |
 | 608 | [Piotr Gaczkowski](https://github.com/DoomHammer) <sub>&#64;DoomHammer</sub> | **141** | 169 | <sub>Gdańsk, Poland</sub> |
 | 609 | [Kemal Erdem](https://github.com/burnpiro) <sub>&#64;burnpiro</sub> | **141** | 83 | <sub>Wroclaw, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,931 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 1,971 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

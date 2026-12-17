@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../indonesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rasidi3112"><img src="https://avatars.githubusercontent.com/u/129738392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasidi3112"><b>Ahmad-Rasidi</b></a><br><sub>&#64;rasidi3112</sub></td>
-<td align="right"><b>6,952</b></td>
+<td align="right"><b>6,950</b></td>
 <td align="right">49</td>
 <td><sub>Lombok, Indonesia</sub></td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/ikhsan3adi"><img src="https://avatars.githubusercontent.com/u/93766033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikhsan3adi"><b>Ikhsan Satriadi</b></a><br><sub>&#64;ikhsan3adi</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">70</td>
 <td><sub>Bandung City, West Java, Indonesia</sub></td>
 </tr>
@@ -1419,20 +1419,20 @@
 | 761 | [Farid Fawwaz Rakha Wibowo](https://github.com/Rakha112) <sub>&#64;Rakha112</sub> | **146** | 45 | <sub>Indonesia</sub> |
 | 762 | [Aji Prakoso](https://github.com/jipraks) <sub>&#64;jipraks</sub> | **146** | 19 | <sub>Indonesia</sub> |
 | 763 | [Azis Ramadhan](https://github.com/azrdn) <sub>&#64;azrdn</sub> | **146** | 14 | <sub>Bandung, Indonesia</sub> |
-| 764 | [Komo](https://github.com/asumbek) <sub>&#64;asumbek</sub> | **145** | 263 | <sub>Indonesia</sub> |
-| 765 | [Cak Suku](https://github.com/4RSIM3R) <sub>&#64;4RSIM3R</sub> | **145** | 175 | <sub>Pasuruan</sub> |
-| 766 | [Fajar Firdaus](https://github.com/FajarTheGGman) <sub>&#64;FajarTheGGman</sub> | **145** | 125 | <sub>Bogor, Indonesia</sub> |
-| 767 | [Salis Mazaya](https://github.com/salismazaya) <sub>&#64;salismazaya</sub> | **145** | 77 | <sub>Lebak, Indonesia</sub> |
-| 768 | [ivan](https://github.com/ivaniskandar) <sub>&#64;ivaniskandar</sub> | **145** | 55 | <sub>Indonesia</sub> |
-| 769 | [Mochamad Wiby Erton Firmanda](https://github.com/mochamadwiby) <sub>&#64;mochamadwiby</sub> | **145** | 32 | <sub>indonesia</sub> |
-| 770 | [Daffa Haj Tsaqif](https://github.com/dhupee) <sub>&#64;dhupee</sub> | **145** | 31 | <sub>Yogyakarta, Indonesia</sub> |
-| 771 | [Rafli Surya P](https://github.com/RSurya99) <sub>&#64;RSurya99</sub> | **145** | 23 | <sub>Bandung, Indonesia</sub> |
-| 772 | [Juah Adinata Ginting](https://github.com/juahadinata) <sub>&#64;juahadinata</sub> | **145** | 16 | <sub>Pandan, Sumatera Utara</sub> |
-| 773 | [Dimas Maryanto](https://github.com/dimMaryanto93) <sub>&#64;dimMaryanto93</sub> | **144** | 258 | <sub>Indonesia, Bandung. Jawa Barat</sub> |
-| 774 | [Stanley Nathanael Wijaya](https://github.com/StyNW7) <sub>&#64;StyNW7</sub> | **144** | 146 | <sub>Jakarta, Indonesia</sub> |
-| 775 | [M. Fazri Nizar](https://github.com/mfazrinizar) <sub>&#64;mfazrinizar</sub> | **144** | 140 | <sub>South Sumatera, Indonesia</sub> |
-| 776 | [XENZI GANZZ](https://github.com/Xenzi-XN1) <sub>&#64;Xenzi-XN1</sub> | **144** | 26 | <sub>Jawa barat, Indonesia</sub> |
-| 777 | [ariffb](https://github.com/ariffb25) <sub>&#64;ariffb25</sub> | **144** | 8 | <sub>Jakarta, Indonesia</sub> |
+| 764 | [Cak Suku](https://github.com/4RSIM3R) <sub>&#64;4RSIM3R</sub> | **145** | 175 | <sub>Pasuruan</sub> |
+| 765 | [Fajar Firdaus](https://github.com/FajarTheGGman) <sub>&#64;FajarTheGGman</sub> | **145** | 125 | <sub>Bogor, Indonesia</sub> |
+| 766 | [Salis Mazaya](https://github.com/salismazaya) <sub>&#64;salismazaya</sub> | **145** | 77 | <sub>Lebak, Indonesia</sub> |
+| 767 | [ivan](https://github.com/ivaniskandar) <sub>&#64;ivaniskandar</sub> | **145** | 55 | <sub>Indonesia</sub> |
+| 768 | [Mochamad Wiby Erton Firmanda](https://github.com/mochamadwiby) <sub>&#64;mochamadwiby</sub> | **145** | 32 | <sub>indonesia</sub> |
+| 769 | [Daffa Haj Tsaqif](https://github.com/dhupee) <sub>&#64;dhupee</sub> | **145** | 31 | <sub>Yogyakarta, Indonesia</sub> |
+| 770 | [Rafli Surya P](https://github.com/RSurya99) <sub>&#64;RSurya99</sub> | **145** | 23 | <sub>Bandung, Indonesia</sub> |
+| 771 | [Juah Adinata Ginting](https://github.com/juahadinata) <sub>&#64;juahadinata</sub> | **145** | 16 | <sub>Pandan, Sumatera Utara</sub> |
+| 772 | [Dimas Maryanto](https://github.com/dimMaryanto93) <sub>&#64;dimMaryanto93</sub> | **144** | 258 | <sub>Indonesia, Bandung. Jawa Barat</sub> |
+| 773 | [Stanley Nathanael Wijaya](https://github.com/StyNW7) <sub>&#64;StyNW7</sub> | **144** | 146 | <sub>Jakarta, Indonesia</sub> |
+| 774 | [M. Fazri Nizar](https://github.com/mfazrinizar) <sub>&#64;mfazrinizar</sub> | **144** | 140 | <sub>South Sumatera, Indonesia</sub> |
+| 775 | [XENZI GANZZ](https://github.com/Xenzi-XN1) <sub>&#64;Xenzi-XN1</sub> | **144** | 26 | <sub>Jawa barat, Indonesia</sub> |
+| 776 | [ariffb](https://github.com/ariffb25) <sub>&#64;ariffb25</sub> | **144** | 8 | <sub>Jakarta, Indonesia</sub> |
+| 777 | [Komo](https://github.com/asumbek) <sub>&#64;asumbek</sub> | **143** | 263 | <sub>Indonesia</sub> |
 | 778 | [Riva Farabi](https://github.com/rivafarabi) <sub>&#64;rivafarabi</sub> | **143** | 94 | <sub>Indonesia</sub> |
 | 779 | [Imbar Winata](https://github.com/imbarwinata) <sub>&#64;imbarwinata</sub> | **143** | 83 | <sub>Bogor, Indonesia</sub> |
 | 780 | [Whyme](https://github.com/nodexone) <sub>&#64;nodexone</sub> | **143** | 75 | <sub>Central Java, Indonesia</sub> |
@@ -1445,73 +1445,73 @@
 | 787 | [Ketut Kumajaya](https://github.com/kumajaya) <sub>&#64;kumajaya</sub> | **142** | 81 | <sub>Bekasi, Indonesia</sub> |
 | 788 | [Juan Christian](https://github.com/HotPotatoC) <sub>&#64;HotPotatoC</sub> | **142** | 69 | <sub>Indonesia</sub> |
 | 789 | [Heical Chandra](https://github.com/CalDev-id) <sub>&#64;CalDev-id</sub> | **141** | 117 | <sub>DKI Jakarta, Indonesia</sub> |
-| 790 | [Imam Suharjo](https://github.com/imamsuharjo) <sub>&#64;imamsuharjo</sub> | **141** | 5 | <sub>Yogyakarta</sub> |
-| 791 | [Heru-kun](https://github.com/Herutriana44) <sub>&#64;Herutriana44</sub> | **140** | 151 | <sub>Karawang</sub> |
-| 792 | [Bhaska](https://github.com/bhska) <sub>&#64;bhska</sub> | **140** | 117 | <sub>Semarang, Indonesia</sub> |
-| 793 | [Ainun Nadhifah Syamsiyah](https://github.com/ainunns) <sub>&#64;ainunns</sub> | **140** | 84 | <sub>Indonesia</sub> |
-| 794 | [Aditya Pratama](https://github.com/Adityacprtm) <sub>&#64;Adityacprtm</sub> | **140** | 69 | <sub>Indonesia</sub> |
-| 795 | [Faqih Muntashir](https://github.com/itsfaqih) <sub>&#64;itsfaqih</sub> | **140** | 65 | <sub>Yogyakarta, Indonesia</sub> |
-| 796 | [Khamdihi](https://github.com/khamdihi-dev) <sub>&#64;khamdihi-dev</sub> | **140** | 47 | <sub>Indonesia, Central Java, Purbal…</sub> |
-| 797 | [Zain Adam](https://github.com/zainphp) <sub>&#64;zainphp</sub> | **140** | 46 | <sub>Indonesia</sub> |
-| 798 | [Maulana Ifandika](https://github.com/ifandika) <sub>&#64;ifandika</sub> | **140** | 38 | <sub>Indonesia</sub> |
-| 799 | [Diki Ananta](https://github.com/dikiaap) <sub>&#64;dikiaap</sub> | **140** | 7 | <sub>Ponorogo, Indonesia</sub> |
-| 800 | [Cristopher](https://github.com/Namchee) <sub>&#64;Namchee</sub> | **139** | 214 | <sub>Bandung, West Java</sub> |
-| 801 | [Wign](https://github.com/wignn) <sub>&#64;wignn</sub> | **139** | 145 | <sub>Indonesia</sub> |
-| 802 | [Prasetyo](https://github.com/praswicaksono) <sub>&#64;praswicaksono</sub> | **139** | 124 | <sub>Indonesia</sub> |
-| 803 | [Rischan Mafrur](https://github.com/rischanlab) <sub>&#64;rischanlab</sub> | **139** | 121 | <sub>Temanggung</sub> |
-| 804 | [Achmad Qomarudin](https://github.com/achmadqomarudin) <sub>&#64;achmadqomarudin</sub> | **139** | 89 | <sub>Tulungagung City, Indonesia</sub> |
-| 805 | [Hafid Mukhlasin](https://github.com/hscstudio) <sub>&#64;hscstudio</sub> | **139** | 84 | <sub>Indonesia</sub> |
+| 790 | [Faqih Muntashir](https://github.com/itsfaqih) <sub>&#64;itsfaqih</sub> | **141** | 65 | <sub>Yogyakarta, Indonesia</sub> |
+| 791 | [Khamdihi](https://github.com/khamdihi-dev) <sub>&#64;khamdihi-dev</sub> | **141** | 47 | <sub>Indonesia, Central Java, Purbal…</sub> |
+| 792 | [Imam Suharjo](https://github.com/imamsuharjo) <sub>&#64;imamsuharjo</sub> | **141** | 5 | <sub>Yogyakarta</sub> |
+| 793 | [Heru-kun](https://github.com/Herutriana44) <sub>&#64;Herutriana44</sub> | **140** | 151 | <sub>Karawang</sub> |
+| 794 | [Bhaska](https://github.com/bhska) <sub>&#64;bhska</sub> | **140** | 117 | <sub>Semarang, Indonesia</sub> |
+| 795 | [Ainun Nadhifah Syamsiyah](https://github.com/ainunns) <sub>&#64;ainunns</sub> | **140** | 84 | <sub>Indonesia</sub> |
+| 796 | [Aditya Pratama](https://github.com/Adityacprtm) <sub>&#64;Adityacprtm</sub> | **140** | 69 | <sub>Indonesia</sub> |
+| 797 | [ZheHacK](https://github.com/ZheHacK) <sub>&#64;ZheHacK</sub> | **140** | 62 | <sub>Bogor Indonesia</sub> |
+| 798 | [Zain Adam](https://github.com/zainphp) <sub>&#64;zainphp</sub> | **140** | 46 | <sub>Indonesia</sub> |
+| 799 | [Maulana Ifandika](https://github.com/ifandika) <sub>&#64;ifandika</sub> | **140** | 38 | <sub>Indonesia</sub> |
+| 800 | [Diki Ananta](https://github.com/dikiaap) <sub>&#64;dikiaap</sub> | **140** | 7 | <sub>Ponorogo, Indonesia</sub> |
+| 801 | [Cristopher](https://github.com/Namchee) <sub>&#64;Namchee</sub> | **139** | 214 | <sub>Bandung, West Java</sub> |
+| 802 | [Wign](https://github.com/wignn) <sub>&#64;wignn</sub> | **139** | 145 | <sub>Indonesia</sub> |
+| 803 | [Prasetyo](https://github.com/praswicaksono) <sub>&#64;praswicaksono</sub> | **139** | 124 | <sub>Indonesia</sub> |
+| 804 | [Rischan Mafrur](https://github.com/rischanlab) <sub>&#64;rischanlab</sub> | **139** | 121 | <sub>Temanggung</sub> |
+| 805 | [Achmad Qomarudin](https://github.com/achmadqomarudin) <sub>&#64;achmadqomarudin</sub> | **139** | 89 | <sub>Tulungagung City, Indonesia</sub> |
 | 806 | [Jaya Winata](https://github.com/JayaWinata) <sub>&#64;JayaWinata</sub> | **139** | 64 | <sub>Malang, Indonesia</sub> |
-| 807 | [ZheHacK](https://github.com/ZheHacK) <sub>&#64;ZheHacK</sub> | **139** | 62 | <sub>Bogor Indonesia</sub> |
-| 808 | [Prastian Hidayat](https://github.com/PrastianHD) <sub>&#64;PrastianHD</sub> | **139** | 50 | <sub>Kebumen, Indonesia</sub> |
-| 809 | [Sainal Sultan](https://github.com/sainalsultan) <sub>&#64;sainalsultan</sub> | **139** | 28 | <sub>Makassar , Sulawesi Selatan (In…</sub> |
-| 810 | [Dhimas Akbar Noor Baihaque](https://github.com/dhimasanb) <sub>&#64;dhimasanb</sub> | **139** | 21 | <sub>Depok, Jawa Barat, Indonesia</sub> |
-| 811 | [Yoga Ardiana](https://github.com/YogaArdiana) <sub>&#64;YogaArdiana</sub> | **139** | 12 | <sub>Gianyar, Gianyar Regency, Bali,…</sub> |
-| 812 | [Teddy Zugana](https://github.com/kevinmel2000) <sub>&#64;kevinmel2000</sub> | **138** | 3,965 | <sub>Jakarta</sub> |
-| 813 | [Rakhmad Azhari](https://github.com/rakhmad) <sub>&#64;rakhmad</sub> | **138** | 235 | <sub>Jakarta</sub> |
-| 814 | [Ade Fajr Ariav](https://github.com/iavtamvan) <sub>&#64;iavtamvan</sub> | **138** | 204 | <sub>Semarang</sub> |
-| 815 | [Muslih Aqqad](https://github.com/muslih) <sub>&#64;muslih</sub> | **138** | 188 | <sub>Banjarmasin, South Borneo</sub> |
+| 807 | [Prastian Hidayat](https://github.com/PrastianHD) <sub>&#64;PrastianHD</sub> | **139** | 50 | <sub>Kebumen, Indonesia</sub> |
+| 808 | [Sainal Sultan](https://github.com/sainalsultan) <sub>&#64;sainalsultan</sub> | **139** | 28 | <sub>Makassar , Sulawesi Selatan (In…</sub> |
+| 809 | [Dhimas Akbar Noor Baihaque](https://github.com/dhimasanb) <sub>&#64;dhimasanb</sub> | **139** | 21 | <sub>Depok, Jawa Barat, Indonesia</sub> |
+| 810 | [Yoga Ardiana](https://github.com/YogaArdiana) <sub>&#64;YogaArdiana</sub> | **139** | 12 | <sub>Gianyar, Gianyar Regency, Bali,…</sub> |
+| 811 | [Teddy Zugana](https://github.com/kevinmel2000) <sub>&#64;kevinmel2000</sub> | **138** | 3,968 | <sub>Jakarta</sub> |
+| 812 | [Rakhmad Azhari](https://github.com/rakhmad) <sub>&#64;rakhmad</sub> | **138** | 235 | <sub>Jakarta</sub> |
+| 813 | [Ade Fajr Ariav](https://github.com/iavtamvan) <sub>&#64;iavtamvan</sub> | **138** | 204 | <sub>Semarang</sub> |
+| 814 | [Muslih Aqqad](https://github.com/muslih) <sub>&#64;muslih</sub> | **138** | 185 | <sub>Banjarmasin, South Borneo</sub> |
+| 815 | [Hafid Mukhlasin](https://github.com/hscstudio) <sub>&#64;hscstudio</sub> | **138** | 84 | <sub>Indonesia</sub> |
 | 816 | [Muhammad Razin Syakib](https://github.com/razinsyakib) <sub>&#64;razinsyakib</sub> | **138** | 72 | <sub>Surakarta, Indonesia</sub> |
 | 817 | [Huda Damar](https://github.com/hudadamar21) <sub>&#64;hudadamar21</sub> | **138** | 60 | <sub>Indonesia</sub> |
 | 818 | [Wayan Raditya Putra](https://github.com/WayanRadit29) <sub>&#64;WayanRadit29</sub> | **138** | 38 | <sub>Surabaya, East Java</sub> |
-| 819 | [Meyta Taliti](https://github.com/mzennis) <sub>&#64;mzennis</sub> | **137** | 48 | <sub>Jakarta, Indonesia</sub> |
-| 820 | [Gita Aulia](https://github.com/gitaaulia05) <sub>&#64;gitaaulia05</sub> | **137** | 45 | <sub>Bandung</sub> |
-| 821 | [Kharisma Rizqi](https://github.com/kharismarizqii) <sub>&#64;kharismarizqii</sub> | **137** | 42 | <sub>Indonesia</sub> |
-| 822 | [Fikri Firmansyah Akbar](https://github.com/ffrmns) <sub>&#64;ffrmns</sub> | **137** | 27 | <sub>Indonesia</sub> |
-| 823 | [Tegar Sabila](https://github.com/tegarsbl) <sub>&#64;tegarsbl</sub> | **137** | 21 | <sub>Indonesia</sub> |
-| 824 | [Daniel Budi Setyawan](https://github.com/DBSetyawan) <sub>&#64;DBSetyawan</sub> | **136** | 211 | <sub>Sidoarjo</sub> |
-| 825 | [Dhimas Bagus Prayoga](https://github.com/Kry9toN) <sub>&#64;Kry9toN</sub> | **136** | 133 | <sub>Indonesia</sub> |
-| 826 | [M. Faris Daffarindra](https://github.com/Faris0520) <sub>&#64;Faris0520</sub> | **136** | 127 | <sub>Jambi, Indonesia</sub> |
-| 827 | [Dimas Prihady Setyawan](https://github.com/yaboidimsum) <sub>&#64;yaboidimsum</sub> | **136** | 111 | <sub>Surabaya, East Java</sub> |
-| 828 | [Alfian Andi Nugraha](https://github.com/alfianandinugraha) <sub>&#64;alfianandinugraha</sub> | **136** | 88 | <sub>Yogyakarta, Indonesia</sub> |
-| 829 | [Jason Rivalino](https://github.com/jasonrivalino) <sub>&#64;jasonrivalino</sub> | **136** | 55 | <sub>Bekasi, Indonesia</sub> |
-| 830 | [Aprilians](https://github.com/muklisaprilian) <sub>&#64;muklisaprilian</sub> | **136** | 24 | <sub>Jakarta, Indonesia</sub> |
-| 831 | [Rafi Abiyyu Airlangga](https://github.com/a6iyyu) <sub>&#64;a6iyyu</sub> | **136** | 22 | <sub>Malang, Indonesia</sub> |
-| 832 | [Azhar Rizki Zulma](https://github.com/AzharRizky) <sub>&#64;AzharRizky</sub> | **136** | 1 | <sub>Jakarta</sub> |
-| 833 | [expertinvest15](https://github.com/expertinvest15) <sub>&#64;expertinvest15</sub> | **136** | 1 | <sub>Indonesia</sub> |
-| 834 | [Faisal Firdani](https://github.com/zexoverz) <sub>&#64;zexoverz</sub> | **135** | 166 | <sub>Indonesia</sub> |
-| 835 | [Robby Pambudi](https://github.com/robbypambudi) <sub>&#64;robbypambudi</sub> | **135** | 122 | <sub>Surabaya</sub> |
-| 836 | [Hafiz Caniago](https://github.com/hafizcode02) <sub>&#64;hafizcode02</sub> | **135** | 91 | <sub>Cirebon, Jawa Barat, Indonesia</sub> |
-| 837 | [Revan Pratama](https://github.com/revanp) <sub>&#64;revanp</sub> | **135** | 48 | <sub>Jakarta, ID</sub> |
-| 838 | [Dzikri Aziz](https://github.com/kucrut) <sub>&#64;kucrut</sub> | **135** | 37 | <sub>Lombok, Indonesia</sub> |
-| 839 | [Merta Herzarika](https://github.com/Herzarika) <sub>&#64;Herzarika</sub> | **135** | 27 | <sub>Indonesia</sub> |
-| 840 | [Moch. Ainun Najib](https://github.com/ec2ainun) <sub>&#64;ec2ainun</sub> | **135** | 25 | <sub>Indonesia</sub> |
-| 841 | [Muhamad Fauzaan](https://github.com/Fauzaro01) <sub>&#64;Fauzaro01</sub> | **135** | 25 | <sub>Karawang, Jawa Barat, Indonesia</sub> |
-| 842 | [Kevin Yulian Pamungkas](https://github.com/kvinn-dev) <sub>&#64;kvinn-dev</sub> | **135** | 22 | <sub>Jakarta, Indonesia</sub> |
-| 843 | [Agus Cahyono](https://github.com/balitax) <sub>&#64;balitax</sub> | **134** | 449 | <sub>Lumajang, East Java, Indonesia</sub> |
-| 844 | [Reza Nur Rochmat](https://github.com/RezaNurRochmat13) <sub>&#64;RezaNurRochmat13</sub> | **134** | 222 | <sub>Yogyakarta</sub> |
-| 845 | [Adam Ramadhan](https://github.com/adamramadhan) <sub>&#64;adamramadhan</sub> | **134** | 99 | <sub>Indonesia</sub> |
-| 846 | [Abdul Malik](https://github.com/up2dul) <sub>&#64;up2dul</sub> | **134** | 94 | <sub>Indonesia</sub> |
-| 847 | [Muhammad Farid Zia](https://github.com/mfaridzia) <sub>&#64;mfaridzia</sub> | **134** | 93 | <sub>Lombok, Indonesia</sub> |
-| 848 | [Kylix](https://github.com/kylixeza) <sub>&#64;kylixeza</sub> | **134** | 68 | <sub>Blitar, Indonesia</sub> |
-| 849 | [Muktazam Hasbi Ashidiqi](https://github.com/reorr) <sub>&#64;reorr</sub> | **134** | 67 | <sub>Semarang, Indonesia</sub> |
-| 850 | [Helmy LuqmanulHakim](https://github.com/elskow) <sub>&#64;elskow</sub> | **134** | 46 | <sub>Surabaya, Indonesia</sub> |
-| 851 | [Way U](https://github.com/wayosu) <sub>&#64;wayosu</sub> | **134** | 45 | <sub>Gorontalo, Indonesia</sub> |
-| 852 | [Gaung Ramadhan](https://github.com/MrMissx) <sub>&#64;MrMissx</sub> | **134** | 41 | <sub>Indonesia</sub> |
-| 853 | [Diantya Pitaloka](https://github.com/diantyapitaloka) <sub>&#64;diantyapitaloka</sub> | **134** | 40 | <sub>Indonesia</sub> |
-| 854 | [Hatsune Miku](https://github.com/HatsuneMikuUwU) <sub>&#64;HatsuneMikuUwU</sub> | **134** | 11 | <sub>Indonesia</sub> |
-| 855 | [Hafiz Ramadhan™](https://github.com/rmdhfz) <sub>&#64;rmdhfz</sub> | **133** | 227 | <sub>Bogor, Indonesia</sub> |
-| 856 | [Erfandi Maula Yusnu, Lalu](https://github.com/nunenuh) <sub>&#64;nunenuh</sub> | **133** | 200 | <sub>Mataram NTB, Indonesia</sub> |
+| 819 | [Jason Rivalino](https://github.com/jasonrivalino) <sub>&#64;jasonrivalino</sub> | **137** | 55 | <sub>Bekasi, Indonesia</sub> |
+| 820 | [Meyta Taliti](https://github.com/mzennis) <sub>&#64;mzennis</sub> | **137** | 48 | <sub>Jakarta, Indonesia</sub> |
+| 821 | [Gita Aulia](https://github.com/gitaaulia05) <sub>&#64;gitaaulia05</sub> | **137** | 45 | <sub>Bandung</sub> |
+| 822 | [Kharisma Rizqi](https://github.com/kharismarizqii) <sub>&#64;kharismarizqii</sub> | **137** | 42 | <sub>Indonesia</sub> |
+| 823 | [Fikri Firmansyah Akbar](https://github.com/ffrmns) <sub>&#64;ffrmns</sub> | **137** | 27 | <sub>Indonesia</sub> |
+| 824 | [Aprilians](https://github.com/muklisaprilian) <sub>&#64;muklisaprilian</sub> | **137** | 24 | <sub>Jakarta, Indonesia</sub> |
+| 825 | [Tegar Sabila](https://github.com/tegarsbl) <sub>&#64;tegarsbl</sub> | **137** | 21 | <sub>Indonesia</sub> |
+| 826 | [Daniel Budi Setyawan](https://github.com/DBSetyawan) <sub>&#64;DBSetyawan</sub> | **136** | 211 | <sub>Sidoarjo</sub> |
+| 827 | [Erfandi Maula Yusnu, Lalu](https://github.com/nunenuh) <sub>&#64;nunenuh</sub> | **136** | 200 | <sub>Mataram NTB, Indonesia</sub> |
+| 828 | [Dhimas Bagus Prayoga](https://github.com/Kry9toN) <sub>&#64;Kry9toN</sub> | **136** | 133 | <sub>Indonesia</sub> |
+| 829 | [M. Faris Daffarindra](https://github.com/Faris0520) <sub>&#64;Faris0520</sub> | **136** | 127 | <sub>Jambi, Indonesia</sub> |
+| 830 | [Alfian Andi Nugraha](https://github.com/alfianandinugraha) <sub>&#64;alfianandinugraha</sub> | **136** | 88 | <sub>Yogyakarta, Indonesia</sub> |
+| 831 | [Dzikri Aziz](https://github.com/kucrut) <sub>&#64;kucrut</sub> | **136** | 37 | <sub>Lombok, Indonesia</sub> |
+| 832 | [Kevin Yulian Pamungkas](https://github.com/kvinn-dev) <sub>&#64;kvinn-dev</sub> | **136** | 23 | <sub>Jakarta, Indonesia</sub> |
+| 833 | [Rafi Abiyyu Airlangga](https://github.com/a6iyyu) <sub>&#64;a6iyyu</sub> | **136** | 22 | <sub>Malang, Indonesia</sub> |
+| 834 | [Azhar Rizki Zulma](https://github.com/AzharRizky) <sub>&#64;AzharRizky</sub> | **136** | 1 | <sub>Jakarta</sub> |
+| 835 | [expertinvest15](https://github.com/expertinvest15) <sub>&#64;expertinvest15</sub> | **136** | 1 | <sub>Indonesia</sub> |
+| 836 | [Faisal Firdani](https://github.com/zexoverz) <sub>&#64;zexoverz</sub> | **135** | 167 | <sub>Indonesia</sub> |
+| 837 | [Robby Pambudi](https://github.com/robbypambudi) <sub>&#64;robbypambudi</sub> | **135** | 122 | <sub>Surabaya</sub> |
+| 838 | [Dimas Prihady Setyawan](https://github.com/yaboidimsum) <sub>&#64;yaboidimsum</sub> | **135** | 111 | <sub>Surabaya, East Java</sub> |
+| 839 | [Abdul Malik](https://github.com/up2dul) <sub>&#64;up2dul</sub> | **135** | 94 | <sub>Indonesia</sub> |
+| 840 | [Hafiz Caniago](https://github.com/hafizcode02) <sub>&#64;hafizcode02</sub> | **135** | 91 | <sub>Cirebon, Jawa Barat, Indonesia</sub> |
+| 841 | [Revan Pratama](https://github.com/revanp) <sub>&#64;revanp</sub> | **135** | 48 | <sub>Jakarta, ID</sub> |
+| 842 | [Gaung Ramadhan](https://github.com/MrMissx) <sub>&#64;MrMissx</sub> | **135** | 41 | <sub>Indonesia</sub> |
+| 843 | [Merta Herzarika](https://github.com/Herzarika) <sub>&#64;Herzarika</sub> | **135** | 27 | <sub>Indonesia</sub> |
+| 844 | [Moch. Ainun Najib](https://github.com/ec2ainun) <sub>&#64;ec2ainun</sub> | **135** | 25 | <sub>Indonesia</sub> |
+| 845 | [Muhamad Fauzaan](https://github.com/Fauzaro01) <sub>&#64;Fauzaro01</sub> | **135** | 25 | <sub>Karawang, Jawa Barat, Indonesia</sub> |
+| 846 | [Agus Cahyono](https://github.com/balitax) <sub>&#64;balitax</sub> | **134** | 449 | <sub>Lumajang, East Java, Indonesia</sub> |
+| 847 | [Reza Nur Rochmat](https://github.com/RezaNurRochmat13) <sub>&#64;RezaNurRochmat13</sub> | **134** | 222 | <sub>Yogyakarta</sub> |
+| 848 | [Adam Ramadhan](https://github.com/adamramadhan) <sub>&#64;adamramadhan</sub> | **134** | 99 | <sub>Indonesia</sub> |
+| 849 | [Muhammad Farid Zia](https://github.com/mfaridzia) <sub>&#64;mfaridzia</sub> | **134** | 93 | <sub>Lombok, Indonesia</sub> |
+| 850 | [Kylix](https://github.com/kylixeza) <sub>&#64;kylixeza</sub> | **134** | 68 | <sub>Blitar, Indonesia</sub> |
+| 851 | [Muktazam Hasbi Ashidiqi](https://github.com/reorr) <sub>&#64;reorr</sub> | **134** | 67 | <sub>Semarang, Indonesia</sub> |
+| 852 | [Helmy LuqmanulHakim](https://github.com/elskow) <sub>&#64;elskow</sub> | **134** | 46 | <sub>Surabaya, Indonesia</sub> |
+| 853 | [Way U](https://github.com/wayosu) <sub>&#64;wayosu</sub> | **134** | 45 | <sub>Gorontalo, Indonesia</sub> |
+| 854 | [Diantya Pitaloka](https://github.com/diantyapitaloka) <sub>&#64;diantyapitaloka</sub> | **134** | 40 | <sub>Indonesia</sub> |
+| 855 | [Hatsune Miku](https://github.com/HatsuneMikuUwU) <sub>&#64;HatsuneMikuUwU</sub> | **134** | 11 | <sub>Indonesia</sub> |
+| 856 | [Hafiz Ramadhan™](https://github.com/rmdhfz) <sub>&#64;rmdhfz</sub> | **133** | 227 | <sub>Bogor, Indonesia</sub> |
 | 857 | [Muh. Rahmatullah](https://github.com/muhrahmatullah) <sub>&#64;muhrahmatullah</sub> | **133** | 82 | <sub>Jakarta</sub> |
 | 858 | [Posma Janius Sianturi](https://github.com/Psianturi) <sub>&#64;Psianturi</sub> | **133** | 81 | <sub>Indonesia</sub> |
 | 859 | [Jan Alonzo](https://github.com/jmalonzo) <sub>&#64;jmalonzo</sub> | **133** | 59 | <sub>Jakarta, Indonesia</sub> |

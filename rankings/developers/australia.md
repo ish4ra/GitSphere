@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Endermanch"><img src="https://avatars.githubusercontent.com/u/44542704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Endermanch"><b>Andrew</b></a><br><sub>&#64;Endermanch</sub></td>
-<td align="right"><b>3,458</b></td>
+<td align="right"><b>3,456</b></td>
 <td align="right">19</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -742,7 +742,7 @@
 | 108 | [Ian Mckay](https://github.com/iann0036) <sub>&#64;iann0036</sub> | **986** | 180 | <sub>Sydney, NSW</sub> |
 | 109 | [Andrey Sidorov](https://github.com/sidorares) <sub>&#64;sidorares</sub> | **983** | 187 | <sub>Melbourne, Australia</sub> |
 | 110 | [Matt Gallagher](https://github.com/mattgallagher) <sub>&#64;mattgallagher</sub> | **974** | 25 | <sub>Melbourne, Australia.</sub> |
-| 111 | [Simon Vrachliotis](https://github.com/simonswiss) <sub>&#64;simonswiss</sub> | **962** | 109 | <sub>Woolgoolga, Australia</sub> |
+| 111 | [Simon Vrachliotis](https://github.com/simonswiss) <sub>&#64;simonswiss</sub> | **963** | 109 | <sub>Woolgoolga, Australia</sub> |
 | 112 | [Merill Fernando](https://github.com/merill) <sub>&#64;merill</sub> | **961** | 107 | <sub>Melbourne, Australia</sub> |
 | 113 | [Ben Schwarz](https://github.com/benschwarz) <sub>&#64;benschwarz</sub> | **950** | 128 | <sub>Melbourne, Australia</sub> |
 | 114 | [Rifat Nabi](https://github.com/torifat) <sub>&#64;torifat</sub> | **940** | 209 | <sub>Sydney, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,036 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,035 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

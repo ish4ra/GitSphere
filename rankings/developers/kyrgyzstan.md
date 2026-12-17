@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1166,8 +1166,8 @@
 | 516 | [Baiyr Emilov](https://github.com/BakuEmilov) <sub>&#64;BakuEmilov</sub> | **7** | 42 | <sub>Kyrgyzstan</sub> |
 | 517 | [Pixie Dust](https://github.com/dev-samoyed) <sub>&#64;dev-samoyed</sub> | **7** | 41 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 518 | [Tariel](https://github.com/ermekovtariel) <sub>&#64;ermekovtariel</sub> | **7** | 39 | <sub>Kyrgyzstan</sub> |
-| 519 | [Rinat](https://github.com/Rinat2023) <sub>&#64;Rinat2023</sub> | **7** | 38 | <sub>Kyrgyzstan</sub> |
-| 520 | [Kanat](https://github.com/s0VEstb) <sub>&#64;s0VEstb</sub> | **7** | 38 | <sub>Kyrgyzstan</sub> |
+| 519 | [Kanat](https://github.com/s0VEstb) <sub>&#64;s0VEstb</sub> | **7** | 39 | <sub>Kyrgyzstan</sub> |
+| 520 | [Rinat](https://github.com/Rinat2023) <sub>&#64;Rinat2023</sub> | **7** | 38 | <sub>Kyrgyzstan</sub> |
 | 521 | [Aman](https://github.com/SpeedrunDi) <sub>&#64;SpeedrunDi</sub> | **7** | 38 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 522 | [rustambekovaa](https://github.com/rustambekovaa) <sub>&#64;rustambekovaa</sub> | **7** | 36 | <sub>Kyrgyzstan</sub> |
 | 523 | [Ainur](https://github.com/ainurabek) <sub>&#64;ainurabek</sub> | **7** | 35 | <sub>Kyrgyzstan</sub> |

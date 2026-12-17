@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:04:31.168Z",
 "terms": {"count":112,"fingerprint":"112:f1b6c6a8"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 1,
-"active": {"term":"Nicaragua","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T15:56:06.491Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":114,"pages":85,"accounts":2998},
-"updatedAt": "2026-12-17T15:56:06.491Z"
+"stats": {"requests":120,"pages":91,"accounts":3147},
+"updatedAt": "2026-12-17T19:24:27.214Z"
 }

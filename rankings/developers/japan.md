@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,7 +780,7 @@
 | 146 | [Lyche](https://github.com/Lyche6666) <sub>&#64;Lyche6666</sub> | **957** | 93 | <sub>Tokyo</sub> |
 | 147 | [ソ瑠璃(soruly)](https://github.com/soruly) <sub>&#64;soruly</sub> | **949** | 54 | <sub>東京</sub> |
 | 148 | [typcn](https://github.com/typcn) <sub>&#64;typcn</sub> | **948** | 55 | <sub>Kyoto</sub> |
-| 149 | [EVA](https://github.com/100yenadmin) <sub>&#64;100yenadmin</sub> | **943** | 36 | <sub>Tokyo</sub> |
+| 149 | [EVA](https://github.com/100yenadmin) <sub>&#64;100yenadmin</sub> | **948** | 36 | <sub>Tokyo</sub> |
 | 150 | [Seiya Nuta](https://github.com/nuta) <sub>&#64;nuta</sub> | **941** | 15 | <sub>Tokyo, Japan</sub> |
 | 151 | [lestrrat](https://github.com/lestrrat) <sub>&#64;lestrrat</sub> | **930** | 86 | <sub>Tokyo, Japan</sub> |
 | 152 | [Phineas](https://github.com/Phineas) <sub>&#64;Phineas</sub> | **920** | 40 | <sub>Tokyo 東京</sub> |
@@ -964,8 +964,8 @@
 | 322 | [shirou](https://github.com/shirou) <sub>&#64;shirou</sub> | **560** | 175 | <sub>Tokyo</sub> |
 | 323 | [Kakutani Shintaro](https://github.com/kakutani) <sub>&#64;kakutani</sub> | **560** | 60 | <sub>Tokyo, Japan</sub> |
 | 324 | [Katsushi Takeuchi](https://github.com/k-takeuchi220) <sub>&#64;k-takeuchi220</sub> | **558** | 24 | <sub>Japan</sub> |
-| 325 | [kenjis](https://github.com/kenjis) <sub>&#64;kenjis</sub> | **557** | 250 | <sub>Japan</sub> |
-| 326 | [Shinichiro Hamaji](https://github.com/shinh) <sub>&#64;shinh</sub> | **557** | 84 | <sub>Tokyo, Japan</sub> |
+| 325 | [Shinichiro Hamaji](https://github.com/shinh) <sub>&#64;shinh</sub> | **557** | 84 | <sub>Tokyo, Japan</sub> |
+| 326 | [kenjis](https://github.com/kenjis) <sub>&#64;kenjis</sub> | **556** | 250 | <sub>Japan</sub> |
 | 327 | [shimat](https://github.com/shimat) <sub>&#64;shimat</sub> | **556** | 83 | <sub>Sapporo, Japan</sub> |
 | 328 | [Manabu Niseki](https://github.com/ninoseki) <sub>&#64;ninoseki</sub> | **555** | 329 | <sub>Japan</sub> |
 | 329 | [Adam Gibson](https://github.com/agibsonccc) <sub>&#64;agibsonccc</sub> | **555** | 162 | <sub>Tokyo Japan</sub> |
@@ -1093,7 +1093,7 @@
 | 451 | [Masahiro Nagano](https://github.com/kazeburo) <sub>&#64;kazeburo</sub> | **426** | 228 | <sub>yokohama, japan</sub> |
 | 452 | [Hiromu OCHIAI](https://github.com/otiai10) <sub>&#64;otiai10</sub> | **425** | 348 | <sub>Tokyo, Japan</sub> |
 | 453 | [ふぁ](https://github.com/fa0311) <sub>&#64;fa0311</sub> | **425** | 321 | <sub>Japan</sub> |
-| 454 | [John Mettraux](https://github.com/jmettraux) <sub>&#64;jmettraux</sub> | **425** | 244 | <sub>Hiroshima</sub> |
+| 454 | [John Mettraux](https://github.com/jmettraux) <sub>&#64;jmettraux</sub> | **423** | 244 | <sub>Hiroshima</sub> |
 | 455 | [Atsushi Eno](https://github.com/atsushieno) <sub>&#64;atsushieno</sub> | **422** | 303 | <sub>Tokyo</sub> |
 | 456 | [剧毒的KCN](https://github.com/JDDKCN) <sub>&#64;JDDKCN</sub> | **422** | 31 | <sub>Tokyo</sub> |
 | 457 | [Tyler](https://github.com/dshukertjr) <sub>&#64;dshukertjr</sub> | **420** | 160 | <sub>Tokyo</sub> |

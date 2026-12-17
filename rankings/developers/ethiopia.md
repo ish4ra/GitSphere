@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -620,23 +620,23 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/mikilezen"><img src="https://avatars.githubusercontent.com/u/87323234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikilezen"><b>Mikiyas Zenebe</b></a><br><sub>&#64;mikilezen</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">61</td>
+<td align="right"><b>143</b></td>
+<td align="right">66</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/amxson"><img src="https://avatars.githubusercontent.com/u/91834366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amxson"><b>Amar Asfaw</b></a><br><sub>&#64;amxson</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">33</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/bezawitassaye"><img src="https://avatars.githubusercontent.com/u/119955274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezawitassaye"><b>Bezawit Assaye</b></a><br><sub>&#64;bezawitassaye</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">43</td>
-<td><sub>Ethiopia</sub></td>
+<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">17</td>
+<td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -661,10 +661,10 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
+<td><a href="https://github.com/bezawitassaye"><img src="https://avatars.githubusercontent.com/u/119955274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezawitassaye"><b>Bezawit Assaye</b></a><br><sub>&#64;bezawitassaye</sub></td>
 <td align="right"><b>139</b></td>
-<td align="right">17</td>
-<td><sub>Addis Ababa</sub></td>
+<td align="right">43</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

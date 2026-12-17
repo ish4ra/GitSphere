@@ -5,7 +5,7 @@
 "country": {"code":"OM","name":"Oman","slug":"oman"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1300,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1324,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM3OTI5OTky","login":"Aslemammad","name":"Mohammad Bagher Abiyat","url":"https://github.com/Aslemammad","avatarUrl":"https://avatars.githubusercontent.com/u/37929992?s=80&v=4","followers":894,"publicRepos":158,"location":"🇴🇲","attribution":{"confidence":"high","evidence":"flag-emoji"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjQyMDM5ODQy","login":"shihabal3amri","name":"Shihab","url":"https://github.com/shihabal3amri","avatarUrl":"https://avatars.githubusercontent.com/u/42039842?s=80&v=4","followers":741,"publicRepos":17,"location":"Oman","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -27,7 +27,7 @@
   {"rank":18,"id":"U_kgDOEygoiw","login":"anamendocoder","name":"Ahmed AlSalman","url":"https://github.com/anamendocoder","avatarUrl":"https://avatars.githubusercontent.com/u/321398923?s=80&v=4","followers":149,"publicRepos":30,"location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":19,"id":"MDQ6VXNlcjM3NzA1NzA=","login":"truthofmatthew","name":"Matthew Truth","url":"https://github.com/truthofmatthew","avatarUrl":"https://avatars.githubusercontent.com/u/3770570?s=80&v=4","followers":148,"publicRepos":30,"location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":20,"id":"MDQ6VXNlcjQzOTEyNDgy","login":"Mahanmmi","name":"Mahan Zendedel DH","url":"https://github.com/Mahanmmi","avatarUrl":"https://avatars.githubusercontent.com/u/43912482?s=80&v=4","followers":144,"publicRepos":39,"location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":21,"id":"U_kgDOB1EjGw","login":"Fahad-Al-Maashani","name":"Fahad Al Maashani","url":"https://github.com/Fahad-Al-Maashani","avatarUrl":"https://avatars.githubusercontent.com/u/122757915?s=80&v=4","followers":143,"publicRepos":138,"location":"Salalah, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":21,"id":"U_kgDOB1EjGw","login":"Fahad-Al-Maashani","name":"Fahad Al Maashani","url":"https://github.com/Fahad-Al-Maashani","avatarUrl":"https://avatars.githubusercontent.com/u/122757915?s=80&v=4","followers":143,"publicRepos":138,"location":"Salalah, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":22,"id":"MDQ6VXNlcjQwNjk0MzI2","login":"sanjeed5","name":"Sanjeed","url":"https://github.com/sanjeed5","avatarUrl":"https://avatars.githubusercontent.com/u/40694326?s=80&v=4","followers":134,"publicRepos":161,"location":"Bangalore / Oman","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":23,"id":"MDQ6VXNlcjQ2MTg4Nzg0","login":"byteab","name":"Ehsan sarshar","url":"https://github.com/byteab","avatarUrl":"https://avatars.githubusercontent.com/u/46188784?s=80&v=4","followers":108,"publicRepos":133,"location":"Muscat Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":24,"id":"MDQ6VXNlcjMwMjI4ODYx","login":"HosseinShabani","name":"Hossein Shabani","url":"https://github.com/HosseinShabani","avatarUrl":"https://avatars.githubusercontent.com/u/30228861?s=80&v=4","followers":108,"publicRepos":14,"location":"Oman","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBo7-Sw","login":"gh3ith","name":"Gheith","url":"https://github.com/gh3ith","avatarUrl":"https://avatars.githubusercontent.com/u/110034507?s=80&v=4","followers":1,"publicRepos":0,"location":"Oman, Muscat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjg4MjM4MDc4","login":"GitHub-Admin-Webware","name":"GitHub Admin - Webware","url":"https://github.com/GitHub-Admin-Webware","avatarUrl":"https://avatars.githubusercontent.com/u/88238078?s=80&v=4","followers":1,"publicRepos":0,"location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "4597c8b05b7c2a0a",
-"updatedAt": "2026-12-17T19:06:23.243Z",
+"contentHash": "08523f94478e9ac0",
+"updatedAt": "2026-12-17T19:44:23.866Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-17T19:06:23.243Z"
+"generatedAt": "2026-12-17T19:44:23.866Z"
 }

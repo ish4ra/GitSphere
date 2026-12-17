@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,8 +740,8 @@
 | 106 | [Jorge Rodrigo Torrez Aramayo](https://github.com/JrogeT) <sub>&#64;JrogeT</sub> | **41** | 2 | <sub>Asunción, Paraguay</sub> |
 | 107 | [ARYA MGC](https://github.com/ARYA-mgc) <sub>&#64;ARYA-mgc</sub> | **41** | 0 | <sub>cosmos</sub> |
 | 108 | [Ramiro Estigarribia Canese](https://github.com/ramiroec) <sub>&#64;ramiroec</sub> | **40** | 210 | <sub>Paraguay</sub> |
-| 109 | [Gustavo Andres](https://github.com/9andresc) <sub>&#64;9andresc</sub> | **40** | 36 | <sub>Asunción, Paraguay</sub> |
-| 110 | [Jaz Gamarra](https://github.com/jazgamarra) <sub>&#64;jazgamarra</sub> | **40** | 35 | <sub>Asuncion, Paraguay</sub> |
+| 109 | [Jaz Gamarra](https://github.com/jazgamarra) <sub>&#64;jazgamarra</sub> | **40** | 35 | <sub>Asuncion, Paraguay</sub> |
+| 110 | [Gustavo Andres](https://github.com/9andresc) <sub>&#64;9andresc</sub> | **39** | 36 | <sub>Asunción, Paraguay</sub> |
 | 111 | [Mathías Wismann](https://github.com/mwismann) <sub>&#64;mwismann</sub> | **39** | 36 | <sub>Paraguay</sub> |
 | 112 | [Alfredo Re](https://github.com/alfredoreduarte) <sub>&#64;alfredoreduarte</sub> | **39** | 28 | <sub>Asunción, Paraguay</sub> |
 | 113 | [Rafael Benegas](https://github.com/raphapy) <sub>&#64;raphapy</sub> | **39** | 10 | <sub>Asunción - Paraguay</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,630 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,666 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

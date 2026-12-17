@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 750</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 751</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>750</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>751</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PG.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–750
+### Ranks 101–751
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1378,26 +1378,35 @@
 | 728 | [Sivas Urai](https://github.com/sivasurai5071-rgb) <sub>&#64;sivasurai5071-rgb</sub> | **0** | 0 | <sub>Port Moresby, Papua New Guinea</sub> |
 | 729 | [Smith KULINA](https://github.com/sksmith990-cyber) <sub>&#64;sksmith990-cyber</sub> | **0** | 0 | <sub>Papua new guinea</sub> |
 | 730 | [smolok21](https://github.com/smolok21) <sub>&#64;smolok21</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 731 | [ENDLESSAKI NATURE](https://github.com/snipermalakai-ux) <sub>&#64;snipermalakai-ux</sub> | **0** | 0 | <sub>PAPUA NEW GUINEA</sub> |
-| 732 | [Sherolyne Hinamwai Kalabus](https://github.com/sskalabus-tech) <sub>&#64;sskalabus-tech</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 733 | [KAIJU](https://github.com/stevekarapakblvd) <sub>&#64;stevekarapakblvd</sub> | **0** | 0 | <sub>port Moresby (9 Mile )</sub> |
-| 734 | [Sudo Dezigns](https://github.com/sudodez) <sub>&#64;sudodez</sub> | **0** | 0 | <sub>Port Moresby, Papua New Gunea</sub> |
-| 735 | [Tai](https://github.com/Tai1998) <sub>&#64;Tai1998</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 736 | [Talax Amenao](https://github.com/Talax-T) <sub>&#64;Talax-T</sub> | **0** | 0 | <sub>Port Moresby</sub> |
-| 737 | [Tech Rivive Freelancers](https://github.com/TechreviveDev) <sub>&#64;TechreviveDev</sub> | **0** | 0 | <sub>Port Moresby</sub> |
-| 738 | [Trexmero](https://github.com/Trexmero) <sub>&#64;Trexmero</sub> | **0** | 0 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 739 | [Pikawe Valentina Pangirut](https://github.com/Valentina105) <sub>&#64;Valentina105</sub> | **0** | 0 | <sub>Popondetta</sub> |
-| 740 | [Lester](https://github.com/vannybrookyjacky1027) <sub>&#64;vannybrookyjacky1027</sub> | **0** | 0 | <sub>Papua New Guinea Port Moresby</sub> |
-| 741 | [Vincent Mala](https://github.com/vincentmala) <sub>&#64;vincentmala</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 742 | [Vodafone PNG](https://github.com/vodafonepng) <sub>&#64;vodafonepng</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 743 | [Wayaki LOITIWE](https://github.com/wayakiloitiwe) <sub>&#64;wayakiloitiwe</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 744 | [Wera Dawa](https://github.com/wera447) <sub>&#64;wera447</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 745 | [WhiteShark](https://github.com/whiteshark18) <sub>&#64;whiteshark18</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 746 | [Wii Polando](https://github.com/wiipoland) <sub>&#64;wiipoland</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 747 | [WolHakai](https://github.com/wolhakai-ops) <sub>&#64;wolhakai-ops</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 748 | [Chris](https://github.com/yagichris06-lab) <sub>&#64;yagichris06-lab</sub> | **0** | 0 | <sub>9 Mile Port Moresby</sub> |
-| 749 | [ZP Creatives](https://github.com/zechariahpery53-a11y) <sub>&#64;zechariahpery53-a11y</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
-| 750 | [Zebedee Kire](https://github.com/zeekay24over) <sub>&#64;zeekay24over</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 731 | [Dozer136](https://github.com/SN52) <sub>&#64;SN52</sub> | **0** | 0 | <sub>Wabag</sub> |
+| 732 | [ENDLESSAKI NATURE](https://github.com/snipermalakai-ux) <sub>&#64;snipermalakai-ux</sub> | **0** | 0 | <sub>PAPUA NEW GUINEA</sub> |
+| 733 | [Sherolyne Hinamwai Kalabus](https://github.com/sskalabus-tech) <sub>&#64;sskalabus-tech</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 734 | [KAIJU](https://github.com/stevekarapakblvd) <sub>&#64;stevekarapakblvd</sub> | **0** | 0 | <sub>port Moresby (9 Mile )</sub> |
+| 735 | [Sudo Dezigns](https://github.com/sudodez) <sub>&#64;sudodez</sub> | **0** | 0 | <sub>Port Moresby, Papua New Gunea</sub> |
+| 736 | [Tai](https://github.com/Tai1998) <sub>&#64;Tai1998</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 737 | [Talax Amenao](https://github.com/Talax-T) <sub>&#64;Talax-T</sub> | **0** | 0 | <sub>Port Moresby</sub> |
+| 738 | [Tech Rivive Freelancers](https://github.com/TechreviveDev) <sub>&#64;TechreviveDev</sub> | **0** | 0 | <sub>Port Moresby</sub> |
+| 739 | [Trexmero](https://github.com/Trexmero) <sub>&#64;Trexmero</sub> | **0** | 0 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 740 | [Pikawe Valentina Pangirut](https://github.com/Valentina105) <sub>&#64;Valentina105</sub> | **0** | 0 | <sub>Popondetta</sub> |
+| 741 | [Lester](https://github.com/vannybrookyjacky1027) <sub>&#64;vannybrookyjacky1027</sub> | **0** | 0 | <sub>Papua New Guinea Port Moresby</sub> |
+| 742 | [Vincent Mala](https://github.com/vincentmala) <sub>&#64;vincentmala</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 743 | [Vodafone PNG](https://github.com/vodafonepng) <sub>&#64;vodafonepng</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 744 | [Wayaki LOITIWE](https://github.com/wayakiloitiwe) <sub>&#64;wayakiloitiwe</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 745 | [Wera Dawa](https://github.com/wera447) <sub>&#64;wera447</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 746 | [WhiteShark](https://github.com/whiteshark18) <sub>&#64;whiteshark18</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 747 | [Wii Polando](https://github.com/wiipoland) <sub>&#64;wiipoland</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 748 | [WolHakai](https://github.com/wolhakai-ops) <sub>&#64;wolhakai-ops</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+| 749 | [Chris](https://github.com/yagichris06-lab) <sub>&#64;yagichris06-lab</sub> | **0** | 0 | <sub>9 Mile Port Moresby</sub> |
+| 750 | [ZP Creatives](https://github.com/zechariahpery53-a11y) <sub>&#64;zechariahpery53-a11y</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 751–751</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 751 | [Zebedee Kire](https://github.com/zeekay24over) <sub>&#64;zeekay24over</sub> | **0** | 0 | <sub>Papua New Guinea</sub> |
 
 </details>
 
@@ -1432,8 +1441,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 750 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 47 of 68 in round 1.
+- Organizations are excluded. 751 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 50 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

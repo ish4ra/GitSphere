@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,31 +507,31 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/mribica"><img src="https://avatars.githubusercontent.com/u/572842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mribica"><b>mmr</b></a><br><sub>&#64;mribica</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">16</td>
-<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/stefanvranjes"><img src="https://avatars.githubusercontent.com/u/10352091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanvranjes"><b>Stefan Vranješ</b></a><br><sub>&#64;stefanvranjes</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Banja Luka</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/ermin-cahtarevic"><img src="https://avatars.githubusercontent.com/u/19574754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ermin-cahtarevic"><b>Ermin Cahtarevic</b></a><br><sub>&#64;ermin-cahtarevic</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">45</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Seekiii"><img src="https://avatars.githubusercontent.com/u/64194468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seekiii"><b>šeki</b></a><br><sub>&#64;Seekiii</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">19</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/mribica"><img src="https://avatars.githubusercontent.com/u/572842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mribica"><b>mmr</b></a><br><sub>&#64;mribica</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">16</td>
+<td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -758,10 +758,10 @@
 | 124 | [Selman Patković](https://github.com/karabaja2234) <sub>&#64;karabaja2234</sub> | **24** | 0 | <sub>Zenica, Bosnia and Herzegovina</sub> |
 | 125 | [Edib Imamovic](https://github.com/edibImamovic) <sub>&#64;edibImamovic</sub> | **23** | 59 | <sub>Bosnia and Herzegovina</sub> |
 | 126 | [Adnan Mehremic](https://github.com/adnan-mehremic) <sub>&#64;adnan-mehremic</sub> | **23** | 19 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 127 | [Omar Iriskic](https://github.com/OMKE) <sub>&#64;OMKE</sub> | **23** | 16 | <sub>Bosnia and Herzegovina</sub> |
+| 127 | [Omar Iriskic](https://github.com/OMKE) <sub>&#64;OMKE</sub> | **23** | 15 | <sub>Bosnia and Herzegovina</sub> |
 | 128 | [Amar Zlojic](https://github.com/amar771) <sub>&#64;amar771</sub> | **23** | 11 | <sub>Bosnia and Herzegovina</sub> |
 | 129 | [Marko Stojanovic](https://github.com/markostojanovic02) <sub>&#64;markostojanovic02</sub> | **23** | 1 | <sub>Derventa, Bosnia and Herzegovina</sub> |
-| 130 | [Adnan Muradbegović](https://github.com/amuradbegovic) <sub>&#64;amuradbegovic</sub> | **22** | 16 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 130 | [Adnan Muradbegović](https://github.com/amuradbegovic) <sub>&#64;amuradbegovic</sub> | **22** | 17 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 131 | [Nermin Šehić](https://github.com/newPrimitives) <sub>&#64;newPrimitives</sub> | **22** | 15 | <sub>Bosnia and Herzegovina</sub> |
 | 132 | [Nikola Radovic](https://github.com/dzona) <sub>&#64;dzona</sub> | **22** | 11 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
 | 133 | [Rijad Fejzic](https://github.com/rfejzic1) <sub>&#64;rfejzic1</sub> | **22** | 10 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |

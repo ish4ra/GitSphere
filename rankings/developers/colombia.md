@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -804,18 +804,18 @@
 | 170 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **145** | 145 | <sub>Medellin</sub> |
 | 171 | [Carlos Chaparro](https://github.com/Carchaloneo22) <sub>&#64;Carchaloneo22</sub> | **145** | 88 | <sub>Colombia</sub> |
 | 172 | [Eduard Fernando Martinez Gonzalez](https://github.com/eduard-martinez) <sub>&#64;eduard-martinez</sub> | **143** | 70 | <sub>Cali, Colombia</sub> |
-| 173 | [Johlver Jose Pardo](https://github.com/trainingLeader) <sub>&#64;trainingLeader</sub> | **142** | 431 | <sub>Bucaramanga Colombia</sub> |
-| 174 | [Sebastian Higuita Castañeda](https://github.com/enspdf) <sub>&#64;enspdf</sub> | **142** | 392 | <sub>Medellín - Colombia</sub> |
-| 175 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **142** | 147 | <sub>Colombia</sub> |
-| 176 | [Victor Manuel Gonzalez Buitrago](https://github.com/Victorgonbu) <sub>&#64;Victorgonbu</sub> | **142** | 60 | <sub>Colombia</sub> |
+| 173 | [Victor Manuel Gonzalez Buitrago](https://github.com/Victorgonbu) <sub>&#64;Victorgonbu</sub> | **143** | 60 | <sub>Colombia</sub> |
+| 174 | [Johlver Jose Pardo](https://github.com/trainingLeader) <sub>&#64;trainingLeader</sub> | **142** | 431 | <sub>Bucaramanga Colombia</sub> |
+| 175 | [Sebastian Higuita Castañeda](https://github.com/enspdf) <sub>&#64;enspdf</sub> | **142** | 392 | <sub>Medellín - Colombia</sub> |
+| 176 | [Daniel Althviz Moré](https://github.com/dalthviz) <sub>&#64;dalthviz</sub> | **142** | 147 | <sub>Colombia</sub> |
 | 177 | [Geovanny Mesa](https://github.com/GAMG-94) <sub>&#64;GAMG-94</sub> | **141** | 45 | <sub>Bogotá - Colombia</sub> |
 | 178 | [Camilo Yate](https://github.com/CamiloYate09) <sub>&#64;CamiloYate09</sub> | **140** | 259 | <sub>Colombia</sub> |
 | 179 | [Stiven Mayorga](https://github.com/stivenhacker) <sub>&#64;stivenhacker</sub> | **140** | 133 | <sub>Colombia</sub> |
 | 180 | [Johan Hernandez](https://github.com/bithavoc) <sub>&#64;bithavoc</sub> | **140** | 99 | <sub>Medellin, Colombia</sub> |
-| 181 | [Oswaldo Castañeda](https://github.com/OzCastaneda) <sub>&#64;OzCastaneda</sub> | **140** | 14 | <sub>Bogota</sub> |
-| 182 | [Daniel Triana](https://github.com/danieltrianaa) <sub>&#64;danieltrianaa</sub> | **140** | 3 | <sub>Colombia</sub> |
-| 183 | [Diego Beltrán Pereira](https://github.com/DiegoBelPe) <sub>&#64;DiegoBelPe</sub> | **139** | 50 | <sub>Colombia</sub> |
-| 184 | [Emerson F Reyes A](https://github.com/152004E) <sub>&#64;152004E</sub> | **139** | 15 | <sub>Bogota</sub> |
+| 181 | [Emerson F Reyes A](https://github.com/152004E) <sub>&#64;152004E</sub> | **140** | 15 | <sub>Bogota</sub> |
+| 182 | [Oswaldo Castañeda](https://github.com/OzCastaneda) <sub>&#64;OzCastaneda</sub> | **140** | 14 | <sub>Bogota</sub> |
+| 183 | [Daniel Triana](https://github.com/danieltrianaa) <sub>&#64;danieltrianaa</sub> | **140** | 3 | <sub>Colombia</sub> |
+| 184 | [Diego Beltrán Pereira](https://github.com/DiegoBelPe) <sub>&#64;DiegoBelPe</sub> | **139** | 50 | <sub>Colombia</sub> |
 | 185 | [Angel Celis Botto](https://github.com/angelbotto) <sub>&#64;angelbotto</sub> | **138** | 13 | <sub>Colombia</sub> |
 | 186 | [Sebastian Sotomayor](https://github.com/SebasYe05) <sub>&#64;SebasYe05</sub> | **138** | 8 | <sub>Colombia</sub> |
 | 187 | [Mauricio Vásquez](https://github.com/mauriciovasquezbernal) <sub>&#64;mauriciovasquezbernal</sub> | **137** | 39 | <sub>Medellin - Colombia</sub> |

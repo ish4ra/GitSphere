@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -829,12 +829,12 @@
 | 195 | [Yevhenii Vaskivskyi](https://github.com/Vaskivskyi) <sub>&#64;Vaskivskyi</sub> | **39** | 19 | <sub>Ljubljana, Slovenia</sub> |
 | 196 | [Urban Cetinski](https://github.com/urbanc) <sub>&#64;urbanc</sub> | **39** | 9 | <sub>Slovenia</sub> |
 | 197 | [Mate Bestek, PhD](https://github.com/matebestek) <sub>&#64;matebestek</sub> | **38** | 155 | <sub>Ljubljana, Slovenia</sub> |
-| 198 | [Jan Berdajs](https://github.com/mrbrdo) <sub>&#64;mrbrdo</sub> | **37** | 115 | <sub>Ljubljana, Slovenia</sub> |
-| 199 | [Pierre Martin](https://github.com/hickscorp) <sub>&#64;hickscorp</sub> | **37** | 45 | <sub>Ljubljana, Slovenia</sub> |
-| 200 | [NANI](https://github.com/AndyTempel) <sub>&#64;AndyTempel</sub> | **37** | 37 | <sub>Slovenia</sub> |
-| 201 | [Primoz Cigler](https://github.com/primozcigler) <sub>&#64;primozcigler</sub> | **37** | 34 | <sub>Slovenia, EU</sub> |
-| 202 | [Gregor Leban](https://github.com/gregorleban) <sub>&#64;gregorleban</sub> | **37** | 16 | <sub>Slovenia</sub> |
-| 203 | [Sebastien M. LAIGNEL](https://github.com/SL-Mar) <sub>&#64;SL-Mar</sub> | **37** | 3 | <sub>Slovenia</sub> |
+| 198 | [Sebastien M. LAIGNEL](https://github.com/SL-Mar) <sub>&#64;SL-Mar</sub> | **38** | 3 | <sub>Slovenia</sub> |
+| 199 | [Jan Berdajs](https://github.com/mrbrdo) <sub>&#64;mrbrdo</sub> | **37** | 115 | <sub>Ljubljana, Slovenia</sub> |
+| 200 | [Pierre Martin](https://github.com/hickscorp) <sub>&#64;hickscorp</sub> | **37** | 45 | <sub>Ljubljana, Slovenia</sub> |
+| 201 | [NANI](https://github.com/AndyTempel) <sub>&#64;AndyTempel</sub> | **37** | 37 | <sub>Slovenia</sub> |
+| 202 | [Primoz Cigler](https://github.com/primozcigler) <sub>&#64;primozcigler</sub> | **37** | 34 | <sub>Slovenia, EU</sub> |
+| 203 | [Gregor Leban](https://github.com/gregorleban) <sub>&#64;gregorleban</sub> | **37** | 16 | <sub>Slovenia</sub> |
 | 204 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **36** | 71 | <sub>Ljubljana, Slovenia</sub> |
 | 205 | [Tim Thuma](https://github.com/tthuma1) <sub>&#64;tthuma1</sub> | **36** | 31 | <sub>Slovenia</sub> |
 | 206 | [Rok Dvojmoč](https://github.com/rdvojmoc) <sub>&#64;rdvojmoc</sub> | **36** | 10 | <sub>Slovenia</sub> |
@@ -961,7 +961,7 @@
 | 319 | [Marko](https://github.com/markop159) <sub>&#64;markop159</sub> | **25** | 5 | <sub>Slovenia</sub> |
 | 320 | [Gašper Grom](https://github.com/gaspergrom) <sub>&#64;gaspergrom</sub> | **25** | 1 | <sub>Ljubljana, Slovenia</sub> |
 | 321 | [Dejan Strancar](https://github.com/dejanstrancar) <sub>&#64;dejanstrancar</sub> | **24** | 49 | <sub>Slovenia</sub> |
-| 322 | [Domen Perko](https://github.com/perkzen) <sub>&#64;perkzen</sub> | **24** | 44 | <sub>Maribor, Slovenia</sub> |
+| 322 | [Domen Perko](https://github.com/perkzen) <sub>&#64;perkzen</sub> | **24** | 46 | <sub>Maribor, Slovenia</sub> |
 | 323 | [Matej Hočevar](https://github.com/matejhocevar) <sub>&#64;matejhocevar</sub> | **24** | 42 | <sub>Ljubljana, Slovenia</sub> |
 | 324 | [Tomaž Curk](https://github.com/tomazc) <sub>&#64;tomazc</sub> | **24** | 23 | <sub>Slovenia</sub> |
 | 325 | [Matic Kukovec](https://github.com/matkuki) <sub>&#64;matkuki</sub> | **24** | 13 | <sub>Slovenia</sub> |

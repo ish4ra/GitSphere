@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1039,10 +1039,10 @@
 | 397 | [Josh Sunnex](https://github.com/Josh5) <sub>&#64;Josh5</sub> | **82** | 152 | <sub>New Zealand</sub> |
 | 398 | [Rowan Savage](https://github.com/ro-savage) <sub>&#64;ro-savage</sub> | **82** | 124 | <sub>New Zealand</sub> |
 | 399 | [Patrick van der Velde](https://github.com/pvandervelde) <sub>&#64;pvandervelde</sub> | **82** | 97 | <sub>New Zealand</sub> |
-| 400 | [Sangho Na](https://github.com/microamp) <sub>&#64;microamp</sub> | **82** | 95 | <sub>Auckland, New Zealand</sub> |
-| 401 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **82** | 77 | <sub>New Zealand</sub> |
-| 402 | [Connor](https://github.com/vectrixdevelops) <sub>&#64;vectrixdevelops</sub> | **82** | 17 | <sub>New Zealand</sub> |
-| 403 | [Malcolm Fell](https://github.com/emarref) <sub>&#64;emarref</sub> | **82** | 0 | <sub>Auckland</sub> |
+| 400 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **82** | 77 | <sub>New Zealand</sub> |
+| 401 | [Connor](https://github.com/vectrixdevelops) <sub>&#64;vectrixdevelops</sub> | **82** | 17 | <sub>New Zealand</sub> |
+| 402 | [Malcolm Fell](https://github.com/emarref) <sub>&#64;emarref</sub> | **82** | 0 | <sub>Auckland</sub> |
+| 403 | [Sangho Na](https://github.com/microamp) <sub>&#64;microamp</sub> | **81** | 95 | <sub>Auckland, New Zealand</sub> |
 | 404 | [Ethan](https://github.com/Skelmis) <sub>&#64;Skelmis</sub> | **81** | 68 | <sub>New Zealand</sub> |
 | 405 | [Neon22](https://github.com/Neon22) <sub>&#64;Neon22</sub> | **81** | 62 | <sub>New Zealand</sub> |
 | 406 | [Adam Reis](https://github.com/adamreisnz) <sub>&#64;adamreisnz</sub> | **81** | 16 | <sub>Tauranga, New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,803 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 1,831 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

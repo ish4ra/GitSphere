@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Elmnik"><img src="https://avatars.githubusercontent.com/u/33378750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elmnik"><b>Elmer Aguilar</b></a><br><sub>&#64;Elmnik</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">10</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -1038,9 +1038,9 @@
 | 396 | [Denis Omar Amador Salazar](https://github.com/denisamador24) <sub>&#64;denisamador24</sub> | **7** | 44 | <sub>Moyogalpa, Nicaragua</sub> |
 | 397 | [Allan Ramirez](https://github.com/ahrherrera) <sub>&#64;ahrherrera</sub> | **7** | 40 | <sub>Managua, Nicaragua</sub> |
 | 398 | [Bayardo Rivas - Linux SysAdmin](https://github.com/bayardorivas) <sub>&#64;bayardorivas</sub> | **7** | 35 | <sub>Nicaragua</sub> |
-| 399 | [Patrick Solis](https://github.com/Patrick-beep-ui) <sub>&#64;Patrick-beep-ui</sub> | **7** | 34 | <sub>Masaya, Nicaragua</sub> |
-| 400 | [Salvador real](https://github.com/srealmoreno) <sub>&#64;srealmoreno</sub> | **7** | 34 | <sub>Nicaragua</sub> |
-| 401 | [Luis Felipe CE](https://github.com/Lu1815) <sub>&#64;Lu1815</sub> | **7** | 33 | <sub>Managua, Nicaragua</sub> |
+| 399 | [Patrick Solis](https://github.com/Patrick-beep-ui) <sub>&#64;Patrick-beep-ui</sub> | **7** | 35 | <sub>Masaya, Nicaragua</sub> |
+| 400 | [Luis Felipe CE](https://github.com/Lu1815) <sub>&#64;Lu1815</sub> | **7** | 34 | <sub>Managua, Nicaragua</sub> |
+| 401 | [Salvador real](https://github.com/srealmoreno) <sub>&#64;srealmoreno</sub> | **7** | 34 | <sub>Nicaragua</sub> |
 | 402 | [Yader Oneall Campbell](https://github.com/Yader1) <sub>&#64;Yader1</sub> | **7** | 33 | <sub>Nicaragua, Managua</sub> |
 | 403 | [Josue Campos](https://github.com/camposAaron) <sub>&#64;camposAaron</sub> | **7** | 28 | <sub>Managua, Nicaragua</sub> |
 | 404 | [Geovanny Sandino](https://github.com/GioX-16) <sub>&#64;GioX-16</sub> | **7** | 27 | <sub>Nicaragua</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,566 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 0 of 112 in round 1.
+- **Location discovery:** term 2 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/IvanDrokin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IvanDrokin/torch-conv-kan"><b>IvanDrokin/torch-conv-kan</b></a><br><sub>This project is dedicated to the implementation and research of Kolmogorov-Arnold convolutional networks. The repositor…</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -766,8 +766,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 44 in round 1.
+- 97 multi-repository owners are queued for expansion.
+- **Location discovery:** term 13 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

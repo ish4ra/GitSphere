@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:9b3d1235"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Luxembourg","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T03:34:38Z","2026-11-23T12:46:09Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2017-04-27T18:23:05Z","2022-02-09T03:34:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:23:04Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:46:09.394Z","stats":{"splits":29,"leaves":27,"pages":85}},
+"active": {"term":"Luxembourg","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T18:23:05Z","2022-02-09T03:34:37Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:23:04Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:46:09.394Z","stats":{"splits":29,"leaves":28,"pages":91}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":114,"pages":85,"accounts":3162},
+"stats": {"requests":120,"pages":91,"accounts":3444},
 "updatedAt": "2026-11-23T12:46:09.394Z"
 }

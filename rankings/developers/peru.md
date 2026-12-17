@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">31</td>
-<td><sub>Perú</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/rafnixg"><img src="https://avatars.githubusercontent.com/u/10915285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafnixg"><b>Rafnix Guzman</b></a><br><sub>&#64;rafnixg</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">104</td>
 <td><sub>Lima, Perú</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">31</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/JuanAlva"><img src="https://avatars.githubusercontent.com/u/73912276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanAlva"><b>Juan Esteban Alva Mejía</b></a><br><sub>&#64;JuanAlva</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">59</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -931,16 +931,16 @@
 | 289 | [Lou Alcalá](https://github.com/xzitlou) <sub>&#64;xzitlou</sub> | **42** | 11 | <sub>Peru</sub> |
 | 290 | [Felipe Chang](https://github.com/adefesioso) <sub>&#64;adefesioso</sub> | **42** | 3 | <sub>Lima, Peru.</sub> |
 | 291 | [Clayder Gonzalez](https://github.com/claydergc) <sub>&#64;claydergc</sub> | **41** | 44 | <sub>Peru</sub> |
-| 292 | [Marwin Steiner](https://github.com/marwinsteiner) <sub>&#64;marwinsteiner</sub> | **40** | 81 | <sub>The deepest, darkest Peru</sub> |
-| 293 | [Gustavo Quino](https://github.com/gquinodeveloper) <sub>&#64;gquinodeveloper</sub> | **40** | 73 | <sub>Lima - Perú</sub> |
-| 294 | [Jhon Roly](https://github.com/jhonrolyol) <sub>&#64;jhonrolyol</sub> | **40** | 65 | <sub>Ayacucho, Peru</sub> |
-| 295 | [Piero Lescano](https://github.com/piero-vic) <sub>&#64;piero-vic</sub> | **40** | 27 | <sub>Lima, Peru</sub> |
-| 296 | [Zig Mandel](https://github.com/zmandel) <sub>&#64;zmandel</sub> | **40** | 17 | <sub>Peru</sub> |
-| 297 | [Gabriel Ojitos Landa](https://github.com/ojitoslanda) <sub>&#64;ojitoslanda</sub> | **40** | 12 | <sub>Peru</sub> |
-| 298 | [Javier Ayala Rojas](https://github.com/javierayalar) <sub>&#64;javierayalar</sub> | **40** | 10 | <sub>Lima, Peru</sub> |
-| 299 | [Rody Uzuriaga](https://github.com/rodyuzuriaga) <sub>&#64;rodyuzuriaga</sub> | **40** | 0 | <sub>Perú</sub> |
-| 300 | [Maribel Maza](https://github.com/mysticBel) <sub>&#64;mysticBel</sub> | **39** | 126 | <sub>Lima, Peru</sub> |
-| 301 | [Edwin HC](https://github.com/edwinrhc) <sub>&#64;edwinrhc</sub> | **39** | 90 | <sub>Lima,Peru</sub> |
+| 292 | [Gustavo Quino](https://github.com/gquinodeveloper) <sub>&#64;gquinodeveloper</sub> | **40** | 73 | <sub>Lima - Perú</sub> |
+| 293 | [Jhon Roly](https://github.com/jhonrolyol) <sub>&#64;jhonrolyol</sub> | **40** | 65 | <sub>Ayacucho, Peru</sub> |
+| 294 | [Piero Lescano](https://github.com/piero-vic) <sub>&#64;piero-vic</sub> | **40** | 27 | <sub>Lima, Peru</sub> |
+| 295 | [Zig Mandel](https://github.com/zmandel) <sub>&#64;zmandel</sub> | **40** | 17 | <sub>Peru</sub> |
+| 296 | [Gabriel Ojitos Landa](https://github.com/ojitoslanda) <sub>&#64;ojitoslanda</sub> | **40** | 12 | <sub>Peru</sub> |
+| 297 | [Javier Ayala Rojas](https://github.com/javierayalar) <sub>&#64;javierayalar</sub> | **40** | 10 | <sub>Lima, Peru</sub> |
+| 298 | [Rody Uzuriaga](https://github.com/rodyuzuriaga) <sub>&#64;rodyuzuriaga</sub> | **40** | 0 | <sub>Perú</sub> |
+| 299 | [Maribel Maza](https://github.com/mysticBel) <sub>&#64;mysticBel</sub> | **39** | 126 | <sub>Lima, Peru</sub> |
+| 300 | [Edwin HC](https://github.com/edwinrhc) <sub>&#64;edwinrhc</sub> | **39** | 90 | <sub>Lima,Peru</sub> |
+| 301 | [Marwin Steiner](https://github.com/marwinsteiner) <sub>&#64;marwinsteiner</sub> | **39** | 82 | <sub>The deepest, darkest Peru</sub> |
 | 302 | [rcrd](https://github.com/rqbazan) <sub>&#64;rqbazan</sub> | **39** | 78 | <sub>Peru</sub> |
 | 303 | [Kevin Quispe Aquise](https://github.com/Kevincarlosqa) <sub>&#64;Kevincarlosqa</sub> | **39** | 61 | <sub>Arequipa - Peru</sub> |
 | 304 | [Peter Montalvo Garcia](https://github.com/PeterTXS09) <sub>&#64;PeterTXS09</sub> | **39** | 60 | <sub>Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,792 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,801 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tednoob17"><b>Tedsig42</b></a><br><sub>&#64;Tednoob17</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">289</td>
 <td><sub>Cotonou</sub></td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/Arix-ALIMAGNIDOKPO"><img src="https://avatars.githubusercontent.com/u/127417709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arix-ALIMAGNIDOKPO"><b>ALIMAGNIDOKPO Arix</b></a><br><sub>&#64;Arix-ALIMAGNIDOKPO</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>

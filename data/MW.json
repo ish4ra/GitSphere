@@ -5,7 +5,7 @@
 "country": {"code":"MW","name":"Malawi","slug":"malawi"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDcyMzg2MDI=","name":"anigrab","nameWithOwner":"ngomile/anigrab","url":"https://github.com/ngomile/anigrab","description":"Anime downloader that is fast and efficient","stars":135,"forks":24,"primaryLanguage":"JavaScript","license":{"spdxId":"Unlicense"},"createdAt":"2020-03-14T08:21:05Z","pushedAt":"2025-02-17T07:08:16Z","archived":false,"owner":{"login":"ngomile","name":"Noel Gomile","type":"User","url":"https://github.com/ngomile","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTI2MjgzODg=","name":"zerocell","nameWithOwner":"creditdatamw/zerocell","url":"https://github.com/creditdatamw/zerocell","description":"Simple, efficient Excel to POJO library for Java","stars":83,"forks":26,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-11-30T15:35:00Z","pushedAt":"2024-12-12T12:31:05Z","archived":false,"owner":{"login":"creditdatamw","name":"Credit Data CRB","type":"Organization","url":"https://github.com/creditdatamw","location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOU07G-g","name":"StudyFlow","nameWithOwner":"lawreay/StudyFlow","url":"https://github.com/lawreay/StudyFlow","description":"StudyFlow is an interactive learning platform that transforms studying into a game experience. Students answer educational questions, earn experience points (X…","stars":9,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2026-09-30T11:06:01Z","pushedAt":"2026-10-08T14:18:07Z","archived":false,"owner":{"login":"lawreay","name":"LAWRENCE PHUKA CHIKAPA","type":"User","url":"https://github.com/lawreay","location":"Ntcheu Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOHT6Xrw","name":"mw_covid_tracker","nameWithOwner":"StevenKamwaza/mw_covid_tracker","url":"https://github.com/StevenKamwaza/mw_covid_tracker","description":"This is a Covid Cases Tracker Web app , with Malawi cases as priority .......coontact stevenkamwaza@gmail.. for more info","stars":9,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-2.0"},"createdAt":"2022-05-10T10:06:11Z","pushedAt":"2023-03-31T05:12:52Z","archived":false,"owner":{"login":"StevenKamwaza","name":"Steven Kamwaza","type":"User","url":"https://github.com/StevenKamwaza","location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "fab88ddf33ec23e1",
-"updatedAt": "2026-12-17T16:20:31.834Z",
+"contentHash": "88959e1d80129b07",
+"updatedAt": "2026-12-17T19:44:23.866Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-17T16:20:31.834Z"
+"generatedAt": "2026-12-17T19:44:23.866Z"
 }

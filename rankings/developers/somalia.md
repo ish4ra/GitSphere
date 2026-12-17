@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 263</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1624,18 +1624,18 @@
 | 966 | [Axmed Cali](https://github.com/axmed84) <sub>&#64;axmed84</sub> | **0** | 26 | <sub>Somalia</sub> |
 | 967 | [Ibrahim Ahmed Hassan](https://github.com/ibrahimcowke) <sub>&#64;ibrahimcowke</sub> | **0** | 25 | <sub>SOMALIA</sub> |
 | 968 | [My Name : Abdikaafi Mohamed](https://github.com/abdikaafi452) <sub>&#64;abdikaafi452</sub> | **0** | 24 | <sub>Somali Banaadir</sub> |
-| 969 | [Eng ismail abdulkadir](https://github.com/engismailabdulkadir) <sub>&#64;engismailabdulkadir</sub> | **0** | 23 | <sub>somalia</sub> |
-| 970 | [Aliya yusuf](https://github.com/Skydark09) <sub>&#64;Skydark09</sub> | **0** | 23 | <sub>Somalia</sub> |
-| 971 | [Shariif Abdirahmaan](https://github.com/SuldaaAhmed) <sub>&#64;SuldaaAhmed</sub> | **0** | 23 | <sub>Mogadishu-Somalia</sub> |
-| 972 | [Ahmed&#95;abdi](https://github.com/Ahmett23) <sub>&#64;Ahmett23</sub> | **0** | 22 | <sub>Somali</sub> |
-| 973 | [Updulpaari Mohamed](https://github.com/updmoh) <sub>&#64;updmoh</sub> | **0** | 22 | <sub>Somalia</sub> |
-| 974 | [Zack Snyder](https://github.com/zackwork) <sub>&#64;zackwork</sub> | **0** | 22 | <sub>Bosaso, Somalia</sub> |
-| 975 | [abdirahman](https://github.com/abdirahman1104) <sub>&#64;abdirahman1104</sub> | **0** | 21 | <sub>Galkaio,Puntland,Somalia</sub> |
-| 976 | [Faiza Haaji Mohamoud](https://github.com/BellaMohamoud) <sub>&#64;BellaMohamoud</sub> | **0** | 21 | <sub>Somalia</sub> |
-| 977 | [faaisa said osmaan](https://github.com/faaizo2024) <sub>&#64;faaizo2024</sub> | **0** | 21 | <sub>SOMALIA</sub> |
-| 978 | [Abdullahi Abdirizak Yusuf](https://github.com/zallaqa) <sub>&#64;zallaqa</sub> | **0** | 21 | <sub>Somalia</sub> |
-| 979 | [AJ](https://github.com/Ahmet-J) <sub>&#64;Ahmet-J</sub> | **0** | 20 | <sub>Hargeisa Maroodi &#96;jeex Somalia</sub> |
-| 980 | [The Legend Azhar](https://github.com/azharSaiph) <sub>&#64;azharSaiph</sub> | **0** | 20 | <sub>Mogadishu Somalia</sub> |
+| 969 | [The Legend Azhar](https://github.com/azharSaiph) <sub>&#64;azharSaiph</sub> | **0** | 23 | <sub>Mogadishu Somalia</sub> |
+| 970 | [Eng ismail abdulkadir](https://github.com/engismailabdulkadir) <sub>&#64;engismailabdulkadir</sub> | **0** | 23 | <sub>somalia</sub> |
+| 971 | [Aliya yusuf](https://github.com/Skydark09) <sub>&#64;Skydark09</sub> | **0** | 23 | <sub>Somalia</sub> |
+| 972 | [Shariif Abdirahmaan](https://github.com/SuldaaAhmed) <sub>&#64;SuldaaAhmed</sub> | **0** | 23 | <sub>Mogadishu-Somalia</sub> |
+| 973 | [Ahmed&#95;abdi](https://github.com/Ahmett23) <sub>&#64;Ahmett23</sub> | **0** | 22 | <sub>Somali</sub> |
+| 974 | [Updulpaari Mohamed](https://github.com/updmoh) <sub>&#64;updmoh</sub> | **0** | 22 | <sub>Somalia</sub> |
+| 975 | [Zack Snyder](https://github.com/zackwork) <sub>&#64;zackwork</sub> | **0** | 22 | <sub>Bosaso, Somalia</sub> |
+| 976 | [abdirahman](https://github.com/abdirahman1104) <sub>&#64;abdirahman1104</sub> | **0** | 21 | <sub>Galkaio,Puntland,Somalia</sub> |
+| 977 | [Faiza Haaji Mohamoud](https://github.com/BellaMohamoud) <sub>&#64;BellaMohamoud</sub> | **0** | 21 | <sub>Somalia</sub> |
+| 978 | [faaisa said osmaan](https://github.com/faaizo2024) <sub>&#64;faaizo2024</sub> | **0** | 21 | <sub>SOMALIA</sub> |
+| 979 | [Abdullahi Abdirizak Yusuf](https://github.com/zallaqa) <sub>&#64;zallaqa</sub> | **0** | 21 | <sub>Somalia</sub> |
+| 980 | [AJ](https://github.com/Ahmet-J) <sub>&#64;Ahmet-J</sub> | **0** | 20 | <sub>Hargeisa Maroodi &#96;jeex Somalia</sub> |
 | 981 | [beeldaaje-maahir](https://github.com/Beeldaajemaahir) <sub>&#64;Beeldaajemaahir</sub> | **0** | 20 | <sub>somalia</sub> |
 | 982 | [Luqmaan Abdi Husein](https://github.com/Luqmaan252) <sub>&#64;Luqmaan252</sub> | **0** | 20 | <sub>Mogadishu,Somalia</sub> |
 | 983 | [Mohamed Abdulahi](https://github.com/abdulahim294-ai) <sub>&#64;abdulahim294-ai</sub> | **0** | 19 | <sub>Somali</sub> |

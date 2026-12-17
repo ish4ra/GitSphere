@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -766,11 +766,11 @@
 | 132 | [Luis Gómez](https://github.com/luisjedev) <sub>&#64;luisjedev</sub> | **17** | 36 | <sub>Granada</sub> |
 | 133 | [Alberto Chaparro](https://github.com/achaparro) <sub>&#64;achaparro</sub> | **17** | 23 | <sub>Granada</sub> |
 | 134 | [Sergio Vela](https://github.com/sergiovp) <sub>&#64;sergiovp</sub> | **17** | 22 | <sub>Granada</sub> |
-| 135 | [Alberto](https://github.com/AlArgente) <sub>&#64;AlArgente</sub> | **17** | 21 | <sub>Granada</sub> |
-| 136 | [Guillermo Gómez](https://github.com/guillermogotre) <sub>&#64;guillermogotre</sub> | **17** | 13 | <sub>Granada</sub> |
-| 137 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **17** | 9 | <sub>Granada</sub> |
-| 138 | [Sergio Fernández](https://github.com/sergioffdez) <sub>&#64;sergioffdez</sub> | **17** | 8 | <sub>Granada</sub> |
-| 139 | [Javier Cantón](https://github.com/javicanton) <sub>&#64;javicanton</sub> | **16** | 66 | <sub>Granada</sub> |
+| 135 | [Guillermo Gómez](https://github.com/guillermogotre) <sub>&#64;guillermogotre</sub> | **17** | 13 | <sub>Granada</sub> |
+| 136 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **17** | 9 | <sub>Granada</sub> |
+| 137 | [Sergio Fernández](https://github.com/sergioffdez) <sub>&#64;sergioffdez</sub> | **17** | 8 | <sub>Granada</sub> |
+| 138 | [Javier Cantón](https://github.com/javicanton) <sub>&#64;javicanton</sub> | **16** | 66 | <sub>Granada</sub> |
+| 139 | [Alberto](https://github.com/AlArgente) <sub>&#64;AlArgente</sub> | **16** | 21 | <sub>Granada</sub> |
 | 140 | [Ángel Oreste](https://github.com/alpargatagazer) <sub>&#64;alpargatagazer</sub> | **16** | 16 | <sub>Granada</sub> |
 | 141 | [Javier Bueno López](https://github.com/JaviBL8) <sub>&#64;JaviBL8</sub> | **16** | 16 | <sub>Granada</sub> |
 | 142 | [Pablo Torres](https://github.com/pablotr9) <sub>&#64;pablotr9</sub> | **16** | 16 | <sub>Granada</sub> |
@@ -1246,8 +1246,8 @@
 | 596 | [Alex Rodríguez](https://github.com/alexrodriguezlop) <sub>&#64;alexrodriguezlop</sub> | **3** | 26 | <sub>Granada</sub> |
 | 597 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **3** | 26 | <sub>Granada</sub> |
 | 598 | [David Martinez Diaz](https://github.com/Duva-01) <sub>&#64;Duva-01</sub> | **3** | 23 | <sub>Granada</sub> |
-| 599 | [Kalandras](https://github.com/raulgarfer) <sub>&#64;raulgarfer</sub> | **3** | 22 | <sub>Granada</sub> |
-| 600 | [Vicenç Moratinos](https://github.com/vimobo) <sub>&#64;vimobo</sub> | **3** | 22 | <sub>Granada</sub> |
+| 599 | [Vicenç Moratinos](https://github.com/vimobo) <sub>&#64;vimobo</sub> | **3** | 23 | <sub>Granada</sub> |
+| 600 | [Kalandras](https://github.com/raulgarfer) <sub>&#64;raulgarfer</sub> | **3** | 22 | <sub>Granada</sub> |
 | 601 | [luispdd](https://github.com/luispdd) <sub>&#64;luispdd</sub> | **3** | 20 | <sub>Granada</sub> |
 | 602 | [Nicolás Leal](https://github.com/nicolassso) <sub>&#64;nicolassso</sub> | **3** | 20 | <sub>Granada</sub> |
 | 603 | [juanmi](https://github.com/juanmi-gh) <sub>&#64;juanmi-gh</sub> | **3** | 18 | <sub>Granada</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,11 +752,11 @@
 | 118 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **60** | 78 | <sub>San José de Mayo, Uruguay</sub> |
 | 119 | [Santiago](https://github.com/santiagofm) <sub>&#64;santiagofm</sub> | **60** | 25 | <sub>Uruguay</sub> |
 | 120 | [rbg](https://github.com/ricardoGrando) <sub>&#64;ricardoGrando</sub> | **57** | 67 | <sub>Rivera, Uruguay</sub> |
-| 121 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **57** | 48 | <sub>Montevideo, Uruguay.</sub> |
-| 122 | [Luis Felipe Dominguez Vega](https://github.com/lfdominguez) <sub>&#64;lfdominguez</sub> | **56** | 122 | <sub>Uruguay</sub> |
-| 123 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 75 | <sub>Montevideo, Uruguay</sub> |
-| 124 | [Gabriel Roldán](https://github.com/luisgabrielroldan) <sub>&#64;luisgabrielroldan</sub> | **56** | 68 | <sub>Uruguay</sub> |
-| 125 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
+| 121 | [Luis Felipe Dominguez Vega](https://github.com/lfdominguez) <sub>&#64;lfdominguez</sub> | **56** | 122 | <sub>Uruguay</sub> |
+| 122 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 75 | <sub>Montevideo, Uruguay</sub> |
+| 123 | [Gabriel Roldán](https://github.com/luisgabrielroldan) <sub>&#64;luisgabrielroldan</sub> | **56** | 68 | <sub>Uruguay</sub> |
+| 124 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
+| 125 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **56** | 49 | <sub>Montevideo, Uruguay.</sub> |
 | 126 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
 | 127 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **55** | 86 | <sub>Montevideo, Uruguay</sub> |
 | 128 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 83 | <sub>Uruguay</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1074,7 +1074,7 @@
 | 432 | [Omar Zaghlouleh](https://github.com/OmarZaghlouleh) <sub>&#64;OmarZaghlouleh</sub> | **6** | 32 | <sub>Damascus, Syria</sub> |
 | 433 | [Abdulkader Shanbour](https://github.com/abd-shan) <sub>&#64;abd-shan</sub> | **6** | 30 | <sub>Damascus,Syria</sub> |
 | 434 | [Abdulrahman Hallak](https://github.com/AbdulrahmanHallak) <sub>&#64;AbdulrahmanHallak</sub> | **6** | 30 | <sub>Syria</sub> |
-| 435 | [Mohammed](https://github.com/Ammourie) <sub>&#64;Ammourie</sub> | **6** | 27 | <sub>Syria</sub> |
+| 435 | [Mohammed](https://github.com/Ammourie) <sub>&#64;Ammourie</sub> | **6** | 28 | <sub>Syria</sub> |
 | 436 | [Anas Hamo](https://github.com/Anas-Hamo23) <sub>&#64;Anas-Hamo23</sub> | **6** | 25 | <sub>Syria, Aleppo</sub> |
 | 437 | [Majd Al-Shsalabi](https://github.com/majd-alshalabi) <sub>&#64;majd-alshalabi</sub> | **6** | 25 | <sub>Syria</sub> |
 | 438 | [saad-alabyad](https://github.com/saad-alabyad78) <sub>&#64;saad-alabyad78</sub> | **6** | 25 | <sub>Damascus , Syria</sub> |

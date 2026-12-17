@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 565</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 565</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/wubianxiaoxian"><img src="https://avatars.githubusercontent.com/u/13504846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wubianxiaoxian"><b>KaifengSun</b></a><br><sub>&#64;wubianxiaoxian</sub></td>
 <td align="right"><b>80</b></td>
-<td align="right">0</td>
+<td align="right">112</td>
 <td><sub>Guang Dong</sub></td>
 </tr>
 <tr>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/dofera"><img src="https://avatars.githubusercontent.com/u/60768559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofera"><b>Dofera</b></a><br><sub>&#64;dofera</sub></td>
+<td><a href="https://github.com/witnessai"><img src="https://avatars.githubusercontent.com/u/8973603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/witnessai"><b>Scott</b></a><br><sub>&#64;witnessai</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">0</td>
-<td><sub>Pandala</sub></td>
+<td align="right">10</td>
+<td><sub>Guang Dong</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/witnessai"><img src="https://avatars.githubusercontent.com/u/8973603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/witnessai"><b>Scott</b></a><br><sub>&#64;witnessai</sub></td>
+<td><a href="https://github.com/dofera"><img src="https://avatars.githubusercontent.com/u/60768559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofera"><b>Dofera</b></a><br><sub>&#64;dofera</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">0</td>
-<td><sub>Guang Dong</sub></td>
+<td align="right">5</td>
+<td><sub>Pandala</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -159,14 +159,14 @@
 <td align="right">20</td>
 <td><a href="https://github.com/AmbitiousJun"><img src="https://avatars.githubusercontent.com/u/82942584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmbitiousJun"><b>小陈</b></a><br><sub>&#64;AmbitiousJun</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">0</td>
+<td align="right">37</td>
 <td><sub>Guang Dong</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/zhuchangwu"><img src="https://avatars.githubusercontent.com/u/45703210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhuchangwu"><b>赐我白日梦</b></a><br><sub>&#64;zhuchangwu</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">0</td>
+<td align="right">24</td>
 <td><sub>Shan Dong Province</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"PG","name":"Papua New Guinea","slug":"papua-new-guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":61,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":47,"terms":68,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":61,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":50,"terms":68,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORg9B_w","name":"gold-pro-scalper","nameWithOwner":"n30dyn4m1c/gold-pro-scalper","url":"https://github.com/n30dyn4m1c/gold-pro-scalper","description":"MetaTrader 5 gold (XAUUSD) M1 mean-reversion scalpers — Z-Score entries, cost-aware TickRobust variant, and dual MR + breakout EA","stars":39,"forks":12,"primaryLanguage":"MQL5","license":{"spdxId":"MIT"},"createdAt":"2026-03-07T17:06:13Z","pushedAt":"2026-08-06T11:00:51Z","archived":false,"owner":{"login":"n30dyn4m1c","name":"Neo Malesa","type":"User","url":"https://github.com/n30dyn4m1c","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOM0Ym5g","name":"crt-turtlesoup-ea","nameWithOwner":"n30dyn4m1c/crt-turtlesoup-ea","url":"https://github.com/n30dyn4m1c/crt-turtlesoup-ea","description":"MetaTrader 5 Expert Advisors for Candle Range Theory Turtle Soup alerts across M15–Monthly timeframes","stars":29,"forks":5,"primaryLanguage":"MQL5","license":{"spdxId":"MIT"},"createdAt":"2024-09-20T04:22:46Z","pushedAt":"2026-08-06T10:55:08Z","archived":false,"owner":{"login":"n30dyn4m1c","name":"Neo Malesa","type":"User","url":"https://github.com/n30dyn4m1c","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQFlokQ","name":"nictauas","nameWithOwner":"Emperor011/nictauas","url":"https://github.com/Emperor011/nictauas","description":"geojson files","stars":1,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2025-10-20T04:59:27Z","pushedAt":"2025-11-19T05:32:31Z","archived":false,"owner":{"login":"Emperor011","name":"Emperor0ii","type":"User","url":"https://github.com/Emperor011","location":"Port Moresby,PNG","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOOlX-2w","name":"SnakeGame","nameWithOwner":"EzraMulaga/SnakeGame","url":"https://github.com/EzraMulaga/SnakeGame","description":null,"stars":1,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2025-05-06T12:02:55Z","pushedAt":"2025-05-06T12:57:57Z","archived":false,"owner":{"login":"EzraMulaga","name":"Ezra Mulaga","type":"User","url":"https://github.com/EzraMulaga","location":"Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "4042950056516dfc",
-"updatedAt": "2026-12-17T19:06:23.243Z",
+"contentHash": "b623f9e2b7ca78b4",
+"updatedAt": "2026-12-17T19:44:23.866Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-17T19:06:23.243Z"
+"generatedAt": "2026-12-17T19:44:23.866Z"
 }

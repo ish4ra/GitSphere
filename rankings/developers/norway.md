@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -942,8 +942,8 @@
 | 300 | [Alex Brasetvik](https://github.com/alexbrasetvik) <sub>&#64;alexbrasetvik</sub> | **139** | 40 | <sub>Oslo</sub> |
 | 301 | [Bryant Rotich](https://github.com/bryantrotich) <sub>&#64;bryantrotich</sub> | **139** | 21 | <sub>Oslo, Norway</sub> |
 | 302 | [Carl-Erik Kopseng](https://github.com/fatso83) <sub>&#64;fatso83</sub> | **138** | 234 | <sub>Oslo, Norway</sub> |
-| 303 | [Adrian L Lange](https://github.com/p3lim) <sub>&#64;p3lim</sub> | **138** | 82 | <sub>Norway</sub> |
-| 304 | [Christian Vaagland Tellnes](https://github.com/tellnes) <sub>&#64;tellnes</sub> | **137** | 173 | <sub>Trondheim, Norway</sub> |
+| 303 | [Christian Vaagland Tellnes](https://github.com/tellnes) <sub>&#64;tellnes</sub> | **138** | 173 | <sub>Trondheim, Norway</sub> |
+| 304 | [Adrian L Lange](https://github.com/p3lim) <sub>&#64;p3lim</sub> | **138** | 82 | <sub>Norway</sub> |
 | 305 | [Roberth Strand](https://github.com/roberthstrand) <sub>&#64;roberthstrand</sub> | **137** | 84 | <sub>Norway</sub> |
 | 306 | [Cihat Köse](https://github.com/cihat-kose) <sub>&#64;cihat-kose</sub> | **137** | 48 | <sub>Trondheim, Trøndelag, Norway</sub> |
 | 307 | [Martin Rechsteiner](https://github.com/rechsteiner) <sub>&#64;rechsteiner</sub> | **137** | 15 | <sub>Bergen, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,807 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,833 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,143 +584,143 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/SmsNica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmsNica/pdu"><b>SmsNica/pdu</b></a> <sub>archived</sub><br><sub>Protocol data unit converter</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">8</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/michaelnic505.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelnic505/Proyecto-Lyra-ERP-Completo-"><b>michaelnic505/Proyecto-Lyra-ERP-Completo-</b></a><br><sub>ERP con java nativo en arquitectura de 3 capas</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/SeqLaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeqLaz/vocalpoint-qfield-plugin"><b>SeqLaz/vocalpoint-qfield-plugin</b></a><br><sub>This is a plugin for do quick notes by taking the advantage of the vocal text recognition</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/cacao-accounting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacao-accounting/cacao-accounting"><b>cacao-accounting/cacao-accounting</b></a><br><sub>Solución contable para la gestión de Cuentas por Cobrar, Cuentas por Cobrar, Inventario, Tesorería y Contabilidad Gener…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/NathanDraco22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NathanDraco22/zaptools-python"><b>NathanDraco22/zaptools-python</b></a><br><sub>Event-Driven websocket management</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/MintFerret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MintFerret/pulp-offline"><b>MintFerret/pulp-offline</b></a><br><sub>An web editor for projects made with Pulp for offline use</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/SaulBurgos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaulBurgos/angular-responsive-hotspot-creator"><b>SaulBurgos/angular-responsive-hotspot-creator</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/simonegli8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonegli8/MonoTools"><b>simonegli8/MonoTools</b></a><br><sub>MonoTools for VisualStudio. Includes debugger, XBuild, pdb2mdb &amp; MoMA integration. The debugger is a improved fork of M…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/wpnicaragua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wpnicaragua/presentaciones"><b>wpnicaragua/presentaciones</b></a><br><sub>Presentaciones de la comunidad WP Nicaragua</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/donmanueldev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donmanueldev/ninja.nvim"><b>donmanueldev/ninja.nvim</b></a><br><sub>:rocket:</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/JezerM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JezerM/portfolio"><b>JezerM/portfolio</b></a><br><sub>My portfolio</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/CrisLottz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrisLottz/CoreAsset-InventoryManagement-headless-api"><b>CrisLottz/CoreAsset-InventoryManagement-headless-api</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/donmanueldev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donmanueldev/nativephp-charts"><b>donmanueldev/nativephp-charts</b></a><br><sub>NativePHP Charts</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/LuiisDev21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuiisDev21/GeoFaker"><b>LuiisDev21/GeoFaker</b></a><br><sub>A Python library that provides real, geocodable addresses from public datasets.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/franccesco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franccesco/flask-heroku-example"><b>franccesco/flask-heroku-example</b></a><br><sub>Example repository to deploy an Flask project to Heroku</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">86</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/slzno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slzno/wickedblocks"><b>slzno/wickedblocks</b></a><br><sub>WICKEDBLOCKS are a growing collection of more than 120 layout blocks and components built with Tailwind CSS V2 ready to…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/soymichelt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichelt/youtube-videos"><b>soymichelt/youtube-videos</b></a><br><sub>Programming Exercises for YouTube Channel</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AgileShift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgileShift/erpnext_nextcloud"><b>AgileShift/erpnext&#95;nextcloud</b></a><br><sub>CardDav Integration with NextCloud for ERPNext</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/nadirss14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirss14/url-repo"><b>nadirss14/url-repo</b></a><br><sub>Lista diferentes URLs de sitios que nos ayudan en el desarrollo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/marcosjom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosjom/lib-nixtla-audio"><b>marcosjom/lib-nixtla-audio</b></a><br><sub>C library for AVFAudio, OpenAL and OpenSL abstraction. Play and capture audio on iOS, Android, BB10, Windows, Linux, Ma…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/simonegli8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonegli8/xamlimageconverter"><b>simonegli8/xamlimageconverter</b></a><br><sub>A tool for ASP.NET to convert XAML, SVG, Photoshop &amp; Html files to images, PDF, animated gifs and html image maps.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -739,24 +739,24 @@
 | No language detected | 7 | ███▎ | 121 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
 | Dart | 5 | ██▍ | 154 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
 | Lua | 5 | ██▍ | 120 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
-| C# | 5 | ██▍ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | HTML | 4 | █▉ | 440 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
 | C++ | 4 | █▉ | 90 | #24 <a href="https://github.com/Crdzbird/flowder">Crdzbird/flowder</a> |
 | Java | 4 | █▉ | 81 | #35 <a href="https://github.com/fcontreras/gindpubs-frameworks">fcontreras/gindpubs-frameworks</a> |
+| C# | 4 | █▉ | 66 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
+| PHP | 3 | █▍ | 38 | #53 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
 | Jupyter Notebook | 2 | █ | 71 | #17 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
 | Solidity | 2 | █ | 66 | #18 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
 | Vue | 2 | █ | 55 | #33 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |
 | C | 2 | █ | 41 | #29 <a href="https://github.com/JezerM/sea-greeter">JezerM/sea-greeter</a> |
 | Astro | 2 | █ | 33 | #50 <a href="https://github.com/felixicaza/codepen-concept">felixicaza/codepen-concept</a> |
-| PHP | 2 | █ | 28 | #53 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
 | Swift | 2 | █ | 23 | #60 <a href="https://github.com/louis1001/layer-explosion">louis1001/layer-explosion</a> |
 | Rust | 2 | █ | 22 | #73 <a href="https://github.com/antonygiomarxdev/synapse">antonygiomarxdev/synapse</a> |
 | Kotlin | 1 | ▌ | 139 | #8 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |
 | CSS | 1 | ▌ | 60 | #16 <a href="https://github.com/nerdify/db-schema-diagram">nerdify/db-schema-diagram</a> |
 | Shell | 1 | ▌ | 19 | #45 <a href="https://github.com/UnknownDev2018/block-p2p-UDPGuard">UnknownDev2018/block-p2p-UDPGuard</a> |
 | Perl | 1 | ▌ | 17 | #51 <a href="https://github.com/altmas5/claro-wifi-pass-solver">altmas5/claro-wifi-pass-solver</a> |
-| QML | 1 | ▌ | 10 | #82 <a href="https://github.com/SeqLaz/vocalpoint-qfield-plugin">SeqLaz/vocalpoint-qfield-plugin</a> |
-| Svelte | 1 | ▌ | 10 | #90 <a href="https://github.com/JezerM/portfolio">JezerM/portfolio</a> |
+| QML | 1 | ▌ | 10 | #83 <a href="https://github.com/SeqLaz/vocalpoint-qfield-plugin">SeqLaz/vocalpoint-qfield-plugin</a> |
+| Svelte | 1 | ▌ | 10 | #91 <a href="https://github.com/JezerM/portfolio">JezerM/portfolio</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 112 in round 1.
+- **Location discovery:** term 2 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

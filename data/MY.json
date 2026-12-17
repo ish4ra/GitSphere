@@ -5,7 +5,7 @@
 "country": {"code":"MY","name":"Malaysia","slug":"malaysia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":270,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":270,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPctHXQ","name":"LunaTV","nameWithOwner":"MoonTechLab/LunaTV","url":"https://github.com/MoonTechLab/LunaTV","description":"本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源","stars":11122,"forks":9345,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-08-12T13:59:33Z","pushedAt":"2026-09-10T07:57:24Z","archived":false,"owner":{"login":"MoonTechLab","name":"MoonTechLab","type":"Organization","url":"https://github.com/MoonTechLab","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ2Mjk3NTE=","name":"Stock-Prediction-Models","nameWithOwner":"huseinzol05/Stock-Prediction-Models","url":"https://github.com/huseinzol05/Stock-Prediction-Models","description":"Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations","stars":9528,"forks":3043,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-12-18T10:49:59Z","pushedAt":"2023-04-16T22:03:47Z","archived":true,"owner":{"login":"huseinzol05","name":"HUSEIN ZOLKEPLI","type":"User","url":"https://github.com/huseinzol05","location":"Kedah, Malaysia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5MTE5MTUzNA==","name":"TaxiApp","nameWithOwner":"eman1000/TaxiApp","url":"https://github.com/eman1000/TaxiApp","description":null,"stars":271,"forks":216,"primaryLanguage":"Objective-C","license":null,"createdAt":"2017-05-13T17:30:13Z","pushedAt":"2017-07-23T13:10:38Z","archived":false,"owner":{"login":"eman1000","name":"Emmancipate Takunda Musemwa","type":"User","url":"https://github.com/eman1000","location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjQwOTY3OTE=","name":"TensorFlow2.0-Notes","nameWithOwner":"hecongqing/TensorFlow2.0-Notes","url":"https://github.com/hecongqing/TensorFlow2.0-Notes","description":"Tensorflow 2.0 Notes 提供了TF2.0案例实战以及TF2.0基础实战，目标是帮助那些希望和使用Tensorflow 2.0进行深度学习开发和研究的朋友快速入门，其中包含的Tensorflow 2.0教程基本通过测试保证可以成功运行(有问题的可以提issue，笔记网站正在建设中)。","stars":270,"forks":64,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2020-05-15T04:37:30Z","pushedAt":"2020-10-07T07:41:54Z","archived":false,"owner":{"login":"hecongqing","name":"hecongqing","type":"User","url":"https://github.com/hecongqing","location":"Penang,Malaysia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "e68a518abbbe42d9",
-"updatedAt": "2026-12-17T19:06:23.243Z",
+"contentHash": "29647547670710ba",
+"updatedAt": "2026-12-17T19:44:23.866Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T19:06:23.243Z"
+"generatedAt": "2026-12-17T19:44:23.866Z"
 }

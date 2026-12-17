@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -761,18 +761,18 @@
 | 127 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **15** | 45 | <sub>Mauritius</sub> |
 | 128 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **15** | 18 | <sub>Mauritius</sub> |
 | 129 | [ZNeBur](https://github.com/Benzy-Louis) <sub>&#64;Benzy-Louis</sub> | **15** | 15 | <sub>Mauritius</sub> |
-| 130 | [Paul Schell](https://github.com/paulschell) <sub>&#64;paulschell</sub> | **15** | 14 | <sub>Mauritius</sub> |
-| 131 | [Rosun Nadhiir](https://github.com/nadsrosun) <sub>&#64;nadsrosun</sub> | **15** | 13 | <sub>Mauritius</sub> |
-| 132 | [Mateusz](https://github.com/MGabala) <sub>&#64;MGabala</sub> | **15** | 7 | <sub>Mauritius</sub> |
-| 133 | [hongfei](https://github.com/feik) <sub>&#64;feik</sub> | **14** | 273 | <sub>Mauritius</sub> |
-| 134 | [Joseph Simon](https://github.com/okezino) <sub>&#64;okezino</sub> | **14** | 79 | <sub>Mauritius</sub> |
-| 135 | [Vishroy Seenarain](https://github.com/VishSeen) <sub>&#64;VishSeen</sub> | **14** | 46 | <sub>Port Louis, Mauritius</sub> |
-| 136 | [Hassan Sardar](https://github.com/HassanSardar) <sub>&#64;HassanSardar</sub> | **14** | 39 | <sub>Mauritius.</sub> |
-| 137 | [Kevan](https://github.com/kevanmoothien) <sub>&#64;kevanmoothien</sub> | **14** | 37 | <sub>Mauritius</sub> |
-| 138 | [Adesh Sawaruth](https://github.com/AdeshSawa) <sub>&#64;AdeshSawa</sub> | **14** | 29 | <sub>Mauritius</sub> |
-| 139 | [Cédric Poottaren](https://github.com/cedroid09) <sub>&#64;cedroid09</sub> | **14** | 28 | <sub>Mauritius</sub> |
-| 140 | [Farhaan Beeharry](https://github.com/Farhaanbeeharry) <sub>&#64;Farhaanbeeharry</sub> | **14** | 28 | <sub>Mauritius</sub> |
-| 141 | [Kushul Soomaree](https://github.com/kushul) <sub>&#64;kushul</sub> | **14** | 21 | <sub>Mauritius</sub> |
+| 130 | [Rosun Nadhiir](https://github.com/nadsrosun) <sub>&#64;nadsrosun</sub> | **15** | 13 | <sub>Mauritius</sub> |
+| 131 | [Mateusz](https://github.com/MGabala) <sub>&#64;MGabala</sub> | **15** | 7 | <sub>Mauritius</sub> |
+| 132 | [hongfei](https://github.com/feik) <sub>&#64;feik</sub> | **14** | 273 | <sub>Mauritius</sub> |
+| 133 | [Joseph Simon](https://github.com/okezino) <sub>&#64;okezino</sub> | **14** | 79 | <sub>Mauritius</sub> |
+| 134 | [Vishroy Seenarain](https://github.com/VishSeen) <sub>&#64;VishSeen</sub> | **14** | 46 | <sub>Port Louis, Mauritius</sub> |
+| 135 | [Hassan Sardar](https://github.com/HassanSardar) <sub>&#64;HassanSardar</sub> | **14** | 39 | <sub>Mauritius.</sub> |
+| 136 | [Kevan](https://github.com/kevanmoothien) <sub>&#64;kevanmoothien</sub> | **14** | 37 | <sub>Mauritius</sub> |
+| 137 | [Adesh Sawaruth](https://github.com/AdeshSawa) <sub>&#64;AdeshSawa</sub> | **14** | 29 | <sub>Mauritius</sub> |
+| 138 | [Cédric Poottaren](https://github.com/cedroid09) <sub>&#64;cedroid09</sub> | **14** | 28 | <sub>Mauritius</sub> |
+| 139 | [Farhaan Beeharry](https://github.com/Farhaanbeeharry) <sub>&#64;Farhaanbeeharry</sub> | **14** | 28 | <sub>Mauritius</sub> |
+| 140 | [Kushul Soomaree](https://github.com/kushul) <sub>&#64;kushul</sub> | **14** | 21 | <sub>Mauritius</sub> |
+| 141 | [Paul Schell](https://github.com/paulschell) <sub>&#64;paulschell</sub> | **14** | 15 | <sub>Mauritius</sub> |
 | 142 | [Reeshal Rittoo](https://github.com/reeshal) <sub>&#64;reeshal</sub> | **14** | 15 | <sub>Mauritius</sub> |
 | 143 | [Mcflyhalf](https://github.com/mcflyhalf) <sub>&#64;mcflyhalf</sub> | **14** | 14 | <sub>Mauritius</sub> |
 | 144 | [NDepend](https://github.com/ndepend) <sub>&#64;ndepend</sub> | **14** | 11 | <sub>Mauritius</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 94 in round 1.
+- **Location discovery:** term 13 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,22 +479,22 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/sinistereagle"><img src="https://avatars.githubusercontent.com/u/220268209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinistereagle"><b>ℜ𝔢𝔫 ݁ᛪ༙</b></a><br><sub>&#64;sinistereagle</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">1</td>
+<td><sub>bsd , jjk or island</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">0</td>
 <td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><a href="https://github.com/sinistereagle"><img src="https://avatars.githubusercontent.com/u/220268209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinistereagle"><b>ℜ𝔢𝔫 ݁ᛪ༙</b></a><br><sub>&#64;sinistereagle</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">1</td>
-<td><sub>bsd , jjk or island</sub></td>
-</tr>
-<tr>
 <td align="right">68</td>
 <td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">6</td>
 <td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
 </tr>
@@ -854,7 +854,7 @@
 | 220 | [Einar Hjorleifsson](https://github.com/einarhjorleifsson) <sub>&#64;einarhjorleifsson</sub> | **28** | 121 | <sub>Reykjavik, Iceland</sub> |
 | 221 | [Siegelcpp](https://github.com/Siegelcpp) <sub>&#64;Siegelcpp</sub> | **28** | 50 | <sub>Iceland Isafjordur</sub> |
 | 222 | [Stefán Freyr Stefánsson](https://github.com/StFS) <sub>&#64;StFS</sub> | **28** | 35 | <sub>Iceland</sub> |
-| 223 | [Gunni](https://github.com/Gunni) <sub>&#64;Gunni</sub> | **28** | 24 | <sub>Reykjavik, Iceland</sub> |
+| 223 | [Gunni](https://github.com/Gunni) <sub>&#64;Gunni</sub> | **28** | 25 | <sub>Reykjavik, Iceland</sub> |
 | 224 | [kappi.network](https://github.com/kappinetwork) <sub>&#64;kappinetwork</sub> | **28** | 10 | <sub>Iceland</sub> |
 | 225 | [Yuka](https://github.com/Chihaya-Yuka) <sub>&#64;Chihaya-Yuka</sub> | **28** | 6 | <sub>Iceland</sub> |
 | 226 | [Ragnar B. Jóhannsson](https://github.com/ragnar-johannsson) <sub>&#64;ragnar-johannsson</sub> | **27** | 31 | <sub>Reykjavík, Iceland</sub> |
@@ -1265,62 +1265,62 @@
 | 615 | [dddouble](https://github.com/dddouble) <sub>&#64;dddouble</sub> | **6** | 29 | <sub>Iceland</sub> |
 | 616 | [Axel Björnsson](https://github.com/axelbjornsson) <sub>&#64;axelbjornsson</sub> | **6** | 26 | <sub>Iceland</sub> |
 | 617 | [Jon Salenger](https://github.com/JSalenger) <sub>&#64;JSalenger</sub> | **6** | 26 | <sub>Akureyri, Iceland</sub> |
-| 618 | [Auðunn](https://github.com/audunn) <sub>&#64;audunn</sub> | **6** | 23 | <sub>Iceland</sub> |
-| 619 | [Þorsteinn Daði Gunnarsson](https://github.com/thdg) <sub>&#64;thdg</sub> | **6** | 23 | <sub>Iceland</sub> |
-| 620 | [Andri Birgisson](https://github.com/Andrinoid) <sub>&#64;Andrinoid</sub> | **6** | 22 | <sub>Iceland</sub> |
-| 621 | [Bergþór Þrastarson](https://github.com/bergthor13) <sub>&#64;bergthor13</sub> | **6** | 21 | <sub>Hafnarfjörður, Iceland</sub> |
-| 622 | [Beggi8](https://github.com/gudberg) <sub>&#64;gudberg</sub> | **6** | 21 | <sub>Iceland</sub> |
-| 623 | [Kári Steinn Aðalsteinsson](https://github.com/KariSt1) <sub>&#64;KariSt1</sub> | **6** | 19 | <sub>Reykjavík, Iceland</sub> |
-| 624 | [Alice Visintin](https://github.com/alicevisintin) <sub>&#64;alicevisintin</sub> | **6** | 18 | <sub>Reykjavik, Iceland</sub> |
-| 625 | [Tumi Snær Gíslason](https://github.com/tumigisla) <sub>&#64;tumigisla</sub> | **6** | 16 | <sub>Reykjavík, Iceland</sub> |
-| 626 | [Hafþór Snær Þórsson](https://github.com/haffinn) <sub>&#64;haffinn</sub> | **6** | 15 | <sub>Iceland</sub> |
-| 627 | [Mateusz Krasucki](https://github.com/mateuszkrasucki) <sub>&#64;mateuszkrasucki</sub> | **6** | 14 | <sub>Reykjavík, Iceland</sub> |
-| 628 | [Jon Bjarnason](https://github.com/nonnib) <sub>&#64;nonnib</sub> | **6** | 14 | <sub>Iceland</sub> |
-| 629 | [Benedikt Jóhannesson](https://github.com/bennigeir) <sub>&#64;bennigeir</sub> | **6** | 13 | <sub>Iceland</sub> |
-| 630 | [Hlynur Halldórsson](https://github.com/HlynurHalldorsson) <sub>&#64;HlynurHalldorsson</sub> | **6** | 13 | <sub>Iceland</sub> |
-| 631 | [Ólafur Karl Stefánsson](https://github.com/olafurkarl) <sub>&#64;olafurkarl</sub> | **6** | 13 | <sub>Iceland</sub> |
-| 632 | [William Butler](https://github.com/willbutler42) <sub>&#64;willbutler42</sub> | **6** | 13 | <sub>Reykjavik, Iceland</sub> |
-| 633 | [Viktor Sveinsson](https://github.com/ViktorSveins) <sub>&#64;ViktorSveins</sub> | **6** | 12 | <sub>Reykjavik, Iceland</sub> |
-| 634 | [Björn Darri Sigurðsson](https://github.com/bjorndarri) <sub>&#64;bjorndarri</sub> | **6** | 11 | <sub>Reykjavík, Iceland</sub> |
-| 635 | [Gudmundur Orn Johannsson](https://github.com/gudmojo) <sub>&#64;gudmojo</sub> | **6** | 11 | <sub>Reykjavik, Iceland</sub> |
-| 636 | [Guðmundur Kristján Guðnason](https://github.com/gudmundurkg) <sub>&#64;gudmundurkg</sub> | **6** | 11 | <sub>Reykjavík, Iceland</sub> |
-| 637 | [hilmar](https://github.com/hilmar8) <sub>&#64;hilmar8</sub> | **6** | 11 | <sub>Reykjavík, Iceland</sub> |
-| 638 | [Páll Helgi Sigurðarson](https://github.com/pallhelgi) <sub>&#64;pallhelgi</sub> | **6** | 11 | <sub>Iceland</sub> |
-| 639 | [DawnMoon1542](https://github.com/DawnMoon1542) <sub>&#64;DawnMoon1542</sub> | **6** | 10 | <sub>Iceland</sub> |
-| 640 | [Mr. potts](https://github.com/Halldor-Hrafn) <sub>&#64;Halldor-Hrafn</sub> | **6** | 10 | <sub>Iceland, Reykjavík</sub> |
-| 641 | [Mac Tilma](https://github.com/Machess) <sub>&#64;Machess</sub> | **6** | 10 | <sub>Iceland</sub> |
-| 642 | [Sigurður Gunnar Njálsson](https://github.com/Siggnja) <sub>&#64;Siggnja</sub> | **6** | 10 | <sub>Iceland</sub> |
-| 643 | [Mikael Dubik](https://github.com/mkdubik) <sub>&#64;mkdubik</sub> | **6** | 9 | <sub>Reykjavík, Iceland</sub> |
-| 644 | [Pétur Már Sigurðsson](https://github.com/petunmar) <sub>&#64;petunmar</sub> | **6** | 9 | <sub>Iceland</sub> |
-| 645 | [Jóhannes Geir Kristjánsson](https://github.com/jgkps) <sub>&#64;jgkps</sub> | **6** | 8 | <sub>Iceland</sub> |
-| 646 | [Hákon Freyr Gunnarsson](https://github.com/RationallyPrime) <sub>&#64;RationallyPrime</sub> | **6** | 8 | <sub>Iceland</sub> |
-| 647 | [Þórarinn Gunnar Árnason](https://github.com/Toti91) <sub>&#64;Toti91</sub> | **6** | 7 | <sub>Iceland</sub> |
-| 648 | [Thordur Hans Baldursson](https://github.com/thordurb12) <sub>&#64;thordurb12</sub> | **6** | 6 | <sub>Iceland</sub> |
-| 649 | [Steinar Snær Guðjónsson](https://github.com/axcester) <sub>&#64;axcester</sub> | **6** | 5 | <sub>Reykjavik, Iceland</sub> |
-| 650 | [Guðni Þór Björnsson](https://github.com/gudnithor4) <sub>&#64;gudnithor4</sub> | **6** | 5 | <sub>Iceland</sub> |
-| 651 | [Sverrir Sigurdsson](https://github.com/sverrirsig) <sub>&#64;sverrirsig</sub> | **6** | 5 | <sub>Iceland</sub> |
-| 652 | [Berglind Ósk](https://github.com/berglind) <sub>&#64;berglind</sub> | **6** | 4 | <sub>Iceland</sub> |
-| 653 | [Gunnar Örn Baldursson](https://github.com/Gunsobal) <sub>&#64;Gunsobal</sub> | **6** | 4 | <sub>Iceland</sub> |
-| 654 | [Ólafur Jón Thoroddsen](https://github.com/olafurt) <sub>&#64;olafurt</sub> | **6** | 4 | <sub>Reykjavík, Iceland</sub> |
-| 655 | [Helgi Hjartarson](https://github.com/polarparsnip) <sub>&#64;polarparsnip</sub> | **6** | 4 | <sub>Reykjavík, Iceland</sub> |
-| 656 | [Andri Fannar Pétursson](https://github.com/andri95) <sub>&#64;andri95</sub> | **6** | 3 | <sub>Reykjavík, Iceland</sub> |
-| 657 | [Stefan Thorsson](https://github.com/Icecones) <sub>&#64;Icecones</sub> | **6** | 2 | <sub>Reykjavik, Iceland</sub> |
-| 658 | [Le Drum](https://github.com/ledrum) <sub>&#64;ledrum</sub> | **6** | 2 | <sub>Iceland</sub> |
-| 659 | [Luca De Gennaro Aquino](https://github.com/luca-dga) <sub>&#64;luca-dga</sub> | **6** | 2 | <sub>Reykjavik, Iceland</sub> |
-| 660 | [Georg](https://github.com/midran) <sub>&#64;midran</sub> | **6** | 2 | <sub>Iceland</sub> |
-| 661 | [Oli](https://github.com/olitom) <sub>&#64;olitom</sub> | **6** | 2 | <sub>Iceland</sub> |
-| 662 | [hatchet](https://github.com/axeinmyleg) <sub>&#64;axeinmyleg</sub> | **6** | 1 | <sub>iceland</sub> |
-| 663 | [H.K.S](https://github.com/somethingSomething78) <sub>&#64;somethingSomething78</sub> | **5** | 100 | <sub>Reykjavik, Iceland</sub> |
-| 664 | [celestialorb](https://github.com/celestialorb) <sub>&#64;celestialorb</sub> | **5** | 57 | <sub>Reykjavík, Iceland</sub> |
-| 665 | [Einar Arnason](https://github.com/EinarArnason) <sub>&#64;EinarArnason</sub> | **5** | 35 | <sub>Iceland</sub> |
-| 666 | [Andri Ólafsson](https://github.com/andrio12) <sub>&#64;andrio12</sub> | **5** | 31 | <sub>Iceland</sub> |
-| 667 | [Nnamdi Solomon Adibe](https://github.com/greatestofal) <sub>&#64;greatestofal</sub> | **5** | 31 | <sub>Reykjavik, Iceland</sub> |
-| 668 | [stimmi1986](https://github.com/stimmi1986) <sub>&#64;stimmi1986</sub> | **5** | 31 | <sub>Iceland</sub> |
-| 669 | [Kjartan Már Andersen](https://github.com/kjartanandersen) <sub>&#64;kjartanandersen</sub> | **5** | 30 | <sub>Reykjavik, Iceland</sub> |
-| 670 | [aukaost](https://github.com/aukaost) <sub>&#64;aukaost</sub> | **5** | 29 | <sub>Reykjavik, Iceland</sub> |
-| 671 | [Davíð Steinn Geirsson](https://github.com/dsg22) <sub>&#64;dsg22</sub> | **5** | 25 | <sub>Reykjavík, Iceland</sub> |
-| 672 | [Bjarni Kristján Leifsson](https://github.com/BjarniLeifs) <sub>&#64;BjarniLeifs</sub> | **5** | 24 | <sub>Iceland</sub> |
-| 673 | [Kirill-iceland](https://github.com/Kirill-iceland) <sub>&#64;Kirill-iceland</sub> | **5** | 24 | <sub>Iceland</sub> |
+| 618 | [Kirill-iceland](https://github.com/Kirill-iceland) <sub>&#64;Kirill-iceland</sub> | **6** | 24 | <sub>Iceland</sub> |
+| 619 | [Auðunn](https://github.com/audunn) <sub>&#64;audunn</sub> | **6** | 23 | <sub>Iceland</sub> |
+| 620 | [Þorsteinn Daði Gunnarsson](https://github.com/thdg) <sub>&#64;thdg</sub> | **6** | 23 | <sub>Iceland</sub> |
+| 621 | [Andri Birgisson](https://github.com/Andrinoid) <sub>&#64;Andrinoid</sub> | **6** | 22 | <sub>Iceland</sub> |
+| 622 | [Bergþór Þrastarson](https://github.com/bergthor13) <sub>&#64;bergthor13</sub> | **6** | 21 | <sub>Hafnarfjörður, Iceland</sub> |
+| 623 | [Beggi8](https://github.com/gudberg) <sub>&#64;gudberg</sub> | **6** | 21 | <sub>Iceland</sub> |
+| 624 | [Kári Steinn Aðalsteinsson](https://github.com/KariSt1) <sub>&#64;KariSt1</sub> | **6** | 19 | <sub>Reykjavík, Iceland</sub> |
+| 625 | [Alice Visintin](https://github.com/alicevisintin) <sub>&#64;alicevisintin</sub> | **6** | 18 | <sub>Reykjavik, Iceland</sub> |
+| 626 | [Tumi Snær Gíslason](https://github.com/tumigisla) <sub>&#64;tumigisla</sub> | **6** | 16 | <sub>Reykjavík, Iceland</sub> |
+| 627 | [Hafþór Snær Þórsson](https://github.com/haffinn) <sub>&#64;haffinn</sub> | **6** | 15 | <sub>Iceland</sub> |
+| 628 | [Mateusz Krasucki](https://github.com/mateuszkrasucki) <sub>&#64;mateuszkrasucki</sub> | **6** | 14 | <sub>Reykjavík, Iceland</sub> |
+| 629 | [Jon Bjarnason](https://github.com/nonnib) <sub>&#64;nonnib</sub> | **6** | 14 | <sub>Iceland</sub> |
+| 630 | [Benedikt Jóhannesson](https://github.com/bennigeir) <sub>&#64;bennigeir</sub> | **6** | 13 | <sub>Iceland</sub> |
+| 631 | [Hlynur Halldórsson](https://github.com/HlynurHalldorsson) <sub>&#64;HlynurHalldorsson</sub> | **6** | 13 | <sub>Iceland</sub> |
+| 632 | [Ólafur Karl Stefánsson](https://github.com/olafurkarl) <sub>&#64;olafurkarl</sub> | **6** | 13 | <sub>Iceland</sub> |
+| 633 | [William Butler](https://github.com/willbutler42) <sub>&#64;willbutler42</sub> | **6** | 13 | <sub>Reykjavik, Iceland</sub> |
+| 634 | [Viktor Sveinsson](https://github.com/ViktorSveins) <sub>&#64;ViktorSveins</sub> | **6** | 12 | <sub>Reykjavik, Iceland</sub> |
+| 635 | [Björn Darri Sigurðsson](https://github.com/bjorndarri) <sub>&#64;bjorndarri</sub> | **6** | 11 | <sub>Reykjavík, Iceland</sub> |
+| 636 | [Gudmundur Orn Johannsson](https://github.com/gudmojo) <sub>&#64;gudmojo</sub> | **6** | 11 | <sub>Reykjavik, Iceland</sub> |
+| 637 | [Guðmundur Kristján Guðnason](https://github.com/gudmundurkg) <sub>&#64;gudmundurkg</sub> | **6** | 11 | <sub>Reykjavík, Iceland</sub> |
+| 638 | [hilmar](https://github.com/hilmar8) <sub>&#64;hilmar8</sub> | **6** | 11 | <sub>Reykjavík, Iceland</sub> |
+| 639 | [Páll Helgi Sigurðarson](https://github.com/pallhelgi) <sub>&#64;pallhelgi</sub> | **6** | 11 | <sub>Iceland</sub> |
+| 640 | [DawnMoon1542](https://github.com/DawnMoon1542) <sub>&#64;DawnMoon1542</sub> | **6** | 10 | <sub>Iceland</sub> |
+| 641 | [Mr. potts](https://github.com/Halldor-Hrafn) <sub>&#64;Halldor-Hrafn</sub> | **6** | 10 | <sub>Iceland, Reykjavík</sub> |
+| 642 | [Mac Tilma](https://github.com/Machess) <sub>&#64;Machess</sub> | **6** | 10 | <sub>Iceland</sub> |
+| 643 | [Sigurður Gunnar Njálsson](https://github.com/Siggnja) <sub>&#64;Siggnja</sub> | **6** | 10 | <sub>Iceland</sub> |
+| 644 | [Mikael Dubik](https://github.com/mkdubik) <sub>&#64;mkdubik</sub> | **6** | 9 | <sub>Reykjavík, Iceland</sub> |
+| 645 | [Pétur Már Sigurðsson](https://github.com/petunmar) <sub>&#64;petunmar</sub> | **6** | 9 | <sub>Iceland</sub> |
+| 646 | [Jóhannes Geir Kristjánsson](https://github.com/jgkps) <sub>&#64;jgkps</sub> | **6** | 8 | <sub>Iceland</sub> |
+| 647 | [Hákon Freyr Gunnarsson](https://github.com/RationallyPrime) <sub>&#64;RationallyPrime</sub> | **6** | 8 | <sub>Iceland</sub> |
+| 648 | [Þórarinn Gunnar Árnason](https://github.com/Toti91) <sub>&#64;Toti91</sub> | **6** | 7 | <sub>Iceland</sub> |
+| 649 | [Thordur Hans Baldursson](https://github.com/thordurb12) <sub>&#64;thordurb12</sub> | **6** | 6 | <sub>Iceland</sub> |
+| 650 | [Steinar Snær Guðjónsson](https://github.com/axcester) <sub>&#64;axcester</sub> | **6** | 5 | <sub>Reykjavik, Iceland</sub> |
+| 651 | [Guðni Þór Björnsson](https://github.com/gudnithor4) <sub>&#64;gudnithor4</sub> | **6** | 5 | <sub>Iceland</sub> |
+| 652 | [Sverrir Sigurdsson](https://github.com/sverrirsig) <sub>&#64;sverrirsig</sub> | **6** | 5 | <sub>Iceland</sub> |
+| 653 | [Berglind Ósk](https://github.com/berglind) <sub>&#64;berglind</sub> | **6** | 4 | <sub>Iceland</sub> |
+| 654 | [Gunnar Örn Baldursson](https://github.com/Gunsobal) <sub>&#64;Gunsobal</sub> | **6** | 4 | <sub>Iceland</sub> |
+| 655 | [Ólafur Jón Thoroddsen](https://github.com/olafurt) <sub>&#64;olafurt</sub> | **6** | 4 | <sub>Reykjavík, Iceland</sub> |
+| 656 | [Helgi Hjartarson](https://github.com/polarparsnip) <sub>&#64;polarparsnip</sub> | **6** | 4 | <sub>Reykjavík, Iceland</sub> |
+| 657 | [Andri Fannar Pétursson](https://github.com/andri95) <sub>&#64;andri95</sub> | **6** | 3 | <sub>Reykjavík, Iceland</sub> |
+| 658 | [Stefan Thorsson](https://github.com/Icecones) <sub>&#64;Icecones</sub> | **6** | 2 | <sub>Reykjavik, Iceland</sub> |
+| 659 | [Le Drum](https://github.com/ledrum) <sub>&#64;ledrum</sub> | **6** | 2 | <sub>Iceland</sub> |
+| 660 | [Luca De Gennaro Aquino](https://github.com/luca-dga) <sub>&#64;luca-dga</sub> | **6** | 2 | <sub>Reykjavik, Iceland</sub> |
+| 661 | [Georg](https://github.com/midran) <sub>&#64;midran</sub> | **6** | 2 | <sub>Iceland</sub> |
+| 662 | [Oli](https://github.com/olitom) <sub>&#64;olitom</sub> | **6** | 2 | <sub>Iceland</sub> |
+| 663 | [hatchet](https://github.com/axeinmyleg) <sub>&#64;axeinmyleg</sub> | **6** | 1 | <sub>iceland</sub> |
+| 664 | [H.K.S](https://github.com/somethingSomething78) <sub>&#64;somethingSomething78</sub> | **5** | 100 | <sub>Reykjavik, Iceland</sub> |
+| 665 | [celestialorb](https://github.com/celestialorb) <sub>&#64;celestialorb</sub> | **5** | 57 | <sub>Reykjavík, Iceland</sub> |
+| 666 | [Einar Arnason](https://github.com/EinarArnason) <sub>&#64;EinarArnason</sub> | **5** | 35 | <sub>Iceland</sub> |
+| 667 | [Andri Ólafsson](https://github.com/andrio12) <sub>&#64;andrio12</sub> | **5** | 31 | <sub>Iceland</sub> |
+| 668 | [Nnamdi Solomon Adibe](https://github.com/greatestofal) <sub>&#64;greatestofal</sub> | **5** | 31 | <sub>Reykjavik, Iceland</sub> |
+| 669 | [stimmi1986](https://github.com/stimmi1986) <sub>&#64;stimmi1986</sub> | **5** | 31 | <sub>Iceland</sub> |
+| 670 | [Kjartan Már Andersen](https://github.com/kjartanandersen) <sub>&#64;kjartanandersen</sub> | **5** | 30 | <sub>Reykjavik, Iceland</sub> |
+| 671 | [aukaost](https://github.com/aukaost) <sub>&#64;aukaost</sub> | **5** | 29 | <sub>Reykjavik, Iceland</sub> |
+| 672 | [Davíð Steinn Geirsson](https://github.com/dsg22) <sub>&#64;dsg22</sub> | **5** | 25 | <sub>Reykjavík, Iceland</sub> |
+| 673 | [Bjarni Kristján Leifsson](https://github.com/BjarniLeifs) <sub>&#64;BjarniLeifs</sub> | **5** | 24 | <sub>Iceland</sub> |
 | 674 | [Birkir Brynjarsson](https://github.com/birkirbrynjarsson) <sub>&#64;birkirbrynjarsson</sub> | **5** | 21 | <sub>Reykjavik, Iceland</sub> |
 | 675 | [Ingimar Robertsson](https://github.com/iar42) <sub>&#64;iar42</sub> | **5** | 21 | <sub>Iceland</sub> |
 | 676 | [Jón Helgi Elínar Kjartansson](https://github.com/jongrjon) <sub>&#64;jongrjon</sub> | **5** | 21 | <sub>Akureyri, Iceland</sub> |

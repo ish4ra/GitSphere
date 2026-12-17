@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1125,7 +1125,7 @@
 | 483 | [Johnson Liang](https://github.com/MrOrz) <sub>&#64;MrOrz</sub> | **143** | 159 | <sub>Taipei</sub> |
 | 484 | [Chumy](https://github.com/Jimmy01240397) <sub>&#64;Jimmy01240397</sub> | **143** | 93 | <sub>Taiwan</sub> |
 | 485 | [Irvin Chen](https://github.com/irvin) <sub>&#64;irvin</sub> | **142** | 124 | <sub>Taiwan</sub> |
-| 486 | [Kevin Su](https://github.com/pingsutw) <sub>&#64;pingsutw</sub> | **142** | 90 | <sub>Taiwan</sub> |
+| 486 | [Kevin Su](https://github.com/pingsutw) <sub>&#64;pingsutw</sub> | **142** | 92 | <sub>Taiwan</sub> |
 | 487 | [Tyson Chen](https://github.com/hychen) <sub>&#64;hychen</sub> | **142** | 70 | <sub>Taipei, Taiwan</sub> |
 | 488 | [Yish](https://github.com/Mombuyish) <sub>&#64;Mombuyish</sub> | **142** | 31 | <sub>Taipei, Taiwan</sub> |
 | 489 | [Rex Tsai](https://github.com/chihchun) <sub>&#64;chihchun</sub> | **141** | 98 | <sub>Taipei, Taiwan</sub> |
@@ -1148,11 +1148,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Proladon](https://github.com/Proladon) <sub>&#64;Proladon</sub> | **138** | 52 | <sub>Taiwan</sub> |
-| 502 | [張銀展](https://github.com/yinchang0626) <sub>&#64;yinchang0626</sub> | **138** | 18 | <sub>Taiwan</sub> |
-| 503 | [洪浩倫](https://github.com/github-world192) <sub>&#64;github-world192</sub> | **137** | 505 | <sub>Taiwan</sub> |
-| 504 | [Tai-Jiun Fang](https://github.com/taylrj) <sub>&#64;taylrj</sub> | **137** | 79 | <sub>taipei, Taiwan</sub> |
-| 505 | [Yuan-Kui Lee](https://github.com/djosix) <sub>&#64;djosix</sub> | **137** | 41 | <sub>Taiwan</sub> |
+| 501 | [張銀展](https://github.com/yinchang0626) <sub>&#64;yinchang0626</sub> | **138** | 18 | <sub>Taiwan</sub> |
+| 502 | [洪浩倫](https://github.com/github-world192) <sub>&#64;github-world192</sub> | **137** | 505 | <sub>Taiwan</sub> |
+| 503 | [Tai-Jiun Fang](https://github.com/taylrj) <sub>&#64;taylrj</sub> | **137** | 79 | <sub>taipei, Taiwan</sub> |
+| 504 | [Proladon](https://github.com/Proladon) <sub>&#64;Proladon</sub> | **137** | 52 | <sub>Taiwan</sub> |
+| 505 | [Yuan-Kui Lee](https://github.com/djosix) <sub>&#64;djosix</sub> | **137** | 42 | <sub>Taiwan</sub> |
 | 506 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **136** | 224 | <sub>Taiwan</sub> |
 | 507 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **136** | 154 | <sub>Taiwan</sub> |
 | 508 | [milkmidi](https://github.com/milkmidi) <sub>&#64;milkmidi</sub> | **136** | 83 | <sub>Taiwan</sub> |

@@ -51,7 +51,7 @@
   {"rank":42,"id":"U_kgDOBvmt9g","login":"ws-jm","name":"wb-jm","url":"https://github.com/ws-jm","avatarUrl":"https://avatars.githubusercontent.com/u/117026294?s=80&v=4","followers":148,"publicRepos":33,"location":"Kostanay, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":43,"id":"U_kgDODb8BnQ","login":"uroboros-st36","name":"Serjik Akhmetov","url":"https://github.com/uroboros-st36","avatarUrl":"https://avatars.githubusercontent.com/u/230621597?s=80&v=4","followers":147,"publicRepos":25,"location":"Poperechnoye, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":44,"id":"U_kgDOD0LlQA","login":"HmnDev-Tech","name":"hamondev","url":"https://github.com/HmnDev-Tech","avatarUrl":"https://avatars.githubusercontent.com/u/256042304?s=80&v=4","followers":146,"publicRepos":14,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":45,"id":"MDQ6VXNlcjU4ODMzODQz","login":"sanxzhar","name":"Sanzhar Abduraimov","url":"https://github.com/sanxzhar","avatarUrl":"https://avatars.githubusercontent.com/u/58833843?s=80&v=4","followers":138,"publicRepos":19,"location":"Astana, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":45,"id":"MDQ6VXNlcjU4ODMzODQz","login":"sanxzhar","name":"Sanzhar Abduraimov","url":"https://github.com/sanxzhar","avatarUrl":"https://avatars.githubusercontent.com/u/58833843?s=80&v=4","followers":137,"publicRepos":19,"location":"Astana, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":46,"id":"U_kgDOBzmuQQ","login":"milanjrodd","name":"Milan Rodd","url":"https://github.com/milanjrodd","avatarUrl":"https://avatars.githubusercontent.com/u/121220673?s=80&v=4","followers":134,"publicRepos":28,"location":"Kazakhstan, Almaty","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":47,"id":"MDQ6VXNlcjIwODc1NDY=","login":"alimbekovKZ","name":"Renat Alimbekov","url":"https://github.com/alimbekovKZ","avatarUrl":"https://avatars.githubusercontent.com/u/2087546?s=80&v=4","followers":133,"publicRepos":11,"location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
   {"rank":48,"id":"U_kgDOCpItXA","login":"zborodayev1","name":"Zakhar Borodayev","url":"https://github.com/zborodayev1","avatarUrl":"https://avatars.githubusercontent.com/u/177352028?s=80&v=4","followers":131,"publicRepos":3,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ5Mjk4NDI=","login":"samodovdi","name":"Samodov Dmitry","url":"https://github.com/samodovdi","avatarUrl":"https://avatars.githubusercontent.com/u/4929842?s=80&v=4","followers":11,"publicRepos":5,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjM2OTYzNDI2","login":"telesvar","name":"Dair Aidarkhanov","url":"https://github.com/telesvar","avatarUrl":"https://avatars.githubusercontent.com/u/36963426?s=80&v=4","followers":11,"publicRepos":4,"location":"Astana, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "7585a27ab3f1ef18",
-"updatedAt": "2026-12-17T19:06:23.243Z",
+"contentHash": "914a9a7ba0a49727",
+"updatedAt": "2026-12-17T19:44:23.866Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-17T19:06:23.243Z"
+"generatedAt": "2026-12-17T19:44:23.866Z"
 }

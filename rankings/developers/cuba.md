@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,45 +605,45 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/cz9dev"><img src="https://avatars.githubusercontent.com/u/97544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cz9dev"><b>Carlos Zaldívar</b></a><br><sub>&#64;cz9dev</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">16</td>
-<td><sub>Holguín, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/Power-el-Tanke"><img src="https://avatars.githubusercontent.com/u/254214157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Power-el-Tanke"><b>Power</b></a><br><sub>&#64;Power-el-Tanke</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">14</td>
 <td><sub>Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Alejandro-Figueiras"><img src="https://avatars.githubusercontent.com/u/65029253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandro-Figueiras"><b>Alejandro</b></a><br><sub>&#64;Alejandro-Figueiras</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">11</td>
 <td><sub>Holguín, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/oneohthree"><img src="https://avatars.githubusercontent.com/u/7398832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneohthree"><b>Yoel Torres</b></a><br><sub>&#64;oneohthree</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/AlainCartaya"><img src="https://avatars.githubusercontent.com/u/43996475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlainCartaya"><b>Alain Cartaya Salabarría</b></a><br><sub>&#64;AlainCartaya</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/josem-nex"><img src="https://avatars.githubusercontent.com/u/110191406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josem-nex"><b>José Miguel Zayas</b></a><br><sub>&#64;josem-nex</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">34</td>
 <td><sub>La Habana, Cuba.</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/cz9dev"><img src="https://avatars.githubusercontent.com/u/97544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cz9dev"><b>Carlos Zaldívar</b></a><br><sub>&#64;cz9dev</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">16</td>
+<td><sub>Holguín, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -834,7 +834,7 @@
 | 200 | [Mauro Campver](https://github.com/mcampver) <sub>&#64;mcampver</sub> | **14** | 27 | <sub>Cuba</sub> |
 | 201 | [Alex GI](https://github.com/Alexgi2002) <sub>&#64;Alexgi2002</sub> | **14** | 23 | <sub>Cuba</sub> |
 | 202 | [Michel Sánchez Montells](https://github.com/montells) <sub>&#64;montells</sub> | **14** | 23 | <sub>Cuba</sub> |
-| 203 | [Jonathan Alejandro Rodríguez López](https://github.com/ItsJhonAlex) <sub>&#64;ItsJhonAlex</sub> | **14** | 16 | <sub>La Habana, Cuba</sub> |
+| 203 | [Jonathan Alejandro Rodríguez López](https://github.com/ItsJhonAlex) <sub>&#64;ItsJhonAlex</sub> | **14** | 17 | <sub>La Habana, Cuba</sub> |
 | 204 | [ATKPowder](https://github.com/jotica0602) <sub>&#64;jotica0602</sub> | **14** | 14 | <sub>La Habana, Cuba 🇨🇺</sub> |
 | 205 | [Samuel Carriles](https://github.com/SamuelCarriles) <sub>&#64;SamuelCarriles</sub> | **14** | 13 | <sub>Cuba</sub> |
 | 206 | [Adrián Rodríguez Jorge](https://github.com/AdrianRodriguezJorge) <sub>&#64;AdrianRodriguezJorge</sub> | **14** | 12 | <sub>La Habana, Cuba</sub> |
