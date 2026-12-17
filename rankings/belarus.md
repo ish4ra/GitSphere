@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,42 +53,42 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,260</b></td>
+<td align="right"><b>3,258</b></td>
 <td align="right">927</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/tabled"><b>zhiburt/tabled</b></a><br><sub>An easy to use library for pretty print tables of Rust structs and enums.</sub></td>
-<td align="right"><b>2,373</b></td>
+<td align="right"><b>2,374</b></td>
 <td align="right">113</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,356</b></td>
-<td align="right">462</td>
+<td align="right"><b>2,359</b></td>
+<td align="right">464</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/Simd"><b>ermig1979/Simd</b></a><br><sub>C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX for x86/x64, NEON, SVE for…</sub></td>
-<td align="right"><b>2,283</b></td>
+<td align="right"><b>2,284</b></td>
 <td align="right">457</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,281</b></td>
+<td align="right"><b>2,280</b></td>
 <td align="right">88</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/DockStation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DockStation/dockstation"><b>DockStation/dockstation</b></a> <sub>archived</sub><br><sub>DockStation is developer-centric application to managing projects based on Docker. Instead of lots of CLI commands you…</sub></td>
-<td align="right"><b>2,147</b></td>
+<td align="right"><b>2,145</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
@@ -740,7 +740,7 @@
 | C# | 7 | ████▋ | 3.4k | #13 <a href="https://github.com/ermig1979/AntiDupl">ermig1979/AntiDupl</a> |
 | Go | 5 | ███▍ | 9.4k | #2 <a href="https://github.com/asaskevich/govalidator">asaskevich/govalidator</a> |
 | Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
-| Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
+| Shell | 4 | ██▋ | 3.9k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
 | TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
 | HTML | 4 | ██▋ | 752 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |

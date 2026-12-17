@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/china.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/china.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CN.json">JSON</a>
 
 </div>
 
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/hsliuping.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsliuping/TradingAgents-CN"><b>hsliuping/TradingAgents-CN</b></a><br><sub>基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版</sub></td>
+<td align="right"><b>33,333</b></td>
+<td align="right">6,918</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/barry-ran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barry-ran/QtScrcpy"><b>barry-ran/QtScrcpy</b></a><br><sub>Android real-time display control software</sub></td>
 <td align="right"><b>33,333</b></td>
 <td align="right">3,946</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/hsliuping.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsliuping/TradingAgents-CN"><b>hsliuping/TradingAgents-CN</b></a><br><sub>基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版</sub></td>
-<td align="right"><b>33,310</b></td>
-<td align="right">6,914</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/khoren93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khoren93/SwiftHub"><b>khoren93/SwiftHub</b></a><br><sub>GitHub iOS client in RxSwift and MVVM-C clean architecture</sub></td>
 <td align="right"><b>3,116</b></td>
-<td align="right">539</td>
+<td align="right">538</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,824</b></td>
-<td align="right">522</td>
+<td align="right"><b>2,822</b></td>
+<td align="right">526</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-2"><b>ai-forever/Kandinsky-2</b></a><br><sub>Kandinsky 2 — multilingual text2image latent diffusion model</sub></td>
-<td align="right"><b>2,815</b></td>
+<td align="right"><b>2,816</b></td>
 <td align="right">318</td>
 <td>Jupyter Notebook</td>
 </tr>

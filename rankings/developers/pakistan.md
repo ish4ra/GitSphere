@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -991,41 +991,41 @@
 | 349 | [Muhammad Umar](https://github.com/iammuhammadumar) <sub>&#64;iammuhammadumar</sub> | **179** | 21 | <sub>Lahore</sub> |
 | 350 | [Iqra Naz](https://github.com/iqranaz240) <sub>&#64;iqranaz240</sub> | **177** | 88 | <sub>Karachi</sub> |
 | 351 | [Ghulam Ghous](https://github.com/ghulamghousdev) <sub>&#64;ghulamghousdev</sub> | **176** | 72 | <sub>Lahore, Pakistan</sub> |
-| 352 | [Naqeeb Ullah](https://github.com/naqeebullahcoder) <sub>&#64;naqeebullahcoder</sub> | **176** | 32 | <sub>Islamabad Pakistan</sub> |
-| 353 | [Muhammad Bilal Mohib-ul-Nabi](https://github.com/bilalmohib) <sub>&#64;bilalmohib</sub> | **174** | 220 | <sub>lahore,pakistan</sub> |
-| 354 | [Usama Sarwar](https://github.com/UsamaSarwar) <sub>&#64;UsamaSarwar</sub> | **174** | 92 | <sub>Faisalabad, Pakistan</sub> |
-| 355 | [Husnain Munawar](https://github.com/HUSNAIN-MUNAWAR) <sub>&#64;HUSNAIN-MUNAWAR</sub> | **174** | 26 | <sub>Pakistan</sub> |
-| 356 | [Deepak Kumar](https://github.com/DeepakKumarKhatri) <sub>&#64;DeepakKumarKhatri</sub> | **173** | 81 | <sub>Islamabad Pakistan</sub> |
-| 357 | [M Saif Ullah](https://github.com/saifi369) <sub>&#64;saifi369</sub> | **173** | 67 | <sub>Pakistan</sub> |
-| 358 | [Maqbool Ahmed](https://github.com/Maqbool61) <sub>&#64;Maqbool61</sub> | **173** | 28 | <sub>Pakistan</sub> |
+| 352 | [Muhammad Bilal Mohib-ul-Nabi](https://github.com/bilalmohib) <sub>&#64;bilalmohib</sub> | **175** | 220 | <sub>lahore,pakistan</sub> |
+| 353 | [Naqeeb Ullah](https://github.com/naqeebullahcoder) <sub>&#64;naqeebullahcoder</sub> | **175** | 32 | <sub>Islamabad Pakistan</sub> |
+| 354 | [Husnain Munawar](https://github.com/HUSNAIN-MUNAWAR) <sub>&#64;HUSNAIN-MUNAWAR</sub> | **175** | 26 | <sub>Pakistan</sub> |
+| 355 | [Ali Khan](https://github.com/oliviaharmx) <sub>&#64;oliviaharmx</sub> | **175** | 1 | <sub>Karachi, Pakistan</sub> |
+| 356 | [Usama Sarwar](https://github.com/UsamaSarwar) <sub>&#64;UsamaSarwar</sub> | **174** | 92 | <sub>Faisalabad, Pakistan</sub> |
+| 357 | [Deepak Kumar](https://github.com/DeepakKumarKhatri) <sub>&#64;DeepakKumarKhatri</sub> | **173** | 81 | <sub>Islamabad Pakistan</sub> |
+| 358 | [M Saif Ullah](https://github.com/saifi369) <sub>&#64;saifi369</sub> | **173** | 67 | <sub>Pakistan</sub> |
 | 359 | [Muhammad Muzamil Hussain](https://github.com/BinaryBreaker) <sub>&#64;BinaryBreaker</sub> | **173** | 21 | <sub>Pakistan , Islamabad</sub> |
 | 360 | [HAIDER ALI](https://github.com/HAIDERALiiii01) <sub>&#64;HAIDERALiiii01</sub> | **173** | 3 | <sub>Karachi, Pakistan</sub> |
-| 361 | [Muhammad Rashid](https://github.com/codewithmuh) <sub>&#64;codewithmuh</sub> | **172** | 229 | <sub>Lahore, Pakistan</sub> |
-| 362 | [Muhammad Zaryab Rafique](https://github.com/mzaryabrafique) <sub>&#64;mzaryabrafique</sub> | **172** | 146 | <sub>Lahore, Pakistan</sub> |
-| 363 | [Tayyaba Tabassum](https://github.com/tayyabadev) <sub>&#64;tayyabadev</sub> | **172** | 29 | <sub>Pakistan</sub> |
-| 364 | [BALOOCH](https://github.com/BALOOXH-BRAND) <sub>&#64;BALOOXH-BRAND</sub> | **172** | 28 | <sub>Pakistan</sub> |
-| 365 | [RuhamaMalik](https://github.com/RuhamaMalik) <sub>&#64;RuhamaMalik</sub> | **171** | 65 | <sub>Karachi , Pakistan</sub> |
-| 366 | [Shahzaib-Anees](https://github.com/Shahzaib-Anees) <sub>&#64;Shahzaib-Anees</sub> | **171** | 64 | <sub>Karachi,Sindh,Pakistan</sub> |
-| 367 | [Sohaib Nehal](https://github.com/sohaibnehal) <sub>&#64;sohaibnehal</sub> | **171** | 33 | <sub>Karachi</sub> |
-| 368 | [Ali Khan](https://github.com/oliviaharmx) <sub>&#64;oliviaharmx</sub> | **171** | 1 | <sub>Karachi, Pakistan</sub> |
+| 361 | [Muhammad Zaryab Rafique](https://github.com/mzaryabrafique) <sub>&#64;mzaryabrafique</sub> | **172** | 146 | <sub>Lahore, Pakistan</sub> |
+| 362 | [Tayyaba Tabassum](https://github.com/tayyabadev) <sub>&#64;tayyabadev</sub> | **172** | 29 | <sub>Pakistan</sub> |
+| 363 | [BALOOCH](https://github.com/BALOOXH-BRAND) <sub>&#64;BALOOXH-BRAND</sub> | **172** | 28 | <sub>Pakistan</sub> |
+| 364 | [Maqbool Ahmed](https://github.com/Maqbool61) <sub>&#64;Maqbool61</sub> | **172** | 28 | <sub>Pakistan</sub> |
+| 365 | [Muhammad Rashid](https://github.com/codewithmuh) <sub>&#64;codewithmuh</sub> | **171** | 229 | <sub>Lahore, Pakistan</sub> |
+| 366 | [RuhamaMalik](https://github.com/RuhamaMalik) <sub>&#64;RuhamaMalik</sub> | **171** | 65 | <sub>Karachi , Pakistan</sub> |
+| 367 | [Shahzaib-Anees](https://github.com/Shahzaib-Anees) <sub>&#64;Shahzaib-Anees</sub> | **171** | 64 | <sub>Karachi,Sindh,Pakistan</sub> |
+| 368 | [Sohaib Nehal](https://github.com/sohaibnehal) <sub>&#64;sohaibnehal</sub> | **171** | 33 | <sub>Karachi</sub> |
 | 369 | [Sadiq Shah](https://github.com/sadiqshah786) <sub>&#64;sadiqshah786</sub> | **170** | 107 | <sub>Pakistan</sub> |
 | 370 | [Mehmood-Ul-Haq](https://github.com/mehmoodulhaq570) <sub>&#64;mehmoodulhaq570</sub> | **170** | 63 | <sub>UET, Lahore: PK</sub> |
 | 371 | [Asima Parveen](https://github.com/Asima-Parveen1) <sub>&#64;Asima-Parveen1</sub> | **170** | 11 | <sub>Kasur Punjab</sub> |
 | 372 | [Miraj Balghari](https://github.com/MirajBalghari) <sub>&#64;MirajBalghari</sub> | **170** | 8 | <sub>pakistan</sub> |
 | 373 | [Waseem Baloch](https://github.com/waseembaloch21) <sub>&#64;waseembaloch21</sub> | **169** | 61 | <sub>Karachi</sub> |
 | 374 | [Ahsan Khan](https://github.com/ahsankhan26) <sub>&#64;ahsankhan26</sub> | **169** | 31 | <sub>Karachi, Pakistan</sub> |
-| 375 | [Layeq Layeqat](https://github.com/layeqleyaqat) <sub>&#64;layeqleyaqat</sub> | **169** | 30 | <sub>Pakistan</sub> |
-| 376 | [Yousuf Soomro](https://github.com/Yousuf-developer) <sub>&#64;Yousuf-developer</sub> | **169** | 3 | <sub>Pakistan, Karachi</sub> |
-| 377 | [Sami Ullah Khan](https://github.com/devsamikhan) <sub>&#64;devsamikhan</sub> | **168** | 33 | <sub>Pakistan</sub> |
-| 378 | [RedByts Security](https://github.com/skyw4tch3r) <sub>&#64;skyw4tch3r</sub> | **168** | 33 | <sub>Pakistan</sub> |
-| 379 | [Abdulbasit](https://github.com/AbdulBasitBinQadeer) <sub>&#64;AbdulBasitBinQadeer</sub> | **168** | 16 | <sub>Multan</sub> |
-| 380 | [Muhammad Waseem](https://github.com/Mwaseemzakir) <sub>&#64;Mwaseemzakir</sub> | **168** | 15 | <sub>Lahore,Pakistan</sub> |
-| 381 | [Sheryar](https://github.com/ninjhacks) <sub>&#64;ninjhacks</sub> | **168** | 10 | <sub>Pakistan</sub> |
-| 382 | [skahmerali](https://github.com/skahmerali) <sub>&#64;skahmerali</sub> | **167** | 130 | <sub>Karachi, Pakistan</sub> |
-| 383 | [Muhammad Hamza](https://github.com/Hamzi-SE) <sub>&#64;Hamzi-SE</sub> | **167** | 31 | <sub>Pakistan</sub> |
-| 384 | [Hannan](https://github.com/truehannan) <sub>&#64;truehannan</sub> | **166** | 60 | <sub>Pakistan</sub> |
-| 385 | [Muhammad Aziz](https://github.com/zeezeee96) <sub>&#64;zeezeee96</sub> | **166** | 13 | <sub>Chakwal, Punjab, Pakistan</sub> |
-| 386 | [mujeeb ul hasssan](https://github.com/mubeeyashkun95) <sub>&#64;mubeeyashkun95</sub> | **166** | 10 | <sub>Gilgt Pakistan</sub> |
+| 375 | [Yousuf Soomro](https://github.com/Yousuf-developer) <sub>&#64;Yousuf-developer</sub> | **169** | 3 | <sub>Pakistan, Karachi</sub> |
+| 376 | [Sami Ullah Khan](https://github.com/devsamikhan) <sub>&#64;devsamikhan</sub> | **168** | 33 | <sub>Pakistan</sub> |
+| 377 | [RedByts Security](https://github.com/skyw4tch3r) <sub>&#64;skyw4tch3r</sub> | **168** | 33 | <sub>Pakistan</sub> |
+| 378 | [Abdulbasit](https://github.com/AbdulBasitBinQadeer) <sub>&#64;AbdulBasitBinQadeer</sub> | **168** | 16 | <sub>Multan</sub> |
+| 379 | [Muhammad Waseem](https://github.com/Mwaseemzakir) <sub>&#64;Mwaseemzakir</sub> | **168** | 15 | <sub>Lahore,Pakistan</sub> |
+| 380 | [skahmerali](https://github.com/skahmerali) <sub>&#64;skahmerali</sub> | **167** | 130 | <sub>Karachi, Pakistan</sub> |
+| 381 | [Muhammad Hamza](https://github.com/Hamzi-SE) <sub>&#64;Hamzi-SE</sub> | **167** | 31 | <sub>Pakistan</sub> |
+| 382 | [Layeq Layeqat](https://github.com/layeqleyaqat) <sub>&#64;layeqleyaqat</sub> | **167** | 30 | <sub>Pakistan</sub> |
+| 383 | [Muhammad Aziz](https://github.com/zeezeee96) <sub>&#64;zeezeee96</sub> | **167** | 13 | <sub>Chakwal, Punjab, Pakistan</sub> |
+| 384 | [Sheryar](https://github.com/ninjhacks) <sub>&#64;ninjhacks</sub> | **167** | 10 | <sub>Pakistan</sub> |
+| 385 | [mujeeb ul hasssan](https://github.com/mubeeyashkun95) <sub>&#64;mubeeyashkun95</sub> | **166** | 10 | <sub>Gilgt Pakistan</sub> |
+| 386 | [Hannan](https://github.com/truehannan) <sub>&#64;truehannan</sub> | **165** | 61 | <sub>Pakistan</sub> |
 | 387 | [Muhammad Yasir](https://github.com/yasirshabeer912) <sub>&#64;yasirshabeer912</sub> | **165** | 32 | <sub>Pakistan</sub> |
 | 388 | [Abdul Hafeez](https://github.com/abdul-hafeez12) <sub>&#64;abdul-hafeez12</sub> | **163** | 24 | <sub>Pakistan</sub> |
 | 389 | [MUHAMMAD ADIL RAZA](https://github.com/madilraza) <sub>&#64;madilraza</sub> | **162** | 342 | <sub>karachi, sindh, Pakistan</sub> |

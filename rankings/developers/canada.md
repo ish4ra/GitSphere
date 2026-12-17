@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic</sub></td>
-<td align="right"><b>34,330</b></td>
+<td align="right"><b>34,342</b></td>
 <td align="right">24,857</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshwcomeau"><b>Joshua Comeau</b></a><br><sub>&#64;joshwcomeau</sub></td>
-<td align="right"><b>8,229</b></td>
+<td align="right"><b>8,228</b></td>
 <td align="right">235</td>
 <td><sub>Montreal, QC</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/graydon"><img src="https://avatars.githubusercontent.com/u/14097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graydon"><b>Graydon Hoare</b></a><br><sub>&#64;graydon</sub></td>
-<td align="right"><b>8,123</b></td>
+<td align="right"><b>8,125</b></td>
 <td align="right">620</td>
 <td><sub>Vancouver, BC</sub></td>
 </tr>
@@ -898,8 +898,8 @@
 | 256 | [David Luecke](https://github.com/daffl) <sub>&#64;daffl</sub> | **804** | 27 | <sub>Vancouver, BC</sub> |
 | 257 | [Mirza Beig](https://github.com/MirzaBeig) <sub>&#64;MirzaBeig</sub> | **802** | 33 | <sub>Canada</sub> |
 | 258 | [Muratcan Koylan](https://github.com/muratcankoylan) <sub>&#64;muratcankoylan</sub> | **801** | 147 | <sub>Toronto</sub> |
-| 259 | [Janic Duplessis](https://github.com/janicduplessis) <sub>&#64;janicduplessis</sub> | **799** | 190 | <sub>Montreal, Canada</sub> |
-| 260 | [Liz Fong-Jones](https://github.com/lizthegrey) <sub>&#64;lizthegrey</sub> | **799** | 67 | <sub>Vancouver, BC</sub> |
+| 259 | [Liz Fong-Jones](https://github.com/lizthegrey) <sub>&#64;lizthegrey</sub> | **800** | 67 | <sub>Vancouver, BC</sub> |
+| 260 | [Janic Duplessis](https://github.com/janicduplessis) <sub>&#64;janicduplessis</sub> | **799** | 190 | <sub>Montreal, Canada</sub> |
 | 261 | [Cluvex](https://github.com/CluvexStudio) <sub>&#64;CluvexStudio</sub> | **796** | 35 | <sub>Toronto, Canada</sub> |
 | 262 | [Xiu-zhe (Roger) Luo](https://github.com/Roger-luo) <sub>&#64;Roger-luo</sub> | **794** | 292 | <sub>Toronto</sub> |
 | 263 | [Lazar Nikolov](https://github.com/nikolovlazar) <sub>&#64;nikolovlazar</sub> | **787** | 117 | <sub>Toronto, Canada</sub> |
@@ -1457,12 +1457,12 @@
 | 799 | [Robin Millette](https://github.com/millette) <sub>&#64;millette</sub> | **310** | 3,662 | <sub>Lac-aux-Sables, Québec, Canada</sub> |
 | 800 | [Pippin Barr](https://github.com/pippinbarr) <sub>&#64;pippinbarr</sub> | **310** | 159 | <sub>Montréal</sub> |
 | 801 | [ricky](https://github.com/rickycodes) <sub>&#64;rickycodes</sub> | **310** | 98 | <sub>Canada</sub> |
-| 802 | [João Felipe Santos](https://github.com/jfsantos) <sub>&#64;jfsantos</sub> | **309** | 313 | <sub>Vancouver, BC, Canada</sub> |
-| 803 | [Zoltan](https://github.com/zoltan-nz) <sub>&#64;zoltan-nz</sub> | **309** | 263 | <sub>North Vancouver, BC</sub> |
-| 804 | [Ben McMahen](https://github.com/bmcmahen) <sub>&#64;bmcmahen</sub> | **309** | 239 | <sub>Vancouver, British Columbia</sub> |
-| 805 | [Filipe Oliveira](https://github.com/fmoliveira) <sub>&#64;fmoliveira</sub> | **309** | 191 | <sub>Toronto</sub> |
-| 806 | [Carl Sverre](https://github.com/carlsverre) <sub>&#64;carlsverre</sub> | **309** | 170 | <sub>Vancouver, BC, Canada</sub> |
-| 807 | [Theriault Benoit](https://github.com/theriaubenoit-ops) <sub>&#64;theriaubenoit-ops</sub> | **309** | 2 | <sub>Quebec, Canada</sub> |
+| 802 | [Zoltan](https://github.com/zoltan-nz) <sub>&#64;zoltan-nz</sub> | **309** | 263 | <sub>North Vancouver, BC</sub> |
+| 803 | [Ben McMahen](https://github.com/bmcmahen) <sub>&#64;bmcmahen</sub> | **309** | 239 | <sub>Vancouver, British Columbia</sub> |
+| 804 | [Filipe Oliveira](https://github.com/fmoliveira) <sub>&#64;fmoliveira</sub> | **309** | 191 | <sub>Toronto</sub> |
+| 805 | [Carl Sverre](https://github.com/carlsverre) <sub>&#64;carlsverre</sub> | **309** | 170 | <sub>Vancouver, BC, Canada</sub> |
+| 806 | [Theriault Benoit](https://github.com/theriaubenoit-ops) <sub>&#64;theriaubenoit-ops</sub> | **309** | 2 | <sub>Quebec, Canada</sub> |
+| 807 | [João Felipe Santos](https://github.com/jfsantos) <sub>&#64;jfsantos</sub> | **308** | 313 | <sub>Vancouver, BC, Canada</sub> |
 | 808 | [Patrick Gaskin](https://github.com/pgaskin) <sub>&#64;pgaskin</sub> | **308** | 106 | <sub>Ottawa, Canada</sub> |
 | 809 | [Claude Pageau](https://github.com/pageauc) <sub>&#64;pageauc</sub> | **308** | 37 | <sub>Port Elgin Ontario</sub> |
 | 810 | [Kyle Halladay](https://github.com/khalladay) <sub>&#64;khalladay</sub> | **308** | 24 | <sub>Vancouver, BC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,940 attributed developers are tracked; the cutoff is 256 followers.
+- Organizations are excluded. 1,943 attributed developers are tracked; the cutoff is 256 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

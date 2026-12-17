@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/qiandao"><b>binux/qiandao</b></a><br><sub>签到</sub></td>
-<td align="right"><b>3,412</b></td>
+<td align="right"><b>3,411</b></td>
 <td align="right">670</td>
 <td>JavaScript</td>
 </tr>
@@ -61,21 +61,21 @@
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
 <td align="right"><b>3,230</b></td>
-<td align="right">623</td>
+<td align="right">622</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,071</b></td>
+<td align="right"><b>3,072</b></td>
 <td align="right">429</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,906</b></td>
-<td align="right">268</td>
+<td align="right"><b>2,907</b></td>
+<td align="right">269</td>
 <td>C</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/yaaw"><b>binux/yaaw</b></a><br><sub>Yet Another Aria2 Webui in pure HTML/CSS/Javascirpt</sub></td>
-<td align="right"><b>2,353</b></td>
+<td align="right"><b>2,352</b></td>
 <td align="right">397</td>
 <td>JavaScript</td>
 </tr>
@@ -741,7 +741,7 @@
 | Rust | 6 | ████ | 3.3k | #13 <a href="https://github.com/huytd/kanban-app">huytd/kanban-app</a> |
 | Go | 5 | ███▍ | 11k | #2 <a href="https://github.com/sosedoff/pgweb">sosedoff/pgweb</a> |
 | Swift | 5 | ███▍ | 1.9k | #21 <a href="https://github.com/honghaoz/Ji">honghaoz/Ji</a> |
-| C | 3 | ██ | 4.8k | #8 <a href="https://github.com/mvp/uhubctl">mvp/uhubctl</a> |
+| C | 3 | ██ | 4.9k | #8 <a href="https://github.com/mvp/uhubctl">mvp/uhubctl</a> |
 | HTML | 3 | ██ | 1.4k | #19 <a href="https://github.com/mars/heroku-cra-node">mars/heroku-cra-node</a> |
 | C# | 3 | ██ | 767 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
 | Shell | 2 | █▍ | 3.4k | #6 <a href="https://github.com/mars/create-react-app-buildpack">mars/create-react-app-buildpack</a> |

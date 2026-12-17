@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,31 +108,31 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/sweetprecision"><img src="https://avatars.githubusercontent.com/u/244347206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetprecision"><b>&#42; yuko 🐇 ︶ ludwig</b></a><br><sub>&#64;sweetprecision</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">1</td>
+<td><sub>: usually at DOCKS , anywhere alone/with friend…</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/AnXh3L0"><img src="https://avatars.githubusercontent.com/u/25004151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnXh3L0"><b>Anxhelo Lushka</b></a><br><sub>&#64;AnXh3L0</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">15</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/adamyi"><img src="https://avatars.githubusercontent.com/u/5311091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamyi"><b>Adam Yi</b></a><br><sub>&#64;adamyi</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">93</td>
 <td><sub>Planet Vulcan</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/banago"><img src="https://avatars.githubusercontent.com/u/339914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banago"><b>Baki Goxhaj</b></a><br><sub>&#64;banago</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">28</td>
 <td><sub>Vlorë, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/sweetprecision"><img src="https://avatars.githubusercontent.com/u/244347206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetprecision"><b>&#42; yuko 🐇 ︶ ludwig</b></a><br><sub>&#64;sweetprecision</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">1</td>
-<td><sub>: usually at DOCKS , anywhere alone/with friend…</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -661,59 +661,59 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/fdeliu"><img src="https://avatars.githubusercontent.com/u/43107323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdeliu"><b>Flamur Deliu</b></a><br><sub>&#64;fdeliu</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">15</td>
-<td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/ErsiHoxholli"><img src="https://avatars.githubusercontent.com/u/108173531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErsiHoxholli"><b>Ersi Hoxholli</b></a><br><sub>&#64;ErsiHoxholli</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td><sub>Tiranë, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/GentBajko"><img src="https://avatars.githubusercontent.com/u/59751573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GentBajko"><b>Gent Bajko</b></a><br><sub>&#64;GentBajko</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">10</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Amarildoo"><img src="https://avatars.githubusercontent.com/u/34867366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amarildoo"><b>Amarildo Gjeçaj</b></a><br><sub>&#64;Amarildoo</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/hisuic"><img src="https://avatars.githubusercontent.com/u/130957043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hisuic"><b>hisuic</b></a><br><sub>&#64;hisuic</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">65</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/abrahaj"><img src="https://avatars.githubusercontent.com/u/296327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahaj"><b>A Brahaj</b></a><br><sub>&#64;abrahaj</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">29</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/albanafmeti"><img src="https://avatars.githubusercontent.com/u/11160896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albanafmeti"><b>Alban Afmeti</b></a><br><sub>&#64;albanafmeti</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">29</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/eponari"><img src="https://avatars.githubusercontent.com/u/61910013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eponari"><b>Edison Ponari</b></a><br><sub>&#64;eponari</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">15</td>
 <td><sub>Tirane, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/fdeliu"><img src="https://avatars.githubusercontent.com/u/43107323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdeliu"><b>Flamur Deliu</b></a><br><sub>&#64;fdeliu</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">15</td>
+<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1532,9 +1532,9 @@
 | 874 | [iridaballiu](https://github.com/helloira-al) <sub>&#64;helloira-al</sub> | **1** | 16 | <sub>Albania</sub> |
 | 875 | [Klisard Muça](https://github.com/klisard) <sub>&#64;klisard</sub> | **1** | 16 | <sub>Tirana, Albania</sub> |
 | 876 | [Oltion Elezi](https://github.com/OltionElezi) <sub>&#64;OltionElezi</sub> | **1** | 16 | <sub>Tirana - Albania</sub> |
-| 877 | [Soni Balla](https://github.com/SONIB2) <sub>&#64;SONIB2</sub> | **1** | 16 | <sub>Tirana, Albania</sub> |
-| 878 | [Eni Cela](https://github.com/EniCela) <sub>&#64;EniCela</sub> | **1** | 15 | <sub>Tirane, Albania</sub> |
-| 879 | [Kliv Spahiu](https://github.com/klivsp) <sub>&#64;klivsp</sub> | **1** | 15 | <sub>Tirane , Albania</sub> |
+| 877 | [Eni Cela](https://github.com/EniCela) <sub>&#64;EniCela</sub> | **1** | 15 | <sub>Tirane, Albania</sub> |
+| 878 | [Kliv Spahiu](https://github.com/klivsp) <sub>&#64;klivsp</sub> | **1** | 15 | <sub>Tirane , Albania</sub> |
+| 879 | [Soni Balla](https://github.com/SONIB2) <sub>&#64;SONIB2</sub> | **1** | 15 | <sub>Tirana, Albania</sub> |
 | 880 | [Alba Zefi](https://github.com/AlbaZefi) <sub>&#64;AlbaZefi</sub> | **1** | 14 | <sub>Tirana, Albania</sub> |
 | 881 | [Eno Bendi](https://github.com/Eno107) <sub>&#64;Eno107</sub> | **1** | 14 | <sub>Albania</sub> |
 | 882 | [Ersad Muçollari](https://github.com/ersad03) <sub>&#64;ersad03</sub> | **1** | 14 | <sub>Albania</sub> |
@@ -1668,14 +1668,14 @@
 | :-- | --: | :-- | :-- |
 | Tirana | 403 | ████████ | #1 <a href="https://github.com/vasilirigels">&#64;vasilirigels</a> |
 | Tirane | 92 | █▉ | #43 <a href="https://github.com/redjanym">&#64;redjanym</a> |
-| Tiranë | 14 | ▎ | #93 <a href="https://github.com/ErsiHoxholli">&#64;ErsiHoxholli</a> |
+| Tiranë | 14 | ▎ | #92 <a href="https://github.com/ErsiHoxholli">&#64;ErsiHoxholli</a> |
 | Durres | 14 | ▎ | #115 <a href="https://github.com/MaryOJob">&#64;MaryOJob</a> |
 | Tirane Albania | 11 | ▎ | #105 <a href="https://github.com/EneaRuka">&#64;EneaRuka</a> |
 | Tirana Albania | 10 | ▎ | #38 <a href="https://github.com/myelin0">&#64;myelin0</a> |
 | Shkoder | 8 | ▏ | #204 <a href="https://github.com/eriuni">&#64;eriuni</a> |
 | CET | 6 | ▏ | #3 <a href="https://github.com/gutogalego">&#64;gutogalego</a> |
 | Planet | 6 | ▏ | #11 <a href="https://github.com/NiazMorshed2007">&#64;NiazMorshed2007</a> |
-| Vlorë | 5 | ▏ | #15 <a href="https://github.com/banago">&#64;banago</a> |
+| Vlorë | 5 | ▏ | #16 <a href="https://github.com/banago">&#64;banago</a> |
 | Fier | 5 | ▏ | #502 <a href="https://github.com/BesianSherifaj-AI">&#64;BesianSherifaj-AI</a> |
 | Durrës | 4 | ▏ | #53 <a href="https://github.com/kelvincobanaj">&#64;kelvincobanaj</a> |
 | Vlore | 4 | ▏ | #498 <a href="https://github.com/OlegDrobina">&#64;OlegDrobina</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,499 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 3 of 141 in round 1.
+- **Location discovery:** term 6 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tkarim45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects"><b>tkarim45/Beginner-Data-Science-Projects</b></a><br><sub>This repository is a curated collection of hands-on data science projects tailored for beginners. Whether you&#39;re just s…</sub></td>
-<td align="right"><b>3,424</b></td>
-<td align="right">616</td>
+<td align="right"><b>3,432</b></td>
+<td align="right">617</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -312,35 +312,35 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/botui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botui/botui"><b>botui/botui</b></a><br><sub>🤖 A JavaScript framework for building conversational UIs</sub></td>
-<td align="right"><b>2,898</b></td>
-<td align="right">366</td>
+<td align="right"><b>2,897</b></td>
+<td align="right">367</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ScrollToPrompt"><b>AhmadHassan-BTed/ScrollToPrompt</b></a><br><sub>Navigation minimap extension for modern AI chat interfaces, injecting responsive scrollbar indicators via Shadow DOM is…</sub></td>
-<td align="right"><b>2,755</b></td>
-<td align="right">3</td>
+<td align="right"><b>2,747</b></td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/GardenPulse"><b>AhmadHassan-BTed/GardenPulse</b></a><br><sub>Method-agnostic smart garden companion built with React Native, Expo, and TypeScript. Adapts to soil, hydro, container,…</sub></td>
-<td align="right"><b>2,741</b></td>
+<td align="right"><b>2,736</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/AuraEconomy"><b>AhmadHassan-BTed/AuraEconomy</b></a><br><sub>Interactive Twitch gamification engine combining C# Streamer.bot pipelines, WAL-mode SQLite, and visual WebSockets over…</sub></td>
-<td align="right"><b>2,730</b></td>
+<td align="right"><b>2,723</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/saifyxpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saifyxpro/HeadlessX"><b>saifyxpro/HeadlessX</b></a><br><sub>The undetected self-hosted browser automation platform. Powered by Camoufox (Firefox) for 0% detection rates. Built for…</sub></td>
-<td align="right"><b>2,375</b></td>
+<td align="right"><b>2,377</b></td>
 <td align="right">285</td>
 <td>TypeScript</td>
 </tr>

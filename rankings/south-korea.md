@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;971k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;971k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
 
 </div>
 
@@ -606,29 +606,29 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/leehosung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leehosung/awesome-devteam"><b>leehosung/awesome-devteam</b></a><br><sub>좋은 개발팀을 만드는데 도움이 되는 자료</sub></td>
-<td align="right"><b>3,394</b></td>
+<td align="right"><b>3,393</b></td>
 <td align="right">291</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
+<td align="right"><b>3,351</b></td>
+<td align="right">586</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/devxoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devxoul/URLNavigator"><b>devxoul/URLNavigator</b></a><br><sub>⛵️ Elegant URL Routing for Swift</sub></td>
 <td align="right"><b>3,338</b></td>
 <td align="right">298</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,327</b></td>
-<td align="right">579</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">87</td>
 <td><img src="https://github.com/OvenMediaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OvenMediaLabs/OvenMediaEngine"><b>OvenMediaLabs/OvenMediaEngine</b></a><br><sub>OvenMediaEngine (OME) is a Sub-Second Latency Live Streaming Server with Large-Scale and High-Definition. #WebRTC #LLHLS</sub></td>
-<td align="right"><b>3,320</b></td>
-<td align="right">1,150</td>
+<td align="right"><b>3,319</b></td>
+<td align="right">1,151</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -641,84 +641,84 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/milooy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milooy/remote-or-flexible-work-company-in-korea"><b>milooy/remote-or-flexible-work-company-in-korea</b></a><br><sub>한국에서 원격근무 혹은 자율출퇴근이 되는 회사 리스트를 아카이브합니다</sub></td>
-<td align="right"><b>3,279</b></td>
+<td align="right"><b>3,280</b></td>
 <td align="right">297</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/nlp-roadmap"><b>graykode/nlp-roadmap</b></a><br><sub>ROADMAP(Mind Map) and KEYWORD for students those who have interest in learning NLP</sub></td>
-<td align="right"><b>3,266</b></td>
-<td align="right">511</td>
+<td align="right"><b>3,264</b></td>
+<td align="right">510</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
-<td align="right"><b>3,236</b></td>
-<td align="right">387</td>
+<td align="right"><b>3,238</b></td>
+<td align="right">386</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hyochan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyochan/react-native-iap"><b>hyochan/react-native-iap</b></a> <sub>archived</sub><br><sub>Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for Re…</sub></td>
-<td align="right"><b>3,217</b></td>
+<td align="right"><b>3,216</b></td>
 <td align="right">681</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,201</b></td>
+<td align="right"><b>3,203</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
+<td align="right"><b>3,184</b></td>
+<td align="right">463</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/kciter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kciter/qart.js"><b>kciter/qart.js</b></a><br><sub>Generate artistic QR code. 🎨</sub></td>
 <td align="right"><b>3,182</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,171</b></td>
-<td align="right">460</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">96</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,161</b></td>
-<td align="right">236</td>
+<td align="right"><b>3,169</b></td>
+<td align="right">235</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/kewlbear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kewlbear/FFmpeg-iOS-build-script"><b>kewlbear/FFmpeg-iOS-build-script</b></a><br><sub>Shell scripts to build FFmpeg for iOS and tvOS</sub></td>
-<td align="right"><b>3,096</b></td>
+<td align="right"><b>3,097</b></td>
 <td align="right">888</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
-<td align="right"><b>3,080</b></td>
+<td align="right"><b>3,081</b></td>
 <td align="right">416</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,071</b></td>
-<td align="right">171</td>
+<td align="right"><b>3,072</b></td>
+<td align="right">172</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/qwopqwop200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qwopqwop200/GPTQ-for-LLaMa"><b>qwopqwop200/GPTQ-for-LLaMa</b></a><br><sub>4 bits quantization of LLaMA using GPTQ</sub></td>
-<td align="right"><b>3,070</b></td>
+<td align="right"><b>3,069</b></td>
 <td align="right">445</td>
 <td>Python</td>
 </tr>
@@ -744,7 +744,7 @@
 | Jupyter Notebook | 2 | ▌ | 19k | #17 <a href="https://github.com/graykode/nlp-tutorial">graykode/nlp-tutorial</a> |
 | Shell | 2 | ▌ | 11k | #31 <a href="https://github.com/Dhghomon/easy_rust">Dhghomon/easy&#95;rust</a> |
 | C++ | 2 | ▌ | 11k | #35 <a href="https://github.com/ipkn/crow">ipkn/crow</a> |
-| Kotlin | 2 | ▌ | 6.2k | #96 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
+| Kotlin | 2 | ▌ | 6.3k | #96 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
 | C# | 1 | ▎ | 37k | #4 <a href="https://github.com/KnifeLemon/Filee">KnifeLemon/Filee</a> |
 | SCSS | 1 | ▎ | 6.0k | #47 <a href="https://github.com/black7375/Firefox-UI-Fix">black7375/Firefox-UI-Fix</a> |
 | Handlebars | 1 | ▎ | 5.6k | #49 <a href="https://github.com/yeun/open-color">yeun/open-color</a> |
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,070 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,069 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

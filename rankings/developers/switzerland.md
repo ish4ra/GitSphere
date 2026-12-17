@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>63,850</b></td>
+<td align="right"><b>63,857</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -1120,7 +1120,7 @@
 | 478 | [Mario Deluna](https://github.com/mario-deluna) <sub>&#64;mario-deluna</sub> | **173** | 43 | <sub>Zürich, Switzerland</sub> |
 | 479 | [syzer](https://github.com/syzer) <sub>&#64;syzer</sub> | **172** | 673 | <sub>Basel/Zurich</sub> |
 | 480 | [Peter Stöckli](https://github.com/p-) <sub>&#64;p-</sub> | **172** | 172 | <sub>Switzerland</sub> |
-| 481 | [Yuri Katkov](https://github.com/ganqqwerty) <sub>&#64;ganqqwerty</sub> | **172** | 61 | <sub>Lausanne, Switzerland</sub> |
+| 481 | [Yuri Katkov](https://github.com/ganqqwerty) <sub>&#64;ganqqwerty</sub> | **172** | 62 | <sub>Lausanne, Switzerland</sub> |
 | 482 | [LudovicoBessi](https://github.com/ludoro) <sub>&#64;ludoro</sub> | **172** | 43 | <sub>Zurich, Switzerland</sub> |
 | 483 | [KalmanNet](https://github.com/KalmanNet) <sub>&#64;KalmanNet</sub> | **172** | 20 | <sub>Switzerland</sub> |
 | 484 | [Karl Kurzer](https://github.com/karlkurzer) <sub>&#64;karlkurzer</sub> | **172** | 12 | <sub>Zurich, Switzerland</sub> |
@@ -1138,7 +1138,7 @@
 | 496 | [Marvin Ramin](https://github.com/Mauin) <sub>&#64;Mauin</sub> | **169** | 51 | <sub>Zurich, Switzerland</sub> |
 | 497 | [Thomas Bradford](https://github.com/kode4food) <sub>&#64;kode4food</sub> | **169** | 27 | <sub>Zürich, Switzerland</sub> |
 | 498 | [Julian Arni](https://github.com/jkarni) <sub>&#64;jkarni</sub> | **168** | 136 | <sub>Berlin, Germany and Basel, Swit…</sub> |
-| 499 | [Colin Finck](https://github.com/ColinFinck) <sub>&#64;ColinFinck</sub> | **168** | 82 | <sub>Greater Zurich Area, Switzerland</sub> |
+| 499 | [Colin Finck](https://github.com/ColinFinck) <sub>&#64;ColinFinck</sub> | **168** | 83 | <sub>Greater Zurich Area, Switzerland</sub> |
 | 500 | [Cypherpunk Samurai](https://github.com/CypherpunkSamurai) <sub>&#64;CypherpunkSamurai</sub> | **168** | 75 | <sub>/root/</sub> |
 
 </details>
@@ -1626,15 +1626,15 @@
 | 968 | [David Gräff](https://github.com/davidgraeff) <sub>&#64;davidgraeff</sub> | **95** | 17 | <sub>Switzerland St Gallen</sub> |
 | 969 | [Arne Schneuing](https://github.com/arneschneuing) <sub>&#64;arneschneuing</sub> | **95** | 5 | <sub>Lausanne, Switzerland</sub> |
 | 970 | [Decoderman](https://github.com/decoderman) <sub>&#64;decoderman</sub> | **95** | 2 | <sub>Switzerland</sub> |
-| 971 | [Pierre Penninckx](https://github.com/ibizaman) <sub>&#64;ibizaman</sub> | **94** | 111 | <sub>Switzerland</sub> |
-| 972 | [John Whittington](https://github.com/tuna-f1sh) <sub>&#64;tuna-f1sh</sub> | **94** | 106 | <sub>Zug, Switzerland</sub> |
-| 973 | [Mete Balci](https://github.com/metebalci) <sub>&#64;metebalci</sub> | **94** | 68 | <sub>Switzerland</sub> |
-| 974 | [Glyn Matthews](https://github.com/glynos) <sub>&#64;glynos</sub> | **94** | 58 | <sub>Zurich, Switzerland</sub> |
-| 975 | [Ghazal Kalhor](https://github.com/kalhorghazal) <sub>&#64;kalhorghazal</sub> | **94** | 53 | <sub>Switzerland</sub> |
-| 976 | [Rangsiman Ketkaew](https://github.com/rangsimanketkaew) <sub>&#64;rangsimanketkaew</sub> | **94** | 52 | <sub>Zurich, Switzerland</sub> |
-| 977 | [Steven H. Wang](https://github.com/shwang) <sub>&#64;shwang</sub> | **94** | 45 | <sub>Zürich, Switzerland</sub> |
-| 978 | [Guillermo Facundo (Willy)](https://github.com/thewillyhuman) <sub>&#64;thewillyhuman</sub> | **94** | 23 | <sub>Switzerland</sub> |
-| 979 | [Umberto Nocelli](https://github.com/unocelli) <sub>&#64;unocelli</sub> | **94** | 4 | <sub>Bern, Switzerland</sub> |
+| 971 | [John Whittington](https://github.com/tuna-f1sh) <sub>&#64;tuna-f1sh</sub> | **94** | 106 | <sub>Zug, Switzerland</sub> |
+| 972 | [Mete Balci](https://github.com/metebalci) <sub>&#64;metebalci</sub> | **94** | 68 | <sub>Switzerland</sub> |
+| 973 | [Glyn Matthews](https://github.com/glynos) <sub>&#64;glynos</sub> | **94** | 58 | <sub>Zurich, Switzerland</sub> |
+| 974 | [Ghazal Kalhor](https://github.com/kalhorghazal) <sub>&#64;kalhorghazal</sub> | **94** | 53 | <sub>Switzerland</sub> |
+| 975 | [Rangsiman Ketkaew](https://github.com/rangsimanketkaew) <sub>&#64;rangsimanketkaew</sub> | **94** | 52 | <sub>Zurich, Switzerland</sub> |
+| 976 | [Steven H. Wang](https://github.com/shwang) <sub>&#64;shwang</sub> | **94** | 45 | <sub>Zürich, Switzerland</sub> |
+| 977 | [Guillermo Facundo (Willy)](https://github.com/thewillyhuman) <sub>&#64;thewillyhuman</sub> | **94** | 23 | <sub>Switzerland</sub> |
+| 978 | [Umberto Nocelli](https://github.com/unocelli) <sub>&#64;unocelli</sub> | **94** | 4 | <sub>Bern, Switzerland</sub> |
+| 979 | [Pierre Penninckx](https://github.com/ibizaman) <sub>&#64;ibizaman</sub> | **93** | 111 | <sub>Switzerland</sub> |
 | 980 | [Jeff Allen](https://github.com/jeffallen) <sub>&#64;jeffallen</sub> | **93** | 101 | <sub>Lausanne, Switzerland</sub> |
 | 981 | [Rajula Vineet Reddy](https://github.com/rajula96reddy) <sub>&#64;rajula96reddy</sub> | **93** | 52 | <sub>Geneva, Switzerland</sub> |
 | 982 | [Adrian Huerta](https://github.com/adrHuerta) <sub>&#64;adrHuerta</sub> | **93** | 41 | <sub>Bern, Switzerland</sub> |

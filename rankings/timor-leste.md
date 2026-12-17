@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;492 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;493 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
 
 </div>
 
@@ -80,59 +80,59 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/Kicebear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicebear/GEEK-pro"><b>Kicebear/GEEK-pro</b></a><br><sub>强力卸载</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/pratika-MVVM-BmiCalculator"><b>Noro18/pratika-MVVM-BmiCalculator</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/sergiojosevalente.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm"><b>sergiojosevalente/FinalProject-gait-cycle-detection-algorithm</b></a><br><sub>Hi, here is my final project on the gait cycle detection algorithm, using the esp32 as a microcontroller and the mpu605…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/chronic_disease_predictor"><b>ajitonelsonn/chronic&#95;disease&#95;predictor</b></a><br><sub>An advanced AI-powered tool for predicting chronic disease risks and providing personalized medical recommendations. Th…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/xfitu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xfitu/ActiveDirectoryWebAPI"><b>xfitu/ActiveDirectoryWebAPI</b></a><br><sub>It is Java Web API that Create and Search User&#39;s object and its attributes to and from Microsoft Active Directory and r…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/abindacarmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abindacarmo/dotfiles-i3"><b>abindacarmo/dotfiles-i3</b></a><br><sub>🎨 Personal i3wm dotfiles with dynamic colorscheme using Pywal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/ajitonelsonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajitonelsonn/plant-identifier"><b>ajitonelsonn/plant-identifier</b></a><br><sub>An AI-powered web application that identifies plants from images using LLMA 3.2 model.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/juliaomartins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliaomartins/juliaomartins"><b>juliaomartins/juliaomartins</b></a><br><sub>Juliao Martins Portfolio website</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/Kicebear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicebear/GEEK-pro"><b>Kicebear/GEEK-pro</b></a><br><sub>强力卸载</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -733,16 +733,16 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 27 | #8 <a href="https://github.com/Noro18/neuro-traffic-v2">Noro18/neuro-traffic-v2</a> |
-| No language detected | 17 | ███████▏ | 210 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
+| No language detected | 17 | ███████▏ | 211 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
 | HTML | 11 | ████▋ | 14 | #34 <a href="https://github.com/ajitonelsonn/tutorial_django">ajitonelsonn/tutorial&#95;django</a> |
-| TypeScript | 10 | ████▎ | 20 | #14 <a href="https://github.com/ajitonelsonn/plant-identifier">ajitonelsonn/plant-identifier</a> |
+| TypeScript | 10 | ████▎ | 20 | #15 <a href="https://github.com/ajitonelsonn/plant-identifier">ajitonelsonn/plant-identifier</a> |
 | PHP | 7 | ███ | 18 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |
-| Jupyter Notebook | 6 | ██▌ | 15 | #10 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
+| Jupyter Notebook | 6 | ██▌ | 15 | #11 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
 | JavaScript | 6 | ██▌ | 8 | #27 <a href="https://github.com/timorleste/raster-surface-overlay-vector-map">timorleste/raster-surface-overlay-vecto…</a> |
 | CSS | 5 | ██▏ | 96 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
 | Java | 5 | ██▏ | 37 | #4 <a href="https://github.com/zemalay/biblioteca">zemalay/biblioteca</a> |
 | Kotlin | 3 | █▎ | 10 | #7 <a href="https://github.com/Noro18/CakeOrder">Noro18/CakeOrder</a> |
-| Shell | 3 | █▎ | 5 | #13 <a href="https://github.com/abindacarmo/dotfiles-i3">abindacarmo/dotfiles-i3</a> |
+| Shell | 3 | █▎ | 5 | #14 <a href="https://github.com/abindacarmo/dotfiles-i3">abindacarmo/dotfiles-i3</a> |
 | Dart | 2 | ▉ | 2 | #54 <a href="https://github.com/ajitonelsonn/lafaek_ai_farm">ajitonelsonn/lafaek&#95;ai&#95;farm</a> |
 | C# | 1 | ▍ | 25 | #3 <a href="https://github.com/aersida/GCodeClean">aersida/GCodeClean</a> |
 | Blade | 1 | ▍ | 1 | #66 <a href="https://github.com/abindacarmo/laravel_basic_learning">abindacarmo/laravel&#95;basic&#95;learning</a> |

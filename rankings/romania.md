@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,36 +185,36 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
-<td align="right"><b>3,275</b></td>
-<td align="right">132</td>
+<td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
+<td align="right"><b>3,278</b></td>
+<td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,269</b></td>
-<td align="right">348</td>
+<td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
+<td align="right"><b>3,276</b></td>
+<td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
 <td align="right"><b>3,236</b></td>
-<td align="right">946</td>
+<td align="right">945</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
-<td align="right"><b>3,014</b></td>
-<td align="right">923</td>
+<td align="right"><b>3,013</b></td>
+<td align="right">922</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/iRaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iRaul/creative-portfolios"><b>iRaul/creative-portfolios</b></a><br><sub>🌀 A curated list of Creative Portfolios</sub></td>
-<td align="right"><b>2,883</b></td>
+<td align="right"><b>2,884</b></td>
 <td align="right">310</td>
 <td>JavaScript</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/aistrate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aistrate/AlgorithmsSedgewick"><b>aistrate/AlgorithmsSedgewick</b></a><br><sub>Code from the book &quot;Algorithms&quot; (4th ed.) by Robert Sedgewick and Kevin Wayne (original, and my solutions to exercises).</sub></td>
-<td align="right"><b>2,749</b></td>
+<td align="right"><b>2,748</b></td>
 <td align="right">932</td>
 <td>Java</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/presslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presslabs/gitfs"><b>presslabs/gitfs</b></a><br><sub>Version controlled file system</sub></td>
-<td align="right"><b>2,608</b></td>
+<td align="right"><b>2,609</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -250,21 +250,21 @@
 <td align="right">33</td>
 <td><img src="https://github.com/react-ui-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-ui-kit/dribbble2react"><b>react-ui-kit/dribbble2react</b></a><br><sub>Transform Dribbble designs to React-Native code &#124; Shop UI Kit &gt;&gt;</sub></td>
 <td align="right"><b>2,554</b></td>
-<td align="right">1,336</td>
+<td align="right">1,335</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,311</b></td>
-<td align="right">162</td>
+<td align="right"><b>2,321</b></td>
+<td align="right">163</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cthackers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cthackers/adm-zip"><b>cthackers/adm-zip</b></a><br><sub>A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk</sub></td>
-<td align="right"><b>2,189</b></td>
-<td align="right">441</td>
+<td align="right"><b>2,188</b></td>
+<td align="right">442</td>
 <td>JavaScript</td>
 </tr>
 <tr>

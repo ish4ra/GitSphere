@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,36 +207,36 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/alixaxel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alixaxel/chrome-aws-lambda"><b>alixaxel/chrome-aws-lambda</b></a><br><sub>Chromium Binary for AWS Lambda and Google Cloud Functions</sub></td>
-<td align="right"><b>3,277</b></td>
+<td align="right"><b>3,276</b></td>
 <td align="right">291</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/globe.gl"><b>vasturiano/globe.gl</b></a><br><sub>UI component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,271</b></td>
 <td align="right">439</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-to-send-email-via-google-script-html-no-server"><b>dwyl/learn-to-send-email-via-google-script-html-no-server</b></a><br><sub>:email: An Example of using an HTML form (e.g: &quot;Contact Us&quot; on a website) to send Email without a Backend Server (using…</sub></td>
-<td align="right"><b>3,204</b></td>
+<td align="right"><b>3,205</b></td>
 <td align="right">894</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/leafac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leafac/kill-the-newsletter"><b>leafac/kill-the-newsletter</b></a><br><sub>Convert email newsletters into Atom feeds</sub></td>
-<td align="right"><b>3,148</b></td>
-<td align="right">146</td>
+<td align="right"><b>3,149</b></td>
+<td align="right">145</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/html-css-course"><b>jonasschmedtmann/html-css-course</b></a><br><sub>Starter files, final projects, and FAQ for my HTML + CSS course</sub></td>
-<td align="right"><b>3,083</b></td>
-<td align="right">2,331</td>
+<td align="right"><b>3,084</b></td>
+<td align="right">2,329</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -250,28 +250,28 @@
 <td align="right">33</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/yasnippet"><b>joaotavora/yasnippet</b></a><br><sub>A template system for Emacs</sub></td>
 <td align="right"><b>2,973</b></td>
-<td align="right">324</td>
+<td align="right">323</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/elizabetdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elizabetdev/react-kawaii"><b>elizabetdev/react-kawaii</b></a><br><sub>Cute SVG React Components</sub></td>
+<td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
 <td align="right"><b>2,965</b></td>
-<td align="right">110</td>
-<td>TypeScript</td>
+<td align="right">762</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
-<td align="right"><b>2,963</b></td>
-<td align="right">763</td>
-<td>HTML</td>
+<td><img src="https://github.com/elizabetdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elizabetdev/react-kawaii"><b>elizabetdev/react-kawaii</b></a><br><sub>Cute SVG React Components</sub></td>
+<td align="right"><b>2,964</b></td>
+<td align="right">109</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/repo-badges"><b>dwyl/repo-badges</b></a><br><sub>:star: Use repo badges (build passing, coverage, etc) in your readme/markdown file to signal code quality in a project.</sub></td>
 <td align="right"><b>2,925</b></td>
-<td align="right">1,187</td>
+<td align="right">1,186</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -284,15 +284,15 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/gdbinit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdbinit/MachOView"><b>gdbinit/MachOView</b></a><br><sub>MachOView fork</sub></td>
-<td align="right"><b>2,876</b></td>
-<td align="right">719</td>
+<td align="right"><b>2,877</b></td>
+<td align="right">718</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-tdd"><b>dwyl/learn-tdd</b></a><br><sub>:white&#95;check&#95;mark: A brief introduction to Test Driven Development (TDD) in JavaScript (Complete Beginner&#39;s Step-by-Ste…</sub></td>
-<td align="right"><b>2,778</b></td>
-<td align="right">338</td>
+<td align="right"><b>2,777</b></td>
+<td align="right">337</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/satazor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satazor/js-spark-md5"><b>satazor/js-spark-md5</b></a><br><sub>Lightning fast normal and incremental md5 for javascript</sub></td>
 <td align="right"><b>2,607</b></td>
-<td align="right">451</td>
+<td align="right">450</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -327,28 +327,28 @@
 <td align="right">44</td>
 <td><img src="https://github.com/brunnolou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brunnolou/react-morph"><b>brunnolou/react-morph</b></a><br><sub>Morphing Ui transitions made simple</sub></td>
 <td align="right"><b>2,548</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/termwind"><b>nunomaduro/termwind</b></a><br><sub>🍃 In short, it&#39;s like Tailwind CSS, but for the PHP command-line applications.</sub></td>
-<td align="right"><b>2,505</b></td>
+<td align="right"><b>2,504</b></td>
 <td align="right">94</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
-<td align="right"><b>2,483</b></td>
+<td align="right"><b>2,489</b></td>
 <td align="right">110</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,460</b></td>
-<td align="right">166</td>
+<td align="right"><b>2,462</b></td>
+<td align="right">165</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
 <td align="right"><b>2,366</b></td>
-<td align="right">1,721</td>
+<td align="right">1,720</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -390,20 +390,20 @@
 <td align="right">53</td>
 <td><img src="https://github.com/tentone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tentone/nunuStudio"><b>tentone/nunuStudio</b></a><br><sub>Web powered cross-platform 3D, WebXR game engine.</sub></td>
 <td align="right"><b>2,244</b></td>
-<td align="right">345</td>
+<td align="right">344</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,183</b></td>
+<td align="right"><b>2,185</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,130</b></td>
+<td align="right"><b>2,142</b></td>
 <td align="right">401</td>
 <td>TypeScript</td>
 </tr>

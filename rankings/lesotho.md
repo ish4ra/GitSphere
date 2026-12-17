@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 567</sub></a> | <a href="./contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 567</sub></a> | <a href="./contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;583 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;584 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LS.json">JSON</a>
 
 </div>
 
@@ -185,227 +185,227 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/LeetoMotloheloaJoseph40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeetoMotloheloaJoseph40/-"><b>LeetoMotloheloaJoseph40/-</b></a><br><sub>八門 (8 Gates) //A security-first Python framework for AI agents. Enforce identity, trust, permissions, tool control, dat…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/Tlotliso-Wiinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tlotliso-Wiinc/PHP-Datastructures"><b>Tlotliso-Wiinc/PHP-Datastructures</b></a><br><sub>Implementations of some basic datastructures in PHP.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/tshakalekholoane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshakalekholoane/diff"><b>tshakalekholoane/diff</b></a><br><sub>Exports the Go standard library&#39;s internal/diff package.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/AguelDawma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AguelDawma/petrol-Management-App"><b>AguelDawma/petrol-Management-App</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/KamoheloKoali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KamoheloKoali/Finguide"><b>KamoheloKoali/Finguide</b></a><br><sub>High level fund snapshot for your ETFs, Input box to look up ETFs by ticker (for example VOO, QQQ, SPY)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/KamoheloLeb0na.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KamoheloLeb0na/musicapi"><b>KamoheloLeb0na/musicapi</b></a><br><sub>a music api, that fetches links from tubidy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Katleho-Ernest-Borotho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Katleho-Ernest-Borotho/cs3520-ai-processor"><b>Katleho-Ernest-Borotho/cs3520-ai-processor</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/KNkoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNkoe/lesbeats-app"><b>KNkoe/lesbeats-app</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/LehlohonoloMoketa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LehlohonoloMoketa/bookstack-oci-iam-sso"><b>LehlohonoloMoketa/bookstack-oci-iam-sso</b></a><br><sub>BookStack authentication with SAML 2.0 and OpenID Connect through OCI IAM Identity Domains</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/LehlohonoloMoketa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo"><b>LehlohonoloMoketa/spring-boot-keycloak-oidc-demo</b></a><br><sub>Spring Boot OpenID Connect authentication lab with Keycloak, PostgreSQL, local user provisioning, and tests.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/ntholi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntholi/case-management-system"><b>ntholi/case-management-system</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/ntholi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntholi/registry-cli"><b>ntholi/registry-cli</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/ntsoereng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntsoereng/wikipedia-search-app"><b>ntsoereng/wikipedia-search-app</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/ocaes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocaes/Lesotho-Ornithological-App"><b>ocaes/Lesotho-Ornithological-App</b></a><br><sub>This is bird visualization app for Lesotho data extracted from Global Biodiversity Information Facility</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Thato-Motseki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thato-Motseki/student-attendance-system"><b>Thato-Motseki/student-attendance-system</b></a><br><sub>A web-based student attendance management system built with Java and Spring Boot.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Thato-Motseki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thato-Motseki/Thato-Motseki"><b>Thato-Motseki/Thato-Motseki</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/tshakalekholoane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshakalekholoane/rc.d"><b>tshakalekholoane/rc.d</b></a><br><sub>My configuration files.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/wydmav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wydmav/Common-Rust-Vulnerabilities-Scanner"><b>wydmav/Common-Rust-Vulnerabilities-Scanner</b></a><br><sub>Rust vulnerability testing toolkit exploring memory safety boundaries — from safe-Rust panics to raw unsafe memory bugs.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/zerocostaiway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerocostaiway/Sociochain-blockchain-network"><b>zerocostaiway/Sociochain-blockchain-network</b></a><br><sub>SocioChain, led by Ssemakula Peter Luyima, aims to reshape the digital economy by valuing and rewarding individuals&#39; co…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/zerocostaiway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerocostaiway/ZeroCostAIWay-Mastermind"><b>zerocostaiway/ZeroCostAIWay-Mastermind</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/zerocostaiway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerocostaiway/ZeroCostAIWayAppRepo"><b>zerocostaiway/ZeroCostAIWayAppRepo</b></a><br><sub>Discover innovation at ZeroCostAIWayAppRepo! Unleash the potential of Zero Cost AI Way Supercomputer. Connect, collabor…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/eRegister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eRegister/bahmni_docker"><b>eRegister/bahmni&#95;docker</b></a><br><sub>bahmni docker image files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/eRegister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eRegister/bahmni_docker_base"><b>eRegister/bahmni&#95;docker&#95;base</b></a><br><sub>This is focused on maintaining a bare-bones docker image</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/1923k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1923k/alx-low_level_programming"><b>1923k/alx-low&#95;level&#95;programming</b></a><br><sub>This is my first C project at ALX</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/AguelDawma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AguelDawma/RISC-V_Based_AI-Powered_Low-Cost_Mobile_Processor"><b>AguelDawma/RISC-V&#95;Based&#95;AI-Powered&#95;Low-Cost&#95;Mobile&#95;Processor</b></a><br><sub>This is a project in creating a processor that addresses three AI Enabled applications for low-cost mobile phones in Le…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/busyH4ck3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/busyH4ck3r/imsi_catched_results"><b>busyH4ck3r/imsi&#95;catched&#95;results</b></a><br><sub>This are the pcapng files that can be used to learn network forensics for GSM network connection with Tshark or Wiresht…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/calextus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calextus/calextus"><b>calextus/calextus</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/goldenkat213.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldenkat213/healthcare-chatbot-using-python"><b>goldenkat213/healthcare-chatbot-using-python</b></a><br><sub>It is my final year project of Btech. This project is a simple responsive website enbled with chatbot. It is a hospital…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/hitman1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitman1c/HealthTrack-C-System"><b>hitman1c/HealthTrack-C-System</b></a><br><sub>C++ child health tracker to manage and monitor healthcare records in a clinic environment.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/hitman1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitman1c/Spribe-Aviator-WebSocket-Tracker"><b>hitman1c/Spribe-Aviator-WebSocket-Tracker</b></a><br><sub>Python WebSocket listener that monitors Spribe Aviator game events and decodes multipliers.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/KamoheloKoali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KamoheloKoali/KamoheloKoali"><b>KamoheloKoali/KamoheloKoali</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/khobatha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khobatha/miaes"><b>khobatha/miaes</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Verilog</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/LeetoMotloheloaJoseph40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeetoMotloheloaJoseph40/-"><b>LeetoMotloheloaJoseph40/-</b></a><br><sub>八門 (8 Gates) //A security-first Python framework for AI agents. Enforce identity, trust, permissions, tool control, dat…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 55 | #2 <a href="https://github.com/ramoletane/real_estate">ramoletane/real&#95;estate</a> |
+| Python | 19 | ████████ | 56 | #2 <a href="https://github.com/ramoletane/real_estate">ramoletane/real&#95;estate</a> |
 | No language detected | 17 | ███████▏ | 24 | #10 <a href="https://github.com/KaaraOpCode/Health-Outpatient-Records">KaaraOpCode/Health-Outpatient-Records</a> |
 | JavaScript | 13 | █████▌ | 22 | #3 <a href="https://github.com/letele/playing-cards">letele/playing-cards</a> |
 | HTML | 8 | ███▍ | 10 | #14 <a href="https://github.com/LeetoMotloheloaJoseph40/LIMO-ThePark">LeetoMotloheloaJoseph40/LIMO-ThePark</a> |
@@ -740,23 +740,23 @@
 | PHP | 4 | █▋ | 10 | #12 <a href="https://github.com/LomNtetha/Online-Electronics">LomNtetha/Online-Electronics</a> |
 | Go | 3 | █▎ | 388 | #1 <a href="https://github.com/tshakalekholoane/bat">tshakalekholoane/bat</a> |
 | Dart | 3 | █▎ | 8 | #13 <a href="https://github.com/KNkoe/Tourist-personal-assistant-app">KNkoe/Tourist-personal-assistant-app</a> |
-| Java | 3 | █▎ | 5 | #32 <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo">LehlohonoloMoketa/spring-boot-keycloak-…</a> |
-| C++ | 3 | █▎ | 4 | #29 <a href="https://github.com/Katleho-Ernest-Borotho/cs3520-ai-processor">Katleho-Ernest-Borotho/cs3520-ai-proces…</a> |
-| Shell | 3 | █▎ | 4 | #31 <a href="https://github.com/LehlohonoloMoketa/bookstack-oci-iam-sso">LehlohonoloMoketa/bookstack-oci-iam-sso</a> |
+| Java | 3 | █▎ | 5 | #33 <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo">LehlohonoloMoketa/spring-boot-keycloak-…</a> |
+| C++ | 3 | █▎ | 4 | #30 <a href="https://github.com/Katleho-Ernest-Borotho/cs3520-ai-processor">Katleho-Ernest-Borotho/cs3520-ai-proces…</a> |
+| Shell | 3 | █▎ | 4 | #32 <a href="https://github.com/LehlohonoloMoketa/bookstack-oci-iam-sso">LehlohonoloMoketa/bookstack-oci-iam-sso</a> |
 | Assembly | 2 | ▉ | 3 | #20 <a href="https://github.com/khobatha/CS3520">khobatha/CS3520</a> |
 | CSS | 2 | ▉ | 3 | #23 <a href="https://github.com/amohelangthoabala/LesBackEnd">amohelangthoabala/LesBackEnd</a> |
-| C | 2 | ▉ | 2 | #46 <a href="https://github.com/1923k/alx-low_level_programming">1923k/alx-low&#95;level&#95;programming</a> |
+| C | 2 | ▉ | 2 | #47 <a href="https://github.com/1923k/alx-low_level_programming">1923k/alx-low&#95;level&#95;programming</a> |
 | Hy | 1 | ▍ | 5 | #8 <a href="https://github.com/tshakalekholoane/vscode-hy">tshakalekholoane/vscode-hy</a> |
 | Jupyter Notebook | 1 | ▍ | 5 | #6 <a href="https://github.com/LomNtetha/fraudDetection">LomNtetha/fraudDetection</a> |
 | Swift | 1 | ▍ | 4 | #9 <a href="https://github.com/mohaumpoti/swift-blurred-background-modal-view">mohaumpoti/swift-blurred-background-mod…</a> |
-| Lua | 1 | ▍ | 2 | #39 <a href="https://github.com/tshakalekholoane/rc.d">tshakalekholoane/rc.d</a> |
-| Makefile | 1 | ▍ | 2 | #40 <a href="https://github.com/wydmav/Common-Rust-Vulnerabilities-Scanner">wydmav/Common-Rust-Vulnerabilities-Scan…</a> |
-| R | 1 | ▍ | 2 | #36 <a href="https://github.com/ocaes/Lesotho-Ornithological-App">ocaes/Lesotho-Ornithological-App</a> |
-| Rust | 1 | ▍ | 2 | #41 <a href="https://github.com/zerocostaiway/Sociochain-blockchain-network">zerocostaiway/Sociochain-blockchain-net…</a> |
+| Lua | 1 | ▍ | 2 | #40 <a href="https://github.com/tshakalekholoane/rc.d">tshakalekholoane/rc.d</a> |
+| Makefile | 1 | ▍ | 2 | #41 <a href="https://github.com/wydmav/Common-Rust-Vulnerabilities-Scanner">wydmav/Common-Rust-Vulnerabilities-Scan…</a> |
+| R | 1 | ▍ | 2 | #37 <a href="https://github.com/ocaes/Lesotho-Ornithological-App">ocaes/Lesotho-Ornithological-App</a> |
+| Rust | 1 | ▍ | 2 | #42 <a href="https://github.com/zerocostaiway/Sociochain-blockchain-network">zerocostaiway/Sociochain-blockchain-net…</a> |
 | C# | 1 | ▍ | 1 | #91 <a href="https://github.com/ElliotTweba/profile-ui">ElliotTweba/profile-ui</a> |
-| Dockerfile | 1 | ▍ | 1 | #45 <a href="https://github.com/eRegister/bahmni_docker_base">eRegister/bahmni&#95;docker&#95;base</a> |
+| Dockerfile | 1 | ▍ | 1 | #46 <a href="https://github.com/eRegister/bahmni_docker_base">eRegister/bahmni&#95;docker&#95;base</a> |
 | Ruby | 1 | ▍ | 1 | #68 <a href="https://github.com/AtomLaw/github-slideshow">AtomLaw/github-slideshow</a> |
-| Verilog | 1 | ▍ | 1 | #54 <a href="https://github.com/khobatha/miaes">khobatha/miaes</a> |
+| Verilog | 1 | ▍ | 1 | #55 <a href="https://github.com/khobatha/miaes">khobatha/miaes</a> |
 
 </details>
 

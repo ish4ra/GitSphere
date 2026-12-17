@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HK.json">JSON</a>
 
 </div>
 
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Icalingua-plus-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Icalingua-plus-plus/Icalingua-plus-plus"><b>Icalingua-plus-plus/Icalingua-plus-plus</b></a><br><sub>A client for QQ and more. :electron:</sub></td>
-<td align="right"><b>3,378</b></td>
+<td align="right"><b>3,377</b></td>
 <td align="right">189</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/hbb1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbb1/2d-gaussian-splatting"><b>hbb1/2d-gaussian-splatting</b></a><br><sub>&#91;SIGGRAPH&#39;24&#93; 2D Gaussian Splatting for Geometrically Accurate Radiance Fields</sub></td>
-<td align="right"><b>3,359</b></td>
+<td align="right"><b>3,374</b></td>
 <td align="right">339</td>
 <td>Python</td>
 </tr>
@@ -592,22 +592,22 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/AgiBot-World"><b>OpenDriveLab/AgiBot-World</b></a><br><sub>&#91;IROS 2025 Best Paper Award Finalist &amp; IEEE TRO 2026&#93; The Large-scale Manipulation Platform for Scalable and Intelligen…</sub></td>
-<td align="right"><b>3,235</b></td>
+<td align="right"><b>3,236</b></td>
 <td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ddz16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ddz16/TSFpaper"><b>ddz16/TSFpaper</b></a><br><sub>This repository contains a reading list of papers on Time Series Forecasting/Prediction (TSF) and Spatio-Temporal Forec…</sub></td>
-<td align="right"><b>3,206</b></td>
-<td align="right">266</td>
+<td align="right"><b>3,207</b></td>
+<td align="right">265</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/FreeReflection"><b>tiann/FreeReflection</b></a><br><sub>A library that lets you use reflection without any restriction above Android P</sub></td>
-<td align="right"><b>3,154</b></td>
-<td align="right">560</td>
+<td align="right"><b>3,156</b></td>
+<td align="right">562</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -620,42 +620,42 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/KOP-XIAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KOP-XIAO/QuantumultX"><b>KOP-XIAO/QuantumultX</b></a></td>
-<td align="right"><b>3,027</b></td>
-<td align="right">636</td>
+<td align="right"><b>3,030</b></td>
+<td align="right">634</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/KubePi"><b>1Panel-dev/KubePi</b></a><br><sub>🚀 现代化、开源的 K8s 面板，1Panel 官方出品。</sub></td>
 <td align="right"><b>3,002</b></td>
-<td align="right">376</td>
+<td align="right">375</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/dictcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dictcp/awesome-git"><b>dictcp/awesome-git</b></a><br><sub>A curated list of amazingly awesome Git tools, resources and shiny things</sub></td>
 <td align="right"><b>2,992</b></td>
-<td align="right">537</td>
+<td align="right">541</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/nextify-limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextify-limited/saasfly"><b>nextify-limited/saasfly</b></a><br><sub>Your Next SaaS Template or Boilerplate ! A magic trip start with &#96;bun create saasfly&#96; . The more stars, the more surpri…</sub></td>
 <td align="right"><b>2,971</b></td>
-<td align="right">435</td>
+<td align="right">436</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/EnhancedJax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EnhancedJax/Bagels"><b>EnhancedJax/Bagels</b></a><br><sub>Powerful expense tracker that lives in your terminal.</sub></td>
 <td align="right"><b>2,963</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ArgoZhang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArgoZhang/BootstrapAdmin"><b>ArgoZhang/BootstrapAdmin</b></a><br><sub>BootstrapAdmin - Free Premium Admin control Panel Based On Bootstrap 4.x</sub></td>
-<td align="right"><b>2,934</b></td>
+<td align="right"><b>2,933</b></td>
 <td align="right">62</td>
 <td>C#</td>
 </tr>
@@ -669,56 +669,56 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/CordysCRM"><b>1Panel-dev/CordysCRM</b></a><br><sub>🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。</sub></td>
-<td align="right"><b>2,900</b></td>
-<td align="right">597</td>
+<td align="right"><b>2,907</b></td>
+<td align="right">598</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Charmve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charmve/computer-vision-in-action"><b>Charmve/computer-vision-in-action</b></a><br><sub>A computer vision closed-loop learning platform where code can be run interactively online. 学习闭环《计算机视觉实战演练：算法与应用》中文电子书、…</sub></td>
-<td align="right"><b>2,876</b></td>
+<td align="right"><b>2,877</b></td>
 <td align="right">403</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
-<td align="right"><b>2,799</b></td>
-<td align="right">226</td>
+<td align="right"><b>2,808</b></td>
+<td align="right">229</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
-<td align="right"><b>2,768</b></td>
-<td align="right">459</td>
+<td align="right"><b>2,776</b></td>
+<td align="right">463</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/YiChenCityU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YiChenCityU/Recent_SLAM_Research"><b>YiChenCityU/Recent&#95;SLAM&#95;Research</b></a><br><sub>Track Advancement of SLAM 跟踪SLAM前沿动态【2021 version】業務調整，暫停更新</sub></td>
-<td align="right"><b>2,744</b></td>
+<td align="right"><b>2,743</b></td>
 <td align="right">716</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/DEEP-PolyU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEEP-PolyU/Awesome-GraphRAG"><b>DEEP-PolyU/Awesome-GraphRAG</b></a><br><sub>Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based ret…</sub></td>
-<td align="right"><b>2,688</b></td>
+<td align="right"><b>2,689</b></td>
 <td align="right">244</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
-<td align="right"><b>2,665</b></td>
+<td align="right"><b>2,670</b></td>
 <td align="right">374</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/SummerSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SummerSec/ShiroAttack2"><b>SummerSec/ShiroAttack2</b></a><br><sub>shiro反序列化漏洞综合利用（仅限授权测试使用）</sub></td>
-<td align="right"><b>2,651</b></td>
+<td align="right"><b>2,652</b></td>
 <td align="right">292</td>
 <td>Java</td>
 </tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,651 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,652 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

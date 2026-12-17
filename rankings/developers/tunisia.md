@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/ysfmrbt"><img src="https://avatars.githubusercontent.com/u/20901880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ysfmrbt"><b>Youssef Mrabet</b></a><br><sub>&#64;ysfmrbt</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">34</td>
-<td><sub>Sfax, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">50</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">80</td>
+<td><a href="https://github.com/ysfmrbt"><img src="https://avatars.githubusercontent.com/u/20901880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ysfmrbt"><b>Youssef Mrabet</b></a><br><sub>&#64;ysfmrbt</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">34</td>
+<td><sub>Sfax, Tunisia</sub></td>
+</tr>
+<tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Chadi7781"><img src="https://avatars.githubusercontent.com/u/43905999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chadi7781"><b>Chadi Troudi</b></a><br><sub>&#64;Chadi7781</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">105</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/liliasfaxi"><img src="https://avatars.githubusercontent.com/u/4893677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liliasfaxi"><b>Lilia Sfaxi</b></a><br><sub>&#64;liliasfaxi</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">57</td>
 <td><sub>Tunis, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Chadi7781"><img src="https://avatars.githubusercontent.com/u/43905999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chadi7781"><b>Chadi Troudi</b></a><br><sub>&#64;Chadi7781</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">105</td>
-<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1669,7 +1669,7 @@
 | Tunis | 137 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
 | Sousse | 23 | █▍ | #240 <a href="https://github.com/datalink747">&#64;datalink747</a> |
 | Ariana | 19 | █▏ | #16 <a href="https://github.com/ShaheenJawadi">&#64;ShaheenJawadi</a> |
-| Sfax | 16 | ▉ | #79 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
+| Sfax | 16 | ▉ | #80 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
 | Monastir | 13 | ▊ | #5 <a href="https://github.com/ahmnouira">&#64;ahmnouira</a> |
 | Nabeul | 7 | ▍ | #424 <a href="https://github.com/CHYou2Sef">&#64;CHYou2Sef</a> |
 | Hammamet | 5 | ▎ | #364 <a href="https://github.com/stoufa88">&#64;stoufa88</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,721 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,768 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

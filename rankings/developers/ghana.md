@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/maxwellkwarteng7"><img src="https://avatars.githubusercontent.com/u/84866440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellkwarteng7"><b>Maxwell Nsiah Kwarteng</b></a><br><sub>&#64;maxwellkwarteng7</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">15</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/bograh"><img src="https://avatars.githubusercontent.com/u/69661398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bograh"><b>Bernard Ograh</b></a><br><sub>&#64;bograh</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">57</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>

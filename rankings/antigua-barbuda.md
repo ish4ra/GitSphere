@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;817 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;816 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AG.json">JSON</a>
 
 </div>
 
@@ -171,38 +171,38 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/ticketing-test-app"><b>dadlian/ticketing-test-app</b></a><br><sub>Test App for the TickeTing System</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><img src="https://github.com/OceanwareDEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OceanwareDEV/Remote3-TV-Logo-Project"><b>OceanwareDEV/Remote3-TV-Logo-Project</b></a><br><sub>A TV logo repository for Unfolded Circle&#39;s Remote 3 (and Media Centers)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/MarmaJFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarmaJFoundation/pixeldapps-contract"><b>MarmaJFoundation/pixeldapps-contract</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Agalvf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agalvf/Cronometro-Java"><b>Agalvf/Cronometro-Java</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><img src="https://github.com/CasperJasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CasperJasper/comp2245-assignment1"><b>CasperJasper/comp2245-assignment1</b></a><br><sub>HTML Webpage and also for future assignments</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/ticketing-test-app"><b>dadlian/ticketing-test-app</b></a><br><sub>Test App for the TickeTing System</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -736,12 +736,12 @@
 | No language detected | 16 | ██████▍ | 15 | #9 <a href="https://github.com/saveourtool/benedikt">saveourtool/benedikt</a> |
 | Kotlin | 14 | █████▋ | 745 | #1 <a href="https://github.com/saveourtool/diktat">saveourtool/diktat</a> |
 | HTML | 9 | ███▋ | 0 | #60 <a href="https://github.com/505Poly/PixelAttack">505Poly/PixelAttack</a> |
-| TypeScript | 7 | ██▊ | 9 | #14 <a href="https://github.com/peyssoa/cra-ts-boilerplate">peyssoa/cra-ts-boilerplate</a> |
+| TypeScript | 7 | ██▊ | 8 | #14 <a href="https://github.com/peyssoa/cra-ts-boilerplate">peyssoa/cra-ts-boilerplate</a> |
 | PHP | 6 | ██▍ | 0 | #48 <a href="https://github.com/dadlian/addendum">dadlian/addendum</a> |
 | Dart | 5 | ██ | 19 | #7 <a href="https://github.com/MeshaMakes/PenNote">MeshaMakes/PenNote</a> |
 | CSS | 4 | █▋ | 1 | #40 <a href="https://github.com/peyssoa/waffle">peyssoa/waffle</a> |
-| Java | 3 | █▎ | 3 | #25 <a href="https://github.com/Agalvf/Cronometro-Java">Agalvf/Cronometro-Java</a> |
-| Python | 3 | █▎ | 2 | #23 <a href="https://github.com/OceanwareDEV/Remote3-TV-Logo-Project">OceanwareDEV/Remote3-TV-Logo-Project</a> |
+| Java | 3 | █▎ | 3 | #24 <a href="https://github.com/Agalvf/Cronometro-Java">Agalvf/Cronometro-Java</a> |
+| Python | 3 | █▎ | 2 | #22 <a href="https://github.com/OceanwareDEV/Remote3-TV-Logo-Project">OceanwareDEV/Remote3-TV-Logo-Project</a> |
 | C# | 3 | █▎ | 0 | #54 <a href="https://github.com/MarmaJFoundation/chainteamtactics">MarmaJFoundation/chainteamtactics</a> |
 | GDScript | 2 | ▊ | 1 | #45 <a href="https://github.com/TZF-365/Choya-Mark-Of-Exile-T">TZF-365/Choya-Mark-Of-Exile-T</a> |
 | Vue | 2 | ▊ | 0 | #64 <a href="https://github.com/Agalvf/ch-maquina">Agalvf/ch-maquina</a> |

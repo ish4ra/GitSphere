@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Voog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voog/wysihtml"><b>Voog/wysihtml</b></a><br><sub>Open source rich text editor for the modern web</sub></td>
-<td align="right"><b>3,342</b></td>
+<td align="right"><b>3,341</b></td>
 <td align="right">328</td>
 <td>JavaScript</td>
 </tr>
@@ -123,22 +123,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
-<td align="right"><b>2,351</b></td>
-<td align="right">266</td>
+<td align="right"><b>2,352</b></td>
+<td align="right">268</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/plaiceholder"><b>joe-bell/plaiceholder</b></a> <sub>archived</sub><br><sub>Beautiful image placeholders, without the hassle.</sub></td>
-<td align="right"><b>2,315</b></td>
+<td align="right"><b>2,313</b></td>
 <td align="right">74</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Wirasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirasm/prp"><b>Wirasm/prp</b></a><br><sub>Prompts, workflows and more for agentic engineering</sub></td>
-<td align="right"><b>2,273</b></td>
-<td align="right">592</td>
+<td align="right"><b>2,279</b></td>
+<td align="right">594</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -151,29 +151,29 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/rebing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebing/graphql-laravel"><b>rebing/graphql-laravel</b></a><br><sub>Laravel wrapper for Facebook&#39;s GraphQL</sub></td>
-<td align="right"><b>2,223</b></td>
+<td align="right"><b>2,222</b></td>
 <td align="right">270</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/namespace-ee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namespace-ee/react-calendar-timeline"><b>namespace-ee/react-calendar-timeline</b></a><br><sub>A modern and responsive react timeline component.</sub></td>
-<td align="right"><b>2,165</b></td>
+<td align="right"><b>2,166</b></td>
 <td align="right">671</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,136</b></td>
+<td align="right"><b>2,135</b></td>
 <td align="right">62</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/wildduck"><b>zone-eu/wildduck</b></a><br><sub>Opinionated email server</sub></td>
-<td align="right"><b>2,115</b></td>
-<td align="right">287</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">288</td>
 <td>JavaScript</td>
 </tr>
 <tr>

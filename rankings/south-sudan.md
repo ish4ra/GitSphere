@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 387</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 387</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/bundle-buddy"><b>samccone/bundle-buddy</b></a><br><sub>A tool to understand your bundle size and why files are in your bundle</sub></td>
-<td align="right"><b>2,874</b></td>
+<td align="right"><b>2,873</b></td>
 <td align="right">58</td>
 <td>TypeScript</td>
 </tr>
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 45 of 47 in round 1.
+- **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

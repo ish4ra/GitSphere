@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,35 +207,35 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/kotlin-footguns"><b>maxrave-dev/kotlin-footguns</b></a><br><sub>Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a pro…</sub></td>
-<td align="right"><b>3,333</b></td>
+<td align="right"><b>3,438</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/blockads-android"><b>pass-with-high-score/blockads-android</b></a><br><sub>Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.</sub></td>
-<td align="right"><b>3,059</b></td>
-<td align="right">194</td>
+<td align="right"><b>3,072</b></td>
+<td align="right">196</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/anonystick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anonystick/anonystick"><b>anonystick/anonystick</b></a><br><sub>FullStack</sub></td>
-<td align="right"><b>2,828</b></td>
-<td align="right">865</td>
+<td align="right"><b>2,829</b></td>
+<td align="right">864</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/hudy9x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudy9x/namviek"><b>hudy9x/namviek</b></a><br><sub>The open-source project management tool for tiny teams</sub></td>
 <td align="right"><b>2,555</b></td>
-<td align="right">305</td>
+<td align="right">308</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vietnam-devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietnam-devs/coolstore-microservices"><b>vietnam-devs/coolstore-microservices</b></a><br><sub>A full-stack .NET microservices build on Dapr and Tye</sub></td>
-<td align="right"><b>2,531</b></td>
+<td align="right"><b>2,530</b></td>
 <td align="right">571</td>
 <td>C#</td>
 </tr>
@@ -243,63 +243,63 @@
 <td align="right">32</td>
 <td><img src="https://github.com/hungps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungps/flutter_pokedex"><b>hungps/flutter&#95;pokedex</b></a><br><sub>Pokedex app built with Flutter (with lots of animations) using Clean Architecture</sub></td>
 <td align="right"><b>2,527</b></td>
-<td align="right">565</td>
+<td align="right">563</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
-<td align="right"><b>2,506</b></td>
-<td align="right">126</td>
+<td align="right"><b>2,507</b></td>
+<td align="right">127</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 11 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
-<td align="right"><b>2,461</b></td>
-<td align="right">608</td>
+<td align="right"><b>2,460</b></td>
+<td align="right">606</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ncdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncdai/chanhdai.com"><b>ncdai/chanhdai.com</b></a><br><sub>A pixel-perfect dev portfolio and shadcn registry.</sub></td>
-<td align="right"><b>2,455</b></td>
+<td align="right"><b>2,457</b></td>
 <td align="right">334</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
+<td align="right"><b>2,415</b></td>
+<td align="right">320</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/nvh95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvh95/jest-preview"><b>nvh95/jest-preview</b></a><br><sub>Debug your Jest tests. Effortlessly.🛠🖼</sub></td>
 <td align="right"><b>2,387</b></td>
 <td align="right">81</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,377</b></td>
-<td align="right">316</td>
-<td>C</td>
+<td align="right">38</td>
+<td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
+<td align="right"><b>2,252</b></td>
+<td align="right">419</td>
+<td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/hunglc007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunglc007/tensorflow-yolov4-tflite"><b>hunglc007/tensorflow-yolov4-tflite</b></a><br><sub>YOLOv4, YOLOv4-tiny, YOLOv3, YOLOv3-tiny Implemented in Tensorflow 2.0, Android. Convert YOLO v4 .weights tensorflow, t…</sub></td>
 <td align="right"><b>2,251</b></td>
 <td align="right">1,209</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
-<td align="right"><b>2,250</b></td>
-<td align="right">418</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tuandm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuandm/laravue"><b>tuandm/laravue</b></a><br><sub>Admin dashboard for enterprise Laravel applications built by VueJS and Element UI https://laravue.dev</sub></td>
 <td align="right"><b>2,190</b></td>
-<td align="right">626</td>
+<td align="right">623</td>
 <td>Vue</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -31,9 +31,9 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,756</b></td>
-<td align="right">659</td>
+<td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
+<td align="right"><b>2,761</b></td>
+<td align="right">660</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,17 +735,17 @@
 | 101 | [Armando](https://github.com/Armando284) <sub>&#64;Armando284</sub> | **23** | 94 | <sub>Banes, Holguín, Cuba</sub> |
 | 102 | [Javier Alejandro](https://github.com/JalexCode) <sub>&#64;JalexCode</sub> | **23** | 53 | <sub>Cuba</sub> |
 | 103 | [David Alba](https://github.com/dvalba) <sub>&#64;dvalba</sub> | **23** | 23 | <sub>Havana, Cuba</sub> |
-| 104 | [Diego](https://github.com/diegoaep07) <sub>&#64;diegoaep07</sub> | **23** | 17 | <sub>Cuba</sub> |
-| 105 | [Yulesky Gonzalez](https://github.com/BlitzKriegCod) <sub>&#64;BlitzKriegCod</sub> | **23** | 15 | <sub>Cuba</sub> |
-| 106 | [Arian Ventura Rodríguez](https://github.com/Ventura94) <sub>&#64;Ventura94</sub> | **23** | 11 | <sub>Cuba</sub> |
-| 107 | [Eduardo](https://github.com/Panik-Attack) <sub>&#64;Panik-Attack</sub> | **23** | 10 | <sub>Cuba</sub> |
-| 108 | [RoG&#95;Hannibal](https://github.com/HannibalRoG) <sub>&#64;HannibalRoG</sub> | **23** | 2 | <sub>Cuba</sub> |
-| 109 | [Yuliesky](https://github.com/ykseiljon) <sub>&#64;ykseiljon</sub> | **23** | 0 | <sub>Holguín, Cuba</sub> |
-| 110 | [Miguel Nicolás-Díaz](https://github.com/mnicolas94) <sub>&#64;mnicolas94</sub> | **22** | 69 | <sub>La Habana, Cuba</sub> |
-| 111 | [Alejandro Alberto Fajardo](https://github.com/wolfsouldev) <sub>&#64;wolfsouldev</sub> | **22** | 51 | <sub>Cuba/Matanzas</sub> |
-| 112 | [José Antonio Concepción](https://github.com/JoseAConcepcion) <sub>&#64;JoseAConcepcion</sub> | **22** | 46 | <sub>La Habana, Cuba.</sub> |
-| 113 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **22** | 30 | <sub>Cuba</sub> |
-| 114 | [Xeraph](https://github.com/xeraph-dev) <sub>&#64;xeraph-dev</sub> | **22** | 25 | <sub>Havana, Cuba</sub> |
+| 104 | [Yulesky Gonzalez](https://github.com/BlitzKriegCod) <sub>&#64;BlitzKriegCod</sub> | **23** | 15 | <sub>Cuba</sub> |
+| 105 | [Arian Ventura Rodríguez](https://github.com/Ventura94) <sub>&#64;Ventura94</sub> | **23** | 11 | <sub>Cuba</sub> |
+| 106 | [Eduardo](https://github.com/Panik-Attack) <sub>&#64;Panik-Attack</sub> | **23** | 10 | <sub>Cuba</sub> |
+| 107 | [RoG&#95;Hannibal](https://github.com/HannibalRoG) <sub>&#64;HannibalRoG</sub> | **23** | 2 | <sub>Cuba</sub> |
+| 108 | [Yuliesky](https://github.com/ykseiljon) <sub>&#64;ykseiljon</sub> | **23** | 0 | <sub>Holguín, Cuba</sub> |
+| 109 | [Miguel Nicolás-Díaz](https://github.com/mnicolas94) <sub>&#64;mnicolas94</sub> | **22** | 69 | <sub>La Habana, Cuba</sub> |
+| 110 | [Alejandro Alberto Fajardo](https://github.com/wolfsouldev) <sub>&#64;wolfsouldev</sub> | **22** | 51 | <sub>Cuba/Matanzas</sub> |
+| 111 | [José Antonio Concepción](https://github.com/JoseAConcepcion) <sub>&#64;JoseAConcepcion</sub> | **22** | 46 | <sub>La Habana, Cuba.</sub> |
+| 112 | [Jossué Arteche Muñoz](https://github.com/CfM47) <sub>&#64;CfM47</sub> | **22** | 30 | <sub>Cuba</sub> |
+| 113 | [Xeraph](https://github.com/xeraph-dev) <sub>&#64;xeraph-dev</sub> | **22** | 25 | <sub>Havana, Cuba</sub> |
+| 114 | [Diego](https://github.com/diegoaep07) <sub>&#64;diegoaep07</sub> | **22** | 17 | <sub>Cuba</sub> |
 | 115 | [Ernesto Abreu Peraza](https://github.com/ErnestoAbreu) <sub>&#64;ErnestoAbreu</sub> | **22** | 16 | <sub>Havana, Cuba</sub> |
 | 116 | [Luis Enrique Cohalla](https://github.com/luisiafk) <sub>&#64;luisiafk</sub> | **22** | 12 | <sub>Cuba</sub> |
 | 117 | [Jose Antonio Pereiro Morejon](https://github.com/josePereiro) <sub>&#64;josePereiro</sub> | **21** | 121 | <sub>Havana, Cuba</sub> |

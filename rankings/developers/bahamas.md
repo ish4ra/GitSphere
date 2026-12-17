@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 416</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 416</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 110</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mikkqu"><img src="https://avatars.githubusercontent.com/u/14262975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikkqu"><b>Mikhail Kalashnikov</b></a><br><sub>&#64;mikkqu</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>

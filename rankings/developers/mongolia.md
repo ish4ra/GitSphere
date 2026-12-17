@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/gmunkhbaatarmn"><img src="https://avatars.githubusercontent.com/u/67686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmunkhbaatarmn"><b>Munkhbaatar</b></a><br><sub>&#64;gmunkhbaatarmn</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">7</td>
+<td align="right">1</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
@@ -682,30 +682,30 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/altanbgn"><img src="https://avatars.githubusercontent.com/u/104047697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altanbgn"><b>Altanbagana</b></a><br><sub>&#64;altanbgn</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">17</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/nyamkamunhjin"><img src="https://avatars.githubusercontent.com/u/44439626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyamkamunhjin"><b>MJ</b></a><br><sub>&#64;nyamkamunhjin</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">61</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Belegee-Enkhbat"><img src="https://avatars.githubusercontent.com/u/117098491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Belegee-Enkhbat"><b>Belegdemberel Enkhbat</b></a><br><sub>&#64;Belegee-Enkhbat</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">53</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/bakumn"><img src="https://avatars.githubusercontent.com/u/1825536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakumn"><b>Baku</b></a><br><sub>&#64;bakumn</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">30</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/altanbgn"><img src="https://avatars.githubusercontent.com/u/104047697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altanbgn"><b>Altanbagana</b></a><br><sub>&#64;altanbgn</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">17</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
@@ -1286,13 +1286,13 @@
 | 636 | [Oyunsur3n](https://github.com/Oyunsur3n) <sub>&#64;Oyunsur3n</sub> | **1** | 19 | <sub>Mongolia</sub> |
 | 637 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **1** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 638 | [ARIUNBILEG](https://github.com/LETRYKA) <sub>&#64;LETRYKA</sub> | **1** | 18 | <sub>Mongolia, Ub</sub> |
-| 639 | [Temuujin Munkhtulga](https://github.com/TemuujinTMJ) <sub>&#64;TemuujinTMJ</sub> | **1** | 18 | <sub>Mongolia</sub> |
-| 640 | [Temuulen](https://github.com/TemuulenA) <sub>&#64;TemuulenA</sub> | **1** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 641 | [Ankhbileg Tsogtbayar](https://github.com/ankhbileg01) <sub>&#64;ankhbileg01</sub> | **1** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 642 | [LazyBee](https://github.com/asuga11) <sub>&#64;asuga11</sub> | **1** | 17 | <sub>Khovd, Mongolia</sub> |
-| 643 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **1** | 17 | <sub>Mongolia</sub> |
-| 644 | [heathcliffn](https://github.com/heathcliffn) <sub>&#64;heathcliffn</sub> | **1** | 17 | <sub>Mongolia</sub> |
-| 645 | [Munkh-Erdene](https://github.com/Munkh-Erdene8989) <sub>&#64;Munkh-Erdene8989</sub> | **1** | 17 | <sub>Mongolia</sub> |
+| 639 | [Munkh-Erdene](https://github.com/Munkh-Erdene8989) <sub>&#64;Munkh-Erdene8989</sub> | **1** | 18 | <sub>Mongolia</sub> |
+| 640 | [Temuujin Munkhtulga](https://github.com/TemuujinTMJ) <sub>&#64;TemuujinTMJ</sub> | **1** | 18 | <sub>Mongolia</sub> |
+| 641 | [Temuulen](https://github.com/TemuulenA) <sub>&#64;TemuulenA</sub> | **1** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 642 | [Ankhbileg Tsogtbayar](https://github.com/ankhbileg01) <sub>&#64;ankhbileg01</sub> | **1** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 643 | [LazyBee](https://github.com/asuga11) <sub>&#64;asuga11</sub> | **1** | 17 | <sub>Khovd, Mongolia</sub> |
+| 644 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **1** | 17 | <sub>Mongolia</sub> |
+| 645 | [heathcliffn](https://github.com/heathcliffn) <sub>&#64;heathcliffn</sub> | **1** | 17 | <sub>Mongolia</sub> |
 | 646 | [Namuun Togoobor](https://github.com/namuun1214) <sub>&#64;namuun1214</sub> | **1** | 17 | <sub>Mongolia, Ulaanbaatar</sub> |
 | 647 | [PuujeU](https://github.com/PuujeU) <sub>&#64;PuujeU</sub> | **1** | 17 | <sub>UB, Mongolia</sub> |
 | 648 | [Noaxxyy](https://github.com/Javkhaa00) <sub>&#64;Javkhaa00</sub> | **1** | 16 | <sub>Ulanbator, Mongolia</sub> |

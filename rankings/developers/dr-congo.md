@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/jeanmarctsh"><img src="https://avatars.githubusercontent.com/u/155439892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanmarctsh"><b>Hi, my name is Ngandu Jean-Marc</b></a><br><sub>&#64;jeanmarctsh</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">9</td>
+<td><sub>Kinshasa, DR Congo &#124; Remote</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/vanotis720"><img src="https://avatars.githubusercontent.com/u/51024128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanotis720"><b>Vander Otis</b></a><br><sub>&#64;vanotis720</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">81</td>
 <td><sub>RDC, Haut-Katanga, Lubumbashi</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/jeanmarctsh"><img src="https://avatars.githubusercontent.com/u/155439892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanmarctsh"><b>Hi, my name is Ngandu Jean-Marc</b></a><br><sub>&#64;jeanmarctsh</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">9</td>
-<td><sub>Kinshasa, DR Congo &#124; Remote</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1678,7 +1678,7 @@
 | Goma DRC | 15 | ▊ | #111 <a href="https://github.com/alvinBM">&#64;alvinBM</a> |
 | Kolwezi | 10 | ▌ | #44 <a href="https://github.com/frida-magola">&#64;frida-magola</a> |
 | Kinshasa - DRC | 10 | ▌ | #50 <a href="https://github.com/Joelfioti">&#64;Joelfioti</a> |
-| RDC | 9 | ▌ | #31 <a href="https://github.com/vanotis720">&#64;vanotis720</a> |
+| RDC | 9 | ▌ | #32 <a href="https://github.com/vanotis720">&#64;vanotis720</a> |
 | Congo DRC | 8 | ▍ | #98 <a href="https://github.com/chrinoreEsambu">&#64;chrinoreEsambu</a> |
 | lubumbashi DRC | 7 | ▍ | #28 <a href="https://github.com/Johnkat-Mj">&#64;Johnkat-Mj</a> |
 

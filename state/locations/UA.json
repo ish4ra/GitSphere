@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:cccddabb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ukraine","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:59.511Z","stats":{"splits":23,"leaves":22,"pages":49}},
+"active": {"term":"Ukraine","kind":"users","queue":[{"metric":[24,35],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:59.511Z","stats":{"splits":23,"leaves":22,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":72,"pages":49,"accounts":1494},
+"stats": {"requests":78,"pages":55,"accounts":1794},
 "updatedAt": "2026-12-10T18:18:59.511Z"
 }

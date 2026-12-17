@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Kezayi"><img src="https://avatars.githubusercontent.com/u/154622084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kezayi"><b>Michel NGWA AYI</b></a><br><sub>&#64;Kezayi · 2 followers</sub></td>
-<td align="right"><b>1,139</b></td>
-<td align="right">1,135</td>
+<td align="right"><b>1,140</b></td>
+<td align="right">1,136</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/yesseboukinda-afk"><img src="https://avatars.githubusercontent.com/u/244332350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesseboukinda-afk"><b>Yesse&#95;B</b></a><br><sub>&#64;yesseboukinda-afk · 4 followers</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">476</td>
+<td align="right"><b>506</b></td>
+<td align="right">493</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/ZorfDEV"><img src="https://avatars.githubusercontent.com/u/60615882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZorfDEV"><b>ZOGO NDONG Régis Freddy</b></a><br><sub>&#64;ZorfDEV · 5 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">198</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/mendoc"><img src="https://avatars.githubusercontent.com/u/19912551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mendoc"><b>Dimitri ONGOUA</b></a><br><sub>&#64;mendoc · 65 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">87</td>
 <td align="right">69</td>
 <td align="right">3</td>
 <td align="right">37</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/ZorfDEV"><img src="https://avatars.githubusercontent.com/u/60615882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZorfDEV"><b>ZOGO NDONG Régis Freddy</b></a><br><sub>&#64;ZorfDEV · 5 followers</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">196</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Ludovic-martinien"><img src="https://avatars.githubusercontent.com/u/151626356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludovic-martinien"><b>Mr Dev&#95;Web&#95;&amp;&#95;Mobile</b></a><br><sub>&#64;Ludovic-martinien · 5 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">119</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/maestrodimateo"><img src="https://avatars.githubusercontent.com/u/40523415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maestrodimateo"><b>Mebale Noel</b></a><br><sub>&#64;maestrodimateo · 15 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">112</td>
@@ -259,19 +268,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/LeRoiSayn"><img src="https://avatars.githubusercontent.com/u/215677677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeRoiSayn"><b>MASSIV Saine</b></a><br><sub>&#64;LeRoiSayn · 0 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">107</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/Ludovic-martinien"><img src="https://avatars.githubusercontent.com/u/151626356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludovic-martinien"><b>Mr Dev&#95;Web&#95;&amp;&#95;Mobile</b></a><br><sub>&#64;Ludovic-martinien · 5 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">106</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/onelngoma-source"><img src="https://avatars.githubusercontent.com/u/245840401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onelngoma-source"><b>Onel M</b></a><br><sub>&#64;onelngoma-source · 0 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">100</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/Mantas-2155X"><img src="https://avatars.githubusercontent.com/u/13873974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mantas-2155X"><b>2155X</b></a><br><sub>&#64;Mantas-2155X · 109 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">104</td>
@@ -304,7 +295,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/bugtronik"><img src="https://avatars.githubusercontent.com/u/38461911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugtronik"><b>Aly</b></a><br><sub>&#64;bugtronik · 1 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">99</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/EvansNzati007"><img src="https://avatars.githubusercontent.com/u/135048426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvansNzati007"><b>Evans</b></a><br><sub>&#64;EvansNzati007 · 4 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">70</td>
@@ -322,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Djony-Teby101"><img src="https://avatars.githubusercontent.com/u/111266131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djony-Teby101"><b>teby lorince</b></a><br><sub>&#64;Djony-Teby101 · 5 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">62</td>
@@ -331,11 +322,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Roger-237"><img src="https://avatars.githubusercontent.com/u/142027924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roger-237"><b>Roger-241</b></a><br><sub>&#64;Roger-237 · 6 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">38</td>
 <td align="right">29</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/onelngoma-source"><img src="https://avatars.githubusercontent.com/u/245840401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onelngoma-source"><b>Onel M</b></a><br><sub>&#64;onelngoma-source · 0 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">62</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1020,7 +1020,7 @@
 | 🥈 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #8 |
 | 🥉 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **107** | #5 |
 | 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
-| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #19 |
+| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #18 |
 | 6 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **56** | #20 |
 | 7 | [waly le dev](https://github.com/waly2020) <sub>&#64;waly2020</sub> | **45** | #22 |
 | 8 | [Glenn Ntoutoume](https://github.com/glennNTM) <sub>&#64;glennNTM</sub> | **41** | #9 |
@@ -1038,7 +1038,7 @@
 | 🥈 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **17** | #4 |
 | 🥉 | [Yannick ABOH](https://github.com/yannickaboh) <sub>&#64;yannickaboh</sub> | **5** | #115 |
 | 4 | [Dylan ONDO](https://github.com/Dylan245-droid) <sub>&#64;Dylan245-droid</sub> | **3** | #16 |
-| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #19 |
+| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #18 |
 | 6 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **2** | #5 |
 | 7 | [Orlane Chancia MOUPIGA NZIGOU](https://github.com/moupigachancia-ux) <sub>&#64;moupigachancia-ux</sub> | **1** | #74 |
 
@@ -1050,14 +1050,14 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **54** | #1 |
-| 🥈 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **37** | #19 |
+| 🥈 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **37** | #18 |
 | 🥉 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **26** | #4 |
 | 4 | [WORA SOUAMY Louis Martin](https://github.com/lmlouis) <sub>&#64;lmlouis</sub> | **15** | #25 |
 | 5 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **3** | #103 |
 | 6 | [Auclair Arnold](https://github.com/SHOOMY-241) <sub>&#64;SHOOMY-241</sub> | **2** | #107 |
 | 7 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **1** | #2 |
 | 8 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #14 |
-| 9 | [2155X](https://github.com/Mantas-2155X) <sub>&#64;Mantas-2155X</sub> | **1** | #31 |
+| 9 | [2155X](https://github.com/Mantas-2155X) <sub>&#64;Mantas-2155X</sub> | **1** | #30 |
 | 10 | [Cedric Megnie N.](https://github.com/stoneC0der) <sub>&#64;stoneC0der</sub> | **1** | #46 |
 
 </details>

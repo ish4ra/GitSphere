@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro</sub></td>
-<td align="right"><b>24,004</b></td>
+<td align="right"><b>24,005</b></td>
 <td align="right">965</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/manman4"><img src="https://avatars.githubusercontent.com/u/7023566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manman4"><b>manman4</b></a><br><sub>&#64;manman4</sub></td>
-<td align="right"><b>6,471</b></td>
+<td align="right"><b>6,474</b></td>
 <td align="right">42</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/hardmaru"><img src="https://avatars.githubusercontent.com/u/6318110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hardmaru"><b>hardmaru</b></a><br><sub>&#64;hardmaru</sub></td>
-<td align="right"><b>5,323</b></td>
+<td align="right"><b>5,324</b></td>
 <td align="right">75</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -930,8 +930,8 @@
 | 288 | [Shogo Sensui](https://github.com/1000ch) <sub>&#64;1000ch</sub> | **609** | 248 | <sub>Tokyo, Japan</sub> |
 | 289 | [Takahiro Kubo](https://github.com/icoxfog417) <sub>&#64;icoxfog417</sub> | **609** | 212 | <sub>Japan</sub> |
 | 290 | [Soda](https://github.com/soda-x) <sub>&#64;soda-x</sub> | **608** | 114 | <sub>Tokyo</sub> |
-| 291 | [kissy24](https://github.com/kissy24) <sub>&#64;kissy24</sub> | **605** | 50 | <sub>Tokyo, Japan</sub> |
-| 292 | [kanani Nirav](https://github.com/kananinirav) <sub>&#64;kananinirav</sub> | **604** | 61 | <sub>Tokyo, Japan</sub> |
+| 291 | [kanani Nirav](https://github.com/kananinirav) <sub>&#64;kananinirav</sub> | **605** | 61 | <sub>Tokyo, Japan</sub> |
+| 292 | [kissy24](https://github.com/kissy24) <sub>&#64;kissy24</sub> | **605** | 50 | <sub>Tokyo, Japan</sub> |
 | 293 | [Takumi](https://github.com/Heaven-TS) <sub>&#64;Heaven-TS</sub> | **603** | 10 | <sub>Osaka, Japan</sub> |
 | 294 | [Noriyuki Miyazaki](https://github.com/hiyohiyo) <sub>&#64;hiyohiyo</sub> | **602** | 13 | <sub>Sappporo, Hokkaido, Japan</sub> |
 | 295 | [kenkoooo](https://github.com/kenkoooo) <sub>&#64;kenkoooo</sub> | **601** | 160 | <sub>Japan</sub> |
@@ -941,7 +941,7 @@
 | 299 | [shaoanlu](https://github.com/shaoanlu) <sub>&#64;shaoanlu</sub> | **595** | 57 | <sub>Tokyo, Japan</sub> |
 | 300 | [Johan Euphrosine](https://github.com/proppy) <sub>&#64;proppy</sub> | **594** | 292 | <sub>Tokyo</sub> |
 | 301 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **594** | 253 | <sub>Kanagawa, Japan</sub> |
-| 302 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **590** | 138 | <sub>Tokyo, Japan</sub> |
+| 302 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **591** | 138 | <sub>Tokyo, Japan</sub> |
 | 303 | [Toast kid](https://github.com/toastkidjp) <sub>&#64;toastkidjp</sub> | **588** | 69 | <sub>Toride city, Japan</sub> |
 | 304 | [Asahi](https://github.com/qingfeng) <sub>&#64;qingfeng</sub> | **587** | 71 | <sub>Japan, Okinawan</sub> |
 | 305 | [Mehran Kamalifard](https://github.com/mehrankmlf) <sub>&#64;mehrankmlf</sub> | **587** | 27 | <sub>Tokyo</sub> |

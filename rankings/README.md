@@ -11,7 +11,7 @@ Discover the most-starred GitHub repositories by country.
 
 **250** countries and territories · **24,226** repositories ranked
 
-<sub>🟢 136 published · 🟡 114 provisional</sub>
+<sub>🟢 137 published · 🟡 113 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 16 published · 🟡 43 provisional · <a href="./regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 17 published · 🟡 42 provisional · <a href="./regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -67,7 +67,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 14 | 🇺🇬 [Uganda](./uganda.md) | 🟡 100 | 12k | <sub>has2k1/plotnine · ★ 4.8k</sub> |
 | 15 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 100 | 11k | <sub>samccone/bundle-buddy · ★ 2.9k</sub> |
 | 16 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 100 | 10k | <sub>rahul-thakoor/balena-rpiplay · ★ 1.4k</sub> |
-| 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.6k | <sub>kurogai/100-redteam-projects · ★ 2.9k</sub> |
+| 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.6k | <sub>kurogai/100-redteam-projects · ★ 3.0k</sub> |
 | 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.5k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.3k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.6k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
@@ -95,7 +95,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 757 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 667 | <sub>ntu-aris/MMAUD · ★ 300</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 625 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
-| 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 583 | <sub>tshakalekholoane/bat · ★ 379</sub> |
+| 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 510 | <sub>alidi-hassani/IMEI-Tracker · ★ 15</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 501 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 420 | <sub>jattanjie21/plan-and-build · ★ 18</sub> |
@@ -106,7 +106,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
 | 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 131 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 64 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
-| 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟡 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
+| 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟡 100 | 36 | <sub>fazad-colab/MonQuizKivy · ★ 9</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 100 | 19 | <sub>ituknown/GitBook · ★ 4</sub> |
@@ -165,9 +165,9 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.2k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
 | 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.6k | <sub>shukkkur/VolleyVision · ★ 343</sub> |
-| 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 892 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 253</sub> |
+| 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 891 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 253</sub> |
 | 50 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 100 | 661 | <sub>bhutanio/anon.to · ★ 119</sub> |
-| 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 100 | 492 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 182</sub> |
+| 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 100 | 493 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 182</sub> |
 
 ### 🌍 Europe
 
@@ -259,7 +259,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.3k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
 | 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 565</sub> |
 | 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 929 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
-| 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 817 | <sub>saveourtool/diktat · ★ 571</sub> |
+| 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 810 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 794 | <sub>astros3x/Astri · ★ 131</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 457 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |

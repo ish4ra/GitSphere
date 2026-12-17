@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/dnsrecon"><b>darkoperator/dnsrecon</b></a><br><sub>DNS Enumeration Script</sub></td>
-<td align="right"><b>3,099</b></td>
-<td align="right">574</td>
+<td align="right"><b>3,100</b></td>
+<td align="right">575</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/WalterInSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WalterInSH/risk-management-note"><b>WalterInSH/risk-management-note</b></a><br><sub>🧯风险控制笔记，适用于互联网企业</sub></td>
-<td align="right"><b>2,389</b></td>
-<td align="right">667</td>
+<td align="right"><b>2,392</b></td>
+<td align="right">669</td>
 <td>—</td>
 </tr>
 <tr>

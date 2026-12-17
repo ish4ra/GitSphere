@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,413</b></td>
-<td align="right">112</td>
+<td align="right"><b>3,453</b></td>
+<td align="right">114</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
 <td align="right"><b>2,177</b></td>
-<td align="right">210</td>
+<td align="right">209</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">22</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/wyoming-voice-match"><b>jxlarrea/wyoming-voice-match</b></a><br><sub>A Wyoming protocol ASR proxy that verifies speaker identity and isolates voice commands from background noise before fo…</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">21</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">80</td>

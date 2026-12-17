@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Abdukahhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdukahhor/swe"><b>Abdukahhor/swe</b></a><br><sub>Sample project in clean code (Golang)</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/Royal-shop"><b>RahimovAbdurahmon/Royal-shop</b></a><br><sub>Online-shop using ReactJs and Redux</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/FoxBerry.Web"><b>abdullokhonz/FoxBerry.Web</b></a><br><sub>FoxBerry.Web: Angular frontend for the FoxBerry social network platform, consuming the FoxBerry.API.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/GameStore"><b>abdullokhonz/GameStore</b></a><br><sub>GameStore API - A simple REST API for managing video games and genres. Built with ASP.NET Core, Entity Framework Core,…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Project"><b>abdullokhonz/Project</b></a><br><sub>This website is my portfolio.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Abubakr7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abubakr7/market_admin_mui"><b>Abubakr7/market&#95;admin&#95;mui</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/awtb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awtb/SharpCalc"><b>awtb/SharpCalc</b></a><br><sub>Simple mathematical expressions evalulator, created with AST &amp; RD.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/AzamBayzaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzamBayzaev/AzamBayzaev"><b>AzamBayzaev/AzamBayzaev</b></a><br><sub>About me</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/dalerazimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerazimov/CashCodeJava"><b>dalerazimov/CashCodeJava</b></a><br><sub>The CashCode SM integration driver of CashCode SM bill validator with standardized communication</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/jabduvohidov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jabduvohidov/selectify"><b>jabduvohidov/selectify</b></a><br><sub>auto information selecting using generics in go</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Jacobamv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jacobamv/go-rabbitmq-client"><b>Jacobamv/go-rabbitmq-client</b></a><br><sub>go-rabbitmq-client is a lightweight Go library for interacting with RabbitMQ. It provides features like auto-reconnect…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jkhurshed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkhurshed/Job-board"><b>jkhurshed/Job-board</b></a><br><sub>A job-board project is a web application that facilitates the process of connecting job seekers with employers and job…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kanischev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kanischev/play20-squeryl-liquibase"><b>kanischev/play20-squeryl-liquibase</b></a><br><sub>Sample play framework 2.0 app with my liquibase plugin usage, additionally with squeryl as ORM used</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/audio-steganography-bot"><b>kurushqosimi/audio-steganography-bot</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/backendBank"><b>kurushqosimi/backendBank</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/greenlight"><b>kurushqosimi/greenlight</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/kafka-example"><b>kurushqosimi/kafka-example</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Muhammad0602.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muhammad0602/AwesomeBooksES6"><b>Muhammad0602/AwesomeBooksES6</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 216 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Go | 17 | ██████▊ | 206 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
-| C# | 14 | █████▋ | 180 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
-| Python | 10 | ████ | 431 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
-| TypeScript | 7 | ██▊ | 98 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
-| No language detected | 5 | ██ | 46 | #23 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |
-| CSS | 5 | ██ | 45 | #36 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
-| Java | 5 | ██ | 34 | #77 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
+| JavaScript | 19 | ████████ | 210 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
+| Go | 18 | ███████▋ | 212 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
+| C# | 14 | █████▉ | 180 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
+| Python | 10 | ████▎ | 431 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| TypeScript | 7 | ███ | 98 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
+| No language detected | 5 | ██▏ | 46 | #23 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |
+| CSS | 5 | ██▏ | 45 | #36 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
+| Java | 5 | ██▏ | 34 | #77 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
 | Kotlin | 3 | █▎ | 27 | #28 <a href="https://github.com/Abdughafur/ChessTime">Abdughafur/ChessTime</a> |
 | C++ | 3 | █▎ | 25 | #46 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |
-| Rust | 2 | ▊ | 89 | #5 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
-| PHP | 2 | ▊ | 82 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
-| C | 2 | ▊ | 29 | #14 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
-| Lua | 2 | ▊ | 21 | #31 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
+| Rust | 2 | ▉ | 89 | #5 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
+| PHP | 2 | ▉ | 82 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
+| C | 2 | ▉ | 29 | #14 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
+| Lua | 2 | ▉ | 21 | #31 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
 | Swift | 1 | ▍ | 17 | #12 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
 | Shell | 1 | ▍ | 13 | #19 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
 | HTML | 1 | ▍ | 10 | #41 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
@@ -758,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

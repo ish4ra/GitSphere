@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":21,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":33,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBZNghw","login":"benildebonfim","name":"Benilde","url":"https://github.com/benildebonfim","avatarUrl":"https://avatars.githubusercontent.com/u/93544583?s=80&v=4","followers":45,"publicRepos":14,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":2,"id":"MDQ6VXNlcjkxNDM3ODIw","login":"denisquintasluiz","name":"Denis Luiz","url":"https://github.com/denisquintasluiz","avatarUrl":"https://avatars.githubusercontent.com/u/91437820?s=80&v=4","followers":26,"publicRepos":22,"location":"São Gabriel, São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
+  {"rank":2,"id":"MDQ6VXNlcjkxNDM3ODIw","login":"denisquintasluiz","name":"Denis Luiz","url":"https://github.com/denisquintasluiz","avatarUrl":"https://avatars.githubusercontent.com/u/91437820?s=80&v=4","followers":26,"publicRepos":22,"location":"São Gabriel, São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":3,"id":"U_kgDOCIPMeQ","login":"JoelGraca","name":"Joel da Graça","url":"https://github.com/JoelGraca","avatarUrl":"https://avatars.githubusercontent.com/u/142855289?s=80&v=4","followers":22,"publicRepos":19,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":4,"id":"MDQ6VXNlcjcyNzk0NDk0","login":"nevesade","name":"NEVES ADENASIO","url":"https://github.com/nevesade","avatarUrl":"https://avatars.githubusercontent.com/u/72794494?s=80&v=4","followers":15,"publicRepos":22,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":5,"id":"MDQ6VXNlcjY3NzUyMDcy","login":"JoaoNoel","name":"JoaoNoel","url":"https://github.com/JoaoNoel","avatarUrl":"https://avatars.githubusercontent.com/u/67752072?s=80&v=4","followers":10,"publicRepos":5,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -29,8 +29,8 @@
   {"rank":20,"id":"U_kgDOBce3sw","login":"EuclidesPn","name":"Euclides Penetra","url":"https://github.com/EuclidesPn","avatarUrl":"https://avatars.githubusercontent.com/u/96974771?s=80&v=4","followers":0,"publicRepos":1,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":21,"id":"U_kgDOEWBZJQ","login":"sousalucio2025-alt","name":"Lúcio Carvalho","url":"https://github.com/sousalucio2025-alt","avatarUrl":"https://avatars.githubusercontent.com/u/291526949?s=80&v=4","followers":0,"publicRepos":0,"location":"São Tomé e Príncipe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "83e546302f7493b4",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "bfabab9efcc563b6",
+"updatedAt": "2026-12-17T17:03:26.355Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T17:03:26.355Z"
 }

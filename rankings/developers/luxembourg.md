@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Likita"><img src="https://avatars.githubusercontent.com/u/4542672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Likita"><b>Vasilika Klimova</b></a><br><sub>&#64;Likita</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">29</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -953,7 +953,7 @@
 | 311 | [newcanopies](https://github.com/newcanopies) <sub>&#64;newcanopies</sub> | **20** | 262 | <sub>Luxembourg</sub> |
 | 312 | [Sergei Zhitenev](https://github.com/falendary) <sub>&#64;falendary</sub> | **20** | 81 | <sub>Luxembourg</sub> |
 | 313 | [Alexandre](https://github.com/Alexandre-io) <sub>&#64;Alexandre-io</sub> | **20** | 63 | <sub>Luxembourg</sub> |
-| 314 | [Johannes Herforth](https://github.com/DerAndereJohannes) <sub>&#64;DerAndereJohannes</sub> | **20** | 40 | <sub>Luxembourg</sub> |
+| 314 | [Johannes Herforth](https://github.com/DerAndereJohannes) <sub>&#64;DerAndereJohannes</sub> | **20** | 41 | <sub>Luxembourg</sub> |
 | 315 | [Cedric Richter](https://github.com/cedricrupb) <sub>&#64;cedricrupb</sub> | **20** | 38 | <sub>Luxembourg</sub> |
 | 316 | [Ali AZARY](https://github.com/ali-azary) <sub>&#64;ali-azary</sub> | **20** | 36 | <sub>Luxembourg</sub> |
 | 317 | [Stefan Penchev](https://github.com/StefanPenchev05) <sub>&#64;StefanPenchev05</sub> | **20** | 27 | <sub>Luxembourg</sub> |

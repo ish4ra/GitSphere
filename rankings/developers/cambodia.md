@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1071,7 +1071,7 @@
 | 429 | [រតនា អះអុីណាយ](https://github.com/AsInike) <sub>&#64;AsInike</sub> | **10** | 87 | <sub>Phnom Penh , Cambodia</sub> |
 | 430 | [Sophan](https://github.com/Sophan-Developer) <sub>&#64;Sophan-Developer</sub> | **10** | 79 | <sub>Cambodia</sub> |
 | 431 | [Vouen Samnang](https://github.com/Samnang-Vouen) <sub>&#64;Samnang-Vouen</sub> | **10** | 73 | <sub>Cambodia, Phnom Penh</sub> |
-| 432 | [Pov Visal](https://github.com/poVvisal) <sub>&#64;poVvisal</sub> | **10** | 66 | <sub>Cambodia</sub> |
+| 432 | [Pov Visal](https://github.com/poVvisal) <sub>&#64;poVvisal</sub> | **10** | 68 | <sub>Cambodia</sub> |
 | 433 | [ThyMakra](https://github.com/ThyMakra) <sub>&#64;ThyMakra</sub> | **10** | 66 | <sub>Cambodia</sub> |
 | 434 | [ជេដ្ឋា ណាវិដ](https://github.com/ChethaNavid) <sub>&#64;ChethaNavid</sub> | **10** | 63 | <sub>Phnom Penh, Cambodia</sub> |
 | 435 | [Va Eric](https://github.com/ericva01) <sub>&#64;ericva01</sub> | **10** | 51 | <sub>Cambodia/Phnom Penh</sub> |

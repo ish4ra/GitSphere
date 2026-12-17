@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/gsamat"><img src="https://avatars.githubusercontent.com/u/705006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamat"><b>Samat Galimov</b></a><br><sub>&#64;gsamat</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
@@ -938,7 +938,7 @@
 | 296 | [Oleg Kertanov](https://github.com/okertanov) <sub>&#64;okertanov</sub> | **21** | 64 | <sub>Riga, Latvia</sub> |
 | 297 | [Valdis Zobēla](https://github.com/valdisz) <sub>&#64;valdisz</sub> | **21** | 59 | <sub>Riga, Latvia</sub> |
 | 298 | [Nazavtra](https://github.com/nzrsky) <sub>&#64;nzrsky</sub> | **21** | 56 | <sub>Latvia, Riga</sub> |
-| 299 | [Denis Glotov](https://github.com/denisglotov) <sub>&#64;denisglotov</sub> | **21** | 46 | <sub>Riga, Latvia</sub> |
+| 299 | [Denis Glotov](https://github.com/denisglotov) <sub>&#64;denisglotov</sub> | **21** | 47 | <sub>Riga, Latvia</sub> |
 | 300 | [Aleksejs Jurenoks](https://github.com/ajurenoks) <sub>&#64;ajurenoks</sub> | **21** | 45 | <sub>Riga, Latvia</sub> |
 | 301 | [Jānis Pauls](https://github.com/janispauls) <sub>&#64;janispauls</sub> | **21** | 39 | <sub>Riga, Latvia</sub> |
 | 302 | [Maris Mihailovs](https://github.com/MarisMihailovs) <sub>&#64;MarisMihailovs</sub> | **21** | 36 | <sub>Riga, Latvia</sub> |
@@ -988,7 +988,7 @@
 | 346 | [Kristofers Solo](https://github.com/kristoferssolo) <sub>&#64;kristoferssolo</sub> | **18** | 76 | <sub>Latvia</sub> |
 | 347 | [Kristaps Fabians Geikins](https://github.com/fabis94) <sub>&#64;fabis94</sub> | **18** | 56 | <sub>Latvia</sub> |
 | 348 | [Ivan Shishkin](https://github.com/gibson) <sub>&#64;gibson</sub> | **18** | 50 | <sub>Riga, Latvia</sub> |
-| 349 | [zemzale](https://github.com/zemzale) <sub>&#64;zemzale</sub> | **18** | 46 | <sub>Latvia</sub> |
+| 349 | [zemzale](https://github.com/zemzale) <sub>&#64;zemzale</sub> | **18** | 47 | <sub>Latvia</sub> |
 | 350 | [Didzis Gosko](https://github.com/didzis) <sub>&#64;didzis</sub> | **18** | 42 | <sub>Latvia</sub> |
 | 351 | [Aivis](https://github.com/aabele) <sub>&#64;aabele</sub> | **18** | 34 | <sub>Riga, Latvia</sub> |
 | 352 | [olegel](https://github.com/olegel) <sub>&#64;olegel</sub> | **18** | 28 | <sub>Latvia</sub> |

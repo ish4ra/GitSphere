@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1622,47 +1622,47 @@
 | 964 | [Assad mohammed](https://github.com/Asadmohmmed) <sub>&#64;Asadmohmmed</sub> | **0** | 4 | <sub>Sudan</sub> |
 | 965 | [awab bokhary](https://github.com/awabb-60) <sub>&#64;awabb-60</sub> | **0** | 4 | <sub>Sudan</sub> |
 | 966 | [Ayman Mustafa](https://github.com/ayman123999) <sub>&#64;ayman123999</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 967 | [Mohammed mansuor gamer](https://github.com/compgta) <sub>&#64;compgta</sub> | **0** | 4 | <sub>Sudan Khartoum</sub> |
-| 968 | [Eigan Haider](https://github.com/Eigan070) <sub>&#64;Eigan070</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 969 | [Fadol Hussain](https://github.com/Fadol-Hussain) <sub>&#64;Fadol-Hussain</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 970 | [Eltayeb M. Giballa](https://github.com/giballa) <sub>&#64;giballa</sub> | **0** | 4 | <sub>Khartoum, Sudan</sub> |
-| 971 | [Hassan Abdu Hassan](https://github.com/hassamanalytics) <sub>&#64;hassamanalytics</sub> | **0** | 4 | <sub>Khartoum ,Sudan</sub> |
-| 972 | [JULIUS NWITE](https://github.com/Jman50rc) <sub>&#64;Jman50rc</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 973 | [Francis simon](https://github.com/keepgitlab) <sub>&#64;keepgitlab</sub> | **0** | 4 | <sub>Khartoum sudan</sub> |
-| 974 | [Mohamed Anwer](https://github.com/M7md-Anwer) <sub>&#64;M7md-Anwer</sub> | **0** | 4 | <sub>Sudan-Khartoum</sub> |
-| 975 | [maher](https://github.com/maher300) <sub>&#64;maher300</sub> | **0** | 4 | <sub>sudan</sub> |
-| 976 | [Mohamed Siddig Hassan](https://github.com/meidosh) <sub>&#64;meidosh</sub> | **0** | 4 | <sub>Shendi, Sudan</sub> |
-| 977 | [Muhtadi Sulaiman](https://github.com/mhtdiNTR) <sub>&#64;mhtdiNTR</sub> | **0** | 4 | <sub>Wad Madani, Sudan</sub> |
-| 978 | [Michae Majok](https://github.com/mikemj94) <sub>&#64;mikemj94</sub> | **0** | 4 | <sub>Juba South Sudan</sub> |
-| 979 | [Moses Marial](https://github.com/mm279322-lgtm) <sub>&#64;mm279322-lgtm</sub> | **0** | 4 | <sub>Juba South Sudan</sub> |
-| 980 | [Mo7amed Yagoub](https://github.com/mo7medyagoub) <sub>&#64;mo7medyagoub</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 981 | [moh-2019](https://github.com/moh-2019) <sub>&#64;moh-2019</sub> | **0** | 4 | <sub>sudan</sub> |
-| 982 | [Mohamed Jafer](https://github.com/Mohamed-jafer) <sub>&#64;Mohamed-jafer</sub> | **0** | 4 | <sub>Khartoum - Sudan</sub> |
-| 983 | [محمد فرح عبدالله احمد](https://github.com/mohamedfarah1822005-cyber) <sub>&#64;mohamedfarah1822005-cyber</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 984 | [Mohamed Tarig](https://github.com/mohamedTarig1) <sub>&#64;mohamedTarig1</sub> | **0** | 4 | <sub>sudan</sub> |
-| 985 | [Mohammed Alnoor](https://github.com/Mohammed-Alnoor) <sub>&#64;Mohammed-Alnoor</sub> | **0** | 4 | <sub>Khartoum Sudan</sub> |
-| 986 | [M.Bashir](https://github.com/mohammed75296) <sub>&#64;mohammed75296</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 987 | [Mohammed Abaker](https://github.com/mohammedabaker2001) <sub>&#64;mohammedabaker2001</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 988 | [MohammedFadul](https://github.com/MohammedFadul) <sub>&#64;MohammedFadul</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 989 | [Mohammed Mohsen](https://github.com/MohammedMohsenENG) <sub>&#64;MohammedMohsenENG</sub> | **0** | 4 | <sub>sudan kenana</sub> |
-| 990 | [Mohammed Muawia](https://github.com/MohammedMuawia770) <sub>&#64;MohammedMuawia770</sub> | **0** | 4 | <sub>sudan</sub> |
-| 991 | [NABD Sudan - بصيرة نبض](https://github.com/NABD-Sudan) <sub>&#64;NABD-Sudan</sub> | **0** | 4 | <sub>Khartoum, Sudan</sub> |
-| 992 | [Nasreldin Nasr](https://github.com/Nsr-Aziz) <sub>&#64;Nsr-Aziz</sub> | **0** | 4 | <sub>Sudan - Wad Medani -Gezira</sub> |
-| 993 | [Mohammed Mudesir Ali Farrah.](https://github.com/phantom-sage) <sub>&#64;phantom-sage</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 994 | [Rammah Omar](https://github.com/rammahomar) <sub>&#64;rammahomar</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 995 | [Saad AL tyeb](https://github.com/Saadaltyeb89) <sub>&#64;Saadaltyeb89</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 996 | [Samaol &#124; الرفاق للحلول البرمجية](https://github.com/samaolsamaol5-del) <sub>&#64;samaolsamaol5-del</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 997 | [Gry KJ](https://github.com/ssdd92555-ship-it) <sub>&#64;ssdd92555-ship-it</sub> | **0** | 4 | <sub>Sudan,PortSudan</sub> |
-| 998 | [Talal Mohammed](https://github.com/Talal-mbt) <sub>&#64;Talal-mbt</sub> | **0** | 4 | <sub>Sudan</sub> |
-| 999 | [Husam Mustafa](https://github.com/THEGAME999) <sub>&#64;THEGAME999</sub> | **0** | 4 | <sub>Sudan / Khartoum</sub> |
-| 1000 | [codiene](https://github.com/twinglocks) <sub>&#64;twinglocks</sub> | **0** | 4 | <sub>Northern Sudan</sub> |
+| 967 | [bradloloshka](https://github.com/bradloloshka) <sub>&#64;bradloloshka</sub> | **0** | 4 | <sub>Soedan (SD)</sub> |
+| 968 | [Mohammed mansuor gamer](https://github.com/compgta) <sub>&#64;compgta</sub> | **0** | 4 | <sub>Sudan Khartoum</sub> |
+| 969 | [Eigan Haider](https://github.com/Eigan070) <sub>&#64;Eigan070</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 970 | [Fadol Hussain](https://github.com/Fadol-Hussain) <sub>&#64;Fadol-Hussain</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 971 | [Eltayeb M. Giballa](https://github.com/giballa) <sub>&#64;giballa</sub> | **0** | 4 | <sub>Khartoum, Sudan</sub> |
+| 972 | [Hassan Abdu Hassan](https://github.com/hassamanalytics) <sub>&#64;hassamanalytics</sub> | **0** | 4 | <sub>Khartoum ,Sudan</sub> |
+| 973 | [JULIUS NWITE](https://github.com/Jman50rc) <sub>&#64;Jman50rc</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 974 | [Francis simon](https://github.com/keepgitlab) <sub>&#64;keepgitlab</sub> | **0** | 4 | <sub>Khartoum sudan</sub> |
+| 975 | [Mohamed Anwer](https://github.com/M7md-Anwer) <sub>&#64;M7md-Anwer</sub> | **0** | 4 | <sub>Sudan-Khartoum</sub> |
+| 976 | [maher](https://github.com/maher300) <sub>&#64;maher300</sub> | **0** | 4 | <sub>sudan</sub> |
+| 977 | [Mohamed Siddig Hassan](https://github.com/meidosh) <sub>&#64;meidosh</sub> | **0** | 4 | <sub>Shendi, Sudan</sub> |
+| 978 | [Muhtadi Sulaiman](https://github.com/mhtdiNTR) <sub>&#64;mhtdiNTR</sub> | **0** | 4 | <sub>Wad Madani, Sudan</sub> |
+| 979 | [Michae Majok](https://github.com/mikemj94) <sub>&#64;mikemj94</sub> | **0** | 4 | <sub>Juba South Sudan</sub> |
+| 980 | [Moses Marial](https://github.com/mm279322-lgtm) <sub>&#64;mm279322-lgtm</sub> | **0** | 4 | <sub>Juba South Sudan</sub> |
+| 981 | [Mo7amed Yagoub](https://github.com/mo7medyagoub) <sub>&#64;mo7medyagoub</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 982 | [moh-2019](https://github.com/moh-2019) <sub>&#64;moh-2019</sub> | **0** | 4 | <sub>sudan</sub> |
+| 983 | [Mohamed Jafer](https://github.com/Mohamed-jafer) <sub>&#64;Mohamed-jafer</sub> | **0** | 4 | <sub>Khartoum - Sudan</sub> |
+| 984 | [محمد فرح عبدالله احمد](https://github.com/mohamedfarah1822005-cyber) <sub>&#64;mohamedfarah1822005-cyber</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 985 | [Mohamed Tarig](https://github.com/mohamedTarig1) <sub>&#64;mohamedTarig1</sub> | **0** | 4 | <sub>sudan</sub> |
+| 986 | [Mohammed Alnoor](https://github.com/Mohammed-Alnoor) <sub>&#64;Mohammed-Alnoor</sub> | **0** | 4 | <sub>Khartoum Sudan</sub> |
+| 987 | [M.Bashir](https://github.com/mohammed75296) <sub>&#64;mohammed75296</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 988 | [Mohammed Abaker](https://github.com/mohammedabaker2001) <sub>&#64;mohammedabaker2001</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 989 | [MohammedFadul](https://github.com/MohammedFadul) <sub>&#64;MohammedFadul</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 990 | [Mohammed Mohsen](https://github.com/MohammedMohsenENG) <sub>&#64;MohammedMohsenENG</sub> | **0** | 4 | <sub>sudan kenana</sub> |
+| 991 | [Mohammed Muawia](https://github.com/MohammedMuawia770) <sub>&#64;MohammedMuawia770</sub> | **0** | 4 | <sub>sudan</sub> |
+| 992 | [NABD Sudan - بصيرة نبض](https://github.com/NABD-Sudan) <sub>&#64;NABD-Sudan</sub> | **0** | 4 | <sub>Khartoum, Sudan</sub> |
+| 993 | [Nasreldin Nasr](https://github.com/Nsr-Aziz) <sub>&#64;Nsr-Aziz</sub> | **0** | 4 | <sub>Sudan - Wad Medani -Gezira</sub> |
+| 994 | [Mohammed Mudesir Ali Farrah.](https://github.com/phantom-sage) <sub>&#64;phantom-sage</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 995 | [Rammah Omar](https://github.com/rammahomar) <sub>&#64;rammahomar</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 996 | [Saad AL tyeb](https://github.com/Saadaltyeb89) <sub>&#64;Saadaltyeb89</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 997 | [Samaol &#124; الرفاق للحلول البرمجية](https://github.com/samaolsamaol5-del) <sub>&#64;samaolsamaol5-del</sub> | **0** | 4 | <sub>Sudan</sub> |
+| 998 | [sparkyfastik](https://github.com/sparkyfastik) <sub>&#64;sparkyfastik</sub> | **0** | 4 | <sub>Soedan (SD)</sub> |
+| 999 | [Gry KJ](https://github.com/ssdd92555-ship-it) <sub>&#64;ssdd92555-ship-it</sub> | **0** | 4 | <sub>Sudan,PortSudan</sub> |
+| 1000 | [staunalexktank](https://github.com/staunalexktank) <sub>&#64;staunalexktank</sub> | **0** | 4 | <sub>Soedan (SD)</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 14 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 15 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
@@ -1680,6 +1680,7 @@
 | dw | 3 | ▏ | #1 <a href="https://github.com/sealsoro">&#64;sealsoro</a> |
 | Wad Madani | 3 | ▏ | #407 <a href="https://github.com/NajmEldeen01">&#64;NajmEldeen01</a> |
 | Sudan (SD) | 3 | ▏ | #930 <a href="https://github.com/dreamsmokecmepthuk">&#64;dreamsmokecmepthuk</a> |
+| Soedan (SD) | 3 | ▏ | #967 <a href="https://github.com/bradloloshka">&#64;bradloloshka</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 1 of 106 in round 1.
+- **Location discovery:** term 4 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

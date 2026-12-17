@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,323</b></td>
-<td align="right">3,226</td>
+<td align="right"><b>3,328</b></td>
+<td align="right">3,225</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -89,14 +89,14 @@
 <td align="right">10</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/emacs-starter-kit"><b>technomancy/emacs-starter-kit</b></a> <sub>archived</sub><br><sub>&#91;ARCHIVED&#93; this is ancient history</sub></td>
 <td align="right"><b>2,841</b></td>
-<td align="right">861</td>
+<td align="right">860</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,427</b></td>
-<td align="right">431</td>
+<td align="right"><b>2,433</b></td>
+<td align="right">435</td>
 <td>C</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 83k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
 | TypeScript | 15 | ██████▋ | 11k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
-| Python | 10 | ████▌ | 6.8k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
+| Python | 10 | ████▌ | 6.9k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
 | Go | 7 | ███▏ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
 | Objective-C | 5 | ██▎ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
 | No language detected | 4 | █▊ | 3.7k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |

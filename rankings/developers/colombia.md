@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/DiegoRBaquero"><img src="https://avatars.githubusercontent.com/u/2006839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiegoRBaquero"><b>Diego Rodríguez Baquero</b></a><br><sub>&#64;DiegoRBaquero</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">107</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -754,13 +754,13 @@
 | 120 | [Erika Gutiérrez](https://github.com/erikagtierrez) <sub>&#64;erikagtierrez</sub> | **177** | 15 | <sub>Bogota, Colombia</sub> |
 | 121 | [Diego Forero](https://github.com/gollum23) <sub>&#64;gollum23</sub> | **176** | 130 | <sub>Bogotá, Colombia</sub> |
 | 122 | [Mario S. Valdés-Tresanco](https://github.com/Valdes-Tresanco-MS) <sub>&#64;Valdes-Tresanco-MS</sub> | **175** | 21 | <sub>Colombia</sub> |
-| 123 | [Andres Galvis B](https://github.com/AndresGB1) <sub>&#64;AndresGB1</sub> | **174** | 35 | <sub>Bogota D.C</sub> |
-| 124 | [Camilo Baquero](https://github.com/camilooob) <sub>&#64;camilooob</sub> | **173** | 53 | <sub>Bogota, Colombia</sub> |
-| 125 | [Héctor F. Jiménez. S](https://github.com/h3ct0rjs) <sub>&#64;h3ct0rjs</sub> | **172** | 97 | <sub>Colombia</sub> |
+| 123 | [Camilo Baquero](https://github.com/camilooob) <sub>&#64;camilooob</sub> | **173** | 53 | <sub>Bogota, Colombia</sub> |
+| 124 | [Andres Galvis B](https://github.com/AndresGB1) <sub>&#64;AndresGB1</sub> | **173** | 35 | <sub>Bogota D.C</sub> |
+| 125 | [Dev101x](https://github.com/DevCop95) <sub>&#64;DevCop95</sub> | **172** | 39 | <sub>Colombia</sub> |
 | 126 | [karobot.co](https://github.com/karobotco) <sub>&#64;karobotco</sub> | **172** | 32 | <sub>Bogotá, Colombia</sub> |
 | 127 | [JuanDAC](https://github.com/JuanDAC) <sub>&#64;JuanDAC</sub> | **171** | 116 | <sub>Colombia</sub> |
-| 128 | [Mauro Infante](https://github.com/Maurux01) <sub>&#64;Maurux01</sub> | **170** | 69 | <sub>colombia</sub> |
-| 129 | [Dev101x](https://github.com/DevCop95) <sub>&#64;DevCop95</sub> | **170** | 39 | <sub>Colombia</sub> |
+| 128 | [Héctor F. Jiménez. S](https://github.com/h3ct0rjs) <sub>&#64;h3ct0rjs</sub> | **170** | 97 | <sub>Colombia</sub> |
+| 129 | [Mauro Infante](https://github.com/Maurux01) <sub>&#64;Maurux01</sub> | **170** | 69 | <sub>colombia</sub> |
 | 130 | [Tomas Restrepo](https://github.com/tomasr) <sub>&#64;tomasr</sub> | **168** | 48 | <sub>Colombia</sub> |
 | 131 | [Augusto Salazar SIlva](https://github.com/augustosalazar) <sub>&#64;augustosalazar</sub> | **167** | 216 | <sub>Barranquilla, Colombia</sub> |
 | 132 | [Tomas Cardona](https://github.com/TomasCardona07) <sub>&#64;TomasCardona07</sub> | **166** | 30 | <sub>Envigado, Colombia</sub> |

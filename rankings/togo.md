@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,66 +549,66 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/giannloic16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannloic16/giannloic16"><b>giannloic16/giannloic16</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><img src="https://github.com/HackermanMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackermanMe/flashapi"><b>HackermanMe/flashapi</b></a><br><sub>Define your models. FlashAPI does the rest. Auto-generates REST API + CRUD from Python models (FastAPI, Django, Flask)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/Prep4Dev"><b>omarfarouk228/Prep4Dev</b></a><br><sub>Flutter app powered by the Gemini API to help developers prepare for technical interviews (MCQs, audio answers)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/Valkyrie"><b>AllDotPy/Valkyrie</b></a><br><sub>The guardian of your Pull Requests. She decides what gets to merge.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/skpassegna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skpassegna/USSD-Togo"><b>skpassegna/USSD-Togo</b></a><br><sub>Code USSD pour tous les réseau du Togo</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/kosher9"><b>kosher9/kosher9</b></a><br><sub>My profile</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/agnilondapakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agnilondapakou/open-source-hub"><b>agnilondapakou/open-source-hub</b></a><br><sub>Open Source Hub is a web application that allows users to search and explore open source projects on GitHub. It offers…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/vocab_vortex_gemini_flutter"><b>Docteur-Parfait/vocab&#95;vortex&#95;gemini&#95;flutter</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/GhostEsso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostEsso/bookstore-react"><b>GhostEsso/bookstore-react</b></a><br><sub>The Single-Page React App for the Bookstore enables users to explore and buy books. Constructed using the React JavaScr…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/giannloic16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannloic16/giannloic16"><b>giannloic16/giannloic16</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 17 | ████████ | 258 | #17 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
 | JavaScript | 13 | ██████▏ | 219 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
-| No language detected | 13 | ██████▏ | 179 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
+| No language detected | 13 | ██████▏ | 178 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 293 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | TypeScript | 6 | ██▉ | 126 | #16 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
 | C++ | 6 | ██▉ | 77 | #28 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |

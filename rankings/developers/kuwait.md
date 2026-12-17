@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -782,7 +782,7 @@
 | 148 | [Mohammed Alhaddar](https://github.com/moalhaddar) <sub>&#64;moalhaddar</sub> | **10** | 22 | <sub>Kuwait</sub> |
 | 149 | [Hamad M. Adhbiyah](https://github.com/Q8HMA-zz) <sub>&#64;Q8HMA-zz</sub> | **10** | 22 | <sub>KUWAIT</sub> |
 | 150 | [Ashfaq Patwari](https://github.com/ASHFAQPATWARI) <sub>&#64;ASHFAQPATWARI</sub> | **10** | 21 | <sub>Kuwait</sub> |
-| 151 | [Ahmad Mollaei](https://github.com/lonlydwolf) <sub>&#64;lonlydwolf</sub> | **10** | 19 | <sub>Kuwait</sub> |
+| 151 | [Ahmad Mollaei](https://github.com/lonlydwolf) <sub>&#64;lonlydwolf</sub> | **10** | 21 | <sub>Kuwait</sub> |
 | 152 | [ABDULRAHMAN](https://github.com/abdulrhmankaizen) <sub>&#64;abdulrhmankaizen</sub> | **10** | 14 | <sub>Kuwait</sub> |
 | 153 | [Ahmed Elsman](https://github.com/Ahmed-Elsman) <sub>&#64;Ahmed-Elsman</sub> | **10** | 12 | <sub>Kuwait</sub> |
 | 154 | [Samuel](https://github.com/Samufds) <sub>&#64;Samufds</sub> | **10** | 7 | <sub>Kuwait</sub> |

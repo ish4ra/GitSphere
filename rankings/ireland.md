@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,29 +235,29 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/stephenfewer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenfewer/ReflectiveDLLInjection"><b>stephenfewer/ReflectiveDLLInjection</b></a><br><sub>Reflective DLL injection is a library injection technique in which the concept of reflective programming is employed to…</sub></td>
-<td align="right"><b>3,408</b></td>
-<td align="right">812</td>
+<td align="right"><b>3,412</b></td>
+<td align="right">811</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-dap-ui"><b>rcarriga/nvim-dap-ui</b></a><br><sub>A UI for nvim-dap</sub></td>
-<td align="right"><b>3,401</b></td>
+<td align="right"><b>3,404</b></td>
 <td align="right">131</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/magnetico"><b>boramalper/magnetico</b></a> <sub>archived</sub><br><sub>Autonomous (self-hosted) BitTorrent DHT search engine suite.</sub></td>
-<td align="right"><b>3,127</b></td>
-<td align="right">362</td>
+<td align="right"><b>3,126</b></td>
+<td align="right">361</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/joestump.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joestump/python-oauth2"><b>joestump/python-oauth2</b></a><br><sub>A fully tested, abstract interface to creating OAuth clients and servers.</sub></td>
 <td align="right"><b>3,001</b></td>
-<td align="right">904</td>
+<td align="right">903</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -270,79 +270,79 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,837</b></td>
+<td align="right"><b>2,836</b></td>
 <td align="right">262</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/vechain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechain/grant-program"><b>vechain/grant-program</b></a> <sub>archived</sub><br><sub>VeChain Foundation General Grant Program</sub></td>
-<td align="right"><b>2,785</b></td>
+<td align="right"><b>2,784</b></td>
 <td align="right">188</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/gcacace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcacace/android-signaturepad"><b>gcacace/android-signaturepad</b></a><br><sub>A custom Android View for drawing smooth signatures</sub></td>
-<td align="right"><b>2,783</b></td>
+<td align="right"><b>2,782</b></td>
 <td align="right">643</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/front-end-frameworks"><b>usablica/front-end-frameworks</b></a><br><sub>A collection of best front-end frameworks for faster and easier web development.</sub></td>
-<td align="right"><b>2,776</b></td>
+<td align="right"><b>2,777</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/HouzuoGuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HouzuoGuo/tiedot"><b>HouzuoGuo/tiedot</b></a><br><sub>A rudimentary implementation of a basic document (NoSQL) database in Go</sub></td>
-<td align="right"><b>2,723</b></td>
+<td align="right"><b>2,724</b></td>
 <td align="right">253</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,682</b></td>
-<td align="right">189</td>
+<td align="right"><b>2,687</b></td>
+<td align="right">190</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose-os"><b>cesanta/mongoose-os</b></a><br><sub>Mongoose OS - an IoT Firmware Development Framework. Supported microcontrollers: ESP32, ESP8266, CC3220, CC3200, STM32F…</sub></td>
-<td align="right"><b>2,671</b></td>
+<td align="right"><b>2,672</b></td>
 <td align="right">434</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/markdregan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python"><b>markdregan/Bayesian-Modelling-in-Python</b></a><br><sub>A python tutorial on bayesian modeling techniques (PyMC3)</sub></td>
-<td align="right"><b>2,502</b></td>
-<td align="right">401</td>
+<td align="right"><b>2,499</b></td>
+<td align="right">400</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mrdavidlaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrdavidlaing/javascript-koans"><b>mrdavidlaing/javascript-koans</b></a><br><sub>Koans to learn Javascript</sub></td>
 <td align="right"><b>2,414</b></td>
-<td align="right">3,458</td>
+<td align="right">3,457</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-Migrate"><b>miguelgrinberg/Flask-Migrate</b></a><br><sub>SQLAlchemy database migrations for Flask applications using Alembic</sub></td>
-<td align="right"><b>2,400</b></td>
-<td align="right">234</td>
-<td>Python</td>
+<td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
+<td align="right"><b>2,401</b></td>
+<td align="right">531</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
-<td align="right"><b>2,396</b></td>
-<td align="right">528</td>
-<td>C</td>
+<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-Migrate"><b>miguelgrinberg/Flask-Migrate</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-migrate</sub></td>
+<td align="right"><b>2,399</b></td>
+<td align="right">234</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -354,15 +354,15 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/progress.js"><b>usablica/progress.js</b></a><br><sub>ProgressJs is a JavaScript and CSS3 library which help developers to create and manage progress bar for every objects o…</sub></td>
-<td align="right"><b>2,328</b></td>
+<td align="right"><b>2,327</b></td>
 <td align="right">238</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
-<td align="right"><b>2,303</b></td>
-<td align="right">358</td>
+<td align="right"><b>2,304</b></td>
+<td align="right">359</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,183</b></td>
+<td align="right"><b>2,232</b></td>
 <td align="right">118</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
-<td align="right"><b>2,173</b></td>
+<td align="right"><b>2,176</b></td>
 <td align="right">125</td>
 <td>Ruby</td>
 </tr>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,138</b></td>
-<td align="right">120</td>
+<td align="right"><b>2,146</b></td>
+<td align="right">121</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/greymd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greymd/tmux-xpanes"><b>greymd/tmux-xpanes</b></a><br><sub>Awesome tmux-based terminal divider</sub></td>
-<td align="right"><b>2,116</b></td>
+<td align="right"><b>2,115</b></td>
 <td align="right">66</td>
 <td>Shell</td>
 </tr>
@@ -739,7 +739,7 @@
 | Go | 7 | ███ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
 | No language detected | 6 | ██▌ | 106k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
 | Java | 6 | ██▌ | 11k | #38 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
-| Swift | 4 | █▋ | 7.6k | #47 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
+| Swift | 4 | █▋ | 7.7k | #47 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
 | C++ | 3 | █▎ | 5.7k | #49 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
 | Kotlin | 2 | ▉ | 8.9k | #14 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
 | Emacs Lisp | 2 | ▉ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |

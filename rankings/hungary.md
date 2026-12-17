@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,125</b></td>
+<td align="right"><b>3,123</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,102</b></td>
+<td align="right"><b>3,104</b></td>
 <td align="right">136</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/ProgressHUD"><b>relatedcode/ProgressHUD</b></a><br><sub>ProgressHUD is a lightweight and easy-to-use HUD for iOS. Over 5000+ animations.</sub></td>
-<td align="right"><b>2,968</b></td>
+<td align="right"><b>2,967</b></td>
 <td align="right">506</td>
 <td>Swift</td>
 </tr>
@@ -137,21 +137,21 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Sun-Valley-ttk-theme"><b>rdbende/Sun-Valley-ttk-theme</b></a><br><sub>A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨</sub></td>
-<td align="right"><b>2,584</b></td>
+<td align="right"><b>2,581</b></td>
 <td align="right">128</td>
 <td>Tcl</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/team-supercharge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/team-supercharge/ShimmerLayout"><b>team-supercharge/ShimmerLayout</b></a><br><sub>DEPRECATED - Memory efficient shimmering effect for Android applications by Supercharge.</sub></td>
-<td align="right"><b>2,502</b></td>
+<td align="right"><b>2,501</b></td>
 <td align="right">277</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/syslog-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syslog-ng/syslog-ng"><b>syslog-ng/syslog-ng</b></a><br><sub>syslog-ng is an enhanced log daemon, supporting a wide range of input and output methods: syslog, unstructured text, qu…</sub></td>
-<td align="right"><b>2,388</b></td>
+<td align="right"><b>2,387</b></td>
 <td align="right">513</td>
 <td>C</td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/onenote"><b>patrikx3/onenote</b></a><br><sub>📚 Linux Electron Onenote - A Linux compatible version of OneNote</sub></td>
 <td align="right"><b>2,082</b></td>
-<td align="right">114</td>
+<td align="right">113</td>
 <td>JavaScript</td>
 </tr>
 <tr>

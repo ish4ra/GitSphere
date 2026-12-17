@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 360</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/my-mind"><b>ondras/my-mind</b></a><br><sub>Online Mindmapping Software</sub></td>
-<td align="right"><b>3,373</b></td>
+<td align="right"><b>3,374</b></td>
 <td align="right">651</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/android-butterknife-zelezny"><b>avast/android-butterknife-zelezny</b></a> <sub>archived</sub><br><sub>Android Studio plug-in for generating ButterKnife injections from selected layout XML.</sub></td>
-<td align="right"><b>3,344</b></td>
+<td align="right"><b>3,345</b></td>
 <td align="right">403</td>
 <td>Java</td>
 </tr>
@@ -312,50 +312,50 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/yoopta-editor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoopta-editor/Yoopta-Editor"><b>yoopta-editor/Yoopta-Editor</b></a><br><sub>Build Notion-like, Craft-like, Coda-like, Medium-like editors with Yoopta</sub></td>
-<td align="right"><b>3,094</b></td>
-<td align="right">224</td>
+<td align="right"><b>3,095</b></td>
+<td align="right">223</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Kobzol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kobzol/hardware-effects"><b>Kobzol/hardware-effects</b></a><br><sub>Demonstration of various hardware effects.</sub></td>
-<td align="right"><b>3,022</b></td>
+<td align="right"><b>3,021</b></td>
 <td align="right">166</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/KeenSoftwareHouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KeenSoftwareHouse/SpaceEngineers"><b>KeenSoftwareHouse/SpaceEngineers</b></a> <sub>archived</sub></td>
-<td align="right"><b>2,975</b></td>
+<td align="right"><b>2,974</b></td>
 <td align="right">885</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/retry-go"><b>avast/retry-go</b></a><br><sub>Simple golang library for retry mechanism</sub></td>
-<td align="right"><b>2,966</b></td>
-<td align="right">188</td>
+<td align="right"><b>2,967</b></td>
+<td align="right">190</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/wwwsqldesigner"><b>ondras/wwwsqldesigner</b></a><br><sub>WWW SQL Designer, your online SQL diagramming tool</sub></td>
-<td align="right"><b>2,933</b></td>
-<td align="right">723</td>
+<td align="right"><b>2,932</b></td>
+<td align="right">722</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinrotter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinrotter/rssguard"><b>martinrotter/rssguard</b></a><br><sub>Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many w…</sub></td>
-<td align="right"><b>2,872</b></td>
-<td align="right">173</td>
+<td align="right"><b>2,873</b></td>
+<td align="right">174</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneytoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneytoo/Player"><b>moneytoo/Player</b></a><br><sub>▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer</sub></td>
-<td align="right"><b>2,849</b></td>
-<td align="right">325</td>
+<td align="right"><b>2,854</b></td>
+<td align="right">326</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/rot.js"><b>ondras/rot.js</b></a><br><sub>ROguelike Toolkit in JavaScript. Cool dungeon-related stuff, interactive manual, documentation, tests!</sub></td>
-<td align="right"><b>2,741</b></td>
+<td align="right"><b>2,740</b></td>
 <td align="right">269</td>
 <td>JavaScript</td>
 </tr>
@@ -382,37 +382,37 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/josefadamcik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josefadamcik/SofleKeyboard"><b>josefadamcik/SofleKeyboard</b></a><br><sub>A split keyboard based on Lily58, Crkbd and Helix keyboards</sub></td>
-<td align="right"><b>2,582</b></td>
-<td align="right">349</td>
+<td align="right"><b>2,583</b></td>
+<td align="right">350</td>
 <td>G-code</td>
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
+<td align="right"><b>2,550</b></td>
+<td align="right">263</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/openid-client"><b>panva/openid-client</b></a><br><sub>OAuth 2 / OpenID Connect Client API for JavaScript Runtimes</sub></td>
-<td align="right"><b>2,458</b></td>
+<td align="right"><b>2,457</b></td>
 <td align="right">408</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your…</sub></td>
-<td align="right"><b>2,398</b></td>
-<td align="right">239</td>
-<td>Python</td>
+<td align="right">55</td>
+<td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
+<td align="right"><b>2,415</b></td>
+<td align="right">280</td>
+<td>Rust</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/lahmatiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lahmatiy/react-render-tracker"><b>lahmatiy/react-render-tracker</b></a><br><sub>React render tracker – a tool to discover performance issues related to unintentional re-renders and unmounts</sub></td>
 <td align="right"><b>2,397</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>2,352</b></td>
-<td align="right">275</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/photopea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photopea/UPNG.js"><b>photopea/UPNG.js</b></a><br><sub>Fast and advanced PNG (APNG) decoder and encoder (lossy / lossless)</sub></td>
-<td align="right"><b>2,227</b></td>
+<td align="right"><b>2,229</b></td>
 <td align="right">261</td>
 <td>JavaScript</td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/ApiGen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApiGen/ApiGen"><b>ApiGen/ApiGen</b></a><br><sub>PHP 7.1 ready Smart and Simple Documentation for your PHP project</sub></td>
 <td align="right"><b>2,161</b></td>
-<td align="right">309</td>
+<td align="right">308</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/yaqwsx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaqwsx/KiKit"><b>yaqwsx/KiKit</b></a><br><sub>Automation tools for KiCAD</sub></td>
-<td align="right"><b>2,087</b></td>
+<td align="right"><b>2,089</b></td>
 <td align="right">266</td>
 <td>Python</td>
 </tr>

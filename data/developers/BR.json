@@ -5,7 +5,7 @@
 "country": {"code":"BR","name":"Brazil","slug":"brazil"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":378,"candidates":2190,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":378,"candidates":2197,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg2ODMzNzg=","login":"gustavoguanabara","name":"Gustavo Guanabara","url":"https://github.com/gustavoguanabara","avatarUrl":"https://avatars.githubusercontent.com/u/8683378?s=80&v=4","followers":118831,"publicRepos":16,"location":"Rio de Janeiro, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjU0MzIyODU0","login":"rafaballerini","name":"Rafaella Ballerini","url":"https://github.com/rafaballerini","avatarUrl":"https://avatars.githubusercontent.com/u/54322854?s=80&v=4","followers":60163,"publicRepos":62,"location":"Santa Catarina, Brasil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -20,7 +20,7 @@
   {"rank":11,"id":"MDQ6VXNlcjgwNjAxMDI=","login":"ErickWendel","name":"Erick Wendel","url":"https://github.com/ErickWendel","avatarUrl":"https://avatars.githubusercontent.com/u/8060102?s=80&v=4","followers":11418,"publicRepos":356,"location":"São Paulo - Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":12,"id":"U_kgDOB8uwww","login":"otaviossousa","name":"Otavio Sousa","url":"https://github.com/otaviossousa","avatarUrl":"https://avatars.githubusercontent.com/u/130789571?s=80&v=4","followers":10400,"publicRepos":51,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":13,"id":"MDQ6VXNlcjcwMzgyNTMy","login":"arthurspk","name":"Arthur Coutinho","url":"https://github.com/arthurspk","avatarUrl":"https://avatars.githubusercontent.com/u/70382532?s=80&v=4","followers":10077,"publicRepos":176,"location":"Alagoas, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":14,"id":"MDQ6VXNlcjU1Mzg2Mg==","login":"luizomf","name":"Otávio Miranda","url":"https://github.com/luizomf","avatarUrl":"https://avatars.githubusercontent.com/u/553862?s=80&v=4","followers":9364,"publicRepos":142,"location":"MG, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":14,"id":"MDQ6VXNlcjU1Mzg2Mg==","login":"luizomf","name":"Otávio Miranda","url":"https://github.com/luizomf","avatarUrl":"https://avatars.githubusercontent.com/u/553862?s=80&v=4","followers":9366,"publicRepos":142,"location":"MG, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":15,"id":"MDQ6VXNlcjYxODk2Mjc0","login":"Fernanda-Kipper","name":"Fernanda Kipper","url":"https://github.com/Fernanda-Kipper","avatarUrl":"https://avatars.githubusercontent.com/u/61896274?s=80&v=4","followers":9128,"publicRepos":84,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":16,"id":"MDQ6VXNlcjYwMDQ4Mjc0","login":"teteusAraujo","name":"Mateus Araújo","url":"https://github.com/teteusAraujo","avatarUrl":"https://avatars.githubusercontent.com/u/60048274?s=80&v=4","followers":8897,"publicRepos":19,"location":"São Paulo/SP","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-17"},
   {"rank":17,"id":"U_kgDOBY2hVA","login":"alineai18","name":"Aline Angela Ibers","url":"https://github.com/alineai18","avatarUrl":"https://avatars.githubusercontent.com/u/93167956?s=80&v=4","followers":8252,"publicRepos":4,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3MzQwODM5","login":"glaucotodesco","name":"Glauco Todesco","url":"https://github.com/glaucotodesco","avatarUrl":"https://avatars.githubusercontent.com/u/17340839?s=80&v=4","followers":378,"publicRepos":216,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjYwMTE2NDQ5","login":"ImGabreuw","name":"Gabriel Geronazzo","url":"https://github.com/ImGabreuw","avatarUrl":"https://avatars.githubusercontent.com/u/60116449?s=80&v=4","followers":378,"publicRepos":178,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "3174851b9457ed88",
-"updatedAt": "2026-12-17T16:20:31.834Z",
+"contentHash": "f48f56d032b8aaa6",
+"updatedAt": "2026-12-17T17:03:26.355Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-17T16:20:31.834Z"
+"generatedAt": "2026-12-17T17:03:26.355Z"
 }

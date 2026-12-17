@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 147</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -927,58 +927,60 @@
 </tbody>
 </table>
 
-### Ranks 101–145
+### Ranks 101–147
 
 <details>
-<summary><b>Ranks 101–145</b></summary>
+<summary><b>Ranks 101–147</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Timedout](https://github.com/T1med0ut) <sub>&#64;T1med0ut</sub> | **6** | 3 | 0 | 0 | 0 |
 | 102 | [yo1](https://github.com/yo1n) <sub>&#64;yo1n</sub> | **5** | 4 | 0 | 0 | 0 |
 | 103 | [Derek Seitz](https://github.com/9x00) <sub>&#64;9x00</sub> | **5** | 4 | 0 | 0 | 0 |
-| 104 | [Nyehcrozma DCCCVII](https://github.com/Nyehcrozma807) <sub>&#64;Nyehcrozma807</sub> | **5** | 3 | 1 | 0 | 0 |
-| 105 | [saneek](https://github.com/cahrshked-ship-it) <sub>&#64;cahrshked-ship-it</sub> | **5** | 3 | 0 | 0 | 0 |
-| 106 | [羽](https://github.com/T0nyY4ng) <sub>&#64;T0nyY4ng</sub> | **5** | 2 | 0 | 0 | 0 |
-| 107 | [Vivienne](https://github.com/ArchVivi) <sub>&#64;ArchVivi</sub> | **5** | 0 | 0 | 0 | 0 |
-| 108 | [Milles](https://github.com/sumeragicafe) <sub>&#64;sumeragicafe</sub> | **4** | 3 | 0 | 0 | 0 |
-| 109 | [Tpghost](https://github.com/Geistica) <sub>&#64;Geistica</sub> | **4** | 3 | 0 | 0 | 0 |
-| 110 | [toastminer](https://github.com/toastminer) <sub>&#64;toastminer</sub> | **4** | 3 | 0 | 0 | 0 |
-| 111 | [maurizio idroscimmia](https://github.com/Notalowlifeithink) <sub>&#64;Notalowlifeithink</sub> | **4** | 3 | 0 | 0 | 0 |
-| 112 | [omorie](https://github.com/omorie) <sub>&#64;omorie</sub> | **4** | 3 | 0 | 0 | 0 |
-| 113 | [DetectiveCat777](https://github.com/DetectiveCat777) <sub>&#64;DetectiveCat777</sub> | **4** | 2 | 0 | 0 | 0 |
-| 114 | [Fegwich](https://github.com/fegwich) <sub>&#64;fegwich</sub> | **4** | 0 | 1 | 0 | 0 |
-| 115 | [Sajmi96](https://github.com/Sajmi96) <sub>&#64;Sajmi96</sub> | **3** | 2 | 0 | 0 | 0 |
-| 116 | [Kim Il Sung](https://github.com/ilsungkim) <sub>&#64;ilsungkim</sub> | **3** | 2 | 0 | 0 | 0 |
-| 117 | [EpIc gAmEr](https://github.com/s11590452) <sub>&#64;s11590452</sub> | **3** | 2 | 0 | 0 | 0 |
-| 118 | [salntlaurent](https://github.com/salntlaurent) <sub>&#64;salntlaurent</sub> | **3** | 2 | 0 | 0 | 0 |
-| 119 | [Daniel Oberbreyer](https://github.com/Daniel-Daniel-Daniel-Daniel-Daniel) <sub>&#64;Daniel-Daniel-Daniel-Daniel-Daniel</sub> | **3** | 1 | 0 | 0 | 0 |
-| 120 | [manlycracker65](https://github.com/manlycracker65) <sub>&#64;manlycracker65</sub> | **3** | 0 | 0 | 0 | 0 |
-| 121 | [bone](https://github.com/bonesinmysoup) <sub>&#64;bonesinmysoup</sub> | **3** | 0 | 1 | 0 | 1 |
-| 122 | [LessThread](https://github.com/LessThread) <sub>&#64;LessThread</sub> | **2** | 2 | 0 | 0 | 0 |
-| 123 | [Kong Jirawong](https://github.com/kjirawong) <sub>&#64;kjirawong</sub> | **2** | 2 | 0 | 0 | 0 |
-| 124 | [Lominub44](https://github.com/Lominub44) <sub>&#64;Lominub44</sub> | **2** | 2 | 0 | 0 | 0 |
-| 125 | [Blake Dent](https://github.com/m3andev) <sub>&#64;m3andev</sub> | **2** | 2 | 0 | 0 | 0 |
-| 126 | [belle](https://github.com/atomicbelle) <sub>&#64;atomicbelle</sub> | **2** | 1 | 0 | 0 | 0 |
-| 127 | [AAAAAAAA?????](https://github.com/Angel-ahhh) <sub>&#64;Angel-ahhh</sub> | **2** | 1 | 0 | 0 | 0 |
-| 128 | [annagrahmme](https://github.com/annagrahmme) <sub>&#64;annagrahmme</sub> | **2** | 1 | 0 | 0 | 0 |
-| 129 | [Oeuf](https://github.com/BrokenMasquerade) <sub>&#64;BrokenMasquerade</sub> | **2** | 1 | 0 | 0 | 0 |
-| 130 | [Cristian Mesta Gonzalez](https://github.com/crrrrrristian) <sub>&#64;crrrrrristian</sub> | **2** | 1 | 0 | 0 | 0 |
-| 131 | [lxufeishi](https://github.com/feishixu) <sub>&#64;feishixu</sub> | **2** | 1 | 0 | 0 | 0 |
-| 132 | [jeongwooan](https://github.com/jeongwooan) <sub>&#64;jeongwooan</sub> | **2** | 0 | 0 | 0 | 0 |
-| 133 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **2** | 0 | 0 | 0 | 0 |
-| 134 | [stroopwafel-gaming](https://github.com/stroopwafel-gaming) <sub>&#64;stroopwafel-gaming</sub> | **2** | 0 | 0 | 0 | 0 |
-| 135 | [Jacob Nørgaard](https://github.com/jacobbreumnoergaard-commits) <sub>&#64;jacobbreumnoergaard-commits</sub> | **2** | 0 | 0 | 0 | 0 |
-| 136 | [MyeongGun Kim](https://github.com/x1hy9) <sub>&#64;x1hy9</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [chihongze](https://github.com/chihongze) <sub>&#64;chihongze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 139 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 140 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
-| 141 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
-| 142 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
-| 143 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
-| 144 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 145 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 104 | [WalkingAid](https://github.com/sjohnthan570-sys) <sub>&#64;sjohnthan570-sys</sub> | **5** | 4 | 0 | 0 | 0 |
+| 105 | [Nyehcrozma DCCCVII](https://github.com/Nyehcrozma807) <sub>&#64;Nyehcrozma807</sub> | **5** | 3 | 1 | 0 | 0 |
+| 106 | [saneek](https://github.com/cahrshked-ship-it) <sub>&#64;cahrshked-ship-it</sub> | **5** | 3 | 0 | 0 | 0 |
+| 107 | [羽](https://github.com/T0nyY4ng) <sub>&#64;T0nyY4ng</sub> | **5** | 2 | 0 | 0 | 0 |
+| 108 | [Vivienne](https://github.com/ArchVivi) <sub>&#64;ArchVivi</sub> | **5** | 0 | 0 | 0 | 0 |
+| 109 | [Milles](https://github.com/sumeragicafe) <sub>&#64;sumeragicafe</sub> | **4** | 3 | 0 | 0 | 0 |
+| 110 | [Tpghost](https://github.com/Geistica) <sub>&#64;Geistica</sub> | **4** | 3 | 0 | 0 | 0 |
+| 111 | [toastminer](https://github.com/toastminer) <sub>&#64;toastminer</sub> | **4** | 3 | 0 | 0 | 0 |
+| 112 | [maurizio idroscimmia](https://github.com/Notalowlifeithink) <sub>&#64;Notalowlifeithink</sub> | **4** | 3 | 0 | 0 | 0 |
+| 113 | [omorie](https://github.com/omorie) <sub>&#64;omorie</sub> | **4** | 3 | 0 | 0 | 0 |
+| 114 | [DetectiveCat777](https://github.com/DetectiveCat777) <sub>&#64;DetectiveCat777</sub> | **4** | 2 | 0 | 0 | 0 |
+| 115 | [Fegwich](https://github.com/fegwich) <sub>&#64;fegwich</sub> | **4** | 0 | 1 | 0 | 0 |
+| 116 | [Sajmi96](https://github.com/Sajmi96) <sub>&#64;Sajmi96</sub> | **3** | 2 | 0 | 0 | 0 |
+| 117 | [Kim Il Sung](https://github.com/ilsungkim) <sub>&#64;ilsungkim</sub> | **3** | 2 | 0 | 0 | 0 |
+| 118 | [EpIc gAmEr](https://github.com/s11590452) <sub>&#64;s11590452</sub> | **3** | 2 | 0 | 0 | 0 |
+| 119 | [salntlaurent](https://github.com/salntlaurent) <sub>&#64;salntlaurent</sub> | **3** | 2 | 0 | 0 | 0 |
+| 120 | [Daniel Oberbreyer](https://github.com/Daniel-Daniel-Daniel-Daniel-Daniel) <sub>&#64;Daniel-Daniel-Daniel-Daniel-Daniel</sub> | **3** | 1 | 0 | 0 | 0 |
+| 121 | [manlycracker65](https://github.com/manlycracker65) <sub>&#64;manlycracker65</sub> | **3** | 0 | 0 | 0 | 0 |
+| 122 | [bone](https://github.com/bonesinmysoup) <sub>&#64;bonesinmysoup</sub> | **3** | 0 | 1 | 0 | 1 |
+| 123 | [LessThread](https://github.com/LessThread) <sub>&#64;LessThread</sub> | **2** | 2 | 0 | 0 | 0 |
+| 124 | [Kong Jirawong](https://github.com/kjirawong) <sub>&#64;kjirawong</sub> | **2** | 2 | 0 | 0 | 0 |
+| 125 | [Lominub44](https://github.com/Lominub44) <sub>&#64;Lominub44</sub> | **2** | 2 | 0 | 0 | 0 |
+| 126 | [Blake Dent](https://github.com/m3andev) <sub>&#64;m3andev</sub> | **2** | 2 | 0 | 0 | 0 |
+| 127 | [belle](https://github.com/atomicbelle) <sub>&#64;atomicbelle</sub> | **2** | 1 | 0 | 0 | 0 |
+| 128 | [AAAAAAAA?????](https://github.com/Angel-ahhh) <sub>&#64;Angel-ahhh</sub> | **2** | 1 | 0 | 0 | 0 |
+| 129 | [annagrahmme](https://github.com/annagrahmme) <sub>&#64;annagrahmme</sub> | **2** | 1 | 0 | 0 | 0 |
+| 130 | [Oeuf](https://github.com/BrokenMasquerade) <sub>&#64;BrokenMasquerade</sub> | **2** | 1 | 0 | 0 | 0 |
+| 131 | [Cristian Mesta Gonzalez](https://github.com/crrrrrristian) <sub>&#64;crrrrrristian</sub> | **2** | 1 | 0 | 0 | 0 |
+| 132 | [lxufeishi](https://github.com/feishixu) <sub>&#64;feishixu</sub> | **2** | 1 | 0 | 0 | 0 |
+| 133 | [jeongwooan](https://github.com/jeongwooan) <sub>&#64;jeongwooan</sub> | **2** | 0 | 0 | 0 | 0 |
+| 134 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **2** | 0 | 0 | 0 | 0 |
+| 135 | [stroopwafel-gaming](https://github.com/stroopwafel-gaming) <sub>&#64;stroopwafel-gaming</sub> | **2** | 0 | 0 | 0 | 0 |
+| 136 | [Jacob Nørgaard](https://github.com/jacobbreumnoergaard-commits) <sub>&#64;jacobbreumnoergaard-commits</sub> | **2** | 0 | 0 | 0 | 0 |
+| 137 | [MyeongGun Kim](https://github.com/x1hy9) <sub>&#64;x1hy9</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [chihongze](https://github.com/chihongze) <sub>&#64;chihongze</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 141 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
+| 142 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
+| 143 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
+| 145 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 146 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 147 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1038,7 +1040,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 330 of 565 discovered developers (235 awaiting measurement).
+- **Measured:** 337 of 565 discovered developers (228 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 49 of 130 in round 1.

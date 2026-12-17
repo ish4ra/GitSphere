@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1215,7 +1215,7 @@
 | 565 | [Damian Pineda](https://github.com/damipineda) <sub>&#64;damipineda</sub> | **10** | 53 | <sub>Paraguay</sub> |
 | 566 | [pillowpilot](https://github.com/pillowpilot) <sub>&#64;pillowpilot</sub> | **10** | 49 | <sub>Paraguay</sub> |
 | 567 | [Ricardo Trinidad](https://github.com/rtrinidad) <sub>&#64;rtrinidad</sub> | **10** | 43 | <sub>Asunción, Paraguay</sub> |
-| 568 | [GiuProgrammert](https://github.com/GiuProgramert) <sub>&#64;GiuProgramert</sub> | **10** | 39 | <sub>Asunción - Paraguay</sub> |
+| 568 | [GiuProgrammert](https://github.com/GiuProgramert) <sub>&#64;GiuProgramert</sub> | **10** | 40 | <sub>Asunción - Paraguay</sub> |
 | 569 | [Jorge Cespedes](https://github.com/jsoft88) <sub>&#64;jsoft88</sub> | **10** | 28 | <sub>Asución, Paraguay</sub> |
 | 570 | [Arami Benitez](https://github.com/arabenitezz) <sub>&#64;arabenitezz</sub> | **10** | 25 | <sub>Paraguay</sub> |
 | 571 | [Victor Nunez](https://github.com/victornuneez) <sub>&#64;victornuneez</sub> | **10** | 25 | <sub>Asunción, Paraguay</sub> |

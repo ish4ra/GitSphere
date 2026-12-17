@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/DenzelPenzel"><img src="https://avatars.githubusercontent.com/u/15388928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenzelPenzel"><b>DenzelPenzel</b></a><br><sub>&#64;DenzelPenzel</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">64</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -486,23 +486,23 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/mrhackman404"><img src="https://avatars.githubusercontent.com/u/137446655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrhackman404"><b>sakib</b></a><br><sub>&#64;mrhackman404</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">4</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/yustier"><img src="https://avatars.githubusercontent.com/u/47571113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yustier"><b>yustier</b></a><br><sub>&#64;yustier</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/RedCarlos26"><img src="https://avatars.githubusercontent.com/u/58893097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedCarlos26"><b>RedCarlos</b></a><br><sub>&#64;RedCarlos26</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/mrhackman404"><img src="https://avatars.githubusercontent.com/u/137446655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrhackman404"><b>sakib</b></a><br><sub>&#64;mrhackman404</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">4</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

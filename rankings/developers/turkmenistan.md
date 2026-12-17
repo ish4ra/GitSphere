@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 790</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 791</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>790</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>791</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–790
+### Ranks 101–791
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1402,7 +1402,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–790</b></summary>
+<summary><b>Ranks 751–791</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1424,28 +1424,29 @@
 | 766 | [Orazgözel Sähedowa](https://github.com/orazgozelsahedova) <sub>&#64;orazgozelsahedova</sub> | **0** | 0 | <sub>Ashgabat, Turkmenistan</sub> |
 | 767 | [Rembo](https://github.com/rembo86tm) <sub>&#64;rembo86tm</sub> | **0** | 0 | <sub>Mary</sub> |
 | 768 | [Repriza](https://github.com/ReprizaNet) <sub>&#64;ReprizaNet</sub> | **0** | 0 | <sub>Balkan</sub> |
-| 769 | [Yusup](https://github.com/Rovsenov) <sub>&#64;Rovsenov</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 770 | [Rovshen Allalyyev](https://github.com/rovshendev) <sub>&#64;rovshendev</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 771 | [Sanjar IPhone](https://github.com/sanjarsanjar2026-lgtm) <sub>&#64;sanjarsanjar2026-lgtm</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 772 | [sh4nzar](https://github.com/sh4nzar) <sub>&#64;sh4nzar</sub> | **0** | 0 | <sub>Gökdepe, Turkmenistan</sub> |
-| 773 | [Shatlykj](https://github.com/Shatlykj) <sub>&#64;Shatlykj</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 774 | [MaxLozinski](https://github.com/soles2006) <sub>&#64;soles2006</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 775 | [erisqw2](https://github.com/srrybby2010) <sub>&#64;srrybby2010</sub> | **0** | 0 | <sub>turkmenistan</sub> |
-| 776 | [Suleyman Geldiyew](https://github.com/Suleyman-g) <sub>&#64;Suleyman-g</sub> | **0** | 0 | <sub>Ashgabat Turkmenistan</sub> |
-| 777 | [superVanish](https://github.com/superVanish) <sub>&#64;superVanish</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 778 | [Cameron](https://github.com/sweeneyc07) <sub>&#64;sweeneyc07</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 779 | [Tkm&#95;Swift](https://github.com/swift2002) <sub>&#64;swift2002</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 780 | [TsarNicholasII](https://github.com/TsarNicholasII) <sub>&#64;TsarNicholasII</sub> | **0** | 0 | <sub>Ашхабад, Туркменистан</sub> |
-| 781 | [Turkmenbusiness](https://github.com/turkmenbusiness) <sub>&#64;turkmenbusiness</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 782 | [Amangeldi](https://github.com/tuweleme) <sub>&#64;tuweleme</sub> | **0** | 0 | <sub>Ashgabat</sub> |
-| 783 | [Bega](https://github.com/ubfour) <sub>&#64;ubfour</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 784 | [Null Pointer](https://github.com/usergcp) <sub>&#64;usergcp</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 785 | [Muhammed](https://github.com/vosmoyli) <sub>&#64;vosmoyli</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 786 | [VS-PARS](https://github.com/vs-pars) <sub>&#64;vs-pars</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
-| 787 | [Welbeck Garli](https://github.com/wgarlyy) <sub>&#64;wgarlyy</sub> | **0** | 0 | <sub>Ashgabat</sub> |
-| 788 | [Yakupmyrat Charyyev](https://github.com/YakupChv) <sub>&#64;YakupChv</sub> | **0** | 0 | <sub>Turkmenistan, Ashgabat</sub> |
-| 789 | [YakynYol](https://github.com/yakynyol) <sub>&#64;yakynyol</sub> | **0** | 0 | <sub>Ashgabat</sub> |
-| 790 | [Yazgeldi](https://github.com/yazgeldi95) <sub>&#64;yazgeldi95</sub> | **0** | 0 | <sub>Turkmenistan, Mary</sub> |
+| 769 | [Rinatchik](https://github.com/Rinatchik) <sub>&#64;Rinatchik</sub> | **0** | 0 | <sub>Magdanly</sub> |
+| 770 | [Yusup](https://github.com/Rovsenov) <sub>&#64;Rovsenov</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 771 | [Rovshen Allalyyev](https://github.com/rovshendev) <sub>&#64;rovshendev</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 772 | [Sanjar IPhone](https://github.com/sanjarsanjar2026-lgtm) <sub>&#64;sanjarsanjar2026-lgtm</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 773 | [sh4nzar](https://github.com/sh4nzar) <sub>&#64;sh4nzar</sub> | **0** | 0 | <sub>Gökdepe, Turkmenistan</sub> |
+| 774 | [Shatlykj](https://github.com/Shatlykj) <sub>&#64;Shatlykj</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 775 | [MaxLozinski](https://github.com/soles2006) <sub>&#64;soles2006</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 776 | [erisqw2](https://github.com/srrybby2010) <sub>&#64;srrybby2010</sub> | **0** | 0 | <sub>turkmenistan</sub> |
+| 777 | [Suleyman Geldiyew](https://github.com/Suleyman-g) <sub>&#64;Suleyman-g</sub> | **0** | 0 | <sub>Ashgabat Turkmenistan</sub> |
+| 778 | [superVanish](https://github.com/superVanish) <sub>&#64;superVanish</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 779 | [Cameron](https://github.com/sweeneyc07) <sub>&#64;sweeneyc07</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 780 | [Tkm&#95;Swift](https://github.com/swift2002) <sub>&#64;swift2002</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 781 | [TsarNicholasII](https://github.com/TsarNicholasII) <sub>&#64;TsarNicholasII</sub> | **0** | 0 | <sub>Ашхабад, Туркменистан</sub> |
+| 782 | [Turkmenbusiness](https://github.com/turkmenbusiness) <sub>&#64;turkmenbusiness</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 783 | [Amangeldi](https://github.com/tuweleme) <sub>&#64;tuweleme</sub> | **0** | 0 | <sub>Ashgabat</sub> |
+| 784 | [Bega](https://github.com/ubfour) <sub>&#64;ubfour</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 785 | [Null Pointer](https://github.com/usergcp) <sub>&#64;usergcp</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 786 | [Muhammed](https://github.com/vosmoyli) <sub>&#64;vosmoyli</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 787 | [VS-PARS](https://github.com/vs-pars) <sub>&#64;vs-pars</sub> | **0** | 0 | <sub>Turkmenistan</sub> |
+| 788 | [Welbeck Garli](https://github.com/wgarlyy) <sub>&#64;wgarlyy</sub> | **0** | 0 | <sub>Ashgabat</sub> |
+| 789 | [Yakupmyrat Charyyev](https://github.com/YakupChv) <sub>&#64;YakupChv</sub> | **0** | 0 | <sub>Turkmenistan, Ashgabat</sub> |
+| 790 | [YakynYol](https://github.com/yakynyol) <sub>&#64;yakynyol</sub> | **0** | 0 | <sub>Ashgabat</sub> |
+| 791 | [Yazgeldi](https://github.com/yazgeldi95) <sub>&#64;yazgeldi95</sub> | **0** | 0 | <sub>Turkmenistan, Mary</sub> |
 
 </details>
 
@@ -1478,8 +1479,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 790 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 22 of 132 in round 2.
+- Organizations are excluded. 791 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 25 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

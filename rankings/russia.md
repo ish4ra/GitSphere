@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/perforator"><b>yandex/perforator</b></a><br><sub>Perforator is a cluster-wide continuous profiling tool designed for large data centers</sub></td>
 <td align="right"><b>3,433</b></td>
-<td align="right">157</td>
+<td align="right">158</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
-<td align="right"><b>3,373</b></td>
+<td align="right"><b>3,372</b></td>
 <td align="right">178</td>
 <td>C#</td>
 </tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/catamphetamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catamphetamine/libphonenumber-js"><b>catamphetamine/libphonenumber-js</b></a><br><sub>A simpler (and smaller) rewrite of Google Android&#39;s libphonenumber library in javascript</sub></td>
-<td align="right"><b>3,009</b></td>
-<td align="right">212</td>
+<td align="right"><b>3,008</b></td>
+<td align="right">213</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/kolyvan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolyvan/kxmovie"><b>kolyvan/kxmovie</b></a><br><sub>movie player for iOS using ffmpeg</sub></td>
-<td align="right"><b>2,846</b></td>
+<td align="right"><b>2,845</b></td>
 <td align="right">893</td>
 <td>Objective-C</td>
 </tr>
@@ -327,34 +327,34 @@
 <td align="right">44</td>
 <td><img src="https://github.com/mrmlnc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmlnc/fast-glob"><b>mrmlnc/fast-glob</b></a><br><sub>:rocket: It&#39;s a very fast and efficient glob library for Node.js</sub></td>
 <td align="right"><b>2,833</b></td>
-<td align="right">156</td>
+<td align="right">158</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Entware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Entware/Entware"><b>Entware/Entware</b></a><br><sub>Ultimate repo for embedded devices</sub></td>
-<td align="right"><b>2,817</b></td>
+<td align="right"><b>2,819</b></td>
 <td align="right">185</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sergree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergree/matchering"><b>sergree/matchering</b></a><br><sub>🎚️ Open Source Audio Matching and Mastering</sub></td>
-<td align="right"><b>2,767</b></td>
-<td align="right">316</td>
+<td align="right"><b>2,771</b></td>
+<td align="right">318</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/khizmax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khizmax/libcds"><b>khizmax/libcds</b></a><br><sub>A C++ library of Concurrent Data Structures</sub></td>
-<td align="right"><b>2,751</b></td>
-<td align="right">364</td>
+<td align="right"><b>2,752</b></td>
+<td align="right">363</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/maypok86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maypok86/otter"><b>maypok86/otter</b></a><br><sub>A high performance caching library for Go</sub></td>
-<td align="right"><b>2,726</b></td>
+<td align="right"><b>2,728</b></td>
 <td align="right">74</td>
 <td>Go</td>
 </tr>
@@ -368,71 +368,71 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/tg-bomze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tg-bomze/Face-Depixelizer"><b>tg-bomze/Face-Depixelizer</b></a><br><sub>Face Depixelizer based on &quot;PULSE: Self-Supervised Photo Upsampling via Latent Space Exploration of Generative Models&quot; r…</sub></td>
-<td align="right"><b>2,568</b></td>
+<td align="right"><b>2,567</b></td>
 <td align="right">291</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/yeriomin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeriomin/YalpStore"><b>yeriomin/YalpStore</b></a><br><sub>Download apks from Google Play Store</sub></td>
-<td align="right"><b>2,564</b></td>
+<td align="right"><b>2,563</b></td>
 <td align="right">267</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Azoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azoft/CarouselLayoutManager"><b>Azoft/CarouselLayoutManager</b></a><br><sub>Android Carousel LayoutManager for RecyclerView</sub></td>
-<td align="right"><b>2,563</b></td>
+<td align="right"><b>2,561</b></td>
 <td align="right">364</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
+<td align="right"><b>2,464</b></td>
+<td align="right">113</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/grab"><b>lorien/grab</b></a><br><sub>Web Scraping Framework</sub></td>
 <td align="right"><b>2,460</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/VadimBoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VadimBoev/FlappyBird"><b>VadimBoev/FlappyBird</b></a><br><sub>Less than 100 Kilobytes. Works for Android 5.0 and above</sub></td>
 <td align="right"><b>2,455</b></td>
 <td align="right">151</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
-<td align="right"><b>2,449</b></td>
-<td align="right">112</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">56</td>
 <td><img src="https://github.com/anticensority.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anticensority/runet-censorship-bypass"><b>anticensority/runet-censorship-bypass</b></a><br><sub>Web-extension for bypassing censorship in Russia</sub></td>
-<td align="right"><b>2,433</b></td>
-<td align="right">76</td>
+<td align="right"><b>2,434</b></td>
+<td align="right">77</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Smorodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smorodov/Multitarget-tracker"><b>Smorodov/Multitarget-tracker</b></a><br><sub>Multiple Object Tracker, Based on Hungarian algorithm + Kalman filter.</sub></td>
-<td align="right"><b>2,429</b></td>
+<td align="right"><b>2,430</b></td>
 <td align="right">671</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
-<td align="right"><b>2,413</b></td>
+<td align="right"><b>2,412</b></td>
 <td align="right">298</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/sqlserver-kit"><b>ktaranov/sqlserver-kit</b></a><br><sub>Useful links, scripts, tools and best practice for Microsoft SQL Server Database</sub></td>
-<td align="right"><b>2,411</b></td>
-<td align="right">727</td>
+<td align="right"><b>2,408</b></td>
+<td align="right">728</td>
 <td>TSQL</td>
 </tr>
 <tr>
@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/Houseclub"><b>grishka/Houseclub</b></a><br><sub>A barebones unofficial Android app for Clubhouse</sub></td>
-<td align="right"><b>2,306</b></td>
-<td align="right">380</td>
+<td align="right"><b>2,304</b></td>
+<td align="right">379</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/ldpreload.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ldpreload/BlackLotus"><b>ldpreload/BlackLotus</b></a><br><sub>BlackLotus UEFI Windows Bootkit</sub></td>
-<td align="right"><b>2,262</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">471</td>
 <td>C</td>
 </tr>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/dreddsa5dies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreddsa5dies/goHackTools"><b>dreddsa5dies/goHackTools</b></a><br><sub>Hacker tools on Go (Golang)</sub></td>
-<td align="right"><b>2,192</b></td>
-<td align="right">373</td>
+<td align="right"><b>2,193</b></td>
+<td align="right">374</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/Grid"><b>exyte/Grid</b></a><br><sub>The most powerful Grid container missed in SwiftUI</sub></td>
-<td align="right"><b>2,130</b></td>
+<td align="right"><b>2,131</b></td>
 <td align="right">101</td>
 <td>Swift</td>
 </tr>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/milabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milabs/awesome-linux-rootkits"><b>milabs/awesome-linux-rootkits</b></a><br><sub>awesome-linux-rootkits</sub></td>
-<td align="right"><b>2,117</b></td>
+<td align="right"><b>2,116</b></td>
 <td align="right">264</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
-<td align="right"><b>2,110</b></td>
+<td align="right"><b>2,109</b></td>
 <td align="right">721</td>
 <td>—</td>
 </tr>

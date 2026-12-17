@@ -30,8 +30,8 @@
   {"rank":21,"id":"MDQ6VXNlcjQyMTIwOTk1","login":"HassanFulaih","name":"Hassan Fulaih","url":"https://github.com/HassanFulaih","avatarUrl":"https://avatars.githubusercontent.com/u/42120995?s=80&v=4","followers":212,"publicRepos":19,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":22,"id":"U_kgDOCEjjxg","login":"Om4r-007","name":"Omar Imad","url":"https://github.com/Om4r-007","avatarUrl":"https://avatars.githubusercontent.com/u/138994630?s=80&v=4","followers":201,"publicRepos":8,"location":"Baghdad / Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":23,"id":"MDQ6VXNlcjI5NDUwMDY=","login":"HaoyangLiu","name":"HaoyangLiu","url":"https://github.com/HaoyangLiu","avatarUrl":"https://avatars.githubusercontent.com/u/2945006?s=80&v=4","followers":187,"publicRepos":2,"location":"Asian","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
-  {"rank":24,"id":"MDQ6VXNlcjEwMzM2NDc1","login":"kosratdev","name":"Kosrat Ahmed","url":"https://github.com/kosratdev","avatarUrl":"https://avatars.githubusercontent.com/u/10336475?s=80&v=4","followers":170,"publicRepos":58,"location":"Erbil, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
-  {"rank":25,"id":"MDQ6VXNlcjMxMDE3NzA0","login":"Azad77","name":"Dr Azad Rasul","url":"https://github.com/Azad77","avatarUrl":"https://avatars.githubusercontent.com/u/31017704?s=80&v=4","followers":168,"publicRepos":55,"location":"Soran, Kurdistan Region, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":24,"id":"MDQ6VXNlcjEwMzM2NDc1","login":"kosratdev","name":"Kosrat Ahmed","url":"https://github.com/kosratdev","avatarUrl":"https://avatars.githubusercontent.com/u/10336475?s=80&v=4","followers":170,"publicRepos":58,"location":"Erbil, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":25,"id":"MDQ6VXNlcjMxMDE3NzA0","login":"Azad77","name":"Dr Azad Rasul","url":"https://github.com/Azad77","avatarUrl":"https://avatars.githubusercontent.com/u/31017704?s=80&v=4","followers":168,"publicRepos":55,"location":"Soran, Kurdistan Region, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":26,"id":"MDQ6VXNlcjMyNTk0NTIw","login":"MiranKm","name":"Miran Kamal","url":"https://github.com/MiranKm","avatarUrl":"https://avatars.githubusercontent.com/u/32594520?s=80&v=4","followers":162,"publicRepos":65,"location":"Erbil, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":27,"id":"MDQ6VXNlcjYwNTQ5NTQ4","login":"Lu3ky13","name":"Lu3ky13","url":"https://github.com/Lu3ky13","avatarUrl":"https://avatars.githubusercontent.com/u/60549548?s=80&v=4","followers":160,"publicRepos":25,"location":"iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":28,"id":"MDQ6VXNlcjc0NTY3Mjcz","login":"kurdi-dev","name":"Walid R. Rashed","url":"https://github.com/kurdi-dev","avatarUrl":"https://avatars.githubusercontent.com/u/74567273?s=80&v=4","followers":159,"publicRepos":37,"location":"As Sulaymaniyah, Kurdistan Region, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBrmS-Q","login":"sh1dman","name":"Shadman Hamid Sidiq","url":"https://github.com/sh1dman","avatarUrl":"https://avatars.githubusercontent.com/u/112825081?s=80&v=4","followers":5,"publicRepos":20,"location":"Iraq-Kurdistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjc2NTIyMjI2","login":"HACKOSAN","name":"Hacko","url":"https://github.com/HACKOSAN","avatarUrl":"https://avatars.githubusercontent.com/u/76522226?s=80&v=4","followers":5,"publicRepos":19,"location":"Iraq - Kirkuk","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d6679f31c1db856d",
-"updatedAt": "2026-12-17T16:20:31.834Z",
+"contentHash": "910bafca839fb6ee",
+"updatedAt": "2026-12-17T17:03:26.355Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-17T16:20:31.834Z"
+"generatedAt": "2026-12-17T17:03:26.355Z"
 }

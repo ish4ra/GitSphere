@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">1</td>
 <td><sub>𐐩 : Usually Island , docks , md area</sub></td>
 </tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/starciel"><img src="https://avatars.githubusercontent.com/u/142946320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starciel"><b>ciel 𓇼</b></a><br><sub>&#64;starciel</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">1</td>
+<td><sub>market ; island</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/BjarniRunar"><img src="https://avatars.githubusercontent.com/u/3943592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BjarniRunar"><b>Bjarni Rúnar Einarsson</b></a><br><sub>&#64;BjarniRunar</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">33</td>
 <td><sub>Reykjavík, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/starciel"><img src="https://avatars.githubusercontent.com/u/142946320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starciel"><b>ciel 𓇼</b></a><br><sub>&#64;starciel</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">1</td>
-<td><sub>market ; island</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -826,10 +826,10 @@
 | 192 | [Arthur Brugière](https://github.com/RoiArthurB) <sub>&#64;RoiArthurB</sub> | **35** | 0 | <sub>Null Island</sub> |
 | 193 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
 | 194 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
-| 195 | [Kristinn Sigurðsson](https://github.com/kris-sigur) <sub>&#64;kris-sigur</sub> | **34** | 26 | <sub>Iceland</sub> |
-| 196 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
-| 197 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |
-| 198 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **33** | 28 | <sub>Iceland</sub> |
+| 195 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
+| 196 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |
+| 197 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **33** | 28 | <sub>Iceland</sub> |
+| 198 | [Kristinn Sigurðsson](https://github.com/kris-sigur) <sub>&#64;kris-sigur</sub> | **33** | 26 | <sub>Iceland</sub> |
 | 199 | [Hjalti Magnússon](https://github.com/hjalti) <sub>&#64;hjalti</sub> | **33** | 24 | <sub>Iceland</sub> |
 | 200 | [B](https://github.com/b13302) <sub>&#64;b13302</sub> | **33** | 0 | <sub>Null Island</sub> |
 | 201 | [Nia Catlin](https://github.com/ncatlin) <sub>&#64;ncatlin</sub> | **33** | 0 | <sub>Cake-filled grey old island</sub> |

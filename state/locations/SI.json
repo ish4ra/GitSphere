@@ -6,9 +6,9 @@
 "terms": {"count":220,"fingerprint":"220:7c3454d"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Slovenia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T12:52:51Z","2026-11-24T01:10:27Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-04-28T00:35:14Z","2022-02-09T12:52:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:13Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:27.375Z","stats":{"splits":29,"leaves":27,"pages":79}},
+"active": {"term":"Slovenia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-09T12:52:51Z","2026-11-24T01:10:27Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-04-28T00:35:14Z","2022-02-09T12:52:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:13Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:27.375Z","stats":{"splits":29,"leaves":27,"pages":85}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":79,"accounts":2891},
+"stats": {"requests":114,"pages":85,"accounts":3191},
 "updatedAt": "2026-11-24T01:10:27.375Z"
 }

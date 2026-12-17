@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 696</sub> | <a href="../contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 696</sub> | <a href="../contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -787,12 +787,12 @@
 | 153 | [KMNP](https://github.com/keomanophone) <sub>&#64;keomanophone</sub> | **4** | 3 | <sub>Vientiane, Laos</sub> |
 | 154 | [laodebug](https://github.com/laoebug) <sub>&#64;laoebug</sub> | **4** | 3 | <sub>Vientiane, Laos</sub> |
 | 155 | [Laoitdev Open](https://github.com/LaoitdevOpen) <sub>&#64;LaoitdevOpen</sub> | **4** | 3 | <sub>laos</sub> |
-| 156 | [Shinnobi23](https://github.com/Shinnobi23) <sub>&#64;Shinnobi23</sub> | **4** | 3 | <sub>Vientiane</sub> |
-| 157 | [Souliya](https://github.com/Souliyaketkhamphin) <sub>&#64;Souliyaketkhamphin</sub> | **4** | 3 | <sub>Vientain, Laos</sub> |
-| 158 | [Thaksin Thongkham](https://github.com/Bozzadyy) <sub>&#64;Bozzadyy</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
-| 159 | [JFallenArch](https://github.com/JFallenArch) <sub>&#64;JFallenArch</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
-| 160 | [jo-comet](https://github.com/jo-comet) <sub>&#64;jo-comet</sub> | **4** | 2 | <sub>Laos, Vientiane</sub> |
-| 161 | [Lomon Sihalath](https://github.com/lomondev) <sub>&#64;lomondev</sub> | **4** | 2 | <sub>LAOS</sub> |
+| 156 | [Lomon Sihalath](https://github.com/lomondev) <sub>&#64;lomondev</sub> | **4** | 3 | <sub>LAOS</sub> |
+| 157 | [Shinnobi23](https://github.com/Shinnobi23) <sub>&#64;Shinnobi23</sub> | **4** | 3 | <sub>Vientiane</sub> |
+| 158 | [Souliya](https://github.com/Souliyaketkhamphin) <sub>&#64;Souliyaketkhamphin</sub> | **4** | 3 | <sub>Vientain, Laos</sub> |
+| 159 | [Thaksin Thongkham](https://github.com/Bozzadyy) <sub>&#64;Bozzadyy</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
+| 160 | [JFallenArch](https://github.com/JFallenArch) <sub>&#64;JFallenArch</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
+| 161 | [jo-comet](https://github.com/jo-comet) <sub>&#64;jo-comet</sub> | **4** | 2 | <sub>Laos, Vientiane</sub> |
 | 162 | [Phonepaserd Xsp ✅](https://github.com/PhonepaserdXsp) <sub>&#64;PhonepaserdXsp</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
 | 163 | [Somsack INTHASONE, PhD](https://github.com/somsacki) <sub>&#64;somsacki</sub> | **4** | 2 | <sub>Vientiane, Laos</sub> |
 | 164 | [Sunio](https://github.com/Sumo1999) <sub>&#64;Sumo1999</sub> | **4** | 2 | <sub>vientiane</sub> |

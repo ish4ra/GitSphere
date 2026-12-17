@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/UN-GCPDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UN-GCPDS/qt-material"><b>UN-GCPDS/qt-material</b></a><br><sub>Material inspired stylesheet for PySide2, PySide6, PyQt5 and PyQt6</sub></td>
 <td align="right"><b>2,861</b></td>
-<td align="right">286</td>
+<td align="right">285</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T11:12:00.167Z",
 "terms": {"count":37,"fingerprint":"37:33623abe"},
 "termIndex": 8,
-"specIndex": 0,
-"active": {"term":"Lomé","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T08:12:47.159Z","stats":{"pages":12}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":83,"accounts":2386},
-"updatedAt": "2026-12-17T01:02:19.048Z"
+"stats": {"requests":114,"pages":89,"accounts":2655},
+"updatedAt": "2026-12-17T16:37:23.140Z"
 }
