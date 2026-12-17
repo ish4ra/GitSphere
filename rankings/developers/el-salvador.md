@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -285,13 +285,13 @@
 <td align="right">38</td>
 <td><a href="https://github.com/dgerardoflores"><img src="https://avatars.githubusercontent.com/u/30551778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgerardoflores"><b>Gerardo Flores</b></a><br><sub>&#64;dgerardoflores</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">11</td>
+<td align="right">14</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Anonymous-Roys"><img src="https://avatars.githubusercontent.com/u/123913432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anonymous-Roys"><b>Arhin David Kwabena</b></a><br><sub>&#64;Anonymous-Roys</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">98</td>
 <td><sub>Virginia, US</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,712 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,722 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

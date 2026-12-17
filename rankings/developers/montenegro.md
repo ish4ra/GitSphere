@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/arikon"><img src="https://avatars.githubusercontent.com/u/75247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arikon"><b>Sergey Belov</b></a><br><sub>&#64;arikon</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">81</td>
 <td><sub>Tivat, Montenegro</sub></td>
 </tr>

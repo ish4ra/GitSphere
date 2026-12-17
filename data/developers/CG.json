@@ -498,8 +498,8 @@
   {"rank":489,"id":"MDQ6VXNlcjU4MDgwNDEz","login":"sowebgra","name":"Tsongo Mira Tshisola","url":"https://github.com/sowebgra","avatarUrl":"https://avatars.githubusercontent.com/u/58080413?s=80&v=4","followers":0,"publicRepos":5,"location":"Democratic Republic of Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":490,"id":"U_kgDODQ9HZw","login":"VictoireDevPro","name":"Victoire Luc Ngami","url":"https://github.com/VictoireDevPro","avatarUrl":"https://avatars.githubusercontent.com/u/219105127?s=80&v=4","followers":0,"publicRepos":5,"location":"Brazzaville, Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":491,"id":"U_kgDOC7IkiA","login":"yuki29-94","name":"Ruth Risasi","url":"https://github.com/yuki29-94","avatarUrl":"https://avatars.githubusercontent.com/u/196224136?s=80&v=4","followers":0,"publicRepos":5,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":492,"id":"MDQ6VXNlcjg5NDU4NTM0","login":"afriction","name":"Robin Kapka","url":"https://github.com/afriction","avatarUrl":"https://avatars.githubusercontent.com/u/89458534?s=80&v=4","followers":0,"publicRepos":4,"location":"Brazzaville, République du Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
-  {"rank":493,"id":"MDQ6VXNlcjY4OTUwNDQ2","login":"alexonkaba4","name":"KABA GALOUO","url":"https://github.com/alexonkaba4","avatarUrl":"https://avatars.githubusercontent.com/u/68950446?s=80&v=4","followers":0,"publicRepos":4,"location":"Pointe-Noire, Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
+  {"rank":492,"id":"MDQ6VXNlcjg5NDU4NTM0","login":"afriction","name":"Robin Kapka","url":"https://github.com/afriction","avatarUrl":"https://avatars.githubusercontent.com/u/89458534?s=80&v=4","followers":0,"publicRepos":4,"location":"Brazzaville, République du Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":493,"id":"MDQ6VXNlcjY4OTUwNDQ2","login":"alexonkaba4","name":"KABA GALOUO","url":"https://github.com/alexonkaba4","avatarUrl":"https://avatars.githubusercontent.com/u/68950446?s=80&v=4","followers":0,"publicRepos":4,"location":"Pointe-Noire, Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":494,"id":"U_kgDODGImuw","login":"Antony2325","name":"ANG COMPANY","url":"https://github.com/Antony2325","avatarUrl":"https://avatars.githubusercontent.com/u/207759035?s=80&v=4","followers":0,"publicRepos":4,"location":"CONGO BRAZZAVILLE","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":495,"id":"MDQ6VXNlcjg5MDM1NDc2","login":"Baylon752","name":"Baylon","url":"https://github.com/Baylon752","avatarUrl":"https://avatars.githubusercontent.com/u/89035476?s=80&v=4","followers":0,"publicRepos":4,"location":"Congo-Brazzaville","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":496,"id":"U_kgDODGMwoQ","login":"BlessedKalenga","name":"BLESSED KALENGA","url":"https://github.com/BlessedKalenga","avatarUrl":"https://avatars.githubusercontent.com/u/207827105?s=80&v=4","followers":0,"publicRepos":4,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -853,8 +853,8 @@
   {"rank":844,"id":"U_kgDODbBFJw","login":"yokkosh","name":"yokkosh","url":"https://github.com/yokkosh","avatarUrl":"https://avatars.githubusercontent.com/u/229655847?s=80&v=4","followers":0,"publicRepos":0,"location":"Pool, Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":845,"id":"U_kgDOCpKBdQ","login":"ZeoxCode","name":"Zeoxcode","url":"https://github.com/ZeoxCode","avatarUrl":"https://avatars.githubusercontent.com/u/177373557?s=80&v=4","followers":0,"location":"Okasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "aa8e4313a915f92b",
-"updatedAt": "2026-12-17T19:06:23.243Z",
+"contentHash": "0dd582ae7fc570e9",
+"updatedAt": "2026-12-17T20:25:42.587Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T19:06:23.243Z"
+"generatedAt": "2026-12-17T20:25:42.587Z"
 }

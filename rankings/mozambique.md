@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 260</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Uanela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uanela/arkos"><b>Uanela/arkos</b></a><br><sub>Arkos.js - The Express And Prisma RESTful Framework</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 13 | ████████ | 286 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
 | Java | 13 | ████████ | 176 | #21 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |
-| TypeScript | 10 | ██████▏ | 277 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
+| TypeScript | 10 | ██████▏ | 276 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
 | No language detected | 10 | ██████▏ | 186 | #18 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Python | 8 | ████▉ | 672 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | JavaScript | 8 | ████▉ | 145 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |

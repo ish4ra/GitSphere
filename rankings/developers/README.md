@@ -184,7 +184,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 7 | 🇮🇹 [Italy](./italy.md) | 🟡 1,000 | 197k | <sub>&#64;antirez · 33k</sub> |
 | 8 | 🇸🇪 [Sweden](./sweden.md) | 🟡 1,000 | 195k | <sub>&#64;hakimel · 13k</sub> |
 | 9 | 🇵🇱 [Poland](./poland.md) | 🟡 1,000 | 166k | <sub>&#64;josevalim · 16k</sub> |
-| 10 | 🇵🇹 [Portugal](./portugal.md) | 🟡 1,000 | 153k | <sub>&#64;jonasschmedtmann · 29k</sub> |
+| 10 | 🇵🇹 [Portugal](./portugal.md) | 🟡 1,000 | 154k | <sub>&#64;jonasschmedtmann · 29k</sub> |
 | 11 | 🇷🇺 [Russia](./russia.md) | 🟡 1,000 | 134k | <sub>&#64;Kwynto · 15k</sub> |
 | 12 | 🇦🇹 [Austria](./austria.md) | 🟡 1,000 | 131k | <sub>&#64;mitsuhiko · 27k</sub> |
 | 13 | 🇫🇮 [Finland](./finland.md) | 🟡 1,000 | 126k | <sub>&#64;Asabeneh · 23k</sub> |

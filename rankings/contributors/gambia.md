@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 441</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 177</sub> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 441</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 178</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>178</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–177
+### Ranks 101–178
 
 <details>
-<summary><b>Ranks 101–177</b></summary>
+<summary><b>Ranks 101–178</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1010,7 +1010,8 @@
 | 174 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
 | 175 | [Dodou Drammeh](https://github.com/drammehdodou8-coder) <sub>&#64;drammehdodou8-coder</sub> | **1** | 0 | 0 | 0 | 0 |
 | 176 | [E.J.S.](https://github.com/EJS075) <sub>&#64;EJS075</sub> | **1** | 0 | 0 | 0 | 0 |
-| 177 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [sheriff](https://github.com/gambiaports2025-glitch) <sub>&#64;gambiaports2025-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 178 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1074,7 +1075,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 391 of 441 discovered developers (50 awaiting measurement).
+- **Measured:** 399 of 441 discovered developers (42 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 55 of 108 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/0xhatim"><img src="https://avatars.githubusercontent.com/u/28990906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xhatim"><b>Hatim alotebi</b></a><br><sub>&#64;0xhatim</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">20</td>
+<td align="right">18</td>
 <td><sub>Khobar</sub></td>
 </tr>
 <tr>
@@ -862,8 +862,8 @@
 | 228 | [Ahmed Khalid](https://github.com/ahmedroa) <sub>&#64;ahmedroa</sub> | **64** | 46 | <sub>Riyadh - Saudi Arabia</sub> |
 | 229 | [Fabian Caba H.](https://github.com/cabaf) <sub>&#64;cabaf</sub> | **64** | 23 | <sub>Kingdom of Saudi Arabia</sub> |
 | 230 | [Ibrahim Beladi](https://github.com/ibeladi-mrsool) <sub>&#64;ibeladi-mrsool</sub> | **64** | 6 | <sub>Saudi Arabia, Al-Hulaylah</sub> |
-| 231 | [Abdulrahman Alotaibi](https://github.com/abdulrahmanAlotaibi) <sub>&#64;abdulrahmanAlotaibi</sub> | **64** | 0 | <sub>Riyadh, KSA</sub> |
-| 232 | [DrFx](https://github.com/iDrFx) <sub>&#64;iDrFx</sub> | **63** | 1 | <sub>Saudi Arabia</sub> |
+| 231 | [DrFx](https://github.com/iDrFx) <sub>&#64;iDrFx</sub> | **63** | 1 | <sub>Saudi Arabia</sub> |
+| 232 | [Abdulrahman Alotaibi](https://github.com/abdulrahmanAlotaibi) <sub>&#64;abdulrahmanAlotaibi</sub> | **63** | 0 | <sub>Riyadh, KSA</sub> |
 | 233 | [Yasser Sinjab](https://github.com/ysinjab) <sub>&#64;ysinjab</sub> | **62** | 61 | <sub>Riyadh, Saudi Arabia</sub> |
 | 234 | [Xiangjun Tang](https://github.com/yuyujunjun) <sub>&#64;yuyujunjun</sub> | **62** | 60 | <sub>Saudi Arabia</sub> |
 | 235 | [mohammed sharaki](https://github.com/MohammedSharaki) <sub>&#64;MohammedSharaki</sub> | **62** | 40 | <sub>saudi arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,766 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,805 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

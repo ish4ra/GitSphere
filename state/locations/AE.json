@@ -6,9 +6,9 @@
 "terms": {"count":98,"fingerprint":"98:a1ab058f"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"United Arab Emirates","kind":"users","queue":[{"metric":[0,0],"created":["2026-08-05T04:37:08Z","2026-11-22T10:47:13Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2026-04-17T22:27:01Z","2026-08-05T04:37:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-11T10:06:47Z","2026-04-17T22:27:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T09:26:20Z","2025-09-11T10:06:46Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T08:05:26Z","2024-07-01T09:26:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T05:23:37Z","2022-02-08T08:05:25Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:23:36Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:13.678Z","stats":{"splits":33,"leaves":27,"pages":87}},
+"active": {"term":"United Arab Emirates","kind":"users","queue":[{"metric":[0,0],"created":["2026-08-05T04:37:08Z","2026-11-22T10:47:13Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2026-04-17T22:27:01Z","2026-08-05T04:37:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-11T10:06:47Z","2026-04-17T22:27:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T09:26:20Z","2025-09-11T10:06:46Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T08:05:26Z","2024-07-01T09:26:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T05:23:37Z","2022-02-08T08:05:25Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:23:36Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:13.678Z","stats":{"splits":33,"leaves":27,"pages":93}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":87,"accounts":3297},
+"stats": {"requests":126,"pages":93,"accounts":3597},
 "updatedAt": "2026-11-22T10:47:13.678Z"
 }

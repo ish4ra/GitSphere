@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 154</sub> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 156</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–154
+### Ranks 101–156
 
 <details>
-<summary><b>Ranks 101–154</b></summary>
+<summary><b>Ranks 101–156</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -981,13 +981,15 @@
 | 145 | [Scott](https://github.com/witnessai) <sub>&#64;witnessai</sub> | **1** | 0 | 0 | 0 | 0 |
 | 146 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
 | 147 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 148 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
-| 149 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
-| 150 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **1** | 0 | 0 | 0 | 0 |
-| 154 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
+| 148 | [SvmuxTheMaster](https://github.com/SvmuxTheMaster) <sub>&#64;SvmuxTheMaster</sub> | **1** | 0 | 0 | 0 | 1 |
+| 149 | [henxdl](https://github.com/henxdl) <sub>&#64;henxdl</sub> | **1** | 0 | 0 | 0 | 1 |
+| 150 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
+| 151 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
+| 152 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 155 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1048,7 +1050,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 358 of 565 discovered developers (207 awaiting measurement).
+- **Measured:** 366 of 565 discovered developers (199 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 52 of 130 in round 1.

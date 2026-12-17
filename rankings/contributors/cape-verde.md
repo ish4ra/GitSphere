@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 206</sub> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 208</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>208</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–206
+### Ranks 101–208
 
 <details>
-<summary><b>Ranks 101–206</b></summary>
+<summary><b>Ranks 101–208</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1039,7 +1039,9 @@
 | 203 | [geraldinocv](https://github.com/geraldinocv) <sub>&#64;geraldinocv</sub> | **1** | 0 | 0 | 0 | 0 |
 | 204 | [Ivaldo Monteiro](https://github.com/ivandro2712) <sub>&#64;ivandro2712</sub> | **1** | 0 | 0 | 0 | 0 |
 | 205 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **1** | 0 | 0 | 0 | 0 |
-| 206 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 206 | [Klisnman](https://github.com/kmanframes-ctrl) <sub>&#64;kmanframes-ctrl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 207 | [Luc4sneves](https://github.com/Luc4sneves) <sub>&#64;Luc4sneves</sub> | **1** | 0 | 0 | 0 | 0 |
+| 208 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1103,7 +1105,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 409 of 443 discovered developers (34 awaiting measurement).
+- **Measured:** 417 of 443 discovered developers (26 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 54 of 120 in round 1.

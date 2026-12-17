@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,213 +514,213 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/Invention-Technology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Invention-Technology/Flutter-Wings"><b>Invention-Technology/Flutter-Wings</b></a><br><sub>This is a structure for flutter developers developed by Invention Technology.</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/MokarmDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MokarmDev/glaze_nav_bar"><b>MokarmDev/glaze&#95;nav&#95;bar</b></a><br><sub>A stunning glassmorphic navigation bar with gradient support, smooth animations, and modern design. Perfect for creatin…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/morghim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morghim/project-payroll"><b>morghim/project-payroll</b></a><br><sub>erpnext app for make employee salary on payroll entry based on one or more project with percentage for all project equa…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/GeeSuth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeeSuth/GeeSuthSoft.KSA.ZATCA"><b>GeeSuth/GeeSuthSoft.KSA.ZATCA</b></a><br><sub>An Unofficial Repo, This Repo will be have a tools to help programmers to new requirements from ZATCA In Saudi Arabia</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/7s9n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7s9n/pyraylib"><b>7s9n/pyraylib</b></a><br><sub>Python Object Oriented Wrapper for raylib</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/0-d3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0-d3y/Ex-SQLi"><b>0-d3y/Ex-SQLi</b></a><br><sub>EX - SQLi is an advanced tool for scanning and detecting SQL Injection vulnerabilities in websites. The tool provides f…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/hishamco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hishamco/LocalizationResourceGenerator"><b>hishamco/LocalizationResourceGenerator</b></a><br><sub>Localization Resource Generator &amp; Translator CommandLine Tool for ASP.NET Core Application</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/w3ntao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w3ntao/pbrt-minus"><b>w3ntao/pbrt-minus</b></a><br><sub>a GPU ray tracer rewritten from PBRT</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Cuda</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/BasheerMohammed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BasheerMohammed5/ASP.NETCoreAPI_Starter-Kit-Free-Edition-.NET-9"><b>BasheerMohammed5/ASP.NETCoreAPI&#95;Starter-Kit-Free-Edition-.NET-9</b></a><br><sub>Production-ready .NET 9 Web API Starter Kit with Clean Architecture, JWT Auth, EF Core, PostgreSQL, Serilog, Swagger, D…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/7s9n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7s9n/django-login-and-register"><b>7s9n/django-login-and-register</b></a><br><sub>An example of Django project with basic user functionality and account activation.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/TareqAlKushari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqAlKushari/Flutter-Doctor-Appointment-App"><b>TareqAlKushari/Flutter-Doctor-Appointment-App</b></a><br><sub>The Flutter Doctor Appointment App is a robust, cross-platform application built with Flutter, designed to streamline t…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/osamahfarhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osamahfarhan/mikrotik"><b>osamahfarhan/mikrotik</b></a><br><sub>useful mikrotik functions</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td>RouterOS Script</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/sgeto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgeto/Betty"><b>sgeto/Betty</b></a><br><sub>A userscript that assists in finding open directories with Google.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/GitHydra"><b>Alqudimi/GitHydra</b></a><br><sub>🔱 GitHydra — Beautiful bilingual (AR/EN) Git automation CLI: 36 command groups, interactive menus, local web dashboard…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/Telegram-bot-Techno"><b>Alqudimi/Telegram-bot-Techno</b></a><br><sub>تيكنو: بوت تيليجرام متقدم ومتكامل لإدارة المجموعات بذكاء اصطناعي — حماية، إدارة، وتفاعل ذكي في بوت واحد.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/php-py"><b>omaralalwi/php-py</b></a><br><sub>Interact with python in PHP applications</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/laravel-trash-cleaner"><b>omaralalwi/laravel-trash-cleaner</b></a><br><sub>clean logs and debug files for debugging packages (clockwork, laravel telescope and more), and free up space .</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/w3ntao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w3ntao/q-bird"><b>w3ntao/q-bird</b></a><br><sub>Flappy Bird with Q-learning</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/waheeb71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waheeb71/WiFi-Hacking-Tool"><b>waheeb71/WiFi-Hacking-Tool</b></a><br><sub>WiFi Hacking Tool is a powerful Python-based tool designed for ethical hacking, network analysis, and Wi-Fi penetration…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/HamzaBlala49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamzaBlala49/react-compat-check"><b>HamzaBlala49/react-compat-check</b></a><br><sub>A CLI tool to analyze React project dependencies and determine compatibility with a target React version.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/arelazazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arelazazi/Telegrambot-Youtube-Video-Downlaoder"><b>arelazazi/Telegrambot-Youtube-Video-Downlaoder</b></a><br><sub>Telegram Bot to Downlaod Youtube video with all resolutions</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/abrahim7112.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahim7112/hackers_CVE_2023_poc"><b>abrahim7112/hackers&#95;CVE&#95;2023&#95;poc</b></a><br><sub>The largest hacking program with new tools CVE-2023-PoC for the year 2023 It contains all the attack and exploitation t…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/al-saloul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al-saloul/msegat-laravel"><b>al-saloul/msegat-laravel</b></a><br><sub>This is a Laravel package for Msegat. Its goal is to remove the complexity</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/car-price-prediction"><b>Alqudimi/car-price-prediction</b></a><br><sub>A machine-learning project for predicting used car prices in Saudi Arabia: data cleaning, feature engineering, and mode…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/OmniCoreDB"><b>Alqudimi/OmniCoreDB</b></a><br><sub>Omni Core DB Manager v2.2.3: a universal database management interface — connect, browse, and administer multiple datab…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/ZyraCrypt"><b>Alqudimi/ZyraCrypt</b></a><br><sub>ZyraCrypt: enterprise-grade cryptography made simple — a Python library (PyPI) with a friendly API for encryption, hash…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/command-line-basics"><b>Alqudimi/command-line-basics</b></a><br><sub>Command Line Basics consolidates the most essential commands for Linux, Windows CMD, and PowerShell in one place — stru…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Salimer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Salimer/RLCS-event-landing-page"><b>Salimer/RLCS-event-landing-page</b></a><br><sub>RLCS landing page is a project to market, sell tickets and more about a hypotetical event of Rocket League. The feature…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/aymanalqadhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymanalqadhi/tikpp"><b>aymanalqadhi/tikpp</b></a><br><sub>An asynchronous MikroTik RouterOS API C++17 library</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hishamco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hishamco/jsLogger"><b>hishamco/jsLogger</b></a><br><sub>Integrate JavaScript Logging with ASP.NET Core Logging APIs</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/mrpythonfpi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrpythonfpi/Red-Team-X"><b>mrpythonfpi/Red-Team-X</b></a><br><sub>أداة ذكية لتخمين بطاقات الدخول في شبكات Mikrotik Hotspot، مع تجاوز أنظمة الحماية مثل الحظر بعد عدد معين من المحاولات.</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,10 +734,10 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 895 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
 | PHP | 22 | ███████▍ | 1.3k | #2 <a href="https://github.com/aymanalhattami/filament-page-with-sidebar">aymanalhattami/filament-page-with-sideb…</a> |
-| JavaScript | 9 | ███ | 450 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
+| JavaScript | 8 | ██▋ | 431 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
 | No language detected | 7 | ██▍ | 327 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
 | C# | 7 | ██▍ | 292 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
-| Dart | 5 | █▋ | 206 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
+| Dart | 6 | ██ | 231 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
 | HTML | 5 | █▋ | 161 | #21 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |
 | TypeScript | 5 | █▋ | 150 | #36 <a href="https://github.com/O2sa/DevImpact">O2sa/DevImpact</a> |
 | Kotlin | 2 | ▋ | 187 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |
@@ -749,9 +749,9 @@
 | Lua | 1 | ▍ | 49 | #27 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
 | Shell | 1 | ▍ | 39 | #41 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |
 | Java | 1 | ▍ | 30 | #59 <a href="https://github.com/k-j-alarashi/OOP">k-j-alarashi/OOP</a> |
-| Cuda | 1 | ▍ | 23 | #77 <a href="https://github.com/w3ntao/pbrt-minus">w3ntao/pbrt-minus</a> |
-| RouterOS Script | 1 | ▍ | 22 | #81 <a href="https://github.com/osamahfarhan/mikrotik">osamahfarhan/mikrotik</a> |
-| Jupyter Notebook | 1 | ▍ | 20 | #93 <a href="https://github.com/Alqudimi/car-price-prediction">Alqudimi/car-price-prediction</a> |
+| Cuda | 1 | ▍ | 23 | #78 <a href="https://github.com/w3ntao/pbrt-minus">w3ntao/pbrt-minus</a> |
+| RouterOS Script | 1 | ▍ | 22 | #82 <a href="https://github.com/osamahfarhan/mikrotik">osamahfarhan/mikrotik</a> |
+| Jupyter Notebook | 1 | ▍ | 20 | #94 <a href="https://github.com/Alqudimi/car-price-prediction">Alqudimi/car-price-prediction</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

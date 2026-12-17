@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">151</td>
-<td><sub>Mbeya</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaharaJr"><b>Bennett Benedict</b></a><br><sub>&#64;BaharaJr</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">176</td>
 <td><sub>Dar Es Salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">151</td>
+<td><sub>Mbeya</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1672,7 +1672,7 @@
 | Arusha | 28 | ▋ | #4 <a href="https://github.com/karimshaban01">&#64;karimshaban01</a> |
 | Dar-es-salaam | 25 | ▋ | #109 <a href="https://github.com/badger-99">&#64;badger-99</a> |
 | Dar es salaam - Tanzania | 14 | ▍ | #25 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
-| Mbeya | 14 | ▍ | #37 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
+| Mbeya | 14 | ▍ | #38 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Zanzibar | 12 | ▎ | #184 <a href="https://github.com/ahmad1284">&#64;ahmad1284</a> |
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
 | Dodoma Tanzania | 7 | ▏ | #27 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,649 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,656 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

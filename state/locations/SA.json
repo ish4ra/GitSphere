@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:5ddcdf81"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Saudi Arabia","kind":"users","queue":[{"metric":[4,4],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:19.321Z","stats":{"splits":28,"leaves":26,"pages":82}},
+"active": {"term":"Saudi Arabia","kind":"users","queue":[{"metric":[3,3],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:19.321Z","stats":{"splits":28,"leaves":27,"pages":88}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":110,"pages":82,"accounts":3059},
+"stats": {"requests":116,"pages":88,"accounts":3322},
 "updatedAt": "2026-11-24T01:09:19.321Z"
 }

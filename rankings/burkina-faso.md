@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

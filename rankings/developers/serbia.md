@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">70</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -746,8 +746,8 @@
 | 112 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **131** | 56 | <sub>Novi Sad, Serbia</sub> |
 | 113 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **130** | 32 | <sub>Belgrade, Serbia</sub> |
 | 114 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 10 | <sub>Belgrade, Serbia</sub> |
-| 115 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **129** | 224 | <sub>Novi Sad, Serbia</sub> |
-| 116 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **129** | 67 | <sub>Belgrade</sub> |
+| 115 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **129** | 67 | <sub>Belgrade</sub> |
+| 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 224 | <sub>Novi Sad, Serbia</sub> |
 | 117 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **127** | 5 | <sub>Serbia</sub> |
 | 118 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **125** | 191 | <sub>Serbia</sub> |
 | 119 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **123** | 79 | <sub>/nix</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,571 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 1,670 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

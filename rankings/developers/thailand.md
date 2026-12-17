@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -837,14 +837,14 @@
 | 203 | [Denis Gruzdev](https://github.com/codingjerk) <sub>&#64;codingjerk</sub> | **134** | 51 | <sub>Bangkok</sub> |
 | 204 | [Leo Derek](https://github.com/TainYanTun) <sub>&#64;TainYanTun</sub> | **134** | 26 | <sub>Thailand / Muak Lek, Saraburi</sub> |
 | 205 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
-| 206 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **133** | 66 | <sub>Pathum Thani, Thailand</sub> |
-| 207 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **131** | 188 | <sub>Thailand</sub> |
-| 208 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **131** | 34 | <sub>Bangkok, Thailand</sub> |
-| 209 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
-| 210 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **130** | 230 | <sub>Thailand</sub> |
-| 211 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **130** | 173 | <sub>Bangkok, Thailand</sub> |
-| 212 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
-| 213 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
+| 206 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **131** | 34 | <sub>Bangkok, Thailand</sub> |
+| 207 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
+| 208 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **130** | 188 | <sub>Thailand</sub> |
+| 209 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **130** | 173 | <sub>Bangkok, Thailand</sub> |
+| 210 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
+| 211 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **130** | 66 | <sub>Pathum Thani, Thailand</sub> |
+| 212 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
+| 213 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **129** | 230 | <sub>Thailand</sub> |
 | 214 | [Supanut Apikulvanich](https://github.com/zugarzeeker) <sub>&#64;zugarzeeker</sub> | **129** | 177 | <sub>Thailand</sub> |
 | 215 | [Hazuki Onohara](https://github.com/Hazuki-san) <sub>&#64;Hazuki-san</sub> | **129** | 110 | <sub>Thailand</sub> |
 | 216 | [STAC/A](https://github.com/staciax) <sub>&#64;staciax</sub> | **128** | 51 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,829 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,856 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

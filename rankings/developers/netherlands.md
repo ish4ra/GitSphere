@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/MichMich"><img src="https://avatars.githubusercontent.com/u/210954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichMich"><b>Michael Teeuw</b></a><br><sub>&#64;MichMich</sub></td>
-<td align="right"><b>1,201</b></td>
+<td align="right"><b>1,202</b></td>
 <td align="right">113</td>
 <td><sub>Baarn ~ The Netherlands</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/Sjors"><img src="https://avatars.githubusercontent.com/u/10217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjors"><b>Sjors Provoost</b></a><br><sub>&#64;Sjors</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,077</b></td>
 <td align="right">136</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -984,13 +984,13 @@
 | 342 | [Falco Peijnenburg](https://github.com/FPtje) <sub>&#64;FPtje</sub> | **334** | 62 | <sub>Utrecht, The Netherlands</sub> |
 | 343 | [Eric Fennis](https://github.com/ericfennis) <sub>&#64;ericfennis</sub> | **334** | 49 | <sub>Groningen, Netherlands</sub> |
 | 344 | [Ferhat Elmas](https://github.com/ferhatelmas) <sub>&#64;ferhatelmas</sub> | **334** | 27 | <sub>Amsterdam, NL</sub> |
-| 345 | [Manoj M J](https://github.com/manojmj92) <sub>&#64;manojmj92</sub> | **332** | 46 | <sub>Eindhoven, Netherlands</sub> |
-| 346 | [André](https://github.com/itzmitto) <sub>&#64;itzmitto</sub> | **331** | 49 | <sub>Netherlands</sub> |
-| 347 | [Ivan Chepurnyi](https://github.com/IvanChepurnyi) <sub>&#64;IvanChepurnyi</sub> | **331** | 44 | <sub>The Hague, The Netherlands</sub> |
-| 348 | [Wesley Van Neck](https://github.com/WesleyVanNeck) <sub>&#64;WesleyVanNeck</sub> | **330** | 170 | <sub>The NetherLands</sub> |
-| 349 | [Klaas Schoute](https://github.com/klaasnicolaas) <sub>&#64;klaasnicolaas</sub> | **330** | 88 | <sub>Amstelveen, The Netherlands</sub> |
-| 350 | [Miguel Sozinho Ramalho](https://github.com/msramalho) <sub>&#64;msramalho</sub> | **330** | 73 | <sub>&#64;Netherlands</sub> |
-| 351 | [Stephan Meijer](https://github.com/smeijer) <sub>&#64;smeijer</sub> | **330** | 60 | <sub>Leeuwarden, The Netherlands</sub> |
+| 345 | [Stephan Meijer](https://github.com/smeijer) <sub>&#64;smeijer</sub> | **332** | 60 | <sub>Leeuwarden, The Netherlands</sub> |
+| 346 | [Manoj M J](https://github.com/manojmj92) <sub>&#64;manojmj92</sub> | **332** | 46 | <sub>Eindhoven, Netherlands</sub> |
+| 347 | [André](https://github.com/itzmitto) <sub>&#64;itzmitto</sub> | **331** | 49 | <sub>Netherlands</sub> |
+| 348 | [Ivan Chepurnyi](https://github.com/IvanChepurnyi) <sub>&#64;IvanChepurnyi</sub> | **331** | 44 | <sub>The Hague, The Netherlands</sub> |
+| 349 | [Wesley Van Neck](https://github.com/WesleyVanNeck) <sub>&#64;WesleyVanNeck</sub> | **330** | 170 | <sub>The NetherLands</sub> |
+| 350 | [Klaas Schoute](https://github.com/klaasnicolaas) <sub>&#64;klaasnicolaas</sub> | **330** | 88 | <sub>Amstelveen, The Netherlands</sub> |
+| 351 | [Miguel Sozinho Ramalho](https://github.com/msramalho) <sub>&#64;msramalho</sub> | **330** | 73 | <sub>&#64;Netherlands</sub> |
 | 352 | [Egon Willighagen](https://github.com/egonw) <sub>&#64;egonw</sub> | **329** | 676 | <sub>Maastricht, The Netherlands</sub> |
 | 353 | [Steven](https://github.com/dotnetjunkie) <sub>&#64;dotnetjunkie</sub> | **329** | 49 | <sub>The Netherlands</sub> |
 | 354 | [Ross Tuck](https://github.com/rosstuck) <sub>&#64;rosstuck</sub> | **329** | 41 | <sub>Utrecht</sub> |
@@ -1678,7 +1678,7 @@
 | Leiden | 8 | ▎ | #27 <a href="https://github.com/yole">&#64;yole</a> |
 | Haarlem | 7 | ▎ | #186 <a href="https://github.com/dianaarnos">&#64;dianaarnos</a> |
 | Hilversum | 5 | ▏ | #84 <a href="https://github.com/lcobucci">&#64;lcobucci</a> |
-| Amstelveen | 5 | ▏ | #349 <a href="https://github.com/klaasnicolaas">&#64;klaasnicolaas</a> |
+| Amstelveen | 5 | ▏ | #350 <a href="https://github.com/klaasnicolaas">&#64;klaasnicolaas</a> |
 | Wageningen | 4 | ▏ | #55 <a href="https://github.com/fonsp">&#64;fonsp</a> |
 | Nijmegen | 4 | ▏ | #163 <a href="https://github.com/dannyvankooten">&#64;dannyvankooten</a> |
 

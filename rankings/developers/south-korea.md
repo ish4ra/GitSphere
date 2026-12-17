@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/deep-diver"><img src="https://avatars.githubusercontent.com/u/26025527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deep-diver"><b>Chansung Park</b></a><br><sub>&#64;deep-diver</sub></td>
-<td align="right"><b>1,582</b></td>
+<td align="right"><b>1,583</b></td>
 <td align="right">267</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -821,7 +821,7 @@
 | 187 | [E414CF6](https://github.com/E414CF6) <sub>&#64;E414CF6</sub> | **436** | 9 | <sub>South Korea</sub> |
 | 188 | [Jace Yang](https://github.com/Scanf-s) <sub>&#64;Scanf-s</sub> | **435** | 47 | <sub>Seoul, South Korea</sub> |
 | 189 | [Sungyong An](https://github.com/fornewid) <sub>&#64;fornewid</sub> | **434** | 29 | <sub>South Korea</sub> |
-| 190 | [Suhyeon Kim](https://github.com/wisemuji) <sub>&#64;wisemuji</sub> | **430** | 67 | <sub>Seoul, Korea</sub> |
+| 190 | [Suhyeon Kim](https://github.com/wisemuji) <sub>&#64;wisemuji</sub> | **431** | 67 | <sub>Seoul, Korea</sub> |
 | 191 | [Jusung lee](https://github.com/powerstrong) <sub>&#64;powerstrong</sub> | **428** | 21 | <sub>Pangyo, Korea</sub> |
 | 192 | [heeyeun](https://github.com/yeun) <sub>&#64;yeun</sub> | **427** | 9 | <sub>Seoul, Korea</sub> |
 | 193 | [Pilsung Kang](https://github.com/pilsung-kang) <sub>&#64;pilsung-kang</sub> | **426** | 26 | <sub>Seoul, South Korea</sub> |

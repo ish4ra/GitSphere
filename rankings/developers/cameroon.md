@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/makogeboris"><img src="https://avatars.githubusercontent.com/u/109860257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makogeboris"><b>Makoge Boris</b></a><br><sub>&#64;makogeboris</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">58</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/DipandaAser"><img src="https://avatars.githubusercontent.com/u/54457328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DipandaAser"><b>Dipanda Aser</b></a><br><sub>&#64;DipandaAser</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">39</td>
 <td><sub>Douala-Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/makogeboris"><img src="https://avatars.githubusercontent.com/u/109860257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makogeboris"><b>Makoge Boris</b></a><br><sub>&#64;makogeboris</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">58</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -819,7 +819,7 @@
 | 185 | [Boyema Desley](https://github.com/AnonymousDesley) <sub>&#64;AnonymousDesley</sub> | **31** | 21 | <sub>Bamenda, Cameroon</sub> |
 | 186 | [Messi II Innocent R.](https://github.com/Messi002) <sub>&#64;Messi002</sub> | **30** | 74 | <sub>Buea, Cameroon</sub> |
 | 187 | [Gueleu Farida](https://github.com/SFarida) <sub>&#64;SFarida</sub> | **30** | 62 | <sub>Cameroon</sub> |
-| 188 | [CHE NSOH BLANCHARD](https://github.com/che30) <sub>&#64;che30</sub> | **30** | 58 | <sub>CAMEROON</sub> |
+| 188 | [CHE NSOH BLANCHARD](https://github.com/che30) <sub>&#64;che30</sub> | **30** | 61 | <sub>CAMEROON</sub> |
 | 189 | [Beleke Ian](https://github.com/Roamer15) <sub>&#64;Roamer15</sub> | **30** | 58 | <sub>Yaounde, Cameroon</sub> |
 | 190 | [Ngani Faith](https://github.com/nganifaith) <sub>&#64;nganifaith</sub> | **30** | 43 | <sub>Buea, Cameroon</sub> |
 | 191 | [HANS KEPPER](https://github.com/hanskepper) <sub>&#64;hanskepper</sub> | **30** | 10 | <sub>Cameroon</sub> |
@@ -1674,7 +1674,7 @@
 | Yaounde Cameroon | 20 | █▎ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
 | Douala Cameroon | 16 | █ | #20 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 14 | ▉ | #214 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |
-| Douala-Cameroon | 10 | ▋ | #75 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
+| Douala-Cameroon | 10 | ▋ | #74 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
 | Bamenda Cameroon | 9 | ▋ | #71 <a href="https://github.com/fais2017">&#64;fais2017</a> |
 | Yaoundé - Cameroon | 7 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
 | Buea-Cameroon | 5 | ▍ | #166 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |

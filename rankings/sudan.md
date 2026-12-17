@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,255 +472,255 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Ahmed-Woode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmed-Woode/Face-id"><b>Ahmed-Woode/Face-id</b></a><br><sub>صيد اصدقاء فيسبوك</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/yallapaysudan-laravel"><b>amolood/yallapaysudan-laravel</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/momenkamalx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momenkamalx/remember-me"><b>momenkamalx/remember-me</b></a><br><sub>A reminder app for windows and linux with browser extensions TRY IT :)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/sherif414.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherif414/VFloat"><b>sherif414/VFloat</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/twcopy"><b>the94air/twcopy</b></a><br><sub>:tornado: Easily copy Tailwindcss colors and shadows</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/beko09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beko09/foodroad"><b>beko09/foodroad</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/MGF15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MGF15/SoundGrab"><b>MGF15/SoundGrab</b></a><br><sub>Download MP3 tracks from SoundCloud</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Moh97746.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moh97746/Token-Optimization-Mastery"><b>Moh97746/Token-Optimization-Mastery</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/deepartificial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepartificial/ebs"><b>deepartificial/ebs</b></a><br><sub>EBS</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/adonese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonese/array2latex"><b>adonese/array2latex</b></a><br><sub>Easily convert NumPy arrays into LaTeX tables</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/AminOmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AminOmer/WC-Sudan-Payment-Gateway"><b>AminOmer/WC-Sudan-Payment-Gateway</b></a><br><sub>The Bank of Khartoum Payment Gateway WordPress plugin for WooCommerce allows you to add a new payment method for WooCom…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/oovaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oovaa/ChatPDF"><b>oovaa/ChatPDF</b></a><br><sub>ALX project. document aware AI built with Langchain.js</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/cashipay-laravel"><b>amolood/cashipay-laravel</b></a><br><sub>Laravel package for the CashiPay wallet payment gateway — QR-code &amp; OTP payments, per-payment webhook authentication, a…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/cezaryt5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cezaryt5/ciri"><b>cezaryt5/ciri</b></a><br><sub>a light weight cli that tells you what ai model can run on your machine</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/star4droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/star4droid/WebStar"><b>star4droid/WebStar</b></a><br><sub>WebStar is free and open source app for developing websites using blocks system and code editor</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/RestApi"><b>Tayeb-Ali/RestApi</b></a><br><sub>build a rest api with node.js express js and mongodb</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/ionic3FullApp"><b>Tayeb-Ali/ionic3FullApp</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/SudanOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SudanOS/Main"><b>SudanOS/Main</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/adonese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonese/crypto"><b>adonese/crypto</b></a><br><sub>A collection of cryptographic routines for payment systems. Compatible with EBS.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/monitord"><b>the94air/monitord</b></a><br><sub>:robot: A discord bot for managing and monitoring website uptime.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/AntarSidgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntarSidgi/ListaBot"><b>AntarSidgi/ListaBot</b></a><br><sub>Telegram Chanel Lista Bot : This Bot allow to admins of chanel to increase members and helpfull for exchanging adv</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Abbasawad25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abbasawad25/script-rix-login-Sign-In-Sign-Up-page"><b>Abbasawad25/script-rix-login-Sign-In-Sign-Up-page</b></a><br><sub>welcome to script rix login and regester page I have written this program or text form It is a reason for the registrat…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fhmio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhmio/iconify-downloader"><b>fhmio/iconify-downloader</b></a><br><sub>An Electron desktop app + CLI to download Iconify icons, customize SVG output, organize files, and export ZIP bundles.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/Tayeb-Ali"><b>Tayeb-Ali/Tayeb-Ali</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/frogsd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frogsd/SD-T3rmux"><b>frogsd/SD-T3rmux</b></a><br><sub>Turn your Android into Hacking Machine</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/hamoda-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamoda-dev/configure"><b>hamoda-dev/configure</b></a><br><sub>PHP Configuration Libaray</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/JohnMarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMarit/Junubood"><b>JohnMarit/Junubood</b></a><br><sub>A South Sudanese food ordering app built with vanilla JS</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Moe-Baker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moe-Baker/MNet"><b>Moe-Baker/MNet</b></a><br><sub>Multiplayer relay-based networking solution built using .net-core for use within the Unity game engine</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/musabnasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/musabnasr/FacebookReactions"><b>musabnasr/FacebookReactions</b></a><br><sub>Facebook Reactions with Jetpack Compose</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/galalen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galalen/grest"><b>galalen/grest</b></a><br><sub>Rest API client powered by Kotlin</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/num-arabic-words"><b>Tayeb-Ali/num-arabic-words</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/x249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x249/node-api"><b>x249/node-api</b></a><br><sub>Backend API using the latest technologies and standards. Built to scale</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/DrRoot85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrRoot85/smFlo"><b>DrRoot85/smFlo</b></a><br><sub>Spam sms Hack ..</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/MGF15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MGF15/PyBTC"><b>MGF15/PyBTC</b></a><br><sub>PyBTC it&#39;s Simple (script &amp; library) Bitcoin Address&#39;s Generator and more ...</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/3mrdevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3mrdevs/flutter_web"><b>3mrdevs/flutter&#95;web</b></a><br><sub>This the a sample code for &quot;Deploy Flutter Web App in a Shared Hosting with NodeJs&quot; Medium post</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hassankotti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassankotti/sql-sudanese-cities"><b>hassankotti/sql-sudanese-cities</b></a><br><sub>🇸🇩 Sql dump of the whole list of cities and regions in Sudan.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/HackScaleTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackScaleTeam/DefenderDropper"><b>HackScaleTeam/DefenderDropper</b></a> <sub>archived</sub><br><sub>Advanced DLL Hijacking Payload Generator Using Windows Defender Vulnerabilities</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | PHP | 14 | ████████ | 236 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
-| Python | 13 | ███████▍ | 275 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
+| Python | 13 | ███████▍ | 278 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
 | No language detected | 12 | ██████▉ | 669 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
 | JavaScript | 12 | ██████▉ | 217 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
 | Go | 10 | █████▊ | 496 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
@@ -749,9 +749,9 @@
 | Component Pascal | 1 | ▋ | 27 | #23 <a href="https://github.com/motaz/freespider">motaz/freespider</a> |
 | Blade | 1 | ▋ | 20 | #27 <a href="https://github.com/amolood/aseer-platform">amolood/aseer-platform</a> |
 | MATLAB | 1 | ▋ | 18 | #31 <a href="https://github.com/kakao-bits/Cognitive-Radio-Matched-Filter-SS">kakao-bits/Cognitive-Radio-Matched-Filt…</a> |
-| HTML | 1 | ▋ | 8 | #69 <a href="https://github.com/beko09/foodroad">beko09/foodroad</a> |
-| Rust | 1 | ▋ | 8 | #66 <a href="https://github.com/momenkamalx/remember-me">momenkamalx/remember-me</a> |
-| Jupyter Notebook | 1 | ▋ | 7 | #73 <a href="https://github.com/adonese/array2latex">adonese/array2latex</a> |
+| HTML | 1 | ▋ | 8 | #70 <a href="https://github.com/beko09/foodroad">beko09/foodroad</a> |
+| Rust | 1 | ▋ | 8 | #67 <a href="https://github.com/momenkamalx/remember-me">momenkamalx/remember-me</a> |
+| Jupyter Notebook | 1 | ▋ | 7 | #74 <a href="https://github.com/adonese/array2latex">adonese/array2latex</a> |
 
 </details>
 
@@ -761,8 +761,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 4 of 106 in round 1.
+- 89 multi-repository owners are queued for expansion.
+- **Location discovery:** term 6 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

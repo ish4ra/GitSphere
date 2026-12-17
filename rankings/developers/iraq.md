@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 253</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,7 +859,7 @@
 | 225 | [Abd Alwahab](https://github.com/Abd-Alwahab) <sub>&#64;Abd-Alwahab</sub> | **31** | 12 | <sub>Iraq</sub> |
 | 226 | [Muhammad F. Musad](https://github.com/mussad) <sub>&#64;mussad</sub> | **31** | 6 | <sub>Iraq</sub> |
 | 227 | [Ali Hassan](https://github.com/alihdev) <sub>&#64;alihdev</sub> | **30** | 102 | <sub>Iraq</sub> |
-| 228 | [Haider A.H](https://github.com/h5d7r) <sub>&#64;h5d7r</sub> | **30** | 45 | <sub>iraq</sub> |
+| 228 | [Haider A.H](https://github.com/h5d7r) <sub>&#64;h5d7r</sub> | **30** | 44 | <sub>iraq</sub> |
 | 229 | [Baker Alazzawi](https://github.com/SmoKerIV) <sub>&#64;SmoKerIV</sub> | **30** | 19 | <sub>Iraq/Baghdad</sub> |
 | 230 | [Mahdi K.](https://github.com/m2k7m) <sub>&#64;m2k7m</sub> | **30** | 17 | <sub>Iraq</sub> |
 | 231 | [Ahmad Aras](https://github.com/Ahmad0811) <sub>&#64;Ahmad0811</sub> | **30** | 14 | <sub>Erbil Iraq</sub> |

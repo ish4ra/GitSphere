@@ -5,7 +5,7 @@
 "country": {"code":"TD","name":"Chad","slug":"chad"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":53,"terms":74,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":56,"terms":74,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJRlHMw","name":"rust-book-es","nameWithOwner":"RustLangES/rust-book-es","url":"https://github.com/RustLangES/rust-book-es","description":"Libro oficial de Rust en traducido al Español por la comunidad!","stars":185,"forks":50,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-04-02T03:06:55Z","pushedAt":"2026-11-24T16:18:42Z","archived":false,"owner":{"login":"RustLangES","name":"RustLang en Español","type":"Organization","url":"https://github.com/RustLangES","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDONonIFg","name":"chrome-extension","nameWithOwner":"0xIntuition/chrome-extension","url":"https://github.com/0xIntuition/chrome-extension","description":"Building a Safer Web, Together","stars":154,"forks":25,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-01-10T18:44:24Z","pushedAt":"2026-05-05T00:28:32Z","archived":false,"owner":{"login":"0xIntuition","name":"Intuition","type":"Organization","url":"https://github.com/0xIntuition","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGipdEw","name":"Swirl-vscode-extension","nameWithOwner":"SwirlLang/Swirl-vscode-extension","url":"https://github.com/SwirlLang/Swirl-vscode-extension","description":"Swirl language support for vscode","stars":3,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-12-16T12:37:11Z","pushedAt":"2026-07-01T21:10:50Z","archived":false,"owner":{"login":"SwirlLang","name":"Swirl","type":"Organization","url":"https://github.com/SwirlLang","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOOkaI9g","name":"TP-G3","nameWithOwner":"Abdelkerim516/TP-G3","url":"https://github.com/Abdelkerim516/TP-G3","description":"Travail pratique (TP) effectué pendant la formation professionnelle de 7 mois Simplon Sénégal : Mini site E-Commerce pour la vente de produits cosmétiques. Réa…","stars":2,"forks":1,"primaryLanguage":"HTML","license":null,"createdAt":"2025-05-04T19:32:21Z","pushedAt":"2025-05-05T10:40:53Z","archived":false,"owner":{"login":"Abdelkerim516","name":"ABDEL_ABBO","type":"User","url":"https://github.com/Abdelkerim516","location":"N'djamena","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "12ce65f7f13e9051",
-"updatedAt": "2026-12-17T17:03:26.355Z",
+"contentHash": "b1c436406ab63907",
+"updatedAt": "2026-12-17T20:25:42.587Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T17:03:26.355Z"
+"generatedAt": "2026-12-17T20:25:42.587Z"
 }

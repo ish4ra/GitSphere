@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -771,10 +771,10 @@
 | 137 | [Mariano Ruiz](https://github.com/mrsarm) <sub>&#64;mrsarm</sub> | **52** | 41 | <sub>Punta del Este, Uruguay</sub> |
 | 138 | [Rodrigo Iloro](https://github.com/rodrigoi) <sub>&#64;rodrigoi</sub> | **52** | 26 | <sub>Punta del Este, Uruguay</sub> |
 | 139 | [Eugenia Pais](https://github.com/EugeniaPais) <sub>&#64;EugeniaPais</sub> | **52** | 22 | <sub>Uruguay</sub> |
-| 140 | [Diego Stratta](https://github.com/dbstratta) <sub>&#64;dbstratta</sub> | **52** | 15 | <sub>Montevideo, Uruguay</sub> |
-| 141 | [Andy Boedo](https://github.com/aboedo) <sub>&#64;aboedo</sub> | **52** | 14 | <sub>Uruguay</sub> |
-| 142 | [Joaquin Beceiro](https://github.com/JoaquinBeceiro) <sub>&#64;JoaquinBeceiro</sub> | **51** | 34 | <sub>Montevideo, Uruguay</sub> |
-| 143 | [Diego Ernst](https://github.com/dernster) <sub>&#64;dernster</sub> | **51** | 29 | <sub>Uruguay</sub> |
+| 140 | [Andy Boedo](https://github.com/aboedo) <sub>&#64;aboedo</sub> | **52** | 14 | <sub>Uruguay</sub> |
+| 141 | [Joaquin Beceiro](https://github.com/JoaquinBeceiro) <sub>&#64;JoaquinBeceiro</sub> | **51** | 34 | <sub>Montevideo, Uruguay</sub> |
+| 142 | [Diego Ernst](https://github.com/dernster) <sub>&#64;dernster</sub> | **51** | 29 | <sub>Uruguay</sub> |
+| 143 | [Diego Stratta](https://github.com/dbstratta) <sub>&#64;dbstratta</sub> | **51** | 15 | <sub>Montevideo, Uruguay</sub> |
 | 144 | [Nicolás Bentancor](https://github.com/bentanic-0) <sub>&#64;bentanic-0</sub> | **51** | 10 | <sub>Uruguay</sub> |
 | 145 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **50** | 95 | <sub>Montevideo, Uruguay</sub> |
 | 146 | [Francisco Kurucz](https://github.com/JuanFKurucz) <sub>&#64;JuanFKurucz</sub> | **50** | 73 | <sub>Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,811 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,838 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

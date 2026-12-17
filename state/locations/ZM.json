@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T21:26:04.663Z",
 "terms": {"count":83,"fingerprint":"83:f4b6730a"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Zambia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T10:43:03Z","2022-02-10T04:04:33Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:43:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:26:04.663Z","stats":{"splits":30,"leaves":29,"pages":82}},
+"specIndex": 1,
+"active": {"term":"Zambia","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:07:48.020Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":112,"pages":82,"accounts":2846},
-"updatedAt": "2026-11-24T21:26:04.663Z"
+"stats": {"requests":118,"pages":88,"accounts":3071},
+"updatedAt": "2026-12-17T20:07:48.020Z"
 }

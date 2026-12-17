@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,24 +192,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">40</td>
+<td><sub>costa rica</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/AlonsoGuevara"><img src="https://avatars.githubusercontent.com/u/3671933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlonsoGuevara"><b>Alonso Guevara</b></a><br><sub>&#64;AlonsoGuevara</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">2</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/tuto1902"><img src="https://avatars.githubusercontent.com/u/2152532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuto1902"><b>Arturo Rojas</b></a><br><sub>&#64;tuto1902</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">69</td>
 <td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">40</td>
-<td><sub>costa rica</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

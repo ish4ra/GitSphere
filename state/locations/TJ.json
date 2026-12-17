@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:12:31.843Z",
 "terms": {"count":97,"fingerprint":"97:e5053568"},
-"termIndex": 18,
-"specIndex": 0,
-"active": {"term":"Dushanbe","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T13:51:25.741Z","stats":{"pages":11}},
+"termIndex": 19,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":114,"pages":91,"accounts":1788},
-"updatedAt": "2026-12-17T13:51:25.741Z"
+"stats": {"requests":120,"pages":97,"accounts":1982},
+"updatedAt": "2026-12-17T20:03:21.062Z"
 }

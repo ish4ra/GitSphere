@@ -6,9 +6,9 @@
 "terms": {"count":43,"fingerprint":"43:68def7c0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Qatar","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T00:34:03Z","2022-02-09T12:51:04Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:05.145Z","stats":{"splits":30,"leaves":29,"pages":84}},
+"active": {"term":"Qatar","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:02Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:05.145Z","stats":{"splits":30,"leaves":30,"pages":90}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":114,"pages":84,"accounts":3079},
+"stats": {"requests":120,"pages":90,"accounts":3333},
 "updatedAt": "2026-11-24T01:08:05.145Z"
 }
