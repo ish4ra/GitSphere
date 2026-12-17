@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/midnightchip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/midnightchip/Asteroid"><b>midnightchip/Asteroid</b></a><br><sub>Asteroid Code Repository</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>Logos</td>
 </tr>
 <tr>

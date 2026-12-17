@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/clementbouni-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clementbouni-arch/hilton-yaounde-rag-concierge"><b>clementbouni-arch/hilton-yaounde-rag-concierge</b></a><br><sub>A Retrieval-Augmented Generation assistant for hotel guest support — case study on the Hilton Yaounde, built with Huggi…</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -314,7 +314,7 @@
 <td><img src="https://github.com/rouftom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rouftom/react-mui-scheduler"><b>rouftom/react-mui-scheduler</b></a><br><sub>React material planner is a react component based on &#64;mui v5 that allows you to manage data in a calendar</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">30</td>
-<td>JavaScript</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by TypeScript (20 repositories)</summary>
+<summary><b>24 languages</b> — led by TypeScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 20 | ████████ | 8.3k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
-| JavaScript | 17 | ██████▊ | 1.2k | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
-| Python | 14 | █████▋ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
-| Dart | 9 | ███▋ | 625 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
-| HTML | 6 | ██▍ | 665 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
-| PHP | 5 | ██ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
-| Java | 4 | █▋ | 380 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
-| No language detected | 4 | █▋ | 153 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
+| TypeScript | 21 | ████████ | 8.4k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
+| JavaScript | 16 | ██████▏ | 1.1k | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
+| Python | 14 | █████▍ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
+| Dart | 9 | ███▍ | 625 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
+| HTML | 6 | ██▎ | 665 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
+| PHP | 5 | █▉ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
+| Java | 4 | █▌ | 380 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
+| No language detected | 4 | █▌ | 153 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
 | Swift | 2 | ▊ | 929 | #4 <a href="https://github.com/elliottminns/blackfire">elliottminns/blackfire</a> |
 | Kotlin | 2 | ▊ | 784 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
 | C++ | 2 | ▊ | 549 | #7 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |

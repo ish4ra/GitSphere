@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Marcos8060"><img src="https://avatars.githubusercontent.com/u/76810083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcos8060"><b>Marcos Ochieng</b></a><br><sub>&#64;Marcos8060 · 111 followers</sub></td>
+<td><a href="https://github.com/Marcos8060"><img src="https://avatars.githubusercontent.com/u/76810083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcos8060"><b>Marcos Ochieng</b></a><br><sub>&#64;Marcos8060 · 110 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">139</td>
 <td align="right">46</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/mt7902_driver"><b>abdullaabdullazade/mt7902&#95;driver</b></a><br><sub>Linux driver for MediaTek MT7902 — WiFi + Bluetooth in one package.</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">4</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/BiAtoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiAtoms/LinearProgressView"><b>BiAtoms/LinearProgressView</b></a><br><sub>A simple linear progress view for iOS</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">19</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/mt7902_driver"><b>abdullaabdullazade/mt7902&#95;driver</b></a><br><sub>Linux driver for MediaTek MT7902 — WiFi + Bluetooth in one package.</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">4</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -743,7 +743,7 @@
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Astro | 3 | █ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Java | 3 | █ | 319 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
-| C | 3 | █ | 223 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
+| C | 3 | █ | 228 | #34 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Rust | 2 | ▋ | 688 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | PHP | 1 | ▍ | 387 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |

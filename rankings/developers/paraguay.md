@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/pwh-pwh"><img src="https://avatars.githubusercontent.com/u/56707259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwh-pwh"><b>coderpwh</b></a><br><sub>&#64;pwh-pwh</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">199</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmelgarejo"><b>Christian Melgarejo</b></a><br><sub>&#64;cmelgarejo</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">108</td>
 <td><sub>Paraguay</sub></td>
 </tr>

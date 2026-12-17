@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/jku"><img src="https://avatars.githubusercontent.com/u/31889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jku"><b>Jussi Kukkonen</b></a><br><sub>&#64;jku · 111 followers</sub></td>
+<td><a href="https://github.com/jku"><img src="https://avatars.githubusercontent.com/u/31889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jku"><b>Jussi Kukkonen</b></a><br><sub>&#64;jku · 112 followers</sub></td>
 <td align="right"><b>2,919</b></td>
 <td align="right">1,014</td>
 <td align="right">251</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/hessu"><img src="https://avatars.githubusercontent.com/u/1135075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hessu"><b>Heikki Hannikainen</b></a><br><sub>&#64;hessu · 110 followers</sub></td>
+<td><a href="https://github.com/hessu"><img src="https://avatars.githubusercontent.com/u/1135075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hessu"><b>Heikki Hannikainen</b></a><br><sub>&#64;hessu · 111 followers</sub></td>
 <td align="right"><b>954</b></td>
 <td align="right">855</td>
 <td align="right">73</td>
@@ -1173,7 +1173,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 282 of 1,737 discovered developers (1,455 awaiting measurement).
+- **Measured:** 283 of 1,737 discovered developers (1,454 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

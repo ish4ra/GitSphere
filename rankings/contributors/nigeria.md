@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/bytegen-dev"><img src="https://avatars.githubusercontent.com/u/105110746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytegen-dev"><b>Isaac.</b></a><br><sub>&#64;bytegen-dev · 111 followers</sub></td>
+<td><a href="https://github.com/bytegen-dev"><img src="https://avatars.githubusercontent.com/u/105110746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytegen-dev"><b>Isaac.</b></a><br><sub>&#64;bytegen-dev · 110 followers</sub></td>
 <td align="right"><b>2,045</b></td>
 <td align="right">1,712</td>
 <td align="right">245</td>

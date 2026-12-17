@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/iarxii"><img src="https://avatars.githubusercontent.com/u/78591599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iarxii"><b>Thabang Mposula</b></a><br><sub>&#64;iarxii · 115 followers</sub></td>
+<td><a href="https://github.com/iarxii"><img src="https://avatars.githubusercontent.com/u/78591599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iarxii"><b>Thabang Mposula</b></a><br><sub>&#64;iarxii · 113 followers</sub></td>
 <td align="right"><b>1,166</b></td>
 <td align="right">1,110</td>
 <td align="right">0</td>
@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/okmich"><img src="https://avatars.githubusercontent.com/u/4775672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okmich"><b>Michael E.</b></a><br><sub>&#64;okmich · 114 followers</sub></td>
+<td><a href="https://github.com/okmich"><img src="https://avatars.githubusercontent.com/u/4775672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okmich"><b>Michael E.</b></a><br><sub>&#64;okmich · 113 followers</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">295</td>
 <td align="right">38</td>
@@ -1110,7 +1110,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 249 of 1,711 discovered developers (1,462 awaiting measurement).
+- **Measured:** 249 of 1,745 discovered developers (1,496 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

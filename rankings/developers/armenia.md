@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/holikyan"><img src="https://avatars.githubusercontent.com/u/111994421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holikyan"><b>Taron</b></a><br><sub>&#64;holikyan</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">7</td>
-<td><sub>Yerevan, Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/ivan4th"><img src="https://avatars.githubusercontent.com/u/190448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan4th"><b>Ivan Shvedunov</b></a><br><sub>&#64;ivan4th</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">101</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/dim-s"><img src="https://avatars.githubusercontent.com/u/1113915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dim-s"><b>Dmitrii Zaitsev</b></a><br><sub>&#64;dim-s</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">57</td>
 <td><sub>Armenia, Yerevan</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/holikyan"><img src="https://avatars.githubusercontent.com/u/111994421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holikyan"><b>Taron</b></a><br><sub>&#64;holikyan</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">7</td>
+<td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,666 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,702 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -778,12 +778,12 @@
 | 144 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **73** | 46 | <sub>Tallinn, Estonia</sub> |
 | 145 | [Romet Tagobert](https://github.com/amPerl) <sub>&#64;amPerl</sub> | **73** | 39 | <sub>Estonia</sub> |
 | 146 | [Anton Egorov](https://github.com/satyrius) <sub>&#64;satyrius</sub> | **73** | 26 | <sub>Tallinn, Estonia</sub> |
-| 147 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **73** | 15 | <sub>Tallinn, Estonia</sub> |
-| 148 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
-| 149 | [Marcelo Barbosa](https://github.com/firemanxbr) <sub>&#64;firemanxbr</sub> | **72** | 108 | <sub>Järveküla - Estonia</sub> |
-| 150 | [Harry Kodua](https://github.com/n1md7) <sub>&#64;n1md7</sub> | **72** | 78 | <sub>Estonia</sub> |
-| 151 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
-| 152 | [Kaido Järvemets](https://github.com/Kaidja) <sub>&#64;Kaidja</sub> | **72** | 17 | <sub>Estonia</sub> |
+| 147 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
+| 148 | [Marcelo Barbosa](https://github.com/firemanxbr) <sub>&#64;firemanxbr</sub> | **72** | 108 | <sub>Järveküla - Estonia</sub> |
+| 149 | [Harry Kodua](https://github.com/n1md7) <sub>&#64;n1md7</sub> | **72** | 78 | <sub>Estonia</sub> |
+| 150 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
+| 151 | [Kaido Järvemets](https://github.com/Kaidja) <sub>&#64;Kaidja</sub> | **72** | 17 | <sub>Estonia</sub> |
+| 152 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **72** | 15 | <sub>Tallinn, Estonia</sub> |
 | 153 | [Mike Hoolehan](https://github.com/ilikerobots) <sub>&#64;ilikerobots</sub> | **71** | 81 | <sub>Tallinn, Estonia</sub> |
 | 154 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **71** | 47 | <sub>Tallinn</sub> |
 | 155 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 32 | <sub>Tallinn, Estonia</sub> |

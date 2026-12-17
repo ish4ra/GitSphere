@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/arnihermann"><img src="https://avatars.githubusercontent.com/u/35656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnihermann"><b>Árni Hermann Reynisson</b></a><br><sub>&#64;arnihermann</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">56</td>
-<td><sub>Reykjavik, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/Sugar-coatedtoast"><img src="https://avatars.githubusercontent.com/u/305372280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sugar-coatedtoast"><b>Sugar coated toast</b></a><br><sub>&#64;Sugar-coatedtoast</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">1</td>
 <td><sub>im normally at island &#124; docks &#124; Mcyt/bnha (?) c…</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/arnihermann"><img src="https://avatars.githubusercontent.com/u/35656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnihermann"><b>Árni Hermann Reynisson</b></a><br><sub>&#64;arnihermann</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">56</td>
+<td><sub>Reykjavik, Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">1</td>
 <td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
 </tr>

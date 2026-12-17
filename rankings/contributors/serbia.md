@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/nklmilojevic"><img src="https://avatars.githubusercontent.com/u/9573356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nklmilojevic"><b>Nikola Milojević</b></a><br><sub>&#64;nklmilojevic · 111 followers</sub></td>
+<td><a href="https://github.com/nklmilojevic"><img src="https://avatars.githubusercontent.com/u/9573356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nklmilojevic"><b>Nikola Milojević</b></a><br><sub>&#64;nklmilojevic · 114 followers</sub></td>
 <td align="right"><b>8,237</b></td>
 <td align="right">6,674</td>
 <td align="right">1,315</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/CerealKiller97"><img src="https://avatars.githubusercontent.com/u/22789589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CerealKiller97"><b>Stefan Bogdanović</b></a><br><sub>&#64;CerealKiller97 · 111 followers</sub></td>
+<td><a href="https://github.com/CerealKiller97"><img src="https://avatars.githubusercontent.com/u/22789589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CerealKiller97"><b>Stefan Bogdanović</b></a><br><sub>&#64;CerealKiller97 · 110 followers</sub></td>
 <td align="right"><b>552</b></td>
 <td align="right">436</td>
 <td align="right">68</td>

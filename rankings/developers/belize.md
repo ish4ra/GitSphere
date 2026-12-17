@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 374</sub> | <a href="../contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 374</sub> | <a href="../contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;645 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>374</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;646 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">434</td>
+<td align="right"><b>112</b></td>
+<td align="right">436</td>
 <td><sub>Belmopan, BZ</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaabdullazade"><b>Abdulla Abdullazade</b></a><br><sub>&#64;abdullaabdullazade</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">72</td>
+<td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/Suleyman1406"><img src="https://avatars.githubusercontent.com/u/79119900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleyman1406"><b>Suleyman Dadashov</b></a><br><sub>&#64;Suleyman1406</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">49</td>
 <td><sub>Baku/Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaabdullazade"><b>Abdulla Abdullazade</b></a><br><sub>&#64;abdullaabdullazade</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">72</td>
-<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

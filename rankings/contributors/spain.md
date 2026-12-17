@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/vitalets"><img src="https://avatars.githubusercontent.com/u/1473072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitalets"><b>Vitaliy Potapov</b></a><br><sub>&#64;vitalets · 735 followers</sub></td>
+<td><a href="https://github.com/vitalets"><img src="https://avatars.githubusercontent.com/u/1473072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitalets"><b>Vitaliy Potapov</b></a><br><sub>&#64;vitalets · 734 followers</sub></td>
 <td align="right"><b>1,574</b></td>
 <td align="right">1,537</td>
 <td align="right">1</td>

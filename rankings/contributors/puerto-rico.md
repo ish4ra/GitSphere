@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/rnegron"><img src="https://avatars.githubusercontent.com/u/4153103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnegron"><b>Raúl Negrón-Otero</b></a><br><sub>&#64;rnegron · 115 followers</sub></td>
+<td><a href="https://github.com/rnegron"><img src="https://avatars.githubusercontent.com/u/4153103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnegron"><b>Raúl Negrón-Otero</b></a><br><sub>&#64;rnegron · 114 followers</sub></td>
 <td align="right"><b>3,951</b></td>
 <td align="right">1,673</td>
 <td align="right">1,248</td>

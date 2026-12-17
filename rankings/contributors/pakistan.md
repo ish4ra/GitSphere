@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammarahm-ed"><b>Ammar Ahmed</b></a><br><sub>&#64;ammarahm-ed · 640 followers</sub></td>
+<td><a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammarahm-ed"><b>Ammar Ahmed</b></a><br><sub>&#64;ammarahm-ed · 639 followers</sub></td>
 <td align="right"><b>3,820</b></td>
 <td align="right">3,514</td>
 <td align="right">248</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/mirzayasirabdullahbaig07"><img src="https://avatars.githubusercontent.com/u/194883236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzayasirabdullahbaig07"><b>Mirza Yasir Abdullah Baig</b></a><br><sub>&#64;mirzayasirabdullahbaig07 · 113 followers</sub></td>
+<td><a href="https://github.com/mirzayasirabdullahbaig07"><img src="https://avatars.githubusercontent.com/u/194883236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzayasirabdullahbaig07"><b>Mirza Yasir Abdullah Baig</b></a><br><sub>&#64;mirzayasirabdullahbaig07 · 114 followers</sub></td>
 <td align="right"><b>1,175</b></td>
 <td align="right">1,108</td>
 <td align="right">7</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Isfhan"><img src="https://avatars.githubusercontent.com/u/31064941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isfhan"><b>Isfhan Ahmed</b></a><br><sub>&#64;Isfhan · 348 followers</sub></td>
+<td><a href="https://github.com/Isfhan"><img src="https://avatars.githubusercontent.com/u/31064941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isfhan"><b>Isfhan Ahmed</b></a><br><sub>&#64;Isfhan · 346 followers</sub></td>
 <td align="right"><b>556</b></td>
 <td align="right">513</td>
 <td align="right">36</td>

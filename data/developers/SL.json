@@ -5,11 +5,11 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":824,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":36,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":824,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":39,"terms":69,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOChYhzw","login":"lshariprasad","name":"HARI PRASAD L S","url":"https://github.com/lshariprasad","avatarUrl":"https://avatars.githubusercontent.com/u/169222607?s=80&v=4","followers":1807,"publicRepos":64,"location":"First Floor, 6C, CTA Garden, 1st Ave, Mangadu, Tamil Nadu 600122","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"MDQ6VXNlcjM5NTIzMzEy","login":"mmsesay","name":"Muhammad Sesay","url":"https://github.com/mmsesay","avatarUrl":"https://avatars.githubusercontent.com/u/39523312?s=80&v=4","followers":221,"publicRepos":163,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
-  {"rank":3,"id":"MDQ6VXNlcjUwOTQxMDc0","login":"AmaduKamara","name":"Amadu Kamara","url":"https://github.com/AmaduKamara","avatarUrl":"https://avatars.githubusercontent.com/u/50941074?s=80&v=4","followers":111,"publicRepos":183,"location":"Freetown, Sierra Leone.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
+  {"rank":3,"id":"MDQ6VXNlcjUwOTQxMDc0","login":"AmaduKamara","name":"Amadu Kamara","url":"https://github.com/AmaduKamara","avatarUrl":"https://avatars.githubusercontent.com/u/50941074?s=80&v=4","followers":111,"publicRepos":183,"location":"Freetown, Sierra Leone.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"MDQ6VXNlcjc3MzA2MzU0","login":"tayyibGbondo","name":"Tayyib Gbondo","url":"https://github.com/tayyibGbondo","avatarUrl":"https://avatars.githubusercontent.com/u/77306354?s=80&v=4","followers":93,"publicRepos":40,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":5,"id":"MDQ6VXNlcjI2NTA1ODU3","login":"larrybah","name":"Larry Bah","url":"https://github.com/larrybah","avatarUrl":"https://avatars.githubusercontent.com/u/26505857?s=80&v=4","followers":89,"publicRepos":7,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":6,"id":"MDQ6VXNlcjE2MDY5","login":"aempirei","name":"Christopher Abad","url":"https://github.com/aempirei","avatarUrl":"https://avatars.githubusercontent.com/u/16069?s=80&v=4","followers":69,"publicRepos":44,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -832,8 +832,8 @@
   {"rank":823,"id":"U_kgDOBusJNg","login":"Yussifsam131870","name":"Yussif Sam","url":"https://github.com/Yussifsam131870","avatarUrl":"https://avatars.githubusercontent.com/u/116066614?s=80&v=4","followers":0,"publicRepos":0,"location":"Kenema city, eastern Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":824,"id":"U_kgDOEQw3Iw","login":"Zlynq","name":"ZLYNQ (SL) LIMITED","url":"https://github.com/Zlynq","avatarUrl":"https://avatars.githubusercontent.com/u/286013219?s=80&v=4","followers":0,"publicRepos":0,"location":"30 Cockle Bay Road, Off Aberdeen Road Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "0d14e4cdad6404d6",
-"updatedAt": "2026-12-17T00:46:01.112Z",
+"contentHash": "03384150f223b5b9",
+"updatedAt": "2026-12-17T01:22:25.471Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T00:46:01.112Z"
+"generatedAt": "2026-12-17T01:22:25.471Z"
 }

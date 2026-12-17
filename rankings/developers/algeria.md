@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,8 +774,8 @@
 | 140 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **118** | 19 | <sub>Algeria</sub> |
 | 141 | [Mino](https://github.com/wanderman0) <sub>&#64;wanderman0</sub> | **118** | 1 | <sub>Algeria 🇩🇿</sub> |
 | 142 | [ilies ouldmenouer](https://github.com/ilies-space) <sub>&#64;ilies-space</sub> | **116** | 100 | <sub>algeria</sub> |
-| 143 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **114** | 194 | <sub>Algiers, Algeria</sub> |
-| 144 | [Yasser Null](https://github.com/YasserNull) <sub>&#64;YasserNull</sub> | **114** | 20 | <sub>Algeria</sub> |
+| 143 | [Yasser Null](https://github.com/YasserNull) <sub>&#64;YasserNull</sub> | **114** | 20 | <sub>Algeria</sub> |
+| 144 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **113** | 194 | <sub>Algiers, Algeria</sub> |
 | 145 | [Sami Mazouz](https://github.com/SychO9) <sub>&#64;SychO9</sub> | **113** | 62 | <sub>Algeria</sub> |
 | 146 | [Syphax Ait oubelli](https://github.com/syphh) <sub>&#64;syphh</sub> | **113** | 17 | <sub>Algiers</sub> |
 | 147 | [Khalil Stark](https://github.com/KhaliLounis) <sub>&#64;KhaliLounis</sub> | **111** | 12 | <sub>Algeria</sub> |

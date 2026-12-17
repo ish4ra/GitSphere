@@ -339,38 +339,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nuxt-hetzner"><b>Eckhardt-D/nuxt-hetzner</b></a><br><sub>Self-hosted Nuxt on Hetzner with SST, Caddy and Cloudflare</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><img src="https://github.com/evertvorster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evertvorster/dynamic-power-daemon"><b>evertvorster/dynamic-power-daemon</b></a><br><sub>Power daemon that varies system performance level with load.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Catalog-Ruby-Group-Capstone"><b>Lucas-Erkana/Catalog-Ruby-Group-Capstone</b></a><br><sub>A console Ruby application built with a team of three. It allows users to store musics, books, and games and the data i…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/sapper-firebase-starter"><b>Eckhardt-D/sapper-firebase-starter</b></a><br><sub>A base template for the Sapper SSR framework in conjunction with Firebase Functions and Hosting</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Tasty-Bites"><b>Lucas-Erkana/Tasty-Bites</b></a><br><sub>Tasty Bites: Organize, Create, and Share Recipes with Ease! Save, track, and manage your recipes, ingredients, and inve…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nuxt-hetzner"><b>Eckhardt-D/nuxt-hetzner</b></a><br><sub>Self-hosted Nuxt on Hetzner with SST, Caddy and Cloudflare</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 219 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
-| TypeScript | 16 | ██████▊ | 220 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
+| TypeScript | 16 | ██████▊ | 219 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
 | Python | 13 | █████▌ | 578 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 12 | █████ | 92 | #37 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 9 | ███▊ | 240 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |

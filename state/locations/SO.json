@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T11:09:58.572Z",
 "terms": {"count":99,"fingerprint":"99:b17c3f7e"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Somalia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T05:35:00Z","2022-02-09T20:22:29Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:34:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:09:58.572Z","stats":{"splits":29,"leaves":28,"pages":61}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":61,"accounts":1872},
-"updatedAt": "2026-11-24T11:09:58.572Z"
+"stats": {"requests":96,"pages":67,"accounts":2101},
+"updatedAt": "2026-12-17T01:01:35.612Z"
 }

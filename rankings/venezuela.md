@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/druxorey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/druxorey/startpage"><b>druxorey/startpage</b></a><br><sub>A minimalist startpage designed for quick access to your favorite websites.</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">23</td>
 <td>CSS</td>
 </tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/slurpcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slurpcode/slurp"><b>slurpcode/slurp</b></a><br><sub>🤓 😎</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C | 5 | ██▉ | 1.5k | #7 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
-| CSS | 4 | ██▎ | 874 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
+| CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Shell | 4 | ██▎ | 499 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
 | Kotlin | 2 | █▏ | 746 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |

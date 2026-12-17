@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/saiyam1814"><img src="https://avatars.githubusercontent.com/u/8190114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiyam1814"><b>Saiyam Pathak</b></a><br><sub>&#64;saiyam1814 · 1,300 followers</sub></td>
+<td><a href="https://github.com/saiyam1814"><img src="https://avatars.githubusercontent.com/u/8190114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiyam1814"><b>Saiyam Pathak</b></a><br><sub>&#64;saiyam1814 · 1,299 followers</sub></td>
 <td align="right"><b>1,495</b></td>
 <td align="right">1,063</td>
 <td align="right">246</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Thirumurugan7"><img src="https://avatars.githubusercontent.com/u/67679146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thirumurugan7"><b>S.THIRUMURUGAN</b></a><br><sub>&#64;Thirumurugan7 · 114 followers</sub></td>
+<td><a href="https://github.com/Thirumurugan7"><img src="https://avatars.githubusercontent.com/u/67679146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thirumurugan7"><b>S.THIRUMURUGAN</b></a><br><sub>&#64;Thirumurugan7 · 113 followers</sub></td>
 <td align="right"><b>835</b></td>
 <td align="right">724</td>
 <td align="right">39</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/surajsahani"><img src="https://avatars.githubusercontent.com/u/22853459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surajsahani"><b>Suraj Sahani</b></a><br><sub>&#64;surajsahani · 114 followers</sub></td>
+<td><a href="https://github.com/surajsahani"><img src="https://avatars.githubusercontent.com/u/22853459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surajsahani"><b>Suraj Sahani</b></a><br><sub>&#64;surajsahani · 112 followers</sub></td>
 <td align="right"><b>468</b></td>
 <td align="right">405</td>
 <td align="right">19</td>
@@ -1141,7 +1141,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 267 of 2,111 discovered developers (1,844 awaiting measurement).
+- **Measured:** 267 of 2,121 discovered developers (1,854 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 184 in round 2.

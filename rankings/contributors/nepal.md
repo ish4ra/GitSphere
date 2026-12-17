@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/QaidVoid"><img src="https://avatars.githubusercontent.com/u/12017109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QaidVoid"><b>Rabindra Dhakal</b></a><br><sub>&#64;QaidVoid · 114 followers</sub></td>
+<td><a href="https://github.com/QaidVoid"><img src="https://avatars.githubusercontent.com/u/12017109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QaidVoid"><b>Rabindra Dhakal</b></a><br><sub>&#64;QaidVoid · 115 followers</sub></td>
 <td align="right"><b>10,467</b></td>
 <td align="right">9,615</td>
 <td align="right">787</td>

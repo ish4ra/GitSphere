@@ -150,24 +150,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">105</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">12</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/th8alm0y"><img src="https://avatars.githubusercontent.com/u/87685785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/th8alm0y"><b>Danya</b></a><br><sub>&#64;th8alm0y</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">6</td>
 <td><sub>Katar</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">105</td>
-<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

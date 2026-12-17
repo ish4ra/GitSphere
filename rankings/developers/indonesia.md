@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/novalagung"><img src="https://avatars.githubusercontent.com/u/982868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novalagung"><b>Noval Agung Prayogo</b></a><br><sub>&#64;novalagung</sub></td>
-<td align="right"><b>2,568</b></td>
-<td align="right">59</td>
-<td><sub>Malang, Indonesia</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/mazipan"><img src="https://avatars.githubusercontent.com/u/7221389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazipan"><b>Irfan Maulana</b></a><br><sub>&#64;mazipan</sub></td>
 <td align="right"><b>2,567</b></td>
 <td align="right">135</td>
 <td><sub>Jakarta, Indonesia</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/novalagung"><img src="https://avatars.githubusercontent.com/u/982868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novalagung"><b>Noval Agung Prayogo</b></a><br><sub>&#64;novalagung</sub></td>
+<td align="right"><b>2,567</b></td>
+<td align="right">59</td>
+<td><sub>Malang, Indonesia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/didinj"><img src="https://avatars.githubusercontent.com/u/1654495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didinj"><b>Didin Jamaludin</b></a><br><sub>&#64;didinj</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">454</td>
 <td><sub>Indonesia</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Alvalen Shafel](https://github.com/Alvalens) <sub>&#64;Alvalens</sub> | **568** | 67 | <sub>Indonesia</sub> |
 | 106 | [Septiawan Aji Pradana](https://github.com/SeptiawanAjiP) <sub>&#64;SeptiawanAjiP</sub> | **567** | 80 | <sub>Indonesia</sub> |
 | 107 | [Pratama Nur Wijaya](https://github.com/pratamawijaya) <sub>&#64;pratamawijaya</sub> | **565** | 375 | <sub>Yogyakarta</sub> |
-| 108 | [Gading Nasution](https://github.com/gadingnst) <sub>&#64;gadingnst</sub> | **564** | 106 | <sub>Palembang, Indonesia</sub> |
+| 108 | [Gading Nasution](https://github.com/gadingnst) <sub>&#64;gadingnst</sub> | **565** | 106 | <sub>Palembang, Indonesia</sub> |
 | 109 | [Dimas Maulana Dwi Saputra](https://github.com/dimasmds) <sub>&#64;dimasmds</sub> | **561** | 93 | <sub>Bandung</sub> |
 | 110 | [Yudhi Armyndharis](https://github.com/rmyndharis) <sub>&#64;rmyndharis</sub> | **561** | 19 | <sub>Batam, Indonesia</sub> |
 | 111 | [Gede Lumbung](https://github.com/gedelumbung) <sub>&#64;gedelumbung</sub> | **554** | 202 | <sub>Denpasar</sub> |
@@ -758,7 +758,7 @@
 | 124 | [Sandikha Rahardi](https://github.com/kuldii) <sub>&#64;kuldii</sub> | **511** | 84 | <sub>Indonesia</sub> |
 | 125 | [Elvira Firmansyah](https://github.com/elvirafimansyah) <sub>&#64;elvirafimansyah</sub> | **511** | 26 | <sub>Indonesia</sub> |
 | 126 | [Nurutomo](https://github.com/Nurutomo) <sub>&#64;Nurutomo</sub> | **510** | 51 | <sub>Mojokerto, Indonesia</sub> |
-| 127 | [Ayra Hikari](https://github.com/AyraHikari) <sub>&#64;AyraHikari</sub> | **505** | 137 | <sub>Indonesia</sub> |
+| 127 | [Ayra Hikari](https://github.com/AyraHikari) <sub>&#64;AyraHikari</sub> | **506** | 137 | <sub>Indonesia</sub> |
 | 128 | [Go Frendi Gunawan](https://github.com/goFrendiAsgard) <sub>&#64;goFrendiAsgard</sub> | **500** | 207 | <sub>Malang, East Java, Indonesia</sub> |
 | 129 | [Yusuf Abdulah Jamil](https://github.com/YusufAbdulah) <sub>&#64;YusufAbdulah</sub> | **500** | 6 | <sub>Indonesia</sub> |
 | 130 | [Zeibytes](https://github.com/Zeibytes) <sub>&#64;Zeibytes</sub> | **499** | 10 | <sub>South Jakarta, Indonesia</sub> |
@@ -1672,7 +1672,7 @@
 | Surabaya | 27 | █▌ | #33 <a href="https://github.com/wahyudesu">&#64;wahyudesu</a> |
 | Bali | 19 | █▏ | #14 <a href="https://github.com/Melvynx">&#64;Melvynx</a> |
 | Bogor | 16 | ▉ | #39 <a href="https://github.com/nauvalazhar">&#64;nauvalazhar</a> |
-| Malang | 14 | ▊ | #8 <a href="https://github.com/novalagung">&#64;novalagung</a> |
+| Malang | 14 | ▊ | #9 <a href="https://github.com/novalagung">&#64;novalagung</a> |
 | Semarang | 13 | ▊ | #73 <a href="https://github.com/kumpulanremaja">&#64;kumpulanremaja</a> |
 | Bekasi | 12 | ▋ | #67 <a href="https://github.com/fauzan1892">&#64;fauzan1892</a> |
 | Medan | 10 | ▋ | #197 <a href="https://github.com/CoderJava">&#64;CoderJava</a> |

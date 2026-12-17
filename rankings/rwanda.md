@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/API-Imperfect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/API-Imperfect/nextgenbank-fastapi"><b>API-Imperfect/nextgenbank-fastapi</b></a><br><sub>A fully featured banking API built with FastAPI,Docker,Celery,Redis,RabbitMQ with an AI/ML transaction analysis and fra…</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
@@ -735,7 +735,7 @@
 | TypeScript | 28 | ████████ | 2.2k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
 | JavaScript | 23 | ██████▋ | 519 | #30 <a href="https://github.com/SauveJeanLuc/coffee-tasks">SauveJeanLuc/coffee-tasks</a> |
 | Dart | 11 | ███▏ | 1.8k | #2 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
-| Python | 11 | ███▏ | 461 | #13 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
+| Python | 11 | ███▏ | 460 | #13 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
 | Kotlin | 4 | █▏ | 203 | #15 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | No language detected | 3 | ▉ | 235 | #9 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | C++ | 3 | ▉ | 103 | #22 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |

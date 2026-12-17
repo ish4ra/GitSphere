@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;250 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;249 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TK.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/duboviy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duboviy/algoholic"><b>duboviy/algoholic</b></a><br><sub>:game&#95;die: A sandbox for trying out algorithms from the coursera Princeton and Stanford courses, leetcode and codility</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
@@ -333,7 +333,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 182 | #1 <a href="https://github.com/duboviy/minicache">duboviy/minicache</a> |
+| Python | 16 | ████████ | 181 | #1 <a href="https://github.com/duboviy/minicache">duboviy/minicache</a> |
 | No language detected | 10 | █████ | 2 | #23 <a href="https://github.com/duboviy/py_guidelines">duboviy/py&#95;guidelines</a> |
 | HTML | 3 | █▌ | 1 | #26 <a href="https://github.com/DaczoDenes/uStupid">DaczoDenes/uStupid</a> |
 | C | 2 | █ | 27 | #5 <a href="https://github.com/duboviy/low_level_programming">duboviy/low&#95;level&#95;programming</a> |

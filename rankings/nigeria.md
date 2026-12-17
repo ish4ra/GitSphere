@@ -718,8 +718,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/envii"><b>xt42io/envii</b></a><br><sub>Backup and restore environment variables across machines in seconds</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">13</td>
+<td align="right"><b>173</b></td>
+<td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -757,7 +757,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 173 stars; 150 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

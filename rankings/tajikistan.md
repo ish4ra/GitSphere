@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Bookkeeping"><b>abdullokhonz/Bookkeeping</b></a><br><sub>📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 212 | #6 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| C# | 14 | █████▍ | 179 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
+| C# | 14 | █████▍ | 180 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Go | 14 | █████▍ | 179 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | Python | 10 | ███▊ | 429 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | CSS | 7 | ██▋ | 56 | #29 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
-- **Location discovery:** term 11 of 97 in round 1.
+- **Location discovery:** term 14 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

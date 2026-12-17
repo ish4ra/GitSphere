@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/peterp"><img src="https://avatars.githubusercontent.com/u/44849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterp"><b>Peter Pistorius</b></a><br><sub>&#64;peterp</sub></td>
-<td align="right"><b>636</b></td>
+<td align="right"><b>635</b></td>
 <td align="right">43</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -819,16 +819,16 @@
 | 185 | [Martin Kruger](https://github.com/martink-rsa) <sub>&#64;martink-rsa</sub> | **117** | 107 | <sub>Cape Town, South Africa</sub> |
 | 186 | [Dirk Brand](https://github.com/dirkbrnd) <sub>&#64;dirkbrnd</sub> | **117** | 7 | <sub>Stellenbosch, South Africa</sub> |
 | 187 | [Matthew Baas](https://github.com/RF5) <sub>&#64;RF5</sub> | **116** | 22 | <sub>Western Cape, South Africa</sub> |
-| 188 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **116** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
-| 189 | [Thabang Mposula](https://github.com/iarxii) <sub>&#64;iarxii</sub> | **115** | 114 | <sub>Johannesburg, South Africa</sub> |
-| 190 | [Marco Carreira](https://github.com/MarcoVCarreira) <sub>&#64;MarcoVCarreira</sub> | **115** | 13 | <sub>Cape Town South Africa</sub> |
-| 191 | [Michael E.](https://github.com/okmich) <sub>&#64;okmich</sub> | **114** | 52 | <sub>Johannesburg, South Africa</sub> |
-| 192 | [Johann Kellerman](https://github.com/kellerza) <sub>&#64;kellerza</sub> | **114** | 43 | <sub>South Africa</sub> |
-| 193 | [Charlie Smith](https://github.com/Moopinger) <sub>&#64;Moopinger</sub> | **114** | 10 | <sub>South Africa</sub> |
-| 194 | [Rehan van der Merwe](https://github.com/rehanvdm) <sub>&#64;rehanvdm</sub> | **113** | 63 | <sub>South Africa</sub> |
-| 195 | [Margaret Thomas](https://github.com/MargaretThomas) <sub>&#64;MargaretThomas</sub> | **113** | 16 | <sub>Cape Town</sub> |
-| 196 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **113** | 11 | <sub>South Africa, Rustenburg</sub> |
-| 197 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **113** | 7 | <sub>South Africa</sub> |
+| 188 | [Johann Kellerman](https://github.com/kellerza) <sub>&#64;kellerza</sub> | **114** | 43 | <sub>South Africa</sub> |
+| 189 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **114** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
+| 190 | [Marco Carreira](https://github.com/MarcoVCarreira) <sub>&#64;MarcoVCarreira</sub> | **114** | 13 | <sub>Cape Town South Africa</sub> |
+| 191 | [Thabang Mposula](https://github.com/iarxii) <sub>&#64;iarxii</sub> | **113** | 115 | <sub>Johannesburg, South Africa</sub> |
+| 192 | [Rehan van der Merwe](https://github.com/rehanvdm) <sub>&#64;rehanvdm</sub> | **113** | 63 | <sub>South Africa</sub> |
+| 193 | [Michael E.](https://github.com/okmich) <sub>&#64;okmich</sub> | **113** | 52 | <sub>Johannesburg, South Africa</sub> |
+| 194 | [Charlie Smith](https://github.com/Moopinger) <sub>&#64;Moopinger</sub> | **113** | 10 | <sub>South Africa</sub> |
+| 195 | [Margaret Thomas](https://github.com/MargaretThomas) <sub>&#64;MargaretThomas</sub> | **112** | 16 | <sub>Cape Town</sub> |
+| 196 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **112** | 11 | <sub>South Africa, Rustenburg</sub> |
+| 197 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **112** | 7 | <sub>South Africa</sub> |
 | 198 | [Rashaad Essop](https://github.com/skopp) <sub>&#64;skopp</sub> | **111** | 839 | <sub>Johannesburg, South Africa</sub> |
 | 199 | [Simanga Mchunu](https://github.com/Simacoder) <sub>&#64;Simacoder</sub> | **111** | 198 | <sub>Soweto</sub> |
 | 200 | [Alexander Oloo](https://github.com/alekcz) <sub>&#64;alekcz</sub> | **110** | 81 | <sub>Pretoria, Gauteng, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,711 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 1,745 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

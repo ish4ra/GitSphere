@@ -199,7 +199,7 @@
   {"rank":190,"id":"U_kgDOBn2spg","login":"RozRodrigues","name":"Roz Rodrigues","url":"https://github.com/RozRodrigues","avatarUrl":"https://avatars.githubusercontent.com/u/108899494?s=80&v=4","followers":2,"publicRepos":2,"location":"Praia, Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":191,"id":"U_kgDOEi1BFw","login":"simonedelgadoo","name":"Simone Delgado","url":"https://github.com/simonedelgadoo","avatarUrl":"https://avatars.githubusercontent.com/u/304955671?s=80&v=4","followers":2,"publicRepos":2,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":192,"id":"U_kgDOCR08FQ","login":"BrSoarez","name":"Bruno Soares","url":"https://github.com/BrSoarez","avatarUrl":"https://avatars.githubusercontent.com/u/152910869?s=80&v=4","followers":2,"publicRepos":1,"location":"Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":193,"id":"U_kgDOCgxqKw","login":"Cesaire99","name":"N'GUESSAN CESAIRE KOUADIO","url":"https://github.com/Cesaire99","avatarUrl":"https://avatars.githubusercontent.com/u/168585771?s=80&v=4","followers":2,"publicRepos":1,"location":"Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
+  {"rank":193,"id":"U_kgDOCgxqKw","login":"Cesaire99","name":"N'GUESSAN CESAIRE KOUADIO","url":"https://github.com/Cesaire99","avatarUrl":"https://avatars.githubusercontent.com/u/168585771?s=80&v=4","followers":2,"publicRepos":1,"location":"Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":194,"id":"MDQ6VXNlcjM3MTU1NDY1","login":"edmilsonedy","name":"Edmilson Tavares","url":"https://github.com/edmilsonedy","avatarUrl":"https://avatars.githubusercontent.com/u/37155465?s=80&v=4","followers":2,"publicRepos":1,"location":"Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":195,"id":"MDQ6VXNlcjU4NDM1MTAx","login":"KeltonSS","name":"Kelton Cabral","url":"https://github.com/KeltonSS","avatarUrl":"https://avatars.githubusercontent.com/u/58435101?s=80&v=4","followers":2,"publicRepos":1,"location":"Cabo Verde - Praia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":196,"id":"MDQ6VXNlcjg4MTQwMTE4","login":"mendes32","name":"Ricardo Mendes","url":"https://github.com/mendes32","avatarUrl":"https://avatars.githubusercontent.com/u/88140118?s=80&v=4","followers":2,"publicRepos":1,"location":"Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
@@ -450,8 +450,8 @@
   {"rank":441,"id":"U_kgDOBomV4A","login":"yamandoualexander","name":null,"url":"https://github.com/yamandoualexander","avatarUrl":"https://avatars.githubusercontent.com/u/109680096?s=80&v=4","followers":0,"publicRepos":0,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":442,"id":"U_kgDODLoG2A","login":"YoungTAi1975","name":"Young T-Ai","url":"https://github.com/YoungTAi1975","avatarUrl":"https://avatars.githubusercontent.com/u/213518040?s=80&v=4","followers":0,"publicRepos":0,"location":"Praia - Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "ed292c22a69fc093",
-"updatedAt": "2026-12-17T00:46:01.112Z",
+"contentHash": "5dbd6afe11a1431a",
+"updatedAt": "2026-12-17T01:22:25.471Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T00:46:01.112Z"
+"generatedAt": "2026-12-17T01:22:25.471Z"
 }

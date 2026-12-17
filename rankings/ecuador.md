@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/AppManager-GUI"><b>BlassGO/AppManager-GUI</b></a><br><sub>A multiplatform tool using ADB to effortlessly manage Android apps: extract icons, view app info, debloat, reinstall, a…</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/santiyounger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santiyounger/Wasp-Obsidian-Theme"><b>santiyounger/Wasp-Obsidian-Theme</b></a><br><sub>Obsidian.md Theme</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>

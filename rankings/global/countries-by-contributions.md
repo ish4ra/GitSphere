@@ -27,10 +27,10 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 6 | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> | ███▉ | 3.1M | 671k | **628k** |
 | 7 | 🇨🇳 <a href="../contributors/china.md">China</a> | ███▉ | 5.3M | 1.2M | **615k** |
 | 8 | 🇰🇷 <a href="../contributors/south-korea.md">South Korea</a> | ███▎ | 964k | 151k | **527k** |
-| 9 | 🇱🇰 <a href="../contributors/sri-lanka.md">Sri Lanka</a> | ███▎ | 89k | 52k | **527k** |
-| 10 | 🇫🇷 <a href="../contributors/france.md">France</a> | ███▎ | 1.9M | 335k | **522k** |
-| 11 | 🇦🇺 <a href="../contributors/australia.md">Australia</a> | ███▎ | 1.4M | 254k | **521k** |
-| 12 | 🇩🇪 <a href="../contributors/germany.md">Germany</a> | ███▏ | 2.9M | 434k | **510k** |
+| 9 | 🇱🇰 <a href="../contributors/sri-lanka.md">Sri Lanka</a> | ███▎ | 89k | 53k | **527k** |
+| 10 | 🇦🇺 <a href="../contributors/australia.md">Australia</a> | ███▎ | 1.4M | 254k | **524k** |
+| 11 | 🇫🇷 <a href="../contributors/france.md">France</a> | ███▎ | 1.9M | 335k | **522k** |
+| 12 | 🇩🇪 <a href="../contributors/germany.md">Germany</a> | ███▏ | 2.9M | 434k | **512k** |
 | 13 | 🇩🇰 <a href="../contributors/denmark.md">Denmark</a> | ███ | 390k | 119k | **484k** |
 | 14 | 🇹🇼 <a href="../contributors/taiwan.md">Taiwan</a> | ███ | 875k | 140k | **476k** |
 | 15 | 🇵🇹 <a href="../contributors/portugal.md">Portugal</a> | ██▉ | 310k | 153k | **466k** |
@@ -147,8 +147,8 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 126 | 🇦🇫 <a href="../contributors/afghanistan.md">Afghanistan</a> | ▎ | 15k | 14k | **41k** |
 | 127 | 🇲🇼 <a href="../contributors/malawi.md">Malawi</a> | ▎ | 2.0k | 14k | **40k** |
 | 128 | 🇧🇫 <a href="../contributors/burkina-faso.md">Burkina Faso</a> | ▎ | 3.5k | 3.4k | **40k** |
-| 129 | 🇭🇳 <a href="../contributors/honduras.md">Honduras</a> | ▎ | 4.7k | 6.4k | **39k** |
-| 130 | 🇨🇩 <a href="../contributors/dr-congo.md">DR Congo</a> | ▎ | 3.2k | 7.2k | **39k** |
+| 129 | 🇨🇩 <a href="../contributors/dr-congo.md">DR Congo</a> | ▎ | 3.2k | 7.2k | **39k** |
+| 130 | 🇭🇳 <a href="../contributors/honduras.md">Honduras</a> | ▎ | 4.7k | 6.4k | **39k** |
 | 131 | 🇦🇴 <a href="../contributors/angola.md">Angola</a> | ▎ | 8.6k | 12k | **38k** |
 | 132 | 🇸🇾 <a href="../contributors/syria.md">Syria</a> | ▎ | 11k | 8.4k | **38k** |
 | 133 | 🇨🇬 <a href="../contributors/republic-of-the-congo.md">Republic of the Congo</a> | ▎ | 1.8k | 2.4k | **38k** |
@@ -194,7 +194,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 173 | 🇬🇲 <a href="../contributors/gambia.md">Gambia</a> | ▏ | 417 | 1.1k | **14k** |
 | 174 | 🇰🇵 <a href="../contributors/north-korea.md">North Korea</a> | ▏ | 11k | 1.7k | **13k** |
 | 175 | 🇰🇾 <a href="../contributors/cayman-islands.md">Cayman Islands</a> | ▏ | 13k | 1.3k | **13k** |
-| 176 | 🇧🇿 <a href="../contributors/belize.md">Belize</a> | ▏ | 792 | 635 | **13k** |
+| 176 | 🇧🇿 <a href="../contributors/belize.md">Belize</a> | ▏ | 792 | 636 | **13k** |
 | 177 | 🇱🇮 <a href="../contributors/liechtenstein.md">Liechtenstein</a> | ▏ | 8.0k | 1.4k | **12k** |
 | 178 | 🇹🇱 <a href="../contributors/timor-leste.md">Timor-Leste</a> | ▏ | 492 | 392 | **12k** |
 | 179 | 🇵🇫 <a href="../contributors/french-polynesia.md">French Polynesia</a> | ▏ | 1.8k | 781 | **11k** |
@@ -204,7 +204,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 183 | 🇲🇨 <a href="../contributors/monaco.md">Monaco</a> | ▏ | 2.4k | 952 | **10.0k** |
 | 184 | 🇸🇿 <a href="../contributors/eswatini.md">Eswatini</a> | ▏ | 277 | 812 | **9.7k** |
 | 185 | 🇫🇯 <a href="../contributors/fiji.md">Fiji</a> | ▏ | 2.8k | 1.9k | **9.7k** |
-| 186 | 🇬🇾 <a href="../contributors/guyana.md">Guyana</a> | ▏ | 1.5k | 5.1k | **8.5k** |
+| 186 | 🇬🇾 <a href="../contributors/guyana.md">Guyana</a> | ▏ | 1.5k | 5.2k | **8.6k** |
 | 187 | 🇫🇲 <a href="../contributors/micronesia.md">Micronesia</a> | ▏ | 185 | 86 | **8.3k** |
 | 188 | 🇱🇸 <a href="../contributors/lesotho.md">Lesotho</a> | ▏ | 583 | 1.4k | **7.9k** |
 | 189 | 🇹🇩 <a href="../contributors/chad.md">Chad</a> | ▏ | 1.4k | 928 | **7.7k** |
@@ -221,9 +221,9 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 200 | 🇩🇲 <a href="../contributors/dominica.md">Dominica</a> | ▏ | 135 | 87 | **2.7k** |
 | 201 | 🇦🇼 <a href="../contributors/aruba.md">Aruba</a> | ▏ | 324 | 241 | **2.5k** |
 | 202 | 🇼🇸 <a href="../contributors/samoa.md">Samoa</a> | ▏ | 79 | 106 | **2.5k** |
-| 203 | 🇻🇦 <a href="../contributors/vatican-city.md">Vatican City</a> | ▏ | 440 | 328 | **2.5k** |
+| 203 | 🇻🇦 <a href="../contributors/vatican-city.md">Vatican City</a> | ▏ | 441 | 328 | **2.5k** |
 | 204 | 🇸🇭 <a href="../contributors/st-helena.md">St. Helena</a> | ▏ | 131 | 97 | **2.5k** |
-| 205 | 🇨🇽 <a href="../contributors/christmas-island.md">Christmas Island</a> | ▏ | 2.8k | 258 | **2.0k** |
+| 205 | 🇨🇽 <a href="../contributors/christmas-island.md">Christmas Island</a> | ▏ | 3.0k | 258 | **2.0k** |
 | 206 | 🇲🇭 <a href="../contributors/marshall-islands.md">Marshall Islands</a> | ▏ | 8.1k | 2.2k | **2.0k** |
 | 207 | 🇹🇴 <a href="../contributors/tonga.md">Tonga</a> | ▏ | 1.2k | 245 | **2.0k** |
 | 208 | 🇬🇫 <a href="../contributors/french-guiana.md">French Guiana</a> | ▏ | 3.4k | 1.0k | **1.8k** |
@@ -268,7 +268,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 247 | 🇵🇲 <a href="../contributors/st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> | ▏ | — | — | **44** |
 | 248 | 🇼🇫 <a href="../contributors/wallis-futuna.md">Wallis &amp; Futuna</a> | ▏ | 2 | 13 | **8** |
 | 249 | 🇨🇨 <a href="../contributors/cocos-keeling-islands.md">Cocos (Keeling) Islands</a> | ▏ | 33 | 147 | **5** |
-| 250 | 🇹🇰 <a href="../contributors/tokelau.md">Tokelau</a> | ▏ | 250 | 754 | **5** |
+| 250 | 🇹🇰 <a href="../contributors/tokelau.md">Tokelau</a> | ▏ | 249 | 753 | **5** |
 
 
 ---

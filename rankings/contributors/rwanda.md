@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis · 111 followers</sub></td>
+<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis · 110 followers</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">268</td>
 <td align="right">20</td>

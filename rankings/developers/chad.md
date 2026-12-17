@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 335</sub> | <a href="../contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 336</sub> | <a href="../contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>335</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>336</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TD.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–335
+### Ranks 101–336
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–335</b></summary>
+<summary><b>Ranks 251–336</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -958,23 +958,24 @@
 | 316 | [MAHAMAT](https://github.com/mahamatahmatoumar1995-cell) <sub>&#64;mahamatahmatoumar1995-cell</sub> | **0** | 0 | <sub>N&#39;DJAMENA, TCHAD</sub> |
 | 317 | [mahamatbrahimdjibrine](https://github.com/mahamatbrahimdjibrine) <sub>&#64;mahamatbrahimdjibrine</sub> | **0** | 0 | <sub>N’Djaména, Chad</sub> |
 | 318 | [Manso Empire](https://github.com/mansoempire) <sub>&#64;mansoempire</sub> | **0** | 0 | <sub>N&#39;Djamena</sub> |
-| 319 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **0** | 0 | <sub>N&#39;djamena</sub> |
-| 320 | [Modeste](https://github.com/modestebanga7) <sub>&#64;modestebanga7</sub> | **0** | 0 | <sub>Chad</sub> |
-| 321 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **0** | 0 | <sub>Chad</sub> |
-| 322 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **0** | 0 | <sub>N&#39;djamena Tchad</sub> |
-| 323 | [nedjoumedine adam idriss](https://github.com/noudjoumidrissgmail) <sub>&#64;noudjoumidrissgmail</sub> | **0** | 0 | <sub>N&#39;Djamena/Tchad</sub> |
-| 324 | [Sébastien Nodjimbadem](https://github.com/Nsebastien-cyber) <sub>&#64;Nsebastien-cyber</sub> | **0** | 0 | <sub>N&#39;Djamena</sub> |
-| 325 | [octaveOM6X](https://github.com/octaveOM6X) <sub>&#64;octaveOM6X</sub> | **0** | 0 | <sub>N&#39;Djamena, Chad</sub> |
-| 326 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **0** | 0 | <sub>Chad</sub> |
-| 327 | [Raxiar - Raxyar](https://github.com/Raxiar) <sub>&#64;Raxiar</sub> | **0** | 0 | <sub>Chad</sub> |
-| 328 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **0** | 0 | <sub>Ndjamena, Chad</sub> |
-| 329 | [Rodrigue-prodnet](https://github.com/Rodrigue-prodnet) <sub>&#64;Rodrigue-prodnet</sub> | **0** | 0 | <sub>N&#39;djamena/Farcha</sub> |
-| 330 | [sadam](https://github.com/sadamch4d) <sub>&#64;sadamch4d</sub> | **0** | 0 | <sub>chad</sub> |
-| 331 | [SakoAdama](https://github.com/SakoAdama) <sub>&#64;SakoAdama</sub> | **0** | 0 | <sub>Rivyera ciad</sub> |
-| 332 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **0** | 0 | <sub>N’Djaména/ Tchad</sub> |
-| 333 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **0** | 0 | <sub>Chad - Ndjamena</sub> |
-| 334 | [Youssouf Saleh Youssouf](https://github.com/Youssoufsalehyoussouf) <sub>&#64;Youssoufsalehyoussouf</sub> | **0** | 0 | <sub>Guinebor, Ndjamena - Tchad</sub> |
-| 335 | [Zara&#95;Saleh](https://github.com/ZaraZsa) <sub>&#64;ZaraZsa</sub> | **0** | 0 | <sub>Ndjamena, Tchad</sub> |
+| 319 | [Saleh Ishak](https://github.com/Markoreymi) <sub>&#64;Markoreymi</sub> | **0** | 0 | <sub>Moussoro</sub> |
+| 320 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **0** | 0 | <sub>N&#39;djamena</sub> |
+| 321 | [Modeste](https://github.com/modestebanga7) <sub>&#64;modestebanga7</sub> | **0** | 0 | <sub>Chad</sub> |
+| 322 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **0** | 0 | <sub>Chad</sub> |
+| 323 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **0** | 0 | <sub>N&#39;djamena Tchad</sub> |
+| 324 | [nedjoumedine adam idriss](https://github.com/noudjoumidrissgmail) <sub>&#64;noudjoumidrissgmail</sub> | **0** | 0 | <sub>N&#39;Djamena/Tchad</sub> |
+| 325 | [Sébastien Nodjimbadem](https://github.com/Nsebastien-cyber) <sub>&#64;Nsebastien-cyber</sub> | **0** | 0 | <sub>N&#39;Djamena</sub> |
+| 326 | [octaveOM6X](https://github.com/octaveOM6X) <sub>&#64;octaveOM6X</sub> | **0** | 0 | <sub>N&#39;Djamena, Chad</sub> |
+| 327 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **0** | 0 | <sub>Chad</sub> |
+| 328 | [Raxiar - Raxyar](https://github.com/Raxiar) <sub>&#64;Raxiar</sub> | **0** | 0 | <sub>Chad</sub> |
+| 329 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **0** | 0 | <sub>Ndjamena, Chad</sub> |
+| 330 | [Rodrigue-prodnet](https://github.com/Rodrigue-prodnet) <sub>&#64;Rodrigue-prodnet</sub> | **0** | 0 | <sub>N&#39;djamena/Farcha</sub> |
+| 331 | [sadam](https://github.com/sadamch4d) <sub>&#64;sadamch4d</sub> | **0** | 0 | <sub>chad</sub> |
+| 332 | [SakoAdama](https://github.com/SakoAdama) <sub>&#64;SakoAdama</sub> | **0** | 0 | <sub>Rivyera ciad</sub> |
+| 333 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **0** | 0 | <sub>N’Djaména/ Tchad</sub> |
+| 334 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **0** | 0 | <sub>Chad - Ndjamena</sub> |
+| 335 | [Youssouf Saleh Youssouf](https://github.com/Youssoufsalehyoussouf) <sub>&#64;Youssoufsalehyoussouf</sub> | **0** | 0 | <sub>Guinebor, Ndjamena - Tchad</sub> |
+| 336 | [Zara&#95;Saleh](https://github.com/ZaraZsa) <sub>&#64;ZaraZsa</sub> | **0** | 0 | <sub>Ndjamena, Tchad</sub> |
 
 </details>
 
@@ -1004,8 +1005,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 335 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 41 of 74 in round 1.
+- Organizations are excluded. 336 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 44 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

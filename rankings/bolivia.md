@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/ron86i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ron86i/go-siat"><b>ron86i/go-siat</b></a><br><sub>Go SDK for integration with the Integrated Tax Administration System (SIAT).</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">30</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/cmp-dotenv"><b>SergioRibera/cmp-dotenv</b></a><br><sub>cmp import and use all environment variables from .env.&#42; and system</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">1</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/ron86i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ron86i/go-siat"><b>ron86i/go-siat</b></a><br><sub>Go SDK for integration with the Integrated Tax Administration System (SIAT).</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">29</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/L4bsForAndroid"><b>Snifer/L4bsForAndroid</b></a><br><sub>Repositorio de APK para Hacking y Seguridad</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">25</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/virtual_joystick"><b>SergioRibera/virtual&#95;joystick</b></a><br><sub>Bevy virtual Joystick for mobile games (Works with mouse on desktop)</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">24</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/L4bsForAndroid"><b>Snifer/L4bsForAndroid</b></a><br><sub>Repositorio de APK para Hacking y Seguridad</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">24</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -745,7 +745,7 @@
 | Jupyter Notebook | 3 | █ | 88 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | Ruby | 2 | ▋ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
 | C++ | 2 | ▋ | 548 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
-| Go | 2 | ▋ | 147 | #20 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
+| Go | 2 | ▋ | 149 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
 | C# | 2 | ▋ | 95 | #26 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Shell | 2 | ▋ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▋ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |

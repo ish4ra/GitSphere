@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/dbriceno10"><img src="https://avatars.githubusercontent.com/u/77646379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbriceno10"><b>Daniel Briceño</b></a><br><sub>&#64;dbriceno10</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">89</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/MoonJeWoong"><img src="https://avatars.githubusercontent.com/u/31722737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonJeWoong"><b>hiiro</b></a><br><sub>&#64;MoonJeWoong</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">47</td>
 <td><sub>Hanyang Univ (ERICA). CSE</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/dbriceno10"><img src="https://avatars.githubusercontent.com/u/77646379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbriceno10"><b>Daniel Briceño</b></a><br><sub>&#64;dbriceno10</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">89</td>
+<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/joenpaco"><img src="https://avatars.githubusercontent.com/u/14839666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenpaco"><b>Jose Parico</b></a><br><sub>&#64;joenpaco</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">31</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/eriker75"><img src="https://avatars.githubusercontent.com/u/67813946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eriker75"><b>Eribert Marquez</b></a><br><sub>&#64;eriker75</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">237</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
@@ -824,13 +824,13 @@
 | 190 | [Miguel Palazzo](https://github.com/miguelpalazzo) <sub>&#64;miguelpalazzo</sub> | **41** | 1 | <sub>Caracas, Venezuela</sub> |
 | 191 | [Mario Grieco](https://github.com/mariogrieco) <sub>&#64;mariogrieco</sub> | **40** | 192 | <sub>San Cristóbal, Táchira, Venezue…</sub> |
 | 192 | [Angel Rodríguez](https://github.com/angel-rs) <sub>&#64;angel-rs</sub> | **40** | 52 | <sub>Venezuela</sub> |
-| 193 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **40** | 44 | <sub>Caracas-Venezuela</sub> |
-| 194 | [Anthony Hurtado](https://github.com/anhurtadop) <sub>&#64;anhurtadop</sub> | **40** | 10 | <sub>Venezuela</sub> |
-| 195 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **40** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
-| 196 | [Ehiber Graterol](https://github.com/ehiber) <sub>&#64;ehiber</sub> | **39** | 113 | <sub>Venezuela</sub> |
-| 197 | [Jose Andres](https://github.com/andresjosehr) <sub>&#64;andresjosehr</sub> | **39** | 87 | <sub>Maturin - Venezuela</sub> |
-| 198 | [Alejandro Lopez](https://github.com/alejandro0619) <sub>&#64;alejandro0619</sub> | **39** | 46 | <sub>Maracaibo, Venezuela</sub> |
-| 199 | [Gabriel De Andrade](https://github.com/gabrielelpidio) <sub>&#64;gabrielelpidio</sub> | **39** | 46 | <sub>Aragua, Venezuela</sub> |
+| 193 | [Gabriel De Andrade](https://github.com/gabrielelpidio) <sub>&#64;gabrielelpidio</sub> | **40** | 46 | <sub>Aragua, Venezuela</sub> |
+| 194 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **40** | 44 | <sub>Caracas-Venezuela</sub> |
+| 195 | [Anthony Hurtado](https://github.com/anhurtadop) <sub>&#64;anhurtadop</sub> | **40** | 10 | <sub>Venezuela</sub> |
+| 196 | [Luis André Mendoza Colmenares](https://github.com/AnDev2804) <sub>&#64;AnDev2804</sub> | **40** | 4 | <sub>Venezuela, Miranda, San Antonio…</sub> |
+| 197 | [Ehiber Graterol](https://github.com/ehiber) <sub>&#64;ehiber</sub> | **39** | 113 | <sub>Venezuela</sub> |
+| 198 | [Jose Andres](https://github.com/andresjosehr) <sub>&#64;andresjosehr</sub> | **39** | 87 | <sub>Maturin - Venezuela</sub> |
+| 199 | [Alejandro Lopez](https://github.com/alejandro0619) <sub>&#64;alejandro0619</sub> | **39** | 46 | <sub>Maracaibo, Venezuela</sub> |
 | 200 | [Jonathan Araul](https://github.com/jonathanaraul) <sub>&#64;jonathanaraul</sub> | **39** | 31 | <sub>Venezuela</sub> |
 | 201 | [Luis Monsalve](https://github.com/TheElegantCoding) <sub>&#64;TheElegantCoding</sub> | **39** | 25 | <sub>Venezuela</sub> |
 | 202 | [Jhon](https://github.com/ESTRIN217) <sub>&#64;ESTRIN217</sub> | **39** | 7 | <sub>Venezuela</sub> |
@@ -1680,7 +1680,7 @@
 | Merida | 4 | ▎ | #56 <a href="https://github.com/davidhdz">&#64;davidhdz</a> |
 | Táchira | 4 | ▎ | #70 <a href="https://github.com/edwinvrgs">&#64;edwinvrgs</a> |
 | Nueva Esparta | 4 | ▎ | #111 <a href="https://github.com/iriojose">&#64;iriojose</a> |
-| Aragua | 4 | ▎ | #199 <a href="https://github.com/gabrielelpidio">&#64;gabrielelpidio</a> |
+| Aragua | 4 | ▎ | #193 <a href="https://github.com/gabrielelpidio">&#64;gabrielelpidio</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,670 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,729 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

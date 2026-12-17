@@ -768,11 +768,11 @@
 | 134 | [Osama Ali](https://github.com/osamahfarhan) <sub>&#64;osamahfarhan</sub> | **28** | 15 | <sub>Yemen - Taiz</sub> |
 | 135 | [Wael Hadi](https://github.com/w5wa) <sub>&#64;w5wa</sub> | **27** | 153 | <sub>Yemen</sub> |
 | 136 | [OND](https://github.com/OND10) <sub>&#64;OND10</sub> | **27** | 48 | <sub>Sana&#39;a, Yemen</sub> |
-| 137 | [Mohammed Hameed](https://github.com/MohameedHameed) <sub>&#64;MohameedHameed</sub> | **27** | 27 | <sub>Yemen</sub> |
-| 138 | [Mr.Error&#95;Ali](https://github.com/Al-Akwaa) <sub>&#64;Al-Akwaa</sub> | **27** | 7 | <sub>Yemen Sana&#39;a</sub> |
-| 139 | [NabiL Ashbat](https://github.com/nabilashbat) <sub>&#64;nabilashbat</sub> | **26** | 225 | <sub>Sana&#39;a, Yemen</sub> |
-| 140 | [Ahmed Mohammed AL-Yousofi](https://github.com/proAhmedUcv) <sub>&#64;proAhmedUcv</sub> | **26** | 166 | <sub>Sana&#39;a - Yemen</sub> |
-| 141 | [Osama Mabkhot](https://github.com/O2sa) <sub>&#64;O2sa</sub> | **26** | 37 | <sub>Yemen</sub> |
+| 137 | [Osama Mabkhot](https://github.com/O2sa) <sub>&#64;O2sa</sub> | **27** | 37 | <sub>Yemen</sub> |
+| 138 | [Mohammed Hameed](https://github.com/MohameedHameed) <sub>&#64;MohameedHameed</sub> | **27** | 27 | <sub>Yemen</sub> |
+| 139 | [Mr.Error&#95;Ali](https://github.com/Al-Akwaa) <sub>&#64;Al-Akwaa</sub> | **27** | 7 | <sub>Yemen Sana&#39;a</sub> |
+| 140 | [NabiL Ashbat](https://github.com/nabilashbat) <sub>&#64;nabilashbat</sub> | **26** | 225 | <sub>Sana&#39;a, Yemen</sub> |
+| 141 | [Ahmed Mohammed AL-Yousofi](https://github.com/proAhmedUcv) <sub>&#64;proAhmedUcv</sub> | **26** | 166 | <sub>Sana&#39;a - Yemen</sub> |
 | 142 | [Tareq Al-Kushari](https://github.com/TareqAlKushari) <sub>&#64;TareqAlKushari</sub> | **26** | 32 | <sub>Yemen</sub> |
 | 143 | [Saleh Mohammed](https://github.com/saleh-bin-sumida) <sub>&#64;saleh-bin-sumida</sub> | **26** | 27 | <sub>YEMEN</sub> |
 | 144 | [Adel M. Dawood](https://github.com/proadel) <sub>&#64;proadel</sub> | **26** | 21 | <sub>Sana&#96;a-Yemen</sub> |
@@ -1672,7 +1672,7 @@
 | Yemen Sana&#39;a | 13 | █▎ | #38 <a href="https://github.com/EzzalddeenAli">&#64;EzzalddeenAli</a> |
 | Sanaa | 12 | █▏ | #54 <a href="https://github.com/AhmedSaadi0">&#64;AhmedSaadi0</a> |
 | Taiz | 12 | █▏ | #128 <a href="https://github.com/731MY">&#64;731MY</a> |
-| Sana&#39;a - Yemen | 10 | █ | #140 <a href="https://github.com/proAhmedUcv">&#64;proAhmedUcv</a> |
+| Sana&#39;a - Yemen | 10 | █ | #141 <a href="https://github.com/proAhmedUcv">&#64;proAhmedUcv</a> |
 | Mukalla | 9 | ▉ | #43 <a href="https://github.com/Salimer">&#64;Salimer</a> |
 | Aden | 8 | ▊ | #69 <a href="https://github.com/SalemNabeelSalem">&#64;SalemNabeelSalem</a> |
 | Yemen-Sana&#39;a | 8 | ▊ | #104 <a href="https://github.com/MohdFahd">&#64;MohdFahd</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,450 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,471 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

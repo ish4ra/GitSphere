@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Orest-Z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orest-Z/OmniCam"><b>Orest-Z/OmniCam</b></a><br><sub>Use your phone as a webcam on Windows — a virtual camera fed by your phone&#39;s browser over your own Wi-Fi. Nothing to in…</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 25 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

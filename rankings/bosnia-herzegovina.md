@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/edinSahbaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edinSahbaz/clean-api-template"><b>edinSahbaz/clean-api-template</b></a><br><sub>Template for Asp.Net Core Web API with CLEAN architecture and CQRS Pattern.</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">26</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/amarsahinovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amarsahinovic/django-zurb-foundation"><b>amarsahinovic/django-zurb-foundation</b></a><br><sub>Django Zurb Foundation 5 package</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">20</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/klikaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klikaba/klika-os"><b>klikaba/klika-os</b></a><br><sub>Hobbyist and educational operating system written in C</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/stefanvranjes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanvranjes/Vigilante2Unity"><b>stefanvranjes/Vigilante2Unity</b></a><br><sub>A project aimed to bring Vigilante 8: 2nd Offense to the Unity Engine. Support this project by donating! paypal.me/stef…</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">10</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/vernes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernes/PHPReport"><b>vernes/PHPReport</b></a><br><sub>Library for generating reports from PHP</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">47</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -735,11 +735,11 @@
 | TypeScript | 20 | ████████ | 8.9k | #6 <a href="https://github.com/enisdenjo/graphql-ws">enisdenjo/graphql-ws</a> |
 | JavaScript | 12 | ████▊ | 2.8k | #16 <a href="https://github.com/nenadg/traquer">nenadg/traquer</a> |
 | Go | 10 | ████ | 17k | #1 <a href="https://github.com/adnanh/webhook">adnanh/webhook</a> |
-| C# | 9 | ███▋ | 9.2k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
 | Java | 9 | ███▋ | 2.0k | #23 <a href="https://github.com/xiprox/WaniKani-for-Android">xiprox/WaniKani-for-Android</a> |
+| C# | 8 | ███▎ | 9.1k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
 | Shell | 7 | ██▊ | 2.7k | #17 <a href="https://github.com/MS-WEB-BN/h4rpy">MS-WEB-BN/h4rpy</a> |
+| PHP | 5 | ██ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
 | Dart | 5 | ██ | 589 | #51 <a href="https://github.com/BenjaminMahmic/collapsible_drawer">BenjaminMahmic/collapsible&#95;drawer</a> |
-| PHP | 4 | █▋ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
 | No language detected | 3 | █▎ | 9.2k | #2 <a href="https://github.com/inputsh/awesome-linux">inputsh/awesome-linux</a> |
 | Python | 3 | █▎ | 390 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
 | HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
@@ -753,7 +753,7 @@
 | C++ | 1 | ▍ | 266 | #41 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
 | Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |
-| C | 1 | ▍ | 71 | #99 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
+| C | 1 | ▍ | 71 | #98 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 71 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

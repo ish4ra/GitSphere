@@ -11,7 +11,7 @@ Discover the most-starred GitHub repositories by country.
 
 **250** countries and territories · **24,226** repositories ranked
 
-<sub>🟢 132 published · 🟡 118 provisional</sub>
+<sub>🟢 133 published · 🟡 117 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -226,7 +226,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 489</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.0k | <sub>Llandy3d/pytheus · ★ 96</sub> |
 | 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 1.0k | <sub>kruseio/hygg · ★ 365</sub> |
-| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 440 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 115</sub> |
+| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 441 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 116</sub> |
 
 ### 🌎 North America
 
@@ -299,7 +299,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌏 Oceania
 
-<sub>28 countries and territories · 28 with results · 🟢 20 published · 🟡 8 provisional · <a href="./regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>28 countries and territories · 28 with results · 🟢 21 published · 🟡 7 provisional · <a href="./regions/oceania.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -307,19 +307,19 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟢 100 | 390k | <sub>portainer/portainer · ★ 39k</sub> |
 | 3 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 100 | 41k | <sub>neoclide/coc.nvim · ★ 25k</sub> |
 | 4 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 100 | 8.1k | <sub>hashgraph-online/awesome-codex-plug… · ★ 1.7k</sub> |
-| 5 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟢 100 | 2.8k | <sub>MateriiApps/OpenCord · ★ 1.3k</sub> |
+| 5 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟢 100 | 3.0k | <sub>MateriiApps/OpenCord · ★ 1.3k</sub> |
 | 6 | 🇫🇯 [Fiji](./fiji.md) | 🟡 100 | 2.8k | <sub>mucsbr/ppt-agent-workflow-san · ★ 662</sub> |
 | 7 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟡 100 | 2.3k | <sub>darwiin/yaac-another-awesome-cv · ★ 1.1k</sub> |
 | 8 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟡 100 | 1.8k | <sub>ch4mpy/spring-addons · ★ 673</sub> |
 | 9 | 🇹🇴 [Tonga](./tonga.md) | 🟢 100 | 1.2k | <sub>Cartus/Automated-Fact-Checking-Reso… · ★ 578</sub> |
 | 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 100 | 489 | <sub>h-a-s-k/clewd · ★ 127</sub> |
 | 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 302 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 39</sub> |
-| 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 250 | <sub>duboviy/minicache · ★ 79</sub> |
+| 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 249 | <sub>duboviy/minicache · ★ 79</sub> |
 | 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟡 100 | 185 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 120</sub> |
 | 14 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 125 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
 | 15 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 100 | 103 | <sub>realjarvis69/NintenDeck · ★ 24</sub> |
 | 16 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 62 | 99 | <sub>gsouf/google-url · ★ 57</sub> |
-| 17 | 🇼🇸 [Samoa](./samoa.md) | 🟡 100 | 79 | <sub>njustup70/Reactor70 · ★ 8</sub> |
+| 17 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 79 | <sub>njustup70/Reactor70 · ★ 8</sub> |
 | 18 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟢 100 | 61 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> |
 | 19 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 96 | 56 | <sub>maid-zone/soundcloak · ★ 27</sub> |
 | 20 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 100 | 54 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |

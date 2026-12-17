@@ -5,9 +5,9 @@
 "country": {"code":"XK","name":"Kosovo","slug":"kosovo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1300,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":54,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1300,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":54,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjI1ODQyNjU1","login":"vjanz","name":"Valon Januzaj","url":"https://github.com/vjanz","avatarUrl":"https://avatars.githubusercontent.com/u/25842655?s=80&v=4","followers":8973,"publicRepos":20,"location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
+  {"rank":1,"id":"MDQ6VXNlcjI1ODQyNjU1","login":"vjanz","name":"Valon Januzaj","url":"https://github.com/vjanz","avatarUrl":"https://avatars.githubusercontent.com/u/25842655?s=80&v=4","followers":8970,"publicRepos":20,"location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjE0MzExNzQz","login":"kujtimiihoxha","name":"Kujtim Hoxha","url":"https://github.com/kujtimiihoxha","avatarUrl":"https://avatars.githubusercontent.com/u/14311743?s=80&v=4","followers":598,"publicRepos":81,"location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":3,"id":"MDQ6VXNlcjE4NTA0Nzk4","login":"Eltion","name":"Eltion","url":"https://github.com/Eltion","avatarUrl":"https://avatars.githubusercontent.com/u/18504798?s=80&v=4","followers":562,"publicRepos":8,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":4,"id":"MDQ6VXNlcjg4NjI5ODI1","login":"arditbe","name":"ardit","url":"https://github.com/arditbe","avatarUrl":"https://avatars.githubusercontent.com/u/88629825?s=80&v=4","followers":155,"publicRepos":87,"location":"Kosovo, Ferizaj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
@@ -20,7 +20,7 @@
   {"rank":11,"id":"MDQ6VXNlcjEyMzMxNTI2","login":"naimsulejmani","name":"Naim Sulejmani","url":"https://github.com/naimsulejmani","avatarUrl":"https://avatars.githubusercontent.com/u/12331526?s=80&v=4","followers":86,"publicRepos":163,"location":"Fushë Kosovë, Republic of Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":12,"id":"MDQ6VXNlcjU4OTkzNjcz","login":"godd0t","name":"Lir Shala","url":"https://github.com/godd0t","avatarUrl":"https://avatars.githubusercontent.com/u/58993673?s=80&v=4","followers":75,"publicRepos":39,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":13,"id":"MDQ6VXNlcjM1MTM1NDgy","login":"gentritabazi","name":"Gentrit Abazi","url":"https://github.com/gentritabazi","avatarUrl":"https://avatars.githubusercontent.com/u/35135482?s=80&v=4","followers":73,"publicRepos":21,"location":"Kosovo, Mitrovice","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":14,"id":"MDQ6VXNlcjQ2MzI0ODI4","login":"ledjon-behluli","name":"Ledjon Behluli","url":"https://github.com/ledjon-behluli","avatarUrl":"https://avatars.githubusercontent.com/u/46324828?s=80&v=4","followers":71,"publicRepos":24,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":14,"id":"MDQ6VXNlcjQ2MzI0ODI4","login":"ledjon-behluli","name":"Ledjon Behluli","url":"https://github.com/ledjon-behluli","avatarUrl":"https://avatars.githubusercontent.com/u/46324828?s=80&v=4","followers":71,"publicRepos":24,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":15,"id":"MDQ6VXNlcjc0NTA2OTMz","login":"Donard97","name":"Donard Golaj","url":"https://github.com/Donard97","avatarUrl":"https://avatars.githubusercontent.com/u/74506933?s=80&v=4","followers":67,"publicRepos":49,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":16,"id":"MDQ6VXNlcjI1MTExODYw","login":"lirimkrosa","name":"Lirim Krosa","url":"https://github.com/lirimkrosa","avatarUrl":"https://avatars.githubusercontent.com/u/25111860?s=80&v=4","followers":63,"publicRepos":13,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":17,"id":"U_kgDOBsD9aQ","login":"Leart2003","name":"Leart Maloku","url":"https://github.com/Leart2003","avatarUrl":"https://avatars.githubusercontent.com/u/113311081?s=80&v=4","followers":61,"publicRepos":16,"location":"Republic of Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBy01wA","login":"ariolselimi","name":null,"url":"https://github.com/ariolselimi","avatarUrl":"https://avatars.githubusercontent.com/u/120403392?s=80&v=4","followers":0,"publicRepos":8,"location":"Kosovo , Ferizaj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":1000,"id":"MDQ6VXNlcjQ4NDk2MTU4","login":"AzdrenBytyqi","name":"Azdren Bytyqi","url":"https://github.com/AzdrenBytyqi","avatarUrl":"https://avatars.githubusercontent.com/u/48496158?s=80&v=4","followers":0,"publicRepos":8,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "322f195513b37adf",
-"updatedAt": "2026-12-17T00:46:01.112Z",
+"contentHash": "d9ba2876a97e3b22",
+"updatedAt": "2026-12-17T01:22:25.471Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T00:46:01.112Z"
+"generatedAt": "2026-12-17T01:22:25.471Z"
 }

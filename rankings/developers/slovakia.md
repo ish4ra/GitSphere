@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">24</td>
 <td><sub>Košice, Slovakia</sub></td>
 </tr>
@@ -814,12 +814,12 @@
 | 180 | [Lukas Mega](https://github.com/lukasMega) <sub>&#64;lukasMega</sub> | **47** | 21 | <sub>Slovakia</sub> |
 | 181 | [Martin Litvaj](https://github.com/mlitvaj) <sub>&#64;mlitvaj</sub> | **47** | 20 | <sub>Slovakia</sub> |
 | 182 | [Peter Polacik](https://github.com/pepol) <sub>&#64;pepol</sub> | **47** | 11 | <sub>Vranov nad Toplou, Slovakia</sub> |
-| 183 | [Rastislav Szabo](https://github.com/rastislavs) <sub>&#64;rastislavs</sub> | **46** | 52 | <sub>Slovakia</sub> |
-| 184 | [Pawel Kruszewski](https://github.com/ktor) <sub>&#64;ktor</sub> | **46** | 50 | <sub>Bratislava, Slovakia</sub> |
-| 185 | [William Brach](https://github.com/williambrach) <sub>&#64;williambrach</sub> | **46** | 27 | <sub>Bratislava, Slovakia</sub> |
-| 186 | [Richard Samela](https://github.com/feromakovi) <sub>&#64;feromakovi</sub> | **46** | 18 | <sub>Slovakia</sub> |
-| 187 | [Dominik Paľo](https://github.com/DominikPalo) <sub>&#64;DominikPalo</sub> | **45** | 101 | <sub>Bratislava, Slovakia</sub> |
-| 188 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **45** | 55 | <sub>Bratislava, Slovakia</sub> |
+| 183 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **46** | 55 | <sub>Bratislava, Slovakia</sub> |
+| 184 | [Rastislav Szabo](https://github.com/rastislavs) <sub>&#64;rastislavs</sub> | **46** | 52 | <sub>Slovakia</sub> |
+| 185 | [Pawel Kruszewski](https://github.com/ktor) <sub>&#64;ktor</sub> | **46** | 50 | <sub>Bratislava, Slovakia</sub> |
+| 186 | [William Brach](https://github.com/williambrach) <sub>&#64;williambrach</sub> | **46** | 27 | <sub>Bratislava, Slovakia</sub> |
+| 187 | [Richard Samela](https://github.com/feromakovi) <sub>&#64;feromakovi</sub> | **46** | 18 | <sub>Slovakia</sub> |
+| 188 | [Dominik Paľo](https://github.com/DominikPalo) <sub>&#64;DominikPalo</sub> | **45** | 101 | <sub>Bratislava, Slovakia</sub> |
 | 189 | [bran0h](https://github.com/bran0h) <sub>&#64;bran0h</sub> | **44** | 92 | <sub>Slovakia</sub> |
 | 190 | [Erik Bročko](https://github.com/ericek111) <sub>&#64;ericek111</sub> | **44** | 50 | <sub>Slovakia</sub> |
 | 191 | [Ján Mochňak](https://github.com/mochja) <sub>&#64;mochja</sub> | **44** | 42 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,599 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,634 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

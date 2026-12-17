@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/anondotli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anondotli/awesome-privacy-tools"><b>anondotli/awesome-privacy-tools</b></a><br><sub>Awesome privacy tools: encrypted messaging, anonymous email, VPNs, Tor, password managers, secure file sharing, browser…</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td>—</td>
 </tr>
 <tr>

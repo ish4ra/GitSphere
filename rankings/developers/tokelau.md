@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;754 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;753 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TK.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/duboviy"><img src="https://avatars.githubusercontent.com/u/6747643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duboviy"><b>Eugene Duboviy</b></a><br><sub>&#64;duboviy</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">47</td>
 <td><sub>Tokelau</sub></td>
 </tr>

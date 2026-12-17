@@ -754,9 +754,9 @@
 | 120 | [Abdullah](https://github.com/vm32) <sub>&#64;vm32</sub> | **113** | 30 | <sub>Saudi Arabia</sub> |
 | 121 | [0xSaad](https://github.com/Saad711T) <sub>&#64;Saad711T</sub> | **112** | 82 | <sub>Taif , Saudi Arabia</sub> |
 | 122 | [Hawzen](https://github.com/Hawzen) <sub>&#64;Hawzen</sub> | **112** | 38 | <sub>Riyadh</sub> |
-| 123 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **111** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
-| 124 | [Abdullah AlZahrani](https://github.com/0xAbdullah) <sub>&#64;0xAbdullah</sub> | **111** | 12 | <sub>Saudi Arabia</sub> |
-| 125 | [Abdullah Barrak](https://github.com/abarrak) <sub>&#64;abarrak</sub> | **110** | 87 | <sub>Saudi Arabia</sub> |
+| 123 | [Abdullah AlZahrani](https://github.com/0xAbdullah) <sub>&#64;0xAbdullah</sub> | **111** | 12 | <sub>Saudi Arabia</sub> |
+| 124 | [Abdullah Barrak](https://github.com/abarrak) <sub>&#64;abarrak</sub> | **110** | 87 | <sub>Saudi Arabia</sub> |
+| 125 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **110** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
 | 126 | [Yasser Alshammari](https://github.com/YasserREED) <sub>&#64;YasserREED</sub> | **108** | 13 | <sub>Saudi Arabia, Riyadh</sub> |
 | 127 | [HitmanAlharbi](https://github.com/HitmanAlharbi) <sub>&#64;HitmanAlharbi</sub> | **108** | 10 | <sub>Saudi Arabia</sub> |
 | 128 | [Mutlaq Aldhubaib](https://github.com/MutlaqAldhbuiub) <sub>&#64;MutlaqAldhbuiub</sub> | **107** | 36 | <sub>Riyadh</sub> |
@@ -1671,7 +1671,7 @@
 | Thuwal | 16 | ▌ | #22 <a href="https://github.com/davidrpugh">&#64;davidrpugh</a> |
 | Dhahran | 15 | ▍ | #14 <a href="https://github.com/zaidalyafeai">&#64;zaidalyafeai</a> |
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
-| Saudi Arabia - Riyadh | 9 | ▎ | #123 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
+| Saudi Arabia - Riyadh | 9 | ▎ | #125 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
 | Riyadh - Saudi Arabia | 8 | ▎ | #66 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
 | Al Khobar | 7 | ▎ | #153 <a href="https://github.com/alioh">&#64;alioh</a> |
 | Saudi Arabia - Jeddah | 7 | ▎ | #166 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |

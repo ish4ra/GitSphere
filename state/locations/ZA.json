@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:4c3b03cb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"South Africa","kind":"users","queue":[{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:52.746Z","stats":{"splits":24,"leaves":24,"pages":66}},
+"active": {"term":"South Africa","kind":"users","queue":[{"metric":[9,11],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:52.746Z","stats":{"splits":26,"leaves":24,"pages":70}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":66,"accounts":2302},
+"stats": {"requests":96,"pages":70,"accounts":2502},
 "updatedAt": "2026-11-24T21:25:52.746Z"
 }

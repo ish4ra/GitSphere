@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/isneezy"><img src="https://avatars.githubusercontent.com/u/8999039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isneezy"><b>Ivan Vilanculo</b></a><br><sub>&#64;isneezy</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">46</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>

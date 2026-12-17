@@ -500,24 +500,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/gotlium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotlium/antigate"><b>gotlium/antigate</b></a><br><sub>Wrapper for online service which provides real-time captcha-to-text decodings. http://anti-captcha.com/</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/shaxzodbek-uzb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaxzodbek-uzb/pay-uz"><b>shaxzodbek-uzb/pay-uz</b></a><br><sub>Для национальных платежных систем в Узбекистане</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">42</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">5</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -748,7 +748,7 @@
 | Vue | 2 | ▌ | 529 | #16 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | FreeBASIC | 2 | ▌ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▌ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| Rust | 2 | ▌ | 236 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
+| Rust | 2 | ▌ | 239 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
 | Dart | 2 | ▌ | 212 | #55 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▌ | 155 | #87 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #24 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |

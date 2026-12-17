@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/edinSahbaz"><img src="https://avatars.githubusercontent.com/u/47791892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edinSahbaz"><b>Edin Šahbaz</b></a><br><sub>&#64;edinSahbaz</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">18</td>
-<td><sub>Maglaj,Bosnia and Herzegovina,Europe</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstijak"><b>Marko Stijak</b></a><br><sub>&#64;mstijak</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">37</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/kaizerpwn"><img src="https://avatars.githubusercontent.com/u/70588174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaizerpwn"><b>Ibrahim Okić</b></a><br><sub>&#64;kaizerpwn</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">28</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/bojandevic"><img src="https://avatars.githubusercontent.com/u/988481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bojandevic"><b>Bojan Dević</b></a><br><sub>&#64;bojandevic</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">20</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/edinSahbaz"><img src="https://avatars.githubusercontent.com/u/47791892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edinSahbaz"><b>Edin Šahbaz</b></a><br><sub>&#64;edinSahbaz</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">18</td>
+<td><sub>Maglaj,Bosnia and Herzegovina,Europe</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/ahmadjoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter"><b>ahmadjoya/typescript-express-mongoose-starter</b></a><br><sub>The TypeScript Express Mongoose Starter is a powerful boilerplate for TypeScript web applications. It combines Express.…</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Ph0rk0z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ph0rk0z/SageAttention2"><b>Ph0rk0z/SageAttention2</b></a><br><sub>Sage attention for turning.</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">17</td>
-<td>Cuda</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-simple-chat-app"><b>afgprogrammer/Flutter-simple-chat-app</b></a><br><sub>Simple chat app UI design in Flutter - Day 61.</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">19</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Ph0rk0z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ph0rk0z/SageAttention2"><b>Ph0rk0z/SageAttention2</b></a><br><sub>Sage attention for turning.</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">17</td>
+<td>Cuda</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/TariqKingCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TariqKingCoder/DriveMate"><b>TariqKingCoder/DriveMate</b></a><br><sub>A Chrome extension that enables you to securely download shared videos from Google Drive by detecting and extracting th…</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Party-Event-Application"><b>afgprogrammer/Flutter-Party-Event-Application</b></a><br><sub>Flutter Party Event Application Ui Design, UI/UX design - day 9 Flutter Animation and UI Design.</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">23</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/pxy"><b>openlibrecommunity/pxy</b></a> <sub>archived</sub><br><sub>one click server bypass installer</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">7</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/TariqKingCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TariqKingCoder/DriveMate"><b>TariqKingCoder/DriveMate</b></a><br><sub>A Chrome extension that enables you to securely download shared videos from Google Drive by detecting and extracting th…</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -733,20 +733,20 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 32 | ████████ | 6.5k | #3 <a href="https://github.com/afgprogrammer/Flutter-Complete-e-commerce">afgprogrammer/Flutter-Complete-e-commer…</a> |
-| JavaScript | 12 | ███ | 933 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
+| JavaScript | 12 | ███ | 934 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | PHP | 12 | ███ | 608 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | No language detected | 10 | ██▌ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | Python | 7 | █▊ | 398 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Go | 5 | █▎ | 872 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Java | 4 | █ | 936 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
-| TypeScript | 4 | █ | 295 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
+| TypeScript | 4 | █ | 294 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
 | HTML | 3 | ▊ | 198 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
 | Rust | 2 | ▌ | 675 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
 | CSS | 2 | ▌ | 70 | #70 <a href="https://github.com/Nasratullah-Shafiq/e-comerce">Nasratullah-Shafiq/e-comerce</a> |
 | C# | 2 | ▌ | 66 | #87 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
 | Kotlin | 1 | ▎ | 418 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
 | SQL | 1 | ▎ | 114 | #36 <a href="https://github.com/ssahibsingh/Social-Media-Database-Project">ssahibsingh/Social-Media-Database-Proje…</a> |
-| Cuda | 1 | ▎ | 87 | #40 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
+| Cuda | 1 | ▎ | 86 | #41 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
 | Shell | 1 | ▎ | 50 | #60 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |
 | C++ | 1 | ▎ | 32 | #93 <a href="https://github.com/shayanheidari01/DariX">shayanheidari01/DariX</a> |
 

@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/ridgesai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ridgesai/ridges"><b>ridgesai/ridges</b></a><br><sub>Building Software Agents On Bittensor</sub></td>
 <td align="right"><b>92</b></td>
-<td align="right">59</td>
+<td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>

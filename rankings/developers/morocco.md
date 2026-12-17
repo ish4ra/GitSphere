@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ZeroMemoryEx"><img src="https://avatars.githubusercontent.com/u/60795188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeroMemoryEx"><b>Anas</b></a><br><sub>&#64;ZeroMemoryEx</sub></td>
-<td align="right"><b>2,074</b></td>
+<td align="right"><b>2,073</b></td>
 <td align="right">33</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/pborreli"><img src="https://avatars.githubusercontent.com/u/77759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pborreli"><b>Pascal Borreli</b></a><br><sub>&#64;pborreli</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">971</td>
 <td><sub>Oujda, Morocco</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/AXeL-dev"><img src="https://avatars.githubusercontent.com/u/30635693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AXeL-dev"><b>AXeL</b></a><br><sub>&#64;AXeL-dev</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">98</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -946,16 +946,16 @@
 | 304 | [ismail harik](https://github.com/Ismailharik) <sub>&#64;Ismailharik</sub> | **117** | 51 | <sub>Morocco Casablanca</sub> |
 | 305 | [Souad Maniani](https://github.com/souadmaniani) <sub>&#64;souadmaniani</sub> | **117** | 27 | <sub>Settat, Morocco</sub> |
 | 306 | [DotCipher](https://github.com/Wiran-Larbi) <sub>&#64;Wiran-Larbi</sub> | **116** | 62 | <sub>Casablanca, Morocco</sub> |
-| 307 | [ABDELMOUNAIM HMAMED](https://github.com/Abdelmounaimhmamed) <sub>&#64;Abdelmounaimhmamed</sub> | **116** | 59 | <sub>Casablanca, Morocco</sub> |
-| 308 | [Larbi ASMAOUI](https://github.com/larbi-asmaoui) <sub>&#64;larbi-asmaoui</sub> | **116** | 44 | <sub>Morocco</sub> |
-| 309 | [Yahya Oukharta](https://github.com/YahyaOukharta) <sub>&#64;YahyaOukharta</sub> | **115** | 61 | <sub>Casablanca, Morocco</sub> |
+| 307 | [Larbi ASMAOUI](https://github.com/larbi-asmaoui) <sub>&#64;larbi-asmaoui</sub> | **116** | 44 | <sub>Morocco</sub> |
+| 308 | [Yahya Oukharta](https://github.com/YahyaOukharta) <sub>&#64;YahyaOukharta</sub> | **115** | 61 | <sub>Casablanca, Morocco</sub> |
+| 309 | [ABDELMOUNAIM HMAMED](https://github.com/Abdelmounaimhmamed) <sub>&#64;Abdelmounaimhmamed</sub> | **115** | 59 | <sub>Casablanca, Morocco</sub> |
 | 310 | [m3dsec](https://github.com/m3dsec) <sub>&#64;m3dsec</sub> | **115** | 19 | <sub>Kingdom of Morocco</sub> |
 | 311 | [Aymane](https://github.com/DefNotAymane) <sub>&#64;DefNotAymane</sub> | **115** | 16 | <sub>Morocco</sub> |
-| 312 | [isayen](https://github.com/ismailsayen) <sub>&#64;ismailsayen</sub> | **114** | 52 | <sub>Morocco</sub> |
-| 313 | [Noah Kunin](https://github.com/NoahKunin) <sub>&#64;NoahKunin</sub> | **114** | 38 | <sub>Around</sub> |
-| 314 | [Omar Iraqi Houssaini](https://github.com/oiraqi) <sub>&#64;oiraqi</sub> | **114** | 22 | <sub>Ifrane, Morocco</sub> |
-| 315 | [g0rx](https://github.com/g0rx) <sub>&#64;g0rx</sub> | **114** | 12 | <sub>CasaBlanca</sub> |
-| 316 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **113** | 74 | <sub>Casablanca, Morocco</sub> |
+| 312 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **114** | 74 | <sub>Casablanca, Morocco</sub> |
+| 313 | [isayen](https://github.com/ismailsayen) <sub>&#64;ismailsayen</sub> | **114** | 52 | <sub>Morocco</sub> |
+| 314 | [Noah Kunin](https://github.com/NoahKunin) <sub>&#64;NoahKunin</sub> | **114** | 38 | <sub>Around</sub> |
+| 315 | [Omar Iraqi Houssaini](https://github.com/oiraqi) <sub>&#64;oiraqi</sub> | **114** | 22 | <sub>Ifrane, Morocco</sub> |
+| 316 | [g0rx](https://github.com/g0rx) <sub>&#64;g0rx</sub> | **114** | 12 | <sub>CasaBlanca</sub> |
 | 317 | [obelouch](https://github.com/XD-OB) <sub>&#64;XD-OB</sub> | **113** | 64 | <sub>Morocco</sub> |
 | 318 | [Belgasim Outhmane](https://github.com/outhmanebelgasim) <sub>&#64;outhmanebelgasim</sub> | **113** | 9 | <sub>Morocco, Marrakesh</sub> |
 | 319 | [Reda Kanjaa](https://github.com/redakanjaa) <sub>&#64;redakanjaa</sub> | **113** | 2 | <sub>Morocco</sub> |
@@ -963,21 +963,21 @@
 | 321 | [Mouad Hajbaoui](https://github.com/MH-beth) <sub>&#64;MH-beth</sub> | **112** | 25 | <sub>Casablanca, Morocco</sub> |
 | 322 | [Marouane Bachar](https://github.com/marstrx) <sub>&#64;marstrx</sub> | **112** | 18 | <sub>Morocco</sub> |
 | 323 | [IMRAN BAALI](https://github.com/kirwako) <sub>&#64;kirwako</sub> | **112** | 15 | <sub>Morocco</sub> |
-| 324 | [Ezzagmoute Hamza](https://github.com/Ezzagmoute-Hamza) <sub>&#64;Ezzagmoute-Hamza</sub> | **112** | 3 | <sub>Casablanca, Morocco</sub> |
+| 324 | [MOHAMED EL FARSSI](https://github.com/lfarssi) <sub>&#64;lfarssi</sub> | **111** | 112 | <sub>Morocco</sub> |
 | 325 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **111** | 97 | <sub>Morocco</sub> |
 | 326 | [Omar Belkady](https://github.com/usrbinomarbash) <sub>&#64;usrbinomarbash</sub> | **111** | 56 | <sub>Rabat, Morocco</sub> |
-| 327 | [Mohamed Benali](https://github.com/ybenalicpvh) <sub>&#64;ybenalicpvh</sub> | **111** | 15 | <sub>Casablanca, Morocco</sub> |
-| 328 | [Hassan EL BAHI](https://github.com/bahidev) <sub>&#64;bahidev</sub> | **111** | 3 | <sub>Marrakech, Morocco</sub> |
-| 329 | [MOHAMED EL FARSSI](https://github.com/lfarssi) <sub>&#64;lfarssi</sub> | **110** | 112 | <sub>Morocco</sub> |
-| 330 | [Youness Ghari](https://github.com/yghari) <sub>&#64;yghari</sub> | **110** | 41 | <sub>Fes</sub> |
+| 327 | [Youness Ghari](https://github.com/yghari) <sub>&#64;yghari</sub> | **111** | 41 | <sub>Fes</sub> |
+| 328 | [Mohamed Benali](https://github.com/ybenalicpvh) <sub>&#64;ybenalicpvh</sub> | **111** | 15 | <sub>Casablanca, Morocco</sub> |
+| 329 | [Hassan EL BAHI](https://github.com/bahidev) <sub>&#64;bahidev</sub> | **111** | 3 | <sub>Marrakech, Morocco</sub> |
+| 330 | [Ezzagmoute Hamza](https://github.com/Ezzagmoute-Hamza) <sub>&#64;Ezzagmoute-Hamza</sub> | **111** | 3 | <sub>Casablanca, Morocco</sub> |
 | 331 | [Ayoub MOURADI](https://github.com/ayoubm11) <sub>&#64;ayoubm11</sub> | **109** | 69 | <sub>Morocco</sub> |
 | 332 | [abdoxfox](https://github.com/abdoxfox) <sub>&#64;abdoxfox</sub> | **109** | 17 | <sub>Morocco</sub> |
-| 333 | [angie](https://github.com/appIedash) <sub>&#64;appIedash</sub> | **109** | 3 | <sub>around</sub> |
-| 334 | [ESSARRAJ](https://github.com/essarraj-fouad) <sub>&#64;essarraj-fouad</sub> | **108** | 52 | <sub>Maroc</sub> |
-| 335 | [Mohamed Moumni](https://github.com/Mohamed-Moumni) <sub>&#64;Mohamed-Moumni</sub> | **108** | 45 | <sub>Morocco</sub> |
-| 336 | [Oussama Barkouki](https://github.com/oussama1598) <sub>&#64;oussama1598</sub> | **108** | 44 | <sub>Morocco</sub> |
-| 337 | [Soufian ALJAOUI](https://github.com/saljaoui) <sub>&#64;saljaoui</sub> | **108** | 42 | <sub>Oujda, Morocco</sub> |
-| 338 | [khadijah](https://github.com/KADI369) <sub>&#64;KADI369</sub> | **108** | 5 | <sub>MOROCCO</sub> |
+| 333 | [khadijah](https://github.com/KADI369) <sub>&#64;KADI369</sub> | **109** | 5 | <sub>MOROCCO</sub> |
+| 334 | [angie](https://github.com/appIedash) <sub>&#64;appIedash</sub> | **109** | 3 | <sub>around</sub> |
+| 335 | [ESSARRAJ](https://github.com/essarraj-fouad) <sub>&#64;essarraj-fouad</sub> | **108** | 52 | <sub>Maroc</sub> |
+| 336 | [Mohamed Moumni](https://github.com/Mohamed-Moumni) <sub>&#64;Mohamed-Moumni</sub> | **108** | 45 | <sub>Morocco</sub> |
+| 337 | [Oussama Barkouki](https://github.com/oussama1598) <sub>&#64;oussama1598</sub> | **108** | 44 | <sub>Morocco</sub> |
+| 338 | [Soufian ALJAOUI](https://github.com/saljaoui) <sub>&#64;saljaoui</sub> | **108** | 42 | <sub>Oujda, Morocco</sub> |
 | 339 | [&#95;&#95;mo&#95;san&#95;&#95;](https://github.com/m0saan) <sub>&#64;m0saan</sub> | **107** | 165 | <sub>Morocco Benguerir</sub> |
 | 340 | [Nebula](https://github.com/MLankaoui) <sub>&#64;MLankaoui</sub> | **107** | 81 | <sub>Casablanca,Morocco</sub> |
 | 341 | [OURAHMA Maroua](https://github.com/ourahma) <sub>&#64;ourahma</sub> | **107** | 19 | <sub>Meknes, Morocco</sub> |

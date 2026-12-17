@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Mohamed-Zeghlache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script"><b>Mohamed-Zeghlache/AD-Assessment-PowerShell-Script</b></a><br><sub>PowerShell scripts that audit Active Directory and produce interactive, offline HTML reports: topology, DCs, accounts,…</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">24</td>
 <td>PowerShell</td>
 </tr>
@@ -290,24 +290,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/d7omdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d7omdev/clipse-gui"><b>d7omdev/clipse-gui</b></a><br><sub>A gui for the clipse clipboard</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">6</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><img src="https://github.com/vinayaksable2399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinayaksable2399/Food-Calories-Estimation-Using-Image-Processing"><b>vinayaksable2399/Food-Calories-Estimation-Using-Image-Processing</b></a></td>
 <td align="right"><b>77</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><img src="https://github.com/zees007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zees007/Spring-3-spring-security-6-Jwt-security-Authentication-authorization"><b>zees007/Spring-3-spring-security-6-Jwt-security-Authentication-authorization</b></a></td>
 <td align="right"><b>77</b></td>
 <td align="right">31</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/d7omdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d7omdev/clipse-gui"><b>d7omdev/clipse-gui</b></a><br><sub>A gui for the clipse clipboard</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">6</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 2.2k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
-| Python | 11 | ███▋ | 897 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
+| Python | 11 | ███▋ | 896 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
 | C++ | 9 | ███ | 2.0k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
 | Jupyter Notebook | 9 | ███ | 791 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
 | JavaScript | 6 | ██ | 617 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
@@ -746,7 +746,7 @@
 | PHP | 3 | █ | 147 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 311 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
-| PowerShell | 1 | ▍ | 111 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
+| PowerShell | 1 | ▍ | 112 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
 | Dart | 1 | ▍ | 74 | #42 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
 | CSS | 1 | ▍ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
 | TeX | 1 | ▍ | 64 | #49 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |

@@ -22,13 +22,13 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 🥇 | 🇺🇸 <a href="../united-states.md">United States</a> | ████████ | **12M** | 2.4M | 896k |
 | 🥈 | 🇨🇳 <a href="../china.md">China</a> | ███▋ | **5.3M** | 1.2M | 615k |
 | 🥉 | 🇬🇧 <a href="../united-kingdom.md">United Kingdom</a> | ██▏ | **3.1M** | 671k | 628k |
-| 4 | 🇩🇪 <a href="../germany.md">Germany</a> | ██ | **2.9M** | 434k | 510k |
+| 4 | 🇩🇪 <a href="../germany.md">Germany</a> | ██ | **2.9M** | 434k | 512k |
 | 5 | 🇮🇳 <a href="../india.md">India</a> | █▌ | **2.3M** | 601k | 218k |
 | 6 | 🇨🇦 <a href="../canada.md">Canada</a> | █▍ | **2.1M** | 456k | 717k |
 | 7 | 🇫🇷 <a href="../france.md">France</a> | █▎ | **1.9M** | 335k | 522k |
 | 8 | 🇸🇬 <a href="../singapore.md">Singapore</a> | █▎ | **1.9M** | 344k | 317k |
 | 9 | 🇳🇱 <a href="../netherlands.md">Netherlands</a> | █ | **1.5M** | 216k | 677k |
-| 10 | 🇦🇺 <a href="../australia.md">Australia</a> | ▉ | **1.4M** | 254k | 521k |
+| 10 | 🇦🇺 <a href="../australia.md">Australia</a> | ▉ | **1.4M** | 254k | 524k |
 | 11 | 🇭🇰 <a href="../hong-kong.md">Hong Kong</a> | ▉ | **1.3M** | 100k | 185k |
 | 12 | 🇧🇷 <a href="../brazil.md">Brazil</a> | ▉ | **1.2M** | 733k | 255k |
 | 13 | 🇯🇵 <a href="../japan.md">Japan</a> | ▉ | **1.2M** | 413k | 840k |
@@ -87,7 +87,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 66 | 🇦🇶 <a href="../antarctica.md">Antarctica</a> | ▏ | **93k** | 6.6k | 58k |
 | 67 | 🇦🇲 <a href="../armenia.md">Armenia</a> | ▏ | **93k** | 23k | 119k |
 | 68 | 🇸🇻 <a href="../el-salvador.md">El Salvador</a> | ▏ | **92k** | 22k | 78k |
-| 69 | 🇱🇰 <a href="../sri-lanka.md">Sri Lanka</a> | ▏ | **89k** | 52k | 527k |
+| 69 | 🇱🇰 <a href="../sri-lanka.md">Sri Lanka</a> | ▏ | **89k** | 53k | 527k |
 | 70 | 🇨🇴 <a href="../colombia.md">Colombia</a> | ▏ | **78k** | 82k | 160k |
 | 71 | 🇬🇪 <a href="../georgia.md">Georgia</a> | ▏ | **76k** | 28k | 124k |
 | 72 | 🇵🇪 <a href="../peru.md">Peru</a> | ▏ | **73k** | 42k | 108k |
@@ -177,8 +177,8 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 156 | 🇧🇧 <a href="../barbados.md">Barbados</a> | ▏ | **3.2k** | 2.8k | 7.5k |
 | 157 | 🇬🇬 <a href="../guernsey.md">Guernsey</a> | ▏ | **3.2k** | 1.0k | 6.4k |
 | 158 | 🇨🇩 <a href="../dr-congo.md">DR Congo</a> | ▏ | **3.2k** | 7.2k | 39k |
-| 159 | 🇸🇩 <a href="../sudan.md">Sudan</a> | ▏ | **2.9k** | 5.7k | 21k |
-| 160 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | ▏ | **2.8k** | 258 | 2.0k |
+| 159 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | ▏ | **3.0k** | 258 | 2.0k |
+| 160 | 🇸🇩 <a href="../sudan.md">Sudan</a> | ▏ | **2.9k** | 5.7k | 21k |
 | 161 | 🇻🇬 <a href="../british-virgin-islands.md">British Virgin Islands</a> | ▏ | **2.8k** | 730 | 6.7k |
 | 162 | 🇦🇽 <a href="../aland-islands.md">Åland Islands</a> | ▏ | **2.8k** | 1.3k | 15k |
 | 163 | 🇫🇯 <a href="../fiji.md">Fiji</a> | ▏ | **2.8k** | 1.9k | 9.7k |
@@ -196,7 +196,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 175 | 🇸🇨 <a href="../seychelles.md">Seychelles</a> | ▏ | **1.8k** | 469 | 5.1k |
 | 176 | 🇸🇯 <a href="../svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> | ▏ | **1.7k** | 366 | 4.4k |
 | 177 | 🇨🇫 <a href="../central-african-republic.md">Central African Republic</a> | ▏ | **1.5k** | 140 | 760 |
-| 178 | 🇬🇾 <a href="../guyana.md">Guyana</a> | ▏ | **1.5k** | 5.1k | 8.5k |
+| 178 | 🇬🇾 <a href="../guyana.md">Guyana</a> | ▏ | **1.5k** | 5.2k | 8.6k |
 | 179 | 🇹🇯 <a href="../tajikistan.md">Tajikistan</a> | ▏ | **1.5k** | 4.4k | 37k |
 | 180 | 🇹🇩 <a href="../chad.md">Chad</a> | ▏ | **1.4k** | 928 | 7.7k |
 | 181 | 🇹🇴 <a href="../tonga.md">Tonga</a> | ▏ | **1.2k** | 245 | 2.0k |
@@ -211,7 +211,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 190 | 🇸🇱 <a href="../sierra-leone.md">Sierra Leone</a> | ▏ | **891** | 3.7k | 31k |
 | 191 | 🇦🇬 <a href="../antigua-barbuda.md">Antigua &amp; Barbuda</a> | ▏ | **817** | 280 | 1.1k |
 | 192 | 🇧🇸 <a href="../bahamas.md">Bahamas</a> | ▏ | **810** | 1.6k | 7.2k |
-| 193 | 🇧🇿 <a href="../belize.md">Belize</a> | ▏ | **792** | 635 | 13k |
+| 193 | 🇧🇿 <a href="../belize.md">Belize</a> | ▏ | **792** | 636 | 13k |
 | 194 | 🇳🇪 <a href="../niger.md">Niger</a> | ▏ | **757** | 3.2k | 21k |
 | 195 | 🇬🇶 <a href="../equatorial-guinea.md">Equatorial Guinea</a> | ▏ | **667** | 144 | 1.1k |
 | 196 | 🇧🇹 <a href="../bhutan.md">Bhutan</a> | ▏ | **663** | 1.8k | 24k |
@@ -222,7 +222,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 201 | 🇹🇱 <a href="../timor-leste.md">Timor-Leste</a> | ▏ | **492** | 392 | 12k |
 | 202 | 🇸🇧 <a href="../solomon-islands.md">Solomon Islands</a> | ▏ | **489** | 135 | 1.3k |
 | 203 | 🇧🇶 <a href="../caribbean-netherlands.md">Caribbean Netherlands</a> | ▏ | **457** | 218 | 683 |
-| 204 | 🇻🇦 <a href="../vatican-city.md">Vatican City</a> | ▏ | **440** | 328 | 2.5k |
+| 204 | 🇻🇦 <a href="../vatican-city.md">Vatican City</a> | ▏ | **441** | 328 | 2.5k |
 | 205 | 🇬🇲 <a href="../gambia.md">Gambia</a> | ▏ | **417** | 1.1k | 14k |
 | 206 | 🇱🇨 <a href="../st-lucia.md">St. Lucia</a> | ▏ | **393** | 493 | 10k |
 | 207 | 🇮🇴 <a href="../british-indian-ocean-territory.md">British Indian Ocean Territory</a> | ▏ | **343** | 100 | 357 |
@@ -231,7 +231,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 210 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | ▏ | **293** | 19 | 531 |
 | 211 | 🇬🇦 <a href="../gabon.md">Gabon</a> | ▏ | **292** | 1.4k | 16k |
 | 212 | 🇸🇿 <a href="../eswatini.md">Eswatini</a> | ▏ | **277** | 812 | 9.7k |
-| 213 | 🇹🇰 <a href="../tokelau.md">Tokelau</a> | ▏ | **250** | 754 | 5 |
+| 213 | 🇹🇰 <a href="../tokelau.md">Tokelau</a> | ▏ | **249** | 753 | 5 |
 | 214 | 🇲🇸 <a href="../montserrat.md">Montserrat</a> | ▏ | **213** | 48 | 86 |
 | 215 | 🇻🇨 <a href="../st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> | ▏ | **190** | 193 | 851 |
 | 216 | 🇫🇲 <a href="../micronesia.md">Micronesia</a> | ▏ | **185** | 86 | 8.3k |

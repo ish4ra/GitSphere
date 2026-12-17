@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narze"><b>Manassarn &quot;Noom&quot; Manoonchai</b></a><br><sub>&#64;narze · 826 followers</sub></td>
+<td><a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narze"><b>Manassarn &quot;Noom&quot; Manoonchai</b></a><br><sub>&#64;narze · 824 followers</sub></td>
 <td align="right"><b>1,447</b></td>
 <td align="right">1,057</td>
 <td align="right">293</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/akexorcist"><img src="https://avatars.githubusercontent.com/u/1949576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akexorcist"><b>Akexorcist</b></a><br><sub>&#64;akexorcist · 1,100 followers</sub></td>
+<td><a href="https://github.com/akexorcist"><img src="https://avatars.githubusercontent.com/u/1949576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akexorcist"><b>Akexorcist</b></a><br><sub>&#64;akexorcist · 1,099 followers</sub></td>
 <td align="right"><b>755</b></td>
 <td align="right">672</td>
 <td align="right">61</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/al3rez"><img src="https://avatars.githubusercontent.com/u/15009059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al3rez"><b>Alireza Bashiri</b></a><br><sub>&#64;al3rez · 94 followers</sub></td>
+<td><a href="https://github.com/al3rez"><img src="https://avatars.githubusercontent.com/u/15009059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al3rez"><b>Alireza Bashiri</b></a><br><sub>&#64;al3rez · 93 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">430</td>
 <td align="right">16</td>
@@ -1125,7 +1125,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 246 of 1,675 discovered developers (1,429 awaiting measurement).
+- **Measured:** 246 of 1,716 discovered developers (1,470 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

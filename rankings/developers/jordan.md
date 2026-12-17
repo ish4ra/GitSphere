@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/skkuull"><img src="https://avatars.githubusercontent.com/u/86374920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skkuull"><b>skkuull</b></a><br><sub>&#64;skkuull</sub></td>
 <td align="right"><b>114</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><sub>Hashemite Kingdom of Jordan</sub></td>
 </tr>
 <tr>

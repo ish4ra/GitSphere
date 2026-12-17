@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/avehtari"><img src="https://avatars.githubusercontent.com/u/6705400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avehtari"><b>Aki Vehtari</b></a><br><sub>&#64;avehtari</sub></td>
-<td align="right"><b>1,064</b></td>
+<td align="right"><b>1,063</b></td>
 <td align="right">35</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -983,15 +983,15 @@
 | 341 | [Juha Kukkonen](https://github.com/juhaku) <sub>&#64;juhaku</sub> | **114** | 13 | <sub>Finland</sub> |
 | 342 | [Markus Ottela](https://github.com/maqp) <sub>&#64;maqp</sub> | **114** | 4 | <sub>Helsinki, Finland</sub> |
 | 343 | [Saim Akhtar](https://github.com/Saim-Akhtar) <sub>&#64;Saim-Akhtar</sub> | **113** | 63 | <sub>Espoo, Finland</sub> |
-| 344 | [Kadidja Pukki](https://github.com/KadiPukki) <sub>&#64;KadiPukki</sub> | **113** | 21 | <sub>Helsinki, Finland</sub> |
+| 344 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **112** | 172 | <sub>Helsinki</sub> |
 | 345 | [Henrique Lacreta Alves](https://github.com/henriquelalves) <sub>&#64;henriquelalves</sub> | **112** | 73 | <sub>Helsinki, Finland</sub> |
 | 346 | [Enrique Santos](https://github.com/blueminder) <sub>&#64;blueminder</sub> | **112** | 40 | <sub>Helsinki, Finland</sub> |
 | 347 | [Otto Sulin](https://github.com/ottosulin) <sub>&#64;ottosulin</sub> | **112** | 30 | <sub>Finland</sub> |
-| 348 | [Juha Tauriainen](https://github.com/JuhQ) <sub>&#64;JuhQ</sub> | **111** | 280 | <sub>Helsinki, Finland</sub> |
-| 349 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **111** | 172 | <sub>Helsinki</sub> |
-| 350 | [Q-Hưng](https://github.com/q-hung) <sub>&#64;q-hung</sub> | **111** | 77 | <sub>Espoo</sub> |
-| 351 | [Anna-Maria Meriniemi](https://github.com/TheAMM) <sub>&#64;TheAMM</sub> | **111** | 20 | <sub>Finland</sub> |
-| 352 | [Heikki Hannikainen](https://github.com/hessu) <sub>&#64;hessu</sub> | **110** | 99 | <sub>Helsinki, Finland</sub> |
+| 348 | [Kadidja Pukki](https://github.com/KadiPukki) <sub>&#64;KadiPukki</sub> | **112** | 21 | <sub>Helsinki, Finland</sub> |
+| 349 | [Juha Tauriainen](https://github.com/JuhQ) <sub>&#64;JuhQ</sub> | **111** | 280 | <sub>Helsinki, Finland</sub> |
+| 350 | [Heikki Hannikainen](https://github.com/hessu) <sub>&#64;hessu</sub> | **111** | 99 | <sub>Helsinki, Finland</sub> |
+| 351 | [Q-Hưng](https://github.com/q-hung) <sub>&#64;q-hung</sub> | **111** | 77 | <sub>Espoo</sub> |
+| 352 | [Anna-Maria Meriniemi](https://github.com/TheAMM) <sub>&#64;TheAMM</sub> | **111** | 20 | <sub>Finland</sub> |
 | 353 | [Jarmo Puttonen](https://github.com/putsi) <sub>&#64;putsi</sub> | **110** | 28 | <sub>Finland</sub> |
 | 354 | [Lewis](https://github.com/oystercafe) <sub>&#64;oystercafe</sub> | **110** | 19 | <sub>Helsinki</sub> |
 | 355 | [Javier Hernandez](https://github.com/wickathou) <sub>&#64;wickathou</sub> | **109** | 157 | <sub>Helsinki</sub> |

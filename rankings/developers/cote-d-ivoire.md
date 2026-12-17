@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/agazinakou"><img src="https://avatars.githubusercontent.com/u/22053891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agazinakou"><b>Lamine AZINAKOU</b></a><br><sub>&#64;agazinakou</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">30</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
@@ -1006,8 +1006,8 @@
 | 364 | [mouhamed](https://github.com/abouzeyd) <sub>&#64;abouzeyd</sub> | **2** | 23 | <sub>Ivory Coast</sub> |
 | 365 | [Monsia](https://github.com/DMonsia) <sub>&#64;DMonsia</sub> | **2** | 23 | <sub>Côte d&#39;Ivoire</sub> |
 | 366 | [rodrigue houelete wanonkou](https://github.com/RodrigueDev13) <sub>&#64;RodrigueDev13</sub> | **2** | 22 | <sub>Abidjan Côte d&#39;ivoire</sub> |
-| 367 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **2** | 21 | <sub>Ivory Coast</sub> |
-| 368 | [Emmanuel Bilson](https://github.com/BilsonTec) <sub>&#64;BilsonTec</sub> | **2** | 20 | <sub>Côte d&#39;Ivoire, Grand-Bassam</sub> |
+| 367 | [Emmanuel Bilson](https://github.com/BilsonTec) <sub>&#64;BilsonTec</sub> | **2** | 21 | <sub>Côte d&#39;Ivoire, Grand-Bassam</sub> |
+| 368 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **2** | 21 | <sub>Ivory Coast</sub> |
 | 369 | [Armand Kouassi](https://github.com/krak225) <sub>&#64;krak225</sub> | **2** | 19 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 370 | [BALLO IBRAHIM](https://github.com/BALLOIBRAHIM) <sub>&#64;BALLOIBRAHIM</sub> | **2** | 18 | <sub>Côte d&#39;ivoire/Cocody</sub> |
 | 371 | [Emericktahe](https://github.com/Emericktahe) <sub>&#64;Emericktahe</sub> | **2** | 18 | <sub>Ivory Coast</sub> |

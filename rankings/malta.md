@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GODrums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GODrums/BetterFloat"><b>GODrums/BetterFloat</b></a><br><sub>Enhance your website experience on 20+ CS2 skin markets</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>

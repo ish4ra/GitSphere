@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/damieng-zx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng-zx/pixelworld"><b>damieng-zx/pixelworld</b></a><br><sub>ZX Spectrum bitmap font tools.</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/damieng-zx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng-zx/zx84"><b>damieng-zx/zx84</b></a><br><sub>8-bit computer emulator for your browser with MCP server</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 22 | ████████ | 427 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
+| C# | 22 | ████████ | 426 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
 | PHP | 10 | ███▋ | 116 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
 | TypeScript | 10 | ███▋ | 52 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
 | No language detected | 8 | ██▉ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |

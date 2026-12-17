@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/RyanKung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RyanKung/stack"><b>RyanKung/stack</b></a><br><sub>The Python Tool stack (unstable)</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
@@ -619,24 +619,24 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-strategy-lab"><b>HeCC928/shanghai-strategy-lab</b></a><br><sub>&#96;&#96;&#96;text Interactive A-share strategy research with staged entries, walk-forward validation, trade-level explanations an…</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><img src="https://github.com/hominsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hominsu/freegpt35"><b>hominsu/freegpt35</b></a> <sub>archived</sub><br><sub>Unlimited free GPT-3.5 turbo API service.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-firebase-example"><b>wahengchang/nodejs-firebase-example</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-strategy-lab"><b>HeCC928/shanghai-strategy-lab</b></a><br><sub>&#96;&#96;&#96;text Interactive A-share strategy research with staged entries, walk-forward validation, trade-level explanations an…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/Var_Risk_Agent"><b>HeCC928/Var&#95;Risk&#95;Agent</b></a><br><sub>DeepSeek-powered portfolio risk research agent for Shanghai A-shares and U.S. equities, featuring VaR/ES backtesting, e…</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">0</td>
-<td>Python</td>
+<td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/AMD-RX-Series-VBIOS-macOS"><b>igarashikenshin/AMD-RX-Series-VBIOS-macOS</b></a> <sub>archived</sub><br><sub>VBIOS for macOS AMD Native Graphics Card</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">21</td>
+<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by Python (25 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 25 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| No language detected | 24 | ███████▋ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| JavaScript | 13 | ████▏ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| C++ | 8 | ██▌ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| Jupyter Notebook | 4 | █▎ | 329 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| No language detected | 24 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| Python | 24 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| JavaScript | 13 | ████▍ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| Jupyter Notebook | 4 | █▍ | 329 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| C# | 4 | █▍ | 201 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 337 | #23 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
-| C# | 3 | █ | 162 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #22 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
 | MATLAB | 1 | ▍ | 83 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
@@ -757,7 +757,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 39 stars; 150 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 10 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

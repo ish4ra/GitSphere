@@ -1,14 +1,16 @@
 {
 "schemaVersion": 3,
 "country": "WS",
-"round": 1,
-"roundStartedAt": "2026-11-24T21:25:10.396Z",
+"round": 2,
+"roundStartedAt": "2026-12-17T01:06:19.726Z",
 "terms": {"count":41,"fingerprint":"41:ad074397"},
-"termIndex": 40,
+"termIndex": 0,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
-"completedRounds": [],
-"stats": {"requests":84,"pages":84,"accounts":255},
-"updatedAt": "2026-12-16T17:23:38.913Z"
+"completedRounds": [
+  {"round":1,"startedAt":"2026-11-24T21:25:10.396Z","completedAt":"2026-12-17T01:06:19.726Z","terms":41,"unresolved":0}
+],
+"stats": {"requests":86,"pages":86,"accounts":255},
+"updatedAt": "2026-12-17T01:06:19.726Z"
 }

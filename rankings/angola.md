@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/manuelernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelernesto/meu_kumbu"><b>manuelernesto/meu&#95;kumbu</b></a><br><sub>💵Meu Kumbu 💰 (Means My Money) is a template app that people can use to build their owns Wallet 🤑 or a mobile 🏦 bank…</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">13</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><img src="https://github.com/nextbss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextbss/injector_io"><b>nextbss/injector&#95;io</b></a><br><sub>InjectorIO - Dependency Injection for Flutter</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/eliezerantonio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliezerantonio/my-flutter-challenges"><b>eliezerantonio/my-flutter-challenges</b></a><br><sub>All projects Flutter</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">14</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/manuelernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelernesto/meu_kumbu"><b>manuelernesto/meu&#95;kumbu</b></a><br><sub>💵Meu Kumbu 💰 (Means My Money) is a template app that people can use to build their owns Wallet 🤑 or a mobile 🏦 bank…</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">13</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -737,7 +737,7 @@
 | Python | 10 | ██▊ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
 | JavaScript | 9 | ██▌ | 235 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
 | No language detected | 6 | █▋ | 458 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
-| Kotlin | 6 | █▋ | 202 | #16 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
+| Kotlin | 6 | █▋ | 200 | #18 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
 | C++ | 5 | █▍ | 115 | #32 <a href="https://github.com/antonio-nicolau/chaleno">antonio-nicolau/chaleno</a> |
 | PHP | 4 | █▏ | 80 | #51 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
 | Shell | 4 | █▏ | 76 | #62 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |

@@ -227,37 +227,37 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/geosem42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geosem42/laravel-reddit"><b>geosem42/laravel-reddit</b></a> <sub>archived</sub><br><sub>Reddit clone built with Laravel 5</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/teddyzeenny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teddyzeenny/ember-mocha-adapter"><b>teddyzeenny/ember-mocha-adapter</b></a><br><sub>A mocha adapter for ember-testing.</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-scheduler"><b>KABBOUCHI/adonisjs-scheduler</b></a><br><sub>Task scheduler for AdonisJS</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/AmmarMohanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarMohanna/oreilly-mlops-bootcamp"><b>AmmarMohanna/oreilly-mlops-bootcamp</b></a></td>
 <td align="right"><b>97</b></td>
 <td align="right">93</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>

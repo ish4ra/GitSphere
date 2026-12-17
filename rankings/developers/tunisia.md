@@ -754,21 +754,21 @@
 | 120 | [Karim Ben Romdhane](https://github.com/karoumbr) <sub>&#64;karoumbr</sub> | **121** | 105 | <sub>Tunisia</sub> |
 | 121 | [Ghazi Triki](https://github.com/GhaziTriki) <sub>&#64;GhaziTriki</sub> | **117** | 22 | <sub>Tunisia</sub> |
 | 122 | [Khouloud ALKHAMMASSI](https://github.com/ggirlk) <sub>&#64;ggirlk</sub> | **116** | 60 | <sub>Tunisia</sub> |
-| 123 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **114** | 710 | <sub>Tunisia-Sousse</sub> |
+| 123 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **115** | 710 | <sub>Tunisia-Sousse</sub> |
 | 124 | [Rayen Ghanmi](https://github.com/rayenghanmi) <sub>&#64;rayenghanmi</sub> | **114** | 8 | <sub>Tunisia</sub> |
-| 125 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **114** | 3 | <sub>tunis</sub> |
-| 126 | [ben hssan med amin](https://github.com/medamin20) <sub>&#64;medamin20</sub> | **113** | 17 | <sub>Tunisia</sub> |
-| 127 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **112** | 44 | <sub>Monastir, Tunisia</sub> |
-| 128 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **111** | 42 | <sub>Tunisia</sub> |
-| 129 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
+| 125 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **113** | 3 | <sub>tunis</sub> |
+| 126 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **112** | 44 | <sub>Monastir, Tunisia</sub> |
+| 127 | [ben hssan med amin](https://github.com/medamin20) <sub>&#64;medamin20</sub> | **112** | 17 | <sub>Tunisia</sub> |
+| 128 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
+| 129 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **110** | 42 | <sub>Tunisia</sub> |
 | 130 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **110** | 16 | <sub>Tunis</sub> |
 | 131 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
 | 132 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **109** | 119 | <sub>Tunisia</sub> |
-| 133 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **108** | 50 | <sub>Tunisia</sub> |
-| 134 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
-| 135 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **108** | 4 | <sub>Tunisia</sub> |
-| 136 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **107** | 25 | <sub>Tunisia</sub> |
-| 137 | [Aliester](https://github.com/AliesterEroan) <sub>&#64;AliesterEroan</sub> | **107** | 21 | <sub>Tunisia</sub> |
+| 133 | [Aliester](https://github.com/AliesterEroan) <sub>&#64;AliesterEroan</sub> | **109** | 21 | <sub>Tunisia</sub> |
+| 134 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **108** | 50 | <sub>Tunisia</sub> |
+| 135 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
+| 136 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **108** | 4 | <sub>Tunisia</sub> |
+| 137 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **107** | 25 | <sub>Tunisia</sub> |
 | 138 | [lamisChebbi](https://github.com/lamisChebbi) <sub>&#64;lamisChebbi</sub> | **106** | 11 | <sub>Tunisia</sub> |
 | 139 | [Adem Baccara](https://github.com/Adembc) <sub>&#64;Adembc</sub> | **105** | 56 | <sub>Tunisia</sub> |
 | 140 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **104** | 49 | <sub>Tunisia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,602 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,639 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

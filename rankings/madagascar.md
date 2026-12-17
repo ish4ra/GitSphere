@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/Abdoul-sudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdoul-sudo/worklog"><b>Abdoul-sudo/worklog</b></a><br><sub>A Claude Code mod that tracks time, tokens and API cost per project. It also shows when your prompt cache goes cold and…</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/dahromy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahromy/symfony-hexagonal-architecture"><b>dahromy/symfony-hexagonal-architecture</b></a><br><sub>Example of a Symfony application using Domain-Driven Design (DDD) and Test Driver Development (TDD) principes keeping t…</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">18</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Abdoul-sudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdoul-sudo/worklog"><b>Abdoul-sudo/worklog</b></a><br><sub>A Claude Code mod that tracks time, tokens and API cost per project. It also shows when your prompt cache goes cold and…</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -736,7 +736,7 @@
 | Python | 16 | ██████▍ | 674 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
 | Rust | 14 | █████▋ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 13 | █████▎ | 399 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
-| PHP | 6 | ██▍ | 308 | #16 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
+| PHP | 6 | ██▍ | 308 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | JavaScript | 5 | ██ | 174 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | Lua | 4 | █▋ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | Java | 3 | █▎ | 95 | #34 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |

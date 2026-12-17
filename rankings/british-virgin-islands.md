@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/flayerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flayerlabs/flaunchgg-contracts"><b>flayerlabs/flaunchgg-contracts</b></a><br><sub>The ƒlaunch protocol is an innovative platform designed to revolutionize the way memecoins are launched and traded.</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>Solidity</td>
 </tr>
 <tr>

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T10:47:44.335Z",
 "terms": {"count":141,"fingerprint":"141:394b6fb3"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Albania","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T05:23:53Z","2022-02-08T08:05:48Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:23:52Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:44.335Z","stats":{"splits":29,"leaves":28,"pages":67}},
+"specIndex": 1,
+"active": {"term":"Albania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T01:08:02.479Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":96,"pages":67,"accounts":2181},
-"updatedAt": "2026-11-22T10:47:44.335Z"
+"stats": {"requests":102,"pages":73,"accounts":2415},
+"updatedAt": "2026-12-17T01:08:02.479Z"
 }

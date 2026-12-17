@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/buttercloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buttercloud/stripe_tester"><b>buttercloud/stripe&#95;tester</b></a><br><sub>Test Stripe webhooks locally.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">8</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/baselhusam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baselhusam/daily-hub"><b>baselhusam/daily-hub</b></a><br><sub>A personal command center for projects, tasks, and daily habits. Self-hosted, single-user, Next.js + SQLite.</sub></td>
 <td align="right"><b>80</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/Ali-aqrabawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-aqrabawi/gomiko"><b>Ali-aqrabawi/gomiko</b></a><br><sub>multi-vendor networking SDK.</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | PHP | 2 | █ | 309 | #21 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | C++ | 2 | █ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #41 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
-| Ruby | 2 | █ | 199 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
+| Ruby | 2 | █ | 199 | #51 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #67 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #17 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PowerShell | 1 | ▌ | 126 | #47 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |

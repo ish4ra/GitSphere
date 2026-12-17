@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/lfarssi"><img src="https://avatars.githubusercontent.com/u/119127725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfarssi"><b>MOHAMED EL FARSSI</b></a><br><sub>&#64;lfarssi · 110 followers</sub></td>
+<td><a href="https://github.com/lfarssi"><img src="https://avatars.githubusercontent.com/u/119127725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfarssi"><b>MOHAMED EL FARSSI</b></a><br><sub>&#64;lfarssi · 111 followers</sub></td>
 <td align="right"><b>12,885</b></td>
 <td align="right">12,848</td>
 <td align="right">3</td>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/reblox01"><img src="https://avatars.githubusercontent.com/u/74146687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reblox01"><b>0x8D</b></a><br><sub>&#64;reblox01 · 113 followers</sub></td>
+<td><a href="https://github.com/reblox01"><img src="https://avatars.githubusercontent.com/u/74146687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reblox01"><b>0x8D</b></a><br><sub>&#64;reblox01 · 114 followers</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">1,032</td>
 <td align="right">56</td>

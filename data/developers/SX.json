@@ -5,7 +5,7 @@
 "country": {"code":"SX","name":"Sint Maarten","slug":"sint-maarten"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":28,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":10,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":28,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":10,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkwNTgwMjIy","login":"SxMAbel","name":"SXM_ABEL","url":"https://github.com/SxMAbel","avatarUrl":"https://avatars.githubusercontent.com/u/90580222?s=80&v=4","followers":9,"publicRepos":19,"location":"Philipsburg, Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"U_kgDOBtayzg","login":"repro-code","name":"Maarten Plonk","url":"https://github.com/repro-code","avatarUrl":"https://avatars.githubusercontent.com/u/114733774?s=80&v=4","followers":3,"publicRepos":18,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -36,8 +36,8 @@
   {"rank":27,"id":"MDQ6VXNlcjUwMzI2Njc1","login":"neo115162","name":"Terrance Baptiste","url":"https://github.com/neo115162","avatarUrl":"https://avatars.githubusercontent.com/u/50326675?s=80&v=4","followers":0,"publicRepos":0,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":28,"id":"U_kgDODBSc8Q","login":"sxmcaesar","name":"Esexem","url":"https://github.com/sxmcaesar","avatarUrl":"https://avatars.githubusercontent.com/u/202677489?s=80&v=4","followers":0,"publicRepos":0,"location":"Sint Maarten","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "38d24748b36751a1",
-"updatedAt": "2026-12-16T10:40:24.001Z",
+"contentHash": "d4214bb9af8adb9e",
+"updatedAt": "2026-12-17T01:22:25.471Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-16T10:40:24.001Z"
+"generatedAt": "2026-12-17T01:22:25.471Z"
 }

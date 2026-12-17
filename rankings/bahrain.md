@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/i3sam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i3sam/OrbitDrop"><b>i3sam/OrbitDrop</b></a><br><sub>Drag files in Windows Explorer, tap Shift, and pick an action from a radial wheel at your cursor. Convert, edit and man…</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
@@ -479,52 +479,52 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">3</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/ov-tron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ov-tron/altV-Manager"><b>ov-tron/altV-Manager</b></a><br><sub>Automated alt:V server manager w/ Multi resource/categorization support</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/role-components"><b>FnrDev/role-components</b></a><br><sub>An easy bot to create discord buttons &amp; select menu components.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/sayed3li97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android"><b>sayed3li97/Chat-Gemini-Native-Android</b></a><br><sub>Open-source Android chat app for the Gemini API via Google AI Studio. Send messages, upload and remove images, built wi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/KeyAdder"><b>fairbird/KeyAdder</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Muzzy73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muzzy73/rclone_integration"><b>Muzzy73/rclone&#95;integration</b></a><br><sub>Frappe integration with Rclone</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">2</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -744,7 +744,7 @@
 | C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
 | Objective-C | 3 | █▎ | 83 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
 | Swift | 3 | █▎ | 30 | #51 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
-| TypeScript | 2 | ▊ | 17 | #68 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
+| TypeScript | 2 | ▊ | 17 | #69 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
 | Java | 1 | ▍ | 47 | #22 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
 | Solidity | 1 | ▍ | 22 | #32 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
@@ -752,9 +752,9 @@
 | Go | 1 | ▍ | 12 | #58 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
 | BitBake | 1 | ▍ | 11 | #61 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |
 | EJS | 1 | ▍ | 11 | #62 <a href="https://github.com/FnrDev/dashboard">FnrDev/dashboard</a> |
+| Rust | 1 | ▍ | 11 | #66 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
 | Dockerfile | 1 | ▍ | 10 | #73 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
-| Kotlin | 1 | ▍ | 10 | #69 <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android">sayed3li97/Chat-Gemini-Native-Android</a> |
-| Rust | 1 | ▍ | 10 | #72 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Kotlin | 1 | ▍ | 10 | #70 <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android">sayed3li97/Chat-Gemini-Native-Android</a> |
 | AutoHotkey | 1 | ▍ | 8 | #88 <a href="https://github.com/a7md0/InstagramDMCleaner">a7md0/InstagramDMCleaner</a> |
 | Vue | 1 | ▍ | 7 | #95 <a href="https://github.com/alinoaimi/v-minusplusinput">alinoaimi/v-minusplusinput</a> |
 

@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/jdx"><img src="https://avatars.githubusercontent.com/u/216188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdx"><b>jdx</b></a><br><sub>&#64;jdx · 4,555 followers</sub></td>
+<td><a href="https://github.com/jdx"><img src="https://avatars.githubusercontent.com/u/216188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdx"><b>jdx</b></a><br><sub>&#64;jdx · 4,557 followers</sub></td>
 <td align="right"><b>22,049</b></td>
 <td align="right">12,039</td>
 <td align="right">9,264</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/yongjhih"><img src="https://avatars.githubusercontent.com/u/213736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yongjhih"><b>Yongjhih Chen</b></a><br><sub>&#64;yongjhih · 594 followers</sub></td>
+<td><a href="https://github.com/yongjhih"><img src="https://avatars.githubusercontent.com/u/213736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yongjhih"><b>Yongjhih Chen</b></a><br><sub>&#64;yongjhih · 593 followers</sub></td>
 <td align="right"><b>1,210</b></td>
 <td align="right">1,145</td>
 <td align="right">55</td>
@@ -1115,7 +1115,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 245 of 2,228 discovered developers (1,983 awaiting measurement).
+- **Measured:** 245 of 2,233 discovered developers (1,988 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

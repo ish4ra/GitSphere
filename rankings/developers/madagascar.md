@@ -241,14 +241,14 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina</sub></td>
-<td align="right"><b>111</b></td>
+<td><a href="https://github.com/rica213"><img src="https://avatars.githubusercontent.com/u/10439283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rica213"><b>Clarielle Larissa (Ƭao)</b></a><br><sub>&#64;rica213</sub></td>
+<td align="right"><b>112</b></td>
 <td align="right">24</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/rica213"><img src="https://avatars.githubusercontent.com/u/10439283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rica213"><b>Clarielle Larissa (Ƭao)</b></a><br><sub>&#64;rica213</sub></td>
+<td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">24</td>
 <td><sub>Madagascar</sub></td>
