@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topjohnwu"><b>John Wu</b></a><br><sub>&#64;topjohnwu</sub></td>
-<td align="right"><b>12,446</b></td>
+<td align="right"><b>12,449</b></td>
 <td align="right">51</td>
 <td><sub>US / Taiwan</sub></td>
 </tr>
@@ -1275,13 +1275,13 @@
 | 625 | [OnCloud](https://github.com/OnCloud125252) <sub>&#64;OnCloud125252</sub> | **109** | 63 | <sub>Taiwan, Taipei</sub> |
 | 626 | [Salas](https://github.com/leVirve) <sub>&#64;leVirve</sub> | **109** | 55 | <sub>Taiwan</sub> |
 | 627 | [Anakin](https://github.com/anakin1028) <sub>&#64;anakin1028</sub> | **109** | 14 | <sub>Taiwan</sub> |
-| 628 | [Sergey Fedorov](https://github.com/barracuda156) <sub>&#64;barracuda156</sub> | **108** | 809 | <sub>Taiwan</sub> |
-| 629 | [Kevin Yang](https://github.com/chgc) <sub>&#64;chgc</sub> | **108** | 158 | <sub>Taiwan</sub> |
-| 630 | [Zero Huang](https://github.com/johnroyer) <sub>&#64;johnroyer</sub> | **108** | 93 | <sub>Taiwan</sub> |
-| 631 | [ben6](https://github.com/benwei) <sub>&#64;benwei</sub> | **108** | 58 | <sub>Taiwan</sub> |
-| 632 | [Red Meow](https://github.com/aifred0729-TW) <sub>&#64;aifred0729-TW</sub> | **108** | 39 | <sub>Taiwan</sub> |
-| 633 | [古耕全(Mike Ku)](https://github.com/mikeku1116) <sub>&#64;mikeku1116</sub> | **108** | 34 | <sub>Taiwan</sub> |
-| 634 | [yaodehuang(Nick Huang)](https://github.com/yaodehaung) <sub>&#64;yaodehaung</sub> | **108** | 17 | <sub>Taipei</sub> |
+| 628 | [Kevin Yang](https://github.com/chgc) <sub>&#64;chgc</sub> | **108** | 158 | <sub>Taiwan</sub> |
+| 629 | [Zero Huang](https://github.com/johnroyer) <sub>&#64;johnroyer</sub> | **108** | 93 | <sub>Taiwan</sub> |
+| 630 | [ben6](https://github.com/benwei) <sub>&#64;benwei</sub> | **108** | 58 | <sub>Taiwan</sub> |
+| 631 | [Red Meow](https://github.com/aifred0729-TW) <sub>&#64;aifred0729-TW</sub> | **108** | 39 | <sub>Taiwan</sub> |
+| 632 | [古耕全(Mike Ku)](https://github.com/mikeku1116) <sub>&#64;mikeku1116</sub> | **108** | 34 | <sub>Taiwan</sub> |
+| 633 | [yaodehuang(Nick Huang)](https://github.com/yaodehaung) <sub>&#64;yaodehaung</sub> | **108** | 17 | <sub>Taipei</sub> |
+| 634 | [Sergey Fedorov](https://github.com/barracuda156) <sub>&#64;barracuda156</sub> | **107** | 809 | <sub>Taiwan</sub> |
 | 635 | [KID](https://github.com/KID421) <sub>&#64;KID421</sub> | **107** | 499 | <sub>Taiwan</sub> |
 | 636 | [Jimmy Ma](https://github.com/mengtsema) <sub>&#64;mengtsema</sub> | **107** | 107 | <sub>Taipei, Taiwan</sub> |
 | 637 | [RinHizakura](https://github.com/RinHizakura) <sub>&#64;RinHizakura</sub> | **107** | 78 | <sub>Taiwan</sub> |
@@ -1296,12 +1296,12 @@
 | 646 | [Hina Chen](https://github.com/hinablue) <sub>&#64;hinablue</sub> | **106** | 149 | <sub>Taiwan</sub> |
 | 647 | [SimbaFs](https://github.com/simbafs) <sub>&#64;simbafs</sub> | **106** | 127 | <sub>NCKU, Taiwan</sub> |
 | 648 | [Nebiyu](https://github.com/nebiyuelias1) <sub>&#64;nebiyuelias1</sub> | **106** | 120 | <sub>Taiwan</sub> |
-| 649 | [Kakashi Liu](https://github.com/kkc) <sub>&#64;kkc</sub> | **106** | 81 | <sub>Taiwan</sub> |
-| 650 | [廖健](https://github.com/colorhook) <sub>&#64;colorhook</sub> | **106** | 66 | <sub>YuHang Taiwan</sub> |
-| 651 | [Juliana Praxedes](https://github.com/praxeds) <sub>&#64;praxeds</sub> | **106** | 39 | <sub>Taiwan</sub> |
-| 652 | [Pardn Chiu](https://github.com/pardnchiu) <sub>&#64;pardnchiu</sub> | **106** | 20 | <sub>Taiwan</sub> |
-| 653 | [Chun-Ying Huang](https://github.com/chunying) <sub>&#64;chunying</sub> | **106** | 18 | <sub>Hsinchu, Taiwan</sub> |
-| 654 | [pc035860](https://github.com/pc035860) <sub>&#64;pc035860</sub> | **105** | 107 | <sub>Taipei, Taiwan</sub> |
+| 649 | [廖健](https://github.com/colorhook) <sub>&#64;colorhook</sub> | **106** | 66 | <sub>YuHang Taiwan</sub> |
+| 650 | [Juliana Praxedes](https://github.com/praxeds) <sub>&#64;praxeds</sub> | **106** | 39 | <sub>Taiwan</sub> |
+| 651 | [Pardn Chiu](https://github.com/pardnchiu) <sub>&#64;pardnchiu</sub> | **106** | 20 | <sub>Taiwan</sub> |
+| 652 | [Chun-Ying Huang](https://github.com/chunying) <sub>&#64;chunying</sub> | **106** | 18 | <sub>Hsinchu, Taiwan</sub> |
+| 653 | [pc035860](https://github.com/pc035860) <sub>&#64;pc035860</sub> | **105** | 107 | <sub>Taipei, Taiwan</sub> |
+| 654 | [Kakashi Liu](https://github.com/kkc) <sub>&#64;kkc</sub> | **105** | 81 | <sub>Taiwan</sub> |
 | 655 | [張旭](https://github.com/zx1986) <sub>&#64;zx1986</sub> | **105** | 78 | <sub>Taiwan</sub> |
 | 656 | [Alfons Hwu](https://github.com/Alfons0329) <sub>&#64;Alfons0329</sub> | **105** | 57 | <sub>Taiwan</sub> |
 | 657 | [ChickenBenny](https://github.com/ChickenBenny) <sub>&#64;ChickenBenny</sub> | **105** | 39 | <sub>Taipei, Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,872 attributed developers are tracked; the cutoff is 69 followers.
+- Organizations are excluded. 1,904 attributed developers are tracked; the cutoff is 69 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

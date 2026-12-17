@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/anjmao"><img src="https://avatars.githubusercontent.com/u/3028012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjmao"><b>Andžej Maciusovič</b></a><br><sub>&#64;anjmao</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">155</td>
-<td><sub>Lithuania, Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/zaibacu"><img src="https://avatars.githubusercontent.com/u/606346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaibacu"><b>Šarūnas Navickas</b></a><br><sub>&#64;zaibacu</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">79</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/KarabulutCan"><img src="https://avatars.githubusercontent.com/u/34143879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarabulutCan"><b>Can Karabulut</b></a><br><sub>&#64;KarabulutCan</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">43</td>
 <td><sub>Lithuania / Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/schors"><img src="https://avatars.githubusercontent.com/u/3613666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schors"><b>Filipp Kulin</b></a><br><sub>&#64;schors</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">32</td>
 <td><sub>Vilnius, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/anjmao"><img src="https://avatars.githubusercontent.com/u/3028012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjmao"><b>Andžej Maciusovič</b></a><br><sub>&#64;anjmao</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">155</td>
+<td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

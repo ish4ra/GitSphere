@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshwcomeau"><b>Joshua Comeau</b></a><br><sub>&#64;joshwcomeau</sub></td>
-<td align="right"><b>8,228</b></td>
+<td align="right"><b>8,227</b></td>
 <td align="right">235</td>
 <td><sub>Montreal, QC</sub></td>
 </tr>
@@ -801,7 +801,7 @@
 | 167 | [Zeeshan Ahmad](https://github.com/ziishaned) <sub>&#64;ziishaned</sub> | **1,150** | 54 | <sub>Toronto, Canada</sub> |
 | 168 | [Mariatta](https://github.com/Mariatta) <sub>&#64;Mariatta</sub> | **1,143** | 202 | <sub>Canada</sub> |
 | 169 | [Leigh Halliday](https://github.com/leighhalliday) <sub>&#64;leighhalliday</sub> | **1,135** | 248 | <sub>Toronto, Canada</sub> |
-| 170 | [Bruno Borges](https://github.com/brunoborges) <sub>&#64;brunoborges</sub> | **1,122** | 398 | <sub>Montreal, Canada</sub> |
+| 170 | [Bruno Borges](https://github.com/brunoborges) <sub>&#64;brunoborges</sub> | **1,123** | 398 | <sub>Montreal, Canada</sub> |
 | 171 | [Dmitri Sotnikov](https://github.com/yogthos) <sub>&#64;yogthos</sub> | **1,121** | 309 | <sub>Toronto, Canada</sub> |
 | 172 | [bardiafa](https://github.com/barry-far) <sub>&#64;barry-far</sub> | **1,121** | 4 | <sub>Toronto, ON</sub> |
 | 173 | [Ben Vinegar](https://github.com/benvinegar) <sub>&#64;benvinegar</sub> | **1,112** | 49 | <sub>Toronto, Canada</sub> |
@@ -929,8 +929,8 @@
 | 287 | [iH8sn0w](https://github.com/iH8sn0w) <sub>&#64;iH8sn0w</sub> | **724** | 26 | <sub>Toronto, Canada</sub> |
 | 288 | [Ahmad Nassri](https://github.com/ahmadnassri) <sub>&#64;ahmadnassri</sub> | **723** | 121 | <sub>Toronto, Canada</sub> |
 | 289 | [Marco](https://github.com/marcopeix) <sub>&#64;marcopeix</sub> | **723** | 79 | <sub>Montreal</sub> |
-| 290 | [Scott Durow](https://github.com/scottdurow) <sub>&#64;scottdurow</sub> | **722** | 56 | <sub>Vancouver, Canada</sub> |
-| 291 | [Jerome Gravel-Niquet](https://github.com/jeromegn) <sub>&#64;jeromegn</sub> | **721** | 219 | <sub>Montreal, QC</sub> |
+| 290 | [Jerome Gravel-Niquet](https://github.com/jeromegn) <sub>&#64;jeromegn</sub> | **721** | 219 | <sub>Montreal, QC</sub> |
+| 291 | [Scott Durow](https://github.com/scottdurow) <sub>&#64;scottdurow</sub> | **721** | 56 | <sub>Vancouver, Canada</sub> |
 | 292 | [Ela](https://github.com/ela-codes) <sub>&#64;ela-codes</sub> | **720** | 33 | <sub>Canada</sub> |
 | 293 | [Erik Roystan](https://github.com/IronWarrior) <sub>&#64;IronWarrior</sub> | **719** | 22 | <sub>Canada</sub> |
 | 294 | [Nick Schonning](https://github.com/nschonni) <sub>&#64;nschonni</sub> | **712** | 711 | <sub>Ottawa, Ontario, Canada</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,020 attributed developers are tracked; the cutoff is 256 followers.
+- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 256 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

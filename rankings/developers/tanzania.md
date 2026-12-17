@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1420,7 +1420,7 @@
 | 762 | [Charles Njau](https://github.com/CharlesNjau) <sub>&#64;CharlesNjau</sub> | **8** | 82 | <sub>Tanzania,Dar es salaam</sub> |
 | 763 | [Joshua Marandi](https://github.com/joshuaMarandi) <sub>&#64;joshuaMarandi</sub> | **8** | 55 | <sub>DAR ES SALAAM, TANZANIA</sub> |
 | 764 | [EDGARJN](https://github.com/EDGARJN) <sub>&#64;EDGARJN</sub> | **8** | 53 | <sub>Dar es salaam, Tanzania</sub> |
-| 765 | [Gemini](https://github.com/Code4Hacker) <sub>&#64;Code4Hacker</sub> | **8** | 49 | <sub>United Republic of Tanzania</sub> |
+| 765 | [Paulo Michael](https://github.com/Code4Hacker) <sub>&#64;Code4Hacker</sub> | **8** | 49 | <sub>United Republic of Tanzania</sub> |
 | 766 | [Efron Damasco](https://github.com/efron07) <sub>&#64;efron07</sub> | **8** | 49 | <sub>Dodoma- Tanzania</sub> |
 | 767 | [Michael Nandi](https://github.com/mikenandi) <sub>&#64;mikenandi</sub> | **8** | 47 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 768 | [Mangesho](https://github.com/barakacanbyte) <sub>&#64;barakacanbyte</sub> | **8** | 44 | <sub>Dar es Salaam, Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,656 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,674 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

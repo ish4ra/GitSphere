@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -875,8 +875,8 @@
 | 241 | [Yaron Shahrabani](https://github.com/yarons) <sub>&#64;yarons</sub> | **109** | 122 | <sub>Israel</sub> |
 | 242 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **109** | 50 | <sub>Israel</sub> |
 | 243 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
-| 244 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **108** | 3 | <sub>Israel</sub> |
-| 245 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
+| 244 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
+| 245 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **107** | 3 | <sub>Israel</sub> |
 | 246 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
 | 247 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **106** | 46 | <sub>Israel</sub> |
 | 248 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **106** | 44 | <sub>Raanana, Israel</sub> |
@@ -897,13 +897,13 @@
 | 255 | [Elad Meidar](https://github.com/eladmeidar) <sub>&#64;eladmeidar</sub> | **104** | 81 | <sub>Israel, Israel</sub> |
 | 256 | [Shai Berger](https://github.com/shaib) <sub>&#64;shaib</sub> | **104** | 55 | <sub>Israel</sub> |
 | 257 | [Boaz Ziniman](https://github.com/ziniman) <sub>&#64;ziniman</sub> | **104** | 45 | <sub>Israel</sub> |
-| 258 | [Danny Grander](https://github.com/grnd) <sub>&#64;grnd</sub> | **104** | 5 | <sub>Tel Aviv, Israel</sub> |
-| 259 | [Avi Haiat](https://github.com/thaiat) <sub>&#64;thaiat</sub> | **103** | 80 | <sub>Israel</sub> |
-| 260 | [Gabriel Grinberg](https://github.com/GabiGrin) <sub>&#64;GabiGrin</sub> | **103** | 70 | <sub>Tel Aviv, Israel</sub> |
-| 261 | [MordechaiHadad](https://github.com/MordechaiHadad) <sub>&#64;MordechaiHadad</sub> | **103** | 50 | <sub>Israel</sub> |
-| 262 | [David Gang](https://github.com/david-gang) <sub>&#64;david-gang</sub> | **103** | 49 | <sub>Jerusalem, Israel</sub> |
-| 263 | [Avi Lumelsky](https://github.com/avilum) <sub>&#64;avilum</sub> | **103** | 33 | <sub>Israel</sub> |
-| 264 | [Esty Kauftiel](https://github.com/EstyKauftiel) <sub>&#64;EstyKauftiel</sub> | **103** | 9 | <sub>Jerusalem, Israel</sub> |
+| 258 | [Avi Haiat](https://github.com/thaiat) <sub>&#64;thaiat</sub> | **103** | 80 | <sub>Israel</sub> |
+| 259 | [Gabriel Grinberg](https://github.com/GabiGrin) <sub>&#64;GabiGrin</sub> | **103** | 70 | <sub>Tel Aviv, Israel</sub> |
+| 260 | [MordechaiHadad](https://github.com/MordechaiHadad) <sub>&#64;MordechaiHadad</sub> | **103** | 50 | <sub>Israel</sub> |
+| 261 | [David Gang](https://github.com/david-gang) <sub>&#64;david-gang</sub> | **103** | 49 | <sub>Jerusalem, Israel</sub> |
+| 262 | [Avi Lumelsky](https://github.com/avilum) <sub>&#64;avilum</sub> | **103** | 33 | <sub>Israel</sub> |
+| 263 | [Esty Kauftiel](https://github.com/EstyKauftiel) <sub>&#64;EstyKauftiel</sub> | **103** | 9 | <sub>Jerusalem, Israel</sub> |
+| 264 | [Danny Grander](https://github.com/grnd) <sub>&#64;grnd</sub> | **103** | 5 | <sub>Tel Aviv, Israel</sub> |
 | 265 | [Goldenberg Ruddolph](https://github.com/Quube-Exchange-2019) <sub>&#64;Quube-Exchange-2019</sub> | **103** | 2 | <sub>Israel</sub> |
 | 266 | [Elisha Kramer](https://github.com/ElishaKay) <sub>&#64;ElishaKay</sub> | **102** | 1,717 | <sub>Jerusalem</sub> |
 | 267 | [Nimrod Gutman](https://github.com/ngutman) <sub>&#64;ngutman</sub> | **102** | 54 | <sub>Tel Aviv</sub> |

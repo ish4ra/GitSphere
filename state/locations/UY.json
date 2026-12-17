@@ -6,9 +6,9 @@
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Uruguay","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:25.016Z","stats":{"splits":27,"leaves":26,"pages":93}},
+"active": {"term":"Uruguay","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:25.016Z","stats":{"splits":28,"leaves":27,"pages":98}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":93,"accounts":3596},
+"stats": {"requests":126,"pages":98,"accounts":3836},
 "updatedAt": "2026-11-24T11:15:25.016Z"
 }

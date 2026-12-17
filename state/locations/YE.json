@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T21:25:34.814Z",
 "terms": {"count":131,"fingerprint":"131:b1d33c80"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Yemen","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:07:14.369Z","stats":{"pages":2}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":90,"accounts":3285},
-"updatedAt": "2026-12-17T20:07:14.369Z"
+"stats": {"requests":126,"pages":96,"accounts":3468},
+"updatedAt": "2026-12-17T22:50:45.860Z"
 }

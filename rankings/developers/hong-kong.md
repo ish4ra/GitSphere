@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 370</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1058,14 +1058,14 @@
 | 416 | [Yangqiu Song](https://github.com/yqsong) <sub>&#64;yqsong</sub> | **106** | 27 | <sub>Hong Kong</sub> |
 | 417 | [Noah Gwok](https://github.com/noahgwok) <sub>&#64;noahgwok</sub> | **106** | 22 | <sub>Hong Kong</sub> |
 | 418 | [Andres G. Aragoneses](https://github.com/knocte) <sub>&#64;knocte</sub> | **105** | 244 | <sub>Hong Kong</sub> |
-| 419 | [Chris Chan](https://github.com/glory0432) <sub>&#64;glory0432</sub> | **105** | 45 | <sub>Hong Kong</sub> |
-| 420 | [ChaimZhu](https://github.com/ZCMax) <sub>&#64;ZCMax</sub> | **105** | 39 | <sub>Hong Kong SAR</sub> |
-| 421 | [Qiao Zhang](https://github.com/qzcool) <sub>&#64;qzcool</sub> | **105** | 38 | <sub>Hong Kong</sub> |
-| 422 | [IngridYu](https://github.com/Ingrid789) <sub>&#64;Ingrid789</sub> | **105** | 9 | <sub>Hong Kong</sub> |
-| 423 | [Pengxiang Li](https://github.com/pixeli99) <sub>&#64;pixeli99</sub> | **104** | 101 | <sub>Hong Kong</sub> |
-| 424 | [Entropy Xu](https://github.com/Entropy-xcy) <sub>&#64;Entropy-xcy</sub> | **104** | 87 | <sub>Hong Kong</sub> |
-| 425 | [Luke Branch](https://github.com/lukebranch) <sub>&#64;lukebranch</sub> | **104** | 86 | <sub>Hong Kong</sub> |
-| 426 | [Cedric Mutesa](https://github.com/Mutesa-Cedric) <sub>&#64;Mutesa-Cedric</sub> | **104** | 63 | <sub>Hong Kong SAR</sub> |
+| 419 | [Cedric Mutesa](https://github.com/Mutesa-Cedric) <sub>&#64;Mutesa-Cedric</sub> | **105** | 63 | <sub>Hong Kong SAR</sub> |
+| 420 | [Chris Chan](https://github.com/glory0432) <sub>&#64;glory0432</sub> | **105** | 45 | <sub>Hong Kong</sub> |
+| 421 | [ChaimZhu](https://github.com/ZCMax) <sub>&#64;ZCMax</sub> | **105** | 40 | <sub>Hong Kong SAR</sub> |
+| 422 | [Qiao Zhang](https://github.com/qzcool) <sub>&#64;qzcool</sub> | **105** | 38 | <sub>Hong Kong</sub> |
+| 423 | [IngridYu](https://github.com/Ingrid789) <sub>&#64;Ingrid789</sub> | **105** | 9 | <sub>Hong Kong</sub> |
+| 424 | [Pengxiang Li](https://github.com/pixeli99) <sub>&#64;pixeli99</sub> | **104** | 101 | <sub>Hong Kong</sub> |
+| 425 | [Entropy Xu](https://github.com/Entropy-xcy) <sub>&#64;Entropy-xcy</sub> | **104** | 87 | <sub>Hong Kong</sub> |
+| 426 | [Luke Branch](https://github.com/lukebranch) <sub>&#64;lukebranch</sub> | **104** | 86 | <sub>Hong Kong</sub> |
 | 427 | [CloudNativer](https://github.com/cloudnativer) <sub>&#64;cloudnativer</sub> | **104** | 19 | <sub>HongKong</sub> |
 | 428 | [Xinjie Zhang](https://github.com/Xinjie-Q) <sub>&#64;Xinjie-Q</sub> | **104** | 15 | <sub>Hong Kong SAR</sub> |
 | 429 | [LEI HAN](https://github.com/lhanaf) <sub>&#64;lhanaf</sub> | **104** | 10 | <sub>Hong Kong</sub> |
@@ -1199,13 +1199,13 @@
 | 549 | [Chung Shing Hin](https://github.com/bummoblizard) <sub>&#64;bummoblizard</sub> | **83** | 20 | <sub>Hong Kong</sub> |
 | 550 | [NolanLai](https://github.com/nolangz) <sub>&#64;nolangz</sub> | **83** | 0 | <sub>Hongkong</sub> |
 | 551 | [Swifty Wang](https://github.com/SwiftyWang) <sub>&#64;SwiftyWang</sub> | **82** | 92 | <sub>Hong Kong</sub> |
-| 552 | [立言 Li Yan](https://github.com/liyanqwq) <sub>&#64;liyanqwq</sub> | **82** | 80 | <sub>Kowloon, Hong Kong</sub> |
-| 553 | [Edditoria](https://github.com/Edditoria) <sub>&#64;Edditoria</sub> | **82** | 63 | <sub>Hong Kong</sub> |
-| 554 | [dragon](https://github.com/icodragon) <sub>&#64;icodragon</sub> | **82** | 58 | <sub>Hong Kong</sub> |
-| 555 | [SheepChef](https://github.com/SheepChef) <sub>&#64;SheepChef</sub> | **82** | 25 | <sub>Hong Kong SAR</sub> |
-| 556 | [SIN Chun Hung](https://github.com/SIN-Chun-Hung) <sub>&#64;SIN-Chun-Hung</sub> | **82** | 7 | <sub>Hong Kong</sub> |
-| 557 | [Jeff](https://github.com/gofenix) <sub>&#64;gofenix</sub> | **82** | 0 | <sub>hk</sub> |
-| 558 | [xiyao](https://github.com/futuretech6) <sub>&#64;futuretech6</sub> | **81** | 104 | <sub>Shanghai / Hong Kong</sub> |
+| 552 | [Edditoria](https://github.com/Edditoria) <sub>&#64;Edditoria</sub> | **82** | 63 | <sub>Hong Kong</sub> |
+| 553 | [dragon](https://github.com/icodragon) <sub>&#64;icodragon</sub> | **82** | 58 | <sub>Hong Kong</sub> |
+| 554 | [SheepChef](https://github.com/SheepChef) <sub>&#64;SheepChef</sub> | **82** | 25 | <sub>Hong Kong SAR</sub> |
+| 555 | [SIN Chun Hung](https://github.com/SIN-Chun-Hung) <sub>&#64;SIN-Chun-Hung</sub> | **82** | 7 | <sub>Hong Kong</sub> |
+| 556 | [Jeff](https://github.com/gofenix) <sub>&#64;gofenix</sub> | **82** | 0 | <sub>hk</sub> |
+| 557 | [xiyao](https://github.com/futuretech6) <sub>&#64;futuretech6</sub> | **81** | 104 | <sub>Shanghai / Hong Kong</sub> |
+| 558 | [立言 Li Yan](https://github.com/liyanqwq) <sub>&#64;liyanqwq</sub> | **81** | 80 | <sub>Kowloon, Hong Kong</sub> |
 | 559 | [哆啦D夢&#124;DuolaD](https://github.com/DuolaD) <sub>&#64;DuolaD</sub> | **81** | 56 | <sub>Hong Kong</sub> |
 | 560 | [FLY&#95;MC](https://github.com/Natsuki-Kaede) <sub>&#64;Natsuki-Kaede</sub> | **81** | 49 | <sub>Hong Kong</sub> |
 | 561 | [Jay](https://github.com/jaychang0917) <sub>&#64;jaychang0917</sub> | **81** | 40 | <sub>Hong Kong</sub> |

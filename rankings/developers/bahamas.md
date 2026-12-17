@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 415</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 415</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -250,14 +250,14 @@
 <td align="right">33</td>
 <td><a href="https://github.com/JarriqTheTechie"><img src="https://avatars.githubusercontent.com/u/36413952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarriqTheTechie"><b>Jarriq Rolle</b></a><br><sub>&#64;JarriqTheTechie</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbraganca"><b>dbraganca</b></a><br><sub>&#64;dbraganca</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>

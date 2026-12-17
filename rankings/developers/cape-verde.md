@@ -745,8 +745,8 @@
 | 111 | [Angelo Semedo](https://github.com/asemedo9715654) <sub>&#64;asemedo9715654</sub> | **5** | 34 | <sub>Praia - Cabo Verde</sub> |
 | 112 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **5** | 18 | <sub>Cape Verde</sub> |
 | 113 | [silvinosg](https://github.com/SG-Silvino) <sub>&#64;SG-Silvino</sub> | **5** | 16 | <sub>Cabo Verde</sub> |
-| 114 | [MarcoFortes](https://github.com/MarcoFortes) <sub>&#64;MarcoFortes</sub> | **5** | 12 | <sub>São Vicente - Cabo Verde</sub> |
-| 115 | [Stiven Dias](https://github.com/SDStiven) <sub>&#64;SDStiven</sub> | **5** | 12 | <sub>cabo Verde</sub> |
+| 114 | [Stiven Dias](https://github.com/SDStiven) <sub>&#64;SDStiven</sub> | **5** | 13 | <sub>cabo Verde</sub> |
+| 115 | [MarcoFortes](https://github.com/MarcoFortes) <sub>&#64;MarcoFortes</sub> | **5** | 12 | <sub>São Vicente - Cabo Verde</sub> |
 | 116 | [Eric Tavares](https://github.com/eric-martial) <sub>&#64;eric-martial</sub> | **5** | 11 | <sub>Cape-Verde</sub> |
 | 117 | [Leonardo Sabino](https://github.com/Leonardo-Sabino) <sub>&#64;Leonardo-Sabino</sub> | **5** | 11 | <sub>Cape Verde</sub> |
 | 118 | [&#64;da&#95;anticraest](https://github.com/danticraest) <sub>&#64;danticraest</sub> | **5** | 5 | <sub>Cabo Verde</sub> |

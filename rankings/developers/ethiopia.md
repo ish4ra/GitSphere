@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,13 +759,13 @@
 | 125 | [Bereket Gebredingle](https://github.com/Bereket-G) <sub>&#64;Bereket-G</sub> | **105** | 74 | <sub>Ethiopia</sub> |
 | 126 | [Tsegaselassie Tadesse](https://github.com/tsega) <sub>&#64;tsega</sub> | **105** | 66 | <sub>Addis Ababa, Ethiopia</sub> |
 | 127 | [Asmelash Girmay](https://github.com/agmesele) <sub>&#64;agmesele</sub> | **105** | 9 | <sub>Mekelle</sub> |
-| 128 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **104** | 72 | <sub>Ethiopia</sub> |
-| 129 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **103** | 84 | <sub>Addis Ababa, Ethiopia</sub> |
-| 130 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **103** | 47 | <sub>Addis Ababa</sub> |
-| 131 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
-| 132 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **100** | 36 | <sub>Addis Ababa, Ethiopia</sub> |
-| 133 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **100** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
-| 134 | [yihune Belay Sebsibe](https://github.com/yihune1234) <sub>&#64;yihune1234</sub> | **100** | 16 | <sub>Ethiopia</sub> |
+| 128 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **104** | 84 | <sub>Addis Ababa, Ethiopia</sub> |
+| 129 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **104** | 72 | <sub>Ethiopia</sub> |
+| 130 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **104** | 47 | <sub>Addis Ababa</sub> |
+| 131 | [yihune Belay Sebsibe](https://github.com/yihune1234) <sub>&#64;yihune1234</sub> | **104** | 16 | <sub>Ethiopia</sub> |
+| 132 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
+| 133 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **100** | 36 | <sub>Addis Ababa, Ethiopia</sub> |
+| 134 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **100** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
 | 135 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
 | 136 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **97** | 415 | <sub>Ethiopia</sub> |
 | 137 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 99 | <sub>Ethiopia</sub> |
@@ -1094,7 +1094,7 @@
 | 452 | [USMAEL TAJU](https://github.com/esamdev7044) <sub>&#64;esamdev7044</sub> | **36** | 14 | <sub>Addis Ababa , Ethiopia</sub> |
 | 453 | [beldaods](https://github.com/beldados) <sub>&#64;beldados</sub> | **35** | 126 | <sub>Ethiopia</sub> |
 | 454 | [Abel Adisu](https://github.com/Abelo73) <sub>&#64;Abelo73</sub> | **35** | 113 | <sub>Ethiopia, Addis Abeba</sub> |
-| 455 | [Ananya Fekeremariam](https://github.com/Anicodeth) <sub>&#64;Anicodeth</sub> | **35** | 71 | <sub>Addis Ababa, Ethiopia</sub> |
+| 455 | [Ananya Fekeremariam](https://github.com/Anicodeth) <sub>&#64;Anicodeth</sub> | **35** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
 | 456 | [Daniel Tsega](https://github.com/danieltsega) <sub>&#64;danieltsega</sub> | **35** | 65 | <sub>Ethiopia</sub> |
 | 457 | [Ephrem Habtamu](https://github.com/EphriamHab) <sub>&#64;EphriamHab</sub> | **35** | 65 | <sub>Ethiopia</sub> |
 | 458 | [Robel Wondimu](https://github.com/Robaplus75) <sub>&#64;Robaplus75</sub> | **35** | 65 | <sub>Ethiopia</sub> |

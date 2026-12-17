@@ -5,7 +5,7 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":824,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":51,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":824,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":69,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOChYhzw","login":"lshariprasad","name":"HARI PRASAD L S","url":"https://github.com/lshariprasad","avatarUrl":"https://avatars.githubusercontent.com/u/169222607?s=80&v=4","followers":1808,"publicRepos":64,"location":"First Floor, 6C, CTA Garden, 1st Ave, Mangadu, Tamil Nadu 600122","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjM5NTIzMzEy","login":"mmsesay","name":"Muhammad Sesay","url":"https://github.com/mmsesay","avatarUrl":"https://avatars.githubusercontent.com/u/39523312?s=80&v=4","followers":221,"publicRepos":163,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -337,8 +337,8 @@
   {"rank":328,"id":"MDQ6VXNlcjQ0MjA4Mjg4","login":"majalloh232","name":"Mohamed A. Jalloh","url":"https://github.com/majalloh232","avatarUrl":"https://avatars.githubusercontent.com/u/44208288?s=80&v=4","followers":1,"publicRepos":4,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":329,"id":"U_kgDODhbH3Q","login":"sahrjosephgborie1","name":"Sahr Joseph Gborie","url":"https://github.com/sahrjosephgborie1","avatarUrl":"https://avatars.githubusercontent.com/u/236373981?s=80&v=4","followers":1,"publicRepos":4,"location":"Freetwon, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":330,"id":"U_kgDODK0ZqA","login":"Samuel-Idriss","name":"Samuel Idriss Kargbo","url":"https://github.com/Samuel-Idriss","avatarUrl":"https://avatars.githubusercontent.com/u/212670888?s=80&v=4","followers":1,"publicRepos":4,"location":"Makeni, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":331,"id":"MDQ6VXNlcjcyODc3OTM3","login":"Barriski","name":"Hamidu Barrie","url":"https://github.com/Barriski","avatarUrl":"https://avatars.githubusercontent.com/u/72877937?s=80&v=4","followers":1,"publicRepos":3,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":332,"id":"MDQ6VXNlcjM5NTEwMjk0","login":"dev-isho","name":"Ishmael Kargbo","url":"https://github.com/dev-isho","avatarUrl":"https://avatars.githubusercontent.com/u/39510294?s=80&v=4","followers":1,"publicRepos":3,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":331,"id":"MDQ6VXNlcjcyODc3OTM3","login":"Barriski","name":"Hamidu Barrie","url":"https://github.com/Barriski","avatarUrl":"https://avatars.githubusercontent.com/u/72877937?s=80&v=4","followers":1,"publicRepos":3,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":332,"id":"MDQ6VXNlcjM5NTEwMjk0","login":"dev-isho","name":"Ishmael Kargbo","url":"https://github.com/dev-isho","avatarUrl":"https://avatars.githubusercontent.com/u/39510294?s=80&v=4","followers":1,"publicRepos":3,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":333,"id":"MDQ6VXNlcjc2ODkwODg3","login":"Hadji27492","name":"Hadji Bailor Barrie","url":"https://github.com/Hadji27492","avatarUrl":"https://avatars.githubusercontent.com/u/76890887?s=80&v=4","followers":1,"publicRepos":3,"location":"FREETOWN, SIERRA LEONE, WEST AFRICA","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":334,"id":"U_kgDOD3H7fw","login":"O-Yin","name":"Oyinlola Lawal","url":"https://github.com/O-Yin","avatarUrl":"https://avatars.githubusercontent.com/u/259128191?s=80&v=4","followers":1,"publicRepos":3,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":335,"id":"U_kgDOCJ2lkA","login":"Rex22des","name":"EKO HOUSE OF CREATIVES","url":"https://github.com/Rex22des","avatarUrl":"https://avatars.githubusercontent.com/u/144549264?s=80&v=4","followers":1,"publicRepos":3,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -832,8 +832,8 @@
   {"rank":823,"id":"U_kgDOBusJNg","login":"Yussifsam131870","name":"Yussif Sam","url":"https://github.com/Yussifsam131870","avatarUrl":"https://avatars.githubusercontent.com/u/116066614?s=80&v=4","followers":0,"publicRepos":0,"location":"Kenema city, eastern Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":824,"id":"U_kgDOEQw3Iw","login":"Zlynq","name":"ZLYNQ (SL) LIMITED","url":"https://github.com/Zlynq","avatarUrl":"https://avatars.githubusercontent.com/u/286013219?s=80&v=4","followers":0,"publicRepos":0,"location":"30 Cockle Bay Road, Off Aberdeen Road Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "ddb8f594a884e1e5",
-"updatedAt": "2026-12-17T22:28:04.955Z",
+"contentHash": "b9445dec7956cf92",
+"updatedAt": "2026-12-17T23:09:12.961Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-17T22:28:04.955Z"
+"generatedAt": "2026-12-17T23:09:12.961Z"
 }

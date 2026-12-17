@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 965</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 965</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1173,36 +1173,36 @@
 | 523 | [IBARA Beni Blaug Nomiss](https://github.com/Nomissibara) <sub>&#64;Nomissibara</sub> | **0** | 6 | <sub>Republic of Congo</sub> |
 | 524 | [only humber](https://github.com/princemakita) <sub>&#64;princemakita</sub> | **0** | 6 | <sub>Congo</sub> |
 | 525 | [jack l&#39;éventreur](https://github.com/skinuchiwa-star) <sub>&#64;skinuchiwa-star</sub> | **0** | 6 | <sub>congo Brazzaville</sub> |
-| 526 | [Brème MOUYARI NTSIBA](https://github.com/bremen17) <sub>&#64;bremen17</sub> | **0** | 5 | <sub>Brazzaville, République du Congo</sub> |
-| 527 | [Danielle](https://github.com/danielle-clm) <sub>&#64;danielle-clm</sub> | **0** | 5 | <sub>Congo</sub> |
-| 528 | [Dragnir](https://github.com/dragnirrouge) <sub>&#64;dragnirrouge</sub> | **0** | 5 | <sub>Brazzaville</sub> |
-| 529 | [Elie MK](https://github.com/Elie9898) <sub>&#64;Elie9898</sub> | **0** | 5 | <sub>Kinshasa (Congo)</sub> |
-| 530 | [elishakruger](https://github.com/elishakruger) <sub>&#64;elishakruger</sub> | **0** | 5 | <sub>Congo - Kinshasa (CD)</sub> |
-| 531 | [FRANCK ISSEKE](https://github.com/Franck-PDG) <sub>&#64;Franck-PDG</sub> | **0** | 5 | <sub>Congo Brazzaville</sub> |
-| 532 | [Alexandre Sonicka Gomah](https://github.com/GhostOnIt) <sub>&#64;GhostOnIt</sub> | **0** | 5 | <sub>Brazzaville</sub> |
-| 533 | [Hiver](https://github.com/Hiver33) <sub>&#64;Hiver33</sub> | **0** | 5 | <sub>congo, cg</sub> |
-| 534 | [Warner&#95;ice24](https://github.com/icewana3) <sub>&#64;icewana3</sub> | **0** | 5 | <sub>Congo-Brazzaville 🇨🇬</sub> |
-| 535 | [ImLuendo](https://github.com/ImLuendo) <sub>&#64;ImLuendo</sub> | **0** | 5 | <sub>Républic Démocratique du Congo</sub> |
-| 536 | [Jessica Mvudi](https://github.com/jmb243) <sub>&#64;jmb243</sub> | **0** | 5 | <sub>Kinshasa; Democratique Republic…</sub> |
-| 537 | [jozeph kabongo](https://github.com/jozephkabongo) <sub>&#64;jozephkabongo</sub> | **0** | 5 | <sub>Kinshasa / Democratic Republic…</sub> |
-| 538 | [De Kandy DOUKAGA-BOUKINDA](https://github.com/KandyLeCodeur) <sub>&#64;KandyLeCodeur</sub> | **0** | 5 | <sub>Republic of CONGO</sub> |
-| 539 | [Stimsone SIVI](https://github.com/kialastimsone-coder) <sub>&#64;kialastimsone-coder</sub> | **0** | 5 | <sub>Congo (République démocratique…</sub> |
-| 540 | [Kitoma trésor](https://github.com/kitomatresor66-crypto) <sub>&#64;kitomatresor66-crypto</sub> | **0** | 5 | <sub>Congo</sub> |
-| 541 | [Ets](https://github.com/mbell003638) <sub>&#64;mbell003638</sub> | **0** | 5 | <sub>Congo</sub> |
-| 542 | [nidi](https://github.com/mekingnidi-a11y) <sub>&#64;mekingnidi-a11y</sub> | **0** | 5 | <sub>Brazzaville</sub> |
-| 543 | [MUTUZI](https://github.com/mtuzi) <sub>&#64;mtuzi</sub> | **0** | 5 | <sub>CONGO</sub> |
-| 544 | [Prince TSATY](https://github.com/princec4a) <sub>&#64;princec4a</sub> | **0** | 5 | <sub>CONGO</sub> |
-| 545 | [Crist](https://github.com/ryah001) <sub>&#64;ryah001</sub> | **0** | 5 | <sub>Congo</sub> |
-| 546 | [SandyB](https://github.com/sandyB-code) <sub>&#64;sandyB-code</sub> | **0** | 5 | <sub>Brazzaville, Congo</sub> |
-| 547 | [chanaapp](https://github.com/schanazemmanuelbondo-arch) <sub>&#64;schanazemmanuelbondo-arch</sub> | **0** | 5 | <sub>Brazzaville</sub> |
-| 548 | [Seb Bil](https://github.com/Seb42k) <sub>&#64;Seb42k</sub> | **0** | 5 | <sub>Brazzaville - Congo</sub> |
-| 549 | [smokehostsidnerni](https://github.com/smokehostsidnerni) <sub>&#64;smokehostsidnerni</sub> | **0** | 5 | <sub>Congo-Brazzaville (CG)</sub> |
-| 550 | [Tsongo Mira Tshisola](https://github.com/sowebgra) <sub>&#64;sowebgra</sub> | **0** | 5 | <sub>Democratic Republic of Congo</sub> |
-| 551 | [Victoire Luc Ngami](https://github.com/VictoireDevPro) <sub>&#64;VictoireDevPro</sub> | **0** | 5 | <sub>Brazzaville, Congo</sub> |
-| 552 | [Ruth Risasi](https://github.com/yuki29-94) <sub>&#64;yuki29-94</sub> | **0** | 5 | <sub>Congo (République démocratique…</sub> |
-| 553 | [Robin Kapka](https://github.com/afriction) <sub>&#64;afriction</sub> | **0** | 4 | <sub>Brazzaville, République du Congo</sub> |
-| 554 | [KABA GALOUO](https://github.com/alexonkaba4) <sub>&#64;alexonkaba4</sub> | **0** | 4 | <sub>Pointe-Noire, Congo</sub> |
-| 555 | [ANG COMPANY](https://github.com/Antony2325) <sub>&#64;Antony2325</sub> | **0** | 4 | <sub>CONGO BRAZZAVILLE</sub> |
+| 526 | [ANG COMPANY](https://github.com/Antony2325) <sub>&#64;Antony2325</sub> | **0** | 5 | <sub>CONGO BRAZZAVILLE</sub> |
+| 527 | [Brème MOUYARI NTSIBA](https://github.com/bremen17) <sub>&#64;bremen17</sub> | **0** | 5 | <sub>Brazzaville, République du Congo</sub> |
+| 528 | [Danielle](https://github.com/danielle-clm) <sub>&#64;danielle-clm</sub> | **0** | 5 | <sub>Congo</sub> |
+| 529 | [Dragnir](https://github.com/dragnirrouge) <sub>&#64;dragnirrouge</sub> | **0** | 5 | <sub>Brazzaville</sub> |
+| 530 | [Elie MK](https://github.com/Elie9898) <sub>&#64;Elie9898</sub> | **0** | 5 | <sub>Kinshasa (Congo)</sub> |
+| 531 | [elishakruger](https://github.com/elishakruger) <sub>&#64;elishakruger</sub> | **0** | 5 | <sub>Congo - Kinshasa (CD)</sub> |
+| 532 | [FRANCK ISSEKE](https://github.com/Franck-PDG) <sub>&#64;Franck-PDG</sub> | **0** | 5 | <sub>Congo Brazzaville</sub> |
+| 533 | [Alexandre Sonicka Gomah](https://github.com/GhostOnIt) <sub>&#64;GhostOnIt</sub> | **0** | 5 | <sub>Brazzaville</sub> |
+| 534 | [Hiver](https://github.com/Hiver33) <sub>&#64;Hiver33</sub> | **0** | 5 | <sub>congo, cg</sub> |
+| 535 | [Warner&#95;ice24](https://github.com/icewana3) <sub>&#64;icewana3</sub> | **0** | 5 | <sub>Congo-Brazzaville 🇨🇬</sub> |
+| 536 | [ImLuendo](https://github.com/ImLuendo) <sub>&#64;ImLuendo</sub> | **0** | 5 | <sub>Républic Démocratique du Congo</sub> |
+| 537 | [Jessica Mvudi](https://github.com/jmb243) <sub>&#64;jmb243</sub> | **0** | 5 | <sub>Kinshasa; Democratique Republic…</sub> |
+| 538 | [jozeph kabongo](https://github.com/jozephkabongo) <sub>&#64;jozephkabongo</sub> | **0** | 5 | <sub>Kinshasa / Democratic Republic…</sub> |
+| 539 | [De Kandy DOUKAGA-BOUKINDA](https://github.com/KandyLeCodeur) <sub>&#64;KandyLeCodeur</sub> | **0** | 5 | <sub>Republic of CONGO</sub> |
+| 540 | [Stimsone SIVI](https://github.com/kialastimsone-coder) <sub>&#64;kialastimsone-coder</sub> | **0** | 5 | <sub>Congo (République démocratique…</sub> |
+| 541 | [Kitoma trésor](https://github.com/kitomatresor66-crypto) <sub>&#64;kitomatresor66-crypto</sub> | **0** | 5 | <sub>Congo</sub> |
+| 542 | [Ets](https://github.com/mbell003638) <sub>&#64;mbell003638</sub> | **0** | 5 | <sub>Congo</sub> |
+| 543 | [nidi](https://github.com/mekingnidi-a11y) <sub>&#64;mekingnidi-a11y</sub> | **0** | 5 | <sub>Brazzaville</sub> |
+| 544 | [MUTUZI](https://github.com/mtuzi) <sub>&#64;mtuzi</sub> | **0** | 5 | <sub>CONGO</sub> |
+| 545 | [Prince TSATY](https://github.com/princec4a) <sub>&#64;princec4a</sub> | **0** | 5 | <sub>CONGO</sub> |
+| 546 | [Crist](https://github.com/ryah001) <sub>&#64;ryah001</sub> | **0** | 5 | <sub>Congo</sub> |
+| 547 | [SandyB](https://github.com/sandyB-code) <sub>&#64;sandyB-code</sub> | **0** | 5 | <sub>Brazzaville, Congo</sub> |
+| 548 | [chanaapp](https://github.com/schanazemmanuelbondo-arch) <sub>&#64;schanazemmanuelbondo-arch</sub> | **0** | 5 | <sub>Brazzaville</sub> |
+| 549 | [Seb Bil](https://github.com/Seb42k) <sub>&#64;Seb42k</sub> | **0** | 5 | <sub>Brazzaville - Congo</sub> |
+| 550 | [smokehostsidnerni](https://github.com/smokehostsidnerni) <sub>&#64;smokehostsidnerni</sub> | **0** | 5 | <sub>Congo-Brazzaville (CG)</sub> |
+| 551 | [Tsongo Mira Tshisola](https://github.com/sowebgra) <sub>&#64;sowebgra</sub> | **0** | 5 | <sub>Democratic Republic of Congo</sub> |
+| 552 | [Victoire Luc Ngami](https://github.com/VictoireDevPro) <sub>&#64;VictoireDevPro</sub> | **0** | 5 | <sub>Brazzaville, Congo</sub> |
+| 553 | [Ruth Risasi](https://github.com/yuki29-94) <sub>&#64;yuki29-94</sub> | **0** | 5 | <sub>Congo (République démocratique…</sub> |
+| 554 | [Robin Kapka](https://github.com/afriction) <sub>&#64;afriction</sub> | **0** | 4 | <sub>Brazzaville, République du Congo</sub> |
+| 555 | [KABA GALOUO](https://github.com/alexonkaba4) <sub>&#64;alexonkaba4</sub> | **0** | 4 | <sub>Pointe-Noire, Congo</sub> |
 | 556 | [Baylon](https://github.com/Baylon752) <sub>&#64;Baylon752</sub> | **0** | 4 | <sub>Congo-Brazzaville</sub> |
 | 557 | [BLESSED KALENGA](https://github.com/BlessedKalenga) <sub>&#64;BlessedKalenga</sub> | **0** | 4 | <sub>Congo (République démocratique…</sub> |
 | 558 | [Boutoto Godsend](https://github.com/boutoto-godsend) <sub>&#64;boutoto-godsend</sub> | **0** | 4 | <sub>Brazzaville, Congo</sub> |

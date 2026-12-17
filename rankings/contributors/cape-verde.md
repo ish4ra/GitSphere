@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Dreykovic"><img src="https://avatars.githubusercontent.com/u/122552210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreykovic"><b>Birewa Audrey AMONA</b></a><br><sub>&#64;Dreykovic · 37 followers</sub></td>
-<td align="right"><b>1,557</b></td>
-<td align="right">1,485</td>
-<td align="right">41</td>
+<td align="right"><b>1,680</b></td>
+<td align="right">1,517</td>
+<td align="right">84</td>
 <td align="right">0</td>
-<td align="right">26</td>
+<td align="right">74</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Madbug1401"><img src="https://avatars.githubusercontent.com/u/88629373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madbug1401"><b>Nicolay Santos</b></a><br><sub>&#64;Madbug1401 · 1 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">181</td>
+<td align="right"><b>231</b></td>
+<td align="right">185</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">37</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/marcosmbbrito"><img src="https://avatars.githubusercontent.com/u/8974462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosmbbrito"><b>Marcos M. B. Brito</b></a><br><sub>&#64;marcosmbbrito · 8 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">178</td>
+<td align="right"><b>182</b></td>
+<td align="right">182</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Fragoso05"><img src="https://avatars.githubusercontent.com/u/165586404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fragoso05"><b>Fragoso&#39;s W</b></a><br><sub>&#64;Fragoso05 · 2 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">143</td>
+<td align="right"><b>143</b></td>
+<td align="right">141</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -271,7 +271,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/SDStiven"><img src="https://avatars.githubusercontent.com/u/234536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SDStiven"><b>Stiven Dias</b></a><br><sub>&#64;SDStiven · 5 followers</sub></td>
 <td align="right"><b>142</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1063,11 +1063,11 @@
 | 🥉 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **590** | #1 |
 | 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **179** | #6 |
 | 5 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **144** | #11 |
-| 6 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #14 |
-| 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **70** | #7 |
-| 8 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **44** | #29 |
-| 9 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #36 |
-| 10 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **41** | #4 |
+| 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **84** | #4 |
+| 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #14 |
+| 8 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **70** | #7 |
+| 9 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **44** | #29 |
+| 10 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #36 |
 
 </details>
 
@@ -1094,11 +1094,11 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **71** | #2 |
-| 🥈 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **63** | #9 |
-| 🥉 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **37** | #1 |
-| 4 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #15 |
-| 5 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **26** | #4 |
+| 🥇 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **74** | #4 |
+| 🥈 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **71** | #2 |
+| 🥉 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **63** | #9 |
+| 4 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **37** | #1 |
+| 5 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #15 |
 | 6 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **22** | #3 |
 | 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **15** | #7 |
 | 8 | [Tiago Pires](https://github.com/tiagorspires) <sub>&#64;tiagorspires</sub> | **8** | #54 |
@@ -1111,7 +1111,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 441 of 443 discovered developers (2 awaiting measurement).
+- **Measured:** 443 of 443 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 57 of 120 in round 1.

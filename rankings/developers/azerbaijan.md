@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,30 +514,30 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ibyatovadinara"><img src="https://avatars.githubusercontent.com/u/110693844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibyatovadinara"><b>di&#95;ibyatova</b></a><br><sub>&#64;ibyatovadinara</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">2</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/EminYahyayev"><img src="https://avatars.githubusercontent.com/u/6298084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminYahyayev"><b>Emin Yahyayev</b></a><br><sub>&#64;EminYahyayev</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">13</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/rahimasalman"><img src="https://avatars.githubusercontent.com/u/64548507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimasalman"><b>Rahima Salmanova</b></a><br><sub>&#64;rahimasalman</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">35</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/hajarabdullayeva"><img src="https://avatars.githubusercontent.com/u/79393893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hajarabdullayeva"><b>Hajar Abdullayeva</b></a><br><sub>&#64;hajarabdullayeva</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">32</td>
+<td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/ibyatovadinara"><img src="https://avatars.githubusercontent.com/u/110693844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibyatovadinara"><b>di&#95;ibyatova</b></a><br><sub>&#64;ibyatovadinara</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">2</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -1467,7 +1467,7 @@
 | 809 | [musalimurat](https://github.com/musalimurad) <sub>&#64;musalimurad</sub> | **16** | 69 | <sub>Baku Azerbaijan</sub> |
 | 810 | [Mammad Mammadli](https://github.com/memmed24) <sub>&#64;memmed24</sub> | **16** | 64 | <sub>Baku Azerbaijan</sub> |
 | 811 | [Orkhan](https://github.com/orkhand4) <sub>&#64;orkhand4</sub> | **16** | 59 | <sub>Baku, Azerbaijan</sub> |
-| 812 | [ayxan](https://github.com/ayxan20145-prog) <sub>&#64;ayxan20145-prog</sub> | **16** | 53 | <sub>Azerbaijan</sub> |
+| 812 | [ayxan](https://github.com/ayxan20145-prog) <sub>&#64;ayxan20145-prog</sub> | **16** | 54 | <sub>Azerbaijan</sub> |
 | 813 | [Javid Alakbarli](https://github.com/1javid) <sub>&#64;1javid</sub> | **16** | 47 | <sub>Baku, Azerbaijan</sub> |
 | 814 | [Elshad Yarmetov](https://github.com/Elshad) <sub>&#64;Elshad</sub> | **16** | 47 | <sub>Azerbaijan</sub> |
 | 815 | [Elvin Aghalarov](https://github.com/elvinaqalarov99) <sub>&#64;elvinaqalarov99</sub> | **16** | 47 | <sub>Baku, Azerbaijan</sub> |

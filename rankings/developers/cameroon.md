@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1625,7 +1625,7 @@
 | 967 | [Alain-Michel Chomnoue Nghemning](https://github.com/chomnoue) <sub>&#64;chomnoue</sub> | **3** | 60 | <sub>yaoundé,cameroon</sub> |
 | 968 | [YOUMBI Harold](https://github.com/Youmbi-Harold) <sub>&#64;Youmbi-Harold</sub> | **3** | 59 | <sub>Buea, Cameroon</sub> |
 | 969 | [TCHINGUÉ MAKAMTÉ Patricia Kévine](https://github.com/Pattykev) <sub>&#64;Pattykev</sub> | **3** | 56 | <sub>Cameroon</sub> |
-| 970 | [VOUKENG DONGMO FRANKY STEVE](https://github.com/voukengdongmofrankysteve) <sub>&#64;voukengdongmofrankysteve</sub> | **3** | 55 | <sub>CAMEROON</sub> |
+| 970 | [VOUKENG DONGMO FRANKY STEVE](https://github.com/voukengdongmofrankysteve) <sub>&#64;voukengdongmofrankysteve</sub> | **3** | 56 | <sub>CAMEROON</sub> |
 | 971 | [Lontchi Lionelle](https://github.com/Lontchi12) <sub>&#64;Lontchi12</sub> | **3** | 53 | <sub>Douala, Cameroon</sub> |
 | 972 | [Agbor boniventure(debug king)](https://github.com/kingburna1) <sub>&#64;kingburna1</sub> | **3** | 51 | <sub>douala/cameroon</sub> |
 | 973 | [KEVIN DEFFO](https://github.com/kevindeffo) <sub>&#64;kevindeffo</sub> | **3** | 49 | <sub>Douala Cameroon, Bonamoussadi</sub> |

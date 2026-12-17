@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mislav"><img src="https://avatars.githubusercontent.com/u/887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mislav"><b>Mislav Marohnić</b></a><br><sub>&#64;mislav</sub></td>
-<td align="right"><b>5,064</b></td>
+<td align="right"><b>5,065</b></td>
 <td align="right">210</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -136,16 +136,16 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/MaartenGr"><img src="https://avatars.githubusercontent.com/u/25746895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaartenGr"><b>Maarten Grootendorst</b></a><br><sub>&#64;MaartenGr</sub></td>
-<td align="right"><b>3,139</b></td>
-<td align="right">33</td>
+<td><a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuliusBrussee"><b>Julius Brussee</b></a><br><sub>&#64;JuliusBrussee</sub></td>
+<td align="right"><b>3,143</b></td>
+<td align="right">24</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuliusBrussee"><b>Julius Brussee</b></a><br><sub>&#64;JuliusBrussee</sub></td>
-<td align="right"><b>3,138</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/MaartenGr"><img src="https://avatars.githubusercontent.com/u/25746895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaartenGr"><b>Maarten Grootendorst</b></a><br><sub>&#64;MaartenGr</sub></td>
+<td align="right"><b>3,139</b></td>
+<td align="right">33</td>
 <td><sub>Netherlands</sub></td>
 </tr>
 <tr>
@@ -998,7 +998,7 @@
 | 356 | [Yadagiri Reddy](https://github.com/YadaGiriReddy) <sub>&#64;YadaGiriReddy</sub> | **329** | 10 | <sub>Amsterdam, Netherlands</sub> |
 | 357 | [Subhaditya Mukherjee](https://github.com/SubhadityaMukherjee) <sub>&#64;SubhadityaMukherjee</sub> | **328** | 59 | <sub>Netherlands</sub> |
 | 358 | [frk1](https://github.com/frk1) <sub>&#64;frk1</sub> | **328** | 40 | <sub>Netherlands</sub> |
-| 359 | [Ahmed El Gabri](https://github.com/ahmedelgabri) <sub>&#64;ahmedelgabri</sub> | **327** | 181 | <sub>Amsterdam, The Netherlands</sub> |
+| 359 | [Ahmed El Gabri](https://github.com/ahmedelgabri) <sub>&#64;ahmedelgabri</sub> | **326** | 181 | <sub>Amsterdam, The Netherlands</sub> |
 | 360 | [Dion Segijn](https://github.com/DanielMartinus) <sub>&#64;DanielMartinus</sub> | **326** | 27 | <sub>The Netherlands, Amsterdam</sub> |
 | 361 | [Juliano Farias](https://github.com/frontendwizard) <sub>&#64;frontendwizard</sub> | **325** | 66 | <sub>Amsterdam, Netherlands</sub> |
 | 362 | [Martijn Laarman](https://github.com/Mpdreamz) <sub>&#64;Mpdreamz</sub> | **324** | 157 | <sub>Amsterdam, Netherlands</sub> |

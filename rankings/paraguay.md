@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/ARYA-mgc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ARYA-mgc/NavCore-Pixhawk"><b>ARYA-mgc/NavCore-Pixhawk</b></a><br><sub>The estimated navigation solution is published to ArduPilot through the MAVLink External Navigation interface (VISION&#95;P…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/mathiasgrimm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasgrimm/laravel-env-validator"><b>mathiasgrimm/laravel-env-validator</b></a><br><sub>Laravel Env Validator</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/go-wasm3"><b>matiasinsaurralde/go-wasm3</b></a><br><sub>Golang wrapper for WASM3 (https://github.com/wasm3/wasm3)</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">9</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/ARYA-mgc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ARYA-mgc/NavCore-Pixhawk"><b>ARYA-mgc/NavCore-Pixhawk</b></a><br><sub>The estimated navigation solution is published to ArduPilot through the MAVLink External Navigation interface (VISION&#95;P…</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">6</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>

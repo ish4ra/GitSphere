@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1315,35 +1315,35 @@
 | 665 | [Mira Ehab](https://github.com/miraehab) <sub>&#64;miraehab</sub> | **107** | 46 | <sub>Cairo, Egypt</sub> |
 | 666 | [Abdeltwab](https://github.com/AbdeltwabMF) <sub>&#64;AbdeltwabMF</sub> | **107** | 37 | <sub>Egypt</sub> |
 | 667 | [Marco Zakaria](https://github.com/marcozakaria) <sub>&#64;marcozakaria</sub> | **107** | 36 | <sub>Egypt</sub> |
-| 668 | [Youssef Morad](https://github.com/YoussefMorad1) <sub>&#64;YoussefMorad1</sub> | **107** | 32 | <sub>Egypt</sub> |
-| 669 | [Ziad](https://github.com/Zierax) <sub>&#64;Zierax</sub> | **106** | 132 | <sub>Egypt</sub> |
-| 670 | [Muhammed Mustafa](https://github.com/Sboonny) <sub>&#64;Sboonny</sub> | **106** | 99 | <sub>Egypt</sub> |
-| 671 | [Ahmed Mahmoud](https://github.com/AhmedMahmoud929) <sub>&#64;AhmedMahmoud929</sub> | **106** | 78 | <sub>Sadat City</sub> |
-| 672 | [Mohamed Shebl](https://github.com/Adosh74) <sub>&#64;Adosh74</sub> | **106** | 60 | <sub>Cairo, Egypt</sub> |
-| 673 | [Hassan Wasfy](https://github.com/hassanwasfy) <sub>&#64;hassanwasfy</sub> | **106** | 56 | <sub>Cairo, Egypt</sub> |
-| 674 | [Yehia Hossam](https://github.com/yehia-hossam) <sub>&#64;yehia-hossam</sub> | **106** | 54 | <sub>Cairo ,Egypt</sub> |
-| 675 | [Shredan Abdullah](https://github.com/shredanabdullah) <sub>&#64;shredanabdullah</sub> | **106** | 45 | <sub>Cairo, Egypt</sub> |
-| 676 | [Ahmed M. Hany](https://github.com/ahmedmo112) <sub>&#64;ahmedmo112</sub> | **106** | 43 | <sub>Egypt</sub> |
-| 677 | [Sara Moawad](https://github.com/Saramoawad) <sub>&#64;Saramoawad</sub> | **106** | 42 | <sub>Egypt</sub> |
-| 678 | [Mohammed Atef](https://github.com/Mohammed-3tef) <sub>&#64;Mohammed-3tef</sub> | **106** | 41 | <sub>Cairo, Egypt</sub> |
-| 679 | [Abdelrahman Mohamed](https://github.com/Abdelrahman-Mhmed) <sub>&#64;Abdelrahman-Mhmed</sub> | **106** | 5 | <sub>Egypt, Alexandria</sub> |
-| 680 | [Mohamed Ali](https://github.com/mohamed351) <sub>&#64;mohamed351</sub> | **105** | 133 | <sub>Egypt/Alexandria</sub> |
+| 668 | [Ziad](https://github.com/Zierax) <sub>&#64;Zierax</sub> | **106** | 132 | <sub>Egypt</sub> |
+| 669 | [Muhammed Mustafa](https://github.com/Sboonny) <sub>&#64;Sboonny</sub> | **106** | 99 | <sub>Egypt</sub> |
+| 670 | [Ahmed Mahmoud](https://github.com/AhmedMahmoud929) <sub>&#64;AhmedMahmoud929</sub> | **106** | 78 | <sub>Sadat City</sub> |
+| 671 | [Hassan Wasfy](https://github.com/hassanwasfy) <sub>&#64;hassanwasfy</sub> | **106** | 56 | <sub>Cairo, Egypt</sub> |
+| 672 | [Yehia Hossam](https://github.com/yehia-hossam) <sub>&#64;yehia-hossam</sub> | **106** | 54 | <sub>Cairo ,Egypt</sub> |
+| 673 | [Shredan Abdullah](https://github.com/shredanabdullah) <sub>&#64;shredanabdullah</sub> | **106** | 45 | <sub>Cairo, Egypt</sub> |
+| 674 | [Ahmed M. Hany](https://github.com/ahmedmo112) <sub>&#64;ahmedmo112</sub> | **106** | 43 | <sub>Egypt</sub> |
+| 675 | [Mohammed Atef](https://github.com/Mohammed-3tef) <sub>&#64;Mohammed-3tef</sub> | **106** | 41 | <sub>Cairo, Egypt</sub> |
+| 676 | [Youssef Morad](https://github.com/YoussefMorad1) <sub>&#64;YoussefMorad1</sub> | **106** | 32 | <sub>Egypt</sub> |
+| 677 | [Abdelrahman Mohamed](https://github.com/Abdelrahman-Mhmed) <sub>&#64;Abdelrahman-Mhmed</sub> | **106** | 5 | <sub>Egypt, Alexandria</sub> |
+| 678 | [Mohamed Ali](https://github.com/mohamed351) <sub>&#64;mohamed351</sub> | **105** | 133 | <sub>Egypt/Alexandria</sub> |
+| 679 | [Mohamed Shebl](https://github.com/Adosh74) <sub>&#64;Adosh74</sub> | **105** | 60 | <sub>Cairo, Egypt</sub> |
+| 680 | [Sara Moawad](https://github.com/Saramoawad) <sub>&#64;Saramoawad</sub> | **105** | 42 | <sub>Egypt</sub> |
 | 681 | [Mohaned Yossry](https://github.com/mohanedy) <sub>&#64;mohanedy</sub> | **105** | 35 | <sub>Egypt \ Cairo</sub> |
 | 682 | [Ali Kehel](https://github.com/alikehel) <sub>&#64;alikehel</sub> | **105** | 34 | <sub>Cairo, Egypt</sub> |
-| 683 | [Ahmed Hashem](https://github.com/AhmedvHashem) <sub>&#64;AhmedvHashem</sub> | **105** | 28 | <sub>Egypt</sub> |
-| 684 | [We&#39;am Bassem](https://github.com/We2Am-BaSsem) <sub>&#64;We2Am-BaSsem</sub> | **105** | 26 | <sub>Egypt</sub> |
-| 685 | [Ahmed Eid](https://github.com/ahmedeid6842) <sub>&#64;ahmedeid6842</sub> | **105** | 25 | <sub>Ismailia, Egypt</sub> |
-| 686 | [Ahmed Yousry](https://github.com/akayiz) <sub>&#64;akayiz</sub> | **105** | 24 | <sub>Egypt</sub> |
-| 687 | [Omar Adel](https://github.com/OMar-Adelll) <sub>&#64;OMar-Adelll</sub> | **105** | 23 | <sub>Ismailia, Egypt</sub> |
-| 688 | [Omar](https://github.com/Omar-Muhammadd) <sub>&#64;Omar-Muhammadd</sub> | **105** | 22 | <sub>Egypt - Cairo</sub> |
-| 689 | [Nourhan](https://github.com/nourhan031) <sub>&#64;nourhan031</sub> | **105** | 21 | <sub>Egypt</sub> |
-| 690 | [Safifi](https://github.com/SamehAfifi) <sub>&#64;SamehAfifi</sub> | **105** | 12 | <sub>Cairo-Egypt</sub> |
-| 691 | [Ahmed Hani Ibrahim](https://github.com/AhmedHani) <sub>&#64;AhmedHani</sub> | **104** | 106 | <sub>Egypt</sub> |
-| 692 | [Amir Kedis](https://github.com/amir-kedis) <sub>&#64;amir-kedis</sub> | **104** | 85 | <sub>Giza, Egypt</sub> |
-| 693 | [Ahmed EL Bagory](https://github.com/ahmedelbagory332) <sub>&#64;ahmedelbagory332</sub> | **104** | 78 | <sub>Egypt</sub> |
-| 694 | [Mennatallah Ahmed](https://github.com/Menna-Ahmed7) <sub>&#64;Menna-Ahmed7</sub> | **104** | 43 | <sub>Cairo ,Egypt</sub> |
-| 695 | [Gernata](https://github.com/Gernata) <sub>&#64;Gernata</sub> | **104** | 2 | <sub>Alexandria, Egypt</sub> |
-| 696 | [Mohamed Ali](https://github.com/moabo3li) <sub>&#64;moabo3li</sub> | **103** | 23 | <sub>Egypt</sub> |
+| 683 | [We&#39;am Bassem](https://github.com/We2Am-BaSsem) <sub>&#64;We2Am-BaSsem</sub> | **105** | 26 | <sub>Egypt</sub> |
+| 684 | [Omar Adel](https://github.com/OMar-Adelll) <sub>&#64;OMar-Adelll</sub> | **105** | 23 | <sub>Ismailia, Egypt</sub> |
+| 685 | [Omar](https://github.com/Omar-Muhammadd) <sub>&#64;Omar-Muhammadd</sub> | **105** | 22 | <sub>Egypt - Cairo</sub> |
+| 686 | [Safifi](https://github.com/SamehAfifi) <sub>&#64;SamehAfifi</sub> | **105** | 12 | <sub>Cairo-Egypt</sub> |
+| 687 | [Ahmed Hani Ibrahim](https://github.com/AhmedHani) <sub>&#64;AhmedHani</sub> | **104** | 106 | <sub>Egypt</sub> |
+| 688 | [Amir Kedis](https://github.com/amir-kedis) <sub>&#64;amir-kedis</sub> | **104** | 85 | <sub>Giza, Egypt</sub> |
+| 689 | [Mennatallah Ahmed](https://github.com/Menna-Ahmed7) <sub>&#64;Menna-Ahmed7</sub> | **104** | 43 | <sub>Cairo ,Egypt</sub> |
+| 690 | [Ahmed Hashem](https://github.com/AhmedvHashem) <sub>&#64;AhmedvHashem</sub> | **104** | 28 | <sub>Egypt</sub> |
+| 691 | [Ahmed Eid](https://github.com/ahmedeid6842) <sub>&#64;ahmedeid6842</sub> | **104** | 25 | <sub>Ismailia, Egypt</sub> |
+| 692 | [Ahmed Yousry](https://github.com/akayiz) <sub>&#64;akayiz</sub> | **104** | 24 | <sub>Egypt</sub> |
+| 693 | [Gernata](https://github.com/Gernata) <sub>&#64;Gernata</sub> | **104** | 2 | <sub>Alexandria, Egypt</sub> |
+| 694 | [Ahmed EL Bagory](https://github.com/ahmedelbagory332) <sub>&#64;ahmedelbagory332</sub> | **103** | 78 | <sub>Egypt</sub> |
+| 695 | [Mohamed Ali](https://github.com/moabo3li) <sub>&#64;moabo3li</sub> | **103** | 23 | <sub>Egypt</sub> |
+| 696 | [Nourhan](https://github.com/nourhan031) <sub>&#64;nourhan031</sub> | **103** | 21 | <sub>Egypt</sub> |
 | 697 | [Muhammad](https://github.com/Muhammadyoussef) <sub>&#64;Muhammadyoussef</sub> | **103** | 16 | <sub>Egypt</sub> |
 | 698 | [Abdelmneim Hussein](https://github.com/abdumostafa) <sub>&#64;abdumostafa</sub> | **103** | 13 | <sub>Cairo, Egypt</sub> |
 | 699 | [Sara Atef](https://github.com/sarasalama90-ui) <sub>&#64;sarasalama90-ui</sub> | **103** | 2 | <sub>Egypt</sub> |

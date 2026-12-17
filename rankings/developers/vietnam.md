@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1076,10 +1076,10 @@
 | 434 | [Tuan Truong](https://github.com/tuan188) <sub>&#64;tuan188</sub> | **108** | 59 | <sub>Hanoi, Vietnam</sub> |
 | 435 | [LuckyResearch Labs](https://github.com/LuckyResearch) <sub>&#64;LuckyResearch</sub> | **108** | 30 | <sub>Viet Nam</sub> |
 | 436 | [Van-Loc Nguyen](https://github.com/vanloc1808) <sub>&#64;vanloc1808</sub> | **108** | 21 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 437 | [Nguyễn Tiến Hội](https://github.com/reddevilc1) <sub>&#64;reddevilc1</sub> | **108** | 19 | <sub>Việt Nam</sub> |
-| 438 | [SonZinDev](https://github.com/hongsonjs) <sub>&#64;hongsonjs</sub> | **108** | 8 | <sub>Hanoi City, Vietnam</sub> |
-| 439 | [TRINH MINH HAI](https://github.com/haitm36) <sub>&#64;haitm36</sub> | **108** | 1 | <sub>THANH HÓA</sub> |
-| 440 | [Lam Pham](https://github.com/completejavascript) <sub>&#64;completejavascript</sub> | **107** | 133 | <sub>Vietnam</sub> |
+| 437 | [SonZinDev](https://github.com/hongsonjs) <sub>&#64;hongsonjs</sub> | **108** | 8 | <sub>Hanoi City, Vietnam</sub> |
+| 438 | [TRINH MINH HAI](https://github.com/haitm36) <sub>&#64;haitm36</sub> | **108** | 1 | <sub>THANH HÓA</sub> |
+| 439 | [Lam Pham](https://github.com/completejavascript) <sub>&#64;completejavascript</sub> | **107** | 133 | <sub>Vietnam</sub> |
+| 440 | [Nguyễn Tiến Hội](https://github.com/reddevilc1) <sub>&#64;reddevilc1</sub> | **107** | 19 | <sub>Việt Nam</sub> |
 | 441 | [The Tute](https://github.com/theanh3695) <sub>&#64;theanh3695</sub> | **107** | 8 | <sub>VIETNAME</sub> |
 | 442 | [Tuan](https://github.com/tuanbit) <sub>&#64;tuanbit</sub> | **107** | 1 | <sub>Viet Nam</sub> |
 | 443 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **106** | 98 | <sub>Ho Chi Minh, Viet Nam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,912 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 1,947 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

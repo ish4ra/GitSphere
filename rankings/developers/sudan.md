@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,31 +402,31 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/0xayman"><img src="https://avatars.githubusercontent.com/u/69098812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xayman"><b>Ayman Tarig</b></a><br><sub>&#64;0xayman</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">10</td>
-<td><sub>Khartoum, Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/hamoda-dev"><img src="https://avatars.githubusercontent.com/u/45687193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoda-dev"><b>Mohammed Hamid Hamoda</b></a><br><sub>&#64;hamoda-dev</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">34</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Mohayyad-Muawia"><img src="https://avatars.githubusercontent.com/u/173700330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohayyad-Muawia"><b>Mohayyad Muawia</b></a><br><sub>&#64;Mohayyad-Muawia</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
 <td><sub>Sudan, Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/TobiaDiv"><img src="https://avatars.githubusercontent.com/u/78363537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TobiaDiv"><b>ELAMIN AWADELKARIM</b></a><br><sub>&#64;TobiaDiv</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">13</td>
 <td><sub>Sudan - Khartoum</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/0xayman"><img src="https://avatars.githubusercontent.com/u/69098812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xayman"><b>Ayman Tarig</b></a><br><sub>&#64;0xayman</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">10</td>
+<td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,317 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 6 of 106 in round 1.
+- **Location discovery:** term 9 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

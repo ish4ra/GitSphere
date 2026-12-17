@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>55,933 contributors ranked · 250 countries with results</sub>
+<sub>56,816 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -147,15 +147,15 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |
 | --: | :-- | --: | --: | --: |
 | 🥇 | 🇺🇸 <a href="./rankings/united-states.md">United States</a> | **12M** | 2.4M | 1.1M |
-| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 754k |
-| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 672k | 779k |
-| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 756k |
-| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 356k |
+| 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.3M** | 1.2M | 757k |
+| 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 672k | 794k |
+| 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 760k |
+| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 601k | 358k |
 | 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 1.0M |
-| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 337k | 627k |
+| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **1.9M** | 337k | 640k |
 | 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 344k | 367k |
 | 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 766k |
-| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 634k |
+| 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 254k | 659k |
 
 ## 📊 Coverage
 
@@ -163,7 +163,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 139 | 111 | 0 | 0 | 0 | 0 | 250 |
 | Top Developers | 103 | 147 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 79 | 171 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 80 | 170 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

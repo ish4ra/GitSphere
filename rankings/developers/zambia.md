@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,52 +451,52 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Kondwanihm"><img src="https://avatars.githubusercontent.com/u/49532882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kondwanihm"><b>Kondwani</b></a><br><sub>&#64;Kondwanihm</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">26</td>
-<td><sub>Lusaka,Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/MrSiwaleNH"><img src="https://avatars.githubusercontent.com/u/56905784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSiwaleNH"><b>Nkumbu H. Siwale</b></a><br><sub>&#64;MrSiwaleNH</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/aeprodigy"><img src="https://avatars.githubusercontent.com/u/88389755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeprodigy"><b>Mike Mambwe</b></a><br><sub>&#64;aeprodigy</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">152</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/c00p75"><img src="https://avatars.githubusercontent.com/u/78291662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c00p75"><b>George M&#39;sapenda</b></a><br><sub>&#64;c00p75</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">64</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kapansa"><img src="https://avatars.githubusercontent.com/u/32135888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapansa"><b>Samuel Kapansa</b></a><br><sub>&#64;kapansa</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">56</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/AbednegoTM"><img src="https://avatars.githubusercontent.com/u/10270151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbednegoTM"><b>Abednego Mwanza</b></a><br><sub>&#64;AbednegoTM</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">47</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/ceethedev"><img src="https://avatars.githubusercontent.com/u/112832809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceethedev"><b>Cheelo</b></a><br><sub>&#64;ceethedev</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">35</td>
 <td><sub>Lusaka, Zambia.</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/Kondwanihm"><img src="https://avatars.githubusercontent.com/u/49532882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kondwanihm"><b>Kondwani</b></a><br><sub>&#64;Kondwanihm</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">26</td>
+<td><sub>Lusaka,Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/cma1uba"><img src="https://avatars.githubusercontent.com/u/175833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cma1uba"><b>Maluba Choonya</b></a><br><sub>&#64;cma1uba</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">26</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/hallix"><img src="https://avatars.githubusercontent.com/u/32382254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hallix"><b>Zita Tembo</b></a><br><sub>&#64;hallix</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">10</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/aubreyzulu"><img src="https://avatars.githubusercontent.com/u/20232062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aubreyzulu"><b>Aubrey Zulu</b></a><br><sub>&#64;aubreyzulu</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">145</td>
 <td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/cma1uba"><img src="https://avatars.githubusercontent.com/u/175833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cma1uba"><b>Maluba Choonya</b></a><br><sub>&#64;cma1uba</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">27</td>
+<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

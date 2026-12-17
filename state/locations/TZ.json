@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Tanzania","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-13T07:32:23Z","2026-11-24T11:14:31Z"],"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0},{"metric":[0,0],"created":["2024-07-03T03:50:13Z","2025-09-13T07:32:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:25:54Z","2024-07-03T03:50:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:16Z","2022-02-09T20:25:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:15Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:31.405Z","stats":{"splits":31,"leaves":27,"pages":89}},
+"active": {"term":"Tanzania","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-03T03:50:13Z","2025-09-13T07:32:22Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2022-02-09T20:25:54Z","2024-07-03T03:50:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:16Z","2022-02-09T20:25:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:15Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:31.405Z","stats":{"splits":31,"leaves":28,"pages":95}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":89,"accounts":3308},
+"stats": {"requests":126,"pages":95,"accounts":3599},
 "updatedAt": "2026-11-24T11:14:31.405Z"
 }

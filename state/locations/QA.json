@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T01:08:05.145Z",
 "terms": {"count":43,"fingerprint":"43:68def7c0"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Qatar","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:02Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:05.145Z","stats":{"splits":30,"leaves":30,"pages":90}},
+"specIndex": 1,
+"active": {"term":"Qatar","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T22:43:12.714Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":90,"accounts":3333},
-"updatedAt": "2026-11-24T01:08:05.145Z"
+"stats": {"requests":126,"pages":96,"accounts":3591},
+"updatedAt": "2026-12-17T22:43:12.713Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -959,17 +959,17 @@
 | 317 | [Jasurbek Mamurov](https://github.com/Jasurbek16) <sub>&#64;Jasurbek16</sub> | **45** | 14 | <sub>Tashkent, Uzbekistan</sub> |
 | 318 | [Sayfulla Mirxalikov](https://github.com/thesayfulla) <sub>&#64;thesayfulla</sub> | **45** | 12 | <sub>Uzbekistan, Tashkent</sub> |
 | 319 | [Doniyor Shamsiddinov](https://github.com/doniyorshamsiddinov) <sub>&#64;doniyorshamsiddinov</sub> | **45** | 8 | <sub>Tashkent, Uzbekistan</sub> |
-| 320 | [resllme](https://github.com/resllme) <sub>&#64;resllme</sub> | **45** | 5 | <sub>Uzbekistan</sub> |
-| 321 | [Ibragimov Muhammadali](https://github.com/generate-commit) <sub>&#64;generate-commit</sub> | **45** | 3 | <sub>Uzbekistan</sub> |
-| 322 | [Jakhongir Ganiev](https://github.com/ganiyevuz) <sub>&#64;ganiyevuz</sub> | **44** | 106 | <sub>Uzbekistan, Tashkent</sub> |
-| 323 | [Alisher Ortiqov](https://github.com/mcpeblocker) <sub>&#64;mcpeblocker</sub> | **44** | 70 | <sub>Uzbekistan, Khorezm</sub> |
-| 324 | [Shukrullo Zaylobidinov](https://github.com/frontendsd) <sub>&#64;frontendsd</sub> | **44** | 61 | <sub>Uzbekistan, Andijan</sub> |
-| 325 | [Abdulbosit Alijonov](https://github.com/AlijonovUz) <sub>&#64;AlijonovUz</sub> | **44** | 50 | <sub>Fergana, Uzbekistan</sub> |
-| 326 | [Elbekjon](https://github.com/KhayitboevElbekjon) <sub>&#64;KhayitboevElbekjon</sub> | **44** | 31 | <sub>Uzbekistan,Fergana,Kokand</sub> |
-| 327 | [Shohruh](https://github.com/abduakhatov) <sub>&#64;abduakhatov</sub> | **44** | 27 | <sub>Uzbekistan</sub> |
-| 328 | [Secret Uzbek](https://github.com/Secret-Uzbek) <sub>&#64;Secret-Uzbek</sub> | **44** | 23 | <sub>Tashkent, Uzbekistan</sub> |
-| 329 | [Diyorbek](https://github.com/diotimmee) <sub>&#64;diotimmee</sub> | **44** | 10 | <sub>Uzbekistan Tashkent</sub> |
-| 330 | [Shokh](https://github.com/incrediblesy) <sub>&#64;incrediblesy</sub> | **44** | 8 | <sub>Tashkent, Uzbekistan</sub> |
+| 320 | [Shokh](https://github.com/incrediblesy) <sub>&#64;incrediblesy</sub> | **45** | 8 | <sub>Tashkent, Uzbekistan</sub> |
+| 321 | [resllme](https://github.com/resllme) <sub>&#64;resllme</sub> | **45** | 5 | <sub>Uzbekistan</sub> |
+| 322 | [Ibragimov Muhammadali](https://github.com/generate-commit) <sub>&#64;generate-commit</sub> | **45** | 3 | <sub>Uzbekistan</sub> |
+| 323 | [Jakhongir Ganiev](https://github.com/ganiyevuz) <sub>&#64;ganiyevuz</sub> | **44** | 106 | <sub>Uzbekistan, Tashkent</sub> |
+| 324 | [Alisher Ortiqov](https://github.com/mcpeblocker) <sub>&#64;mcpeblocker</sub> | **44** | 70 | <sub>Uzbekistan, Khorezm</sub> |
+| 325 | [Shukrullo Zaylobidinov](https://github.com/frontendsd) <sub>&#64;frontendsd</sub> | **44** | 61 | <sub>Uzbekistan, Andijan</sub> |
+| 326 | [Abdulbosit Alijonov](https://github.com/AlijonovUz) <sub>&#64;AlijonovUz</sub> | **44** | 50 | <sub>Fergana, Uzbekistan</sub> |
+| 327 | [Elbekjon](https://github.com/KhayitboevElbekjon) <sub>&#64;KhayitboevElbekjon</sub> | **44** | 31 | <sub>Uzbekistan,Fergana,Kokand</sub> |
+| 328 | [Shohruh](https://github.com/abduakhatov) <sub>&#64;abduakhatov</sub> | **44** | 27 | <sub>Uzbekistan</sub> |
+| 329 | [Secret Uzbek](https://github.com/Secret-Uzbek) <sub>&#64;Secret-Uzbek</sub> | **44** | 23 | <sub>Tashkent, Uzbekistan</sub> |
+| 330 | [Diyorbek](https://github.com/diotimmee) <sub>&#64;diotimmee</sub> | **44** | 10 | <sub>Uzbekistan Tashkent</sub> |
 | 331 | [Islom Sultonov](https://github.com/islom929) <sub>&#64;islom929</sub> | **44** | 6 | <sub>Tashkent, Uzbekistan</sub> |
 | 332 | [Murod](https://github.com/parmonov98) <sub>&#64;parmonov98</sub> | **43** | 163 | <sub>Uzbekistan</sub> |
 | 333 | [Ergashev Adizbek](https://github.com/Adizbek) <sub>&#64;Adizbek</sub> | **43** | 125 | <sub>Tashkent, Uzbekistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,866 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,894 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

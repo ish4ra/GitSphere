@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1089,7 +1089,7 @@
 | 447 | [zhivko](https://github.com/zhivko) <sub>&#64;zhivko</sub> | **17** | 71 | <sub>Slovenia</sub> |
 | 448 | [Marko Prelevikj](https://github.com/pr3mar) <sub>&#64;pr3mar</sub> | **17** | 63 | <sub>Slovenia</sub> |
 | 449 | [Gregor Menih](https://github.com/gmenih) <sub>&#64;gmenih</sub> | **17** | 46 | <sub>Maribor, Slovenia</sub> |
-| 450 | [Matjaz Rihtar](https://github.com/mrihtar) <sub>&#64;mrihtar</sub> | **17** | 42 | <sub>Ljubljana, Slovenia</sub> |
+| 450 | [Matjaz Rihtar](https://github.com/mrihtar) <sub>&#64;mrihtar</sub> | **17** | 43 | <sub>Ljubljana, Slovenia</sub> |
 | 451 | [Hannes Barbez](https://github.com/hannesbarbez) <sub>&#64;hannesbarbez</sub> | **17** | 37 | <sub>Ljubljana, Slovenia</sub> |
 | 452 | [Filip Jeretina](https://github.com/zrezke) <sub>&#64;zrezke</sub> | **17** | 37 | <sub>Slovenia</sub> |
 | 453 | [Mrstain](https://github.com/MFProduction) <sub>&#64;MFProduction</sub> | **17** | 33 | <sub>Slovenia</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,689 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,700 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

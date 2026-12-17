@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -844,9 +844,9 @@
 | 210 | [Adam Stipak](https://github.com/newPOPE) <sub>&#64;newPOPE</sub> | **41** | 31 | <sub>Bratislava, Slovakia</sub> |
 | 211 | [Gergely Takács](https://github.com/gergelytakacs) <sub>&#64;gergelytakacs</sub> | **41** | 18 | <sub>Dunajska Streda, Slovakia</sub> |
 | 212 | [Alex M. M.](https://github.com/arqunis) <sub>&#64;arqunis</sub> | **41** | 12 | <sub>Slovakia</sub> |
-| 213 | [Róbert Kelčák](https://github.com/RobiNN1) <sub>&#64;RobiNN1</sub> | **41** | 12 | <sub>Slovakia</sub> |
-| 214 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **40** | 43 | <sub>Košice, Slovakia</sub> |
-| 215 | [Jana Mičeková](https://github.com/Jimmi08) <sub>&#64;Jimmi08</sub> | **40** | 17 | <sub>Slovakia</sub> |
+| 213 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **40** | 43 | <sub>Košice, Slovakia</sub> |
+| 214 | [Jana Mičeková](https://github.com/Jimmi08) <sub>&#64;Jimmi08</sub> | **40** | 17 | <sub>Slovakia</sub> |
+| 215 | [Róbert Kelčák](https://github.com/RobiNN1) <sub>&#64;RobiNN1</sub> | **40** | 12 | <sub>Slovakia</sub> |
 | 216 | [jozo](https://github.com/jozo) <sub>&#64;jozo</sub> | **39** | 73 | <sub>Bratislava, Slovakia</sub> |
 | 217 | [Jan Lucansky](https://github.com/jlucansky) <sub>&#64;jlucansky</sub> | **39** | 18 | <sub>Slovakia</sub> |
 | 218 | [Branislav Kontur](https://github.com/bkontur) <sub>&#64;bkontur</sub> | **39** | 17 | <sub>Bratislava, Slovakia</sub> |
@@ -921,13 +921,13 @@
 | 279 | [Viktor Nagy](https://github.com/NagyVikt) <sub>&#64;NagyVikt</sub> | **31** | 390 | <sub>Slovakia</sub> |
 | 280 | [Andrej Hudec](https://github.com/pulzarraider) <sub>&#64;pulzarraider</sub> | **31** | 81 | <sub>Slovakia</sub> |
 | 281 | [Viliam Vadocz](https://github.com/ViliamVadocz) <sub>&#64;ViliamVadocz</sub> | **31** | 72 | <sub>Slovakia</sub> |
-| 282 | [Matej Fandl](https://github.com/mfandl) <sub>&#64;mfandl</sub> | **31** | 44 | <sub>Bratislava, Slovakia</sub> |
-| 283 | [Peter Paulis](https://github.com/peterpaulis) <sub>&#64;peterpaulis</sub> | **31** | 40 | <sub>Bratislava, Slovakia</sub> |
-| 284 | [Juraj Lutter](https://github.com/jurajlutter) <sub>&#64;jurajlutter</sub> | **31** | 30 | <sub>Bratislava, Slovakia</sub> |
-| 285 | [Igor Rjabinin](https://github.com/igor-kamil) <sub>&#64;igor-kamil</sub> | **31** | 27 | <sub>Bratislava, Slovakia</sub> |
-| 286 | [Ondrej Vaško](https://github.com/Lirt) <sub>&#64;Lirt</sub> | **31** | 23 | <sub>Bratislava, Slovakia</sub> |
-| 287 | [Sebastian](https://github.com/xezrunner) <sub>&#64;xezrunner</sub> | **31** | 13 | <sub>Slovakia</sub> |
-| 288 | [Piotr Hass](https://github.com/phass) <sub>&#64;phass</sub> | **31** | 5 | <sub>Slovakia, Bratislava</sub> |
+| 282 | [Peter Paulis](https://github.com/peterpaulis) <sub>&#64;peterpaulis</sub> | **31** | 40 | <sub>Bratislava, Slovakia</sub> |
+| 283 | [Juraj Lutter](https://github.com/jurajlutter) <sub>&#64;jurajlutter</sub> | **31** | 30 | <sub>Bratislava, Slovakia</sub> |
+| 284 | [Igor Rjabinin](https://github.com/igor-kamil) <sub>&#64;igor-kamil</sub> | **31** | 27 | <sub>Bratislava, Slovakia</sub> |
+| 285 | [Ondrej Vaško](https://github.com/Lirt) <sub>&#64;Lirt</sub> | **31** | 23 | <sub>Bratislava, Slovakia</sub> |
+| 286 | [Sebastian](https://github.com/xezrunner) <sub>&#64;xezrunner</sub> | **31** | 13 | <sub>Slovakia</sub> |
+| 287 | [Piotr Hass](https://github.com/phass) <sub>&#64;phass</sub> | **31** | 5 | <sub>Slovakia, Bratislava</sub> |
+| 288 | [Matej Fandl](https://github.com/mfandl) <sub>&#64;mfandl</sub> | **30** | 44 | <sub>Bratislava, Slovakia</sub> |
 | 289 | [Patrik Mäsiar](https://github.com/patrikmasiar) <sub>&#64;patrikmasiar</sub> | **30** | 40 | <sub>Trencin, Slovakia</sub> |
 | 290 | [Matej Žilák](https://github.com/teo-sk) <sub>&#64;teo-sk</sub> | **30** | 36 | <sub>Bratislava, Slovakia</sub> |
 | 291 | [Jakub Petrík](https://github.com/jakubpetrik) <sub>&#64;jakubpetrik</sub> | **30** | 35 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,754 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,790 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

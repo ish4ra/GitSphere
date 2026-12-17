@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/ibrahimibrahimli"><img src="https://avatars.githubusercontent.com/u/89877445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimibrahimli"><b>İbrahim İbrahimli</b></a><br><sub>&#64;ibrahimibrahimli</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">12</td>
-<td><sub>Podgorica, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/MasterMargo"><img src="https://avatars.githubusercontent.com/u/203562080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasterMargo"><b>Master Margo</b></a><br><sub>&#64;MasterMargo</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Poligoning"><img src="https://avatars.githubusercontent.com/u/163230331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Poligoning"><b>Poligon</b></a><br><sub>&#64;Poligoning</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/AleksaVu"><img src="https://avatars.githubusercontent.com/u/46113977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksaVu"><b>Aleksa Vujosevic</b></a><br><sub>&#64;AleksaVu</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Aleksa Vujosevic](https://github.com/AleksaVu) <sub>&#64;AleksaVu</sub> | **17** | 0 | <sub>Podgorica, Montenegro</sub> |
-| 102 | [Max Kramarenko](https://github.com/McSim85) <sub>&#64;McSim85</sub> | **16** | 40 | <sub>Montenegro</sub> |
-| 103 | [Vera Vlasova](https://github.com/VeraVLVlas) <sub>&#64;VeraVLVlas</sub> | **16** | 40 | <sub>Montenegro</sub> |
-| 104 | [Nikita Yastreb](https://github.com/zee229) <sub>&#64;zee229</sub> | **16** | 14 | <sub>Montenegro, Bar</sub> |
+| 101 | [Max Kramarenko](https://github.com/McSim85) <sub>&#64;McSim85</sub> | **16** | 40 | <sub>Montenegro</sub> |
+| 102 | [Vera Vlasova](https://github.com/VeraVLVlas) <sub>&#64;VeraVLVlas</sub> | **16** | 40 | <sub>Montenegro</sub> |
+| 103 | [Nikita Yastreb](https://github.com/zee229) <sub>&#64;zee229</sub> | **16** | 14 | <sub>Montenegro, Bar</sub> |
+| 104 | [İbrahim İbrahimli](https://github.com/ibrahimibrahimli) <sub>&#64;ibrahimibrahimli</sub> | **16** | 12 | <sub>Podgorica, Montenegro</sub> |
 | 105 | [Mustafa SOLAK](https://github.com/mustafaslk) <sub>&#64;mustafaslk</sub> | **16** | 1 | <sub>Montenegro</sub> |
 | 106 | [Danila](https://github.com/3x6dll9ff) <sub>&#64;3x6dll9ff</sub> | **15** | 53 | <sub>Montenegro</sub> |
 | 107 | [George Popovic](https://github.com/g-popovic) <sub>&#64;g-popovic</sub> | **15** | 35 | <sub>Budva, Montenegro</sub> |
