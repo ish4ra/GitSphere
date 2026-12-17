@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,24 +150,24 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">105</td>
-<td><sub>Doha, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">12</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/th8alm0y"><img src="https://avatars.githubusercontent.com/u/87685785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/th8alm0y"><b>Danya</b></a><br><sub>&#64;th8alm0y</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">6</td>
 <td><sub>Katar</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">105</td>
+<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -943,7 +943,7 @@
 | 301 | [Mohsin Javed](https://github.com/mmj-dev-git) <sub>&#64;mmj-dev-git</sub> | **6** | 27 | <sub>Qatar</sub> |
 | 302 | [ismail taibi](https://github.com/ismadevjs) <sub>&#64;ismadevjs</sub> | **6** | 25 | <sub>Qatar</sub> |
 | 303 | [Aman Mohammed](https://github.com/itsMeOnli) <sub>&#64;itsMeOnli</sub> | **6** | 24 | <sub>Qatar</sub> |
-| 304 | [firas lamouchi](https://github.com/firaslamouchi21) <sub>&#64;firaslamouchi21</sub> | **6** | 21 | <sub>DOHA QATAR</sub> |
+| 304 | [firas lamouchi](https://github.com/firaslamouchi21) <sub>&#64;firaslamouchi21</sub> | **6** | 22 | <sub>DOHA QATAR</sub> |
 | 305 | [MD SOHRAB ALAM](https://github.com/md-sohrab-alam) <sub>&#64;md-sohrab-alam</sub> | **6** | 21 | <sub>Doha, Qatar</sub> |
 | 306 | [Muhammad Ammar Zahid](https://github.com/muhammadammarzahid) <sub>&#64;muhammadammarzahid</sub> | **6** | 20 | <sub>Doha, Qatar</sub> |
 | 307 | [Muhammad Shehbaz Asif](https://github.com/shehbazasif) <sub>&#64;shehbazasif</sub> | **6** | 20 | <sub>Doha Qatar</sub> |

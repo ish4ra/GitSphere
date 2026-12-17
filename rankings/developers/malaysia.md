@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -798,23 +798,23 @@
 | 164 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **114** | 228 | <sub>Johor, Malaysia</sub> |
 | 165 | [Wan Zulkarnain](https://github.com/wzul) <sub>&#64;wzul</sub> | **114** | 123 | <sub>Malaysia</sub> |
 | 166 | [soulchild](https://github.com/cupnoodle) <sub>&#64;cupnoodle</sub> | **114** | 114 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 167 | [Faruk Hossain Milon](https://github.com/emotionless) <sub>&#64;emotionless</sub> | **114** | 31 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 168 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **113** | 61 | <sub>Malaysia</sub> |
+| 167 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **113** | 62 | <sub>Malaysia</sub> |
+| 168 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **113** | 56 | <sub>Malaysia</sub> |
 | 169 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **112** | 96 | <sub>Gombak, Selangor, Malaysia</sub> |
 | 170 | [Tarmizi Adam](https://github.com/tarmiziAdam2005) <sub>&#64;tarmiziAdam2005</sub> | **112** | 83 | <sub>Malaysia</sub> |
-| 171 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **112** | 56 | <sub>Malaysia</sub> |
-| 172 | [Irfan Ismail](https://github.com/irfancoder) <sub>&#64;irfancoder</sub> | **112** | 49 | <sub>Malaysia</sub> |
-| 173 | [Boonsuen Oh](https://github.com/boonsuen) <sub>&#64;boonsuen</sub> | **112** | 32 | <sub>Malaysia</sub> |
+| 171 | [Irfan Ismail](https://github.com/irfancoder) <sub>&#64;irfancoder</sub> | **112** | 49 | <sub>Malaysia</sub> |
+| 172 | [Boonsuen Oh](https://github.com/boonsuen) <sub>&#64;boonsuen</sub> | **112** | 32 | <sub>Malaysia</sub> |
+| 173 | [Faruk Hossain Milon](https://github.com/emotionless) <sub>&#64;emotionless</sub> | **112** | 31 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 174 | [Victor Mak](https://github.com/DreamerChaserHAH) <sub>&#64;DreamerChaserHAH</sub> | **111** | 67 | <sub>Kuala Lumpur</sub> |
 | 175 | [Irshu](https://github.com/irshu355) <sub>&#64;irshu355</sub> | **111** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 176 | [aamiradeeb](https://github.com/aamiradeeb) <sub>&#64;aamiradeeb</sub> | **111** | 11 | <sub>Malaysia</sub> |
 | 177 | [MD ALIM UL KARIM](https://github.com/aukgit) <sub>&#64;aukgit</sub> | **110** | 157 | <sub>Malaysia</sub> |
 | 178 | [Izhar Firdaus](https://github.com/kagesenshi) <sub>&#64;kagesenshi</sub> | **110** | 120 | <sub>Malaysia</sub> |
-| 179 | [Ameer Shah](https://github.com/ameershah48) <sub>&#64;ameershah48</sub> | **110** | 43 | <sub>Shah Alam</sub> |
-| 180 | [Zafranudin Zafrin](https://github.com/Xavier-IV) <sub>&#64;Xavier-IV</sub> | **109** | 102 | <sub>Malaysia</sub> |
-| 181 | [Asif Muntasir Shuaib](https://github.com/asifmuntasir) <sub>&#64;asifmuntasir</sub> | **109** | 75 | <sub>Pulau Penang, Malaysia</sub> |
-| 182 | [Eric Teubert](https://github.com/eteubert) <sub>&#64;eteubert</sub> | **109** | 60 | <sub>Malaysia</sub> |
-| 183 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **109** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 179 | [Zafranudin Zafrin](https://github.com/Xavier-IV) <sub>&#64;Xavier-IV</sub> | **110** | 102 | <sub>Malaysia</sub> |
+| 180 | [Ameer Shah](https://github.com/ameershah48) <sub>&#64;ameershah48</sub> | **110** | 43 | <sub>Shah Alam</sub> |
+| 181 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **110** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 182 | [Asif Muntasir Shuaib](https://github.com/asifmuntasir) <sub>&#64;asifmuntasir</sub> | **109** | 75 | <sub>Pulau Penang, Malaysia</sub> |
+| 183 | [Eric Teubert](https://github.com/eteubert) <sub>&#64;eteubert</sub> | **109** | 60 | <sub>Malaysia</sub> |
 | 184 | [Johnson](https://github.com/superoo7) <sub>&#64;superoo7</sub> | **108** | 212 | <sub>Malaysia</sub> |
 | 185 | [#1 green lover](https://github.com/aphmalaysia) <sub>&#64;aphmalaysia</sub> | **108** | 1 | <sub>not rlly in the hetalia fandom,…</sub> |
 | 186 | [Fahmi Fisal](https://github.com/Justryuz) <sub>&#64;Justryuz</sub> | **107** | 124 | <sub>Malaysia, Selangor</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,828 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 1,860 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

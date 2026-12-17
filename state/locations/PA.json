@@ -6,9 +6,9 @@
 "terms": {"count":81,"fingerprint":"81:7c574f10"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Panama","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:25:58.968Z","stats":{"pages":4}},
+"active": {"term":"Panama","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:25:58.968Z","stats":{"pages":10}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":91,"accounts":3310},
+"stats": {"requests":126,"pages":97,"accounts":3610},
 "updatedAt": "2026-12-17T19:25:58.968Z"
 }

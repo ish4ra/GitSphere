@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 311</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">15</td>
 <td><sub>Matagalpa - Nicaragua</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,566 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 2 of 112 in round 1.
+- **Location discovery:** term 5 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

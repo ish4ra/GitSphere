@@ -5,7 +5,7 @@
 "country": {"code":"ID","name":"Indonesia","slug":"indonesia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":119,"candidates":2036,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":119,"candidates":2035,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI2ODE4OTQ=","login":"sandhikagalih","name":"Sandhika Galih","url":"https://github.com/sandhikagalih","avatarUrl":"https://avatars.githubusercontent.com/u/2681894?s=80&v=4","followers":18743,"publicRepos":109,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"U_kgDOB7ummA","login":"rasidi3112","name":"Ahmad-Rasidi","url":"https://github.com/rasidi3112","avatarUrl":"https://avatars.githubusercontent.com/u/129738392?s=80&v=4","followers":6948,"publicRepos":49,"location":"Lombok, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ5NTMwNjk=","login":"DrSensor","name":"૮༼⚆︿⚆༽つ","url":"https://github.com/DrSensor","avatarUrl":"https://avatars.githubusercontent.com/u/4953069?s=80&v=4","followers":119,"publicRepos":166,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjQ2NTE2NTg=","login":"mychaelgo","name":"Mychael Go","url":"https://github.com/mychaelgo","avatarUrl":"https://avatars.githubusercontent.com/u/4651658?s=80&v=4","followers":119,"publicRepos":132,"location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "e1e4ebb4ea755f2d",
-"updatedAt": "2026-12-17T21:49:13.215Z",
+"contentHash": "2e72e85268c15bb8",
+"updatedAt": "2026-12-17T22:28:04.955Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-17T21:49:13.215Z"
+"generatedAt": "2026-12-17T22:28:04.955Z"
 }

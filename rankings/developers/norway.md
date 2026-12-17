@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1016,10 +1016,10 @@
 | 374 | [Daniil Belyakov](https://github.com/dnl-blkv) <sub>&#64;dnl-blkv</sub> | **113** | 17 | <sub>Oslo</sub> |
 | 375 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **112** | 447 | <sub>Trondheim, Norway</sub> |
 | 376 | [Håkon Bogen](https://github.com/haaakon) <sub>&#64;haaakon</sub> | **112** | 89 | <sub>Oslo, Norway</sub> |
-| 377 | [Harald Kuhr](https://github.com/haraldk) <sub>&#64;haraldk</sub> | **112** | 12 | <sub>Oslo, Norway</sub> |
-| 378 | [DevranAkat](https://github.com/DevranAkat) <sub>&#64;DevranAkat</sub> | **112** | 6 | <sub>Norway, Trondheim</sub> |
-| 379 | [Kjetil Kjernsmo](https://github.com/kjetilk) <sub>&#64;kjetilk</sub> | **111** | 79 | <sub>Hallenskog, Norway</sub> |
-| 380 | [G.Merve Ayaz](https://github.com/gulinmerve) <sub>&#64;gulinmerve</sub> | **111** | 78 | <sub>Norway</sub> |
+| 377 | [G.Merve Ayaz](https://github.com/gulinmerve) <sub>&#64;gulinmerve</sub> | **112** | 78 | <sub>Norway</sub> |
+| 378 | [Harald Kuhr](https://github.com/haraldk) <sub>&#64;haraldk</sub> | **112** | 12 | <sub>Oslo, Norway</sub> |
+| 379 | [DevranAkat](https://github.com/DevranAkat) <sub>&#64;DevranAkat</sub> | **112** | 6 | <sub>Norway, Trondheim</sub> |
+| 380 | [Kjetil Kjernsmo](https://github.com/kjetilk) <sub>&#64;kjetilk</sub> | **111** | 79 | <sub>Hallenskog, Norway</sub> |
 | 381 | [F. Ozgur Catak](https://github.com/ocatak) <sub>&#64;ocatak</sub> | **111** | 48 | <sub>Stavanger, Norway</sub> |
 | 382 | [Christian Neverdal](https://github.com/flyrev) <sub>&#64;flyrev</sub> | **111** | 22 | <sub>Trondheim, Norway</sub> |
 | 383 | [Victoria](https://github.com/texnokot) <sub>&#64;texnokot</sub> | **111** | 14 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,833 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,861 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

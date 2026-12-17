@@ -6,9 +6,9 @@
 "terms": {"count":104,"fingerprint":"104:aeafccf1"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Malta","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:22:58.193Z","stats":{"pages":5}},
+"active": {"term":"Malta","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:22:58.193Z","stats":{"pages":11}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":91,"accounts":3382},
+"stats": {"requests":126,"pages":97,"accounts":3682},
 "updatedAt": "2026-12-17T19:22:58.193Z"
 }

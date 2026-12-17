@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:9abca5fb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"New Zealand","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:24.407Z","stats":{"splits":27,"leaves":26,"pages":93}},
+"active": {"term":"New Zealand","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:24.407Z","stats":{"splits":27,"leaves":26,"pages":99}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":93,"accounts":3513},
+"stats": {"requests":126,"pages":99,"accounts":3813},
 "updatedAt": "2026-11-24T01:05:24.407Z"
 }

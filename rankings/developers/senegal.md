@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -960,8 +960,8 @@
 | 318 | [BaronTech](https://github.com/thiambabacar97) <sub>&#64;thiambabacar97</sub> | **6** | 27 | <sub>Senegal/dakar</sub> |
 | 319 | [Cheikh Oumar DIALLO](https://github.com/seexumar) <sub>&#64;seexumar</sub> | **6** | 26 | <sub>Dakar, Senegal</sub> |
 | 320 | [Cheikh Sall](https://github.com/cheihsall) <sub>&#64;cheihsall</sub> | **6** | 25 | <sub>dakar, senegal</sub> |
-| 321 | [Mouhamed BA](https://github.com/metzoo10) <sub>&#64;metzoo10</sub> | **6** | 23 | <sub>Senegal &#124; Dakar &#124; Guédiawaye</sub> |
-| 322 | [Descode313](https://github.com/CheikhMohamedD) <sub>&#64;CheikhMohamedD</sub> | **6** | 22 | <sub>Dakar, Senegal</sub> |
+| 321 | [Descode313](https://github.com/CheikhMohamedD) <sub>&#64;CheikhMohamedD</sub> | **6** | 24 | <sub>Dakar, Senegal</sub> |
+| 322 | [Mouhamed BA](https://github.com/metzoo10) <sub>&#64;metzoo10</sub> | **6** | 23 | <sub>Senegal &#124; Dakar &#124; Guédiawaye</sub> |
 | 323 | [Ibrahim Dan Azoumi](https://github.com/DA19s) <sub>&#64;DA19s</sub> | **6** | 22 | <sub>Dakar, Senegal</sub> |
 | 324 | [Moussa Sow](https://github.com/Sow221) <sub>&#64;Sow221</sub> | **6** | 19 | <sub>Dakar, Senegal</sub> |
 | 325 | [Prince SIMBA](https://github.com/KariSims) <sub>&#64;KariSims</sub> | **6** | 17 | <sub>Dakar, Senegal</sub> |

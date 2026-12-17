@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/cretueusebiu"><img src="https://avatars.githubusercontent.com/u/1517945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cretueusebiu"><b>Eusebiu Cretu</b></a><br><sub>&#64;cretueusebiu</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">22</td>
 <td><sub>Iasi, România</sub></td>
 </tr>
@@ -833,8 +833,8 @@
 | 199 | [vstamate](https://github.com/vstamate) <sub>&#64;vstamate</sub> | **111** | 66 | <sub>Romania, Iași</sub> |
 | 200 | [Nazare Emanuel-Ioan](https://github.com/einazare) <sub>&#64;einazare</sub> | **111** | 12 | <sub>Bucharest, Romania</sub> |
 | 201 | [Andrei Nitescu](https://github.com/andreinitescu) <sub>&#64;andreinitescu</sub> | **110** | 165 | <sub>Bucharest, Romania</sub> |
-| 202 | [Razvan Dinu](https://github.com/drazvan) <sub>&#64;drazvan</sub> | **110** | 6 | <sub>Bucharest, Romania</sub> |
-| 203 | [Adrian M. Peticila](https://github.com/adrianpeticila) <sub>&#64;adrianpeticila</sub> | **109** | 42 | <sub>Bucharest, Romania</sub> |
+| 202 | [Adrian M. Peticila](https://github.com/adrianpeticila) <sub>&#64;adrianpeticila</sub> | **110** | 42 | <sub>Bucharest, Romania</sub> |
+| 203 | [Razvan Dinu](https://github.com/drazvan) <sub>&#64;drazvan</sub> | **110** | 6 | <sub>Bucharest, Romania</sub> |
 | 204 | [Tarek Bohdima](https://github.com/Tarek-Bohdima) <sub>&#64;Tarek-Bohdima</sub> | **109** | 25 | <sub>Bucharest, Romania</sub> |
 | 205 | [József Sallai](https://github.com/jozsefsallai) <sub>&#64;jozsefsallai</sub> | **108** | 153 | <sub>Marosvásárhely, RO</sub> |
 | 206 | [Denis-Adrian Cristea](https://github.com/didinele) <sub>&#64;didinele</sub> | **108** | 29 | <sub>Bucharest, Romania</sub> |
@@ -1042,13 +1042,13 @@
 | 400 | [Horea Muresan](https://github.com/Horea94) <sub>&#64;Horea94</sub> | **59** | 0 | <sub>Cluj-Napoca</sub> |
 | 401 | [Alex Bordei](https://github.com/AlexBordei) <sub>&#64;AlexBordei</sub> | **58** | 115 | <sub>Bucharest, Romania</sub> |
 | 402 | [Nicu](https://github.com/surdu) <sub>&#64;surdu</sub> | **58** | 103 | <sub>Timișoara, Romania</sub> |
-| 403 | [Marian Posăceanu](https://github.com/marianposaceanu) <sub>&#64;marianposaceanu</sub> | **58** | 68 | <sub>Constanța, Romania</sub> |
-| 404 | [Cristian Geambasu](https://github.com/daemon3000) <sub>&#64;daemon3000</sub> | **58** | 21 | <sub>Bucharest, Romania</sub> |
-| 405 | [Andrei Oros](https://github.com/orosandrei) <sub>&#64;orosandrei</sub> | **58** | 10 | <sub>Timisoara, Romania, EU</sub> |
-| 406 | [Pibee - C++](https://github.com/Pibee08) <sub>&#64;Pibee08</sub> | **58** | 8 | <sub>Romania</sub> |
-| 407 | [Ciprian Stupinean](https://github.com/cipristupi) <sub>&#64;cipristupi</sub> | **58** | 4 | <sub>Cluj-Napoca,Cluj,Romania</sub> |
-| 408 | [Marius](https://github.com/bruhmoment21) <sub>&#64;bruhmoment21</sub> | **58** | 2 | <sub>Romania</sub> |
-| 409 | [Eva Lavinia Bucur](https://github.com/BucurEva87) <sub>&#64;BucurEva87</sub> | **57** | 70 | <sub>Bucharest, Romania</sub> |
+| 403 | [Eva Lavinia Bucur](https://github.com/BucurEva87) <sub>&#64;BucurEva87</sub> | **58** | 70 | <sub>Bucharest, Romania</sub> |
+| 404 | [Marian Posăceanu](https://github.com/marianposaceanu) <sub>&#64;marianposaceanu</sub> | **58** | 68 | <sub>Constanța, Romania</sub> |
+| 405 | [Cristian Geambasu](https://github.com/daemon3000) <sub>&#64;daemon3000</sub> | **58** | 21 | <sub>Bucharest, Romania</sub> |
+| 406 | [Andrei Oros](https://github.com/orosandrei) <sub>&#64;orosandrei</sub> | **58** | 10 | <sub>Timisoara, Romania, EU</sub> |
+| 407 | [Pibee - C++](https://github.com/Pibee08) <sub>&#64;Pibee08</sub> | **58** | 8 | <sub>Romania</sub> |
+| 408 | [Ciprian Stupinean](https://github.com/cipristupi) <sub>&#64;cipristupi</sub> | **58** | 4 | <sub>Cluj-Napoca,Cluj,Romania</sub> |
+| 409 | [Marius](https://github.com/bruhmoment21) <sub>&#64;bruhmoment21</sub> | **58** | 2 | <sub>Romania</sub> |
 | 410 | [Petre Diana](https://github.com/petrediana) <sub>&#64;petrediana</sub> | **57** | 47 | <sub>Bucharest, Romania</sub> |
 | 411 | [Răzvan Filea](https://github.com/razvanfilea) <sub>&#64;razvanfilea</sub> | **57** | 30 | <sub>Romania</sub> |
 | 412 | [Iftimie Florentin Alexandru](https://github.com/Iftimie) <sub>&#64;Iftimie</sub> | **57** | 19 | <sub>Bucharest, Romania</sub> |

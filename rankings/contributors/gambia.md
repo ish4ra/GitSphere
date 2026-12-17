@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 441</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 181</sub> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 441</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 183</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>183</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–181
+### Ranks 101–183
 
 <details>
-<summary><b>Ranks 101–181</b></summary>
+<summary><b>Ranks 101–183</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -995,26 +995,28 @@
 | 159 | [E.J.S.](https://github.com/ejspartygurop-png) <sub>&#64;ejspartygurop-png</sub> | **2** | 0 | 0 | 0 | 0 |
 | 160 | [Omar](https://github.com/molaminsowe27-del) <sub>&#64;molaminsowe27-del</sub> | **2** | 0 | 0 | 0 | 0 |
 | 161 | [Gladstone Walters](https://github.com/Advantagemedia1) <sub>&#64;Advantagemedia1</sub> | **2** | 0 | 0 | 0 | 0 |
-| 162 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **2** | 0 | 0 | 0 | 0 |
-| 163 | [Lamin Sonko](https://github.com/SonkoAl-amin) <sub>&#64;SonkoAl-amin</sub> | **2** | 0 | 0 | 0 | 0 |
-| 164 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
-| 165 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [Integify Sms](https://github.com/integifysms) <sub>&#64;integifysms</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [Muhammed Lamin Jaiteh](https://github.com/businessgambgo-boop) <sub>&#64;businessgambgo-boop</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [Dodou Drammeh](https://github.com/drammehdodou8-coder) <sub>&#64;drammehdodou8-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 176 | [E.J.S.](https://github.com/EJS075) <sub>&#64;EJS075</sub> | **1** | 0 | 0 | 0 | 0 |
-| 177 | [sheriff](https://github.com/gambiaports2025-glitch) <sub>&#64;gambiaports2025-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 178 | [Kotu Senior Secondary School Mathematic…](https://github.com/kmtc-manager) <sub>&#64;kmtc-manager</sub> | **1** | 0 | 0 | 0 | 0 |
-| 179 | [mamato-tech](https://github.com/mamato-tech) <sub>&#64;mamato-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 180 | [Talabuy Company Limited](https://github.com/mocsay92) <sub>&#64;mocsay92</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [Muhammed Dibbasey](https://github.com/muhammedd-design) <sub>&#64;muhammedd-design</sub> | **2** | 0 | 0 | 1 | 0 |
+| 163 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **2** | 0 | 0 | 0 | 0 |
+| 164 | [Lamin Sonko](https://github.com/SonkoAl-amin) <sub>&#64;SonkoAl-amin</sub> | **2** | 0 | 0 | 0 | 0 |
+| 165 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
+| 166 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [Integify Sms](https://github.com/integifysms) <sub>&#64;integifysms</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [Muhammed Lamin Jaiteh](https://github.com/businessgambgo-boop) <sub>&#64;businessgambgo-boop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Dodou Drammeh](https://github.com/drammehdodou8-coder) <sub>&#64;drammehdodou8-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [E.J.S.](https://github.com/EJS075) <sub>&#64;EJS075</sub> | **1** | 0 | 0 | 0 | 0 |
+| 178 | [sheriff](https://github.com/gambiaports2025-glitch) <sub>&#64;gambiaports2025-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 179 | [Kotu Senior Secondary School Mathematic…](https://github.com/kmtc-manager) <sub>&#64;kmtc-manager</sub> | **1** | 0 | 0 | 0 | 0 |
+| 180 | [mamato-tech](https://github.com/mamato-tech) <sub>&#64;mamato-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 181 | [Talabuy Company Limited](https://github.com/mocsay92) <sub>&#64;mocsay92</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [Modou Lamin Camara](https://github.com/pamanneh603) <sub>&#64;pamanneh603</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1078,7 +1080,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 413 of 441 discovered developers (28 awaiting measurement).
+- **Measured:** 421 of 441 discovered developers (20 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 58 of 108 in round 1.

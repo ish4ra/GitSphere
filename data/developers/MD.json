@@ -5,7 +5,7 @@
 "country": {"code":"MD","name":"Moldova","slug":"moldova"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1478,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":126,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1572,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":126,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY5MTY4MTU0","login":"face-hh","name":"Face","url":"https://github.com/face-hh","avatarUrl":"https://avatars.githubusercontent.com/u/69168154?s=80&v=4","followers":2308,"publicRepos":40,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjI5MDk3Ng==","login":"vmihailenco","name":"Vladimir Mihailenco","url":"https://github.com/vmihailenco","avatarUrl":"https://avatars.githubusercontent.com/u/290976?s=80&v=4","followers":1375,"publicRepos":74,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI4NDY3NzY=","login":"EvgheniAnachii","name":"EA0906","url":"https://github.com/EvgheniAnachii","avatarUrl":"https://avatars.githubusercontent.com/u/2846776?s=80&v=4","followers":2,"publicRepos":25,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjE0MzYxMjQ5","login":"georgepostoronca","name":"George","url":"https://github.com/georgepostoronca","avatarUrl":"https://avatars.githubusercontent.com/u/14361249?s=80&v=4","followers":2,"publicRepos":25,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "381fd1e50894c10e",
-"updatedAt": "2026-12-17T21:49:13.215Z",
+"contentHash": "bca7be1001ada8ab",
+"updatedAt": "2026-12-17T22:28:04.955Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-17T21:49:13.215Z"
+"generatedAt": "2026-12-17T22:28:04.955Z"
 }

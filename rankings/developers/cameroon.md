@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><sub>West, Cameroon</sub></td>
 </tr>
 <tr>
@@ -774,11 +774,11 @@
 | 140 | [Ndorrh Oswald Ebu](https://github.com/ndorrh) <sub>&#64;ndorrh</sub> | **40** | 63 | <sub>Douala, Cameroon</sub> |
 | 141 | [Kemar](https://github.com/enzomarc) <sub>&#64;enzomarc</sub> | **40** | 33 | <sub>Yaoundé, Cameroon</sub> |
 | 142 | [BAHA Ephraïm](https://github.com/jeansamist) <sub>&#64;jeansamist</sub> | **39** | 98 | <sub>Cameroon</sub> |
-| 143 | [Kambang Sinclaire](https://github.com/KambangSinclaire) <sub>&#64;KambangSinclaire</sub> | **39** | 55 | <sub>Douala, Cameroon</sub> |
-| 144 | [Ngulefac](https://github.com/Ngulefac) <sub>&#64;Ngulefac</sub> | **39** | 15 | <sub>Cameroon-Buea</sub> |
-| 145 | [Maximus](https://github.com/Maximus-Ay) <sub>&#64;Maximus-Ay</sub> | **39** | 7 | <sub>Yaounde, Cameroon</sub> |
-| 146 | [Chendi Anye](https://github.com/anyepeter) <sub>&#64;anyepeter</sub> | **38** | 98 | <sub>Cameroon</sub> |
-| 147 | [Caleb Moses HYMELE T.](https://github.com/m05e5) <sub>&#64;m05e5</sub> | **38** | 73 | <sub>Douala, Cameroon</sub> |
+| 143 | [Ngulefac](https://github.com/Ngulefac) <sub>&#64;Ngulefac</sub> | **39** | 15 | <sub>Cameroon-Buea</sub> |
+| 144 | [Maximus](https://github.com/Maximus-Ay) <sub>&#64;Maximus-Ay</sub> | **39** | 7 | <sub>Yaounde, Cameroon</sub> |
+| 145 | [Chendi Anye](https://github.com/anyepeter) <sub>&#64;anyepeter</sub> | **38** | 98 | <sub>Cameroon</sub> |
+| 146 | [Caleb Moses HYMELE T.](https://github.com/m05e5) <sub>&#64;m05e5</sub> | **38** | 73 | <sub>Douala, Cameroon</sub> |
+| 147 | [Kambang Sinclaire](https://github.com/KambangSinclaire) <sub>&#64;KambangSinclaire</sub> | **38** | 55 | <sub>Douala, Cameroon</sub> |
 | 148 | [Frunwi](https://github.com/mugri-ndeh) <sub>&#64;mugri-ndeh</sub> | **38** | 45 | <sub>Cameroon</sub> |
 | 149 | [Mael FOSSO](https://github.com/maelfosso) <sub>&#64;maelfosso</sub> | **37** | 171 | <sub>Yaounde, Cameroon</sub> |
 | 150 | [Tafang Joshua](https://github.com/tafodinho) <sub>&#64;tafodinho</sub> | **37** | 113 | <sub>Buea, Cameroon</sub> |

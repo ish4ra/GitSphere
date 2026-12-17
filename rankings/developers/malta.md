@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1131,7 +1131,7 @@
 | 489 | [chrismagri](https://github.com/combmag-zz) <sub>&#64;combmag-zz</sub> | **5** | 23 | <sub>Malta</sub> |
 | 490 | [Daniel Shaw](https://github.com/Daniel-Shaw-MT) <sub>&#64;Daniel-Shaw-MT</sub> | **5** | 23 | <sub>Malta</sub> |
 | 491 | [Alex Vitari](https://github.com/alexnoise79) <sub>&#64;alexnoise79</sub> | **5** | 22 | <sub>Malta</sub> |
-| 492 | [Noel](https://github.com/noelzahra) <sub>&#64;noelzahra</sub> | **5** | 21 | <sub>Malta</sub> |
+| 492 | [Noel](https://github.com/noelzahra) <sub>&#64;noelzahra</sub> | **5** | 22 | <sub>Malta</sub> |
 | 493 | [David Balzan](https://github.com/davidbalzan) <sub>&#64;davidbalzan</sub> | **5** | 20 | <sub>Malta</sub> |
 | 494 | [Black Scientist](https://github.com/DevelopmentScientist420) <sub>&#64;DevelopmentScientist420</sub> | **5** | 19 | <sub>Malta</sub> |
 | 495 | [Cristian Gamez Infantes](https://github.com/gamezinfantes) <sub>&#64;gamezinfantes</sub> | **5** | 19 | <sub>San Giljan, Malta</sub> |

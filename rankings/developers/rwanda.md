@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><sub>Rwanda, Kigali</sub></td>
 </tr>
 <tr>
@@ -780,12 +780,12 @@
 | 146 | [GYSSAGARA Prince](https://github.com/gyssa-prince) <sub>&#64;gyssa-prince</sub> | **65** | 29 | <sub>Kigali, Rwanda</sub> |
 | 147 | [MUNANA Clinton](https://github.com/clin2on3mun) <sub>&#64;clin2on3mun</sub> | **64** | 95 | <sub>Rwanda</sub> |
 | 148 | [Olivier Kango](https://github.com/Olivier-Kango) <sub>&#64;Olivier-Kango</sub> | **64** | 95 | <sub>Kigali Rwanda</sub> |
-| 149 | [Aime Brues](https://github.com/SHYAKA-Aime) <sub>&#64;SHYAKA-Aime</sub> | **64** | 85 | <sub>RWANDA</sub> |
-| 150 | [Mugisha chrispin](https://github.com/Mchiir) <sub>&#64;Mchiir</sub> | **64** | 47 | <sub>Kigali, Rwanda</sub> |
-| 151 | [Alpha](https://github.com/Alpha-Dev001) <sub>&#64;Alpha-Dev001</sub> | **64** | 44 | <sub>Kigali-Rwanda</sub> |
-| 152 | [Louis Miguel](https://github.com/ZLouisMiguel) <sub>&#64;ZLouisMiguel</sub> | **64** | 19 | <sub>Rwanda Kigali</sub> |
-| 153 | [zachee ishimwe](https://github.com/ishimwezachee) <sub>&#64;ishimwezachee</sub> | **63** | 121 | <sub>Kigali,Rwanda</sub> |
-| 154 | [Cishahayo Songa Achille](https://github.com/songa1) <sub>&#64;songa1</sub> | **63** | 90 | <sub>Kigali, rwanda</sub> |
+| 149 | [Mugisha chrispin](https://github.com/Mchiir) <sub>&#64;Mchiir</sub> | **64** | 47 | <sub>Kigali, Rwanda</sub> |
+| 150 | [Alpha](https://github.com/Alpha-Dev001) <sub>&#64;Alpha-Dev001</sub> | **64** | 44 | <sub>Kigali-Rwanda</sub> |
+| 151 | [Louis Miguel](https://github.com/ZLouisMiguel) <sub>&#64;ZLouisMiguel</sub> | **64** | 19 | <sub>Rwanda Kigali</sub> |
+| 152 | [zachee ishimwe](https://github.com/ishimwezachee) <sub>&#64;ishimwezachee</sub> | **63** | 121 | <sub>Kigali,Rwanda</sub> |
+| 153 | [Cishahayo Songa Achille](https://github.com/songa1) <sub>&#64;songa1</sub> | **63** | 90 | <sub>Kigali, rwanda</sub> |
+| 154 | [Aime Brues](https://github.com/SHYAKA-Aime) <sub>&#64;SHYAKA-Aime</sub> | **63** | 85 | <sub>RWANDA</sub> |
 | 155 | [Rugwiro Valentin](https://github.com/rugwirobaker) <sub>&#64;rugwirobaker</sub> | **63** | 84 | <sub>Kigali, Rwanda</sub> |
 | 156 | [Theophile](https://github.com/Theophile-Kango) <sub>&#64;Theophile-Kango</sub> | **63** | 62 | <sub>Rwanda</sub> |
 | 157 | [Nancy teta kwizera (ZERA)](https://github.com/nancyzera) <sub>&#64;nancyzera</sub> | **63** | 45 | <sub>Rwanda</sub> |
@@ -1675,7 +1675,7 @@
 | Kigali- Rwanda | 7 | ▏ | #190 <a href="https://github.com/Best-Verie">&#64;Best-Verie</a> |
 | Rwanda-Kigali | 6 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
 | Nyabihu | 6 | ▏ | #72 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
-| Rwanda Kigali | 6 | ▏ | #152 <a href="https://github.com/ZLouisMiguel">&#64;ZLouisMiguel</a> |
+| Rwanda Kigali | 6 | ▏ | #151 <a href="https://github.com/ZLouisMiguel">&#64;ZLouisMiguel</a> |
 | Gisenyi | 4 | ▏ | #632 <a href="https://github.com/jodrack07">&#64;jodrack07</a> |
 | Muhanga | 3 | ▏ | #321 <a href="https://github.com/UNYUZIMFURA">&#64;UNYUZIMFURA</a> |
 | Kigali City | 3 | ▏ | #356 <a href="https://github.com/SamDivin">&#64;SamDivin</a> |

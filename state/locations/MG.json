@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:47:56.065Z",
 "terms": {"count":174,"fingerprint":"174:f8851c46"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Madagascar","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T18:23:59Z","2022-02-09T03:35:57Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:23:58Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:47:56.065Z","stats":{"splits":30,"leaves":29,"pages":90}},
+"specIndex": 1,
+"active": {"term":"Madagascar","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T22:05:52.042Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":90,"accounts":3363},
-"updatedAt": "2026-11-23T12:47:56.065Z"
+"stats": {"requests":126,"pages":96,"accounts":3631},
+"updatedAt": "2026-12-17T22:05:52.042Z"
 }

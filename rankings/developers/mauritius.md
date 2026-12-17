@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -941,10 +941,10 @@
 | 299 | [Humairah Emambakus](https://github.com/Humairah1108) <sub>&#64;Humairah1108</sub> | **5** | 17 | <sub>Mauritius</sub> |
 | 300 | [Tej](https://github.com/tejlibre) <sub>&#64;tejlibre</sub> | **5** | 17 | <sub>Mauritius</sub> |
 | 301 | [Samuel Bassey](https://github.com/grimsammie) <sub>&#64;grimsammie</sub> | **5** | 15 | <sub>Mauritius</sub> |
-| 302 | [Meryl Li Shing Hiung](https://github.com/meryllsh) <sub>&#64;meryllsh</sub> | **5** | 14 | <sub>Mauritius</sub> |
-| 303 | [Olivier Maurel](https://github.com/olivmaurel) <sub>&#64;olivmaurel</sub> | **5** | 14 | <sub>Mauritius</sub> |
-| 304 | [Alan Tyloo](https://github.com/AlaNDGT) <sub>&#64;AlaNDGT</sub> | **5** | 13 | <sub>Mauritius</sub> |
-| 305 | [Meeran](https://github.com/Meeran-O-Meter) <sub>&#64;Meeran-O-Meter</sub> | **5** | 13 | <sub>Mauritius</sub> |
+| 302 | [Meeran](https://github.com/Meeran-O-Meter) <sub>&#64;Meeran-O-Meter</sub> | **5** | 14 | <sub>Mauritius</sub> |
+| 303 | [Meryl Li Shing Hiung](https://github.com/meryllsh) <sub>&#64;meryllsh</sub> | **5** | 14 | <sub>Mauritius</sub> |
+| 304 | [Olivier Maurel](https://github.com/olivmaurel) <sub>&#64;olivmaurel</sub> | **5** | 14 | <sub>Mauritius</sub> |
+| 305 | [Alan Tyloo](https://github.com/AlaNDGT) <sub>&#64;AlaNDGT</sub> | **5** | 13 | <sub>Mauritius</sub> |
 | 306 | [Shazad Rusmaully](https://github.com/ShezadDemonoid) <sub>&#64;ShezadDemonoid</sub> | **5** | 12 | <sub>Mauritius</sub> |
 | 307 | [ITPPA](https://github.com/ITPPA) <sub>&#64;ITPPA</sub> | **5** | 11 | <sub>Mauritius</sub> |
 | 308 | [Mohammad Sajjaad Khan Sahodeea](https://github.com/Sajjaad1509) <sub>&#64;Sajjaad1509</sub> | **5** | 11 | <sub>Mauritius</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 13 of 94 in round 1.
+- Organizations are excluded. 1,301 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 16 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

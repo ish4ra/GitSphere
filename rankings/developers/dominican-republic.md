@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Hengers3012"><img src="https://avatars.githubusercontent.com/u/106262730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hengers3012"><b>Hengers Rosario</b></a><br><sub>&#64;Hengers3012</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">19</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
@@ -1267,8 +1267,8 @@
 | 617 | [Enrique Capellan](https://github.com/enriquecapellan) <sub>&#64;enriquecapellan</sub> | **11** | 50 | <sub>Baní, Dominican Republic</sub> |
 | 618 | [Mundo PubliCom](https://github.com/mundo-publicom) <sub>&#64;mundo-publicom</sub> | **11** | 50 | <sub>Dominican Republic</sub> |
 | 619 | [Ana Paredes](https://github.com/anagparedes) <sub>&#64;anagparedes</sub> | **11** | 46 | <sub>Dominican Republic</sub> |
-| 620 | [Frank Manuel Peña Rosario](https://github.com/stealkiller06) <sub>&#64;stealkiller06</sub> | **11** | 46 | <sub>Dominican Republic</sub> |
-| 621 | [Edgar Leonardo Perez](https://github.com/edgarleonardo) <sub>&#64;edgarleonardo</sub> | **11** | 45 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 620 | [Edgar Leonardo Perez](https://github.com/edgarleonardo) <sub>&#64;edgarleonardo</sub> | **11** | 46 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 621 | [Frank Manuel Peña Rosario](https://github.com/stealkiller06) <sub>&#64;stealkiller06</sub> | **11** | 46 | <sub>Dominican Republic</sub> |
 | 622 | [Ing. Raldy Lopez](https://github.com/Raldylopez20) <sub>&#64;Raldylopez20</sub> | **11** | 45 | <sub>Dominican Republic</sub> |
 | 623 | [Enmanuel Balcacer](https://github.com/balkacer) <sub>&#64;balkacer</sub> | **11** | 41 | <sub>Dominican Republic</sub> |
 | 624 | [Juan Ramon Montilla Sanchez](https://github.com/JuanMontillaTech) <sub>&#64;JuanMontillaTech</sub> | **11** | 41 | <sub>Santo Domingo, Dominican Republ…</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -761,7 +761,7 @@
 | 127 | [Ghaffaru Mudashiru](https://github.com/ghaffaru) <sub>&#64;ghaffaru</sub> | **112** | 91 | <sub>Accra Ghana</sub> |
 | 128 | [Michael Boateng](https://github.com/michaelboateng1) <sub>&#64;michaelboateng1</sub> | **112** | 69 | <sub>Kumasi,Ghana</sub> |
 | 129 | [Felicia G. Awuah](https://github.com/nahnahdev) <sub>&#64;nahnahdev</sub> | **112** | 56 | <sub>Accra, Ghana</sub> |
-| 130 | [voidrakh](https://github.com/laudarch) <sub>&#64;laudarch</sub> | **111** | 1,409 | <sub>Accra Ghana</sub> |
+| 130 | [voidrakh](https://github.com/laudarch) <sub>&#64;laudarch</sub> | **111** | 1,410 | <sub>Accra Ghana</sub> |
 | 131 | [Emmanuel Baidoo](https://github.com/Khoby-790) <sub>&#64;Khoby-790</sub> | **111** | 143 | <sub>Accra, Ghana</sub> |
 | 132 | [Jeron](https://github.com/jeronasiedu) <sub>&#64;jeronasiedu</sub> | **111** | 79 | <sub>Ghana</sub> |
 | 133 | [Antwi Isaac Benoah](https://github.com/iykex) <sub>&#64;iykex</sub> | **110** | 311 | <sub>Accra-Ghana, Africa</sub> |

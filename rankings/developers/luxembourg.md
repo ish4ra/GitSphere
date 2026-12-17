@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1576,8 +1576,8 @@
 | 918 | [Mohamed Khalil LABIDI](https://github.com/mklkun) <sub>&#64;mklkun</sub> | **5** | 62 | <sub>Luxembourg</sub> |
 | 919 | [Khushboo Gehi](https://github.com/khushboo-gehi) <sub>&#64;khushboo-gehi</sub> | **5** | 59 | <sub>Luxembourg</sub> |
 | 920 | [rogozinds](https://github.com/rogozinds) <sub>&#64;rogozinds</sub> | **5** | 40 | <sub>Luxembourg</sub> |
-| 921 | [Abdelhak](https://github.com/abdelhak-ajbouni) <sub>&#64;abdelhak-ajbouni</sub> | **5** | 36 | <sub>Luxembourg</sub> |
-| 922 | [Andrew Friday](https://github.com/devdrewski) <sub>&#64;devdrewski</sub> | **5** | 36 | <sub>L-4360 Esch-sur-Alzette, Luxemb…</sub> |
+| 921 | [Andrew Friday](https://github.com/devdrewski) <sub>&#64;devdrewski</sub> | **5** | 38 | <sub>L-4360 Esch-sur-Alzette, Luxemb…</sub> |
+| 922 | [Abdelhak](https://github.com/abdelhak-ajbouni) <sub>&#64;abdelhak-ajbouni</sub> | **5** | 36 | <sub>Luxembourg</sub> |
 | 923 | [Mike Schilling](https://github.com/bindstone) <sub>&#64;bindstone</sub> | **5** | 34 | <sub>Luxembourg</sub> |
 | 924 | [Raikibul Hasan](https://github.com/rakiiibul) <sub>&#64;rakiiibul</sub> | **5** | 34 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
 | 925 | [Xavier Sanchez](https://github.com/Anomaliszt) <sub>&#64;Anomaliszt</sub> | **5** | 33 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,615 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,635 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

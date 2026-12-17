@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,52 +493,52 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/SalemNabeelSalem"><img src="https://avatars.githubusercontent.com/u/50844007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalemNabeelSalem"><b>Salem Nabeel Salem</b></a><br><sub>&#64;SalemNabeelSalem</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">27</td>
-<td><sub>Aden, Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/raouf-kamel"><img src="https://avatars.githubusercontent.com/u/157847894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raouf-kamel"><b>raouf-kamel</b></a><br><sub>&#64;raouf-kamel</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">19</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/naif-sameer"><img src="https://avatars.githubusercontent.com/u/42966227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naif-sameer"><b>Naif Sameer</b></a><br><sub>&#64;naif-sameer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">16</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ahmedsalah-tech"><img src="https://avatars.githubusercontent.com/u/219439781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsalah-tech"><b>Ahmed Salah</b></a><br><sub>&#64;ahmedsalah-tech</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">15</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/SadiqAlnaam"><img src="https://avatars.githubusercontent.com/u/122153846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadiqAlnaam"><b>Sadiq Alnaam</b></a><br><sub>&#64;SadiqAlnaam</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">10</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/morghim"><img src="https://avatars.githubusercontent.com/u/73578021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morghim"><b>Ibrahim Morghim</b></a><br><sub>&#64;morghim</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">128</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/m-alghobary"><img src="https://avatars.githubusercontent.com/u/50049626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-alghobary"><b>Mohamed Alghobary</b></a><br><sub>&#64;m-alghobary</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">34</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/SalemNabeelSalem"><img src="https://avatars.githubusercontent.com/u/50844007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalemNabeelSalem"><b>Salem Nabeel Salem</b></a><br><sub>&#64;SalemNabeelSalem</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">27</td>
+<td><sub>Aden, Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1674,7 +1674,7 @@
 | Taiz | 12 | █▏ | #128 <a href="https://github.com/731MY">&#64;731MY</a> |
 | Sana&#39;a - Yemen | 10 | █ | #140 <a href="https://github.com/proAhmedUcv">&#64;proAhmedUcv</a> |
 | Mukalla | 9 | ▉ | #43 <a href="https://github.com/Salimer">&#64;Salimer</a> |
-| Aden | 8 | ▊ | #68 <a href="https://github.com/SalemNabeelSalem">&#64;SalemNabeelSalem</a> |
+| Aden | 8 | ▊ | #74 <a href="https://github.com/SalemNabeelSalem">&#64;SalemNabeelSalem</a> |
 | Yemen-Sana&#39;a | 8 | ▊ | #104 <a href="https://github.com/MohdFahd">&#64;MohdFahd</a> |
 | Yemen - Hadramout - Mukalla | 7 | ▋ | #55 <a href="https://github.com/H-7117">&#64;H-7117</a> |
 | Yemen - Taiz | 7 | ▋ | #134 <a href="https://github.com/osamahfarhan">&#64;osamahfarhan</a> |

@@ -5,7 +5,7 @@
 "country": {"code":"GN","name":"Guinea","slug":"guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":531,"measuredAccounts":405,"measurementBacklog":126,"window":{"from":"2025-12-14T15:00:00Z","to":"2026-12-14T15:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":28,"terms":76,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":531,"measuredAccounts":413,"measurementBacklog":118,"window":{"from":"2025-12-14T15:00:00Z","to":"2026-12-14T15:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":28,"terms":76,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCo7Csg","login":"sudomarc","name":"marco_","url":"https://github.com/sudomarc","avatarUrl":"https://avatars.githubusercontent.com/u/177128114?s=80&v=4","followers":13,"publicRepos":22,"location":"Conakry, Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16","contributions":{"public":2907,"commits":2161,"pullRequests":628,"reviews":10,"issues":91,"repositories":15,"windowFrom":"2025-12-14T15:00:00Z","windowTo":"2026-12-14T15:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"U_kgDOBpn7Gw","login":"SouleymaneSy7","name":"Souleymane Sy","url":"https://github.com/SouleymaneSy7","avatarUrl":"https://avatars.githubusercontent.com/u/110754587?s=80&v=4","followers":460,"publicRepos":91,"location":"Guinée, Conakry","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":2055,"commits":2053,"pullRequests":0,"reviews":0,"issues":0,"repositories":2,"windowFrom":"2025-12-13T06:00:00Z","windowTo":"2026-12-13T06:00:00Z","measuredOn":"2026-12-13"}},
@@ -219,8 +219,8 @@
   {"rank":210,"id":"U_kgDODaOgpg","login":"fougniguelossenyyeo-ux","name":"aral-tipster","url":"https://github.com/fougniguelossenyyeo-ux","avatarUrl":"https://avatars.githubusercontent.com/u/228827302?s=80&v=4","followers":0,"publicRepos":3,"location":"GUINEE","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-16T07:00:00Z","windowTo":"2026-12-16T07:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":211,"id":"MDQ6VXNlcjYwMTg0MTA3","login":"tizotoure","name":"Toure","url":"https://github.com/tizotoure","avatarUrl":"https://avatars.githubusercontent.com/u/60184107?s=80&v=4","followers":0,"publicRepos":1,"location":"Guinée Conakry","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T21:00:00Z","windowTo":"2026-12-17T21:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "5afee260597cee99",
-"updatedAt": "2026-12-17T21:49:13.215Z",
+"contentHash": "ea12220aef779bf9",
+"updatedAt": "2026-12-17T22:28:04.955Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-17T21:49:13.215Z"
+"generatedAt": "2026-12-17T22:28:04.955Z"
 }

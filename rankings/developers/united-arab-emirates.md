@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -961,10 +961,10 @@
 | 319 | [Alireza Ebrahimkhani](https://github.com/AlirezaEbrahimkhani) <sub>&#64;AlirezaEbrahimkhani</sub> | **114** | 60 | <sub>Dubai, United Arab Emirates</sub> |
 | 320 | [Fajri Koto](https://github.com/fajri91) <sub>&#64;fajri91</sub> | **114** | 56 | <sub>Abu Dhabi</sub> |
 | 321 | [DeadPackets](https://github.com/DeadPackets) <sub>&#64;DeadPackets</sub> | **114** | 47 | <sub>Dubai, United Arab Emirates</sub> |
-| 322 | [Sri Harsha](https://github.com/hardlyhuman) <sub>&#64;hardlyhuman</sub> | **112** | 199 | <sub>Abudhabi</sub> |
-| 323 | [Neil Jagdish Patel](https://github.com/njpatel) <sub>&#64;njpatel</sub> | **112** | 67 | <sub>Dubai, United Arab Emirates</sub> |
-| 324 | [de](https://github.com/de-pesh) <sub>&#64;de-pesh</sub> | **112** | 39 | <sub>Dubai</sub> |
-| 325 | [Arnav](https://github.com/11kzpk-1906) <sub>&#64;11kzpk-1906</sub> | **112** | 6 | <sub>Dibba, Fujairah, UAE</sub> |
+| 322 | [Arnav](https://github.com/11kzpk-1906) <sub>&#64;11kzpk-1906</sub> | **113** | 6 | <sub>Dibba, Fujairah, UAE</sub> |
+| 323 | [Sri Harsha](https://github.com/hardlyhuman) <sub>&#64;hardlyhuman</sub> | **112** | 199 | <sub>Abudhabi</sub> |
+| 324 | [Neil Jagdish Patel](https://github.com/njpatel) <sub>&#64;njpatel</sub> | **112** | 67 | <sub>Dubai, United Arab Emirates</sub> |
+| 325 | [de](https://github.com/de-pesh) <sub>&#64;de-pesh</sub> | **112** | 39 | <sub>Dubai</sub> |
 | 326 | [Ali H. Askar](https://github.com/alihaskar) <sub>&#64;alihaskar</sub> | **111** | 711 | <sub>Dubai</sub> |
 | 327 | [Matteo Gobbi](https://github.com/matteogobbi) <sub>&#64;matteogobbi</sub> | **111** | 95 | <sub>Dubai</sub> |
 | 328 | [Ali Zahid](https://github.com/alizahid) <sub>&#64;alizahid</sub> | **111** | 50 | <sub>Dubai</sub> |
@@ -1256,17 +1256,17 @@
 | 606 | [Zeeshan Sultan](https://github.com/ZeeshanSultan) <sub>&#64;ZeeshanSultan</sub> | **43** | 344 | <sub>United Arab Emirates</sub> |
 | 607 | [Anikin Kirill](https://github.com/ANIKINKIRILL) <sub>&#64;ANIKINKIRILL</sub> | **43** | 33 | <sub>Dubai, United Arab Emirates</sub> |
 | 608 | [Syed Muhammad Haris Shah](https://github.com/HarisShah1122) <sub>&#64;HarisShah1122</sub> | **43** | 21 | <sub>Dubai Marina, United Arab Emira…</sub> |
-| 609 | [Benjamin Evans Chodroff](https://github.com/benjaminchodroff) <sub>&#64;benjaminchodroff</sub> | **43** | 0 | <sub>Abu Dhabi, UAE</sub> |
-| 610 | [Aki](https://github.com/v0idum) <sub>&#64;v0idum</sub> | **43** | 0 | <sub>Dubai, UAE</sub> |
-| 611 | [Joseph Lweya](https://github.com/lweyajoe) <sub>&#64;lweyajoe</sub> | **42** | 89 | <sub>United Arab Emirates</sub> |
-| 612 | [Aditya Shibu](https://github.com/adityashibu) <sub>&#64;adityashibu</sub> | **42** | 65 | <sub>United Arab Emirates</sub> |
-| 613 | [Christian Hentschel](https://github.com/chentschel) <sub>&#64;chentschel</sub> | **42** | 36 | <sub>United Arab Emirates</sub> |
-| 614 | [Ayman Abdulrahman](https://github.com/aymansainshy) <sub>&#64;aymansainshy</sub> | **42** | 35 | <sub>Dubai, UAE</sub> |
-| 615 | [Adil Alizada](https://github.com/AdiKsOnDev) <sub>&#64;AdiKsOnDev</sub> | **42** | 34 | <sub>United Arab Emirates, Dubai</sub> |
-| 616 | [Rune Gangsø](https://github.com/runegan) <sub>&#64;runegan</sub> | **42** | 16 | <sub>Dubai</sub> |
-| 617 | [Muhammad Umar](https://github.com/w3debugger) <sub>&#64;w3debugger</sub> | **42** | 9 | <sub>Dubai, United Arab Emirates</sub> |
-| 618 | [Fady Baly](https://github.com/fadybaly) <sub>&#64;fadybaly</sub> | **42** | 8 | <sub>Dubai, United Arab Emirates</sub> |
-| 619 | [Shuxian Zou](https://github.com/LittletreeZou) <sub>&#64;LittletreeZou</sub> | **42** | 6 | <sub>Abu Dhabi, UAE</sub> |
+| 609 | [Aki](https://github.com/v0idum) <sub>&#64;v0idum</sub> | **43** | 0 | <sub>Dubai, UAE</sub> |
+| 610 | [Joseph Lweya](https://github.com/lweyajoe) <sub>&#64;lweyajoe</sub> | **42** | 89 | <sub>United Arab Emirates</sub> |
+| 611 | [Aditya Shibu](https://github.com/adityashibu) <sub>&#64;adityashibu</sub> | **42** | 65 | <sub>United Arab Emirates</sub> |
+| 612 | [Christian Hentschel](https://github.com/chentschel) <sub>&#64;chentschel</sub> | **42** | 36 | <sub>United Arab Emirates</sub> |
+| 613 | [Ayman Abdulrahman](https://github.com/aymansainshy) <sub>&#64;aymansainshy</sub> | **42** | 35 | <sub>Dubai, UAE</sub> |
+| 614 | [Adil Alizada](https://github.com/AdiKsOnDev) <sub>&#64;AdiKsOnDev</sub> | **42** | 34 | <sub>United Arab Emirates, Dubai</sub> |
+| 615 | [Rune Gangsø](https://github.com/runegan) <sub>&#64;runegan</sub> | **42** | 16 | <sub>Dubai</sub> |
+| 616 | [Muhammad Umar](https://github.com/w3debugger) <sub>&#64;w3debugger</sub> | **42** | 9 | <sub>Dubai, United Arab Emirates</sub> |
+| 617 | [Fady Baly](https://github.com/fadybaly) <sub>&#64;fadybaly</sub> | **42** | 8 | <sub>Dubai, United Arab Emirates</sub> |
+| 618 | [Shuxian Zou](https://github.com/LittletreeZou) <sub>&#64;LittletreeZou</sub> | **42** | 6 | <sub>Abu Dhabi, UAE</sub> |
+| 619 | [Benjamin Evans Chodroff](https://github.com/benjaminchodroff) <sub>&#64;benjaminchodroff</sub> | **42** | 0 | <sub>Abu Dhabi, UAE</sub> |
 | 620 | [Dmitry B](https://github.com/DmitryBe) <sub>&#64;DmitryBe</sub> | **42** | 0 | <sub>Dubai</sub> |
 | 621 | [Omar altamimi](https://github.com/tamtom) <sub>&#64;tamtom</sub> | **41** | 70 | <sub>Dubai</sub> |
 | 622 | [Muazzam Akhtar](https://github.com/muazzam-akhtar) <sub>&#64;muazzam-akhtar</sub> | **41** | 37 | <sub>Abu Dhabi, United Arab Emirates</sub> |

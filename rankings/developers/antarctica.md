@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1051,18 +1051,18 @@
 | 409 | [Maxim](https://github.com/MaximShichanin) <sub>&#64;MaximShichanin</sub> | **1** | 5 | <sub>Antarctica</sub> |
 | 410 | [Nina](https://github.com/n1na) <sub>&#64;n1na</sub> | **1** | 5 | <sub>Apocalypse Peaks, Antarctica</sub> |
 | 411 | [Holly](https://github.com/theparadoxxdev) <sub>&#64;theparadoxxdev</sub> | **1** | 5 | <sub>Antarctica</sub> |
-| 412 | [Chad Pablo](https://github.com/chadPablo) <sub>&#64;chadPablo</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 413 | [Matthew Needes](https://github.com/mneedes) <sub>&#64;mneedes</sub> | **1** | 4 | <sub>NOYB Antarctica</sub> |
-| 414 | [north carolina](https://github.com/northc123) <sub>&#64;northc123</sub> | **1** | 4 | <sub>Antarctica, Antarctica</sub> |
-| 415 | [Nor.E](https://github.com/Null-NorE) <sub>&#64;Null-NorE</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 416 | [official&#95;SM](https://github.com/nyxxty) <sub>&#64;nyxxty</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 417 | [OkBruh](https://github.com/OkBruh) <sub>&#64;OkBruh</sub> | **1** | 4 | <sub>antarctica</sub> |
-| 418 | [pluutoon](https://github.com/pluutoon) <sub>&#64;pluutoon</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 419 | [Spaghetti Sauce](https://github.com/spaghettisauxe) <sub>&#64;spaghettisauxe</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 420 | [TernaryFortress](https://github.com/TernaryFortress) <sub>&#64;TernaryFortress</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 421 | [天寻Game](https://github.com/tianxunup) <sub>&#64;tianxunup</sub> | **1** | 4 | <sub>Antarctica</sub> |
-| 422 | [Flōrēre](https://github.com/AlexGrandPierre) <sub>&#64;AlexGrandPierre</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 423 | [夜玫瑰](https://github.com/arianx55678) <sub>&#64;arianx55678</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 412 | [夜玫瑰](https://github.com/arianx55678) <sub>&#64;arianx55678</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 413 | [Chad Pablo](https://github.com/chadPablo) <sub>&#64;chadPablo</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 414 | [Matthew Needes](https://github.com/mneedes) <sub>&#64;mneedes</sub> | **1** | 4 | <sub>NOYB Antarctica</sub> |
+| 415 | [north carolina](https://github.com/northc123) <sub>&#64;northc123</sub> | **1** | 4 | <sub>Antarctica, Antarctica</sub> |
+| 416 | [Nor.E](https://github.com/Null-NorE) <sub>&#64;Null-NorE</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 417 | [official&#95;SM](https://github.com/nyxxty) <sub>&#64;nyxxty</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 418 | [OkBruh](https://github.com/OkBruh) <sub>&#64;OkBruh</sub> | **1** | 4 | <sub>antarctica</sub> |
+| 419 | [pluutoon](https://github.com/pluutoon) <sub>&#64;pluutoon</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 420 | [Spaghetti Sauce](https://github.com/spaghettisauxe) <sub>&#64;spaghettisauxe</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 421 | [TernaryFortress](https://github.com/TernaryFortress) <sub>&#64;TernaryFortress</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 422 | [天寻Game](https://github.com/tianxunup) <sub>&#64;tianxunup</sub> | **1** | 4 | <sub>Antarctica</sub> |
+| 423 | [Flōrēre](https://github.com/AlexGrandPierre) <sub>&#64;AlexGrandPierre</sub> | **1** | 3 | <sub>Antarctica</sub> |
 | 424 | [Chef Tooty](https://github.com/ChefTooty) <sub>&#64;ChefTooty</sub> | **1** | 3 | <sub>Antarctica</sub> |
 | 425 | [ac](https://github.com/culturalize) <sub>&#64;culturalize</sub> | **1** | 3 | <sub>Antarctica</sub> |
 | 426 | [icecube](https://github.com/icecubedotwtf) <sub>&#64;icecubedotwtf</sub> | **1** | 3 | <sub>Antarctica</sub> |

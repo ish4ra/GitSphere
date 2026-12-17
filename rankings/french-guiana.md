@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/cryptonight"><b>Equim-chan/cryptonight</b></a><br><sub>:loop: Pure Go/ASM implementation of CryptoNight hash function with its variants, without any CGO binding.</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">11</td>
 <td>Go</td>
 </tr>
@@ -742,7 +742,7 @@
 | Rust | 5 | ██▍ | 3.0k | #1 <a href="https://github.com/Equim-chan/Mortal">Equim-chan/Mortal</a> |
 | CSS | 5 | ██▍ | 3 | #56 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
 | PHP | 4 | █▉ | 4 | #26 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
-| Go | 3 | █▍ | 277 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
+| Go | 3 | █▍ | 278 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
 | C | 3 | █▍ | 1 | #38 <a href="https://github.com/Atlas-00/my_shell">Atlas-00/my&#95;shell</a> |
 | Dockerfile | 2 | █ | 2 | #50 <a href="https://github.com/mobapi/docker-node-pm2">mobapi/docker-node-pm2</a> |
 | Shell | 2 | █ | 1 | #60 <a href="https://github.com/S3F1RO/ShowEpicFreeGames">S3F1RO/ShowEpicFreeGames</a> |

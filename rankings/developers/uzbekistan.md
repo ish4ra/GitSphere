@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 291</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -746,8 +746,8 @@
 | 112 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **114** | 6 | <sub>Uzbekistan</sub> |
 | 113 | [Raheem](https://github.com/raheemadamboev) <sub>&#64;raheemadamboev</sub> | **113** | 296 | <sub>Tashkent</sub> |
 | 114 | [Elzodxon Sharofaddinov](https://github.com/elzodxon) <sub>&#64;elzodxon</sub> | **113** | 61 | <sub>Tashkent</sub> |
-| 115 | [𝙅𝙖𝙨𝙪𝙧𝙗𝙚𝙠 𝙃𝙖𝙮𝙙𝙖𝙧𝙤𝙫](https://github.com/hexjasur) <sub>&#64;hexjasur</sub> | **113** | 40 | <sub>C. A. Uzbekistan</sub> |
-| 116 | [O&#39;tkirbek Sobirjonov](https://github.com/sodiqjonovich) <sub>&#64;sodiqjonovich</sub> | **112** | 46 | <sub>Tashkent, Uzbekistan</sub> |
+| 115 | [O&#39;tkirbek Sobirjonov](https://github.com/sodiqjonovich) <sub>&#64;sodiqjonovich</sub> | **112** | 46 | <sub>Tashkent, Uzbekistan</sub> |
+| 116 | [𝙅𝙖𝙨𝙪𝙧𝙗𝙚𝙠 𝙃𝙖𝙮𝙙𝙖𝙧𝙤𝙫](https://github.com/hexjasur) <sub>&#64;hexjasur</sub> | **112** | 40 | <sub>C. A. Uzbekistan</sub> |
 | 117 | [Azizbek Nayimov](https://github.com/nayimov404) <sub>&#64;nayimov404</sub> | **112** | 1 | <sub>Bukhara, Uzbekistan</sub> |
 | 118 | [Dioo](https://github.com/dioo1505) <sub>&#64;dioo1505</sub> | **111** | 53 | <sub>Namangan, Uzbekistan</sub> |
 | 119 | [Nuruddin Iminokhunov](https://github.com/Nuruddinjr) <sub>&#64;Nuruddinjr</sub> | **111** | 53 | <sub>Tashkent, Uzbekistan</sub> |

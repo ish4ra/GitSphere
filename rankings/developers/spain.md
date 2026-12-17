@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 352</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1001,7 +1001,7 @@
 | 359 | [Juan Antonio Breña Moral](https://github.com/jabrena) <sub>&#64;jabrena</sub> | **302** | 638 | <sub>Madrid, Spain</sub> |
 | 360 | [Pablo Sirera](https://github.com/pablosirera) <sub>&#64;pablosirera</sub> | **302** | 80 | <sub>Spain</sub> |
 | 361 | [Luísa Ribeiro Bezerra](https://github.com/luisarbezerra) <sub>&#64;luisarbezerra</sub> | **302** | 35 | <sub>Spain</sub> |
-| 362 | [bst04](https://github.com/bst04) <sub>&#64;bst04</sub> | **301** | 24 | <sub>Barcelona, Spain</sub> |
+| 362 | [bst04](https://github.com/bst04) <sub>&#64;bst04</sub> | **302** | 24 | <sub>Barcelona, Spain</sub> |
 | 363 | [Miguel Araujo](https://github.com/maraujop) <sub>&#64;maraujop</sub> | **299** | 73 | <sub>Madrid, Spain</sub> |
 | 364 | [Borja Merino](https://github.com/BorjaMerino) <sub>&#64;BorjaMerino</sub> | **299** | 53 | <sub>Spain (León)</sub> |
 | 365 | [Onesait Platform Community](https://github.com/onesaitplatform) <sub>&#64;onesaitplatform</sub> | **298** | 56 | <sub>Spain</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,972 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 1,973 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

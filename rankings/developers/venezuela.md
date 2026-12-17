@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -779,9 +779,9 @@
 | 145 | [Luis Barreto](https://github.com/barreto-exe) <sub>&#64;barreto-exe</sub> | **50** | 34 | <sub>Venezuela</sub> |
 | 146 | [Daniel Carreño](https://github.com/DanielCarrenoMar) <sub>&#64;DanielCarrenoMar</sub> | **50** | 25 | <sub>Venezuela</sub> |
 | 147 | [Marcel Rojas](https://github.com/marcelrojas) <sub>&#64;marcelrojas</sub> | **50** | 7 | <sub>Lechería, Anzoátegui, Venezuela</sub> |
-| 148 | [Danys Linares](https://github.com/d4nQw3rty) <sub>&#64;d4nQw3rty</sub> | **49** | 66 | <sub>Venezuela</sub> |
-| 149 | [Andrea Da Silva](https://github.com/andreaintech) <sub>&#64;andreaintech</sub> | **49** | 57 | <sub>Venezuela</sub> |
-| 150 | [Ricardo Monascal](https://github.com/rmonascal) <sub>&#64;rmonascal</sub> | **49** | 9 | <sub>Venezuela</sub> |
+| 148 | [Andrea Da Silva](https://github.com/andreaintech) <sub>&#64;andreaintech</sub> | **49** | 57 | <sub>Venezuela</sub> |
+| 149 | [Ricardo Monascal](https://github.com/rmonascal) <sub>&#64;rmonascal</sub> | **49** | 9 | <sub>Venezuela</sub> |
+| 150 | [Danys Linares](https://github.com/d4nQw3rty) <sub>&#64;d4nQw3rty</sub> | **48** | 66 | <sub>Venezuela</sub> |
 | 151 | [José Ayrám](https://github.com/joseayram) <sub>&#64;joseayram</sub> | **48** | 16 | <sub>San Felipe, Yaracuy, Venezuela</sub> |
 | 152 | [Dylan Marcano](https://github.com/nxkern) <sub>&#64;nxkern</sub> | **48** | 12 | <sub>Caracas, Venezuela</sub> |
 | 153 | [Phanor Coll](https://github.com/phanorcoll) <sub>&#64;phanorcoll</sub> | **47** | 46 | <sub>Merida, Venezuela</sub> |

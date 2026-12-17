@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,213 +514,213 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/booisbrendon31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/booisbrendon31/pentest-toolkit"><b>booisbrendon31/pentest-toolkit</b></a><br><sub>A curated collection of custom security scripts and automation utilities developed for penetration testing, internal re…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Lucas-Portfolio-Prototype"><b>Lucas-Erkana/Lucas-Portfolio-Prototype</b></a><br><sub>This is a simple portfolio template website which is designed using bootstrap.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/School-Library"><b>Lucas-Erkana/School-Library</b></a><br><sub>School Library is a Ruby-based command-line application. It enables the addition of new students, teachers, and books,…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/SpeakEasyBot"><b>Lucas-Erkana/SpeakEasyBot</b></a><br><sub>A React Native project that leverages the power of Google Text-to-Speech API and OpenAI&#39;s advanced models to generate s…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/AwesomeBooks"><b>SelmaNdapanda/AwesomeBooks</b></a><br><sub>This is a project that add, stores and deletes current book in the library</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/Covid-19-Tracking-App"><b>SelmaNdapanda/Covid-19-Tracking-App</b></a><br><sub>A mobile web application that collects information from an API to provide comprehensive data for the novel coronavirus…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/SelmaNdapanda"><b>SelmaNdapanda/SelmaNdapanda</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/WilhelmK109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WilhelmK109/capstone-project"><b>WilhelmK109/capstone-project</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/WilhelmK109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WilhelmK109/portfolio"><b>WilhelmK109/portfolio</b></a><br><sub>My Portfolio Website is a web page application that show case my skills and experiences. It provides insight on what I…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/python-namibia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python-namibia/python-namibia.github.io-2016"><b>python-namibia/python-namibia.github.io-2016</b></a> <sub>archived</sub><br><sub>The website for the Namibian pycon.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/naga-control"><b>Rainexn0b/naga-control</b></a><br><sub>Best-effort personal control panel for the Razer Naga V3 Pro on Linux (remapping + hardware settings via OpenRazer, evd…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/b-venter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b-venter/miWallboard"><b>b-venter/miWallboard</b></a><br><sub>Wallboard for Mitel&#39;s MiCCB</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/FendlerConsulting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FendlerConsulting/ninja-quartz"><b>FendlerConsulting/ninja-quartz</b></a><br><sub>Quartz Scheduler Integration for the Ninja Web Framework</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/SpendSmart"><b>Lucas-Erkana/SpendSmart</b></a><br><sub>SpendSmart is a mobile web application that allows users to manage their budget. Users can create a list of transaction…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nitrx"><b>Eckhardt-D/nitrx</b></a><br><sub>HTMX everywhere with Nitro 🔥</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Accessibility"><b>Lucas-Erkana/Accessibility</b></a><br><sub>Accessibility is making your webpage easy for all people to use – even people with disabilities. In this course, you&#39;ll…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/CodeWise"><b>Lucas-Erkana/CodeWise</b></a><br><sub>A coding challenge platform for technical interview prep, offering diverse problems in data structures, algorithms, and…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/hello-rails-react"><b>Lucas-Erkana/hello-rails-react</b></a><br><sub>Hello Rails React is a project that combines the power of Ruby on Rails and React.js to create a dynamic web applicatio…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/HelloRails"><b>Lucas-Erkana/HelloRails</b></a><br><sub>As you know by now, we have a clear path from the browser to the routes file to the Controller action, which can pull d…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/LucasErkana-Backend"><b>Lucas-Erkana/LucasErkana-Backend</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/random_quotes"><b>Lucas-Erkana/random&#95;quotes</b></a><br><sub>This is a project created for the FreeCodeCamp curriculum, where I built a simple web app that generates random quotes…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/RubyOnRails_template"><b>Lucas-Erkana/RubyOnRails&#95;template</b></a><br><sub>this is a repo template for Ruby on Rails(ROR)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/bookstore"><b>SelmaNdapanda/bookstore</b></a><br><sub>This is a web based application with a functionality of adding a new book, display books added based on the data fetche…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/math-magicians-react"><b>SelmaNdapanda/math-magicians-react</b></a><br><sub>This is a website for all fans of mathematics. It is a Single Page App (SPA) that allows users to: Make simple calculat…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/carleii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carleii/Realtime-Chat-app-With-PHP"><b>carleii/Realtime-Chat-app-With-PHP</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/nanocell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanocell/lsync"><b>nanocell/lsync</b></a><br><sub>Cloud Sync utility to synchronize files in a collaborative fashion to amazon&#39;s S3 store.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Matiastomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matiastomas/html-css-form-layout"><b>Matiastomas/html-css-form-layout</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/spd_tool"><b>rigred/spd&#95;tool</b></a><br><sub>Python CLI+GUI for decoding, analyzing, diffing, and patching RAM SPD EEPROM data (SDR,DDR,DDR2,DDR3) with JEDEC, XMP,…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/CaloloCosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CaloloCosta/weather-app"><b>CaloloCosta/weather-app</b></a><br><sub>Weather app</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/vite-worker-wasm"><b>Eckhardt-D/vite-worker-wasm</b></a><br><sub>Vite, WebWorkers and Zig WebAssembly example</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/m-spangenberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-spangenberg/exercises_flask_webapp"><b>m-spangenberg/exercises&#95;flask&#95;webapp</b></a> <sub>archived</sub><br><sub>Daydream: Flask Web Development Exercise - A mock web app that hooks into Stable Diffusion</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -736,13 +736,13 @@
 | TypeScript | 16 | ██████▏ | 219 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
 | Python | 13 | █████ | 578 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 11 | ████▎ | 87 | #39 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
-| HTML | 9 | ███▍ | 240 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
+| HTML | 8 | ███ | 235 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
 | No language detected | 7 | ██▋ | 166 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
 | PHP | 4 | █▌ | 80 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
+| Shell | 3 | █▏ | 46 | #25 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
 | Vue | 2 | ▊ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
 | C++ | 2 | ▊ | 54 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
-| Shell | 2 | ▊ | 39 | #25 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
 | Java | 2 | ▊ | 37 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
 | Vim Script | 1 | ▍ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |
 | Go | 1 | ▍ | 176 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 123 multi-repository owners are queued for expansion.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 378</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -968,11 +968,11 @@
 | 326 | [Konstantinos Patronas](https://github.com/kpatronas) <sub>&#64;kpatronas</sub> | **80** | 98 | <sub>Athens, Greece</sub> |
 | 327 | [Anastasios Antoniadis](https://github.com/anantoni) <sub>&#64;anantoni</sub> | **80** | 60 | <sub>Athens, Greece</sub> |
 | 328 | [George Birbilis](https://github.com/birbilis) <sub>&#64;birbilis</sub> | **80** | 44 | <sub>Patras, Greece</sub> |
-| 329 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **80** | 43 | <sub>Athens, Greece</sub> |
-| 330 | [Dimitris Papaevagelou](https://github.com/andefined) <sub>&#64;andefined</sub> | **80** | 32 | <sub>Greece</sub> |
-| 331 | [Thodoris Kouleris](https://github.com/tkouleris) <sub>&#64;tkouleris</sub> | **80** | 30 | <sub>Athens, Greece</sub> |
-| 332 | [Grigorios Ladas](https://github.com/Griglad) <sub>&#64;Griglad</sub> | **80** | 20 | <sub>Greece</sub> |
-| 333 | [Nik Tsekouras](https://github.com/ntsekouras) <sub>&#64;ntsekouras</sub> | **80** | 13 | <sub>Volos, Greece</sub> |
+| 329 | [Dimitris Papaevagelou](https://github.com/andefined) <sub>&#64;andefined</sub> | **80** | 32 | <sub>Greece</sub> |
+| 330 | [Thodoris Kouleris](https://github.com/tkouleris) <sub>&#64;tkouleris</sub> | **80** | 30 | <sub>Athens, Greece</sub> |
+| 331 | [Grigorios Ladas](https://github.com/Griglad) <sub>&#64;Griglad</sub> | **80** | 20 | <sub>Greece</sub> |
+| 332 | [Nik Tsekouras](https://github.com/ntsekouras) <sub>&#64;ntsekouras</sub> | **80** | 13 | <sub>Volos, Greece</sub> |
+| 333 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **79** | 43 | <sub>Athens, Greece</sub> |
 | 334 | [Nikos Dimitrakopoulos](https://github.com/nikosd) <sub>&#64;nikosd</sub> | **79** | 32 | <sub>Athens, Greece</sub> |
 | 335 | [Mpampis Kostas](https://github.com/charkost) <sub>&#64;charkost</sub> | **79** | 21 | <sub>Athens, Greece</sub> |
 | 336 | [Ilias Antonopoulos](https://github.com/ilias-ant) <sub>&#64;ilias-ant</sub> | **79** | 18 | <sub>Athens, Greece</sub> |

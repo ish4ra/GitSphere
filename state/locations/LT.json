@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:1400dde9"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Lithuania","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T18:22:59Z","2026-11-23T12:45:56Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:58Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:56.508Z","stats":{"splits":28,"leaves":26,"pages":88}},
+"active": {"term":"Lithuania","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T18:22:59Z","2026-11-23T12:45:56Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:58Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:56.508Z","stats":{"splits":28,"leaves":26,"pages":94}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":116,"pages":88,"accounts":3361},
+"stats": {"requests":122,"pages":94,"accounts":3661},
 "updatedAt": "2026-11-23T12:45:56.508Z"
 }

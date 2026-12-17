@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/pencelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pencelab/CollapsingToolbarInCompose"><b>pencelab/CollapsingToolbarInCompose</b></a><br><sub>A Coordinator Layout-like component in Jetpack Compose.</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/edurojasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edurojasr/Windows-Terminal-Night-Owl-Theme"><b>edurojasr/Windows-Terminal-Night-Owl-Theme</b></a><br><sub>Color schemes inspired by the Night Owl theme for VS Code by Sarah Drasner for Windows Terminal</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/davidacm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidacm/NVDA-IBMTTS-Driver"><b>davidacm/NVDA-IBMTTS-Driver</b></a><br><sub>This project is aimed at developing and maintaining the NVDA IBMTTS driver. IBMTTS is a synthesizer similar to Eloquenc…</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">31</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">17</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -752,7 +752,7 @@
 | Rust | 1 | ▍ | 139 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | C# | 1 | ▍ | 96 | #75 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
 | Zig | 1 | ▍ | 93 | #80 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
-| Kotlin | 1 | ▍ | 83 | #97 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
+| Kotlin | 1 | ▍ | 83 | #98 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
 
 </details>
 

@@ -738,10 +738,10 @@
 | 104 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **1** | 10 | <sub>Monaco</sub> |
 | 105 | [Omer Eren](https://github.com/ooo3) <sub>&#64;ooo3</sub> | **1** | 8 | <sub>Monaco</sub> |
 | 106 | [SHIBA INU at Solana](https://github.com/shibainusolana) <sub>&#64;shibainusolana</sub> | **1** | 7 | <sub>Monaco</sub> |
-| 107 | [Amélie Fargevieille](https://github.com/ameliefar) <sub>&#64;ameliefar</sub> | **1** | 6 | <sub>Monaco, MC</sub> |
-| 108 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **1** | 6 | <sub>Monaco</sub> |
-| 109 | [Vladyslav Zakharov](https://github.com/vlzakh689) <sub>&#64;vlzakh689</sub> | **1** | 6 | <sub>Monaco</sub> |
-| 110 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | 5 | <sub>Monaco</sub> |
+| 107 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **1** | 6 | <sub>Monaco</sub> |
+| 108 | [Vladyslav Zakharov](https://github.com/vlzakh689) <sub>&#64;vlzakh689</sub> | **1** | 6 | <sub>Monaco</sub> |
+| 109 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | 5 | <sub>Monaco</sub> |
+| 110 | [Amélie Fargevieille](https://github.com/ameliefar) <sub>&#64;ameliefar</sub> | **1** | 5 | <sub>Monaco, MC</sub> |
 | 111 | [the.majik](https://github.com/anuaralpiyev) <sub>&#64;anuaralpiyev</sub> | **1** | 5 | <sub>Monaco</sub> |
 | 112 | [Allan Garbagnati](https://github.com/BlazeMonk) <sub>&#64;BlazeMonk</sub> | **1** | 5 | <sub>Monaco</sub> |
 | 113 | [QmcLab officierl GitHub](https://github.com/QmcLabOfficial) <sub>&#64;QmcLabOfficial</sub> | **1** | 5 | <sub>Monaco</sub> |

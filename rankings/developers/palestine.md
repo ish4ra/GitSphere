@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1302,7 +1302,7 @@
 | 652 | [Rand](https://github.com/RandSaleh) <sub>&#64;RandSaleh</sub> | **11** | 54 | <sub>Palestine</sub> |
 | 653 | [Husam Dahliz](https://github.com/HusamAwad2001) <sub>&#64;HusamAwad2001</sub> | **11** | 49 | <sub>Palestine</sub> |
 | 654 | [rujeenaal-zyoud](https://github.com/rujeenaal-zyoud) <sub>&#64;rujeenaal-zyoud</sub> | **11** | 46 | <sub>Palestine</sub> |
-| 655 | [Hassan Jouda](https://github.com/Hassan-Jouda) <sub>&#64;Hassan-Jouda</sub> | **11** | 41 | <sub>Palestine</sub> |
+| 655 | [Hassan Jouda](https://github.com/Hassan-Jouda) <sub>&#64;Hassan-Jouda</sub> | **11** | 42 | <sub>Palestine</sub> |
 | 656 | [Entesar](https://github.com/nsra) <sub>&#64;nsra</sub> | **11** | 41 | <sub>Gaza, Palestine.</sub> |
 | 657 | [Omar Al tawashi](https://github.com/OmarTawashi) <sub>&#64;OmarTawashi</sub> | **11** | 41 | <sub>Palestine</sub> |
 | 658 | [Leen Rajab](https://github.com/LeenMahdi345) <sub>&#64;LeenMahdi345</sub> | **11** | 39 | <sub>Palestine-Tulkarm</sub> |

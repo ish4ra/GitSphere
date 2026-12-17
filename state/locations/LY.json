@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:46:35.326Z",
 "terms": {"count":108,"fingerprint":"108:11fff564"},
-"termIndex": 16,
-"specIndex": 1,
-"active": null,
+"termIndex": 18,
+"specIndex": 0,
+"active": {"term":"Benghazi","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T22:04:59.776Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":93,"accounts":1917},
-"updatedAt": "2026-12-17T19:21:18.655Z"
+"stats": {"requests":126,"pages":99,"accounts":2067},
+"updatedAt": "2026-12-17T22:04:59.776Z"
 }

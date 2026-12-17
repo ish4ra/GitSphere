@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 517</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 517</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -586,70 +586,70 @@
 <td align="right">81</td>
 <td><a href="https://github.com/zgabievi"><img src="https://avatars.githubusercontent.com/u/1515299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zgabievi"><b>Zura Gabievi</b></a><br><sub>&#64;zgabievi</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">0</td>
+<td align="right">65</td>
 <td><sub>Rustavi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/ABGEO"><img src="https://avatars.githubusercontent.com/u/19558543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABGEO"><b>Temuri Takalandze</b></a><br><sub>&#64;ABGEO</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">85</td>
+<td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/developer--"><img src="https://avatars.githubusercontent.com/u/7534778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer--"><b>Jemo Mgebrishvili</b></a><br><sub>&#64;developer--</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">42</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><a href="https://github.com/ABGEO"><img src="https://avatars.githubusercontent.com/u/19558543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABGEO"><b>Temuri Takalandze</b></a><br><sub>&#64;ABGEO</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">0</td>
-<td><sub>Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
 <td align="right">84</td>
-<td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">0</td>
-<td><sub>Tbilisi, Georgia.</sub></td>
+<td><a href="https://github.com/lukakldiashvili"><img src="https://avatars.githubusercontent.com/u/42884387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukakldiashvili"><b>Luka Kldiashvili</b></a><br><sub>&#64;lukakldiashvili</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">7</td>
+<td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/lukakldiashvili"><img src="https://avatars.githubusercontent.com/u/42884387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukakldiashvili"><b>Luka Kldiashvili</b></a><br><sub>&#64;lukakldiashvili</sub></td>
+<td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">0</td>
-<td><sub>Tbilisi, Georgia</sub></td>
+<td align="right">7</td>
+<td><sub>Tbilisi, Georgia.</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/asvae"><img src="https://avatars.githubusercontent.com/u/5394573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asvae"><b>Yauheni Prakopchyk</b></a><br><sub>&#64;asvae</sub></td>
 <td align="right"><b>82</b></td>
-<td align="right">0</td>
+<td align="right">97</td>
 <td><sub>Batumi</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/Babunashvili"><img src="https://avatars.githubusercontent.com/u/8989712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Babunashvili"><b>David Babunashvili</b></a><br><sub>&#64;Babunashvili</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">0</td>
+<td align="right">10</td>
 <td><sub>Georgia,Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/bonlime"><img src="https://avatars.githubusercontent.com/u/14337581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonlime"><b>bonlime</b></a><br><sub>&#64;bonlime</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">49</td>
+<td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/bestK1ngArthur"><img src="https://avatars.githubusercontent.com/u/9194359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestK1ngArthur"><b>Artem Belkov</b></a><br><sub>&#64;bestK1ngArthur</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">48</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><a href="https://github.com/bonlime"><img src="https://avatars.githubusercontent.com/u/14337581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonlime"><b>bonlime</b></a><br><sub>&#64;bonlime</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">0</td>
-<td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
 <td align="right">90</td>
 <td><a href="https://github.com/awxkee"><img src="https://avatars.githubusercontent.com/u/17083179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awxkee"><b>Radzivon Bartoshyk</b></a><br><sub>&#64;awxkee</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">0</td>
+<td align="right">114</td>
 <td><sub>Batumi</sub></td>
 </tr>
 <tr>

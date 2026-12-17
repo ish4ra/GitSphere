@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:51d4f09e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Nigeria","kind":"users","queue":[{"metric":[27,29],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[24,26],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:20.138Z","stats":{"splits":26,"leaves":24,"pages":94}},
+"active": {"term":"Nigeria","kind":"users","queue":[{"metric":[24,26],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:20.138Z","stats":{"splits":26,"leaves":25,"pages":100}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":94,"accounts":3733},
+"stats": {"requests":126,"pages":100,"accounts":4012},
 "updatedAt": "2026-11-24T01:04:20.138Z"
 }

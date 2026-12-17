@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jdah"><img src="https://avatars.githubusercontent.com/u/20308439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdah"><b>jdh</b></a><br><sub>&#64;jdah</sub></td>
-<td align="right"><b>7,274</b></td>
+<td align="right"><b>7,275</b></td>
 <td align="right">18</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -994,10 +994,10 @@
 | 352 | [Mathias Polligkeit](https://github.com/woylie) <sub>&#64;woylie</sub> | **114** | 49 | <sub>Denmark</sub> |
 | 353 | [Kresten Laust](https://github.com/krestenlaust) <sub>&#64;krestenlaust</sub> | **113** | 91 | <sub>Denmark, Aalborg</sub> |
 | 354 | [Sebastian Paaske Tørholm](https://github.com/Eckankar) <sub>&#64;Eckankar</sub> | **113** | 56 | <sub>Copenhagen, Denmark</sub> |
-| 355 | [Alexander G. Nielsen](https://github.com/4lgn) <sub>&#64;4lgn</sub> | **113** | 13 | <sub>Copenhagen, Denmark</sub> |
-| 356 | [Simon Gray](https://github.com/simongray) <sub>&#64;simongray</sub> | **112** | 65 | <sub>Copenhagen, Denmark</sub> |
-| 357 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **112** | 64 | <sub>Aalborg, Denmark</sub> |
-| 358 | [Daniel Gruno](https://github.com/Humbedooh) <sub>&#64;Humbedooh</sub> | **112** | 44 | <sub>Copenhagen, Denmark</sub> |
+| 355 | [Daniel Gruno](https://github.com/Humbedooh) <sub>&#64;Humbedooh</sub> | **113** | 44 | <sub>Copenhagen, Denmark</sub> |
+| 356 | [Alexander G. Nielsen](https://github.com/4lgn) <sub>&#64;4lgn</sub> | **113** | 13 | <sub>Copenhagen, Denmark</sub> |
+| 357 | [Simon Gray](https://github.com/simongray) <sub>&#64;simongray</sub> | **112** | 65 | <sub>Copenhagen, Denmark</sub> |
+| 358 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **112** | 64 | <sub>Aalborg, Denmark</sub> |
 | 359 | [Dmytro Pasko](https://github.com/dimapasko) <sub>&#64;dimapasko</sub> | **112** | 12 | <sub>Copenhagen, Denmark</sub> |
 | 360 | [Kasper Lund](https://github.com/kasperl) <sub>&#64;kasperl</sub> | **112** | 10 | <sub>Aarhus, Denmark</sub> |
 | 361 | [Henrik Enquist](https://github.com/HEnquist) <sub>&#64;HEnquist</sub> | **111** | 64 | <sub>Denmark</sub> |
@@ -1011,8 +1011,8 @@
 | 369 | [Mikkel T. Høgh](https://github.com/mikl) <sub>&#64;mikl</sub> | **109** | 153 | <sub>Møn, Denmark</sub> |
 | 370 | [Carsten Kragelund Jørgensen](https://github.com/nyxkrage) <sub>&#64;nyxkrage</sub> | **109** | 102 | <sub>Denmark</sub> |
 | 371 | [Asger Nyman Christiansen](https://github.com/asny) <sub>&#64;asny</sub> | **109** | 25 | <sub>Denmark</sub> |
-| 372 | [Eva Dupont](https://github.com/edupont04) <sub>&#64;edupont04</sub> | **109** | 1 | <sub>Copenhagen, Denmark</sub> |
-| 373 | [Jonas Rudloff](https://github.com/kokjo) <sub>&#64;kokjo</sub> | **108** | 49 | <sub>Denmark</sub> |
+| 372 | [Jonas Rudloff](https://github.com/kokjo) <sub>&#64;kokjo</sub> | **108** | 49 | <sub>Denmark</sub> |
+| 373 | [Eva Dupont](https://github.com/edupont04) <sub>&#64;edupont04</sub> | **108** | 1 | <sub>Copenhagen, Denmark</sub> |
 | 374 | [Malthe Borch](https://github.com/malthe) <sub>&#64;malthe</sub> | **107** | 185 | <sub>Copenhagen</sub> |
 | 375 | [Martin Høgh](https://github.com/mapcentia) <sub>&#64;mapcentia</sub> | **107** | 113 | <sub>Aalborg, Denmark</sub> |
 | 376 | [Ahmad Foroughi](https://github.com/pyhp2017) <sub>&#64;pyhp2017</sub> | **107** | 50 | <sub>Copenhagen, Denmark</sub> |
