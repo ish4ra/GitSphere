@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rubenlagus"><img src="https://avatars.githubusercontent.com/u/2874352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenlagus"><b>Ruben Bermudez</b></a><br><sub>&#64;rubenlagus</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">25</td>
 <td><sub>Granada</sub></td>
 </tr>
@@ -514,65 +514,65 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/MAInformatico"><img src="https://avatars.githubusercontent.com/u/9396402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAInformatico"><b>Miguel Angel Gutiérrez</b></a><br><sub>&#64;MAInformatico</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">29</td>
-<td><sub>Granada</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/klyone"><img src="https://avatars.githubusercontent.com/u/1672028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klyone"><b>Miguel Jimenez Lopez</b></a><br><sub>&#64;klyone</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">28</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/jlgallego99"><img src="https://avatars.githubusercontent.com/u/33031133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlgallego99"><b>Jose Luis Gallego Peña</b></a><br><sub>&#64;jlgallego99</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">26</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Miguevrgo"><img src="https://avatars.githubusercontent.com/u/93781730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguevrgo"><b>Miguel Angel De la Vega Rodríguez</b></a><br><sub>&#64;Miguevrgo</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/toupper"><img src="https://avatars.githubusercontent.com/u/1864060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toupper"><b>César Vargas Casaseca</b></a><br><sub>&#64;toupper</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">12</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/marcelinocabrera"><img src="https://avatars.githubusercontent.com/u/1172177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelinocabrera"><b>Marcelino Cabrera</b></a><br><sub>&#64;marcelinocabrera</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/migarci2"><img src="https://avatars.githubusercontent.com/u/60073809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/migarci2"><b>Miguel</b></a><br><sub>&#64;migarci2</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">100</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/pakitochus"><img src="https://avatars.githubusercontent.com/u/8710317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pakitochus"><b>Francisco J. Martínez-Murcia</b></a><br><sub>&#64;pakitochus</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">59</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/JuanIsernGhosn"><img src="https://avatars.githubusercontent.com/u/14818834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanIsernGhosn"><b>Juan Isern Ghosn</b></a><br><sub>&#64;JuanIsernGhosn</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">51</td>
+<td><sub>Granada</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/MAInformatico"><img src="https://avatars.githubusercontent.com/u/9396402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAInformatico"><b>Miguel Angel Gutiérrez</b></a><br><sub>&#64;MAInformatico</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">29</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
@@ -1097,7 +1097,7 @@
 | 455 | [Juan Carlos Martín](https://github.com/Linkeriyo) <sub>&#64;Linkeriyo</sub> | **5** | 33 | <sub>Granada</sub> |
 | 456 | [Manuel Rodriguez](https://github.com/vallemrv) <sub>&#64;vallemrv</sub> | **5** | 32 | <sub>Granada</sub> |
 | 457 | [Rockim St. Bernard](https://github.com/RockimSaintBernard) <sub>&#64;RockimSaintBernard</sub> | **5** | 31 | <sub>Grenada, West Indies</sub> |
-| 458 | [Alejandro](https://github.com/alebupal) <sub>&#64;alebupal</sub> | **5** | 29 | <sub>Granada</sub> |
+| 458 | [Alejandro](https://github.com/alebupal) <sub>&#64;alebupal</sub> | **5** | 30 | <sub>Granada</sub> |
 | 459 | [Francisco Manuel Sánchez Ramos](https://github.com/franciscomanuel) <sub>&#64;franciscomanuel</sub> | **5** | 29 | <sub>Granada</sub> |
 | 460 | [Mario Antonio López Ruiz](https://github.com/marioanloru) <sub>&#64;marioanloru</sub> | **5** | 27 | <sub>Granada</sub> |
 | 461 | [Jhony Chaves](https://github.com/jh0ny2k2) <sub>&#64;jh0ny2k2</sub> | **5** | 26 | <sub>Granada</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">12</td>
+<td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/anvarnarz.github.io"><b>anvarnarz/anvarnarz.github.io</b></a></td>
+<td align="right"><b>141</b></td>
+<td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/anvarnarz.github.io"><b>anvarnarz/anvarnarz.github.io</b></a></td>
+<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
 <td align="right"><b>140</b></td>
-<td align="right">10</td>
+<td align="right">12</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | JavaScript | 5 | █▍ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | TypeScript | 5 | █▍ | 2.5k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Java | 5 | █▍ | 2.5k | #4 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
-| CSS | 4 | █▏ | 442 | #52 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
+| CSS | 4 | █▏ | 443 | #52 <a href="https://github.com/anvarnarz/anvarnarz.github.io">anvarnarz/anvarnarz.github.io</a> |
 | Nix | 3 | ▉ | 798 | #19 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #30 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▌ | 1.7k | #6 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki</sub></td>
 <td align="right"><b>960</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/rebelchris"><img src="https://avatars.githubusercontent.com/u/554874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelchris"><b>Chris Bongers</b></a><br><sub>&#64;rebelchris</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">131</td>
 <td><sub>Cape Town</sub></td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jackson951"><img src="https://avatars.githubusercontent.com/u/127627309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackson951"><b>Jackson Khuto</b></a><br><sub>&#64;jackson951</sub></td>
-<td align="right"><b>761</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">22</td>
 <td><sub>Pretoria</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/leonjza"><img src="https://avatars.githubusercontent.com/u/1148127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonjza"><b>Leon Jacobs</b></a><br><sub>&#64;leonjza</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">79</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -144,21 +144,21 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Trixarian"><img src="https://avatars.githubusercontent.com/u/983358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trixarian"><b>Trixarian</b></a><br><sub>&#64;Trixarian</sub></td>
-<td align="right"><b>715</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">73</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ghost2468developer"><img src="https://avatars.githubusercontent.com/u/160495796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost2468developer"><b>Kenneth Siyabonga Ncube</b></a><br><sub>&#64;ghost2468developer</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>678</b></td>
 <td align="right">64</td>
 <td><sub>Johannesburg, Gauteng, SA</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/nophora"><img src="https://avatars.githubusercontent.com/u/60358782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nophora"><b>Siphosethu Nongwe</b></a><br><sub>&#64;nophora</sub></td>
-<td align="right"><b>663</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">68</td>
 <td><sub>South Africa, Cape Town</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxcodec"><b>Iman Tumorang</b></a><br><sub>&#64;bxcodec</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>996</b></td>
 <td align="right">41</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -792,11 +792,11 @@
 | 158 | [Artyom M.](https://github.com/ScarletKuro) <sub>&#64;ScarletKuro</sub> | **68** | 42 | <sub>Estonia, Tallinn</sub> |
 | 159 | [Pavel Grigorenko](https://github.com/MastaP) <sub>&#64;MastaP</sub> | **68** | 30 | <sub>Tallinn, Estonia</sub> |
 | 160 | [Gbemi Kadri](https://github.com/KadriGbemi) <sub>&#64;KadriGbemi</sub> | **68** | 22 | <sub>Tallinn, Estonia</sub> |
-| 161 | [Ini Etienam](https://github.com/ietienam) <sub>&#64;ietienam</sub> | **67** | 74 | <sub>Tallinn, Estonia</sub> |
-| 162 | [Serj Ardovic](https://github.com/ardovic) <sub>&#64;ardovic</sub> | **67** | 57 | <sub>Tallinn / Estonia</sub> |
-| 163 | [Mikk Mihkel Nurges](https://github.com/rebing) <sub>&#64;rebing</sub> | **67** | 12 | <sub>Estonia</sub> |
-| 164 | [Sander Soots](https://github.com/sala91) <sub>&#64;sala91</sub> | **67** | 7 | <sub>Tallinn, Estonia</sub> |
-| 165 | [Katrin](https://github.com/Katrin-AI-br) <sub>&#64;Katrin-AI-br</sub> | **67** | 0 | <sub>Tallinn, Estonia</sub> |
+| 161 | [Serj Ardovic](https://github.com/ardovic) <sub>&#64;ardovic</sub> | **67** | 57 | <sub>Tallinn / Estonia</sub> |
+| 162 | [Mikk Mihkel Nurges](https://github.com/rebing) <sub>&#64;rebing</sub> | **67** | 12 | <sub>Estonia</sub> |
+| 163 | [Sander Soots](https://github.com/sala91) <sub>&#64;sala91</sub> | **67** | 7 | <sub>Tallinn, Estonia</sub> |
+| 164 | [Katrin](https://github.com/Katrin-AI-br) <sub>&#64;Katrin-AI-br</sub> | **67** | 0 | <sub>Tallinn, Estonia</sub> |
+| 165 | [Ini Etienam](https://github.com/ietienam) <sub>&#64;ietienam</sub> | **66** | 74 | <sub>Tallinn, Estonia</sub> |
 | 166 | [Evgeny Zborovsky](https://github.com/yuv4ik) <sub>&#64;yuv4ik</sub> | **66** | 36 | <sub>Estonia</sub> |
 | 167 | [Maido Käära](https://github.com/v3rm0n) <sub>&#64;v3rm0n</sub> | **66** | 0 | <sub>Tallinn</sub> |
 | 168 | [Ilja Livenson](https://github.com/livenson) <sub>&#64;livenson</sub> | **65** | 98 | <sub>Estonia</sub> |

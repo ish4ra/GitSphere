@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ElAndy94"><img src="https://avatars.githubusercontent.com/u/34091709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElAndy94"><b>Andrew</b></a><br><sub>&#64;ElAndy94</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">89</td>
 <td><sub>Gibraltar</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -824,7 +824,7 @@
 | 190 | [ManarShawahni](https://github.com/ManarShawahni) <sub>&#64;ManarShawahni</sub> | **35** | 23 | <sub>Palestine</sub> |
 | 191 | [Dana Ismail](https://github.com/DanaIsmail19) <sub>&#64;DanaIsmail19</sub> | **35** | 14 | <sub>Palestine , Ramallah</sub> |
 | 192 | [Rebhe Ibrahim](https://github.com/rebhi-2002) <sub>&#64;rebhi-2002</sub> | **34** | 106 | <sub>Palestine - Gaza</sub> |
-| 193 | [abd qaddora](https://github.com/AbdQaddora) <sub>&#64;AbdQaddora</sub> | **34** | 53 | <sub>Palestine</sub> |
+| 193 | [Abd Qaddora](https://github.com/AbdQaddora) <sub>&#64;AbdQaddora</sub> | **34** | 54 | <sub>Khan Younis, Gaza, Palestine</sub> |
 | 194 | [Haitham Abu Lamdi](https://github.com/haitham-akram) <sub>&#64;haitham-akram</sub> | **34** | 43 | <sub>Palestine-Gaza</sub> |
 | 195 | [maha&#95;mali](https://github.com/maha123m) <sub>&#64;maha123m</sub> | **34** | 37 | <sub>palestine</sub> |
 | 196 | [Basel Abu Hamed](https://github.com/BaselAbuHamed) <sub>&#64;BaselAbuHamed</sub> | **34** | 30 | <sub>Palestine</sub> |
@@ -880,8 +880,8 @@
 | 246 | [JavaClass](https://github.com/JavaClass17) <sub>&#64;JavaClass17</sub> | **28** | 7 | <sub>Palestine</sub> |
 | 247 | [Mazen Batrawi](https://github.com/mazenbatrawi) <sub>&#64;mazenbatrawi</sub> | **28** | 6 | <sub>Palestine</sub> |
 | 248 | [Zeina Sadaldeen](https://github.com/ZaynahGiti) <sub>&#64;ZaynahGiti</sub> | **27** | 58 | <sub>Palestine</sub> |
-| 249 | [Imad Shatali](https://github.com/Amoodaa) <sub>&#64;Amoodaa</sub> | **27** | 50 | <sub>Palestine, Gaza</sub> |
-| 250 | [Mawada Sweis](https://github.com/mawada-sweis) <sub>&#64;mawada-sweis</sub> | **27** | 32 | <sub>Palestine-Nablus</sub> |
+| 249 | [Zaid Mayyalleh](https://github.com/zaidmoen) <sub>&#64;zaidmoen</sub> | **27** | 53 | <sub>Palestine</sub> |
+| 250 | [Imad Shatali](https://github.com/Amoodaa) <sub>&#64;Amoodaa</sub> | **27** | 50 | <sub>Palestine, Gaza</sub> |
 
 </details>
 
@@ -890,23 +890,23 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Mohammad H Mansour](https://github.com/M7Mansour) <sub>&#64;M7Mansour</sub> | **27** | 31 | <sub>Palestine , Gaza</sub> |
-| 252 | [Mohammed A. Alzard](https://github.com/MohammedAlzard) <sub>&#64;MohammedAlzard</sub> | **27** | 30 | <sub>Palestine - Gaza</sub> |
-| 253 | [Ellana Shadeed](https://github.com/EllanaShadeed518) <sub>&#64;EllanaShadeed518</sub> | **27** | 27 | <sub>Tulkarem/Palestine</sub> |
-| 254 | [Mohammed Elkarsh](https://github.com/mohammedelkarsh) <sub>&#64;mohammedelkarsh</sub> | **27** | 24 | <sub>Gaza, Palestine</sub> |
-| 255 | [Waleed Jubeh](https://github.com/WaleedJubeh) <sub>&#64;WaleedJubeh</sub> | **27** | 24 | <sub>Palestine - West Bank</sub> |
-| 256 | [Nippon](https://github.com/nnippon99) <sub>&#64;nnippon99</sub> | **27** | 23 | <sub>Palestine, Gaza</sub> |
-| 257 | [Amer Abuyaqob](https://github.com/Amer-Abuyaqob) <sub>&#64;Amer-Abuyaqob</sub> | **27** | 20 | <sub>Palestine &#124; ✌︎︎ ︎فِلَـسَـٓــِٰٓ…</sub> |
-| 258 | [Nicola Abu Shaibeh](https://github.com/NicolaLino) <sub>&#64;NicolaLino</sub> | **27** | 19 | <sub>Palestine</sub> |
-| 259 | [Ibrahim Kilani](https://github.com/kilanibarhoom) <sub>&#64;kilanibarhoom</sub> | **27** | 7 | <sub>Jenin, Palestine</sub> |
-| 260 | [Mohammad-M-AbuBader](https://github.com/Mohammad-M-AbuBader) <sub>&#64;Mohammad-M-AbuBader</sub> | **27** | 6 | <sub>palestine</sub> |
-| 261 | [Mohammad Hamarsheh](https://github.com/hamarshehmhmd) <sub>&#64;hamarshehmhmd</sub> | **26** | 153 | <sub>Palestine</sub> |
-| 262 | [Dalia Alawneh](https://github.com/Dalia-Alawneh) <sub>&#64;Dalia-Alawneh</sub> | **26** | 86 | <sub>Palestine</sub> |
-| 263 | [Ahmed Qaddoura](https://github.com/AQaddora) <sub>&#64;AQaddora</sub> | **26** | 82 | <sub>GAZA - PALESTINE</sub> |
-| 264 | [Osama Husam](https://github.com/aws2002) <sub>&#64;aws2002</sub> | **26** | 77 | <sub>Palestine-Gaza</sub> |
-| 265 | [Mohammad Odeh](https://github.com/MOOUDE) <sub>&#64;MOOUDE</sub> | **26** | 68 | <sub>palestine ,Nablus</sub> |
-| 266 | [odai alazzeh](https://github.com/odaialazzeh) <sub>&#64;odaialazzeh</sub> | **26** | 63 | <sub>Palestine, Bethlehem</sub> |
-| 267 | [Zaid Mayyalleh](https://github.com/zaidmoen) <sub>&#64;zaidmoen</sub> | **26** | 53 | <sub>Palestine</sub> |
+| 251 | [Mawada Sweis](https://github.com/mawada-sweis) <sub>&#64;mawada-sweis</sub> | **27** | 32 | <sub>Palestine-Nablus</sub> |
+| 252 | [Mohammad H Mansour](https://github.com/M7Mansour) <sub>&#64;M7Mansour</sub> | **27** | 31 | <sub>Palestine , Gaza</sub> |
+| 253 | [Mohammed A. Alzard](https://github.com/MohammedAlzard) <sub>&#64;MohammedAlzard</sub> | **27** | 30 | <sub>Palestine - Gaza</sub> |
+| 254 | [Ellana Shadeed](https://github.com/EllanaShadeed518) <sub>&#64;EllanaShadeed518</sub> | **27** | 27 | <sub>Tulkarem/Palestine</sub> |
+| 255 | [Mohammed Elkarsh](https://github.com/mohammedelkarsh) <sub>&#64;mohammedelkarsh</sub> | **27** | 24 | <sub>Gaza, Palestine</sub> |
+| 256 | [Waleed Jubeh](https://github.com/WaleedJubeh) <sub>&#64;WaleedJubeh</sub> | **27** | 24 | <sub>Palestine - West Bank</sub> |
+| 257 | [Nippon](https://github.com/nnippon99) <sub>&#64;nnippon99</sub> | **27** | 23 | <sub>Palestine, Gaza</sub> |
+| 258 | [Amer Abuyaqob](https://github.com/Amer-Abuyaqob) <sub>&#64;Amer-Abuyaqob</sub> | **27** | 20 | <sub>Palestine &#124; ✌︎︎ ︎فِلَـسَـٓــِٰٓ…</sub> |
+| 259 | [Nicola Abu Shaibeh](https://github.com/NicolaLino) <sub>&#64;NicolaLino</sub> | **27** | 19 | <sub>Palestine</sub> |
+| 260 | [Ibrahim Kilani](https://github.com/kilanibarhoom) <sub>&#64;kilanibarhoom</sub> | **27** | 7 | <sub>Jenin, Palestine</sub> |
+| 261 | [Mohammad-M-AbuBader](https://github.com/Mohammad-M-AbuBader) <sub>&#64;Mohammad-M-AbuBader</sub> | **27** | 6 | <sub>palestine</sub> |
+| 262 | [Mohammad Hamarsheh](https://github.com/hamarshehmhmd) <sub>&#64;hamarshehmhmd</sub> | **26** | 153 | <sub>Palestine</sub> |
+| 263 | [Dalia Alawneh](https://github.com/Dalia-Alawneh) <sub>&#64;Dalia-Alawneh</sub> | **26** | 86 | <sub>Palestine</sub> |
+| 264 | [Ahmed Qaddoura](https://github.com/AQaddora) <sub>&#64;AQaddora</sub> | **26** | 82 | <sub>GAZA - PALESTINE</sub> |
+| 265 | [Osama Husam](https://github.com/aws2002) <sub>&#64;aws2002</sub> | **26** | 77 | <sub>Palestine-Gaza</sub> |
+| 266 | [Mohammad Odeh](https://github.com/MOOUDE) <sub>&#64;MOOUDE</sub> | **26** | 68 | <sub>palestine ,Nablus</sub> |
+| 267 | [odai alazzeh](https://github.com/odaialazzeh) <sub>&#64;odaialazzeh</sub> | **26** | 63 | <sub>Palestine, Bethlehem</sub> |
 | 268 | [Ahmad Salah](https://github.com/ahmadysalah) <sub>&#64;ahmadysalah</sub> | **26** | 50 | <sub>palestine, Gaza</sub> |
 | 269 | [Mahmoud Qasem](https://github.com/mahmoudqasem2001) <sub>&#64;mahmoudqasem2001</sub> | **26** | 48 | <sub>Palestine</sub> |
 | 270 | [Mohammad Essa](https://github.com/mhmdhabibessa) <sub>&#64;mhmdhabibessa</sub> | **26** | 39 | <sub>Ramallah, Palestine</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,672 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,699 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

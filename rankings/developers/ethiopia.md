@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagmawibabi"><b>Dagmawi Babi</b></a><br><sub>&#64;dagmawibabi</sub></td>
 <td align="right"><b>797</b></td>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie</sub></td>
-<td align="right"><b>682</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">48</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -1270,7 +1270,7 @@
 | 620 | [Yohannes Mekonnen](https://github.com/johhann) <sub>&#64;johhann</sub> | **27** | 115 | <sub>Addis Ababa, Ethiopia</sub> |
 | 621 | [Abel Lamesgen](https://github.com/abeltyr) <sub>&#64;abeltyr</sub> | **27** | 110 | <sub>Ethiopia addis ababa</sub> |
 | 622 | [Bemnet Mussa](https://github.com/BemnetMussa) <sub>&#64;BemnetMussa</sub> | **27** | 97 | <sub>Ethiopia</sub> |
-| 623 | [Yeabsira Desalegn](https://github.com/ZorEl212) <sub>&#64;ZorEl212</sub> | **27** | 83 | <sub>Hawassa, Ethiopia</sub> |
+| 623 | [Yeabsira Desalegn](https://github.com/ZorEl212) <sub>&#64;ZorEl212</sub> | **27** | 84 | <sub>Hawassa, Ethiopia</sub> |
 | 624 | [Ludis](https://github.com/Ludis-ET) <sub>&#64;Ludis-ET</sub> | **27** | 79 | <sub>Ethiopia, Adddis Ababa</sub> |
 | 625 | [Ezra Yehuwalashet](https://github.com/ezraermy) <sub>&#64;ezraermy</sub> | **27** | 77 | <sub>Addis Ababa, Ethiopia</sub> |
 | 626 | [Chera Mihiretu](https://github.com/chera-mihiretu) <sub>&#64;chera-mihiretu</sub> | **27** | 64 | <sub>Ethiopia, oromia, nekemt</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sosedoff"><img src="https://avatars.githubusercontent.com/u/71051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sosedoff"><b>Dan Sosedoff</b></a><br><sub>&#64;sosedoff</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">160</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -866,7 +866,7 @@
 | 232 | [DevAlexSanz](https://github.com/DevAlexSanz) <sub>&#64;DevAlexSanz</sub> | **20** | 4 | <sub>El Salvador</sub> |
 | 233 | [Willian Montes](https://github.com/will1295) <sub>&#64;will1295</sub> | **19** | 100 | <sub>El Salvador</sub> |
 | 234 | [Evelyn Elena Campos](https://github.com/elenuco) <sub>&#64;elenuco</sub> | **19** | 83 | <sub>El Salvador</sub> |
-| 235 | [ozcar](https://github.com/cruzrovira) <sub>&#64;cruzrovira</sub> | **19** | 61 | <sub>El Salvador</sub> |
+| 235 | [ozcar](https://github.com/cruzrovira) <sub>&#64;cruzrovira</sub> | **19** | 62 | <sub>El Salvador</sub> |
 | 236 | [Kevin Figueroa](https://github.com/kevin-Oz) <sub>&#64;kevin-Oz</sub> | **19** | 57 | <sub>Santa Ana, El Salvador</sub> |
 | 237 | [Karen S. Sánchez](https://github.com/KarenSSanchezP) <sub>&#64;KarenSSanchezP</sub> | **19** | 34 | <sub>San Salvador, El Salvador</sub> |
 | 238 | [Carlos Paredes](https://github.com/CarlosP10) <sub>&#64;CarlosP10</sub> | **19** | 28 | <sub>El Salvador</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,667 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,697 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

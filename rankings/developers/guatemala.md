@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -942,7 +942,7 @@
 | 300 | [Daniel Soto](https://github.com/dxnst) <sub>&#64;dxnst</sub> | **18** | 0 | <sub>Quetzaltenango</sub> |
 | 301 | [Xavier López (Nathan)](https://github.com/XavierLopez25) <sub>&#64;XavierLopez25</sub> | **17** | 98 | <sub>Guatemala, Guatemala, Guatemala</sub> |
 | 302 | [Victor N. Hernández](https://github.com/victorisimoo) <sub>&#64;victorisimoo</sub> | **17** | 91 | <sub>Guatemala City</sub> |
-| 303 | [Gerson Ramírez](https://github.com/Gxrco) <sub>&#64;Gxrco</sub> | **17** | 83 | <sub>Guatemala</sub> |
+| 303 | [Gerson Ramírez](https://github.com/Gxrco) <sub>&#64;Gxrco</sub> | **17** | 84 | <sub>Guatemala</sub> |
 | 304 | [Jorge Andrés Mejía](https://github.com/jorgemejia25) <sub>&#64;jorgemejia25</sub> | **17** | 79 | <sub>Guatemala</sub> |
 | 305 | [Tito Alvarez](https://github.com/jatitoam) <sub>&#64;jatitoam</sub> | **17** | 76 | <sub>Guatemala</sub> |
 | 306 | [Nery Alexis Orellana Cuy](https://github.com/norellanac) <sub>&#64;norellanac</sub> | **17** | 76 | <sub>Guatemala</sub> |

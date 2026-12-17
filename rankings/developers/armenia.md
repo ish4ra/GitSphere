@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Aramayis331"><img src="https://avatars.githubusercontent.com/u/86958416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aramayis331"><b>Aramayis Araqelyan</b></a><br><sub>&#64;Aramayis331</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">8</td>
 <td><sub>Armenia</sub></td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 321</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 321</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–128
+### Ranks 101–129
 
 <details>
-<summary><b>Ranks 101–128</b></summary>
+<summary><b>Ranks 101–129</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -960,8 +960,9 @@
 | 124 | [Apete](https://github.com/Apete-D) <sub>&#64;Apete-D</sub> | **1** | 0 | 0 | 0 | 0 |
 | 125 | [Camille LEPORI](https://github.com/clepori) <sub>&#64;clepori</sub> | **1** | 0 | 0 | 0 | 1 |
 | 126 | [Numa NC](https://github.com/enumanc) <sub>&#64;enumanc</sub> | **1** | 0 | 0 | 0 | 1 |
-| 127 | [FONT Lionel](https://github.com/LionelFONT) <sub>&#64;LionelFONT</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
+| 127 | [François Pinault](https://github.com/fpinault988) <sub>&#64;fpinault988</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [FONT Lionel](https://github.com/LionelFONT) <sub>&#64;LionelFONT</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1025,7 +1026,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 269 of 321 discovered developers (52 awaiting measurement).
+- **Measured:** 276 of 321 discovered developers (45 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 44 of 65 in round 1.

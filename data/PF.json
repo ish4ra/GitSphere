@@ -5,7 +5,7 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":47,"terms":55,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":50,"terms":55,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODQwNzc4Njg=","name":"spring-addons","nameWithOwner":"ch4mpy/spring-addons","url":"https://github.com/ch4mpy/spring-addons","description":"OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you (authorities, CORS, 2xx/401 for fetch,…","stars":673,"forks":98,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-04-29T13:37:17Z","pushedAt":"2026-12-14T16:06:27Z","archived":false,"owner":{"login":"ch4mpy","name":"Jérôme Wacongne","type":"User","url":"https://github.com/ch4mpy","location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"R_kgDOKH8gNA","name":"bilbox-comfyui","nameWithOwner":"syllebra/bilbox-comfyui","url":"https://github.com/syllebra/bilbox-comfyui","description":"Various custom nodes for ComfyUI","stars":142,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-08-16T19:57:29Z","pushedAt":"2025-09-17T19:49:51Z","archived":false,"owner":{"login":"syllebra","name":"BilboX","type":"User","url":"https://github.com/syllebra","location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNzA0NzE0ODg=","name":"go-medium-search","nameWithOwner":"jpcweb/go-medium-search","url":"https://github.com/jpcweb/go-medium-search","description":"This is a MVP (minimum viable product) for searching in the medium.com ecosystem We read and parse their posts page using Golang","stars":2,"forks":0,"primaryLanguage":"Go","license":null,"createdAt":"2019-02-13T08:38:43Z","pushedAt":"2019-02-21T02:09:05Z","archived":false,"owner":{"login":"jpcweb","name":"Jeremie","type":"User","url":"https://github.com/jpcweb","location":"Papeete, Tahiti","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOGz-kig","name":"HowTo-Qualtrics","nameWithOwner":"lauramikula/HowTo-Qualtrics","url":"https://github.com/lauramikula/HowTo-Qualtrics","description":"How to do things in Qualtrics","stars":2,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-02-09T00:46:32Z","pushedAt":"2022-04-22T02:43:22Z","archived":false,"owner":{"login":"lauramikula","name":"Laura Mikula","type":"User","url":"https://github.com/lauramikula","location":"Tahiti, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "e407ec34edd15d50",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "0b01853713004bed",
+"updatedAt": "2026-12-17T08:31:17.594Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T08:31:17.594Z"
 }

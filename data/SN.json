@@ -5,7 +5,7 @@
 "country": {"code":"SN","name":"Senegal","slug":"senegal"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":12,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":124,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":12,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":124,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMJIftg","name":"omni-tools","nameWithOwner":"iib0011/omni-tools","url":"https://github.com/iib0011/omni-tools","description":"Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!","stars":10900,"forks":796,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2024-06-13T23:06:42Z","pushedAt":"2026-12-07T18:54:05Z","archived":false,"owner":{"login":"iib0011","name":"Ibrahima G. Coulibaly","type":"User","url":"https://github.com/iib0011","location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOJFm5Qw","name":"awesome-ai-papers","nameWithOwner":"aimerou/awesome-ai-papers","url":"https://github.com/aimerou/awesome-ai-papers","description":"A curated list of the most impressive AI papers","stars":1317,"forks":118,"primaryLanguage":null,"license":null,"createdAt":"2023-03-05T13:11:05Z","pushedAt":"2025-07-01T13:31:54Z","archived":false,"owner":{"login":"aimerou","name":"Aïmérou Ndiaye","type":"User","url":"https://github.com/aimerou","location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHIaRXw","name":"fatty_acid_nirs_model","nameWithOwner":"adamavip/fatty_acid_nirs_model","url":"https://github.com/adamavip/fatty_acid_nirs_model","description":"Using near-infrared spectroscopy (NIRS) and machine learning to determine oleic acid content from peanut raw grains","stars":12,"forks":1,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2022-04-06T13:51:22Z","pushedAt":"2022-04-06T16:26:09Z","archived":false,"owner":{"login":"adamavip","name":"Adama Ndour","type":"User","url":"https://github.com/adamavip","location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOUiiOmg","name":"hermian","nameWithOwner":"hermian-security/hermian","url":"https://github.com/hermian-security/hermian","description":"Open-source intrusion detection for Linux servers and workstations, built with Rust and eBPF. Silent by default, loud when it matters.","stars":12,"forks":1,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-09-20T13:54:24Z","pushedAt":"2026-11-23T16:02:05Z","archived":false,"owner":{"login":"hermian-security","name":"Hermian","type":"Organization","url":"https://github.com/hermian-security","location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "0b1bdb3879358832",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "945c8a38992032f4",
+"updatedAt": "2026-12-17T08:31:17.594Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T08:31:17.594Z"
 }

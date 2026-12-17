@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/zinping"><img src="https://avatars.githubusercontent.com/u/169669370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinping"><b>Top plus talented developer</b></a><br><sub>&#64;zinping</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,014</b></td>
 <td align="right">33</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/cain2"><img src="https://avatars.githubusercontent.com/u/4524003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cain2"><b>Cain</b></a><br><sub>&#64;cain2</sub></td>
-<td align="right"><b>728</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">2</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1217,14 +1217,14 @@
 | 567 | [Xuanhua He](https://github.com/alexhe101) <sub>&#64;alexhe101</sub> | **80** | 36 | <sub>Hong Kong</sub> |
 | 568 | [Tommy Zhou](https://github.com/t33devv) <sub>&#64;t33devv</sub> | **80** | 22 | <sub>Hong Kong</sub> |
 | 569 | [Kohei Kawaguchi (Sunada)](https://github.com/kohei-kawaguchi) <sub>&#64;kohei-kawaguchi</sub> | **80** | 16 | <sub>Hong Kong</sub> |
-| 570 | [Yuzhen Huang](https://github.com/HYZ17) <sub>&#64;HYZ17</sub> | **80** | 7 | <sub>Hong Kong</sub> |
-| 571 | [NolanLai](https://github.com/nolangz) <sub>&#64;nolangz</sub> | **80** | 0 | <sub>Hongkong</sub> |
-| 572 | [Chengliang Zhang](https://github.com/marcoszh) <sub>&#64;marcoszh</sub> | **79** | 46 | <sub>Hong Kong SAR</sub> |
-| 573 | [LIU Yaofang](https://github.com/Yaofang-Liu) <sub>&#64;Yaofang-Liu</sub> | **79** | 25 | <sub>Hong Kong</sub> |
-| 574 | [Alphatu](https://github.com/alphacute) <sub>&#64;alphacute</sub> | **79** | 21 | <sub>HONG KONG</sub> |
-| 575 | [Changyang Xu](https://github.com/xcycharles) <sub>&#64;xcycharles</sub> | **79** | 21 | <sub>Hong Kong</sub> |
-| 576 | [Louis Song](https://github.com/songluyi) <sub>&#64;songluyi</sub> | **79** | 18 | <sub>HongKong</sub> |
-| 577 | [Xi Lin](https://github.com/Xi-L) <sub>&#64;Xi-L</sub> | **79** | 9 | <sub>Hong Kong</sub> |
+| 570 | [Xi Lin](https://github.com/Xi-L) <sub>&#64;Xi-L</sub> | **80** | 9 | <sub>Hong Kong</sub> |
+| 571 | [Yuzhen Huang](https://github.com/HYZ17) <sub>&#64;HYZ17</sub> | **80** | 7 | <sub>Hong Kong</sub> |
+| 572 | [NolanLai](https://github.com/nolangz) <sub>&#64;nolangz</sub> | **80** | 0 | <sub>Hongkong</sub> |
+| 573 | [Chengliang Zhang](https://github.com/marcoszh) <sub>&#64;marcoszh</sub> | **79** | 46 | <sub>Hong Kong SAR</sub> |
+| 574 | [LIU Yaofang](https://github.com/Yaofang-Liu) <sub>&#64;Yaofang-Liu</sub> | **79** | 25 | <sub>Hong Kong</sub> |
+| 575 | [Alphatu](https://github.com/alphacute) <sub>&#64;alphacute</sub> | **79** | 21 | <sub>HONG KONG</sub> |
+| 576 | [Changyang Xu](https://github.com/xcycharles) <sub>&#64;xcycharles</sub> | **79** | 21 | <sub>Hong Kong</sub> |
+| 577 | [Louis Song](https://github.com/songluyi) <sub>&#64;songluyi</sub> | **79** | 18 | <sub>HongKong</sub> |
 | 578 | [Xiaomin OUYANG](https://github.com/xmouyang) <sub>&#64;xmouyang</sub> | **79** | 8 | <sub>Hong Kong</sub> |
 | 579 | [Alan Yip](https://github.com/a1anyip) <sub>&#64;a1anyip</sub> | **79** | 6 | <sub>Hong Kong</sub> |
 | 580 | [Edwin Cheng](https://github.com/edwin0cheng) <sub>&#64;edwin0cheng</sub> | **78** | 75 | <sub>Hong Kong</sub> |

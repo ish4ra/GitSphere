@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
-<td align="right"><b>946</b></td>
-<td align="right">431</td>
+<td align="right"><b>947</b></td>
+<td align="right">434</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
 <tr>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heypoom"><b>Phoomparin Mano</b></a><br><sub>&#64;heypoom</sub></td>
-<td align="right"><b>864</b></td>
-<td align="right">328</td>
-<td><sub>Bangkok, Thailand.</sub></td>
+<td><a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bflatastic"><b>BFlat</b></a><br><sub>&#64;bflatastic</sub></td>
+<td align="right"><b>867</b></td>
+<td align="right">8</td>
+<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bflatastic"><b>BFlat</b></a><br><sub>&#64;bflatastic</sub></td>
-<td align="right"><b>864</b></td>
-<td align="right">8</td>
-<td><sub>Bangkok, Thailand</sub></td>
+<td><a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heypoom"><b>Phoomparin Mano</b></a><br><sub>&#64;heypoom</sub></td>
+<td align="right"><b>863</b></td>
+<td align="right">328</td>
+<td><sub>Bangkok, Thailand.</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/mameeewin"><img src="https://avatars.githubusercontent.com/u/42092608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mameeewin"><b>Thawin Chalermdit</b></a><br><sub>&#64;mameeewin</sub></td>
-<td align="right"><b>800</b></td>
+<td align="right"><b>801</b></td>
 <td align="right">30</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katopz"><b>Todsaporn Banjerdkit</b></a><br><sub>&#64;katopz</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">422</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/IliaLarchenko"><img src="https://avatars.githubusercontent.com/u/41329713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IliaLarchenko"><b>Ilia Larchenko</b></a><br><sub>&#64;IliaLarchenko</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">29</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -647,16 +647,16 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/AbhiAgarwal"><img src="https://avatars.githubusercontent.com/u/2313562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbhiAgarwal"><b>Abhi Agarwal</b></a><br><sub>&#64;AbhiAgarwal</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">107</td>
+<td><a href="https://github.com/lifeiscontent"><img src="https://avatars.githubusercontent.com/u/180963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifeiscontent"><b>Aaron Reisman</b></a><br><sub>&#64;lifeiscontent</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">161</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/lifeiscontent"><img src="https://avatars.githubusercontent.com/u/180963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifeiscontent"><b>Aaron Reisman</b></a><br><sub>&#64;lifeiscontent</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">161</td>
+<td><a href="https://github.com/AbhiAgarwal"><img src="https://avatars.githubusercontent.com/u/2313562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbhiAgarwal"><b>Abhi Agarwal</b></a><br><sub>&#64;AbhiAgarwal</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">107</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,717 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,736 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

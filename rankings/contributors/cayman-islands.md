@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/krciga22"><img src="https://avatars.githubusercontent.com/u/1588202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krciga22"><b>Andrew Forster</b></a><br><sub>&#64;krciga22 · 6 followers</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">462</td>
+<td align="right"><b>486</b></td>
+<td align="right">486</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/martin-saldinger"><img src="https://avatars.githubusercontent.com/u/312612051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-saldinger"><b>martin-saldinger</b></a><br><sub>&#64;martin-saldinger · 0 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">19</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/shinchann221"><img src="https://avatars.githubusercontent.com/u/54511328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shinchann221"><b>Paras Jain</b></a><br><sub>&#64;shinchann221 · 4 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">16</td>
@@ -304,22 +313,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/zetske"><img src="https://avatars.githubusercontent.com/u/50806665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zetske"><b>Anzette</b></a><br><sub>&#64;zetske · 5 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/martin-saldinger"><img src="https://avatars.githubusercontent.com/u/312612051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-saldinger"><b>martin-saldinger</b></a><br><sub>&#64;martin-saldinger · 0 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">19</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -866,7 +866,7 @@
 | 🥈 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
 | 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **39** | #5 |
 | 4 | [André Ogle](https://github.com/andreogle) <sub>&#64;andreogle</sub> | **10** | #11 |
-| 5 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #31 |
+| 5 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **9** | #32 |
 | 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **7** | #17 |
 | 7 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #13 |
 | 8 | [Mohit Talniya](https://github.com/SuperMohit) <sub>&#64;SuperMohit</sub> | **2** | #20 |
@@ -889,7 +889,7 @@
 | 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #16 |
 | 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **7** | #49 |
 | 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #34 |
-| 10 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **3** | #44 |
+| 10 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **3** | #31 |
 
 </details>
 

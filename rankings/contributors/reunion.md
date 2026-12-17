@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 143</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>143</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–142
+### Ranks 101–143
 
 <details>
-<summary><b>Ranks 101–142</b></summary>
+<summary><b>Ranks 101–143</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -956,26 +956,27 @@
 | 120 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **5** | 5 | 0 | 0 | 0 |
 | 121 | [Ludovic PELTIER](https://github.com/ludovicplt) <sub>&#64;ludovicplt</sub> | **5** | 4 | 0 | 0 | 0 |
 | 122 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **5** | 4 | 0 | 0 | 0 |
-| 123 | [JeroCod](https://github.com/JeroCod) <sub>&#64;JeroCod</sub> | **5** | 2 | 0 | 0 | 0 |
-| 124 | [Alexis FONTAINE](https://github.com/FAlexisDev) <sub>&#64;FAlexisDev</sub> | **4** | 3 | 0 | 0 | 0 |
-| 125 | [Denis](https://github.com/D3nX) <sub>&#64;D3nX</sub> | **4** | 2 | 1 | 0 | 0 |
-| 126 | [Evan RALLU](https://github.com/evanrallu) <sub>&#64;evanrallu</sub> | **4** | 2 | 0 | 0 | 0 |
-| 127 | [Marc VADIER](https://github.com/MVAD974) <sub>&#64;MVAD974</sub> | **4** | 2 | 0 | 0 | 0 |
-| 128 | [Mathieu Delsaut](https://github.com/bilbaoba) <sub>&#64;bilbaoba</sub> | **4** | 0 | 0 | 0 | 1 |
-| 129 | [Thomas Craipeau](https://github.com/aboire) <sub>&#64;aboire</sub> | **4** | 0 | 2 | 0 | 2 |
-| 130 | [Benoit Ferrere](https://github.com/Stirito) <sub>&#64;Stirito</sub> | **3** | 3 | 0 | 0 | 0 |
-| 131 | [FLOW](https://github.com/FlorentRVE) <sub>&#64;FlorentRVE</sub> | **3** | 3 | 0 | 0 | 0 |
-| 132 | [Bletrazer](https://github.com/bletrazer) <sub>&#64;bletrazer</sub> | **3** | 2 | 0 | 0 | 0 |
-| 133 | [Mickael](https://github.com/Billybob) <sub>&#64;Billybob</sub> | **3** | 0 | 0 | 0 | 2 |
-| 134 | [Kirbx](https://github.com/megavolcano) <sub>&#64;megavolcano</sub> | **3** | 0 | 0 | 0 | 3 |
-| 135 | [Spartan Systems](https://github.com/spartan-systems-ai) <sub>&#64;spartan-systems-ai</sub> | **2** | 2 | 0 | 0 | 0 |
-| 136 | [Black Anchor](https://github.com/blackanchor974) <sub>&#64;blackanchor974</sub> | **2** | 0 | 0 | 0 | 0 |
-| 137 | [Nicolas](https://github.com/Chatmarron) <sub>&#64;Chatmarron</sub> | **2** | 0 | 0 | 0 | 0 |
-| 138 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
-| 139 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 140 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
-| 141 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 142 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Edern-Olivier](https://github.com/edernolivier) <sub>&#64;edernolivier</sub> | **5** | 3 | 0 | 0 | 0 |
+| 124 | [JeroCod](https://github.com/JeroCod) <sub>&#64;JeroCod</sub> | **5** | 2 | 0 | 0 | 0 |
+| 125 | [Alexis FONTAINE](https://github.com/FAlexisDev) <sub>&#64;FAlexisDev</sub> | **4** | 3 | 0 | 0 | 0 |
+| 126 | [Denis](https://github.com/D3nX) <sub>&#64;D3nX</sub> | **4** | 2 | 1 | 0 | 0 |
+| 127 | [Evan RALLU](https://github.com/evanrallu) <sub>&#64;evanrallu</sub> | **4** | 2 | 0 | 0 | 0 |
+| 128 | [Marc VADIER](https://github.com/MVAD974) <sub>&#64;MVAD974</sub> | **4** | 2 | 0 | 0 | 0 |
+| 129 | [Mathieu Delsaut](https://github.com/bilbaoba) <sub>&#64;bilbaoba</sub> | **4** | 0 | 0 | 0 | 1 |
+| 130 | [Thomas Craipeau](https://github.com/aboire) <sub>&#64;aboire</sub> | **4** | 0 | 2 | 0 | 2 |
+| 131 | [Benoit Ferrere](https://github.com/Stirito) <sub>&#64;Stirito</sub> | **3** | 3 | 0 | 0 | 0 |
+| 132 | [FLOW](https://github.com/FlorentRVE) <sub>&#64;FlorentRVE</sub> | **3** | 3 | 0 | 0 | 0 |
+| 133 | [Bletrazer](https://github.com/bletrazer) <sub>&#64;bletrazer</sub> | **3** | 2 | 0 | 0 | 0 |
+| 134 | [Mickael](https://github.com/Billybob) <sub>&#64;Billybob</sub> | **3** | 0 | 0 | 0 | 2 |
+| 135 | [Kirbx](https://github.com/megavolcano) <sub>&#64;megavolcano</sub> | **3** | 0 | 0 | 0 | 3 |
+| 136 | [Spartan Systems](https://github.com/spartan-systems-ai) <sub>&#64;spartan-systems-ai</sub> | **2** | 2 | 0 | 0 | 0 |
+| 137 | [Black Anchor](https://github.com/blackanchor974) <sub>&#64;blackanchor974</sub> | **2** | 0 | 0 | 0 | 0 |
+| 138 | [Nicolas](https://github.com/Chatmarron) <sub>&#64;Chatmarron</sub> | **2** | 0 | 0 | 0 | 0 |
+| 139 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
+| 140 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 141 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
+| 142 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 143 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1039,7 +1040,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 267 of 436 discovered developers (169 awaiting measurement).
+- **Measured:** 274 of 436 discovered developers (162 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

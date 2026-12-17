@@ -5,7 +5,7 @@
 "country": {"code":"CV","name":"Cape Verde","slug":"cape-verde"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":442,"measuredAccounts":308,"measurementBacklog":134,"window":{"from":"2025-12-13T07:00:00Z","to":"2026-12-13T07:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":45,"terms":120,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":442,"measuredAccounts":316,"measurementBacklog":126,"window":{"from":"2025-12-13T07:00:00Z","to":"2026-12-13T07:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":45,"terms":120,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI2NjI3NQ==","login":"Gonzih","name":"Maksim Soltan","url":"https://github.com/Gonzih","avatarUrl":"https://avatars.githubusercontent.com/u/266275?s=80&v=4","followers":211,"publicRepos":453,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-17","contributions":{"public":3287,"commits":2344,"pullRequests":815,"reviews":6,"issues":71,"repositories":50,"windowFrom":"2025-12-13T07:00:00Z","windowTo":"2026-12-13T07:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOB03_kg","login":"Dreykovic","name":"Birewa Audrey AMONA","url":"https://github.com/Dreykovic","avatarUrl":"https://avatars.githubusercontent.com/u/122552210?s=80&v=4","followers":37,"publicRepos":7,"location":"Mindelo, Cape verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":1557,"commits":1485,"pullRequests":41,"reviews":0,"issues":26,"repositories":5,"windowFrom":"2025-12-07T12:00:00Z","windowTo":"2026-12-07T12:00:00Z","measuredOn":"2026-12-07"}},
@@ -187,8 +187,8 @@
   {"rank":178,"id":"MDQ6VXNlcjI0Nzk2ODM0","login":"Jair-Mendes","name":"Jair Mendes","url":"https://github.com/Jair-Mendes","avatarUrl":"https://avatars.githubusercontent.com/u/24796834?s=80&v=4","followers":0,"publicRepos":7,"location":"Achada São Filipe, Praia - Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-08T13:00:00Z","windowTo":"2026-12-08T13:00:00Z","measuredOn":"2026-12-08"}},
   {"rank":179,"id":"MDQ6VXNlcjY3MzgyNzQ2","login":"nunomelo98","name":"Nuno Melo","url":"https://github.com/nunomelo98","avatarUrl":"https://avatars.githubusercontent.com/u/67382746?s=80&v=4","followers":0,"publicRepos":22,"location":"Cape Verde, Mindelo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-14T17:00:00Z","windowTo":"2026-12-14T17:00:00Z","measuredOn":"2026-12-14"}}
 ],
-"contentHash": "933d0b36ecaf2eca",
-"updatedAt": "2026-12-17T07:51:38.073Z",
+"contentHash": "00fd69df92176799",
+"updatedAt": "2026-12-17T08:31:17.594Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-17T07:51:38.073Z"
+"generatedAt": "2026-12-17T08:31:17.594Z"
 }

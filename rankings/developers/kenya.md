@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/neilsohn9"><img src="https://avatars.githubusercontent.com/u/163639626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neilsohn9"><b>Nelson Kipsang</b></a><br><sub>&#64;neilsohn9</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">8</td>
 <td><sub>Eldoret</sub></td>
 </tr>
@@ -256,21 +256,21 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/ndolocr"><img src="https://avatars.githubusercontent.com/u/5158478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndolocr"><b>Raphael Ndolo</b></a><br><sub>&#64;ndolocr</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>841</b></td>
 <td align="right">72</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/Derrick-Mulwa"><img src="https://avatars.githubusercontent.com/u/97895894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Derrick-Mulwa"><b>Derrick Mulwa</b></a><br><sub>&#64;Derrick-Mulwa</sub></td>
-<td align="right"><b>838</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">54</td>
 <td><sub>Nairobi</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/devjohnsonmwangi"><img src="https://avatars.githubusercontent.com/u/191533411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devjohnsonmwangi"><b>johnson mwangi</b></a><br><sub>&#64;devjohnsonmwangi</sub></td>
-<td align="right"><b>817</b></td>
+<td align="right"><b>816</b></td>
 <td align="right">37</td>
 <td><sub>kutus kirinyaga kenya</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Emmanuel687"><img src="https://avatars.githubusercontent.com/u/93251478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel687"><b>Emmanuel Koech</b></a><br><sub>&#64;Emmanuel687</sub></td>
-<td align="right"><b>785</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">125</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/dennisnderitu254"><img src="https://avatars.githubusercontent.com/u/12510899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennisnderitu254"><b>Dennis Nderitu Kinyanjui</b></a><br><sub>&#64;dennisnderitu254</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">353</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/Gidayi-dev"><img src="https://avatars.githubusercontent.com/u/172958492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gidayi-dev"><b>Gidayi Millyannah</b></a><br><sub>&#64;Gidayi-dev</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">79</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/kelvinndmo"><img src="https://avatars.githubusercontent.com/u/32582512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvinndmo"><b>Novak</b></a><br><sub>&#64;kelvinndmo</sub></td>
-<td align="right"><b>710</b></td>
+<td align="right"><b>709</b></td>
 <td align="right">179</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>

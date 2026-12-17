@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -972,13 +972,13 @@
 | 330 | [Blaz Korecic](https://github.com/bkorecic) <sub>&#64;bkorecic</sub> | **64** | 20 | <sub>Chile</sub> |
 | 331 | [Jorge Palacios](https://github.com/pctroll) <sub>&#64;pctroll</sub> | **64** | 20 | <sub>Santiago, Chile</sub> |
 | 332 | [Diego C](https://github.com/dcortesio) <sub>&#64;dcortesio</sub> | **63** | 107 | <sub>Santiago, Chile</sub> |
-| 333 | [Herbert Spencer González](https://github.com/hspencer) <sub>&#64;hspencer</sub> | **63** | 102 | <sub>Viña del Mar, Valparaíso, Chile</sub> |
-| 334 | [Barbarita](https://github.com/BarbaraCarvajal) <sub>&#64;BarbaraCarvajal</sub> | **63** | 84 | <sub>chile</sub> |
-| 335 | [Daniel Castillo Castro](https://github.com/Dacastillo) <sub>&#64;Dacastillo</sub> | **63** | 37 | <sub>Santiago de Chile</sub> |
-| 336 | [Sebastian Aranda Sanchez](https://github.com/sebastian-aranda) <sub>&#64;sebastian-aranda</sub> | **63** | 17 | <sub>La Serena, Chile</sub> |
-| 337 | [marcelodevops](https://github.com/marcelodevops) <sub>&#64;marcelodevops</sub> | **62** | 267 | <sub>Chile</sub> |
-| 338 | [Juan Mora](https://github.com/raicerk) <sub>&#64;raicerk</sub> | **62** | 194 | <sub>Santiago, Chile</sub> |
-| 339 | [Mauricio Santelices](https://github.com/msantelices) <sub>&#64;msantelices</sub> | **62** | 140 | <sub>Melipilla, Chile</sub> |
+| 333 | [Barbarita](https://github.com/BarbaraCarvajal) <sub>&#64;BarbaraCarvajal</sub> | **63** | 84 | <sub>chile</sub> |
+| 334 | [Daniel Castillo Castro](https://github.com/Dacastillo) <sub>&#64;Dacastillo</sub> | **63** | 37 | <sub>Santiago de Chile</sub> |
+| 335 | [Sebastian Aranda Sanchez](https://github.com/sebastian-aranda) <sub>&#64;sebastian-aranda</sub> | **63** | 17 | <sub>La Serena, Chile</sub> |
+| 336 | [marcelodevops](https://github.com/marcelodevops) <sub>&#64;marcelodevops</sub> | **62** | 267 | <sub>Chile</sub> |
+| 337 | [Juan Mora](https://github.com/raicerk) <sub>&#64;raicerk</sub> | **62** | 194 | <sub>Santiago, Chile</sub> |
+| 338 | [Mauricio Santelices](https://github.com/msantelices) <sub>&#64;msantelices</sub> | **62** | 140 | <sub>Melipilla, Chile</sub> |
+| 339 | [Herbert Spencer González](https://github.com/hspencer) <sub>&#64;hspencer</sub> | **62** | 102 | <sub>Viña del Mar, Valparaíso, Chile</sub> |
 | 340 | [Francisco Meza Dastres](https://github.com/FranciscoDastres) <sub>&#64;FranciscoDastres</sub> | **62** | 97 | <sub>Chile</sub> |
 | 341 | [David Pineda](https://github.com/dpineiden) <sub>&#64;dpineiden</sub> | **62** | 59 | <sub>Chile, Santiago</sub> |
 | 342 | [andrew cooke](https://github.com/andrewcooke) <sub>&#64;andrewcooke</sub> | **62** | 49 | <sub>santiago, chile</sub> |
@@ -1678,7 +1678,7 @@
 | Valparaíso | 7 | ▏ | #20 <a href="https://github.com/rivaquiroga">&#64;rivaquiroga</a> |
 | Antofagasta | 6 | ▏ | #12 <a href="https://github.com/MARSFOREVER472">&#64;MARSFOREVER472</a> |
 | Talca | 5 | ▏ | #74 <a href="https://github.com/matiasfha">&#64;matiasfha</a> |
-| La Serena | 5 | ▏ | #336 <a href="https://github.com/sebastian-aranda">&#64;sebastian-aranda</a> |
+| La Serena | 5 | ▏ | #335 <a href="https://github.com/sebastian-aranda">&#64;sebastian-aranda</a> |
 | Valparaiso | 4 | ▏ | #42 <a href="https://github.com/figonzal1">&#64;figonzal1</a> |
 | Punta Arenas | 4 | ▏ | #126 <a href="https://github.com/derek-corcoran-barrios">&#64;derek-corcoran-barrios</a> |
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -792,10 +792,10 @@
 | 158 | [Dmitry Maganov](https://github.com/vonagam) <sub>&#64;vonagam</sub> | **49** | 78 | <sub>Vilnius, Lithuania</sub> |
 | 159 | [Mindaugas Jasiulis](https://github.com/Jasius) <sub>&#64;Jasius</sub> | **49** | 34 | <sub>Vilnius, Lithuania</sub> |
 | 160 | [Pavel Trostianko](https://github.com/rengetsu) <sub>&#64;rengetsu</sub> | **49** | 25 | <sub>Vilnius, Lithuania</sub> |
-| 161 | [Titas Gailius](https://github.com/TitasGailius) <sub>&#64;TitasGailius</sub> | **49** | 20 | <sub>Vilnius, Lithuania</sub> |
-| 162 | [Tomas Vanagas](https://github.com/tomasvanagas) <sub>&#64;tomasvanagas</sub> | **49** | 16 | <sub>Lithuania, Kaunas</sub> |
-| 163 | [Agnius](https://github.com/AgniusBartninkas) <sub>&#64;AgniusBartninkas</sub> | **49** | 4 | <sub>Lithuania</sub> |
-| 164 | [Raimondas Rimkevičius](https://github.com/MekDrop) <sub>&#64;MekDrop</sub> | **48** | 36 | <sub>Vilnius, Lithuania</sub> |
+| 161 | [Tomas Vanagas](https://github.com/tomasvanagas) <sub>&#64;tomasvanagas</sub> | **49** | 16 | <sub>Lithuania, Kaunas</sub> |
+| 162 | [Agnius](https://github.com/AgniusBartninkas) <sub>&#64;AgniusBartninkas</sub> | **49** | 4 | <sub>Lithuania</sub> |
+| 163 | [Raimondas Rimkevičius](https://github.com/MekDrop) <sub>&#64;MekDrop</sub> | **48** | 36 | <sub>Vilnius, Lithuania</sub> |
+| 164 | [Titas Gailius](https://github.com/TitasGailius) <sub>&#64;TitasGailius</sub> | **48** | 20 | <sub>Vilnius, Lithuania</sub> |
 | 165 | [Simonas G](https://github.com/SlowLogicBoy) <sub>&#64;SlowLogicBoy</sub> | **48** | 7 | <sub>Lithuania</sub> |
 | 166 | [Danielius Visockas](https://github.com/dvisockas) <sub>&#64;dvisockas</sub> | **47** | 117 | <sub>Vilnius, Lithuania</sub> |
 | 167 | [Paulius Šukys](https://github.com/psukys) <sub>&#64;psukys</sub> | **47** | 44 | <sub>Lithuania</sub> |
@@ -1148,7 +1148,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Tomas Šereikis](https://github.com/tomas-sereikis) <sub>&#64;tomas-sereikis</sub> | **17** | 62 | <sub>Vilnius, Lithuania</sub> |
+| 501 | [Tomas Šereikis](https://github.com/tomas-sereikis) <sub>&#64;tomas-sereikis</sub> | **17** | 63 | <sub>Vilnius, Lithuania</sub> |
 | 502 | [Aliaksandr Samatyia](https://github.com/qweered) <sub>&#64;qweered</sub> | **17** | 59 | <sub>Vilnius, Lithuania</sub> |
 | 503 | [Rytis Alekna](https://github.com/ralekna) <sub>&#64;ralekna</sub> | **17** | 57 | <sub>Vilnius, Lithuania</sub> |
 | 504 | [Benas Volkovas](https://github.com/BenasVolkovas) <sub>&#64;BenasVolkovas</sub> | **17** | 51 | <sub>Lithuania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1229,11 +1229,11 @@
 | 579 | [Esmail Abumahlola](https://github.com/ESMAILMH) <sub>&#64;ESMAILMH</sub> | **1** | 16 | <sub>Tripoli, Libya</sub> |
 | 580 | [Maram Manita](https://github.com/maram-manita) <sub>&#64;maram-manita</sub> | **1** | 16 | <sub>Libya</sub> |
 | 581 | [Abdussalam Khasheba](https://github.com/Abdu5Hussein) <sub>&#64;Abdu5Hussein</sub> | **1** | 15 | <sub>Tripoli, Libya</sub> |
-| 582 | [Adel Alawami](https://github.com/Adel1Alawami) <sub>&#64;Adel1Alawami</sub> | **1** | 14 | <sub>Libya</sub> |
-| 583 | [Hamida Dribika](https://github.com/Hamidadribika) <sub>&#64;Hamidadribika</sub> | **1** | 14 | <sub>Libya</sub> |
-| 584 | [Taha Alhajni](https://github.com/Taha969) <sub>&#64;Taha969</sub> | **1** | 14 | <sub>Libya</sub> |
-| 585 | [Younis Muhammed](https://github.com/younisbosefi) <sub>&#64;younisbosefi</sub> | **1** | 14 | <sub>Tripoli, Libya</sub> |
-| 586 | [Mohamed Ali Abohsan](https://github.com/DevMohamedAli) <sub>&#64;DevMohamedAli</sub> | **1** | 13 | <sub>Libya</sub> |
+| 582 | [Mohamed Ali Abohsan](https://github.com/DevMohamedAli) <sub>&#64;DevMohamedAli</sub> | **1** | 15 | <sub>Libya</sub> |
+| 583 | [Adel Alawami](https://github.com/Adel1Alawami) <sub>&#64;Adel1Alawami</sub> | **1** | 14 | <sub>Libya</sub> |
+| 584 | [Hamida Dribika](https://github.com/Hamidadribika) <sub>&#64;Hamidadribika</sub> | **1** | 14 | <sub>Libya</sub> |
+| 585 | [Taha Alhajni](https://github.com/Taha969) <sub>&#64;Taha969</sub> | **1** | 14 | <sub>Libya</sub> |
+| 586 | [Younis Muhammed](https://github.com/younisbosefi) <sub>&#64;younisbosefi</sub> | **1** | 14 | <sub>Tripoli, Libya</sub> |
 | 587 | [reyad muhammad alssyed](https://github.com/ReyadAlssayed) <sub>&#64;ReyadAlssayed</sub> | **1** | 13 | <sub>Zliten, Libya</sub> |
 | 588 | [Suleiman A. tawil](https://github.com/stawil) <sub>&#64;stawil</sub> | **1** | 13 | <sub>Tripoli, Libya</sub> |
 | 589 | [Salah Ali](https://github.com/abumregha) <sub>&#64;abumregha</sub> | **1** | 12 | <sub>Tripoli - Libya</sub> |

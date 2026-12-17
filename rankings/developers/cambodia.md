@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,23 +549,23 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/vichhka-git"><img src="https://avatars.githubusercontent.com/u/51940586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vichhka-git"><b>VICHHKA P.</b></a><br><sub>&#64;vichhka-git</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">142</td>
-<td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/Rathanak-Phan"><img src="https://avatars.githubusercontent.com/u/173990272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rathanak-Phan"><b>Rathanak Phan</b></a><br><sub>&#64;Rathanak-Phan</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">93</td>
 <td><sub>Phuom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/SOMONSOUM"><img src="https://avatars.githubusercontent.com/u/28615575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOMONSOUM"><b>SOUM SOMON</b></a><br><sub>&#64;SOMONSOUM</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">262</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/vichhka-git"><img src="https://avatars.githubusercontent.com/u/51940586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vichhka-git"><b>VICHHKA P.</b></a><br><sub>&#64;vichhka-git</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">142</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>

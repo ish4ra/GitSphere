@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:09:58.572Z",
 "terms": {"count":99,"fingerprint":"99:b17c3f7e"},
-"termIndex": 0,
-"specIndex": 1,
-"active": null,
+"termIndex": 1,
+"specIndex": 0,
+"active": {"term":"Somali","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T08:12:12.224Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":96,"pages":67,"accounts":2101},
-"updatedAt": "2026-12-17T01:01:35.612Z"
+"stats": {"requests":102,"pages":73,"accounts":2380},
+"updatedAt": "2026-12-17T08:12:12.224Z"
 }

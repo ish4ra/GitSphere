@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,13 +737,13 @@
 | 103 | [Christopher](https://github.com/christopher3242) <sub>&#64;christopher3242</sub> | **30** | 27 | <sub>Malta</sub> |
 | 104 | [Alexander Drogin](https://github.com/adrogin) <sub>&#64;adrogin</sub> | **30** | 17 | <sub>Malta</sub> |
 | 105 | [Miguel Dingli](https://github.com/migueldingli1997) <sub>&#64;migueldingli1997</sub> | **30** | 3 | <sub>Malta</sub> |
-| 106 | [Camilo Lucena](https://github.com/camilolucena88) <sub>&#64;camilolucena88</sub> | **29** | 33 | <sub>Swieqi, Malta</sub> |
-| 107 | [Emuel](https://github.com/emuel-vassallo) <sub>&#64;emuel-vassallo</sub> | **29** | 21 | <sub>Malta</sub> |
-| 108 | [Andrea Filiberto Lucas](https://github.com/AFLucas-UOM) <sub>&#64;AFLucas-UOM</sub> | **29** | 16 | <sub>Malta</sub> |
-| 109 | [Novikov Maksim](https://github.com/MrKalister) <sub>&#64;MrKalister</sub> | **29** | 15 | <sub>Malta</sub> |
-| 110 | [Juan Xuereb](https://github.com/jpxue) <sub>&#64;jpxue</sub> | **29** | 8 | <sub>Malta</sub> |
-| 111 | [Neil Camilleri](https://github.com/neilcamilleri) <sub>&#64;neilcamilleri</sub> | **29** | 5 | <sub>Malta</sub> |
-| 112 | [Nikolai Kotchetkov](https://github.com/motorro) <sub>&#64;motorro</sub> | **28** | 49 | <sub>Malta</sub> |
+| 106 | [Emuel](https://github.com/emuel-vassallo) <sub>&#64;emuel-vassallo</sub> | **29** | 21 | <sub>Malta</sub> |
+| 107 | [Andrea Filiberto Lucas](https://github.com/AFLucas-UOM) <sub>&#64;AFLucas-UOM</sub> | **29** | 16 | <sub>Malta</sub> |
+| 108 | [Novikov Maksim](https://github.com/MrKalister) <sub>&#64;MrKalister</sub> | **29** | 15 | <sub>Malta</sub> |
+| 109 | [Juan Xuereb](https://github.com/jpxue) <sub>&#64;jpxue</sub> | **29** | 8 | <sub>Malta</sub> |
+| 110 | [Neil Camilleri](https://github.com/neilcamilleri) <sub>&#64;neilcamilleri</sub> | **29** | 5 | <sub>Malta</sub> |
+| 111 | [Nikolai Kotchetkov](https://github.com/motorro) <sub>&#64;motorro</sub> | **28** | 49 | <sub>Malta</sub> |
+| 112 | [Camilo Lucena](https://github.com/camilolucena88) <sub>&#64;camilolucena88</sub> | **28** | 33 | <sub>Swieqi, Malta</sub> |
 | 113 | [Mahmud Oyinloye](https://github.com/le-oasis) <sub>&#64;le-oasis</sub> | **28** | 33 | <sub>Malta</sub> |
 | 114 | [Sergio Muriana](https://github.com/smuriana) <sub>&#64;smuriana</sub> | **28** | 20 | <sub>Malta</sub> |
 | 115 | [Franco Ariel Parente](https://github.com/francoariel1492) <sub>&#64;francoariel1492</sub> | **27** | 34 | <sub>Malta</sub> |

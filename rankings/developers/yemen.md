@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/OsamaAlmamri"><img src="https://avatars.githubusercontent.com/u/43526628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaAlmamri"><b>Osama Al-mamari</b></a><br><sub>&#64;OsamaAlmamri</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">131</td>
 <td><sub>Sana&#39;a ,Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SaraAhmed1999"><img src="https://avatars.githubusercontent.com/u/125925124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraAhmed1999"><b>Sara Ahmed</b></a><br><sub>&#64;SaraAhmed1999</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">1</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -827,8 +827,8 @@
 | 193 | [Eng-Emad Aldeen](https://github.com/Emad-Alhattami) <sub>&#64;Emad-Alhattami</sub> | **19** | 116 | <sub>Yemen</sub> |
 | 194 | [Abobaker Mohsan](https://github.com/abobakeralshahari) <sub>&#64;abobakeralshahari</sub> | **19** | 49 | <sub>Yemen , Sana&#39;a</sub> |
 | 195 | [Ashraf Almayah](https://github.com/ashrafalmayah) <sub>&#64;ashrafalmayah</sub> | **19** | 45 | <sub>Yemen</sub> |
-| 196 | [Yousef Alkhamesi](https://github.com/YousefAK009) <sub>&#64;YousefAK009</sub> | **19** | 45 | <sub>Sana&#39;a, Yemen</sub> |
-| 197 | [Ebrahim Kareem](https://github.com/ebrahim-2) <sub>&#64;ebrahim-2</sub> | **19** | 44 | <sub>Yemen</sub> |
+| 196 | [Ebrahim Kareem](https://github.com/ebrahim-2) <sub>&#64;ebrahim-2</sub> | **19** | 45 | <sub>Yemen</sub> |
+| 197 | [Yousef Al-Khamesi](https://github.com/YousefAK009) <sub>&#64;YousefAK009</sub> | **19** | 45 | <sub>Sana&#39;a, Yemen</sub> |
 | 198 | [Bin Zidane](https://github.com/binzidane) <sub>&#64;binzidane</sub> | **19** | 41 | <sub>Yemen</sub> |
 | 199 | [Marwan M. Al-Falah](https://github.com/MarwanMAlfalah) <sub>&#64;MarwanMAlfalah</sub> | **19** | 38 | <sub>Sana&#39;a, Yemen</sub> |
 | 200 | [محمد جمال احمد احمد الشبلي](https://github.com/Mo-Alshebli) <sub>&#64;Mo-Alshebli</sub> | **19** | 34 | <sub>Yemen</sub> |

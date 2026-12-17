@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>977</b></td>
 <td align="right">192</td>
 <td><sub>uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/foregroundUser"><img src="https://avatars.githubusercontent.com/u/123409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foregroundUser"><b>Khasan</b></a><br><sub>&#64;foregroundUser</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>934</b></td>
 <td align="right">25</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/the-coder-o"><img src="https://avatars.githubusercontent.com/u/115723431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-coder-o"><b>The Coder 🧑🏼💻</b></a><br><sub>&#64;the-coder-o</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>821</b></td>
 <td align="right">59</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -1511,7 +1511,7 @@
 | 853 | [Muhammadyusuf](https://github.com/Furqatovm) <sub>&#64;Furqatovm</sub> | **20** | 117 | <sub>Uzbekistan</sub> |
 | 854 | [Quvonchbek777](https://github.com/quvonch-dev) <sub>&#64;quvonch-dev</sub> | **20** | 110 | <sub>Uzbekistan Qashqadaryo</sub> |
 | 855 | [Obloqulov Shoyim](https://github.com/shoyim) <sub>&#64;shoyim</sub> | **20** | 103 | <sub>Uzbekistan, Samarqand</sub> |
-| 856 | [Asliddin Abdujabborov](https://github.com/AsliddinWeb) <sub>&#64;AsliddinWeb</sub> | **20** | 100 | <sub>Uzbekistan, Karshi</sub> |
+| 856 | [Asliddin Abdujabborov](https://github.com/AsliddinWeb) <sub>&#64;AsliddinWeb</sub> | **20** | 101 | <sub>Uzbekistan, Karshi</sub> |
 | 857 | [Sunnatulla Esanov](https://github.com/MyelinsheathXD) <sub>&#64;MyelinsheathXD</sub> | **20** | 94 | <sub>Tashkent, Uzbekistan</sub> |
 | 858 | [Umarxon](https://github.com/Murodhonov) <sub>&#64;Murodhonov</sub> | **20** | 91 | <sub>Tashkent, Uzbekistan</sub> |
 | 859 | [Abdulaminkhon Khaydarov](https://github.com/webdastur) <sub>&#64;webdastur</sub> | **20** | 90 | <sub>Uzbekistan</sub> |

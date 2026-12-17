@@ -5,7 +5,7 @@
 "country": {"code":"LU","name":"Luxembourg","slug":"luxembourg"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":156,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":156,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGYXa9Q","name":"awesome-oss-alternatives","nameWithOwner":"RunaCapital/awesome-oss-alternatives","url":"https://github.com/RunaCapital/awesome-oss-alternatives","description":"Awesome list of open-source startup alternatives to well-known SaaS products 🚀","stars":19954,"forks":1136,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-11-15T09:38:58Z","pushedAt":"2025-09-03T17:43:01Z","archived":false,"owner":{"login":"RunaCapital","name":"Runa Capital","type":"Organization","url":"https://github.com/RunaCapital","location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MDY3MTg3Ng==","name":"stack-on-a-budget","nameWithOwner":"255kb/stack-on-a-budget","url":"https://github.com/255kb/stack-on-a-budget","description":"A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool. https://mockoon.com","stars":12503,"forks":646,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2016-10-12T06:55:09Z","pushedAt":"2026-12-14T11:57:27Z","archived":false,"owner":{"login":"255kb","name":"Guillaume","type":"User","url":"https://github.com/255kb","location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIRUDMg","name":"Kayoko","nameWithOwner":"kissalexandra/Kayoko","url":"https://github.com/kissalexandra/Kayoko","description":"Clipboard manager for iOS.","stars":160,"forks":44,"primaryLanguage":"Objective-C","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-10-20T20:23:06Z","pushedAt":"2025-04-08T11:48:51Z","archived":true,"owner":{"login":"kissalexandra","name":"Alexa Kiss","type":"User","url":"https://github.com/kissalexandra","location":"Ville de Luxembourg","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTc4NTQxMg==","name":"PixlUI","nameWithOwner":"neopixl/PixlUI","url":"https://github.com/neopixl/PixlUI","description":"Custom visual components","stars":156,"forks":47,"primaryLanguage":"Java","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-07-31T07:40:36Z","pushedAt":"2017-07-28T15:58:12Z","archived":false,"owner":{"login":"neopixl","name":"neopixl","type":"Organization","url":"https://github.com/neopixl","location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "58e1161d667ff638",
-"updatedAt": "2026-12-17T06:29:00.847Z",
+"contentHash": "67c36a6b28053153",
+"updatedAt": "2026-12-17T08:31:17.594Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T06:29:00.847Z"
+"generatedAt": "2026-12-17T08:31:17.594Z"
 }

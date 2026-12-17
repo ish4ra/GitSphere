@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/bzapata95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bzapata95/instagram-clone"><b>bzapata95/instagram-clone</b></a><br><sub>A Instagram clone with (Nodejs, Postgres, ReactJS, Styled components)</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/rafnixg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafnixg/rafnixg"><b>rafnixg/rafnixg</b></a><br><sub>Personal README for GitHub Profile</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">35</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/bjrmatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bjrmatos/electron-workers"><b>bjrmatos/electron-workers</b></a><br><sub>Run electron scripts in managed workers :rocket:</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">9</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 15 | ████████ | 12k | #6 <a href="https://github.com/CristianOlivera1/openvid">CristianOlivera1/openvid</a> |
-| JavaScript | 13 | ██████▉ | 11k | #1 <a href="https://github.com/hpneo/gmaps">hpneo/gmaps</a> |
+| JavaScript | 12 | ██████▍ | 11k | #1 <a href="https://github.com/hpneo/gmaps">hpneo/gmaps</a> |
 | Python | 12 | ██████▍ | 9.1k | #9 <a href="https://github.com/rafaelmardojai/blanket">rafaelmardojai/blanket</a> |
+| CSS | 6 | ███▎ | 5.1k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
 | Java | 6 | ███▎ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
-| CSS | 5 | ██▋ | 5.0k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
 | HTML | 4 | ██▏ | 2.0k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | C | 4 | ██▏ | 1.4k | #30 <a href="https://github.com/CoreyKaylor/Lightning.NET">CoreyKaylor/Lightning.NET</a> |
 | Swift | 4 | ██▏ | 1.2k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 141 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 142 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

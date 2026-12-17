@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1274,8 +1274,8 @@
 | 624 | [AlialhadiAbokhalil](https://github.com/AliAlhadiAk) <sub>&#64;AliAlhadiAk</sub> | **7** | 60 | <sub>Lebanon</sub> |
 | 625 | [Sam](https://github.com/sam961) <sub>&#64;sam961</sub> | **7** | 49 | <sub>Lebanon</sub> |
 | 626 | [Hawraa Younes](https://github.com/HawraaYounes) <sub>&#64;HawraaYounes</sub> | **7** | 48 | <sub>Lebanon</sub> |
-| 627 | [Zaynab Abd El Nabi](https://github.com/zaynab-abdelnabi) <sub>&#64;zaynab-abdelnabi</sub> | **7** | 48 | <sub>Lebanon</sub> |
-| 628 | [Ibtisam Al Wannas](https://github.com/ibtissamwannas) <sub>&#64;ibtissamwannas</sub> | **7** | 47 | <sub>Tripoli, North, Lebanon</sub> |
+| 627 | [Ibtisam Al Wannas](https://github.com/ibtissamwannas) <sub>&#64;ibtissamwannas</sub> | **7** | 48 | <sub>Tripoli, North, Lebanon</sub> |
+| 628 | [Zaynab Abd El Nabi](https://github.com/zaynab-abdelnabi) <sub>&#64;zaynab-abdelnabi</sub> | **7** | 48 | <sub>Lebanon</sub> |
 | 629 | [Ali Aljawad](https://github.com/AliAljawad) <sub>&#64;AliAljawad</sub> | **7** | 40 | <sub>Lebanon</sub> |
 | 630 | [Mayssan Al-Ashkar](https://github.com/Mayssan-Al-Ashkar) <sub>&#64;Mayssan-Al-Ashkar</sub> | **7** | 36 | <sub>Lebanon</sub> |
 | 631 | [Mahmoud Bakir](https://github.com/Mahmoud-Bakir) <sub>&#64;Mahmoud-Bakir</sub> | **7** | 35 | <sub>Lebanon - Tripoli</sub> |
