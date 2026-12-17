@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 320</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 320</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 137</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–134
+### Ranks 101–137
 
 <details>
-<summary><b>Ranks 101–134</b></summary>
+<summary><b>Ranks 101–137</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -967,7 +967,10 @@
 | 131 | [mynetnc](https://github.com/mynetnc) <sub>&#64;mynetnc</sub> | **1** | 0 | 0 | 0 | 1 |
 | 132 | [Nadia Dubois](https://github.com/nolan830p) <sub>&#64;nolan830p</sub> | **1** | 0 | 0 | 0 | 0 |
 | 133 | [Rodger HAMMER](https://github.com/rodgerhammer) <sub>&#64;rodgerhammer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
+| 134 | [Sud Tourisme](https://github.com/Sud-Tourisme) <sub>&#64;Sud-Tourisme</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
+| 136 | [Tamfraicheur](https://github.com/tamfraicheur-emilie) <sub>&#64;tamfraicheur-emilie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [Hennerick ROY](https://github.com/Workload-HR) <sub>&#64;Workload-HR</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1031,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 310 of 320 discovered developers (10 awaiting measurement).
+- **Measured:** 318 of 320 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 47 of 65 in round 1.

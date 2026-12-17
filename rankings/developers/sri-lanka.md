@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/R-Tharanka"><img src="https://avatars.githubusercontent.com/u/150226449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Tharanka"><b>Ruchira Tharanka</b></a><br><sub>&#64;R-Tharanka</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">41</td>
 <td><sub>Malabe, Sri Lanka</sub></td>
 </tr>

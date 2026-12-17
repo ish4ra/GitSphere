@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;663 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;661 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
 
 </div>
 
@@ -122,59 +122,59 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/tshewang-rinzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshewang-rinzin/turbo-nestjs-boilerplate"><b>tshewang-rinzin/turbo-nestjs-boilerplate</b></a><br><sub>This is a fork of Awesome NestJS Boilerplate to support TypeORM with MySQL.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><img src="https://github.com/kashgurung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kashgurung/drukyul-themes"><b>kashgurung/drukyul-themes</b></a><br><sub>Drukyul Themes - an extension for favorite IDE</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/jigmeloday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jigmeloday/portfolio"><b>jigmeloday/portfolio</b></a><br><sub>Hello everyone! This is my portfolio built using Next.js and Tailwind CSS, with animation effects powered by Framer Mot…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/sangay-yonten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sangay-yonten/OpenAI-Codex"><b>sangay-yonten/OpenAI-Codex</b></a><br><sub>Built and deployed my own free ChatGPT AI application that will help you code.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/jigmetnamgyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jigmetnamgyal/astrocredence"><b>jigmetnamgyal/astrocredence</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/PemaRekdenDorjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PemaRekdenDorjee/ci_admin"><b>PemaRekdenDorjee/ci&#95;admin</b></a><br><sub>CodeIgniter 4 Admin</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Joi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joi/jibot-3"><b>Joi/jibot-3</b></a> <sub>archived</sub><br><sub>A friendly Slack bot that learns about people and heralds them when they join - descendant of the original jibot (2004)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/nitish-rk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nitish-rk/esbuild-plugin-compressor"><b>nitish-rk/esbuild-plugin-compressor</b></a><br><sub>Esbuild plugin for compressing files. Supports gzip and brotli</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/tshewang-rinzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshewang-rinzin/turbo-nestjs-boilerplate"><b>tshewang-rinzin/turbo-nestjs-boilerplate</b></a><br><sub>This is a fork of Awesome NestJS Boilerplate to support TypeORM with MySQL.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -732,9 +732,9 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 20 | ████████ | 137 | #4 <a href="https://github.com/dorji-dev/next_app">dorji-dev/next&#95;app</a> |
+| TypeScript | 20 | ████████ | 135 | #4 <a href="https://github.com/dorji-dev/next_app">dorji-dev/next&#95;app</a> |
 | JavaScript | 14 | █████▋ | 57 | #13 <a href="https://github.com/devdgna/didcomm-mediator-artillery">devdgna/didcomm-mediator-artillery</a> |
-| No language detected | 14 | █████▋ | 37 | #16 <a href="https://github.com/kashgurung/drukyul-themes">kashgurung/drukyul-themes</a> |
+| No language detected | 14 | █████▋ | 37 | #15 <a href="https://github.com/kashgurung/drukyul-themes">kashgurung/drukyul-themes</a> |
 | Dart | 7 | ██▊ | 23 | #12 <a href="https://github.com/cybertronbaka/loki">cybertronbaka/loki</a> |
 | PHP | 6 | ██▍ | 70 | #5 <a href="https://github.com/bhutanio/torrent-bencode">bhutanio/torrent-bencode</a> |
 | HTML | 5 | ██ | 50 | #3 <a href="https://github.com/bhutanio/videostream">bhutanio/videostream</a> |

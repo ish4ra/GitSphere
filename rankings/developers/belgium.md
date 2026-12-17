@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -786,7 +786,7 @@
 | 152 | [norswap](https://github.com/norswap) <sub>&#64;norswap</sub> | **249** | 48 | <sub>Belgium</sub> |
 | 153 | [Steffest](https://github.com/steffest) <sub>&#64;steffest</sub> | **247** | 45 | <sub>Antwerp - Belgium</sub> |
 | 154 | [Chris Browet](https://github.com/koying) <sub>&#64;koying</sub> | **244** | 180 | <sub>Brussels, Belgium</sub> |
-| 155 | [Gilles De Mey](https://github.com/gillesdemey) <sub>&#64;gillesdemey</sub> | **243** | 202 | <sub>Ghent, Belgium</sub> |
+| 155 | [Gilles De Mey](https://github.com/gillesdemey) <sub>&#64;gillesdemey</sub> | **241** | 202 | <sub>Ghent, Belgium</sub> |
 | 156 | [Kris Buytaert](https://github.com/KrisBuytaert) <sub>&#64;KrisBuytaert</sub> | **240** | 157 | <sub>Belgium</sub> |
 | 157 | [Jeremy Lainé](https://github.com/jlaine) <sub>&#64;jlaine</sub> | **239** | 86 | <sub>Brussels</sub> |
 | 158 | [Adriaan Marain](https://github.com/AdrianMrn) <sub>&#64;AdrianMrn</sub> | **239** | 65 | <sub>Antwerp, Belgium</sub> |
@@ -797,11 +797,11 @@
 | 163 | [Stephane Delcroix](https://github.com/StephaneDelcroix) <sub>&#64;StephaneDelcroix</sub> | **236** | 46 | <sub>Belgium</sub> |
 | 164 | [Kevin Chapelier](https://github.com/kchapelier) <sub>&#64;kchapelier</sub> | **235** | 93 | <sub>Namur, Belgium</sub> |
 | 165 | [András Retzler](https://github.com/ha7ilm) <sub>&#64;ha7ilm</sub> | **234** | 78 | <sub>Belgium</sub> |
-| 166 | [Kenneth Hoste](https://github.com/boegel) <sub>&#64;boegel</sub> | **233** | 179 | <sub>Belgium</sub> |
+| 166 | [Kenneth Hoste](https://github.com/boegel) <sub>&#64;boegel</sub> | **232** | 179 | <sub>Belgium</sub> |
 | 167 | [Robin Herbots](https://github.com/RobinHerbots) <sub>&#64;RobinHerbots</sub> | **231** | 134 | <sub>Belgium</sub> |
-| 168 | [Ike Devolder](https://github.com/BlackIkeEagle) <sub>&#64;BlackIkeEagle</sub> | **231** | 15 | <sub>Belgium</sub> |
-| 169 | [Stéphane Wirtel](https://github.com/matrixise) <sub>&#64;matrixise</sub> | **230** | 72 | <sub>Belgium</sub> |
-| 170 | [Joren Six](https://github.com/JorenSix) <sub>&#64;JorenSix</sub> | **230** | 42 | <sub>Ghent, Belgium</sub> |
+| 168 | [Stéphane Wirtel](https://github.com/matrixise) <sub>&#64;matrixise</sub> | **230** | 72 | <sub>Belgium</sub> |
+| 169 | [Joren Six](https://github.com/JorenSix) <sub>&#64;JorenSix</sub> | **230** | 42 | <sub>Ghent, Belgium</sub> |
+| 170 | [Ike Devolder](https://github.com/BlackIkeEagle) <sub>&#64;BlackIkeEagle</sub> | **229** | 15 | <sub>Belgium</sub> |
 | 171 | [Pema Gurung](https://github.com/pemagrg1) <sub>&#64;pemagrg1</sub> | **228** | 45 | <sub>Belgium</sub> |
 | 172 | [Daiderd Jordan](https://github.com/LnL7) <sub>&#64;LnL7</sub> | **227** | 95 | <sub>Belgium</sub> |
 | 173 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **226** | 92 | <sub>Belgium</sub> |

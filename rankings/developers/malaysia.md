@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -880,7 +880,7 @@
 | 246 | [henz](https://github.com/henzljw) <sub>&#64;henzljw</sub> | **84** | 19 | <sub>Johor Darul Takzim, Malaysia</sub> |
 | 247 | [Sulaiman Sudirman](https://github.com/natsu90) <sub>&#64;natsu90</sub> | **84** | 0 | <sub>🇲🇾</sub> |
 | 248 | [Najoe](https://github.com/harimau99) <sub>&#64;harimau99</sub> | **83** | 569 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 249 | [JJ Teoh](https://github.com/Ripwords) <sub>&#64;Ripwords</sub> | **83** | 100 | <sub>Malaysia</sub> |
+| 249 | [JJ Teoh](https://github.com/Ripwords) <sub>&#64;Ripwords</sub> | **83** | 101 | <sub>Malaysia</sub> |
 | 250 | [Zahin Zulkipli](https://github.com/zahinz) <sub>&#64;zahinz</sub> | **83** | 90 | <sub>Cyberjaya, Malaysia</sub> |
 
 </details>

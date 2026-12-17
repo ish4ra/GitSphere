@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko</sub></td>
 <td align="right"><b>216</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
@@ -1055,7 +1055,7 @@
 | 413 | [Kirill Poletaev](https://github.com/Keroosha) <sub>&#64;Keroosha</sub> | **43** | 303 | <sub>Serbia, Beograd</sub> |
 | 414 | [Jelena Kocic](https://github.com/kocicjelena) <sub>&#64;kocicjelena</sub> | **43** | 199 | <sub>Serbia</sub> |
 | 415 | [Руслан Корнев](https://github.com/woto) <sub>&#64;woto</sub> | **43** | 197 | <sub>Serbia / Belgrade</sub> |
-| 416 | [Dragan Pilipovic](https://github.com/dragan2234) <sub>&#64;dragan2234</sub> | **43** | 70 | <sub>Novi Sad, Serbia</sub> |
+| 416 | [Dragan Pilipovic](https://github.com/dragan2234) <sub>&#64;dragan2234</sub> | **43** | 71 | <sub>Novi Sad, Serbia</sub> |
 | 417 | [Predrag](https://github.com/PredragWebDev) <sub>&#64;PredragWebDev</sub> | **43** | 43 | <sub>Sid, Serbia</sub> |
 | 418 | [Dinela Ganović](https://github.com/dinelaganovic) <sub>&#64;dinelaganovic</sub> | **43** | 36 | <sub>Novi Pazar, Serbia</sub> |
 | 419 | [David](https://github.com/jurcekk) <sub>&#64;jurcekk</sub> | **43** | 21 | <sub>Serbia</sub> |

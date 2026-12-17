@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bengris32"><img src="https://avatars.githubusercontent.com/u/74118785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bengris32"><b>Ben</b></a><br><sub>&#64;bengris32</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">47</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AdamDIOM"><img src="https://avatars.githubusercontent.com/u/66436400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamDIOM"><b>Adam Cameron Drummond</b></a><br><sub>&#64;AdamDIOM</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">51</td>
 <td><sub>Isle of Man</sub></td>
 </tr>

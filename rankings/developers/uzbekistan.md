@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -906,7 +906,7 @@
 | 264 | [Axror Adhamxo&#39;jayev](https://github.com/Adhamxojayev) <sub>&#64;Adhamxojayev</sub> | **50** | 25 | <sub>Uzbekistan Tashkent</sub> |
 | 265 | [Faxriddin Baltayev](https://github.com/faxriddin) <sub>&#64;faxriddin</sub> | **50** | 14 | <sub>Tashkent, Uzbekistan</sub> |
 | 266 | [Azizbek Isroilov](https://github.com/azizdevfull) <sub>&#64;azizdevfull</sub> | **49** | 208 | <sub>Uzbekistan</sub> |
-| 267 | [Abdullayevkhamidullo](https://github.com/abdullayevkhamidulla) <sub>&#64;abdullayevkhamidulla</sub> | **49** | 90 | <sub>Uzbekistan</sub> |
+| 267 | [Abdullayevkhamidullo](https://github.com/abdullayevkhamidulla) <sub>&#64;abdullayevkhamidulla</sub> | **49** | 91 | <sub>Uzbekistan</sub> |
 | 268 | [Jahongir Yusupov](https://github.com/jahongiry) <sub>&#64;jahongiry</sub> | **49** | 84 | <sub>Tashkent, Uzbekistan</sub> |
 | 269 | [Shokhrukh Abduvokhidov](https://github.com/Mrshokhrukh) <sub>&#64;Mrshokhrukh</sub> | **49** | 61 | <sub>Tashkent, Uzbekistan</sub> |
 | 270 | [Oybek Artikov](https://github.com/artikov) <sub>&#64;artikov</sub> | **49** | 59 | <sub>Uzbekistan</sub> |

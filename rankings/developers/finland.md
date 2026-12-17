@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai</sub></td>
-<td align="right"><b>6,834</b></td>
+<td align="right"><b>6,835</b></td>
 <td align="right">109</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -787,8 +787,8 @@
 | 153 | [Lasse Öörni](https://github.com/cadaver) <sub>&#64;cadaver</sub> | **238** | 15 | <sub>Oulu, Finland</sub> |
 | 154 | [Joona Aalto](https://github.com/Jondolf) <sub>&#64;Jondolf</sub> | **236** | 47 | <sub>Finland</sub> |
 | 155 | [Anssi Kääriäinen](https://github.com/akaariai) <sub>&#64;akaariai</sub> | **236** | 26 | <sub>Espoo, Finland</sub> |
-| 156 | [Shovan](https://github.com/shovoncse) <sub>&#64;shovoncse</sub> | **235** | 83 | <sub>Oulu, Finland</sub> |
-| 157 | [Billel Benoudjit](https://github.com/BillelBenoudjit) <sub>&#64;BillelBenoudjit</sub> | **235** | 35 | <sub>Helsinki, Finland</sub> |
+| 156 | [Billel Benoudjit](https://github.com/BillelBenoudjit) <sub>&#64;BillelBenoudjit</sub> | **235** | 35 | <sub>Helsinki, Finland</sub> |
+| 157 | [Shovan](https://github.com/shovoncse) <sub>&#64;shovoncse</sub> | **234** | 83 | <sub>Oulu, Finland</sub> |
 | 158 | [Juho Teperi](https://github.com/Deraen) <sub>&#64;Deraen</sub> | **229** | 159 | <sub>Tampere, Finland</sub> |
 | 159 | [Fabrizio Ferrai](https://github.com/f-f) <sub>&#64;f-f</sub> | **227** | 82 | <sub>Helsinki, Finland</sub> |
 | 160 | [Richard Topchii](https://github.com/richardtop) <sub>&#64;richardtop</sub> | **226** | 11 | <sub>Kauniainen, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,805 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 1,847 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

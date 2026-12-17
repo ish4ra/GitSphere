@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/sakeraldakak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakeraldakak/Salonek"><b>sakeraldakak/Salonek</b></a><br><sub>This project is aimed at the Sultanate of Oman and offers the ability to book appointments at women&#39;s beauty salons or…</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
 | No language detected | 13 | █████▌ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
-| JavaScript | 13 | █████▌ | 961 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
+| JavaScript | 13 | █████▌ | 960 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | TypeScript | 8 | ███▍ | 589 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
 | Dart | 7 | ███ | 380 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |

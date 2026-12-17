@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mohamadsleiman963-maker"><img src="https://avatars.githubusercontent.com/u/307889473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadsleiman963-maker"><b>Med963</b></a><br><sub>&#64;mohamadsleiman963-maker</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -1243,8 +1243,8 @@
 | 593 | [Ahmad Alkadi](https://github.com/AhmadAlkadi) <sub>&#64;AhmadAlkadi</sub> | **1** | 26 | <sub>kuwait</sub> |
 | 594 | [Qaiss Dashti](https://github.com/qaissdashti) <sub>&#64;qaissdashti</sub> | **1** | 26 | <sub>Kuwait</sub> |
 | 595 | [Almayo Ibrahim](https://github.com/almayox) <sub>&#64;almayox</sub> | **1** | 24 | <sub>Kuwait</sub> |
-| 596 | [kubbar](https://github.com/kubbar) <sub>&#64;kubbar</sub> | **1** | 23 | <sub>kuwait</sub> |
-| 597 | [Dr. B](https://github.com/drbeyond) <sub>&#64;drbeyond</sub> | **1** | 22 | <sub>Kuwait</sub> |
+| 596 | [Dr. B](https://github.com/drbeyond) <sub>&#64;drbeyond</sub> | **1** | 23 | <sub>Kuwait</sub> |
+| 597 | [kubbar](https://github.com/kubbar) <sub>&#64;kubbar</sub> | **1** | 23 | <sub>kuwait</sub> |
 | 598 | [Shehan Sumudhitha](https://github.com/japndisal) <sub>&#64;japndisal</sub> | **1** | 22 | <sub>Kuwait</sub> |
 | 599 | [Shamil KP](https://github.com/Shamilzbr-bt) <sub>&#64;Shamilzbr-bt</sub> | **1** | 22 | <sub>Kuwait</sub> |
 | 600 | [Farah Hisham Alhayek](https://github.com/hayooka) <sub>&#64;hayooka</sub> | **1** | 21 | <sub>Kuwait City</sub> |

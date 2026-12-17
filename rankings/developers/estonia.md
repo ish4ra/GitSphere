@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">202</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -1017,16 +1017,16 @@
 | 375 | [Niamh](https://github.com/niamh-d) <sub>&#64;niamh-d</sub> | **34** | 12 | <sub>Estonia</sub> |
 | 376 | [Allan Paiste](https://github.com/allanpaiste) <sub>&#64;allanpaiste</sub> | **34** | 1 | <sub>Tallinn, Estonia</sub> |
 | 377 | [Aliaksei Kislou](https://github.com/evenfrost) <sub>&#64;evenfrost</sub> | **33** | 85 | <sub>Tallinn, Estonia</sub> |
-| 378 | [G.Tabukashvili](https://github.com/tabukmail) <sub>&#64;tabukmail</sub> | **33** | 65 | <sub>Tallinn, Estonia</sub> |
-| 379 | [Batuhan Özkoç](https://github.com/Batur123) <sub>&#64;Batur123</sub> | **33** | 40 | <sub>Põhja-Tallinn, Estonia</sub> |
-| 380 | [Pent Ploompuu](https://github.com/pentp) <sub>&#64;pentp</sub> | **33** | 40 | <sub>Tallinn, Estonia</sub> |
-| 381 | [Abasi-amefon Affia-Jomants](https://github.com/amefonaffia) <sub>&#64;amefonaffia</sub> | **33** | 30 | <sub>Estonia</sub> |
-| 382 | [Ott Tooming](https://github.com/otttooming) <sub>&#64;otttooming</sub> | **33** | 23 | <sub>Tallinn, Estonia</sub> |
-| 383 | [Lauri Liivamägi](https://github.com/lauriliivamagi) <sub>&#64;lauriliivamagi</sub> | **33** | 9 | <sub>Estonia</sub> |
-| 384 | [Nikita Borodenko](https://github.com/EXG1O) <sub>&#64;EXG1O</sub> | **33** | 7 | <sub>Estonia</sub> |
-| 385 | [Pahan Sarathchandra](https://github.com/pahans) <sub>&#64;pahans</sub> | **32** | 96 | <sub>Talinn, Estonia</sub> |
-| 386 | [Prasheel Soni](https://github.com/ps011) <sub>&#64;ps011</sub> | **32** | 71 | <sub>Tallinn, Estonia</sub> |
-| 387 | [Ilkin Mehdiyev](https://github.com/ilkin0) <sub>&#64;ilkin0</sub> | **32** | 70 | <sub>Tallinn, Estonia</sub> |
+| 378 | [Batuhan Özkoç](https://github.com/Batur123) <sub>&#64;Batur123</sub> | **33** | 40 | <sub>Põhja-Tallinn, Estonia</sub> |
+| 379 | [Pent Ploompuu](https://github.com/pentp) <sub>&#64;pentp</sub> | **33** | 40 | <sub>Tallinn, Estonia</sub> |
+| 380 | [Abasi-amefon Affia-Jomants](https://github.com/amefonaffia) <sub>&#64;amefonaffia</sub> | **33** | 30 | <sub>Estonia</sub> |
+| 381 | [Ott Tooming](https://github.com/otttooming) <sub>&#64;otttooming</sub> | **33** | 23 | <sub>Tallinn, Estonia</sub> |
+| 382 | [Lauri Liivamägi](https://github.com/lauriliivamagi) <sub>&#64;lauriliivamagi</sub> | **33** | 9 | <sub>Estonia</sub> |
+| 383 | [Nikita Borodenko](https://github.com/EXG1O) <sub>&#64;EXG1O</sub> | **33** | 7 | <sub>Estonia</sub> |
+| 384 | [Pahan Sarathchandra](https://github.com/pahans) <sub>&#64;pahans</sub> | **32** | 96 | <sub>Talinn, Estonia</sub> |
+| 385 | [Prasheel Soni](https://github.com/ps011) <sub>&#64;ps011</sub> | **32** | 71 | <sub>Tallinn, Estonia</sub> |
+| 386 | [Ilkin Mehdiyev](https://github.com/ilkin0) <sub>&#64;ilkin0</sub> | **32** | 70 | <sub>Tallinn, Estonia</sub> |
+| 387 | [G.Tabukashvili](https://github.com/tabukmail) <sub>&#64;tabukmail</sub> | **32** | 65 | <sub>Tallinn, Estonia</sub> |
 | 388 | [Andrii Tiertyshnyi](https://github.com/Faradey27) <sub>&#64;Faradey27</sub> | **32** | 61 | <sub>Tallinn, Estonia</sub> |
 | 389 | [Armando Cifuentes](https://github.com/ArCiGo) <sub>&#64;ArCiGo</sub> | **32** | 39 | <sub>Tallinn, Estonia</sub> |
 | 390 | [Mehmet Arif Emre Şen](https://github.com/maemresen) <sub>&#64;maemresen</sub> | **32** | 17 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,724 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 1,742 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

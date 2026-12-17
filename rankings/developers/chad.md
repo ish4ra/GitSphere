@@ -788,13 +788,13 @@
 | 154 | [DJIKOLOUM ARMAND](https://github.com/Ndouba432) <sub>&#64;Ndouba432</sub> | **1** | 4 | <sub>N&#39;Djamena/TCHAD</sub> |
 | 155 | [Robert Djondene](https://github.com/neorobert) <sub>&#64;neorobert</sub> | **1** | 4 | <sub>Chad</sub> |
 | 156 | [SAbakar](https://github.com/SAbakar) <sub>&#64;SAbakar</sub> | **1** | 4 | <sub>chad</sub> |
-| 157 | [Hassan Mahamat Ali](https://github.com/88hassan8) <sub>&#64;88hassan8</sub> | **1** | 3 | <sub>N&#39;djamena Tchad</sub> |
-| 158 | [Aguidi Weidegue Tabah](https://github.com/aguidiweidegue) <sub>&#64;aguidiweidegue</sub> | **1** | 3 | <sub>Chad</sub> |
-| 159 | [Djamnone](https://github.com/Djamnone) <sub>&#64;Djamnone</sub> | **1** | 3 | <sub>N&#39;djaména, Tchad</sub> |
-| 160 | [Eissa](https://github.com/iss7a99) <sub>&#64;iss7a99</sub> | **1** | 3 | <sub>N&#39;djamena</sub> |
-| 161 | [Mahamat-Abdoulkerim-Mahamat-Amadou](https://github.com/Mahamat-Abdoulkerim-Mahamat-Amadou) <sub>&#64;Mahamat-Abdoulkerim-Mahamat-Amadou</sub> | **1** | 3 | <sub>Tchad/N&#39;Djamena</sub> |
-| 162 | [Z-services](https://github.com/Neyrod946) <sub>&#64;Neyrod946</sub> | **1** | 3 | <sub>Tchad sar</sub> |
-| 163 | [stacdur](https://github.com/stacdur) <sub>&#64;stacdur</sub> | **1** | 3 | <sub>Ndjamena/Tchad</sub> |
+| 157 | [stacdur](https://github.com/stacdur) <sub>&#64;stacdur</sub> | **1** | 4 | <sub>Ndjamena/Tchad</sub> |
+| 158 | [Hassan Mahamat Ali](https://github.com/88hassan8) <sub>&#64;88hassan8</sub> | **1** | 3 | <sub>N&#39;djamena Tchad</sub> |
+| 159 | [Aguidi Weidegue Tabah](https://github.com/aguidiweidegue) <sub>&#64;aguidiweidegue</sub> | **1** | 3 | <sub>Chad</sub> |
+| 160 | [Djamnone](https://github.com/Djamnone) <sub>&#64;Djamnone</sub> | **1** | 3 | <sub>N&#39;djaména, Tchad</sub> |
+| 161 | [Eissa](https://github.com/iss7a99) <sub>&#64;iss7a99</sub> | **1** | 3 | <sub>N&#39;djamena</sub> |
+| 162 | [Mahamat-Abdoulkerim-Mahamat-Amadou](https://github.com/Mahamat-Abdoulkerim-Mahamat-Amadou) <sub>&#64;Mahamat-Abdoulkerim-Mahamat-Amadou</sub> | **1** | 3 | <sub>Tchad/N&#39;Djamena</sub> |
+| 163 | [Z-services](https://github.com/Neyrod946) <sub>&#64;Neyrod946</sub> | **1** | 3 | <sub>Tchad sar</sub> |
 | 164 | [Kaden](https://github.com/1KadenDev) <sub>&#64;1KadenDev</sub> | **1** | 2 | <sub>Chad</sub> |
 | 165 | [Chad](https://github.com/6308-75-II2-TheMostAdvancedNameToDate) <sub>&#64;6308-75-II2-TheMostAdvancedNameToDate</sub> | **1** | 2 | <sub>Chad</sub> |
 | 166 | [Abdoulaye Abgoudja Issa](https://github.com/abdoulayeabgoudjaissa42-ship-it) <sub>&#64;abdoulayeabgoudjaissa42-ship-it</sub> | **1** | 2 | <sub>Tchad,Guéra,Mongo</sub> |

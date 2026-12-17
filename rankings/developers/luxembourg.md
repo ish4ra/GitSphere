@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 253</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,7 +755,7 @@
 | 121 | [Wéber Gyula](https://github.com/gyulaweber) <sub>&#64;gyulaweber</sub> | **47** | 0 | <sub>Luxembourg</sub> |
 | 122 | [Valentine Ubani Mayaki](https://github.com/valmayaki) <sub>&#64;valmayaki</sub> | **46** | 191 | <sub>Luxembourg</sub> |
 | 123 | [Eduardo Broto](https://github.com/ebroto) <sub>&#64;ebroto</sub> | **46** | 21 | <sub>Luxembourg</sub> |
-| 124 | [Pedro Entringer](https://github.com/pedroentringer) <sub>&#64;pedroentringer</sub> | **45** | 43 | <sub>Luxembourg</sub> |
+| 124 | [Pedro Entringer](https://github.com/pedroentringer) <sub>&#64;pedroentringer</sub> | **45** | 44 | <sub>Luxembourg</sub> |
 | 125 | [Thomas Winckell](https://github.com/thomaswinckell) <sub>&#64;thomaswinckell</sub> | **45** | 27 | <sub>Luxembourg</sub> |
 | 126 | [Stéphane Royer](https://github.com/paillave) <sub>&#64;paillave</sub> | **45** | 22 | <sub>Luxembourg</sub> |
 | 127 | [topce](https://github.com/topce) <sub>&#64;topce</sub> | **45** | 12 | <sub>Luxembourg</sub> |

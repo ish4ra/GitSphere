@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 368</sub> | <a href="../contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 368</sub> | <a href="../contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟢 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">9</td>
+<td><sub>(London &#124;&#124; Barbados) &amp;&amp; Cloud</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/gingingin100"><img src="https://avatars.githubusercontent.com/u/43429647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gingingin100"><b>gingingin100</b></a><br><sub>&#64;gingingin100</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>(London &#124;&#124; Barbados) &amp;&amp; Cloud</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

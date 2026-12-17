@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Darrenchand"><img src="https://avatars.githubusercontent.com/u/20037671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenchand"><b>Darren Chand</b></a><br><sub>&#64;Darrenchand</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">5</td>
-<td><sub>Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/kikyo20"><img src="https://avatars.githubusercontent.com/u/23587509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikyo20"><b>kikyou</b></a><br><sub>&#64;kikyo20</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Akrish-io"><img src="https://avatars.githubusercontent.com/u/191825854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akrish-io"><b>Akrish</b></a><br><sub>&#64;Akrish-io</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Amanimal"><img src="https://avatars.githubusercontent.com/u/91171855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amanimal"><b>Abhishek Swamy</b></a><br><sub>&#64;Amanimal</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ShellBeen"><img src="https://avatars.githubusercontent.com/u/21292232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShellBeen"><b>Hubert</b></a><br><sub>&#64;ShellBeen</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">141</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/iloveruning"><img src="https://avatars.githubusercontent.com/u/24653236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveruning"><b>Wilflired</b></a><br><sub>&#64;iloveruning</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">105</td>
 <td><sub>92562 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/rahulduttt"><img src="https://avatars.githubusercontent.com/u/5867838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulduttt"><b>Rahul Dutt</b></a><br><sub>&#64;rahulduttt</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">100</td>
 <td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/jsjjl"><img src="https://avatars.githubusercontent.com/u/2390787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsjjl"><b>jiangjinlei</b></a><br><sub>&#64;jsjjl</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">93</td>
+<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,24 +732,24 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **4** | 93 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 102 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **4** | 62 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 103 | [Liu WenFeng](https://github.com/nibabadebababa) <sub>&#64;nibabadebababa</sub> | **4** | 37 | <sub>Fiji</sub> |
-| 104 | [Shainesh Nand](https://github.com/shaineshnand) <sub>&#64;shaineshnand</sub> | **4** | 27 | <sub>Suva,Fiji</sub> |
-| 105 | [Krish](https://github.com/krishneelkamalsingh) <sub>&#64;krishneelkamalsingh</sub> | **4** | 24 | <sub>Fiji</sub> |
-| 106 | [Ian Yi](https://github.com/IanIsMyUsername) <sub>&#64;IanIsMyUsername</sub> | **4** | 22 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 107 | [Langford](https://github.com/LangfordKuo) <sub>&#64;LangfordKuo</sub> | **4** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 108 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **4** | 16 | <sub>Fiji, Suva</sub> |
-| 109 | [Marvin](https://github.com/MHao008) <sub>&#64;MHao008</sub> | **4** | 14 | <sub>0589, Emelie Rest, Marcelenepor…</sub> |
-| 110 | [Deshant Singh](https://github.com/deshantDEV29) <sub>&#64;deshantDEV29</sub> | **4** | 10 | <sub>Fiji</sub> |
-| 111 | [shivneel narayan](https://github.com/Jinxz117) <sub>&#64;Jinxz117</sub> | **4** | 10 | <sub>fiji</sub> |
-| 112 | [Amena Vadei](https://github.com/amenavadei) <sub>&#64;amenavadei</sub> | **4** | 9 | <sub>Suva Fiji, South Pacific</sub> |
-| 113 | [jumeng](https://github.com/jumeng) <sub>&#64;jumeng</sub> | **4** | 9 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 114 | [Lagilava Paulo](https://github.com/Lagilava) <sub>&#64;Lagilava</sub> | **4** | 8 | <sub>Fiji</sub> |
-| 115 | [Ghost From Heaven](https://github.com/GhostFromHeaven) <sub>&#64;GhostFromHeaven</sub> | **4** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 116 | [OneMan](https://github.com/OneManJS) <sub>&#64;OneManJS</sub> | **4** | 7 | <sub>9858 ,Emelia Rest ,Marcelenepor…</sub> |
-| 117 | [huang yao](https://github.com/huangyao110) <sub>&#64;huangyao110</sub> | **4** | 6 | <sub>Emelia Rest ,Marceleneport ,Ida…</sub> |
-| 118 | [haiwen](https://github.com/iamhaiwen) <sub>&#64;iamhaiwen</sub> | **4** | 6 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 101 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **4** | 62 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 102 | [Liu WenFeng](https://github.com/nibabadebababa) <sub>&#64;nibabadebababa</sub> | **4** | 37 | <sub>Fiji</sub> |
+| 103 | [Shainesh Nand](https://github.com/shaineshnand) <sub>&#64;shaineshnand</sub> | **4** | 27 | <sub>Suva,Fiji</sub> |
+| 104 | [Krish](https://github.com/krishneelkamalsingh) <sub>&#64;krishneelkamalsingh</sub> | **4** | 24 | <sub>Fiji</sub> |
+| 105 | [Ian Yi](https://github.com/IanIsMyUsername) <sub>&#64;IanIsMyUsername</sub> | **4** | 22 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 106 | [Langford](https://github.com/LangfordKuo) <sub>&#64;LangfordKuo</sub> | **4** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 107 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **4** | 16 | <sub>Fiji, Suva</sub> |
+| 108 | [Marvin](https://github.com/MHao008) <sub>&#64;MHao008</sub> | **4** | 14 | <sub>0589, Emelie Rest, Marcelenepor…</sub> |
+| 109 | [Deshant Singh](https://github.com/deshantDEV29) <sub>&#64;deshantDEV29</sub> | **4** | 10 | <sub>Fiji</sub> |
+| 110 | [shivneel narayan](https://github.com/Jinxz117) <sub>&#64;Jinxz117</sub> | **4** | 10 | <sub>fiji</sub> |
+| 111 | [Amena Vadei](https://github.com/amenavadei) <sub>&#64;amenavadei</sub> | **4** | 9 | <sub>Suva Fiji, South Pacific</sub> |
+| 112 | [jumeng](https://github.com/jumeng) <sub>&#64;jumeng</sub> | **4** | 9 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 113 | [Lagilava Paulo](https://github.com/Lagilava) <sub>&#64;Lagilava</sub> | **4** | 8 | <sub>Fiji</sub> |
+| 114 | [Ghost From Heaven](https://github.com/GhostFromHeaven) <sub>&#64;GhostFromHeaven</sub> | **4** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 115 | [OneMan](https://github.com/OneManJS) <sub>&#64;OneManJS</sub> | **4** | 7 | <sub>9858 ,Emelia Rest ,Marcelenepor…</sub> |
+| 116 | [huang yao](https://github.com/huangyao110) <sub>&#64;huangyao110</sub> | **4** | 6 | <sub>Emelia Rest ,Marceleneport ,Ida…</sub> |
+| 117 | [haiwen](https://github.com/iamhaiwen) <sub>&#64;iamhaiwen</sub> | **4** | 6 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 118 | [Darren Chand](https://github.com/Darrenchand) <sub>&#64;Darrenchand</sub> | **4** | 5 | <sub>Fiji</sub> |
 | 119 | [Adrian Keen](https://github.com/i-Adrian-K) <sub>&#64;i-Adrian-K</sub> | **4** | 5 | <sub>Nadi, Fiji</sub> |
 | 120 | [S11066691](https://github.com/mariatamani) <sub>&#64;mariatamani</sub> | **4** | 1 | <sub>Suva, Fiji.</sub> |
 | 121 | [Gaurav Sharma](https://github.com/Angeloftranny) <sub>&#64;Angeloftranny</sub> | **4** | 0 | <sub>Fiji</sub> |
@@ -1670,11 +1670,11 @@
 | Suva | 77 | █▎ | #2 <a href="https://github.com/aryann-7">&#64;aryann-7</a> |
 | TianJin0588 | 22 | ▍ | #180 <a href="https://github.com/lemonylm">&#64;lemonylm</a> |
 | Nadi | 10 | ▏ | #4 <a href="https://github.com/eastwardnew">&#64;eastwardnew</a> |
-| 0589 | 8 | ▏ | #109 <a href="https://github.com/MHao008">&#64;MHao008</a> |
+| 0589 | 8 | ▏ | #108 <a href="https://github.com/MHao008">&#64;MHao008</a> |
 | Emelia Rest | 7 | ▏ | #54 <a href="https://github.com/luis1232005">&#64;luis1232005</a> |
 | Fiji Islands | 7 | ▏ | #63 <a href="https://github.com/zamceaser">&#64;zamceaser</a> |
 | Lautoka | 7 | ▏ | #203 <a href="https://github.com/Avi-Shek007">&#64;Avi-Shek007</a> |
-| Suva Fiji | 6 | ▏ | #112 <a href="https://github.com/amenavadei">&#64;amenavadei</a> |
+| Suva Fiji | 6 | ▏ | #111 <a href="https://github.com/amenavadei">&#64;amenavadei</a> |
 | 0599 | 5 | ▏ | #285 <a href="https://github.com/GoMaL">&#64;GoMaL</a> |
 | Fiji (FJ) | 5 | ▏ | #488 <a href="https://github.com/volshebreekrush">&#64;volshebreekrush</a> |
 | 588 | 4 | ▏ | #43 <a href="https://github.com/heyyyss">&#64;heyyyss</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,249 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 32 in round 1.
+- **Location discovery:** term 18 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

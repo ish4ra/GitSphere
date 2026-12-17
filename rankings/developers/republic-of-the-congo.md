@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -738,8 +738,8 @@
 | 104 | [Béal&#95;NG](https://github.com/bealngoma) <sub>&#64;bealngoma</sub> | **5** | 9 | <sub>Pointe-Noire, Congo</sub> |
 | 105 | [Yassine Ndaye](https://github.com/djasu) <sub>&#64;djasu</sub> | **5** | 9 | <sub>Democratic Republic of Congo</sub> |
 | 106 | [Makdev](https://github.com/makdev95) <sub>&#64;makdev95</sub> | **5** | 7 | <sub>Republic of the Congo</sub> |
-| 107 | [Christ kouka](https://github.com/1blessoff) <sub>&#64;1blessoff</sub> | **5** | 5 | <sub>Pointe-noire, Congo</sub> |
-| 108 | [Arnaud Mez](https://github.com/theunclemez) <sub>&#64;theunclemez</sub> | **5** | 5 | <sub>Pointe Noire (Rep of Congo)</sub> |
+| 107 | [Arnaud Mez](https://github.com/theunclemez) <sub>&#64;theunclemez</sub> | **5** | 5 | <sub>Pointe Noire (Rep of Congo)</sub> |
+| 108 | [Christ Gloire Kouka](https://github.com/1blessoff) <sub>&#64;1blessoff</sub> | **5** | 4 | <sub>Pointe-noire, Congo</sub> |
 | 109 | [Kashindi Pierre](https://github.com/kashindipierre) <sub>&#64;kashindipierre</sub> | **5** | 3 | <sub>Goma, Democratic Republic of Co…</sub> |
 | 110 | [Le Quach](https://github.com/lequach) <sub>&#64;lequach</sub> | **5** | 0 | <sub>Brazzaville, Congo</sub> |
 | 111 | [nathan lopez](https://github.com/nathan-lopez-code) <sub>&#64;nathan-lopez-code</sub> | **4** | 57 | <sub>Congo DR</sub> |
@@ -1507,7 +1507,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 815 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 4 of 46 in round 1.
+- **Location discovery:** term 7 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/jhonatanseminario"><img src="https://avatars.githubusercontent.com/u/146497717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonatanseminario"><b>Jhonatan Seminario</b></a><br><sub>&#64;jhonatanseminario</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">5</td>
 <td><sub>Barranca, Lima</sub></td>
 </tr>
@@ -1247,19 +1247,19 @@
 | 597 | [Flor Tello Sarmiento](https://github.com/FlorTello) <sub>&#64;FlorTello</sub> | **18** | 124 | <sub>Lima Peru</sub> |
 | 598 | [Mariana Navarro](https://github.com/maronare10) <sub>&#64;maronare10</sub> | **18** | 115 | <sub>Peru</sub> |
 | 599 | [Jose guillermo](https://github.com/jguillermo) <sub>&#64;jguillermo</sub> | **18** | 95 | <sub>Peru</sub> |
-| 600 | [Cesar Arroyo](https://github.com/cesar4rroyo) <sub>&#64;cesar4rroyo</sub> | **18** | 90 | <sub>Chiclayo,Peru</sub> |
-| 601 | [Homer López Vidal](https://github.com/napsterh) <sub>&#64;napsterh</sub> | **18** | 90 | <sub>Lima, Peru</sub> |
-| 602 | [VALENTINA MILAGROS CHAMBILLA PERCA](https://github.com/ValentinaCham) <sub>&#64;ValentinaCham</sub> | **18** | 82 | <sub>Peru</sub> |
-| 603 | [Gonzalo Galvez Cortez](https://github.com/Duvet05) <sub>&#64;Duvet05</sub> | **18** | 67 | <sub>Lima, Peru</sub> |
-| 604 | [Valeria Belén Cerpa Salas](https://github.com/vcerpasalas) <sub>&#64;vcerpasalas</sub> | **18** | 66 | <sub>Peru</sub> |
-| 605 | [Alex Mamani](https://github.com/AlexMamani85) <sub>&#64;AlexMamani85</sub> | **18** | 60 | <sub>Arequipa, Peru</sub> |
-| 606 | [Irwing S. Saldaña](https://github.com/irwingss) <sub>&#64;irwingss</sub> | **18** | 58 | <sub>Lima, Peru</sub> |
-| 607 | [Ana Lucia Carhuaz Meneses](https://github.com/Alucia) <sub>&#64;Alucia</sub> | **18** | 49 | <sub>Peru</sub> |
-| 608 | [Jonatan Tisnado](https://github.com/jotisa) <sub>&#64;jotisa</sub> | **18** | 42 | <sub>Lima, Peru, South America</sub> |
-| 609 | [Hairton](https://github.com/EstivenMayhuay) <sub>&#64;EstivenMayhuay</sub> | **18** | 41 | <sub>Lima, Peru</sub> |
-| 610 | [Marytere Benavides](https://github.com/MarytereBenavides) <sub>&#64;MarytereBenavides</sub> | **18** | 40 | <sub>Lima, Peru</sub> |
-| 611 | [gianzk](https://github.com/gianzk) <sub>&#64;gianzk</sub> | **18** | 37 | <sub>Lima ,Peru</sub> |
-| 612 | [Willian](https://github.com/willianuk) <sub>&#64;willianuk</sub> | **18** | 32 | <sub>Peru</sub> |
+| 600 | [Homer López Vidal](https://github.com/napsterh) <sub>&#64;napsterh</sub> | **18** | 90 | <sub>Lima, Peru</sub> |
+| 601 | [VALENTINA MILAGROS CHAMBILLA PERCA](https://github.com/ValentinaCham) <sub>&#64;ValentinaCham</sub> | **18** | 82 | <sub>Peru</sub> |
+| 602 | [Gonzalo Galvez Cortez](https://github.com/Duvet05) <sub>&#64;Duvet05</sub> | **18** | 67 | <sub>Lima, Peru</sub> |
+| 603 | [Valeria Belén Cerpa Salas](https://github.com/vcerpasalas) <sub>&#64;vcerpasalas</sub> | **18** | 66 | <sub>Peru</sub> |
+| 604 | [Alex Mamani](https://github.com/AlexMamani85) <sub>&#64;AlexMamani85</sub> | **18** | 60 | <sub>Arequipa, Peru</sub> |
+| 605 | [Irwing S. Saldaña](https://github.com/irwingss) <sub>&#64;irwingss</sub> | **18** | 58 | <sub>Lima, Peru</sub> |
+| 606 | [Ana Lucia Carhuaz Meneses](https://github.com/Alucia) <sub>&#64;Alucia</sub> | **18** | 49 | <sub>Peru</sub> |
+| 607 | [Jonatan Tisnado](https://github.com/jotisa) <sub>&#64;jotisa</sub> | **18** | 42 | <sub>Lima, Peru, South America</sub> |
+| 608 | [Hairton](https://github.com/EstivenMayhuay) <sub>&#64;EstivenMayhuay</sub> | **18** | 41 | <sub>Lima, Peru</sub> |
+| 609 | [Marytere Benavides](https://github.com/MarytereBenavides) <sub>&#64;MarytereBenavides</sub> | **18** | 40 | <sub>Lima, Peru</sub> |
+| 610 | [gianzk](https://github.com/gianzk) <sub>&#64;gianzk</sub> | **18** | 37 | <sub>Lima ,Peru</sub> |
+| 611 | [Willian](https://github.com/willianuk) <sub>&#64;willianuk</sub> | **18** | 32 | <sub>Peru</sub> |
+| 612 | [Cesar Arroyo](https://github.com/cesar4rroyo) <sub>&#64;cesar4rroyo</sub> | **18** | 29 | <sub>Chiclayo,Peru</sub> |
 | 613 | [Javielis](https://github.com/javielis) <sub>&#64;javielis</sub> | **18** | 26 | <sub>peru,lima</sub> |
 | 614 | [Raico Acosta](https://github.com/raicoacosta) <sub>&#64;raicoacosta</sub> | **18** | 21 | <sub>Peru</sub> |
 | 615 | [Paula Paredes](https://github.com/paula113) <sub>&#64;paula113</sub> | **18** | 19 | <sub>Peru</sub> |

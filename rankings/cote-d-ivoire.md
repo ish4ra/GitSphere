@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,66 +339,66 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/momostifler96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momostifler96/omarchy-cleaner"><b>momostifler96/omarchy-cleaner</b></a><br><sub>Find and reclaim disk space on Omarchy: caches, pacman cache, logs, crash dumps, trash, dev caches, Docker leftovers, l…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/sidikfaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidikfaha/nestjs-paginate-mongo"><b>sidikfaha/nestjs-paginate-mongo</b></a><br><sub>A simple and fast way to paginate your mongoose query results on Nestjs</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/gabeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabeta/lara-pnn"><b>gabeta/lara-pnn</b></a><br><sub>Lara-pnn is a laravel package which allows you to format your phone number in the new Ivorian format (change from 8 dig…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/horizom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horizom/var-dumper"><b>horizom/var-dumper</b></a><br><sub>A better alternative to print&#95;r / var&#95;dump</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/inputstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputstudio/nuxt3-starter"><b>inputstudio/nuxt3-starter</b></a><br><sub>Starter template for Nuxt 3 (Nuxt 4 ready)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Tostenn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tostenn/TechCard"><b>Tostenn/TechCard</b></a><br><sub>Affichez votre identité tech avec élégance.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/mb-portfolio"><b>Bleu-Yves-Sopoude/mb-portfolio</b></a><br><sub>My portfolio website that show my technical Skills. Technologies used: HTML - CSS - JavaScript</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/ToDoList"><b>Bleu-Yves-Sopoude/ToDoList</b></a><br><sub>A to-do list is a simple and effective tool used for organizing and prioritizing tasks and activities that need to be c…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/dmbJack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmbJack/Wave-apps-clone"><b>dmbJack/Wave-apps-clone</b></a><br><sub>Wave Money apps clone</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/django-tinymce4-lite"><b>guindosaros/django-tinymce4-lite</b></a><br><sub>installation de tinymce4 django</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -479,84 +479,84 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/momostifler96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momostifler96/omarchy-cleaner"><b>momostifler96/omarchy-cleaner</b></a><br><sub>Find and reclaim disk space on Omarchy: caches, pacman cache, logs, crash dumps, trash, dev caches, Docker leftovers, l…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/sovmulax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sovmulax/Django-PostGres-Docker"><b>sovmulax/Django-PostGres-Docker</b></a><br><sub>Don&#39;t forget stars ⭐</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/toukea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toukea/android-sqlite-access"><b>toukea/android-sqlite-access</b></a><br><sub>android Library to help SQLite db query and Management using a easy and sweet query builder.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/baudoliver7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudoliver7/lightweight-db"><b>baudoliver7/lightweight-db</b></a><br><sub>Databases for fast uses in Java</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/AwesomeB-es6"><b>Bleu-Yves-Sopoude/AwesomeB-es6</b></a><br><sub>Add awesome books&quot; typically refers to the act of including or incorporating exceptional books into a reading list, col…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/first-capstone"><b>Bleu-Yves-Sopoude/first-capstone</b></a><br><sub>This project is the capstone project a created after the first Microverse module, it is about FEMUA, one of the big mus…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/admin"><b>guindosaros/admin</b></a><br><sub>customer admin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/api"><b>guindosaros/api</b></a><br><sub>exo1</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/botnike"><b>guindosaros/botnike</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/Cron"><b>guindosaros/Cron</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/Crontrab"><b>guindosaros/Crontrab</b></a><br><sub>Impletementation de Contrab dans Un project django</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/db"><b>guindosaros/db</b></a><br><sub>db</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/django-tinymce4-lite"><b>guindosaros/django-tinymce4-lite</b></a><br><sub>installation de tinymce4 django</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 21 | ████████ | 744 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 21 | ████████ | 743 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | TypeScript | 13 | █████ | 264 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
 | JavaScript | 11 | ████▎ | 467 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | Python | 8 | ███ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
@@ -747,7 +747,7 @@
 | C | 2 | ▊ | 215 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | Kotlin | 2 | ▊ | 51 | #18 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | Jupyter Notebook | 2 | ▊ | 43 | #19 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
-| Shell | 2 | ▊ | 19 | #29 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
+| Shell | 2 | ▊ | 20 | #29 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
 | C++ | 1 | ▍ | 9 | #43 <a href="https://github.com/sanayasfp/WirelessAudioStream">sanayasfp/WirelessAudioStream</a> |
 | Blade | 1 | ▍ | 7 | #63 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |
 | PowerShell | 1 | ▍ | 7 | #60 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 151 in round 1.
+- **Location discovery:** term 12 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

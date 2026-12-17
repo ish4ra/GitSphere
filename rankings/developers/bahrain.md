@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,19 +735,19 @@
 | 101 | [Zain Mayoof](https://github.com/ZainMayoof) <sub>&#64;ZainMayoof</sub> | **11** | 19 | <sub>Bahrain</sub> |
 | 102 | [Abdulla Madan](https://github.com/Amadan04) <sub>&#64;Amadan04</sub> | **11** | 16 | <sub>Bahrain</sub> |
 | 103 | [Nayef](https://github.com/coronas2k) <sub>&#64;coronas2k</sub> | **11** | 14 | <sub>Bahrain</sub> |
-| 104 | [Mohamed Redha Abdulla](https://github.com/mohaabdulla) <sub>&#64;mohaabdulla</sub> | **11** | 9 | <sub>Bahrain</sub> |
-| 105 | [Najim](https://github.com/NajimAlfutini) <sub>&#64;NajimAlfutini</sub> | **11** | 9 | <sub>Bahrain</sub> |
-| 106 | [Jaffar Abdulameer Jaffar Zaid](https://github.com/jaffarzaid) <sub>&#64;jaffarzaid</sub> | **11** | 7 | <sub>Bahrain</sub> |
-| 107 | [Maryam Alshaikh](https://github.com/mimalshaikh) <sub>&#64;mimalshaikh</sub> | **11** | 4 | <sub>Bahrain</sub> |
-| 108 | [Pranav Abraham Mathews](https://github.com/pranavAbe) <sub>&#64;pranavAbe</sub> | **11** | 4 | <sub>Bahrain</sub> |
-| 109 | [Maryam Mohammed](https://github.com/Myalebrhym) <sub>&#64;Myalebrhym</sub> | **11** | 2 | <sub>Bahrain</sub> |
-| 110 | [Ahmed Naser](https://github.com/a7md0) <sub>&#64;a7md0</sub> | **10** | 45 | <sub>Bahrain</sub> |
-| 111 | [Abdallah Elbohy](https://github.com/abdo96) <sub>&#64;abdo96</sub> | **10** | 43 | <sub>Bahrain</sub> |
-| 112 | [Yousif Elhassan](https://github.com/JoEz89) <sub>&#64;JoEz89</sub> | **10** | 35 | <sub>Bahrain</sub> |
-| 113 | [Ben Geo Abraham](https://github.com/Ben-geo) <sub>&#64;Ben-geo</sub> | **10** | 28 | <sub>Bahrain</sub> |
-| 114 | [Sayed Murtadha Ahmed](https://github.com/sayedMurtadha) <sub>&#64;sayedMurtadha</sub> | **10** | 18 | <sub>Bahrain</sub> |
-| 115 | [Jamie Gracie](https://github.com/Kingy) <sub>&#64;Kingy</sub> | **10** | 16 | <sub>Bahrain</sub> |
-| 116 | [نواف الرميحي](https://github.com/nawafalrumaihi) <sub>&#64;nawafalrumaihi</sub> | **10** | 12 | <sub>Manama, Bahrain</sub> |
+| 104 | [نواف الرميحي](https://github.com/nawafalrumaihi) <sub>&#64;nawafalrumaihi</sub> | **11** | 12 | <sub>Manama, Bahrain</sub> |
+| 105 | [Mohamed Redha Abdulla](https://github.com/mohaabdulla) <sub>&#64;mohaabdulla</sub> | **11** | 9 | <sub>Bahrain</sub> |
+| 106 | [Najim](https://github.com/NajimAlfutini) <sub>&#64;NajimAlfutini</sub> | **11** | 9 | <sub>Bahrain</sub> |
+| 107 | [Jaffar Abdulameer Jaffar Zaid](https://github.com/jaffarzaid) <sub>&#64;jaffarzaid</sub> | **11** | 7 | <sub>Bahrain</sub> |
+| 108 | [Maryam Alshaikh](https://github.com/mimalshaikh) <sub>&#64;mimalshaikh</sub> | **11** | 4 | <sub>Bahrain</sub> |
+| 109 | [Pranav Abraham Mathews](https://github.com/pranavAbe) <sub>&#64;pranavAbe</sub> | **11** | 4 | <sub>Bahrain</sub> |
+| 110 | [Maryam Mohammed](https://github.com/Myalebrhym) <sub>&#64;Myalebrhym</sub> | **11** | 2 | <sub>Bahrain</sub> |
+| 111 | [Ahmed Naser](https://github.com/a7md0) <sub>&#64;a7md0</sub> | **10** | 45 | <sub>Bahrain</sub> |
+| 112 | [Abdallah Elbohy](https://github.com/abdo96) <sub>&#64;abdo96</sub> | **10** | 43 | <sub>Bahrain</sub> |
+| 113 | [Yousif Elhassan](https://github.com/JoEz89) <sub>&#64;JoEz89</sub> | **10** | 35 | <sub>Bahrain</sub> |
+| 114 | [Ben Geo Abraham](https://github.com/Ben-geo) <sub>&#64;Ben-geo</sub> | **10** | 28 | <sub>Bahrain</sub> |
+| 115 | [Sayed Murtadha Ahmed](https://github.com/sayedMurtadha) <sub>&#64;sayedMurtadha</sub> | **10** | 18 | <sub>Bahrain</sub> |
+| 116 | [Jamie Gracie](https://github.com/Kingy) <sub>&#64;Kingy</sub> | **10** | 16 | <sub>Bahrain</sub> |
 | 117 | [Amna Bubshait](https://github.com/amnabubshait) <sub>&#64;amnabubshait</sub> | **10** | 9 | <sub>Bahrain</sub> |
 | 118 | [Yusuf Mohamed](https://github.com/SilentYsf) <sub>&#64;SilentYsf</sub> | **10** | 7 | <sub>Bahrain</sub> |
 | 119 | [Norain Almajed](https://github.com/NorainAlmajed) <sub>&#64;NorainAlmajed</sub> | **10** | 5 | <sub>Bahrain</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,302 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 6 of 18 in round 1.
+- **Location discovery:** term 9 of 18 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

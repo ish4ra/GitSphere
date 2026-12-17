@@ -48,7 +48,7 @@
   {"rank":39,"id":"U_kgDOBg5jdA","login":"pyleglise","name":"Pierre-Yves Léglise","url":"https://github.com/pyleglise","avatarUrl":"https://avatars.githubusercontent.com/u/101606260?s=80&v=4","followers":2,"publicRepos":18,"location":"Schoelcher, Martinique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":40,"id":"U_kgDOD0qe1w","login":"Jb-Analytics","name":"Célia JEAN-BART","url":"https://github.com/Jb-Analytics","avatarUrl":"https://avatars.githubusercontent.com/u/256548567?s=80&v=4","followers":2,"publicRepos":17,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":41,"id":"MDQ6VXNlcjU0OTQyNjg2","login":"Chad0ps","name":"Chad","url":"https://github.com/Chad0ps","avatarUrl":"https://avatars.githubusercontent.com/u/54942686?s=80&v=4","followers":2,"publicRepos":14,"location":"Fort-de-France","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
-  {"rank":42,"id":"U_kgDOCPnzFw","login":"MaslowCorporation","name":"MaslowCorporation","url":"https://github.com/MaslowCorporation","avatarUrl":"https://avatars.githubusercontent.com/u/150598423?s=80&v=4","followers":2,"publicRepos":11,"location":"Fort De France, Martinique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":42,"id":"U_kgDOCPnzFw","login":"MaslowCorporation","name":"MaslowCorporation","url":"https://github.com/MaslowCorporation","avatarUrl":"https://avatars.githubusercontent.com/u/150598423?s=80&v=4","followers":2,"publicRepos":11,"location":"Fort De France, Martinique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":43,"id":"MDQ6VXNlcjMwODEyOTk1","login":"barbaracoding","name":"Barbara","url":"https://github.com/barbaracoding","avatarUrl":"https://avatars.githubusercontent.com/u/30812995?s=80&v=4","followers":2,"publicRepos":4,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":44,"id":"MDQ6VXNlcjEyMjQ5ODU5","login":"rico97232","name":"Eric CRISPIN","url":"https://github.com/rico97232","avatarUrl":"https://avatars.githubusercontent.com/u/12249859?s=80&v=4","followers":2,"publicRepos":4,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":45,"id":"MDQ6VXNlcjgxNTkwMjMw","login":"TrakkeDev","name":"Mathieu BRIVAL--CALIXTE","url":"https://github.com/TrakkeDev","avatarUrl":"https://avatars.githubusercontent.com/u/81590230?s=80&v=4","followers":2,"publicRepos":4,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -188,8 +188,8 @@
   {"rank":179,"id":"U_kgDOBr9wtg","login":"synephub","name":"SynepHub","url":"https://github.com/synephub","avatarUrl":"https://avatars.githubusercontent.com/u/113209526?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":180,"id":"U_kgDOEmRNWQ","login":"vduchamp","name":"Valentin DUCHAMP","url":"https://github.com/vduchamp","avatarUrl":"https://avatars.githubusercontent.com/u/308563289?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "ddee48d9fc3c8562",
-"updatedAt": "2026-12-17T09:10:53.337Z",
+"contentHash": "2b5f8a0821743ca6",
+"updatedAt": "2026-12-17T14:55:45.047Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T09:10:53.337Z"
+"generatedAt": "2026-12-17T14:55:45.047Z"
 }

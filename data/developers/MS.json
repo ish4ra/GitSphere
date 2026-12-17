@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":20,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":8,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc5NzA0MzAy","login":"m3f157O","name":"m3f157O","url":"https://github.com/m3f157O","avatarUrl":"https://avatars.githubusercontent.com/u/79704302?s=80&v=4","followers":17,"publicRepos":26,"location":"Hell's gate","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
-  {"rank":2,"id":"MDQ6VXNlcjEyMDUwMjY=","login":"manishval","name":null,"url":"https://github.com/manishval","avatarUrl":"https://avatars.githubusercontent.com/u/1205026?s=80&v=4","followers":14,"publicRepos":33,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":2,"id":"MDQ6VXNlcjEyMDUwMjY=","login":"manishval","name":null,"url":"https://github.com/manishval","avatarUrl":"https://avatars.githubusercontent.com/u/1205026?s=80&v=4","followers":14,"publicRepos":33,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":3,"id":"MDQ6VXNlcjE1Njg1Mzc2","login":"MagicStarTrace","name":"Magic","url":"https://github.com/MagicStarTrace","avatarUrl":"https://avatars.githubusercontent.com/u/15685376?s=80&v=4","followers":6,"publicRepos":22,"location":"0008 ,Mayer Pike ,Port Lesaborough ,Arkansas ,Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"U_kgDOCaYzdQ","login":"gtgbr6t","name":"William Smith","url":"https://github.com/gtgbr6t","avatarUrl":"https://avatars.githubusercontent.com/u/161887093?s=80&v=4","followers":4,"publicRepos":15,"location":"Sheliatown, Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":5,"id":"U_kgDOCJLhXA","login":"holat6","name":"Norma Green","url":"https://github.com/holat6","avatarUrl":"https://avatars.githubusercontent.com/u/143843676?s=80&v=4","followers":4,"publicRepos":15,"location":"Port Jonathan, Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -28,8 +28,8 @@
   {"rank":19,"id":"U_kgDOC0g4wQ","login":"Plata-ui","name":"Plata","url":"https://github.com/Plata-ui","avatarUrl":"https://avatars.githubusercontent.com/u/189282497?s=80&v=4","followers":0,"publicRepos":0,"location":"Carrer Verge de Montserrat, 8","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":20,"id":"MDQ6VXNlcjI4OTk3MTY5","login":"schiller89159","name":"Pietro Schiller","url":"https://github.com/schiller89159","avatarUrl":"https://avatars.githubusercontent.com/u/28997169?s=80&v=4","followers":0,"publicRepos":0,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "3bf1ed088c9b5908",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "c435a598238518ba",
+"updatedAt": "2026-12-17T14:55:45.047Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T14:55:45.047Z"
 }

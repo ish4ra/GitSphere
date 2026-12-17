@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jadijadi"><img src="https://avatars.githubusercontent.com/u/1290639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadijadi"><b>Jadi</b></a><br><sub>&#64;jadijadi</sub></td>
-<td align="right"><b>25,516</b></td>
+<td align="right"><b>25,519</b></td>
 <td align="right">123</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Xe"><img src="https://avatars.githubusercontent.com/u/529003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xe"><b>Xe Iaso</b></a><br><sub>&#64;Xe</sub></td>
-<td align="right"><b>4,295</b></td>
+<td align="right"><b>4,296</b></td>
 <td align="right">252</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/vsavkin"><img src="https://avatars.githubusercontent.com/u/35996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsavkin"><b>Victor Savkin</b></a><br><sub>&#64;vsavkin</sub></td>
-<td align="right"><b>2,574</b></td>
+<td align="right"><b>2,575</b></td>
 <td align="right">164</td>
 <td><sub>Toronto</sub></td>
 </tr>
@@ -954,7 +954,7 @@
 | 312 | [Forest Anderson](https://github.com/AngelOnFira) <sub>&#64;AngelOnFira</sub> | **681** | 309 | <sub>Ottawa</sub> |
 | 313 | [Luan Nico](https://github.com/luanpotter) <sub>&#64;luanpotter</sub> | **679** | 198 | <sub>Canada</sub> |
 | 314 | [Dimitri Walters](https://github.com/dimitriwalters) <sub>&#64;dimitriwalters</sub> | **679** | 95 | <sub>Waterloo, ON, Canada</sub> |
-| 315 | [CaiCai](https://github.com/hi-caicai) <sub>&#64;hi-caicai</sub> | **675** | 7 | <sub>Canada</sub> |
+| 315 | [CaiCai](https://github.com/hi-caicai) <sub>&#64;hi-caicai</sub> | **674** | 7 | <sub>Canada</sub> |
 | 316 | [Jeremiah Senkpiel](https://github.com/Fishrock123) <sub>&#64;Fishrock123</sub> | **673** | 211 | <sub>North Okanagan, BC</sub> |
 | 317 | [Alex Suraci](https://github.com/vito) <sub>&#64;vito</sub> | **672** | 290 | <sub>Toronto, ON</sub> |
 | 318 | [ujihisa](https://github.com/ujihisa) <sub>&#64;ujihisa</sub> | **670** | 406 | <sub>Vancouver, Canada</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,916 attributed developers are tracked; the cutoff is 256 followers.
+- Organizations are excluded. 1,927 attributed developers are tracked; the cutoff is 256 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

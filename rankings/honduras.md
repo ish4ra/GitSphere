@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/notasnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notasnek/roblox-autojoiner"><b>notasnek/roblox-autojoiner</b></a><br><sub>Roblox AutoJoiner for Chilli Notify&#39;s (Steal a Brainrot)</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | C# | 22 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
-| Python | 11 | ████ | 300 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
+| Python | 11 | ████ | 301 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
 | TypeScript | 10 | ███▋ | 1.5k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
 | JavaScript | 9 | ███▎ | 115 | #22 <a href="https://github.com/eliac-d/kirito-Bot-MD">eliac-d/kirito-Bot-MD</a> |
 | No language detected | 8 | ██▉ | 179 | #15 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |

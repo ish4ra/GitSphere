@@ -9,9 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **166,880** developers ranked
+**250** countries and territories · **166,881** developers ranked
 
-<sub>🟢 93 published · 🟡 157 provisional</sub>
+<sub>🟢 94 published · 🟡 156 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 12 published · 🟡 47 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 13 published · 🟡 46 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -73,13 +73,13 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 8.8k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 1,000 | 8.5k | <sub>&#64;malgamves · 436</sub> |
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 1,000 | 8.1k | <sub>&#64;DandelionSprout · 455</sub> |
-| 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.2k | <sub>&#64;Mardo-k12 · 697</sub> |
-| 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 442 | 7.1k | <sub>&#64;Shipow · 900</sub> |
+| 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.2k | <sub>&#64;Mardo-k12 · 698</sub> |
+| 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 443 | 7.1k | <sub>&#64;Shipow · 900</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 722</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟡 1,000 | 5.7k | <sub>&#64;sealsoro · 435</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.0k | <sub>&#64;Langageneo · 398</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟡 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
-| 29 | 🇱🇾 [Libya](./libya.md) | 🟡 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 226</sub> |
+| 29 | 🇱🇾 [Libya](./libya.md) | 🟡 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 228</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 387 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 824 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 774 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
@@ -107,7 +107,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 54 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 8 | 100 | <sub>&#64;LixvYang · 89</sub> |
 | 55 | 🇾🇹 [Mayotte](./mayotte.md) | 🟡 66 | 99 | <sub>&#64;beeraw · 34</sub> |
 | 56 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 37 | 97 | <sub>&#64;Gabegi · 27</sub> |
-| 57 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟡 22 | 59 | <sub>&#64;suzuya1331 · 29</sub> |
+| 57 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 22 | 59 | <sub>&#64;suzuya1331 · 29</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟡 53 | 35 | <sub>&#64;linkhousni · 8</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 27 | 28 | <sub>&#64;afatinong · 8</sub> |
 
@@ -222,7 +222,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 272 | 1.3k | <sub>&#64;miohtama · 572</sub> |
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 633</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 149 | 1.0k | <sub>&#64;damieng · 776</sub> |
-| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 383 | 952 | <sub>&#64;aplatoff · 132</sub> |
+| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 383 | 951 | <sub>&#64;aplatoff · 131</sub> |
 | 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 694 | <sub>&#64;kruseio · 189</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 129 | 578 | <sub>&#64;agustingianni · 219</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 61 | 366 | <sub>&#64;PrinsFrank · 108</sub> |

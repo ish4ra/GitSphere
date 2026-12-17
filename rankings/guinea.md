@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;624 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Jupyter&nbsp;Notebook &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;625 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Jupyter&nbsp;Notebook &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
 
 </div>
 
@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT"><b>NoxCoreDev/NOXFREEMINIBOT</b></a><br><sub>Open-source WhatsApp multi-device bot built with Node.js and Baileys, with pairing-code setup, MongoDB-backed sessions,…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">96</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/sitatec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitatec/firebase_database_mocks"><b>sitatec/firebase&#95;database&#95;mocks</b></a><br><sub>A testing library for firebase realtime database with dart/flutter.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT"><b>NoxCoreDev/NOXFREEMINIBOT</b></a><br><sub>Open-source WhatsApp multi-device bot built with Node.js and Baileys, with pairing-code setup, MongoDB-backed sessions,…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">92</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Jupyter Notebook | 15 | ████████ | 84 | #6 <a href="https://github.com/camara94/natural-language-processing-tensorflow">camara94/natural-language-processing-te…</a> |
-| JavaScript | 13 | ██████▉ | 50 | #10 <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT">NoxCoreDev/NOXFREEMINIBOT</a> |
+| JavaScript | 13 | ██████▉ | 51 | #9 <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT">NoxCoreDev/NOXFREEMINIBOT</a> |
 | Dart | 12 | ██████▍ | 146 | #1 <a href="https://github.com/sitatec/Taluxi-Open-Source">sitatec/Taluxi-Open-Source</a> |
 | Python | 11 | █████▉ | 69 | #3 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
 | Java | 9 | ████▊ | 46 | #13 <a href="https://github.com/sitatec/RealEstateManager">sitatec/RealEstateManager</a> |

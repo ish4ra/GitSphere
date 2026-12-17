@@ -5,7 +5,7 @@
 "country": {"code":"ET","name":"Ethiopia","slug":"ethiopia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":56,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":56,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMIFhhg","name":"sql-studio","nameWithOwner":"frectonz/sql-studio","url":"https://github.com/frectonz/sql-studio","description":"SQL Database Explorer [SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server]","stars":3699,"forks":134,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2024-06-11T18:32:36Z","pushedAt":"2026-11-14T09:25:37Z","archived":false,"owner":{"login":"frectonz","name":"Fraol Lemecha","type":"User","url":"https://github.com/frectonz","location":"Ethiopia, Addis Abeba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNzk0ODc0ODg=","name":"Flutter-Story-App-UI","nameWithOwner":"devefy/Flutter-Story-App-UI","url":"https://github.com/devefy/Flutter-Story-App-UI","description":null,"stars":953,"forks":318,"primaryLanguage":"Dart","license":null,"createdAt":"2019-04-04T11:51:19Z","pushedAt":"2020-10-01T16:13:33Z","archived":false,"owner":{"login":"devefy","name":"Abdulkerim Hamid","type":"User","url":"https://github.com/devefy","location":"Ethiopia, Adama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOOpudZQ","name":"Manjaro-Linux-OS-installation-","nameWithOwner":"nibmangit/Manjaro-Linux-OS-installation-","url":"https://github.com/nibmangit/Manjaro-Linux-OS-installation-","description":null,"stars":56,"forks":0,"primaryLanguage":"C","license":null,"createdAt":"2025-05-14T06:31:57Z","pushedAt":"2025-05-14T06:40:54Z","archived":false,"owner":{"login":"nibmangit","name":"Nibretu Mengaw","type":"User","url":"https://github.com/nibmangit","location":"Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOOpJ39A","name":"Zorin-OS","nameWithOwner":"yonassera/Zorin-OS","url":"https://github.com/yonassera/Zorin-OS","description":"This repository provides the installation step, system call implementation and other info about Zorin OS.","stars":56,"forks":0,"primaryLanguage":"C++","license":null,"createdAt":"2025-05-13T08:44:28Z","pushedAt":"2025-05-13T08:54:49Z","archived":false,"owner":{"login":"yonassera","name":"Yonas Sera","type":"User","url":"https://github.com/yonassera","location":"Ethiopia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "3ed9ae3905bb5f73",
-"updatedAt": "2026-12-17T10:29:48.156Z",
+"contentHash": "0bb17a50bb9ec476",
+"updatedAt": "2026-12-17T14:55:45.047Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T10:29:48.156Z"
+"generatedAt": "2026-12-17T14:55:45.047Z"
 }

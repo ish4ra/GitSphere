@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AmanAyoub"><img src="https://avatars.githubusercontent.com/u/130241234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanAyoub"><b>Aman Ayoub</b></a><br><sub>&#64;AmanAyoub</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">28</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/ahmadullahmukhlis"><img src="https://avatars.githubusercontent.com/u/112787367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadullahmukhlis"><b>Ahmadullah Mukhlis</b></a><br><sub>&#64;ahmadullahmukhlis</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">30</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/Zainab1sadat"><img src="https://avatars.githubusercontent.com/u/108454594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zainab1sadat"><b>Zainab Sadat</b></a><br><sub>&#64;Zainab1sadat</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">23</td>
 <td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/esnz"><img src="https://avatars.githubusercontent.com/u/25284536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esnz"><b>Ehsan Azizi</b></a><br><sub>&#64;esnz</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">11</td>
 <td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/devpro0313"><img src="https://avatars.githubusercontent.com/u/172163517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devpro0313"><b>Dev pro</b></a><br><sub>&#64;devpro0313</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">1</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/EhsanEhrari"><img src="https://avatars.githubusercontent.com/u/14053575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EhsanEhrari"><b>Mohammad Ehsan Ehrari</b></a><br><sub>&#64;EhsanEhrari</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">84</td>
 <td><sub>Herat Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/ahmadullahmukhlis"><img src="https://avatars.githubusercontent.com/u/112787367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadullahmukhlis"><b>Ahmadullah Mukhlis</b></a><br><sub>&#64;ahmadullahmukhlis</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">30</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 </tbody>
 </table>

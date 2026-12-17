@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -803,19 +803,19 @@
 | 169 | [Renato Marinho](https://github.com/renatomarinho) <sub>&#64;renatomarinho</sub> | **239** | 10 | <sub>Portugal</sub> |
 | 170 | [Miguel Palhas](https://github.com/naps62) <sub>&#64;naps62</sub> | **238** | 243 | <sub>Braga, Portugal</sub> |
 | 171 | [Rodrigo Castro](https://github.com/NotZeetaa) <sub>&#64;NotZeetaa</sub> | **238** | 143 | <sub>Portugal</sub> |
-| 172 | [Bruno Gaspar](https://github.com/brunogaspar) <sub>&#64;brunogaspar</sub> | **236** | 5 | <sub>Aveiro, Portugal</sub> |
-| 173 | [Douglas Ramalho Motta](https://github.com/douglasramalho) <sub>&#64;douglasramalho</sub> | **235** | 63 | <sub>Porto - Portugal</sub> |
+| 172 | [Douglas Ramalho Motta](https://github.com/douglasramalho) <sub>&#64;douglasramalho</sub> | **235** | 63 | <sub>Porto - Portugal</sub> |
+| 173 | [Bruno Gaspar](https://github.com/brunogaspar) <sub>&#64;brunogaspar</sub> | **234** | 5 | <sub>Aveiro, Portugal</sub> |
 | 174 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **233** | 177 | <sub>Vila Real, Portugal</sub> |
 | 175 | [Fabio Pagoti](https://github.com/fabiopagoti) <sub>&#64;fabiopagoti</sub> | **227** | 158 | <sub>Portugal</sub> |
 | 176 | [Bruno Bernardino](https://github.com/BrunoBernardino) <sub>&#64;BrunoBernardino</sub> | **227** | 59 | <sub>Porto, Portugal</sub> |
 | 177 | [Pedro Minatel](https://github.com/pedrominatel) <sub>&#64;pedrominatel</sub> | **226** | 137 | <sub>Portugal</sub> |
 | 178 | [Alexandre Beslic](https://github.com/abronan) <sub>&#64;abronan</sub> | **226** | 62 | <sub>Lisbon, Portugal</sub> |
-| 179 | [Jordan Zimmerman](https://github.com/Randgalt) <sub>&#64;Randgalt</sub> | **224** | 84 | <sub>Azeitão, Portugal</sub> |
+| 179 | [Jordan Zimmerman](https://github.com/Randgalt) <sub>&#64;Randgalt</sub> | **225** | 84 | <sub>Azeitão, Portugal</sub> |
 | 180 | [André Freire Ferreira](https://github.com/anfreire) <sub>&#64;anfreire</sub> | **224** | 21 | <sub>Portugal</sub> |
 | 181 | [Bruno Vieira](https://github.com/bmpvieira) <sub>&#64;bmpvieira</sub> | **222** | 87 | <sub>Portugal</sub> |
 | 182 | [Pamela Rondina](https://github.com/PamelaRondina) <sub>&#64;PamelaRondina</sub> | **222** | 22 | <sub>Lisbon, Portugal</sub> |
 | 183 | [Guillermo Musumeci](https://github.com/guillermo-musumeci) <sub>&#64;guillermo-musumeci</sub> | **221** | 107 | <sub>Lisboa, Portugal</sub> |
-| 184 | [Marcio Vale](https://github.com/marciocamello) <sub>&#64;marciocamello</sub> | **219** | 206 | <sub>Portugal</sub> |
+| 184 | [Marcio Vale](https://github.com/marciocamello) <sub>&#64;marciocamello</sub> | **219** | 207 | <sub>Portugal</sub> |
 | 185 | [Francisco](https://github.com/fbaiodias) <sub>&#64;fbaiodias</sub> | **219** | 104 | <sub>Ericeira, Portugal</sub> |
 | 186 | [Sérgio Ramos](https://github.com/sergioramos) <sub>&#64;sergioramos</sub> | **218** | 126 | <sub>Leiria, Portugal</sub> |
 | 187 | [João Antunes](https://github.com/joaofbantunes) <sub>&#64;joaofbantunes</sub> | **217** | 92 | <sub>Cascais, Portugal</sub> |
@@ -858,7 +858,7 @@
 | 224 | [Luís Bastião Silva](https://github.com/bastiao) <sub>&#64;bastiao</sub> | **188** | 76 | <sub>Aveiro, Portugal</sub> |
 | 225 | [Tiago Conceição](https://github.com/sn4k3) <sub>&#64;sn4k3</sub> | **188** | 53 | <sub>Portugal</sub> |
 | 226 | [Diogo Resende](https://github.com/dresende) <sub>&#64;dresende</sub> | **187** | 91 | <sub>Aveiro, PT</sub> |
-| 227 | [Gonçalo Mendes Cabrita](https://github.com/gmcabrita) <sub>&#64;gmcabrita</sub> | **187** | 58 | <sub>Portugal</sub> |
+| 227 | [Gonçalo Mendes Cabrita](https://github.com/gmcabrita) <sub>&#64;gmcabrita</sub> | **185** | 58 | <sub>Portugal</sub> |
 | 228 | [Lucas Vilas-Bôas](https://github.com/lucoiso) <sub>&#64;lucoiso</sub> | **185** | 32 | <sub>Porto, Portugal</sub> |
 | 229 | [Nuno Lopes](https://github.com/nunoplopes) <sub>&#64;nunoplopes</sub> | **185** | 11 | <sub>Lisbon, Portugal</sub> |
 | 230 | [Ademílson Tonato](https://github.com/ftonato) <sub>&#64;ftonato</sub> | **183** | 241 | <sub>Lisbon, Portugal</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -933,23 +933,23 @@
 | 291 | [Timur Dautov](https://github.com/tmdautov) <sub>&#64;tmdautov</sub> | **30** | 56 | <sub>Almaty, Kazakhstan</sub> |
 | 292 | [Almas Zaurbekov](https://github.com/almaszaurbekov) <sub>&#64;almaszaurbekov</sub> | **30** | 48 | <sub>Kazakhstan, Almaty</sub> |
 | 293 | [Vadim](https://github.com/vadimvalov) <sub>&#64;vadimvalov</sub> | **30** | 24 | <sub>Kazakhstan, Almaty</sub> |
-| 294 | [Alen Sultanov](https://github.com/MisterAlenExe) <sub>&#64;MisterAlenExe</sub> | **30** | 17 | <sub>Astana, Kazakhstan</sub> |
-| 295 | [Meiirlan Suiirkhanov](https://github.com/meyrlan) <sub>&#64;meyrlan</sub> | **30** | 12 | <sub>Kazakhstan, Zhanaozen</sub> |
-| 296 | [Efrem Sarmazov](https://github.com/MoodyReaper) <sub>&#64;MoodyReaper</sub> | **30** | 8 | <sub>Kazakhstan, Almaty</sub> |
-| 297 | [Adlet Rymbekov](https://github.com/rymbekov) <sub>&#64;rymbekov</sub> | **30** | 8 | <sub>Astana, Kazakhstan</sub> |
-| 298 | [AnmiTaliDev](https://github.com/AnmiTaliDev) <sub>&#64;AnmiTaliDev</sub> | **29** | 334 | <sub>Kazakhstan</sub> |
-| 299 | [ra312](https://github.com/ra312) <sub>&#64;ra312</sub> | **29** | 134 | <sub>Kazakhstan</sub> |
-| 300 | [Petr Filippov](https://github.com/ptflp) <sub>&#64;ptflp</sub> | **29** | 110 | <sub>Almaty, Kazakhstan</sub> |
-| 301 | [Aidar Maratbekov](https://github.com/maratbekovaidar) <sub>&#64;maratbekovaidar</sub> | **29** | 77 | <sub>Kazakhstan Astana</sub> |
-| 302 | [Daniyar](https://github.com/luckytiger1) <sub>&#64;luckytiger1</sub> | **29** | 59 | <sub>Astana, Kazakhstan</sub> |
-| 303 | [Vlad](https://github.com/vladkalyuzhny) <sub>&#64;vladkalyuzhny</sub> | **29** | 55 | <sub>Kazakhstan</sub> |
-| 304 | [Loot Nurakhmetov](https://github.com/Lootjs) <sub>&#64;Lootjs</sub> | **29** | 47 | <sub>Kazakhstan, Almaty</sub> |
-| 305 | [Nursultan Zhantuar](https://github.com/n-n06) <sub>&#64;n-n06</sub> | **29** | 34 | <sub>Almaty, Kazakhstan</sub> |
-| 306 | [Khangeldy](https://github.com/Khangeldy) <sub>&#64;Khangeldy</sub> | **29** | 30 | <sub>Kazakhstan, Almaty</sub> |
-| 307 | [Vitaliy Volynskiy](https://github.com/vitalyavolyn) <sub>&#64;vitalyavolyn</sub> | **29** | 30 | <sub>Kazakhstan, Astana</sub> |
-| 308 | [Yerden Zhumabekov](https://github.com/yerden) <sub>&#64;yerden</sub> | **29** | 30 | <sub>Astana, Kazakhstan</sub> |
-| 309 | [Alan](https://github.com/tebirenn) <sub>&#64;tebirenn</sub> | **29** | 26 | <sub>Kazakhstan</sub> |
-| 310 | [ginkida](https://github.com/ginkida) <sub>&#64;ginkida</sub> | **29** | 21 | <sub>Almaty</sub> |
+| 294 | [ginkida](https://github.com/ginkida) <sub>&#64;ginkida</sub> | **30** | 21 | <sub>Almaty</sub> |
+| 295 | [Alen Sultanov](https://github.com/MisterAlenExe) <sub>&#64;MisterAlenExe</sub> | **30** | 17 | <sub>Astana, Kazakhstan</sub> |
+| 296 | [Meiirlan Suiirkhanov](https://github.com/meyrlan) <sub>&#64;meyrlan</sub> | **30** | 12 | <sub>Kazakhstan, Zhanaozen</sub> |
+| 297 | [Efrem Sarmazov](https://github.com/MoodyReaper) <sub>&#64;MoodyReaper</sub> | **30** | 8 | <sub>Kazakhstan, Almaty</sub> |
+| 298 | [Adlet Rymbekov](https://github.com/rymbekov) <sub>&#64;rymbekov</sub> | **30** | 8 | <sub>Astana, Kazakhstan</sub> |
+| 299 | [AnmiTaliDev](https://github.com/AnmiTaliDev) <sub>&#64;AnmiTaliDev</sub> | **29** | 334 | <sub>Kazakhstan</sub> |
+| 300 | [ra312](https://github.com/ra312) <sub>&#64;ra312</sub> | **29** | 134 | <sub>Kazakhstan</sub> |
+| 301 | [Petr Filippov](https://github.com/ptflp) <sub>&#64;ptflp</sub> | **29** | 110 | <sub>Almaty, Kazakhstan</sub> |
+| 302 | [Aidar Maratbekov](https://github.com/maratbekovaidar) <sub>&#64;maratbekovaidar</sub> | **29** | 77 | <sub>Kazakhstan Astana</sub> |
+| 303 | [Daniyar](https://github.com/luckytiger1) <sub>&#64;luckytiger1</sub> | **29** | 59 | <sub>Astana, Kazakhstan</sub> |
+| 304 | [Vlad](https://github.com/vladkalyuzhny) <sub>&#64;vladkalyuzhny</sub> | **29** | 55 | <sub>Kazakhstan</sub> |
+| 305 | [Loot Nurakhmetov](https://github.com/Lootjs) <sub>&#64;Lootjs</sub> | **29** | 47 | <sub>Kazakhstan, Almaty</sub> |
+| 306 | [Nursultan Zhantuar](https://github.com/n-n06) <sub>&#64;n-n06</sub> | **29** | 34 | <sub>Almaty, Kazakhstan</sub> |
+| 307 | [Khangeldy](https://github.com/Khangeldy) <sub>&#64;Khangeldy</sub> | **29** | 30 | <sub>Kazakhstan, Almaty</sub> |
+| 308 | [Vitaliy Volynskiy](https://github.com/vitalyavolyn) <sub>&#64;vitalyavolyn</sub> | **29** | 30 | <sub>Kazakhstan, Astana</sub> |
+| 309 | [Yerden Zhumabekov](https://github.com/yerden) <sub>&#64;yerden</sub> | **29** | 30 | <sub>Astana, Kazakhstan</sub> |
+| 310 | [Alan](https://github.com/tebirenn) <sub>&#64;tebirenn</sub> | **29** | 26 | <sub>Kazakhstan</sub> |
 | 311 | [Movsar Tsakharov](https://github.com/mtsakharov) <sub>&#64;mtsakharov</sub> | **29** | 18 | <sub>Almaty, Kazakhstan</sub> |
 | 312 | [Derbes Utebaliyev](https://github.com/derbess) <sub>&#64;derbess</sub> | **29** | 17 | <sub>Kazakhstan</sub> |
 | 313 | [Sabyrzhan Tasbolatov](https://github.com/novitoll) <sub>&#64;novitoll</sub> | **29** | 14 | <sub>Astana, Kazakhstan</sub> |
@@ -1673,7 +1673,7 @@
 | Kostanay | 4 | ▏ | #41 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
 | Shymkent | 4 | ▏ | #52 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
 | Atyrau | 4 | ▏ | #56 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
-| Kazakhstan Astana | 4 | ▏ | #301 <a href="https://github.com/maratbekovaidar">&#64;maratbekovaidar</a> |
+| Kazakhstan Astana | 4 | ▏ | #302 <a href="https://github.com/maratbekovaidar">&#64;maratbekovaidar</a> |
 | Aktobe | 3 | ▏ | #3 <a href="https://github.com/Kairatzh">&#64;Kairatzh</a> |
 | Aktau | 3 | ▏ | #116 <a href="https://github.com/enganese">&#64;enganese</a> |
 | Kazakhstan Almaty | 3 | ▏ | #220 <a href="https://github.com/aianov">&#64;aianov</a> |

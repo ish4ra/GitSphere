@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 769</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../haiti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 769</sub> | <a href="../contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,16 +66,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/certilremy"><img src="https://avatars.githubusercontent.com/u/9631318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/certilremy"><b>Certil Remy</b></a><br><sub>&#64;certilremy</sub></td>
+<td><a href="https://github.com/davidsonluma"><img src="https://avatars.githubusercontent.com/u/99847724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidsonluma"><b>Davidson</b></a><br><sub>&#64;davidsonluma</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">423</td>
+<td align="right">6</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/davidsonluma"><img src="https://avatars.githubusercontent.com/u/99847724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidsonluma"><b>Davidson</b></a><br><sub>&#64;davidsonluma</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/certilremy"><img src="https://avatars.githubusercontent.com/u/9631318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/certilremy"><b>Certil Remy</b></a><br><sub>&#64;certilremy</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">423</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

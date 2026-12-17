@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 790</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 790</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,52 +339,52 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/ezzhood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezzhood/api-gateway"><b>ezzhood/api-gateway</b></a><br><sub>Api gateway for microservices architecture in fastify</sub></td>
+<td><img src="https://github.com/AnonimTM1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnonimTM1/trade-backtest-tool"><b>AnonimTM1/trade-backtest-tool</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/ezzhood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezzhood/api-gateway"><b>ezzhood/api-gateway</b></a><br><sub>Api gateway for microservices architecture in fastify</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/nazar-41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazar-41/pdf-generator"><b>nazar-41/pdf-generator</b></a><br><sub>Swift package that converts your View to PDF file which you can save in your Documents File or share. Requires SwiftUI…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/atageldi194229.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atageldi194229/flutter_bloc_app"><b>atageldi194229/flutter&#95;bloc&#95;app</b></a><br><sub>App with simple ui, BLoC pattern used, api calls, singleton loader, error handler, data caching using hive, oop, mockab…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Atamyrat2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atamyrat2005/Cars"><b>Atamyrat2005/Cars</b></a><br><sub>This is a dynamic, full-stack web application that showcases a gallery of cars. The project is built with the powerful…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/parallax-3d-lens-effect-website"><b>Kemalstudio/parallax-3d-lens-effect-website</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/evgeniy-dammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evgeniy-dammer/marketplace-api"><b>evgeniy-dammer/marketplace-api</b></a><br><sub>Marketplace API</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/AnonimTM1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnonimTM1/trade-backtest-tool"><b>AnonimTM1/trade-backtest-tool</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 296 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| TypeScript | 13 | ████████ | 297 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
 | Python | 13 | ████████ | 202 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
 | Go | 12 | ███████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
 | JavaScript | 12 | ███████▍ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |

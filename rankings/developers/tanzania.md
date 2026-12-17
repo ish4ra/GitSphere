@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ms3c"><img src="https://avatars.githubusercontent.com/u/37941160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ms3c"><b>Mohamed Singano</b></a><br><sub>&#64;ms3c</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">77</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
@@ -741,19 +741,19 @@
 | 107 | [Ombeni Nade](https://github.com/Ombenitango) <sub>&#64;Ombenitango</sub> | **65** | 27 | <sub>Tanzania</sub> |
 | 108 | [Ramadhani Khamisi](https://github.com/swaiba43) <sub>&#64;swaiba43</sub> | **64** | 83 | <sub>Tanzania</sub> |
 | 109 | [Alfred M.](https://github.com/badger-99) <sub>&#64;badger-99</sub> | **64** | 48 | <sub>Dar-es-salaam, Tanzania</sub> |
-| 110 | [Super&#95;Mtiifu](https://github.com/mahmudhaji) <sub>&#64;mahmudhaji</sub> | **63** | 59 | <sub>Tunguu : Zanzibar-Tanzania</sub> |
-| 111 | [Dastani Ferdinandi](https://github.com/iamdastani) <sub>&#64;iamdastani</sub> | **63** | 27 | <sub>Dar es salaam , Tanzania</sub> |
-| 112 | [KingJux VenoIT](https://github.com/Kingjux) <sub>&#64;Kingjux</sub> | **62** | 124 | <sub>Dar es Salaam, Tanzania</sub> |
-| 113 | [Salum Habibu](https://github.com/IBUNHABIBU) <sub>&#64;IBUNHABIBU</sub> | **62** | 87 | <sub>Dar-es-Salaam , Tanzania</sub> |
-| 114 | [Drac Zihper](https://github.com/draczihper) <sub>&#64;draczihper</sub> | **62** | 59 | <sub>Tanzania</sub> |
-| 115 | [Haji Bamsi](https://github.com/bamsi) <sub>&#64;bamsi</sub> | **62** | 56 | <sub>Tanzania</sub> |
-| 116 | [Joshua Daniel Minja](https://github.com/joshdanminja) <sub>&#64;joshdanminja</sub> | **62** | 15 | <sub>Dar es Salaam, Tanzania</sub> |
-| 117 | [Emmanuel Kusiluka](https://github.com/Emmanuelkusiluka) <sub>&#64;Emmanuelkusiluka</sub> | **62** | 12 | <sub>Tanzania</sub> |
-| 118 | [Donati Seta](https://github.com/Setadonati) <sub>&#64;Setadonati</sub> | **61** | 23 | <sub>Dodoma, Tanzania</sub> |
-| 119 | [vincent laizer](https://github.com/vincent-laizer) <sub>&#64;vincent-laizer</sub> | **61** | 20 | <sub>Arusha, Tanzania</sub> |
-| 120 | [elineka](https://github.com/elineka) <sub>&#64;elineka</sub> | **61** | 14 | <sub>Tanzania</sub> |
-| 121 | [eDDie](https://github.com/eDDie-05) <sub>&#64;eDDie-05</sub> | **60** | 114 | <sub>Tanzania</sub> |
-| 122 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **60** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
+| 110 | [Dastani Ferdinandi](https://github.com/iamdastani) <sub>&#64;iamdastani</sub> | **63** | 27 | <sub>Dar es salaam , Tanzania</sub> |
+| 111 | [KingJux VenoIT](https://github.com/Kingjux) <sub>&#64;Kingjux</sub> | **62** | 124 | <sub>Dar es Salaam, Tanzania</sub> |
+| 112 | [Salum Habibu](https://github.com/IBUNHABIBU) <sub>&#64;IBUNHABIBU</sub> | **62** | 87 | <sub>Dar-es-Salaam , Tanzania</sub> |
+| 113 | [Haji Bamsi](https://github.com/bamsi) <sub>&#64;bamsi</sub> | **62** | 56 | <sub>Tanzania</sub> |
+| 114 | [Joshua Daniel Minja](https://github.com/joshdanminja) <sub>&#64;joshdanminja</sub> | **62** | 15 | <sub>Dar es Salaam, Tanzania</sub> |
+| 115 | [Emmanuel Kusiluka](https://github.com/Emmanuelkusiluka) <sub>&#64;Emmanuelkusiluka</sub> | **62** | 12 | <sub>Tanzania</sub> |
+| 116 | [Donati Seta](https://github.com/Setadonati) <sub>&#64;Setadonati</sub> | **61** | 23 | <sub>Dodoma, Tanzania</sub> |
+| 117 | [vincent laizer](https://github.com/vincent-laizer) <sub>&#64;vincent-laizer</sub> | **61** | 20 | <sub>Arusha, Tanzania</sub> |
+| 118 | [elineka](https://github.com/elineka) <sub>&#64;elineka</sub> | **61** | 14 | <sub>Tanzania</sub> |
+| 119 | [eDDie](https://github.com/eDDie-05) <sub>&#64;eDDie-05</sub> | **60** | 114 | <sub>Tanzania</sub> |
+| 120 | [Mamsery P. R.](https://github.com/PatrickMamsery) <sub>&#64;PatrickMamsery</sub> | **60** | 55 | <sub>Dar es Salaam, Tanzania</sub> |
+| 121 | [Drac Zihper](https://github.com/draczihper) <sub>&#64;draczihper</sub> | **59** | 59 | <sub>Tanzania</sub> |
+| 122 | [Super&#95;Mtiifu](https://github.com/mahmudhaji) <sub>&#64;mahmudhaji</sub> | **59** | 59 | <sub>Tunguu : Zanzibar-Tanzania</sub> |
 | 123 | [Karim](https://github.com/karimkawambwa) <sub>&#64;karimkawambwa</sub> | **59** | 53 | <sub>Bagamoyo, Tanzania</sub> |
 | 124 | [Gordon Nchy](https://github.com/gordonnchy) <sub>&#64;gordonnchy</sub> | **59** | 15 | <sub>Tanzania</sub> |
 | 125 | [Samweli Mwakisambwe](https://github.com/Samweli) <sub>&#64;Samweli</sub> | **58** | 90 | <sub>Dar es salaam, Tanzania</sub> |
@@ -795,13 +795,13 @@
 | 161 | [Abdulswamad Makuya](https://github.com/abdulmakuya) <sub>&#64;abdulmakuya</sub> | **44** | 26 | <sub>Tanzania</sub> |
 | 162 | [Adam Mashaka](https://github.com/AdamMashaka) <sub>&#64;AdamMashaka</sub> | **43** | 137 | <sub>Dar es salaam , Tanzania</sub> |
 | 163 | [Godfrey Enosh](https://github.com/Godie360) <sub>&#64;Godie360</sub> | **43** | 90 | <sub>Dar es salaam , Tanzania</sub> |
-| 164 | [Luqman Tuke](https://github.com/luqmantuke) <sub>&#64;luqmantuke</sub> | **43** | 57 | <sub>Dar-es-salaam Tanzania</sub> |
-| 165 | [Nancy Victor](https://github.com/navish) <sub>&#64;navish</sub> | **43** | 46 | <sub>Dar es Salaam Tanzania</sub> |
-| 166 | [Kelvin Mayeye](https://github.com/kelvinmayeye) <sub>&#64;kelvinmayeye</sub> | **43** | 30 | <sub>Dar es Salaam - Tanzania</sub> |
-| 167 | [trm](https://github.com/tr1ms) <sub>&#64;tr1ms</sub> | **43** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
-| 168 | [Eliah Mbwilo](https://github.com/Eliah7) <sub>&#64;Eliah7</sub> | **42** | 103 | <sub>Dar es salaam, Tanzania</sub> |
-| 169 | [BernardMasika](https://github.com/BernardMasika) <sub>&#64;BernardMasika</sub> | **42** | 82 | <sub>Tanzania</sub> |
-| 170 | [Rohit Gulam](https://github.com/rohitgulam) <sub>&#64;rohitgulam</sub> | **42** | 59 | <sub>Tanzania</sub> |
+| 164 | [Rohit Gulam](https://github.com/rohitgulam) <sub>&#64;rohitgulam</sub> | **43** | 59 | <sub>Tanzania</sub> |
+| 165 | [Luqman Tuke](https://github.com/luqmantuke) <sub>&#64;luqmantuke</sub> | **43** | 57 | <sub>Dar-es-salaam Tanzania</sub> |
+| 166 | [Nancy Victor](https://github.com/navish) <sub>&#64;navish</sub> | **43** | 46 | <sub>Dar es Salaam Tanzania</sub> |
+| 167 | [Kelvin Mayeye](https://github.com/kelvinmayeye) <sub>&#64;kelvinmayeye</sub> | **43** | 30 | <sub>Dar es Salaam - Tanzania</sub> |
+| 168 | [trm](https://github.com/tr1ms) <sub>&#64;tr1ms</sub> | **43** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
+| 169 | [Eliah Mbwilo](https://github.com/Eliah7) <sub>&#64;Eliah7</sub> | **42** | 103 | <sub>Dar es salaam, Tanzania</sub> |
+| 170 | [BernardMasika](https://github.com/BernardMasika) <sub>&#64;BernardMasika</sub> | **42** | 82 | <sub>Tanzania</sub> |
 | 171 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **42** | 56 | <sub>Tanzania</sub> |
 | 172 | [James Mushi](https://github.com/itsmushi) <sub>&#64;itsmushi</sub> | **42** | 52 | <sub>Dar es Salaam, Tanzania</sub> |
 | 173 | [Adam Beleko](https://github.com/BossBele) <sub>&#64;BossBele</sub> | **42** | 48 | <sub>Tanzania</sub> |
@@ -1036,7 +1036,7 @@
 | 394 | [Eng. Patrick E. Munuo](https://github.com/Patrick-Emmanuel-Munuo) <sub>&#64;Patrick-Emmanuel-Munuo</sub> | **20** | 2 | <sub>Dodoma Tanzania</sub> |
 | 395 | [cygon](https://github.com/cygon23) <sub>&#64;cygon23</sub> | **19** | 67 | <sub>Tanzania</sub> |
 | 396 | [Issa Mwangwale](https://github.com/thatisissa) <sub>&#64;thatisissa</sub> | **19** | 63 | <sub>Dar es salaam, Tanzania</sub> |
-| 397 | [Newton Bujiku](https://github.com/bujikun) <sub>&#64;bujikun</sub> | **19** | 59 | <sub>Dar Es Salaam,Tanzania</sub> |
+| 397 | [Newton Bujiku](https://github.com/bujikun) <sub>&#64;bujikun</sub> | **19** | 60 | <sub>Dar Es Salaam,Tanzania</sub> |
 | 398 | [Emmanuel T](https://github.com/e-ManueI) <sub>&#64;e-ManueI</sub> | **19** | 46 | <sub>Tanzania</sub> |
 | 399 | [Jeraldy Deus](https://github.com/Jeraldy) <sub>&#64;Jeraldy</sub> | **19** | 42 | <sub>Tanzania</sub> |
 | 400 | [Jerry Lusato](https://github.com/jerrylusato) <sub>&#64;jerrylusato</sub> | **19** | 40 | <sub>Dar es salaam, Tanzania</sub> |
@@ -1677,7 +1677,7 @@
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
 | Dodoma Tanzania | 7 | ▏ | #27 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |
 | Dar es salaam-Tanzania | 6 | ▏ | #76 <a href="https://github.com/deogemini">&#64;deogemini</a> |
-| Dar-es-salaam Tanzania | 5 | ▏ | #164 <a href="https://github.com/luqmantuke">&#64;luqmantuke</a> |
+| Dar-es-salaam Tanzania | 5 | ▏ | #165 <a href="https://github.com/luqmantuke">&#64;luqmantuke</a> |
 | Dodoma-Tanzania | 4 | ▏ | #8 <a href="https://github.com/tarxemo">&#64;tarxemo</a> |
 | Tanzania 🇹🇿 | 4 | ▏ | #89 <a href="https://github.com/MLILA17">&#64;MLILA17</a> |
 | Iringa | 3 | ▏ | #2 <a href="https://github.com/nyenza">&#64;nyenza</a> |

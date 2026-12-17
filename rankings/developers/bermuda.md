@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/amypeniston"><img src="https://avatars.githubusercontent.com/u/3029878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amypeniston"><b>amy</b></a><br><sub>&#64;amypeniston</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">77</td>
 <td><sub>Bermuda</sub></td>
 </tr>

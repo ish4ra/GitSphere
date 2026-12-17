@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/aplatoff"><img src="https://avatars.githubusercontent.com/u/87076238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aplatoff"><b>Andrey Platov</b></a><br><sub>&#64;aplatoff · 132 followers</sub></td>
+<td><a href="https://github.com/aplatoff"><img src="https://avatars.githubusercontent.com/u/87076238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aplatoff"><b>Andrey Platov</b></a><br><sub>&#64;aplatoff · 131 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">2</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–124
+### Ranks 101–126
 
 <details>
-<summary><b>Ranks 101–124</b></summary>
+<summary><b>Ranks 101–126</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -955,9 +955,11 @@
 | 119 | [impact2014MC](https://github.com/impact2014MC) <sub>&#64;impact2014MC</sub> | **1** | 0 | 0 | 0 | 0 |
 | 120 | [IT Monaco](https://github.com/itmonaco98-dot) <sub>&#64;itmonaco98-dot</sub> | **1** | 0 | 0 | 0 | 0 |
 | 121 | [Jeremiah Allchin](https://github.com/JeremiahAllchin) <sub>&#64;JeremiahAllchin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [mishaqwerly](https://github.com/mishaqwerly) <sub>&#64;mishaqwerly</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Peter98000](https://github.com/Peter98000) <sub>&#64;Peter98000</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Marek Študlar](https://github.com/JustMarek753) <sub>&#64;JustMarek753</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Lion Sommerer](https://github.com/Lionsommerer1303) <sub>&#64;Lionsommerer1303</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [mishaqwerly](https://github.com/mishaqwerly) <sub>&#64;mishaqwerly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Peter98000](https://github.com/Peter98000) <sub>&#64;Peter98000</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Emmanuel BERRE](https://github.com/rectacoda) <sub>&#64;rectacoda</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1020,7 +1022,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 316 of 383 discovered developers (67 awaiting measurement).
+- **Measured:** 324 of 383 discovered developers (59 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

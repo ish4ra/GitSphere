@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 416</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 416</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,37 +248,37 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/JarriqTheTechie"><img src="https://avatars.githubusercontent.com/u/36413952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarriqTheTechie"><b>Jarriq Rolle</b></a><br><sub>&#64;JarriqTheTechie</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">19</td>
+<td><sub>Nassau, Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbraganca"><b>dbraganca</b></a><br><sub>&#64;dbraganca</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Azuregold22"><img src="https://avatars.githubusercontent.com/u/99828951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold22"><b>Christopher Oliver</b></a><br><sub>&#64;Azuregold22</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Stanico-Knowles"><img src="https://avatars.githubusercontent.com/u/65465649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stanico-Knowles"><b>Stanico Knowles</b></a><br><sub>&#64;Stanico-Knowles</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/SamSepiol266"><img src="https://avatars.githubusercontent.com/u/8377384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSepiol266"><b>Sam Sepiol</b></a><br><sub>&#64;SamSepiol266</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">21</td>
-<td><sub>Nassau, Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/JarriqTheTechie"><img src="https://avatars.githubusercontent.com/u/36413952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarriqTheTechie"><b>Jarriq Rolle</b></a><br><sub>&#64;JarriqTheTechie</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">19</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
@@ -1086,7 +1086,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 416 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 49 of 61 in round 1.
+- **Location discovery:** term 52 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

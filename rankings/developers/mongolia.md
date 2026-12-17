@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByamB4"><b>Byambadalai Sumiya</b></a><br><sub>&#64;ByamB4</sub></td>
 <td align="right"><b>229</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/erkhembayar-gantulga"><img src="https://avatars.githubusercontent.com/u/205824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erkhembayar-gantulga"><b>Erkhembayar Gantulga</b></a><br><sub>&#64;erkhembayar-gantulga</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">6</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>

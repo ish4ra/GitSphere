@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/titoBouzout"><img src="https://avatars.githubusercontent.com/u/64156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titoBouzout"><b>Tito</b></a><br><sub>&#64;titoBouzout</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -801,7 +801,7 @@
 | 167 | [Gaston Festari](https://github.com/cilindrox) <sub>&#64;cilindrox</sub> | **46** | 26 | <sub>Montevideo, Uruguay</sub> |
 | 168 | [Tintef](https://github.com/Tintef) <sub>&#64;Tintef</sub> | **46** | 19 | <sub>Montevideo, Uruguay</sub> |
 | 169 | [Martín Alcalá Rubí](https://github.com/draix) <sub>&#64;draix</sub> | **46** | 17 | <sub>Montevideo, Uruguay</sub> |
-| 170 | [Paula Pereda Suárez](https://github.com/paulapereda) <sub>&#64;paulapereda</sub> | **45** | 52 | <sub>Montevideo, Uruguay</sub> |
+| 170 | [Paula Pereda Suárez](https://github.com/paulapereda) <sub>&#64;paulapereda</sub> | **45** | 55 | <sub>Montevideo, Uruguay</sub> |
 | 171 | [Gabriela Mathieu](https://github.com/calcita) <sub>&#64;calcita</sub> | **45** | 48 | <sub>Uruguay</sub> |
 | 172 | [Matias Mortara](https://github.com/AxiomaAbsurdo) <sub>&#64;AxiomaAbsurdo</sub> | **45** | 46 | <sub>Montevideo, Uruguay</sub> |
 | 173 | [Leonardo Val](https://github.com/LeonardoVal) <sub>&#64;LeonardoVal</sub> | **45** | 26 | <sub>Montevideo, Uruguay.</sub> |

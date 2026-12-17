@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 136</sub> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 136</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs · 2 followers</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">123</td>
+<td align="right">59</td>
+<td align="right">0</td>
+<td align="right">38</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 271 followers</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">174</td>
 <td align="right">26</td>
 <td align="right">1</td>
 <td align="right">16</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs · 2 followers</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">115</td>
-<td align="right">49</td>
-<td align="right">0</td>
-<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -982,12 +982,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **90** | #5 |
 | 🥈 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **70** | #2 |
-| 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **49** | #10 |
+| 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **59** | #9 |
 | 4 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #7 |
 | 5 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #18 |
 | 6 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #24 |
 | 7 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #26 |
-| 8 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #9 |
+| 8 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #10 |
 | 9 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #1 |
 | 10 | [cgoodridge](https://github.com/cgoodridge) <sub>&#64;cgoodridge</sub> | **24** | #22 |
 
@@ -1003,7 +1003,7 @@
 | 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #26 |
 | 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #32 |
 | 5 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #6 |
-| 6 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #9 |
+| 6 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #10 |
 | 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #13 |
 | 8 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #19 |
 | 9 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #35 |
@@ -1017,10 +1017,10 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **183** | #1 |
-| 🥈 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #6 |
-| 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **20** | #10 |
+| 🥈 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **38** | #9 |
+| 🥉 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #6 |
 | 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #13 |
-| 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **16** | #9 |
+| 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **16** | #10 |
 | 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #4 |
 | 7 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #7 |
 | 8 | [Shankar Ramharack](https://github.com/sramharack) <sub>&#64;sramharack</sub> | **11** | #15 |
@@ -1032,8 +1032,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 361 of 368 discovered developers (7 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 368 of 368 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

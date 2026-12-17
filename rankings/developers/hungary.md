@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">163</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -819,10 +819,10 @@
 | 185 | [shmoergh](https://github.com/shmoergh) <sub>&#64;shmoergh</sub> | **79** | 11 | <sub>Budaørs, Hungary</sub> |
 | 186 | [Milad Vafaeifard](https://github.com/miladvafaeifard) <sub>&#64;miladvafaeifard</sub> | **77** | 182 | <sub>Hungary</sub> |
 | 187 | [Fluffy Kas](https://github.com/FluffyKas) <sub>&#64;FluffyKas</sub> | **77** | 40 | <sub>Hungary</sub> |
-| 188 | [Valentin Vichnal](https://github.com/valentinvichnal) <sub>&#64;valentinvichnal</sub> | **77** | 8 | <sub>Budapest, Hungary</sub> |
-| 189 | [devopstales](https://github.com/devopstales) <sub>&#64;devopstales</sub> | **77** | 0 | <sub>Budapest</sub> |
-| 190 | [Attila Tóth](https://github.com/zseta) <sub>&#64;zseta</sub> | **76** | 93 | <sub>Hungary</sub> |
-| 191 | [Szikszai László](https://github.com/szikszail) <sub>&#64;szikszail</sub> | **76** | 47 | <sub>Debrecen, Hungary</sub> |
+| 188 | [devopstales](https://github.com/devopstales) <sub>&#64;devopstales</sub> | **77** | 0 | <sub>Budapest</sub> |
+| 189 | [Attila Tóth](https://github.com/zseta) <sub>&#64;zseta</sub> | **76** | 93 | <sub>Hungary</sub> |
+| 190 | [Szikszai László](https://github.com/szikszail) <sub>&#64;szikszail</sub> | **76** | 47 | <sub>Debrecen, Hungary</sub> |
+| 191 | [Valentin Vichnal](https://github.com/valentinvichnal) <sub>&#64;valentinvichnal</sub> | **76** | 8 | <sub>Budapest, Hungary</sub> |
 | 192 | [Peter Bakondy](https://github.com/pbakondy) <sub>&#64;pbakondy</sub> | **76** | 0 | <sub>Budapest</sub> |
 | 193 | [Peter Kiss](https://github.com/ypetya) <sub>&#64;ypetya</sub> | **75** | 82 | <sub>Budapest, Hungary</sub> |
 | 194 | [Peter Czibik](https://github.com/peteyycz) <sub>&#64;peteyycz</sub> | **75** | 70 | <sub>Hungary</sub> |

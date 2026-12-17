@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -734,13 +734,13 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Mohamed Ibrahem](https://github.com/JermineJunior) <sub>&#64;JermineJunior</sub> | **16** | 47 | <sub>khartoum , sudan</sub> |
 | 102 | [Alzubair Mhmoud](https://github.com/AlzubairMohammed) <sub>&#64;AlzubairMohammed</sub> | **16** | 40 | <sub>Sudan</sub> |
-| 103 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **16** | 15 | <sub>Sudan</sub> |
-| 104 | [Omer Taha](https://github.com/Sudani-Coder) <sub>&#64;Sudani-Coder</sub> | **16** | 6 | <sub>Khartoum, Sudan</sub> |
-| 105 | [Mohamed Abobakr](https://github.com/Mohamedcoder35) <sub>&#64;Mohamedcoder35</sub> | **16** | 4 | <sub>Sudan</sub> |
-| 106 | [Ahmed Abd Elrhman](https://github.com/almaystroOo) <sub>&#64;almaystroOo</sub> | **15** | 79 | <sub>Sudan</sub> |
-| 107 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **15** | 53 | <sub>Sudan</sub> |
-| 108 | [Yasin Ahmed Mohamed Alhadi](https://github.com/YasinAlhadi) <sub>&#64;YasinAlhadi</sub> | **15** | 50 | <sub>Sudan</sub> |
-| 109 | [Daroat jalal](https://github.com/Jalalnx) <sub>&#64;Jalalnx</sub> | **15** | 24 | <sub>Africa-sudan</sub> |
+| 103 | [Omer Taha](https://github.com/Sudani-Coder) <sub>&#64;Sudani-Coder</sub> | **16** | 6 | <sub>Khartoum, Sudan</sub> |
+| 104 | [Mohamed Abobakr](https://github.com/Mohamedcoder35) <sub>&#64;Mohamedcoder35</sub> | **16** | 4 | <sub>Sudan</sub> |
+| 105 | [Ahmed Abd Elrhman](https://github.com/almaystroOo) <sub>&#64;almaystroOo</sub> | **15** | 79 | <sub>Sudan</sub> |
+| 106 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **15** | 53 | <sub>Sudan</sub> |
+| 107 | [Yasin Ahmed Mohamed Alhadi](https://github.com/YasinAlhadi) <sub>&#64;YasinAlhadi</sub> | **15** | 50 | <sub>Sudan</sub> |
+| 108 | [Daroat jalal](https://github.com/Jalalnx) <sub>&#64;Jalalnx</sub> | **15** | 24 | <sub>Africa-sudan</sub> |
+| 109 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **15** | 15 | <sub>Sudan</sub> |
 | 110 | [Tagwa Warrag](https://github.com/toktok911) <sub>&#64;toktok911</sub> | **15** | 12 | <sub>Khartoum - Sudan</sub> |
 | 111 | [&#124;&#124;kubur&#124;&#124;](https://github.com/mamoun-kubur) <sub>&#64;mamoun-kubur</sub> | **15** | 11 | <sub>sudan</sub> |
 | 112 | [Mohammed Ammar](https://github.com/Junior7000) <sub>&#64;Junior7000</sub> | **15** | 4 | <sub>Sudan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/ScriptHookV-NX"><b>Geekmaxxer/ScriptHookV-NX</b></a><br><sub>GTA V Nintendo Switch modding framework with native NRO plugins, cooperative scripting, custom natives, persistent sett…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/anav5704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anav5704/links.anav.dev"><b>anav5704/links.anav.dev</b></a><br><sub>Personal link management infra for URL shortening and redirecting</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/coderlfm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderlfm/luckin-coffee"><b>coderlfm/luckin-coffee</b></a><br><sub>使用 Flutter及Dart 2.0 仿写的 瑞幸咖啡，项目使用 瑞幸 的真实接口</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/ScriptHookV-NX"><b>Geekmaxxer/ScriptHookV-NX</b></a><br><sub>GTA V Nintendo Switch modding framework with native NRO plugins, cooperative scripting, custom natives, persistent sett…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -749,9 +749,9 @@
 | Astro | 1 | ▍ | 17 | #25 <a href="https://github.com/anav5704/CS000">anav5704/CS000</a> |
 | Shell | 1 | ▍ | 15 | #28 <a href="https://github.com/mucsbr/BlockTheSpot-Mac-Arm">mucsbr/BlockTheSpot-Mac-Arm</a> |
 | Elixir | 1 | ▍ | 14 | #32 <a href="https://github.com/rsgrafx/TestingTalk">rsgrafx/TestingTalk</a> |
-| C++ | 1 | ▍ | 9 | #46 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
-| Dart | 1 | ▍ | 9 | #45 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
-| Svelte | 1 | ▍ | 9 | #44 <a href="https://github.com/anav5704/links.anav.dev">anav5704/links.anav.dev</a> |
+| C++ | 1 | ▍ | 9 | #44 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
+| Dart | 1 | ▍ | 9 | #46 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
+| Svelte | 1 | ▍ | 9 | #45 <a href="https://github.com/anav5704/links.anav.dev">anav5704/links.anav.dev</a> |
 | Scheme | 1 | ▍ | 6 | #71 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
 | Go | 1 | ▍ | 5 | #78 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
 | PHP | 1 | ▍ | 5 | #82 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 32 in round 1.
+- **Location discovery:** term 18 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

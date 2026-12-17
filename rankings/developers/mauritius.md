@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -869,7 +869,7 @@
 | 235 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
 | 236 | [Andras Hejj](https://github.com/andrashejj) <sub>&#64;andrashejj</sub> | **7** | 18 | <sub>Mauritius</sub> |
 | 237 | [Righen Peroumal Sawmynaden](https://github.com/righen) <sub>&#64;righen</sub> | **7** | 18 | <sub>Mauritius</sub> |
-| 238 | [Singaraj B](https://github.com/LK-maker-007) <sub>&#64;LK-maker-007</sub> | **7** | 16 | <sub>Rivière du Rempart, Mauritius</sub> |
+| 238 | [Singaraj B](https://github.com/LK-maker-007) <sub>&#64;LK-maker-007</sub> | **7** | 15 | <sub>Rivière du Rempart, Mauritius</sub> |
 | 239 | [Vince Erkadoo](https://github.com/vincedotcode) <sub>&#64;vincedotcode</sub> | **7** | 15 | <sub>Mauritius</sub> |
 | 240 | [Emmanuel Cangy](https://github.com/Emmanuel-cangy) <sub>&#64;Emmanuel-cangy</sub> | **7** | 13 | <sub>mauritius</sub> |
 | 241 | [Salman Kootoobally](https://github.com/salmxnz) <sub>&#64;salmxnz</sub> | **7** | 13 | <sub>Mauritius</sub> |
@@ -900,10 +900,10 @@
 | 258 | [Chukwuebuka Enyelu](https://github.com/Enyelu) <sub>&#64;Enyelu</sub> | **6** | 22 | <sub>Mauritius</sub> |
 | 259 | [Wamuyu Gitonga](https://github.com/WamuyuGitz) <sub>&#64;WamuyuGitz</sub> | **6** | 21 | <sub>Mauritius</sub> |
 | 260 | [Alfred Moyo](https://github.com/alfred-moyo) <sub>&#64;alfred-moyo</sub> | **6** | 19 | <sub>Port Louis, Mauritius</sub> |
-| 261 | [Joshua Iwugod](https://github.com/iwugod) <sub>&#64;iwugod</sub> | **6** | 16 | <sub>Republic of Mauritius</sub> |
-| 262 | [jsweet-ui](https://github.com/kureem) <sub>&#64;kureem</sub> | **6** | 16 | <sub>Mauritius</sub> |
-| 263 | [Igor V.](https://github.com/latur) <sub>&#64;latur</sub> | **6** | 16 | <sub>Mauritius</sub> |
-| 264 | [PRAISE UGOCHIM GEORGEWILL](https://github.com/praise-cloud) <sub>&#64;praise-cloud</sub> | **6** | 16 | <sub>Flic en flac, Mauritius</sub> |
+| 261 | [PRAISE UGOCHIM GEORGEWILL](https://github.com/praise-cloud) <sub>&#64;praise-cloud</sub> | **6** | 17 | <sub>Flic en flac, Mauritius</sub> |
+| 262 | [Joshua Iwugod](https://github.com/iwugod) <sub>&#64;iwugod</sub> | **6** | 16 | <sub>Republic of Mauritius</sub> |
+| 263 | [jsweet-ui](https://github.com/kureem) <sub>&#64;kureem</sub> | **6** | 16 | <sub>Mauritius</sub> |
+| 264 | [Igor V.](https://github.com/latur) <sub>&#64;latur</sub> | **6** | 16 | <sub>Mauritius</sub> |
 | 265 | [Hisham Maudarbocus](https://github.com/samsam07) <sub>&#64;samsam07</sub> | **6** | 15 | <sub>Mauritius</sub> |
 | 266 | [Azeie Chaleca](https://github.com/Azeite) <sub>&#64;Azeite</sub> | **6** | 14 | <sub>Mauritius</sub> |
 | 267 | [Alan Tyloo](https://github.com/AlaNDGT) <sub>&#64;AlaNDGT</sub> | **6** | 13 | <sub>Mauritius</sub> |

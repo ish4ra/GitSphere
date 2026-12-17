@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 778</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 778</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;502 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;501 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
 
 </div>
 
@@ -101,31 +101,31 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/lilpacy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lilpacy/cloudflare-next-boilerplate"><b>lilpacy/cloudflare-next-boilerplate</b></a><br><sub>A production-ready boilerplate for building full-stack applications with Next.js 15 on Cloudflare Workers, featuring D1…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><img src="https://github.com/RobotsMali-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobotsMali-AI/datasets"><b>RobotsMali-AI/datasets</b></a><br><sub>Machine Translation parallel Dataset for Bambara - French Text</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><img src="https://github.com/Ifiboys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ifiboys/flutter_starter_kit"><b>Ifiboys/flutter&#95;starter&#95;kit</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><img src="https://github.com/RobotsMali-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobotsMali-AI/bambara-asr"><b>RobotsMali-AI/bambara-asr</b></a><br><sub>Exploring Automatic Speech Recognition for underresourced bambara language</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/lilpacy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lilpacy/cloudflare-next-boilerplate"><b>lilpacy/cloudflare-next-boilerplate</b></a><br><sub>A production-ready boilerplate for building full-stack applications with Next.js 15 on Cloudflare Workers, featuring D1…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 102 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
 | Dart | 15 | █████ | 84 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
-| TypeScript | 10 | ███▍ | 50 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
+| TypeScript | 10 | ███▍ | 49 | #10 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
 | JavaScript | 9 | ███ | 73 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
-| HTML | 8 | ██▋ | 31 | #13 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
+| HTML | 8 | ██▋ | 31 | #12 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
 | Java | 7 | ██▍ | 21 | #45 <a href="https://github.com/IvinoDev/GestionRegionsAPI">IvinoDev/GestionRegionsAPI</a> |
 | PHP | 6 | ██ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
 | No language detected | 4 | █▍ | 18 | #18 <a href="https://github.com/sudoping01/sudoping01">sudoping01/sudoping01</a> |

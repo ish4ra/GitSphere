@@ -486,45 +486,45 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ttrpgtools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttrpgtools/nimblesheet"><b>ttrpgtools/nimblesheet</b></a><br><sub>A character sheet / lightweight encounter manager for Nimble 2 TTRPG.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/exceldna-diagnostics-serilog"><b>augustoproiete/exceldna-diagnostics-serilog</b></a><br><sub>Integrate Excel-DNA Diagnostic Logging with your Serilog logging pipeling within your Excel-DNA add-in</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/quotex-python-candle-prediction-bot"><b>reddy-eimann/quotex-python-candle-prediction-bot</b></a><br><sub>quotex python candle prediction trading signals</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/ExcelDnaPack-NuGet"><b>augustoproiete/ExcelDnaPack-NuGet</b></a><br><sub>ExcelDnaPack distributed as a NuGet package for use as a tool in build scenarios</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -736,7 +736,7 @@
 | C# | 13 | ████████ | 339 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
 | No language detected | 11 | ██████▊ | 839 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 7 | ████▎ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
-| Python | 7 | ████▎ | 286 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
+| Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 558 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
 | C++ | 5 | ███▏ | 312 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |

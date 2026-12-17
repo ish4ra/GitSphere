@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/baaahs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baaahs/sparklemotion"><b>baaahs/sparklemotion</b></a><br><sub>Sparkle Motion</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">16</td>
 <td>Kotlin</td>
 </tr>
@@ -752,7 +752,7 @@
 | CSS | 1 | ▍ | 97 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |
 | TSQL | 1 | ▍ | 73 | #57 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |
 | Dockerfile | 1 | ▍ | 51 | #79 <a href="https://github.com/Enalean/docker-tuleap-aio">Enalean/docker-tuleap-aio</a> |
-| Kotlin | 1 | ▍ | 50 | #81 <a href="https://github.com/baaahs/sparklemotion">baaahs/sparklemotion</a> |
+| Kotlin | 1 | ▍ | 49 | #81 <a href="https://github.com/baaahs/sparklemotion">baaahs/sparklemotion</a> |
 | Elixir | 1 | ▍ | 41 | #88 <a href="https://github.com/IceDragon200/kuddle">IceDragon200/kuddle</a> |
 
 </details>

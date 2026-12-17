@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">99</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -805,7 +805,7 @@
 | 171 | [Yann Vanneth](https://github.com/YannVanneth) <sub>&#64;YannVanneth</sub> | **24** | 12 | <sub>Cambodia</sub> |
 | 172 | [Makara](https://github.com/MakaraSok) <sub>&#64;MakaraSok</sub> | **24** | 9 | <sub>Cambodia</sub> |
 | 173 | [ហ៊ែល ម៉ាប់](https://github.com/HELMAB) <sub>&#64;HELMAB</sub> | **23** | 116 | <sub>Phnom Penh, Cambodia</sub> |
-| 174 | [rav](https://github.com/cheamnorakpanha) <sub>&#64;cheamnorakpanha</sub> | **23** | 71 | <sub>Phnom Penh, Cambodia</sub> |
+| 174 | [rav](https://github.com/cheamnorakpanha) <sub>&#64;cheamnorakpanha</sub> | **23** | 70 | <sub>Phnom Penh, Cambodia</sub> |
 | 175 | [Ruth](https://github.com/R-Htu) <sub>&#64;R-Htu</sub> | **23** | 64 | <sub>Cambodia</sub> |
 | 176 | [Sras](https://github.com/therealsras) <sub>&#64;therealsras</sub> | **23** | 47 | <sub>Cambodia</sub> |
 | 177 | [CyrilleLyam](https://github.com/CyrilleLyam) <sub>&#64;CyrilleLyam</sub> | **23** | 43 | <sub>Cambodia</sub> |

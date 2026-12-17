@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 263</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1437,10 +1437,10 @@
 | 779 | [David AMOUZOU GLIKPA](https://github.com/DavidLegend007) <sub>&#64;DavidLegend007</sub> | **0** | 24 | <sub>Lomé - TOGO</sub> |
 | 780 | [TAHE Emmanuel](https://github.com/Emmanuel-Prince-T) <sub>&#64;Emmanuel-Prince-T</sub> | **0** | 24 | <sub>Lomé, Togo</sub> |
 | 781 | [Alex Dynamo](https://github.com/HDark02) <sub>&#64;HDark02</sub> | **0** | 24 | <sub>Lomé,Togo</sub> |
-| 782 | [FawazDev](https://github.com/fawazdopo934-ctrl) <sub>&#64;fawazdopo934-ctrl</sub> | **0** | 23 | <sub>Lomé</sub> |
-| 783 | [SOGLO E. Abel](https://github.com/MONSIEUR-RBG) <sub>&#64;MONSIEUR-RBG</sub> | **0** | 23 | <sub>Lome-TOGO</sub> |
-| 784 | [BANDJE Shalom amah](https://github.com/Sbandje) <sub>&#64;Sbandje</sub> | **0** | 23 | <sub>Lome-togo</sub> |
-| 785 | [soulemane bilali](https://github.com/SoulemaneBilal) <sub>&#64;SoulemaneBilal</sub> | **0** | 23 | <sub>Togo, Lome</sub> |
+| 782 | [soulemane bilali](https://github.com/SoulemaneBilal) <sub>&#64;SoulemaneBilal</sub> | **0** | 24 | <sub>Togo, Lome</sub> |
+| 783 | [FawazDev](https://github.com/fawazdopo934-ctrl) <sub>&#64;fawazdopo934-ctrl</sub> | **0** | 23 | <sub>Lomé</sub> |
+| 784 | [SOGLO E. Abel](https://github.com/MONSIEUR-RBG) <sub>&#64;MONSIEUR-RBG</sub> | **0** | 23 | <sub>Lome-TOGO</sub> |
+| 785 | [BANDJE Shalom amah](https://github.com/Sbandje) <sub>&#64;Sbandje</sub> | **0** | 23 | <sub>Lome-togo</sub> |
 | 786 | [Hokinai](https://github.com/Hokinai1) <sub>&#64;Hokinai1</sub> | **0** | 22 | <sub>Dapaong-Togo</sub> |
 | 787 | [Marie-Ange DIENG](https://github.com/marieangedieng) <sub>&#64;marieangedieng</sub> | **0** | 22 | <sub>Lomé</sub> |
 | 788 | [TRAORE DERMANE Mukarama](https://github.com/Mimicode2025) <sub>&#64;Mimicode2025</sub> | **0** | 22 | <sub>Togo-lome</sub> |

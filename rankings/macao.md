@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,59 +304,59 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-news-insight"><b>HeCC928/shanghai-news-insight</b></a><br><sub>Interactive Shanghai A-share research terminal with DeepSeek agents, evidence-linked news analysis, and a reproducible…</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><img src="https://github.com/zzz3bbb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzz3bbb3/YOLOX-deepstream"><b>zzz3bbb3/YOLOX-deepstream</b></a><br><sub>deploy yolox algorithm use deepstream</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">28</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/IROS2025-Paper-List"><b>DoongLi/IROS2025-Paper-List</b></a><br><sub>IROS 2025 Paper List</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/rebeccaeexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebeccaeexu/Awesome-Demoireing"><b>rebeccaeexu/Awesome-Demoireing</b></a><br><sub>A collection of image &amp; video demoireing papers.</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/Hackintosh-MSI-Z690-EDGE-TWD4_i7-12700K_RX6800XT"><b>igarashikenshin/Hackintosh-MSI-Z690-EDGE-TWD4&#95;i7-12700K&#95;RX6800XT</b></a><br><sub>Hackintosh on MSI-Z690-EDGE-TWD4 i7-12700K and RX6800XT</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/ICRA2026-Paper-List"><b>DoongLi/ICRA2026-Paper-List</b></a><br><sub>ICRA2025 Paper List</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/TabGuigui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TabGuigui/WorldDrive"><b>TabGuigui/WorldDrive</b></a><br><sub>&#91;NeurIPS 2026&#93; Implementation of Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision a…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/ygqygq2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ygqygq2/fastdfs-nginx"><b>ygqygq2/fastdfs-nginx</b></a><br><sub>修改 https://github.com/luhuiguo/fastdfs-docker 整合nginx</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">44</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-news-insight"><b>HeCC928/shanghai-news-insight</b></a><br><sub>Interactive Shanghai A-share research terminal with DeepSeek agents, evidence-linked news analysis, and a reproducible…</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>

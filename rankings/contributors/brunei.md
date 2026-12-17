@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
 
 </div>
 
@@ -350,19 +350,19 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/akasmirhan4"><img src="https://avatars.githubusercontent.com/u/38617768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akasmirhan4"><b>Amirrul Kasmirhan</b></a><br><sub>&#64;akasmirhan4 · 7 followers</sub></td>
-<td align="right"><b>42</b></td>
+<td><a href="https://github.com/Nekrozu"><img src="https://avatars.githubusercontent.com/u/111578873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nekrozu"><b>Luq</b></a><br><sub>&#64;Nekrozu · 2 followers</sub></td>
+<td align="right"><b>44</b></td>
 <td align="right">39</td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Nekrozu"><img src="https://avatars.githubusercontent.com/u/111578873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nekrozu"><b>Luq</b></a><br><sub>&#64;Nekrozu · 2 followers</sub></td>
+<td><a href="https://github.com/akasmirhan4"><img src="https://avatars.githubusercontent.com/u/38617768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akasmirhan4"><b>Amirrul Kasmirhan</b></a><br><sub>&#64;akasmirhan4 · 7 followers</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">38</td>
-<td align="right">0</td>
+<td align="right">39</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
