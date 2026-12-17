@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,7 +813,7 @@
 | 179 | [Va Theara](https://github.com/vatheara) <sub>&#64;vatheara</sub> | **23** | 35 | <sub>Cambodia</sub> |
 | 180 | [LY MIN](https://github.com/LYMIN99) <sub>&#64;LYMIN99</sub> | **23** | 16 | <sub>Cambodia</sub> |
 | 181 | [Sovannda Kung](https://github.com/kungsovannda) <sub>&#64;kungsovannda</sub> | **23** | 15 | <sub>Cambodia</sub> |
-| 182 | [Yith Sopheaktra](https://github.com/YithSopheaktra8) <sub>&#64;YithSopheaktra8</sub> | **22** | 93 | <sub>Cambodia</sub> |
+| 182 | [Yith Sopheaktra](https://github.com/YithSopheaktra8) <sub>&#64;YithSopheaktra8</sub> | **22** | 94 | <sub>Cambodia</sub> |
 | 183 | [Sereyodam Chek](https://github.com/SereyodamChek) <sub>&#64;SereyodamChek</sub> | **22** | 76 | <sub>Cambodia</sub> |
 | 184 | [Sopheak Saing](https://github.com/Pheak02) <sub>&#64;Pheak02</sub> | **22** | 42 | <sub>Phnom Penh, Cambodia</sub> |
 | 185 | [Sokna Ly](https://github.com/soknaly) <sub>&#64;soknaly</sub> | **22** | 42 | <sub>Phnom Penh, Cambodia</sub> |

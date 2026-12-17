@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tibbi"><img src="https://avatars.githubusercontent.com/u/528931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibbi"><b>Tibor Kaputa</b></a><br><sub>&#64;tibbi</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,385</b></td>
 <td align="right">25</td>
 <td><sub>Jasov, Slovakia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/MartinHeinz"><img src="https://avatars.githubusercontent.com/u/11890454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinHeinz"><b>Martin Heinz</b></a><br><sub>&#64;MartinHeinz</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,114</b></td>
 <td align="right">48</td>
 <td><sub>Bratislava</sub></td>
 </tr>
@@ -1317,7 +1317,7 @@
 | 667 | [Lucia Vladovičová](https://github.com/luciajanikova) <sub>&#64;luciajanikova</sub> | **13** | 1 | <sub>Bratislava, Slovakia</sub> |
 | 668 | [Jozef Môstka](https://github.com/tito10047) <sub>&#64;tito10047</sub> | **12** | 77 | <sub>Slovakia</sub> |
 | 669 | [Jakub Jelínek](https://github.com/jakubkoje) <sub>&#64;jakubkoje</sub> | **12** | 72 | <sub>Bratislava, Slovakia</sub> |
-| 670 | [Eugene Galenko](https://github.com/eugenzor) <sub>&#64;eugenzor</sub> | **12** | 59 | <sub>Slovakia</sub> |
+| 670 | [Eugene Galenko](https://github.com/eugenzor) <sub>&#64;eugenzor</sub> | **12** | 60 | <sub>Slovakia</sub> |
 | 671 | [Stano Bocinec](https://github.com/sbocinec) <sub>&#64;sbocinec</sub> | **12** | 54 | <sub>Bratislava, Slovakia</sub> |
 | 672 | [jEzEk](https://github.com/jezek) <sub>&#64;jezek</sub> | **12** | 52 | <sub>Slovakia</sub> |
 | 673 | [Jakub Guštafik](https://github.com/kubgus) <sub>&#64;kubgus</sub> | **12** | 52 | <sub>Slovakia</sub> |

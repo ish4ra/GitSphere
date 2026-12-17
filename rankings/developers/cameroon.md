@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544</sub></td>
-<td align="right"><b>1,391</b></td>
+<td align="right"><b>1,395</b></td>
 <td align="right">49</td>
 <td><sub>Cameroon, Bangangté</sub></td>
 </tr>
@@ -814,10 +814,10 @@
 | 180 | [Guegouo Moghommahie Guiddel](https://github.com/Apache-ghost) <sub>&#64;Apache-ghost</sub> | **32** | 103 | <sub>Cameroon , Yaounde</sub> |
 | 181 | [Guy Asong](https://github.com/guyasong7) <sub>&#64;guyasong7</sub> | **32** | 54 | <sub>Buea, Cameroon</sub> |
 | 182 | [Hubert Formin](https://github.com/Hubertformin) <sub>&#64;Hubertformin</sub> | **31** | 80 | <sub>Yaounde, Cameroon</sub> |
-| 183 | [Messi II Innocent R.](https://github.com/Messi002) <sub>&#64;Messi002</sub> | **31** | 74 | <sub>Buea, Cameroon</sub> |
-| 184 | [Gaston Che](https://github.com/gastonche) <sub>&#64;gastonche</sub> | **31** | 57 | <sub>Yaounde, Cameroon</sub> |
-| 185 | [Ogen Bertrand](https://github.com/Ogenbertrand) <sub>&#64;Ogenbertrand</sub> | **31** | 27 | <sub>cameroon</sub> |
-| 186 | [Boyema Desley](https://github.com/AnonymousDesley) <sub>&#64;AnonymousDesley</sub> | **31** | 21 | <sub>Bamenda, Cameroon</sub> |
+| 183 | [Gaston Che](https://github.com/gastonche) <sub>&#64;gastonche</sub> | **31** | 57 | <sub>Yaounde, Cameroon</sub> |
+| 184 | [Ogen Bertrand](https://github.com/Ogenbertrand) <sub>&#64;Ogenbertrand</sub> | **31** | 27 | <sub>cameroon</sub> |
+| 185 | [Boyema Desley](https://github.com/AnonymousDesley) <sub>&#64;AnonymousDesley</sub> | **31** | 21 | <sub>Bamenda, Cameroon</sub> |
+| 186 | [Messi II Innocent R.](https://github.com/Messi002) <sub>&#64;Messi002</sub> | **30** | 74 | <sub>Buea, Cameroon</sub> |
 | 187 | [Gueleu Farida](https://github.com/SFarida) <sub>&#64;SFarida</sub> | **30** | 62 | <sub>Cameroon</sub> |
 | 188 | [CHE NSOH BLANCHARD](https://github.com/che30) <sub>&#64;che30</sub> | **30** | 58 | <sub>CAMEROON</sub> |
 | 189 | [Beleke Ian](https://github.com/Roamer15) <sub>&#64;Roamer15</sub> | **30** | 58 | <sub>Yaounde, Cameroon</sub> |

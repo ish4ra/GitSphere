@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:49:19.219Z",
 "terms": {"count":152,"fingerprint":"152:80a2b438"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Mongolia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T18:24:40Z","2022-02-09T03:36:59Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:24:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:49:19.219Z","stats":{"splits":29,"leaves":28,"pages":67}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":96,"pages":67,"accounts":2221},
-"updatedAt": "2026-11-23T12:49:19.219Z"
+"stats": {"requests":102,"pages":73,"accounts":2500},
+"updatedAt": "2026-12-17T07:28:45.489Z"
 }

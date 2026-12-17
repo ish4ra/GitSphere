@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar</sub></td>
-<td align="right"><b>2,092</b></td>
+<td align="right"><b>2,093</b></td>
 <td align="right">199</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam</sub></td>
 <td align="right"><b>2,019</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -956,7 +956,7 @@
 | 314 | [Manoj Chand Thaquree](https://github.com/ChandCodeLab) <sub>&#64;ChandCodeLab</sub> | **71** | 4 | <sub>Kathmandu,Nepal</sub> |
 | 315 | [SANTOSH ADHIKARI](https://github.com/codersantoshadhikari) <sub>&#64;codersantoshadhikari</sub> | **70** | 138 | <sub>kathmandu,Nepal</sub> |
 | 316 | [Ashim Lamichhane](https://github.com/ashim888) <sub>&#64;ashim888</sub> | **70** | 127 | <sub>Nepal</sub> |
-| 317 | [Sangam Giri](https://github.com/sangam-giri) <sub>&#64;sangam-giri</sub> | **70** | 105 | <sub>Kathmandu, Nepal</sub> |
+| 317 | [Sangam Giri](https://github.com/sangam-giri) <sub>&#64;sangam-giri</sub> | **70** | 106 | <sub>Kathmandu, Nepal</sub> |
 | 318 | [Prashant Barahi](https://github.com/realpacific) <sub>&#64;realpacific</sub> | **70** | 78 | <sub>Nepal</sub> |
 | 319 | [Aagan Maskey](https://github.com/AaganMaskey) <sub>&#64;AaganMaskey</sub> | **70** | 70 | <sub>Nepal</sub> |
 | 320 | [Rohit Sharma](https://github.com/rohitaryal) <sub>&#64;rohitaryal</sub> | **70** | 51 | <sub>Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,694 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 1,737 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

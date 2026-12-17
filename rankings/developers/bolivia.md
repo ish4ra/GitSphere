@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicobytes"><b>Nicolas Molina Monroy</b></a><br><sub>&#64;nicobytes</sub></td>
 <td align="right"><b>1,404</b></td>
-<td align="right">192</td>
+<td align="right">193</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
@@ -741,12 +741,12 @@
 | 107 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **30** | 24 | <sub>Bolivia</sub> |
 | 108 | [Roy Ruddy Paz Demiquel](https://github.com/ruddypazd) <sub>&#64;ruddypazd</sub> | **30** | 17 | <sub>Santa Cruz - Bolivia</sub> |
 | 109 | [Cristian Mamani](https://github.com/xjkwak) <sub>&#64;xjkwak</sub> | **29** | 95 | <sub>Cochabamba Bolivia</sub> |
-| 110 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **29** | 69 | <sub>La Paz (Bolivia)</sub> |
-| 111 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 42 | <sub>Cochabamba - Bolivia</sub> |
-| 112 | [Antonio Mamani](https://github.com/tonny) <sub>&#64;tonny</sub> | **29** | 28 | <sub>Cochabamba-Bolivia</sub> |
-| 113 | [Jassiel Ovando](https://github.com/jassielof) <sub>&#64;jassielof</sub> | **29** | 0 | <sub>Santa Cruz de la Sierra</sub> |
-| 114 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **28** | 177 | <sub>La Paz - Bolivia</sub> |
-| 115 | [LuisRocha](https://github.com/Luiss2080) <sub>&#64;Luiss2080</sub> | **28** | 82 | <sub>Santa Cruz - Bolivia</sub> |
+| 110 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 42 | <sub>Cochabamba - Bolivia</sub> |
+| 111 | [Antonio Mamani](https://github.com/tonny) <sub>&#64;tonny</sub> | **29** | 28 | <sub>Cochabamba-Bolivia</sub> |
+| 112 | [Jassiel Ovando](https://github.com/jassielof) <sub>&#64;jassielof</sub> | **29** | 0 | <sub>Santa Cruz de la Sierra</sub> |
+| 113 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **28** | 177 | <sub>La Paz - Bolivia</sub> |
+| 114 | [LuisRocha](https://github.com/Luiss2080) <sub>&#64;Luiss2080</sub> | **28** | 82 | <sub>Santa Cruz - Bolivia</sub> |
+| 115 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **28** | 69 | <sub>La Paz (Bolivia)</sub> |
 | 116 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **28** | 58 | <sub>La Paz - Bolivia</sub> |
 | 117 | [Felix Daniel Coca Calvimontes](https://github.com/drkpkg) <sub>&#64;drkpkg</sub> | **28** | 50 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 118 | [Marco Antonio](https://github.com/51114u9) <sub>&#64;51114u9</sub> | **28** | 24 | <sub>Bolivia</sub> |
@@ -1675,7 +1675,7 @@
 | Cochabamba - Bolivia | 27 | █▋ | #21 <a href="https://github.com/mauudev">&#64;mauudev</a> |
 | La Paz Bolivia | 16 | █ | #75 <a href="https://github.com/dianacalizaya">&#64;dianacalizaya</a> |
 | Sucre | 15 | ▉ | #138 <a href="https://github.com/vspimentel">&#64;vspimentel</a> |
-| Cochabamba-Bolivia | 12 | ▊ | #112 <a href="https://github.com/tonny">&#64;tonny</a> |
+| Cochabamba-Bolivia | 12 | ▊ | #111 <a href="https://github.com/tonny">&#64;tonny</a> |
 | Santa Cruz Bolivia | 12 | ▊ | #158 <a href="https://github.com/xandyx2014">&#64;xandyx2014</a> |
 | Sucre - Bolivia | 9 | ▌ | #10 <a href="https://github.com/cwpachecol">&#64;cwpachecol</a> |
 | Tarija | 7 | ▍ | #81 <a href="https://github.com/MiguelT18">&#64;MiguelT18</a> |

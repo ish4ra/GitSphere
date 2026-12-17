@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/ernestorivero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestorivero/Ubigeo-Peru"><b>ernestorivero/Ubigeo-Peru</b></a><br><sub>Base de datos de departamentos, provincias y distritos del Perú (UBIGEO) actualizada al 2019 (El INEI ha actualizado ha…</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">137</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">10</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/sqla-wrapper"><b>jpsca/sqla-wrapper</b></a> <sub>archived</sub><br><sub>A friendly wrapper for modern SQLAlchemy and Alembic</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>

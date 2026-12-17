@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,15 +736,15 @@
 | 102 | [Oumar Kouassi](https://github.com/2ok-k) <sub>&#64;2ok-k</sub> | **14** | 35 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 103 | [Eric Zile](https://github.com/ericzile) <sub>&#64;ericzile</sub> | **14** | 26 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 104 | [Alexis YAO](https://github.com/foulwalf) <sub>&#64;foulwalf</sub> | **14** | 20 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 105 | [iDevo](https://github.com/iDevo-ll) <sub>&#64;iDevo-ll</sub> | **14** | 18 | <sub>Yamoussoukro, côte d&#39;ivoire</sub> |
-| 106 | [EPHREM KADJA](https://github.com/ephrem-kadja) <sub>&#64;ephrem-kadja</sub> | **14** | 1 | <sub>Côte d&#39;Ivoire</sub> |
-| 107 | [Boni Christian](https://github.com/Ahnset) <sub>&#64;Ahnset</sub> | **13** | 100 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 108 | [Jeremie Niondo](https://github.com/jerems225) <sub>&#64;jerems225</sub> | **13** | 57 | <sub>Abidjan, Ivory Coast</sub> |
-| 109 | [Samson MOLOU](https://github.com/samsonmolou) <sub>&#64;samsonmolou</sub> | **13** | 52 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 110 | [Harvey Konan](https://github.com/desireKonan) <sub>&#64;desireKonan</sub> | **13** | 45 | <sub>Ivory Coast, Abidjan</sub> |
-| 111 | [Kodossou](https://github.com/pmkod) <sub>&#64;pmkod</sub> | **13** | 39 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 112 | [Hans-Vernier Begou](https://github.com/hverby) <sub>&#64;hverby</sub> | **13** | 28 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
-| 113 | [Danmo Ariel Kouadio](https://github.com/by-danmo) <sub>&#64;by-danmo</sub> | **13** | 24 | <sub>Abidjan,Côte d&#39;ivoire</sub> |
+| 105 | [EPHREM KADJA](https://github.com/ephrem-kadja) <sub>&#64;ephrem-kadja</sub> | **14** | 1 | <sub>Côte d&#39;Ivoire</sub> |
+| 106 | [Boni Christian](https://github.com/Ahnset) <sub>&#64;Ahnset</sub> | **13** | 100 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 107 | [Jeremie Niondo](https://github.com/jerems225) <sub>&#64;jerems225</sub> | **13** | 57 | <sub>Abidjan, Ivory Coast</sub> |
+| 108 | [Samson MOLOU](https://github.com/samsonmolou) <sub>&#64;samsonmolou</sub> | **13** | 52 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 109 | [Harvey Konan](https://github.com/desireKonan) <sub>&#64;desireKonan</sub> | **13** | 45 | <sub>Ivory Coast, Abidjan</sub> |
+| 110 | [Kodossou](https://github.com/pmkod) <sub>&#64;pmkod</sub> | **13** | 39 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 111 | [Hans-Vernier Begou](https://github.com/hverby) <sub>&#64;hverby</sub> | **13** | 28 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
+| 112 | [Danmo Ariel Kouadio](https://github.com/by-danmo) <sub>&#64;by-danmo</sub> | **13** | 24 | <sub>Abidjan,Côte d&#39;ivoire</sub> |
+| 113 | [iDevo](https://github.com/iDevo-ll) <sub>&#64;iDevo-ll</sub> | **13** | 18 | <sub>Yamoussoukro, côte d&#39;ivoire</sub> |
 | 114 | [Alexis Pondo](https://github.com/alexispondo) <sub>&#64;alexispondo</sub> | **13** | 10 | <sub>Ivory Coast, Abidjan</sub> |
 | 115 | [Cedric Achi](https://github.com/blay12cedric) <sub>&#64;blay12cedric</sub> | **13** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 116 | [Serge Emmanuel KONAN](https://github.com/sergeemmanuelk) <sub>&#64;sergeemmanuelk</sub> | **13** | 9 | <sub>Abidjan, Ivory Coast</sub> |
@@ -1669,7 +1669,7 @@
 | Abidjan | 424 | ████████ | #5 <a href="https://github.com/devakone">&#64;devakone</a> |
 | Abidjan Côte d&#39;Ivoire | 35 | ▋ | #1 <a href="https://github.com/Langageneo">&#64;Langageneo</a> |
 | Abidjan - Côte d&#39;Ivoire | 19 | ▍ | #19 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
-| Yamoussoukro | 15 | ▎ | #105 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
+| Yamoussoukro | 15 | ▎ | #113 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
 | Côte d&#39;Ivoire - Abidjan | 8 | ▏ | #47 <a href="https://github.com/ferdikam">&#64;ferdikam</a> |
 | Cocody | 8 | ▏ | #158 <a href="https://github.com/AlMoustapha01">&#64;AlMoustapha01</a> |
 | Abidjan-Côte d&#39;Ivoire | 8 | ▏ | #167 <a href="https://github.com/AndersonKouadioDev">&#64;AndersonKouadioDev</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DanielArturoAlejoAlvarez"><img src="https://avatars.githubusercontent.com/u/18106359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielArturoAlejoAlvarez"><b>Daniel Arturo Alejo Álvarez</b></a><br><sub>&#64;DanielArturoAlejoAlvarez</sub></td>
-<td align="right"><b>2,765</b></td>
+<td align="right"><b>2,764</b></td>
 <td align="right">97</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bastndev"><img src="https://avatars.githubusercontent.com/u/113950039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastndev"><b>bastndev</b></a><br><sub>&#64;bastndev</sub></td>
-<td align="right"><b>1,383</b></td>
+<td align="right"><b>1,382</b></td>
 <td align="right">155</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/matedor159"><img src="https://avatars.githubusercontent.com/u/63132120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matedor159"><b>Gonzalo Moreno Villalobos</b></a><br><sub>&#64;matedor159</sub></td>
-<td align="right"><b>1,281</b></td>
+<td align="right"><b>1,279</b></td>
 <td align="right">18</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mabelolivera10"><img src="https://avatars.githubusercontent.com/u/131488004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabelolivera10"><b>MABEL QUISPE OLIVERA</b></a><br><sub>&#64;mabelolivera10</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,185</b></td>
 <td align="right">88</td>
 <td><sub>LIMA, PERU</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaderytm"><b>Jade</b></a><br><sub>&#64;jaderytm</sub></td>
-<td align="right"><b>1,162</b></td>
+<td align="right"><b>1,165</b></td>
 <td align="right">62</td>
 <td><sub>Lima</sub></td>
 </tr>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/HackUnderway"><img src="https://avatars.githubusercontent.com/u/75584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackUnderway"><b>Hack Underway</b></a><br><sub>&#64;HackUnderway</sub></td>
+<td align="right"><b>583</b></td>
+<td align="right">46</td>
+<td><sub>Lima - Perú</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/csaybar"><img src="https://avatars.githubusercontent.com/u/16768318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csaybar"><b>Cesar Aybar</b></a><br><sub>&#64;csaybar</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">122</td>
 <td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/HackUnderway"><img src="https://avatars.githubusercontent.com/u/75584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackUnderway"><b>Hack Underway</b></a><br><sub>&#64;HackUnderway</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">46</td>
-<td><sub>Lima - Perú</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

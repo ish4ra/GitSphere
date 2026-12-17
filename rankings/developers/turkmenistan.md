@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 784</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 784</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,38 +612,38 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dayanch437"><b>Salarov Dayanch Kemalovich</b></a><br><sub>&#64;Dayanch437</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">8</td>
-<td><sub>Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/akynyaz"><img src="https://avatars.githubusercontent.com/u/81246520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akynyaz"><b>Akynýaz</b></a><br><sub>&#64;akynyaz</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">28</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/rasulow"><img src="https://avatars.githubusercontent.com/u/91959072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasulow"><b>Arslan</b></a><br><sub>&#64;rasulow</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">28</td>
 <td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/arsgozel"><img src="https://avatars.githubusercontent.com/u/116666726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsgozel"><b>Gözel</b></a><br><sub>&#64;arsgozel</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
 <td><sub>Ashgabat/Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dayanch437"><b>Salarov Dayanch Kemalovich</b></a><br><sub>&#64;Dayanch437</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">8</td>
+<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

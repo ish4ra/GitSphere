@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/perborgen"><img src="https://avatars.githubusercontent.com/u/2429547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perborgen"><b>Per Harald Borgen</b></a><br><sub>&#64;perborgen</sub></td>
-<td align="right"><b>2,149</b></td>
+<td align="right"><b>2,148</b></td>
 <td align="right">83</td>
 <td><sub>Norge</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/AmirhosseinHonardoust"><img src="https://avatars.githubusercontent.com/u/88084572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirhosseinHonardoust"><b>Amir</b></a><br><sub>&#64;AmirhosseinHonardoust</sub></td>
-<td align="right"><b>1,697</b></td>
+<td align="right"><b>1,699</b></td>
 <td align="right">118</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphw"><b>Rafael Winterhalter</b></a><br><sub>&#64;raphw</sub></td>
-<td align="right"><b>1,562</b></td>
-<td align="right">83</td>
+<td align="right"><b>1,563</b></td>
+<td align="right">84</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/mhadaily"><img src="https://avatars.githubusercontent.com/u/1325451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhadaily"><b>Majid Hajian</b></a><br><sub>&#64;mhadaily</sub></td>
-<td align="right"><b>1,347</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">156</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/SimenB"><img src="https://avatars.githubusercontent.com/u/1404810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimenB"><b>Simen Bekkhus</b></a><br><sub>&#64;SimenB</sub></td>
-<td align="right"><b>1,280</b></td>
+<td align="right"><b>1,281</b></td>
 <td align="right">262</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/yohanesnuwara"><img src="https://avatars.githubusercontent.com/u/51282928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yohanesnuwara"><b>yohanesnuwara</b></a><br><sub>&#64;yohanesnuwara</sub></td>
-<td align="right"><b>1,274</b></td>
+<td align="right"><b>1,275</b></td>
 <td align="right">141</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/0Chencc"><img src="https://avatars.githubusercontent.com/u/19362246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0Chencc"><b>0chencc</b></a><br><sub>&#64;0Chencc</sub></td>
-<td align="right"><b>1,201</b></td>
+<td align="right"><b>1,203</b></td>
 <td align="right">40</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/tipsy"><img src="https://avatars.githubusercontent.com/u/1521451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tipsy"><b>David</b></a><br><sub>&#64;tipsy</sub></td>
-<td align="right"><b>1,119</b></td>
+<td align="right"><b>1,118</b></td>
 <td align="right">77</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/mikaelbr"><img src="https://avatars.githubusercontent.com/u/606374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikaelbr"><b>Mikael Brevik</b></a><br><sub>&#64;mikaelbr</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">214</td>
 <td><sub>Molde, Norway</sub></td>
 </tr>
@@ -860,8 +860,8 @@
 | 226 | [xenocidewiki](https://github.com/xenocidewiki) <sub>&#64;xenocidewiki</sub> | **175** | 44 | <sub>Norway</sub> |
 | 227 | [Anne Fouilloux](https://github.com/annefou) <sub>&#64;annefou</sub> | **174** | 370 | <sub>Oslo, NO</sub> |
 | 228 | [Trond A Ekseth](https://github.com/haste) <sub>&#64;haste</sub> | **174** | 58 | <sub>Oslo, Norway</sub> |
-| 229 | [Torbjørn Rognes](https://github.com/torognes) <sub>&#64;torognes</sub> | **173** | 21 | <sub>Oslo, Norway</sub> |
-| 230 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **172** | 111 | <sub>Oslo, Norway</sub> |
+| 229 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **172** | 111 | <sub>Oslo, Norway</sub> |
+| 230 | [Torbjørn Rognes](https://github.com/torognes) <sub>&#64;torognes</sub> | **172** | 21 | <sub>Oslo, Norway</sub> |
 | 231 | [Simen](https://github.com/Roxedus) <sub>&#64;Roxedus</sub> | **171** | 53 | <sub>Oslo</sub> |
 | 232 | [Austin Bingham](https://github.com/abingham) <sub>&#64;abingham</sub> | **170** | 236 | <sub>Heggedal, Norway</sub> |
 | 233 | [Benedicte Raae](https://github.com/raae) <sub>&#64;raae</sub> | **170** | 82 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,706 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,727 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

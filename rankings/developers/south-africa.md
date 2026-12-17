@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Carrington-dev"><img src="https://avatars.githubusercontent.com/u/79579279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carrington-dev"><b>Carrington Muleya</b></a><br><sub>&#64;Carrington-dev</sub></td>
-<td align="right"><b>3,755</b></td>
+<td align="right"><b>3,765</b></td>
 <td align="right">35</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主</b></a><br><sub>&#64;limbopro</sub></td>
-<td align="right"><b>2,767</b></td>
+<td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主 🌈🌝🐳🏳️🌈</b></a><br><sub>&#64;limbopro</sub></td>
+<td align="right"><b>2,773</b></td>
 <td align="right">75</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/KabeloM13"><img src="https://avatars.githubusercontent.com/u/227147147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KabeloM13"><b>Kabelo M.</b></a><br><sub>&#64;KabeloM13</sub></td>
-<td align="right"><b>2,544</b></td>
+<td align="right"><b>2,548</b></td>
 <td align="right">3</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
@@ -53,28 +53,28 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/fluffypony"><img src="https://avatars.githubusercontent.com/u/1944293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffypony"><b>Riccardo Spagni</b></a><br><sub>&#64;fluffypony</sub></td>
-<td align="right"><b>1,539</b></td>
+<td align="right"><b>1,538</b></td>
 <td align="right">84</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/cazzwastaken"><img src="https://avatars.githubusercontent.com/u/86018767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cazzwastaken"><b>cazz</b></a><br><sub>&#64;cazzwastaken</sub></td>
-<td align="right"><b>1,538</b></td>
+<td align="right"><b>1,537</b></td>
 <td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/schalkventer"><img src="https://avatars.githubusercontent.com/u/14258328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkventer"><b>Schalk Venter</b></a><br><sub>&#64;schalkventer</sub></td>
-<td align="right"><b>1,174</b></td>
-<td align="right">205</td>
+<td align="right"><b>1,175</b></td>
+<td align="right">206</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mikechiloane"><img src="https://avatars.githubusercontent.com/u/38855352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikechiloane"><b>Mike Nhlanhla Chiloane</b></a><br><sub>&#64;mikechiloane</sub></td>
-<td align="right"><b>1,153</b></td>
+<td align="right"><b>1,152</b></td>
 <td align="right">48</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattleibow"><b>Matthew Leibowitz</b></a><br><sub>&#64;mattleibow</sub></td>
 <td align="right"><b>1,113</b></td>
-<td align="right">529</td>
+<td align="right">530</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
@@ -1354,7 +1354,7 @@
 | 704 | [Jerry Modiba](https://github.com/Jerryart42) <sub>&#64;Jerryart42</sub> | **38** | 2 | <sub>johannesburg, South Africa</sub> |
 | 705 | [Jerrybelz](https://github.com/Jerrybelz) <sub>&#64;Jerrybelz</sub> | **38** | 2 | <sub>cape Town, south africa</sub> |
 | 706 | [Sibabalwe Qamata](https://github.com/sibabalwe-qamata) <sub>&#64;sibabalwe-qamata</sub> | **37** | 128 | <sub>South Africa, Cape Town</sub> |
-| 707 | [stringhandler](https://github.com/stringhandler) <sub>&#64;stringhandler</sub> | **37** | 118 | <sub>Johannesburg, South Africa</sub> |
+| 707 | [stringhandler](https://github.com/stringhandler) <sub>&#64;stringhandler</sub> | **37** | 119 | <sub>Johannesburg, South Africa</sub> |
 | 708 | [Siphamandla Zolakhe](https://github.com/sphavix) <sub>&#64;sphavix</sub> | **37** | 92 | <sub>Johannesburg, South Africa</sub> |
 | 709 | [RuthBlossom (Ruth Stewart)](https://github.com/RuthBlossom) <sub>&#64;RuthBlossom</sub> | **37** | 89 | <sub>South Africa</sub> |
 | 710 | [Pho3niX90](https://github.com/Pho3niX90) <sub>&#64;Pho3niX90</sub> | **37** | 69 | <sub>South Africa, Pretoria</sub> |

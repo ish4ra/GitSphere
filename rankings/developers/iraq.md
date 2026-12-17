@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Aziz-AXG"><img src="https://avatars.githubusercontent.com/u/74980212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-AXG"><b>Aziz falah</b></a><br><sub>&#64;Aziz-AXG</sub></td>
-<td align="right"><b>3,588</b></td>
+<td align="right"><b>3,590</b></td>
 <td align="right">23</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam</sub></td>
-<td align="right"><b>2,980</b></td>
+<td align="right"><b>2,981</b></td>
 <td align="right">76</td>
 <td><sub>iraq-baghdad</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,089</b></td>
+<td align="right"><b>2,090</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Mohammadkrd1"><img src="https://avatars.githubusercontent.com/u/142540681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammadkrd1"><b>Mohamed Krd</b></a><br><sub>&#64;Mohammadkrd1</sub></td>
-<td align="right"><b>1,759</b></td>
+<td align="right"><b>1,760</b></td>
 <td align="right">6</td>
 <td><sub>Zakho, Iraq</sub></td>
 </tr>

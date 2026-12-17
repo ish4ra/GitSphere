@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,24 +542,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/elastic-docker"><b>xeraa/elastic-docker</b></a><br><sub>Development setups for Elasticsearch and Kibana with docker-compose</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">70</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><img src="https://github.com/saulhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulhdev/ZimLX"><b>saulhdev/ZimLX</b></a> <sub>archived</sub><br><sub>Open Source and free launcher for Android</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/elastic-docker"><b>xeraa/elastic-docker</b></a><br><sub>Development setups for Elasticsearch and Kibana with docker-compose</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">70</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>

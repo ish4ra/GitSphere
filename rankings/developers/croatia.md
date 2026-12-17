@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -799,8 +799,8 @@
 | 165 | [Tridsat](https://github.com/tridsat) <sub>&#64;tridsat</sub> | **59** | 5 | <sub>Croatia Zagreb</sub> |
 | 166 | [Edi Modrić](https://github.com/emodric) <sub>&#64;emodric</sub> | **58** | 116 | <sub>Zagreb, Croatia</sub> |
 | 167 | [Domagoj Kriskovic](https://github.com/domagojk) <sub>&#64;domagojk</sub> | **58** | 54 | <sub>Zagreb, Croatia</sub> |
-| 168 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **58** | 53 | <sub>Split, Croatia</sub> |
-| 169 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
+| 168 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
+| 169 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **57** | 54 | <sub>Split, Croatia</sub> |
 | 170 | [Vanja Radovanović](https://github.com/elvanja) <sub>&#64;elvanja</sub> | **57** | 51 | <sub>Pula, Croatia</sub> |
 | 171 | [Frano Sincic](https://github.com/mandryllo) <sub>&#64;mandryllo</sub> | **57** | 11 | <sub>Split, Croatia</sub> |
 | 172 | [Ivo Dolenc](https://github.com/ivodolenc) <sub>&#64;ivodolenc</sub> | **57** | 6 | <sub>Croatia</sub> |
@@ -831,11 +831,11 @@
 | 197 | [Bero](https://github.com/bgrgicak) <sub>&#64;bgrgicak</sub> | **49** | 78 | <sub>Croatia</sub> |
 | 198 | [Luka Perkov](https://github.com/lperkov) <sub>&#64;lperkov</sub> | **49** | 42 | <sub>Croatia</sub> |
 | 199 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |
-| 200 | [Marko Devcic](https://github.com/deva666) <sub>&#64;deva666</sub> | **49** | 23 | <sub>Croatia</sub> |
-| 201 | [Brando Koch](https://github.com/brandokoch) <sub>&#64;brandokoch</sub> | **49** | 15 | <sub>Croatia</sub> |
-| 202 | [Matija Stepanic](https://github.com/stepanic) <sub>&#64;stepanic</sub> | **48** | 122 | <sub>Zagreb, Croatia</sub> |
-| 203 | [David Abram](https://github.com/davidabram) <sub>&#64;davidabram</sub> | **48** | 97 | <sub>Croatia</sub> |
-| 204 | [Ivo Kovačević](https://github.com/ikovac) <sub>&#64;ikovac</sub> | **48** | 61 | <sub>Split, Croatia</sub> |
+| 200 | [Brando Koch](https://github.com/brandokoch) <sub>&#64;brandokoch</sub> | **49** | 15 | <sub>Croatia</sub> |
+| 201 | [Matija Stepanic](https://github.com/stepanic) <sub>&#64;stepanic</sub> | **48** | 122 | <sub>Zagreb, Croatia</sub> |
+| 202 | [David Abram](https://github.com/davidabram) <sub>&#64;davidabram</sub> | **48** | 97 | <sub>Croatia</sub> |
+| 203 | [Ivo Kovačević](https://github.com/ikovac) <sub>&#64;ikovac</sub> | **48** | 61 | <sub>Split, Croatia</sub> |
+| 204 | [Marko Devcic](https://github.com/deva666) <sub>&#64;deva666</sub> | **48** | 23 | <sub>Croatia</sub> |
 | 205 | [Vedran Karačić](https://github.com/vkaracic) <sub>&#64;vkaracic</sub> | **48** | 22 | <sub>Croatia</sub> |
 | 206 | [Silvio Simunic](https://github.com/ssimunic) <sub>&#64;ssimunic</sub> | **48** | 20 | <sub>Croatia</sub> |
 | 207 | [prasimix](https://github.com/prasimix) <sub>&#64;prasimix</sub> | **48** | 7 | <sub>Croatia</sub> |
@@ -1124,7 +1124,7 @@
 | 482 | [Juraj Crljenko](https://github.com/UltraXDZN) <sub>&#64;UltraXDZN</sub> | **21** | 59 | <sub>Pula, Croatia</sub> |
 | 483 | [Ruslan Skira](https://github.com/Ruslan-Skira) <sub>&#64;Ruslan-Skira</sub> | **21** | 55 | <sub>Croatia</sub> |
 | 484 | [Kristijan Žic](https://github.com/KristijanZic) <sub>&#64;KristijanZic</sub> | **21** | 54 | <sub>Croatia</sub> |
-| 485 | [Valentino Međimorec](https://github.com/valicm) <sub>&#64;valicm</sub> | **21** | 54 | <sub>Croatia</sub> |
+| 485 | [Valentino Međimorec](https://github.com/valicm) <sub>&#64;valicm</sub> | **21** | 53 | <sub>Croatia</sub> |
 | 486 | [Marin](https://github.com/mrn-aglic) <sub>&#64;mrn-aglic</sub> | **21** | 47 | <sub>Split, Croatia</sub> |
 | 487 | [livanov93](https://github.com/livanov93) <sub>&#64;livanov93</sub> | **21** | 41 | <sub>Zadar, Croatia</sub> |
 | 488 | [Toni Peric](https://github.com/toniperic) <sub>&#64;toniperic</sub> | **21** | 41 | <sub>Croatia</sub> |

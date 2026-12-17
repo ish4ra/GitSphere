@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 89</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 90</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/offchain-sdk"><b>berachain/offchain-sdk</b></a><br><sub>A framework for building off-chain services for EVM chains</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">123</td>
 <td>Solidity</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 17 | ██████▊ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
 | TypeScript | 17 | ██████▊ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
-| Solidity | 7 | ██▊ | 598 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
+| Solidity | 7 | ██▊ | 599 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
 | Python | 6 | ██▍ | 680 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
-- **Location discovery:** term 43 of 67 in round 1.
+- **Location discovery:** term 46 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jojoldu"><img src="https://avatars.githubusercontent.com/u/7760496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoldu"><b>DongUk Lee</b></a><br><sub>&#64;jojoldu</sub></td>
-<td align="right"><b>6,729</b></td>
+<td align="right"><b>6,730</b></td>
 <td align="right">231</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gezine"><b>Gezine</b></a><br><sub>&#64;Gezine</sub></td>
-<td align="right"><b>4,594</b></td>
+<td align="right"><b>4,595</b></td>
 <td align="right">6</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdy1"><b>Donny/강동윤</b></a><br><sub>&#64;kdy1</sub></td>
-<td align="right"><b>4,515</b></td>
+<td align="right"><b>4,516</b></td>
 <td align="right">332</td>
 <td><sub>South korea</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hahwul"><b>hahwul</b></a><br><sub>&#64;hahwul</sub></td>
-<td align="right"><b>3,160</b></td>
+<td align="right"><b>3,161</b></td>
 <td align="right">234</td>
 <td><sub>Republic of Korea</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/trustin"><img src="https://avatars.githubusercontent.com/u/173918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trustin"><b>Trustin Lee</b></a><br><sub>&#64;trustin</sub></td>
-<td align="right"><b>2,982</b></td>
+<td align="right"><b>2,983</b></td>
 <td align="right">42</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mingrammer"><img src="https://avatars.githubusercontent.com/u/6178510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mingrammer"><b>MinJae Kwon</b></a><br><sub>&#64;mingrammer</sub></td>
-<td align="right"><b>2,419</b></td>
+<td align="right"><b>2,418</b></td>
 <td align="right">184</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zzsza"><img src="https://avatars.githubusercontent.com/u/18207755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zzsza"><b>Seong Yun Byeon</b></a><br><sub>&#64;zzsza</sub></td>
-<td align="right"><b>2,168</b></td>
+<td align="right"><b>2,166</b></td>
 <td align="right">30</td>
 <td><sub>Seoul, republic of korea</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/graykode"><img src="https://avatars.githubusercontent.com/u/10525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graykode"><b>Tae Hwan Jung</b></a><br><sub>&#64;graykode</sub></td>
-<td align="right"><b>1,980</b></td>
+<td align="right"><b>1,981</b></td>
 <td align="right">71</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/outsideris"><img src="https://avatars.githubusercontent.com/u/390146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/outsideris"><b>Outsider</b></a><br><sub>&#64;outsideris</sub></td>
-<td align="right"><b>1,701</b></td>
+<td align="right"><b>1,699</b></td>
 <td align="right">181</td>
 <td><sub>Gyeonggi-do, Republic of Korea</sub></td>
 </tr>
@@ -200,15 +200,15 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junhoyeo"><b>Junho Yeo</b></a><br><sub>&#64;junhoyeo</sub></td>
-<td align="right"><b>1,687</b></td>
-<td align="right">405</td>
+<td align="right"><b>1,688</b></td>
+<td align="right">407</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/deep-diver"><img src="https://avatars.githubusercontent.com/u/26025527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deep-diver"><b>Chansung Park</b></a><br><sub>&#64;deep-diver</sub></td>
 <td align="right"><b>1,582</b></td>
-<td align="right">266</td>
+<td align="right">267</td>
 <td><sub>South Korea</sub></td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/posquit0"><img src="https://avatars.githubusercontent.com/u/1484002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posquit0"><b>Byungjin Park (Claud)</b></a><br><sub>&#64;posquit0</sub></td>
-<td align="right"><b>1,550</b></td>
+<td align="right"><b>1,549</b></td>
 <td align="right">112</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/zema1"><img src="https://avatars.githubusercontent.com/u/20637881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zema1"><b>koalr</b></a><br><sub>&#64;zema1</sub></td>
-<td align="right"><b>1,428</b></td>
+<td align="right"><b>1,429</b></td>
 <td align="right">22</td>
 <td><sub>South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/infoversedev"><img src="https://avatars.githubusercontent.com/u/63479002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infoversedev"><b>Jihyun</b></a><br><sub>&#64;infoversedev</sub></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,414</b></td>
 <td align="right">33</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/krkarma777"><img src="https://avatars.githubusercontent.com/u/149022496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krkarma777"><b>YUJUN OH</b></a><br><sub>&#64;krkarma777</sub></td>
-<td align="right"><b>1,362</b></td>
+<td align="right"><b>1,361</b></td>
 <td align="right">41</td>
 <td><sub>🌍 Seoul, South Korea</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/gisbi-kim"><img src="https://avatars.githubusercontent.com/u/14989535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gisbi-kim"><b>Giseop Kim</b></a><br><sub>&#64;gisbi-kim</sub></td>
 <td align="right"><b>1,215</b></td>
-<td align="right">305</td>
+<td align="right">306</td>
 <td><sub>Daegu, South Korea</sub></td>
 </tr>
 <tr>
@@ -304,29 +304,29 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/minirang"><img src="https://avatars.githubusercontent.com/u/220184520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minirang"><b>김민성 (서울민트초코)</b></a><br><sub>&#64;minirang</sub></td>
+<td align="right"><b>1,141</b></td>
+<td align="right">30</td>
+<td><sub>South Korea</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/ildoonet"><img src="https://avatars.githubusercontent.com/u/1115758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ildoonet"><b>curtis.abcd</b></a><br><sub>&#64;ildoonet</sub></td>
 <td align="right"><b>1,140</b></td>
 <td align="right">34</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><a href="https://github.com/minirang"><img src="https://avatars.githubusercontent.com/u/220184520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minirang"><b>김민성 (서울민트초코)</b></a><br><sub>&#64;minirang</sub></td>
-<td align="right"><b>1,133</b></td>
-<td align="right">30</td>
-<td><sub>South Korea</sub></td>
-</tr>
-<tr>
 <td align="right">43</td>
 <td><a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revfactory"><b>Minho Hwang</b></a><br><sub>&#64;revfactory</sub></td>
-<td align="right"><b>1,109</b></td>
+<td align="right"><b>1,110</b></td>
 <td align="right">343</td>
 <td><sub>South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/chltjdrhd777"><img src="https://avatars.githubusercontent.com/u/58500558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chltjdrhd777"><b>devAnderson</b></a><br><sub>&#64;chltjdrhd777</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">38</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -852,8 +852,8 @@
 | 218 | [YoungJoong Kim](https://github.com/revsic) <sub>&#64;revsic</sub> | **388** | 52 | <sub>Seoul, Republic of Korea</sub> |
 | 219 | [YouJin Jung](https://github.com/jung-youjin) <sub>&#64;jung-youjin</sub> | **386** | 96 | <sub>Seoul, Korea</sub> |
 | 220 | [Seo Sanghyeon](https://github.com/sanxiyn) <sub>&#64;sanxiyn</sub> | **386** | 75 | <sub>Seoul, South Korea</sub> |
-| 221 | [Joohong Lee](https://github.com/roomylee) <sub>&#64;roomylee</sub> | **385** | 25 | <sub>Seoul, South Korea</sub> |
-| 222 | [hojun.lee](https://github.com/paullabkorea) <sub>&#64;paullabkorea</sub> | **383** | 71 | <sub>jeju</sub> |
+| 221 | [hojun.lee](https://github.com/paullabkorea) <sub>&#64;paullabkorea</sub> | **383** | 71 | <sub>jeju</sub> |
+| 222 | [Joohong Lee](https://github.com/roomylee) <sub>&#64;roomylee</sub> | **383** | 25 | <sub>Seoul, South Korea</sub> |
 | 223 | [Jung Do Hyun](https://github.com/serithemage) <sub>&#64;serithemage</sub> | **379** | 127 | <sub>Seoul Korea</sub> |
 | 224 | [Jooy](https://github.com/jooy2) <sub>&#64;jooy2</sub> | **379** | 50 | <sub>South Korea</sub> |
 | 225 | [Gyuwon Yi](https://github.com/gyuwon) <sub>&#64;gyuwon</sub> | **379** | 49 | <sub>Korea, South</sub> |
@@ -948,12 +948,12 @@
 | 306 | [SEONGMI LEE](https://github.com/237summit) <sub>&#64;237summit</sub> | **310** | 36 | <sub>SEOUL, KOREA</sub> |
 | 307 | [Sugyeong Lee](https://github.com/code-sum) <sub>&#64;code-sum</sub> | **310** | 31 | <sub>Seoul, Republic of Korea</sub> |
 | 308 | [Minyeob Kim](https://github.com/minyeamer) <sub>&#64;minyeamer</sub> | **309** | 47 | <sub>Seoul, South Korea</sub> |
-| 309 | [Youngwan Lee](https://github.com/youngwanLEE) <sub>&#64;youngwanLEE</sub> | **309** | 41 | <sub>South Korea</sub> |
-| 310 | [vivi-kim](https://github.com/YebinKim) <sub>&#64;YebinKim</sub> | **309** | 25 | <sub>South Korea</sub> |
-| 311 | [Jung Yeon Lee](https://github.com/curieuxjy) <sub>&#64;curieuxjy</sub> | **308** | 377 | <sub>Seoul</sub> |
-| 312 | [Speedyfriend67](https://github.com/speedyfriend433) <sub>&#64;speedyfriend433</sub> | **308** | 216 | <sub>South Korea</sub> |
-| 313 | [Geon Lee](https://github.com/dl0312) <sub>&#64;dl0312</sub> | **308** | 82 | <sub>Seoul, Republic of Korea</sub> |
-| 314 | [Juhee Kang](https://github.com/claudiajkang) <sub>&#64;claudiajkang</sub> | **308** | 60 | <sub>Seoul, Korea</sub> |
+| 309 | [vivi-kim](https://github.com/YebinKim) <sub>&#64;YebinKim</sub> | **309** | 25 | <sub>South Korea</sub> |
+| 310 | [Jung Yeon Lee](https://github.com/curieuxjy) <sub>&#64;curieuxjy</sub> | **308** | 377 | <sub>Seoul</sub> |
+| 311 | [Speedyfriend67](https://github.com/speedyfriend433) <sub>&#64;speedyfriend433</sub> | **308** | 216 | <sub>South Korea</sub> |
+| 312 | [Geon Lee](https://github.com/dl0312) <sub>&#64;dl0312</sub> | **308** | 82 | <sub>Seoul, Republic of Korea</sub> |
+| 313 | [Juhee Kang](https://github.com/claudiajkang) <sub>&#64;claudiajkang</sub> | **308** | 60 | <sub>Seoul, Korea</sub> |
+| 314 | [Youngwan Lee](https://github.com/youngwanLEE) <sub>&#64;youngwanLEE</sub> | **308** | 41 | <sub>South Korea</sub> |
 | 315 | [Junsuk Oh](https://github.com/junsuk5) <sub>&#64;junsuk5</sub> | **307** | 267 | <sub>Osan, South Korea</sub> |
 | 316 | [Cheolkie Kim](https://github.com/ckiekim) <sub>&#64;ckiekim</sub> | **306** | 135 | <sub>Seoul, Korea</sub> |
 | 317 | [devfon](https://github.com/Huffon) <sub>&#64;Huffon</sub> | **305** | 30 | <sub>Seoul, Korea</sub> |
@@ -1203,15 +1203,15 @@
 | 553 | [kok202](https://github.com/kok202) <sub>&#64;kok202</sub> | **211** | 15 | <sub>South Korea</sub> |
 | 554 | [Eunyeong Young Kim](https://github.com/unnnyong) <sub>&#64;unnnyong</sub> | **211** | 12 | <sub>SEOUL, SOUTH KOREA</sub> |
 | 555 | [Yukyung Choi](https://github.com/unizard) <sub>&#64;unizard</sub> | **210** | 101 | <sub>South, Korea</sub> |
-| 556 | [Jaewe Heo](https://github.com/importre) <sub>&#64;importre</sub> | **209** | 148 | <sub>Seoul, Korea</sub> |
-| 557 | [YoungriKIM](https://github.com/YoungriKIM) <sub>&#64;YoungriKIM</sub> | **209** | 35 | <sub>Seoul</sub> |
-| 558 | [우준성 (Henry Woo)](https://github.com/henrywoo0) <sub>&#64;henrywoo0</sub> | **209** | 14 | <sub>Daegu, Korea</sub> |
-| 559 | [Harang](https://github.com/saseungmin) <sub>&#64;saseungmin</sub> | **208** | 124 | <sub>Seoul, South Korea</sub> |
-| 560 | [Jinia](https://github.com/jinia91) <sub>&#64;jinia91</sub> | **208** | 83 | <sub>Seoul,Korea</sub> |
-| 561 | [Chanseok Kang](https://github.com/goodboychan) <sub>&#64;goodboychan</sub> | **208** | 51 | <sub>Seoul, South Korea</sub> |
-| 562 | [Chance](https://github.com/tropicalchancer) <sub>&#64;tropicalchancer</sub> | **208** | 47 | <sub>Seoul, South Korea</sub> |
-| 563 | [byunghoo.yu](https://github.com/goyusia) <sub>&#64;goyusia</sub> | **207** | 220 | <sub>Seoul, South Korea</sub> |
-| 564 | [Yunho Maeng](https://github.com/yunho0130) <sub>&#64;yunho0130</sub> | **207** | 205 | <sub>Seoul, South Korea</sub> |
+| 556 | [YoungriKIM](https://github.com/YoungriKIM) <sub>&#64;YoungriKIM</sub> | **209** | 35 | <sub>Seoul</sub> |
+| 557 | [우준성 (Henry Woo)](https://github.com/henrywoo0) <sub>&#64;henrywoo0</sub> | **209** | 14 | <sub>Daegu, Korea</sub> |
+| 558 | [Harang](https://github.com/saseungmin) <sub>&#64;saseungmin</sub> | **208** | 124 | <sub>Seoul, South Korea</sub> |
+| 559 | [Jinia](https://github.com/jinia91) <sub>&#64;jinia91</sub> | **208** | 83 | <sub>Seoul,Korea</sub> |
+| 560 | [Chanseok Kang](https://github.com/goodboychan) <sub>&#64;goodboychan</sub> | **208** | 51 | <sub>Seoul, South Korea</sub> |
+| 561 | [Chance](https://github.com/tropicalchancer) <sub>&#64;tropicalchancer</sub> | **208** | 47 | <sub>Seoul, South Korea</sub> |
+| 562 | [byunghoo.yu](https://github.com/goyusia) <sub>&#64;goyusia</sub> | **207** | 220 | <sub>Seoul, South Korea</sub> |
+| 563 | [Yunho Maeng](https://github.com/yunho0130) <sub>&#64;yunho0130</sub> | **207** | 205 | <sub>Seoul, South Korea</sub> |
+| 564 | [Jaewe Heo](https://github.com/importre) <sub>&#64;importre</sub> | **207** | 148 | <sub>Seoul, Korea</sub> |
 | 565 | [Jeongjun Aiden Kim](https://github.com/Two-Jay) <sub>&#64;Two-Jay</sub> | **207** | 112 | <sub>Seoul</sub> |
 | 566 | [Roto (TAEHEE KIM)](https://github.com/rotoshine) <sub>&#64;rotoshine</sub> | **207** | 88 | <sub>Republic of korea</sub> |
 | 567 | [Jaejun Yoo](https://github.com/jaejun-yoo) <sub>&#64;jaejun-yoo</sub> | **207** | 69 | <sub>Ulsan, South Korea</sub> |

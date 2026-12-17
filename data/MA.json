@@ -5,7 +5,7 @@
 "country": {"code":"MA","name":"Morocco","slug":"morocco"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":216,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":216,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORh2H-Q","name":"PLFM_RADAR","nameWithOwner":"NawfalMotii79/PLFM_RADAR","url":"https://github.com/NawfalMotii79/PLFM_RADAR","description":"Open-source, low-cost 10.5 GHz PLFM phased array RADAR system","stars":27673,"forks":6177,"primaryLanguage":"PLSQL","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-03-08T23:20:58Z","pushedAt":"2026-12-09T00:51:43Z","archived":false,"owner":{"login":"NawfalMotii79","name":null,"type":"User","url":"https://github.com/NawfalMotii79","location":"Casablanca, MOROCCO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4OTg2Nzcz","name":"stackedit","nameWithOwner":"benweet/stackedit","url":"https://github.com/benweet/stackedit","description":"In-browser Markdown editor","stars":23121,"forks":2816,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2013-03-24T13:46:06Z","pushedAt":"2023-07-04T16:12:06Z","archived":false,"owner":{"login":"benweet","name":"Benoit Schweblin","type":"User","url":"https://github.com/benweet","location":"Marrakech, Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzOTQ4Mjg4NDU=","name":"SkillNER","nameWithOwner":"AnasAito/SkillNER","url":"https://github.com/AnasAito/SkillNER","description":"A (smart) rule based NLP module to extract job skills from text","stars":217,"forks":66,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-08-11T01:47:27Z","pushedAt":"2024-01-28T20:41:40Z","archived":false,"owner":{"login":"AnasAito","name":"Anas AIT AOMAR","type":"User","url":"https://github.com/AnasAito","location":"Safi , Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNjA5Mjk4OTU=","name":"autowire","nameWithOwner":"elghazal-a/autowire","url":"https://github.com/elghazal-a/autowire","description":"Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend.","stars":216,"forks":20,"primaryLanguage":"Go","license":{"spdxId":"MPL-2.0"},"createdAt":"2018-12-08T10:51:23Z","pushedAt":"2022-02-26T13:06:00Z","archived":false,"owner":{"login":"elghazal-a","name":"Elghazal Ahmed","type":"User","url":"https://github.com/elghazal-a","location":"Marrakech, Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "e35e825dd54904a3",
-"updatedAt": "2026-12-17T00:05:59.591Z",
+"contentHash": "b68c79c8465d8f9b",
+"updatedAt": "2026-12-17T07:51:38.073Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T00:05:59.591Z"
+"generatedAt": "2026-12-17T07:51:38.073Z"
 }

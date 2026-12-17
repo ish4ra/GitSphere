@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 125</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1095,8 +1095,8 @@
 | 453 | [Aarón Blanco](https://github.com/aaronblanco) <sub>&#64;aaronblanco</sub> | **5** | 42 | <sub>Granada</sub> |
 | 454 | [Daniel Cantón Corpas](https://github.com/CantonPo) <sub>&#64;CantonPo</sub> | **5** | 34 | <sub>Granada</sub> |
 | 455 | [Juan Carlos Martín](https://github.com/Linkeriyo) <sub>&#64;Linkeriyo</sub> | **5** | 33 | <sub>Granada</sub> |
-| 456 | [Rockim St. Bernard](https://github.com/RockimSaintBernard) <sub>&#64;RockimSaintBernard</sub> | **5** | 31 | <sub>Grenada, West Indies</sub> |
-| 457 | [Manuel Rodriguez](https://github.com/vallemrv) <sub>&#64;vallemrv</sub> | **5** | 31 | <sub>Granada</sub> |
+| 456 | [Manuel Rodriguez](https://github.com/vallemrv) <sub>&#64;vallemrv</sub> | **5** | 32 | <sub>Granada</sub> |
+| 457 | [Rockim St. Bernard](https://github.com/RockimSaintBernard) <sub>&#64;RockimSaintBernard</sub> | **5** | 31 | <sub>Grenada, West Indies</sub> |
 | 458 | [Alejandro](https://github.com/alebupal) <sub>&#64;alebupal</sub> | **5** | 29 | <sub>Granada</sub> |
 | 459 | [Francisco Manuel Sánchez Ramos](https://github.com/franciscomanuel) <sub>&#64;franciscomanuel</sub> | **5** | 29 | <sub>Granada</sub> |
 | 460 | [Mario Antonio López Ruiz](https://github.com/marioanloru) <sub>&#64;marioanloru</sub> | **5** | 27 | <sub>Granada</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1076,25 +1076,25 @@
 | 434 | [Zheng Tianxi](https://github.com/ztx880123) <sub>&#64;ztx880123</sub> | **0** | 9 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 435 | [faliangChen](https://github.com/chenfaliang) <sub>&#64;chenfaliang</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 436 | [ChenXiaoLong](https://github.com/cxl19571) <sub>&#64;cxl19571</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 437 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **0** | 8 | <sub>Suva, Fiji</sub> |
-| 438 | [Francis Danny Gomas](https://github.com/francisgomas) <sub>&#64;francisgomas</sub> | **0** | 8 | <sub>Fiji</sub> |
-| 439 | [darkduck](https://github.com/HeartInTheDark) <sub>&#64;HeartInTheDark</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 440 | [john leo](https://github.com/johnlau3) <sub>&#64;johnlau3</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 441 | [Ken Xie](https://github.com/ken-xiepeng) <sub>&#64;ken-xiepeng</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 442 | [Lin Ai](https://github.com/mengzhilan1197) <sub>&#64;mengzhilan1197</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 443 | [David Qicatabua](https://github.com/RenLes) <sub>&#64;RenLes</sub> | **0** | 8 | <sub>Suva, Fiji</sub> |
-| 444 | [vishant chand](https://github.com/vishantchand) <sub>&#64;vishantchand</sub> | **0** | 8 | <sub>Fiji</sub> |
-| 445 | [wrhenok](https://github.com/wrhenok) <sub>&#64;wrhenok</sub> | **0** | 8 | <sub>0588,Emelia Rest,Marceleneport,…</sub> |
-| 446 | [Yeqi](https://github.com/Yeqiqwq) <sub>&#64;Yeqiqwq</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 447 | [JINGWEN YANG](https://github.com/yjwcom) <sub>&#64;yjwcom</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 448 | [红橡皮](https://github.com/254988392) <sub>&#64;254988392</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 449 | [xinchao](https://github.com/958586730) <sub>&#64;958586730</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 450 | [阿辉Xstiao](https://github.com/ahuixstiao) <sub>&#64;ahuixstiao</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 451 | [Nancy Salaiau](https://github.com/Alia-124) <sub>&#64;Alia-124</sub> | **0** | 7 | <sub>Fiji</sub> |
-| 452 | [asuna Om](https://github.com/asuna1yjh) <sub>&#64;asuna1yjh</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 453 | [Benjamin](https://github.com/aweiwake) <sub>&#64;aweiwake</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 454 | [Pio Baleicoqe](https://github.com/Baleicoqe) <sub>&#64;Baleicoqe</sub> | **0** | 7 | <sub>Fiji</sub> |
-| 455 | [Buddy Hermiston](https://github.com/feifeitrue) <sub>&#64;feifeitrue</sub> | **0** | 7 | <sub>96462 ,Basil Junctions ,Duncans…</sub> |
+| 437 | [Buddy Hermiston](https://github.com/feifeitrue) <sub>&#64;feifeitrue</sub> | **0** | 8 | <sub>96462 ,Basil Junctions ,Duncans…</sub> |
+| 438 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **0** | 8 | <sub>Suva, Fiji</sub> |
+| 439 | [Francis Danny Gomas](https://github.com/francisgomas) <sub>&#64;francisgomas</sub> | **0** | 8 | <sub>Fiji</sub> |
+| 440 | [darkduck](https://github.com/HeartInTheDark) <sub>&#64;HeartInTheDark</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 441 | [john leo](https://github.com/johnlau3) <sub>&#64;johnlau3</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 442 | [Ken Xie](https://github.com/ken-xiepeng) <sub>&#64;ken-xiepeng</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 443 | [Lin Ai](https://github.com/mengzhilan1197) <sub>&#64;mengzhilan1197</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 444 | [David Qicatabua](https://github.com/RenLes) <sub>&#64;RenLes</sub> | **0** | 8 | <sub>Suva, Fiji</sub> |
+| 445 | [vishant chand](https://github.com/vishantchand) <sub>&#64;vishantchand</sub> | **0** | 8 | <sub>Fiji</sub> |
+| 446 | [wrhenok](https://github.com/wrhenok) <sub>&#64;wrhenok</sub> | **0** | 8 | <sub>0588,Emelia Rest,Marceleneport,…</sub> |
+| 447 | [Yeqi](https://github.com/Yeqiqwq) <sub>&#64;Yeqiqwq</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 448 | [JINGWEN YANG](https://github.com/yjwcom) <sub>&#64;yjwcom</sub> | **0** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 449 | [红橡皮](https://github.com/254988392) <sub>&#64;254988392</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 450 | [xinchao](https://github.com/958586730) <sub>&#64;958586730</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 451 | [阿辉Xstiao](https://github.com/ahuixstiao) <sub>&#64;ahuixstiao</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 452 | [Nancy Salaiau](https://github.com/Alia-124) <sub>&#64;Alia-124</sub> | **0** | 7 | <sub>Fiji</sub> |
+| 453 | [asuna Om](https://github.com/asuna1yjh) <sub>&#64;asuna1yjh</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 454 | [Benjamin](https://github.com/aweiwake) <sub>&#64;aweiwake</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 455 | [Pio Baleicoqe](https://github.com/Baleicoqe) <sub>&#64;Baleicoqe</sub> | **0** | 7 | <sub>Fiji</sub> |
 | 456 | [Beverley Bee](https://github.com/kaifamiao888) <sub>&#64;kaifamiao888</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 457 | [LIPEIXIN](https://github.com/knight2020) <sub>&#64;knight2020</sub> | **0** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 458 | [Krishant Chand](https://github.com/krishant404) <sub>&#64;krishant404</sub> | **0** | 7 | <sub>Suva,Fiji</sub> |

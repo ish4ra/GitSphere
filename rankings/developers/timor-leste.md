@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;391 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -164,38 +164,38 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/adelinodst"><img src="https://avatars.githubusercontent.com/u/46204318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelinodst"><b>Adelino Dos Santos</b></a><br><sub>&#64;adelinodst</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/BKHONEL"><img src="https://avatars.githubusercontent.com/u/33280285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BKHONEL"><b>&#91; KHONEL &#93;</b></a><br><sub>&#64;BKHONEL</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/alita"><img src="https://avatars.githubusercontent.com/u/126012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alita"><b>Alit Atmaja</b></a><br><sub>&#64;alita</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/thomasloy"><img src="https://avatars.githubusercontent.com/u/3941052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasloy"><b>Thomas Loy</b></a><br><sub>&#64;thomasloy</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>East Timor</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/gabriel-de-jesus"><img src="https://avatars.githubusercontent.com/u/96556577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-de-jesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabriel-de-jesus</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Dili, Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/adelinodst"><img src="https://avatars.githubusercontent.com/u/46204318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelinodst"><b>Adelino Dos Santos</b></a><br><sub>&#64;adelinodst</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

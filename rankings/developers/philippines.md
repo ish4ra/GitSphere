@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/zshaian"><img src="https://avatars.githubusercontent.com/u/81682916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zshaian"><b>Shaian</b></a><br><sub>&#64;zshaian</sub></td>
-<td align="right"><b>5,323</b></td>
+<td align="right"><b>5,321</b></td>
 <td align="right">17</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rodrigogalura"><img src="https://avatars.githubusercontent.com/u/20660963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigogalura"><b>Rodrigo Galura</b></a><br><sub>&#64;rodrigogalura</sub></td>
-<td align="right"><b>3,602</b></td>
+<td align="right"><b>3,613</b></td>
 <td align="right">16</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Hazy019"><img src="https://avatars.githubusercontent.com/u/171913359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hazy019"><b>Kyrell Santillan</b></a><br><sub>&#64;Hazy019</sub></td>
-<td align="right"><b>2,515</b></td>
+<td align="right"><b>2,514</b></td>
 <td align="right">17</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ianpurif"><img src="https://avatars.githubusercontent.com/u/125583681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianpurif"><b>IAN PURIFICACION</b></a><br><sub>&#64;ianpurif</sub></td>
-<td align="right"><b>1,658</b></td>
+<td align="right"><b>1,656</b></td>
 <td align="right">55</td>
 <td><sub>Sariaya, Quezon, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/bryllim"><img src="https://avatars.githubusercontent.com/u/37092544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryllim"><b>Bryl Lim</b></a><br><sub>&#64;bryllim</sub></td>
-<td align="right"><b>1,615</b></td>
+<td align="right"><b>1,619</b></td>
 <td align="right">20</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/warengonzaga"><b>Waren Gonzaga</b></a><br><sub>&#64;warengonzaga</sub></td>
 <td align="right"><b>1,350</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/yajra"><img src="https://avatars.githubusercontent.com/u/2687997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yajra"><b>Arjay Angeles</b></a><br><sub>&#64;yajra</sub></td>
 <td align="right"><b>1,255</b></td>
-<td align="right">98</td>
+<td align="right">103</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/TonYacapin"><img src="https://avatars.githubusercontent.com/u/112560488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonYacapin"><b>Abakus</b></a><br><sub>&#64;TonYacapin</sub></td>
+<td><a href="https://github.com/armlynobinguar"><img src="https://avatars.githubusercontent.com/u/65301944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armlynobinguar"><b>armlynobinguar</b></a><br><sub>&#64;armlynobinguar</sub></td>
 <td align="right"><b>254</b></td>
-<td align="right">58</td>
-<td><sub>Baguio City</sub></td>
+<td align="right">64</td>
+<td><sub>Manila, Philippines</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **253** | 71 | <sub>Philippines</sub> |
-| 102 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **253** | 64 | <sub>Manila, Philippines</sub> |
+| 101 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **254** | 58 | <sub>Baguio City</sub> |
+| 102 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **253** | 71 | <sub>Philippines</sub> |
 | 103 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **240** | 185 | <sub>Philippines</sub> |
 | 104 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
 | 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **238** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
@@ -996,14 +996,14 @@
 | 354 | [Alex Julian](https://github.com/lexjulian) <sub>&#64;lexjulian</sub> | **92** | 2 | <sub>Philippines</sub> |
 | 355 | [Nico Liao](https://github.com/nico-liao0918) <sub>&#64;nico-liao0918</sub> | **92** | 2 | <sub>Philippines</sub> |
 | 356 | [pauldavid23](https://github.com/pauldavid23) <sub>&#64;pauldavid23</sub> | **91** | 131 | <sub>Philippines</sub> |
-| 357 | [Mac Chic](https://github.com/mharrvic) <sub>&#64;mharrvic</sub> | **91** | 111 | <sub>Philippines</sub> |
-| 358 | [Mark Jayson Fuentes](https://github.com/awkwardusername) <sub>&#64;awkwardusername</sub> | **91** | 59 | <sub>Manila, Philippines</sub> |
-| 359 | [Rannie Ollit](https://github.com/rannieo) <sub>&#64;rannieo</sub> | **91** | 40 | <sub>Philippines</sub> |
-| 360 | [Jundel Malazarte](https://github.com/Jundel-Malazarte) <sub>&#64;Jundel-Malazarte</sub> | **91** | 37 | <sub>I.T Park Lahug, Cebu City Phili…</sub> |
-| 361 | [Kadeh](https://github.com/kadehna) <sub>&#64;kadehna</sub> | **91** | 0 | <sub>Philippines</sub> |
-| 362 | [Grace Sojor](https://github.com/codegracie) <sub>&#64;codegracie</sub> | **90** | 195 | <sub>Philippines</sub> |
-| 363 | [RK Aranas](https://github.com/rukku) <sub>&#64;rukku</sub> | **89** | 223 | <sub>Quezon City, Philippines</sub> |
-| 364 | [Никифор](https://github.com/herndev) <sub>&#64;herndev</sub> | **89** | 148 | <sub>Philippines, Cagayan de Oro</sub> |
+| 357 | [Mark Jayson Fuentes](https://github.com/awkwardusername) <sub>&#64;awkwardusername</sub> | **91** | 59 | <sub>Manila, Philippines</sub> |
+| 358 | [Rannie Ollit](https://github.com/rannieo) <sub>&#64;rannieo</sub> | **91** | 40 | <sub>Philippines</sub> |
+| 359 | [Jundel Malazarte](https://github.com/Jundel-Malazarte) <sub>&#64;Jundel-Malazarte</sub> | **91** | 37 | <sub>I.T Park Lahug, Cebu City Phili…</sub> |
+| 360 | [Kadeh](https://github.com/kadehna) <sub>&#64;kadehna</sub> | **91** | 0 | <sub>Philippines</sub> |
+| 361 | [Grace Sojor](https://github.com/codegracie) <sub>&#64;codegracie</sub> | **90** | 195 | <sub>Philippines</sub> |
+| 362 | [RK Aranas](https://github.com/rukku) <sub>&#64;rukku</sub> | **89** | 223 | <sub>Quezon City, Philippines</sub> |
+| 363 | [Никифор](https://github.com/herndev) <sub>&#64;herndev</sub> | **89** | 148 | <sub>Philippines, Cagayan de Oro</sub> |
+| 364 | [Mac Chic](https://github.com/mharrvic) <sub>&#64;mharrvic</sub> | **89** | 111 | <sub>Philippines</sub> |
 | 365 | [DragunDev](https://github.com/DragunWF) <sub>&#64;DragunWF</sub> | **89** | 81 | <sub>Philippines</sub> |
 | 366 | [Mario Inguito](https://github.com/riomar0001) <sub>&#64;riomar0001</sub> | **89** | 44 | <sub>Davao City Philippines</sub> |
 | 367 | [Marlon](https://github.com/lonmarsDev) <sub>&#64;lonmarsDev</sub> | **89** | 37 | <sub>Philippines</sub> |
@@ -1186,7 +1186,7 @@
 | 536 | [ProfesorX](https://github.com/whyllardermie) <sub>&#64;whyllardermie</sub> | **67** | 29 | <sub>Philippines</sub> |
 | 537 | [Angely](https://github.com/angelydy) <sub>&#64;angelydy</sub> | **67** | 17 | <sub>Philippines</sub> |
 | 538 | [Lance Olana](https://github.com/lansoyyy) <sub>&#64;lansoyyy</sub> | **66** | 457 | <sub>Impasugong Bukidnon, Philippines</sub> |
-| 539 | [Roberth Namoc](https://github.com/ronams03) <sub>&#64;ronams03</sub> | **66** | 128 | <sub>MISAMIS ORIENTAL, PHILIPPINES</sub> |
+| 539 | [Roberth Namoc](https://github.com/ronams03) <sub>&#64;ronams03</sub> | **66** | 129 | <sub>MISAMIS ORIENTAL, PHILIPPINES</sub> |
 | 540 | [Kenny Neutron](https://github.com/KennyNeutron) <sub>&#64;KennyNeutron</sub> | **66** | 94 | <sub>Philippines</sub> |
 | 541 | [Aven](https://github.com/avenolazo) <sub>&#64;avenolazo</sub> | **66** | 90 | <sub>Manila, Philippines</sub> |
 | 542 | [Lax Mariappan](https://github.com/laxmariappan) <sub>&#64;laxmariappan</sub> | **66** | 71 | <sub>Iloilo city, Philippines</sub> |
@@ -1676,7 +1676,7 @@
 | Makati City | 9 | ▋ | #152 <a href="https://github.com/aquinofroilan">&#64;aquinofroilan</a> |
 | Laguna | 7 | ▌ | #395 <a href="https://github.com/Erol">&#64;Erol</a> |
 | Makati | 6 | ▌ | #80 <a href="https://github.com/zakame">&#64;zakame</a> |
-| Baguio City | 6 | ▌ | #100 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
+| Baguio City | 6 | ▌ | #101 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
 | Bulacan | 5 | ▍ | #96 <a href="https://github.com/AngeloJacobo">&#64;AngeloJacobo</a> |
 | Lucena City | 4 | ▎ | #28 <a href="https://github.com/JohnAxel04">&#64;JohnAxel04</a> |
 | Bohol | 3 | ▎ | #48 <a href="https://github.com/maxangelo987">&#64;maxangelo987</a> |

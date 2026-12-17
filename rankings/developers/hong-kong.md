@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08</sub></td>
-<td align="right"><b>5,861</b></td>
+<td align="right"><b>5,864</b></td>
 <td align="right">124</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/roboticcam"><img src="https://avatars.githubusercontent.com/u/13326498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticcam"><b>Prof Richard Xu 徐亦达教授</b></a><br><sub>&#64;roboticcam</sub></td>
-<td align="right"><b>5,514</b></td>
+<td align="right"><b>5,513</b></td>
 <td align="right">17</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Anduin2017"><img src="https://avatars.githubusercontent.com/u/19531547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anduin2017"><b>Anduin Xue</b></a><br><sub>&#64;Anduin2017</sub></td>
-<td align="right"><b>3,583</b></td>
-<td align="right">129</td>
+<td align="right"><b>3,584</b></td>
+<td align="right">130</td>
 <td><sub>Hong Kong SAR</sub></td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bdamcoin"><img src="https://avatars.githubusercontent.com/u/55434315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdamcoin"><b>bdamcoin</b></a><br><sub>&#64;bdamcoin</sub></td>
-<td align="right"><b>2,427</b></td>
+<td align="right"><b>2,428</b></td>
 <td align="right">0</td>
 <td><sub>hong kong</sub></td>
 </tr>
@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsoncodehk"><b>Johnson Chu</b></a><br><sub>&#64;johnsoncodehk</sub></td>
-<td align="right"><b>1,738</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,739</b></td>
+<td align="right">147</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/andelf"><img src="https://avatars.githubusercontent.com/u/72891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelf"><b>Andelf</b></a><br><sub>&#64;andelf</sub></td>
-<td align="right"><b>1,649</b></td>
+<td align="right"><b>1,650</b></td>
 <td align="right">291</td>
 <td><sub>HKSAR</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/lindahua"><img src="https://avatars.githubusercontent.com/u/1900250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lindahua"><b>Dahua Lin</b></a><br><sub>&#64;lindahua</sub></td>
-<td align="right"><b>1,291</b></td>
+<td align="right"><b>1,292</b></td>
 <td align="right">26</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/KOP-XIAO"><img src="https://avatars.githubusercontent.com/u/45581750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KOP-XIAO"><b>Shawn Wen</b></a><br><sub>&#64;KOP-XIAO</sub></td>
 <td align="right"><b>1,119</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>hongkong</sub></td>
 </tr>
 <tr>
@@ -143,16 +143,16 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/jamztang"><img src="https://avatars.githubusercontent.com/u/852375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamztang"><b>James Tang</b></a><br><sub>&#64;jamztang</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/pik1989"><img src="https://avatars.githubusercontent.com/u/34673684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pik1989"><b>Satyajit Pattnaik</b></a><br><sub>&#64;pik1989</sub></td>
+<td align="right"><b>1,054</b></td>
+<td align="right">139</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/pik1989"><img src="https://avatars.githubusercontent.com/u/34673684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pik1989"><b>Satyajit Pattnaik</b></a><br><sub>&#64;pik1989</sub></td>
+<td><a href="https://github.com/jamztang"><img src="https://avatars.githubusercontent.com/u/852375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamztang"><b>James Tang</b></a><br><sub>&#64;jamztang</sub></td>
 <td align="right"><b>1,054</b></td>
-<td align="right">139</td>
+<td align="right">105</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -813,9 +813,9 @@
 | 179 | [David Liu](https://github.com/davidkhala) <sub>&#64;davidkhala</sub> | **217** | 206 | <sub>HongKong</sub> |
 | 180 | [Mijian Xu](https://github.com/xumi1993) <sub>&#64;xumi1993</sub> | **216** | 91 | <sub>Hong Kong</sub> |
 | 181 | [Yulong Ming](https://github.com/myl7) <sub>&#64;myl7</sub> | **215** | 134 | <sub>Hong Kong</sub> |
-| 182 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **215** | 83 | <sub>Hong Kong</sub> |
-| 183 | [Billy Chan](https://github.com/billy1624) <sub>&#64;billy1624</sub> | **215** | 51 | <sub>Hong Kong</sub> |
-| 184 | [Sunriver](https://github.com/frontsunriver) <sub>&#64;frontsunriver</sub> | **214** | 112 | <sub>Hong Kong</sub> |
+| 182 | [Billy Chan](https://github.com/billy1624) <sub>&#64;billy1624</sub> | **215** | 51 | <sub>Hong Kong</sub> |
+| 183 | [Sunriver](https://github.com/frontsunriver) <sub>&#64;frontsunriver</sub> | **214** | 112 | <sub>Hong Kong</sub> |
+| 184 | [lostleaf](https://github.com/lostleaf) <sub>&#64;lostleaf</sub> | **214** | 83 | <sub>Hong Kong</sub> |
 | 185 | [Kerrick Chan](https://github.com/kerrickchan) <sub>&#64;kerrickchan</sub> | **213** | 219 | <sub>Asia/Hong&#95;Kong</sub> |
 | 186 | [Jiajun Qin](https://github.com/HobbitQia) <sub>&#64;HobbitQia</sub> | **213** | 24 | <sub>Hong Kong, SAR</sub> |
 | 187 | [Dexter](https://github.com/dexterhahaha) <sub>&#64;dexterhahaha</sub> | **210** | 148 | <sub>HongKong</sub> |
@@ -867,8 +867,8 @@
 | 233 | [Xiang Chen](https://github.com/x14ngch3n) <sub>&#64;x14ngch3n</sub> | **168** | 63 | <sub>HongKong</sub> |
 | 234 | [Optimajet Limited](https://github.com/optimajet) <sub>&#64;optimajet</sub> | **168** | 19 | <sub>Hong Kong</sub> |
 | 235 | [sum2012](https://github.com/sum2012) <sub>&#64;sum2012</sub> | **167** | 108 | <sub>Hong Kong</sub> |
-| 236 | [Gaozih](https://github.com/Gzh0821) <sub>&#64;Gzh0821</sub> | **167** | 17 | <sub>Hong Kong</sub> |
-| 237 | [Kuma](https://github.com/KumapowerLIU) <sub>&#64;KumapowerLIU</sub> | **166** | 87 | <sub>HongKong</sub> |
+| 236 | [Kuma](https://github.com/KumapowerLIU) <sub>&#64;KumapowerLIU</sub> | **167** | 87 | <sub>HongKong</sub> |
+| 237 | [Gaozih](https://github.com/Gzh0821) <sub>&#64;Gzh0821</sub> | **167** | 17 | <sub>Hong Kong</sub> |
 | 238 | [TheCreation](https://github.com/thecreation) <sub>&#64;thecreation</sub> | **166** | 58 | <sub>hongkong</sub> |
 | 239 | [Wenjia Wang](https://github.com/WenjiaWang0312) <sub>&#64;WenjiaWang0312</sub> | **166** | 50 | <sub>Hong Kong</sub> |
 | 240 | [Xiaogang Xu](https://github.com/xiaogang00) <sub>&#64;xiaogang00</sub> | **163** | 52 | <sub>Hong Kong</sub> |
@@ -961,9 +961,9 @@
 | 319 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **133** | 243 | <sub>Hong Kong</sub> |
 | 320 | [Chun](https://github.com/chunlaw) <sub>&#64;chunlaw</sub> | **133** | 73 | <sub>Hong Kong</sub> |
 | 321 | [Andrew Byrd](https://github.com/abyrd) <sub>&#64;abyrd</sub> | **133** | 33 | <sub>Hong Kong</sub> |
-| 322 | [Alex Young](https://github.com/foray1010) <sub>&#64;foray1010</sub> | **133** | 23 | <sub>Hong Kong</sub> |
-| 323 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **133** | 19 | <sub>Hong Kong</sub> |
-| 324 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
+| 322 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **133** | 19 | <sub>Hong Kong</sub> |
+| 323 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
+| 324 | [Alex Young](https://github.com/foray1010) <sub>&#64;foray1010</sub> | **132** | 23 | <sub>Hong Kong</sub> |
 | 325 | [ozlinex](https://github.com/ozline) <sub>&#64;ozline</sub> | **131** | 33 | <sub>Hong Kong</sub> |
 | 326 | [Zeng Xi](https://github.com/whuhacker) <sub>&#64;whuhacker</sub> | **130** | 23 | <sub>Hong Kong</sub> |
 | 327 | [scliu](https://github.com/scliubit) <sub>&#64;scliubit</sub> | **130** | 15 | <sub>Hong Kong</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -947,8 +947,8 @@
 | 305 | [Habibullo Gulov](https://github.com/HabibGulov) <sub>&#64;HabibGulov</sub> | **5** | 33 | <sub>Dushanbe, Tajikistan</sub> |
 | 306 | [Isfandiyor Zabirov](https://github.com/Isfandiyor-Zabirov) <sub>&#64;Isfandiyor-Zabirov</sub> | **5** | 22 | <sub>Dushanbe, Tajikistan</sub> |
 | 307 | [Naimjon](https://github.com/Naimjonsky) <sub>&#64;Naimjonsky</sub> | **5** | 19 | <sub>Gulistan, Sughd, Tajikistan</sub> |
-| 308 | [OFTOB.COM](https://github.com/Oftobcom) <sub>&#64;Oftobcom</sub> | **5** | 16 | <sub>Tajikistan</sub> |
-| 309 | [Khusrav](https://github.com/KhusravKh) <sub>&#64;KhusravKh</sub> | **5** | 15 | <sub>Tajikistan</sub> |
+| 308 | [Khusrav](https://github.com/KhusravKh) <sub>&#64;KhusravKh</sub> | **5** | 16 | <sub>Tajikistan</sub> |
+| 309 | [OFTOB.COM](https://github.com/Oftobcom) <sub>&#64;Oftobcom</sub> | **5** | 16 | <sub>Tajikistan</sub> |
 | 310 | [muhammadjon&#95;saidov](https://github.com/muhammadjonprog) <sub>&#64;muhammadjonprog</sub> | **5** | 15 | <sub>Tajikistan, Khujand</sub> |
 | 311 | [Usmon](https://github.com/usmonabdullaev) <sub>&#64;usmonabdullaev</sub> | **5** | 12 | <sub>Tajikistan</sub> |
 | 312 | [Abdullah](https://github.com/Abdullah6446469) <sub>&#64;Abdullah6446469</sub> | **5** | 11 | <sub>Tajikistan</sub> |

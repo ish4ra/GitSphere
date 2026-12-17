@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sloancameron"><img src="https://avatars.githubusercontent.com/u/216992033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sloancameron"><b>valley / bernadette</b></a><br><sub>&#64;sloancameron</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>watchpoint gibraltar</sub></td>
 </tr>
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/luciomafia"><img src="https://avatars.githubusercontent.com/u/199672329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luciomafia"><b>─ RUM / MAYHEM !</b></a><br><sub>&#64;luciomafia</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">1</td>
-<td><sub>𖠊 WATCHPOINT GIBRALTAR . . .</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/cdharris"><img src="https://avatars.githubusercontent.com/u/3830518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdharris"><b>Chris Harris</b></a><br><sub>&#64;cdharris</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">30</td>
 <td><sub>Berlin / Europe / Gibraltar</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/luciomafia"><img src="https://avatars.githubusercontent.com/u/199672329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luciomafia"><b>─ RUM / MAYHEM !</b></a><br><sub>&#64;luciomafia</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">1</td>
+<td><sub>𖠊 WATCHPOINT GIBRALTAR . . .</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

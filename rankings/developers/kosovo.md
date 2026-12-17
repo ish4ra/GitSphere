@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,970</b></td>
+<td align="right"><b>8,971</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -1608,9 +1608,9 @@
 | 950 | [Ardit Daku](https://github.com/MagicalWaffle) <sub>&#64;MagicalWaffle</sub> | **0** | 18 | <sub>Kosovo</sub> |
 | 951 | [Gent Aliti](https://github.com/gentaliti) <sub>&#64;gentaliti</sub> | **0** | 17 | <sub>Prishtina, Kosovo</sub> |
 | 952 | [Rrezon Curraj](https://github.com/RrezonCurraj) <sub>&#64;RrezonCurraj</sub> | **0** | 17 | <sub>Prizren, Kosovo</sub> |
-| 953 | [Muhamed Maxhuni](https://github.com/4ynow) <sub>&#64;4ynow</sub> | **0** | 14 | <sub>Kosovo, Pristina</sub> |
-| 954 | [Albin Gashi](https://github.com/alb1ngashi) <sub>&#64;alb1ngashi</sub> | **0** | 14 | <sub>Kosovo</sub> |
-| 955 | [Arnis Hasani](https://github.com/arnishasaniii) <sub>&#64;arnishasaniii</sub> | **0** | 14 | <sub>Prishtina, Kosovo</sub> |
+| 953 | [Arnis Hasani](https://github.com/arnishasaniii) <sub>&#64;arnishasaniii</sub> | **0** | 15 | <sub>Prishtina, Kosovo</sub> |
+| 954 | [Muhamed Maxhuni](https://github.com/4ynow) <sub>&#64;4ynow</sub> | **0** | 14 | <sub>Kosovo, Pristina</sub> |
+| 955 | [Albin Gashi](https://github.com/alb1ngashi) <sub>&#64;alb1ngashi</sub> | **0** | 14 | <sub>Kosovo</sub> |
 | 956 | [Kastriot Aliu](https://github.com/askoti) <sub>&#64;askoti</sub> | **0** | 14 | <sub>Kosovo</sub> |
 | 957 | [Blend Berisha](https://github.com/Blendberisha21) <sub>&#64;Blendberisha21</sub> | **0** | 14 | <sub>Kosovo</sub> |
 | 958 | [Dijar Hashani](https://github.com/dijarhashani) <sub>&#64;dijarhashani</sub> | **0** | 14 | <sub>Kosovo, Prishtine</sub> |

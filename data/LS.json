@@ -5,7 +5,7 @@
 "country": {"code":"LS","name":"Lesotho","slug":"lesotho"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":47,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":43,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzMjkzOTA5NjY=","name":"bat","nameWithOwner":"tshakalekholoane/bat","url":"https://github.com/tshakalekholoane/bat","description":"Battery management utility for Linux laptops.","stars":379,"forks":29,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-01-13T18:02:46Z","pushedAt":"2026-09-14T03:15:27Z","archived":false,"owner":{"login":"tshakalekholoane","name":"Tshaka Lekholoane","type":"User","url":"https://github.com/tshakalekholoane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMDgwNjAwODY=","name":"real_estate","nameWithOwner":"ramoletane/real_estate","url":"https://github.com/ramoletane/real_estate","description":"ERPNext Real Estate Property Management System module","stars":26,"forks":15,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2019-09-12T13:39:58Z","pushedAt":"2020-03-24T12:04:02Z","archived":false,"owner":{"login":"ramoletane","name":"Ramoletane Lekhanya","type":"User","url":"https://github.com/ramoletane","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMspAeg","name":"Jonejabari","nameWithOwner":"Jonejabari/Jonejabari","url":"https://github.com/Jonejabari/Jonejabari","description":"My personal repository","stars":1,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-04T08:52:09Z","pushedAt":"2025-06-22T11:30:44Z","archived":false,"owner":{"login":"Jonejabari","name":"Jone Jabari","type":"User","url":"https://github.com/Jonejabari","location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDONt97eA","name":"School-Management-Dashboard","nameWithOwner":"JusticeNtoi/School-Management-Dashboard","url":"https://github.com/JusticeNtoi/School-Management-Dashboard","description":"A multi-role-based school management dashboard built with Next.js. This system supports role-specific access for administrators, teachers, students, and parent…","stars":1,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-01-22T13:24:19Z","pushedAt":"2025-02-27T16:51:40Z","archived":false,"owner":{"login":"JusticeNtoi","name":"Justice Ntoi","type":"User","url":"https://github.com/JusticeNtoi","location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "29fd4fb510c32676",
-"updatedAt": "2026-12-17T06:29:00.847Z",
+"contentHash": "88a4069c7c7a08bc",
+"updatedAt": "2026-12-17T07:51:38.073Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T06:29:00.847Z"
+"generatedAt": "2026-12-17T07:51:38.073Z"
 }

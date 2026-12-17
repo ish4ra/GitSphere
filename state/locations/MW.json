@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:51:16.291Z",
 "terms": {"count":46,"fingerprint":"46:eba3b900"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 1,
-"active": {"term":"Malawi","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T00:21:33.459Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":96,"pages":67,"accounts":2072},
-"updatedAt": "2026-12-17T00:21:33.459Z"
+"stats": {"requests":102,"pages":73,"accounts":2299},
+"updatedAt": "2026-12-17T07:29:21.758Z"
 }

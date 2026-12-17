@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ismaely"><img src="https://avatars.githubusercontent.com/u/14112690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaely"><b>Gunza Ismael</b></a><br><sub>&#64;ismaely</sub></td>
-<td align="right"><b>1,102</b></td>
+<td align="right"><b>1,104</b></td>
 <td align="right">29</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
@@ -633,31 +633,31 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/TiagoMabango"><img src="https://avatars.githubusercontent.com/u/67883777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoMabango"><b>TiagoMabango</b></a><br><sub>&#64;TiagoMabango</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">49</td>
-<td><sub>Angola/Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/aristidesquetajr"><img src="https://avatars.githubusercontent.com/u/63754931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aristidesquetajr"><b>Aristides Pascoal Queta</b></a><br><sub>&#64;aristidesquetajr</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">33</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/felixdomingos1"><img src="https://avatars.githubusercontent.com/u/97100392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixdomingos1"><b>Félix Domingos</b></a><br><sub>&#64;felixdomingos1</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">110</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/DevDario"><img src="https://avatars.githubusercontent.com/u/101002847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevDario"><b>Dário Silva</b></a><br><sub>&#64;DevDario</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">59</td>
 <td><sub>Luanda, Angola</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/TiagoMabango"><img src="https://avatars.githubusercontent.com/u/67883777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoMabango"><b>TiagoMabango</b></a><br><sub>&#64;TiagoMabango</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">49</td>
+<td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1082,7 +1082,7 @@
 | 440 | [junior isabel](https://github.com/junior-isabel) <sub>&#64;junior-isabel</sub> | **14** | 60 | <sub>Angola</sub> |
 | 441 | [Alfredo Manuel](https://github.com/alfredo003) <sub>&#64;alfredo003</sub> | **14** | 59 | <sub>Angola/Luanda</sub> |
 | 442 | [Liedson Franco](https://github.com/LiedsonFranco) <sub>&#64;LiedsonFranco</sub> | **14** | 50 | <sub>Angola</sub> |
-| 443 | [Antonewton Quima](https://github.com/AntonewtonQ) <sub>&#64;AntonewtonQ</sub> | **14** | 49 | <sub>Angola</sub> |
+| 443 | [Antonewton Quima](https://github.com/AntonewtonQ) <sub>&#64;AntonewtonQ</sub> | **14** | 48 | <sub>Angola</sub> |
 | 444 | [Laurindo Abel Afonso](https://github.com/meuUsuarioIo2007) <sub>&#64;meuUsuarioIo2007</sub> | **14** | 36 | <sub>Angola</sub> |
 | 445 | [Delfino Torres](https://github.com/Delfino-app) <sub>&#64;Delfino-app</sub> | **14** | 34 | <sub>Luanda, Angola</sub> |
 | 446 | [Freudy Batubenga III](https://github.com/Batubenga0B74) <sub>&#64;Batubenga0B74</sub> | **14** | 29 | <sub>Angola</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen</sub></td>
-<td align="right"><b>1,177</b></td>
+<td align="right"><b>1,178</b></td>
 <td align="right">44</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -661,59 +661,59 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/titoo-dev"><img src="https://avatars.githubusercontent.com/u/75468986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titoo-dev"><b>Titosy Manankasina</b></a><br><sub>&#64;titoo-dev</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">52</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/fatratra-png"><img src="https://avatars.githubusercontent.com/u/245224503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatratra-png"><b>RAFANOMEZANTSOA Ny Fatratra</b></a><br><sub>&#64;fatratra-png</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">84</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Landris18"><img src="https://avatars.githubusercontent.com/u/47665507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Landris18"><b>Landry Manankoraisina</b></a><br><sub>&#64;Landris18</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo 101, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/thonymg"><img src="https://avatars.githubusercontent.com/u/8509486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thonymg"><b>Thony M</b></a><br><sub>&#64;thonymg</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">137</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/starjardin"><img src="https://avatars.githubusercontent.com/u/60210112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starjardin"><b>Tantely Andrianarivola</b></a><br><sub>&#64;starjardin</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">99</td>
 <td><sub>Toamasina/Tamatave (Madagascar)</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/hantsaniala"><img src="https://avatars.githubusercontent.com/u/8157490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hantsaniala"><b>Hantsaniala Eléo</b></a><br><sub>&#64;hantsaniala</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">38</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/rakotomandimby"><img src="https://avatars.githubusercontent.com/u/488088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakotomandimby"><b>Mihamina Rakotomandimby</b></a><br><sub>&#64;rakotomandimby</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">88</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/FinoanaRandria"><img src="https://avatars.githubusercontent.com/u/110087713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinoanaRandria"><b>Finoana Randri</b></a><br><sub>&#64;FinoanaRandria</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">57</td>
 <td><sub>Antananarivo,Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/titoo-dev"><img src="https://avatars.githubusercontent.com/u/75468986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titoo-dev"><b>Titosy Manankasina</b></a><br><sub>&#64;titoo-dev</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">52</td>
+<td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,529 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,550 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

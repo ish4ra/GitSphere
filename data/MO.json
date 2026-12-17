@@ -5,7 +5,7 @@
 "country": {"code":"MO","name":"Macao","slug":"macao"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":39,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":16,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":39,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":16,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHeTR4g","name":"ecs","nameWithOwner":"spiritLHLS/ecs","url":"https://github.com/spiritLHLS/ecs","description":"VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now recommend the Go version (zero external…","stars":7387,"forks":560,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2022-06-09T06:42:46Z","pushedAt":"2026-12-10T01:22:37Z","archived":false,"owner":{"login":"spiritLHLS","name":"spiritlhl","type":"User","url":"https://github.com/spiritLHLS","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOI4fKLA","name":"Oracle-server-keep-alive-script","nameWithOwner":"spiritLHLS/Oracle-server-keep-alive-script","url":"https://github.com/spiritLHLS/Oracle-server-keep-alive-script","description":"服务器资源占用脚本(甲骨文服务器保活脚本)(Oracle Server Keep Alive Script)","stars":2607,"forks":524,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2023-02-01T13:23:16Z","pushedAt":"2026-12-08T13:48:50Z","archived":false,"owner":{"login":"spiritLHLS","name":"spiritlhl","type":"User","url":"https://github.com/spiritLHLS","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMVCahQ","name":"LiSe","nameWithOwner":"Ruiyang-061X/LiSe","url":"https://github.com/Ruiyang-061X/LiSe","description":"[ECCV'24] Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene","stars":40,"forks":4,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2024-07-11T14:10:00Z","pushedAt":"2024-09-03T11:45:05Z","archived":false,"owner":{"login":"Ruiyang-061X","name":"Ruiyang Zhang","type":"User","url":"https://github.com/Ruiyang-061X","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNTU5NzUwMzY=","name":"AMD-RX-Series-VBIOS-macOS","nameWithOwner":"igarashikenshin/AMD-RX-Series-VBIOS-macOS","url":"https://github.com/igarashikenshin/AMD-RX-Series-VBIOS-macOS","description":"VBIOS for macOS AMD Native Graphics Card","stars":39,"forks":21,"primaryLanguage":"C#","license":null,"createdAt":"2020-04-15T16:27:38Z","pushedAt":"2020-10-27T05:32:28Z","archived":true,"owner":{"login":"igarashikenshin","name":"yanlau","type":"User","url":"https://github.com/igarashikenshin","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "5c85e3d7f6dace16",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "a6045d9d83dbe118",
+"updatedAt": "2026-12-17T07:51:38.073Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T07:51:38.073Z"
 }

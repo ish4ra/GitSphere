@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–126
+### Ranks 101–128
 
 <details>
-<summary><b>Ranks 101–126</b></summary>
+<summary><b>Ranks 101–128</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -954,12 +954,14 @@
 | 118 | [Ange](https://github.com/BARADONTSTOP) <sub>&#64;BARADONTSTOP</sub> | **1** | 0 | 0 | 0 | 0 |
 | 119 | [BimOSCreator](https://github.com/Bim-OS) <sub>&#64;Bim-OS</sub> | **1** | 0 | 0 | 0 | 0 |
 | 120 | [J Malcolm Patrick](https://github.com/cruisin1) <sub>&#64;cruisin1</sub> | **1** | 0 | 0 | 0 | 1 |
-| 121 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [Dainia](https://github.com/daynajames288-cell) <sub>&#64;daynajames288-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Drive Barbados](https://github.com/drivebarbados85) <sub>&#64;drivebarbados85</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1023,7 +1025,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 307 of 368 discovered developers (61 awaiting measurement).
+- **Measured:** 315 of 368 discovered developers (53 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

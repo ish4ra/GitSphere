@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,339 +388,339 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/VisionITmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionITmw/money-pot"><b>VisionITmw/money-pot</b></a><br><sub>a simple PHP web app for individual money lenders to keep track of clients and loan lend outs</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/pj-vr-react-demo"><b>StevenKamwaza/pj-vr-react-demo</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/zintasa-silo-desktop-application"><b>Cyber-prince-k/zintasa-silo-desktop-application</b></a><br><sub>a c# windows form application developed to manage the silo smartly.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/bigphish-v2.0.0"><b>Iankulani/bigphish-v2.0.0</b></a><br><sub>bigphish-v2.0.0 is a comprehensive cybersecurity testing and simulation platform designed to help security professional…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/network-intrusion-monitoring-tool"><b>Iankulani/network-intrusion-monitoring-tool</b></a><br><sub>Network-Intrusion-Monitoring-Tool is a lightweight yet powerful solution designed to detect, monitor, and analyze suspi…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/onix_bot"><b>Iankulani/onix&#95;bot</b></a><br><sub>Onix Bot is a multi-platform command execution tool that enables users to fire commands seamlessly via Telegram, Discor…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/lusayo-nyondo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusayo-nyondo/cookiecutter_djangoapp"><b>lusayo-nyondo/cookiecutter&#95;djangoapp</b></a><br><sub>This is my cookiecutter repo for starting my django projects.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/baobab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baobab/firefox-daemon"><b>baobab/firefox-daemon</b></a><br><sub>Firefox daemon application to use firefox as a thin-client daemon</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Accurate-Cyber-Defense.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Accurate-Cyber-Defense/Accurate-Cyber-Defense-Purple-Hat-Bot"><b>Accurate-Cyber-Defense/Accurate-Cyber-Defense-Purple-Hat-Bot</b></a><br><sub>Accurate Cyber Defense Purple Hat Bot is a lightweight cyber security tool designed to detect and monitor threats in re…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/blue_swan"><b>Iankulani/blue&#95;swan</b></a><br><sub>Blue Swan is an enterprise-grade cybersecurity platform designed to help organizations monitor, protect, and manage the…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/ACT91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACT91/GhostVault"><b>ACT91/GhostVault</b></a><br><sub>A cross-platform Python tool for text-based steganography on image and audio files. Hide secret messages in IMAGES and…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/rebellion_bot"><b>Iankulani/rebellion&#95;bot</b></a><br><sub>Rebellion Bot is an advanced cybersecurity tool developed by Accurate Cyber Defense to support security professionals,…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/RedsonNgwira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedsonNgwira/sonder"><b>RedsonNgwira/sonder</b></a><br><sub>Self-hosted social simulation engine. Describe a scene. AI agents with real personalities spawn inside it and start liv…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/StevenKamwaza"><b>StevenKamwaza/StevenKamwaza</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Chzmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chzmo/Portfolio"><b>Chzmo/Portfolio</b></a><br><sub>Portfolio</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/students-portal-sample"><b>Cyber-prince-k/students-portal-sample</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Cyber-Drill-Bot-CLI"><b>Iankulani/Accurate-Cyber-Defense-Cyber-Drill-Bot-CLI</b></a><br><sub>Accurate-Cyber-Defense-Cyber-Drill-Bot-CLI is a lightweight yet powerful command-line interface (CLI) tool designed to…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-DNS-Traffic-Generator"><b>Iankulani/Accurate-Cyber-Defense-DNS-Traffic-Generator</b></a><br><sub>Accurate-Cyber-Defense-DNS-Traffic-Generator is a cutting-edge cybersecurity tool designed to simulate, analyze, and st…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/accurate-deep-scanner"><b>Iankulani/accurate-deep-scanner</b></a><br><sub>Accurate-Deep-Scanner is an advanced penetration testing tool designed for seamless integration with Telegram, allowing…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Next-Gen-Network-Scanning-Tool"><b>Iankulani/Next-Gen-Network-Scanning-Tool</b></a><br><sub>The Next-Gen Network Scanning Tool is a high-speed and reliable network scanner developed in C# for advanced cyber defe…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/resistance_bot"><b>Iankulani/resistance&#95;bot</b></a><br><sub>Resistance Bot is a next-generation cybersecurity command-and-control framework engineered for professional penetration…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/email_sender_python"><b>StevenKamwaza/email&#95;sender&#95;python</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/mliminet_blog"><b>StevenKamwaza/mliminet&#95;blog</b></a><br><sub>bwalo laalimi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/Tiyende-Nawo-TaxiGo-ClassProject"><b>StevenKamwaza/Tiyende-Nawo-TaxiGo-ClassProject</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/OnionsMakeYouCry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OnionsMakeYouCry/paychangu_flutter"><b>OnionsMakeYouCry/paychangu&#95;flutter</b></a><br><sub>A lightweight, easy-to-integrate Flutter SDK for PayChangu payment gateway. Accept mobile money and card payments seaml…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/geekquest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geekquest/learn.geekquest.mw"><b>geekquest/learn.geekquest.mw</b></a><br><sub>Community based learnin platform for GeekQuest</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/currency_convertor"><b>StevenKamwaza/currency&#95;convertor</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Social-Engineering-Toolkit-Gui"><b>Iankulani/Accurate-Cyber-Defense-Social-Engineering-Toolkit-Gui</b></a><br><sub>Accurate Cyber Defense Social Engineering Toolkit GUI is an educational cybersecurity application designed to provide h…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/black_swan"><b>Iankulani/black&#95;swan</b></a><br><sub>Black Swan is a cybersecurity offensive security and network assessment tool designed to help security professionals, p…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/lawreay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lawreay/portfolio"><b>lawreay/portfolio</b></a><br><sub>This is my current Potfolio</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/geekquest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geekquest/amagwilitsa"><b>geekquest/amagwilitsa</b></a><br><sub>A non-exhaustive list of Malawian companies that hire software engineers and their tech stacks.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate_Cyber_Defense_Network_Monitoring_Engine_Cli.rs"><b>Iankulani/Accurate&#95;Cyber&#95;Defense&#95;Network&#95;Monitoring&#95;Engine&#95;Cli.rs</b></a><br><sub>Accurate&#95;Cyber&#95;Defense&#95;Network&#95;Monitoring&#95;Engine&#95;Cli.rs is a powerful command-line network monitoring tool written in R…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate_Cyber_Defense_Next_Gen_Scanning_Tool"><b>Iankulani/Accurate&#95;Cyber&#95;Defense&#95;Next&#95;Gen&#95;Scanning&#95;Tool</b></a><br><sub>The Accurate Cyber Defense – Next-Gen Scanning Tool is a high-performance, cross-platform cyber security engine develop…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Gamma-Version"><b>Iankulani/Accurate-Cyber-Defense-Gamma-Version</b></a><br><sub>Accurate-Cyber-Defense – Gamma Version is a cutting-edge cybersecurity platform designed to enhance organizational resi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Forex-Trading-Bot"><b>Iankulani/Accurate-Forex-Trading-Bot</b></a><br><sub>Accurate Trading Bot</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Black-Swan-DOC"><b>Iankulani/Black-Swan-DOC</b></a><br><sub>BLACK&#95;SWAN&#95;V4 · Documentation</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/crab-spyd3r-bot"><b>Iankulani/crab-spyd3r-bot</b></a><br><sub>Crab-Spyder-Bot is a powerful automation tool that seamlessly integrates Nmap and Metasploit commands with popular mess…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/IanKulan.com"><b>Iankulani/IanKulan.com</b></a><br><sub>Ian Kulani Website</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/spyk3-bolt"><b>Iankulani/spyk3-bolt</b></a><br><sub>spyk3 bolt</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/warphish"><b>Iankulani/warphish</b></a><br><sub>War Phish is an advanced cybersecurity operations platform engineered to unify offensive security testing, social engin…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/lawreay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lawreay/fastphunzira"><b>lawreay/fastphunzira</b></a><br><sub>e-learning platform designed to make online education, assessment, and certification simple and accessible. The platfor…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/mcleanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcleanka/vue-file-manager"><b>mcleanka/vue-file-manager</b></a><br><sub>Vue file manager</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/melodykellys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melodykellys/melodykellys"><b>melodykellys/melodykellys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/twabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twabi/NetAgentBench"><b>twabi/NetAgentBench</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/zikani03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zikani03/fasa"><b>zikani03/fasa</b></a><br><sub>Dart library for parsing a somewhat natural language expression into objects for use in Finance applications.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/andie23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andie23/Hikvision-fingerprint-webservice"><b>andie23/Hikvision-fingerprint-webservice</b></a><br><sub>Program for detecting and capturing fingerprint images from fingerprint recorders</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/lawreay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lawreay/StudyFlow"><b>lawreay/StudyFlow</b></a><br><sub>StudyFlow is an interactive learning platform that transforms studying into a game experience. Students answer educatio…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/mw_covid_tracker"><b>StevenKamwaza/mw&#95;covid&#95;tracker</b></a><br><sub>This is a Covid Cases Tracker Web app , with Malawi cases as priority .......coontact stevenkamwaza&#64;gmail.. for more in…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/quotes_app"><b>StevenKamwaza/quotes&#95;app</b></a><br><sub>learning flutter</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -737,11 +737,11 @@
 | No language detected | 10 | ██▊ | 199 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
 | Go | 7 | █▉ | 210 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
 | Rust | 6 | █▋ | 133 | #4 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
+| PHP | 6 | █▋ | 85 | #16 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
 | HTML | 6 | █▋ | 67 | #45 <a href="https://github.com/Cyber-prince-k/portfolio">Cyber-prince-k/portfolio</a> |
 | Java | 5 | █▍ | 151 | #2 <a href="https://github.com/creditdatamw/zerocell">creditdatamw/zerocell</a> |
-| PHP | 5 | █▍ | 73 | #16 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
-| Dart | 5 | █▍ | 57 | #28 <a href="https://github.com/doreanbyte/katswiri">doreanbyte/katswiri</a> |
 | TypeScript | 4 | █▏ | 107 | #6 <a href="https://github.com/jonace-mpelule/the-express-boilerplate">jonace-mpelule/the-express-boilerplate</a> |
+| Dart | 4 | █▏ | 48 | #28 <a href="https://github.com/doreanbyte/katswiri">doreanbyte/katswiri</a> |
 | C++ | 3 | ▉ | 43 | #23 <a href="https://github.com/StevenKamwaza/weather-staion-iot">StevenKamwaza/weather-staion-iot</a> |
 | C# | 3 | ▉ | 37 | #39 <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo">StevenKamwaza/RoleBaseAuthAPI&#95;Demo</a> |
 | Ruby | 2 | ▌ | 78 | #10 <a href="https://github.com/baobab/bart">baobab/bart</a> |
@@ -758,8 +758,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 46 in round 1.
+- 103 multi-repository owners are queued for expansion.
+- **Location discovery:** term 1 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
