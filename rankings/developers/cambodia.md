@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -775,7 +775,7 @@
 | 141 | [Chou Chamnan](https://github.com/chamnan-dev) <sub>&#64;chamnan-dev</sub> | **26** | 113 | <sub>Phnom Penh, Cambodia</sub> |
 | 142 | [Soknoy](https://github.com/soknoy12) <sub>&#64;soknoy12</sub> | **26** | 79 | <sub>Phnom Penh, Cambodia</sub> |
 | 143 | [Tmob](https://github.com/mrrtmob) <sub>&#64;mrrtmob</sub> | **26** | 77 | <sub>Phnom penh, Cambodia</sub> |
-| 144 | [chintey](https://github.com/Chinteyley) <sub>&#64;Chinteyley</sub> | **26** | 58 | <sub>Cambodia</sub> |
+| 144 | [chintey](https://github.com/Chinteyley) <sub>&#64;Chinteyley</sub> | **26** | 60 | <sub>Cambodia</sub> |
 | 145 | [Pak Maneth](https://github.com/Manethpak) <sub>&#64;Manethpak</sub> | **26** | 47 | <sub>Cambodia</sub> |
 | 146 | [Visay Keo](https://github.com/visay) <sub>&#64;visay</sub> | **26** | 43 | <sub>Phnom Penh, Cambodia</sub> |
 | 147 | [Kheang](https://github.com/thormengkheang) <sub>&#64;thormengkheang</sub> | **26** | 30 | <sub>Phnom Penh, Cambodia</sub> |

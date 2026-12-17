@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/eyedol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyedol/tools"><b>eyedol/tools</b></a><br><sub>Little codes here and there to automate some of my boring daily routines and configurations</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td>Shell</td>
 </tr>
 <tr>

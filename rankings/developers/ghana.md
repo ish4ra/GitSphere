@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,7 +737,7 @@
 | 103 | [Kelvin Sowah](https://github.com/ksowah) <sub>&#64;ksowah</sub> | **129** | 94 | <sub>Ghana</sub> |
 | 104 | [Darkwa](https://github.com/codewithdarkwa) <sub>&#64;codewithdarkwa</sub> | **129** | 90 | <sub>Ghana</sub> |
 | 105 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **128** | 52 | <sub>Accra,Ghana</sub> |
-| 106 | [Blessman Newton](https://github.com/Blessman-Newton) <sub>&#64;Blessman-Newton</sub> | **127** | 82 | <sub>Ghana</sub> |
+| 106 | [Blessman Newton](https://github.com/Blessman-Newton) <sub>&#64;Blessman-Newton</sub> | **126** | 82 | <sub>Ghana</sub> |
 | 107 | [kekeli](https://github.com/db-keli) <sub>&#64;db-keli</sub> | **125** | 39 | <sub>Ghana</sub> |
 | 108 | [Julius](https://github.com/juliusmarkwei) <sub>&#64;juliusmarkwei</sub> | **123** | 91 | <sub>Accra, Ghana</sub> |
 | 109 | [Godfred Awusi](https://github.com/cosbyDeveloper) <sub>&#64;cosbyDeveloper</sub> | **123** | 10 | <sub>Accra-Ghana</sub> |

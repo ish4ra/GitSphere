@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 824</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 258</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1160,7 +1160,7 @@
 | 510 | [pirroneredtears](https://github.com/pirroneredtears) <sub>&#64;pirroneredtears</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
 | 511 | [MUSA QABO](https://github.com/qaboautomation-tech) <sub>&#64;qaboautomation-tech</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
 | 512 | [Ibrahim F Mansaray](https://github.com/Rahimfodmans) <sub>&#64;Rahimfodmans</sub> | **0** | 4 | <sub>51 Regent Road, Hill Station, F…</sub> |
-| 513 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **0** | 4 | <sub>Freetown Sierra Leone</sub> |
+| 513 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
 | 514 | [Samuel Sillah](https://github.com/samuelsillah) <sub>&#64;samuelsillah</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
 | 515 | [David Abdulai Mansallay](https://github.com/Settasl) <sub>&#64;Settasl</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
 | 516 | [Simeon N Bangura](https://github.com/Simeon-n) <sub>&#64;Simeon-n</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
@@ -1490,8 +1490,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Freetown | 229 | ████████ | #2 <a href="https://github.com/mmsesay">&#64;mmsesay</a> |
-| Freetown Sierra Leone | 48 | █▋ | #19 <a href="https://github.com/Onyi85">&#64;Onyi85</a> |
+| Freetown | 230 | ████████ | #2 <a href="https://github.com/mmsesay">&#64;mmsesay</a> |
+| Freetown Sierra Leone | 47 | █▋ | #19 <a href="https://github.com/Onyi85">&#64;Onyi85</a> |
 | Makeni | 12 | ▍ | #125 <a href="https://github.com/awbah">&#64;awbah</a> |
 | Sierra Leone Freetown | 7 | ▎ | #34 <a href="https://github.com/joshuacharley">&#64;joshuacharley</a> |
 | Kenema | 7 | ▎ | #49 <a href="https://github.com/Mustapha-Official">&#64;Mustapha-Official</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 352</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -765,10 +765,10 @@
 | 131 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **128** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
 | 132 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **125** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
 | 133 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **125** | 7 | <sub>Algerie</sub> |
-| 134 | [abdallah bouhannache](https://github.com/abdallahbouhannache) <sub>&#64;abdallahbouhannache</sub> | **122** | 173 | <sub>algeria</sub> |
-| 135 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **122** | 7 | <sub>EL OUED, Algeria</sub> |
-| 136 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **121** | 46 | <sub>Algeria, Tlemcen</sub> |
-| 137 | [KHALDOUN Mohsen](https://github.com/mohsenuss91) <sub>&#64;mohsenuss91</sub> | **120** | 469 | <sub>Algeria, El tarf, El kala</sub> |
+| 134 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **122** | 7 | <sub>EL OUED, Algeria</sub> |
+| 135 | [KHALDOUN Mohsen](https://github.com/mohsenuss91) <sub>&#64;mohsenuss91</sub> | **121** | 469 | <sub>Algeria, El tarf, El kala</sub> |
+| 136 | [abdallah bouhannache](https://github.com/abdallahbouhannache) <sub>&#64;abdallahbouhannache</sub> | **121** | 173 | <sub>algeria</sub> |
+| 137 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **121** | 46 | <sub>Algeria, Tlemcen</sub> |
 | 138 | [Yasser Messahli](https://github.com/yassermessahli) <sub>&#64;yassermessahli</sub> | **120** | 24 | <sub>Sétif</sub> |
 | 139 | [Bennacer Mohamed Akram](https://github.com/akramex-dz) <sub>&#64;akramex-dz</sub> | **120** | 23 | <sub>Blida , Algeria</sub> |
 | 140 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **118** | 19 | <sub>Algeria</sub> |
@@ -841,7 +841,7 @@
 | 207 | [Moncef Aissaoui](https://github.com/modecode22) <sub>&#64;modecode22</sub> | **84** | 102 | <sub>Algeria</sub> |
 | 208 | [Larbi Said Chikh](https://github.com/larbi1512) <sub>&#64;larbi1512</sub> | **84** | 27 | <sub>Algeria</sub> |
 | 209 | [Ultrasdzcoder](https://github.com/udc2020) <sub>&#64;udc2020</sub> | **83** | 67 | <sub>algeria</sub> |
-| 210 | [pixel2175](https://github.com/pixel2175) <sub>&#64;pixel2175</sub> | **82** | 25 | <sub>Blida, Algeria</sub> |
+| 210 | [pixel2175](https://github.com/pixel2175) <sub>&#64;pixel2175</sub> | **83** | 25 | <sub>Blida, Algeria</sub> |
 | 211 | [dashi](https://github.com/1hachem) <sub>&#64;1hachem</sub> | **81** | 29 | <sub>Algiers, Algeria</sub> |
 | 212 | [ZEMMOURI FAYSSAL](https://github.com/FaycalZM) <sub>&#64;FaycalZM</sub> | **81** | 24 | <sub>Algiers - Algeria</sub> |
 | 213 | [Younes Hellalet](https://github.com/Kind-Unes) <sub>&#64;Kind-Unes</sub> | **81** | 24 | <sub>Algiers, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,844 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,863 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

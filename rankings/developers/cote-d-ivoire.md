@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 320</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/agazinakou"><img src="https://avatars.githubusercontent.com/u/22053891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agazinakou"><b>Lamine AZINAKOU</b></a><br><sub>&#64;agazinakou</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">30</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
@@ -849,8 +849,8 @@
 | 215 | [Diallo Soumaila](https://github.com/soumcode) <sub>&#64;soumcode</sub> | **5** | 17 | <sub>Côte d&#39;Ivoire</sub> |
 | 216 | [Ange Songmon Miguel Soro](https://github.com/angemiguelsoro) <sub>&#64;angemiguelsoro</sub> | **5** | 15 | <sub>Côte d&#39;Ivoire</sub> |
 | 217 | [ibrah-im](https://github.com/ibrahpremier) <sub>&#64;ibrahpremier</sub> | **5** | 13 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 218 | [Rodrigue Assohou](https://github.com/RodrigueAk47) <sub>&#64;RodrigueAk47</sub> | **5** | 12 | <sub>Côte d&#39;Ivoire</sub> |
-| 219 | [Angislad20](https://github.com/Angislad20) <sub>&#64;Angislad20</sub> | **5** | 11 | <sub>Abidjan, Ivory Coast</sub> |
+| 218 | [Angislad20](https://github.com/Angislad20) <sub>&#64;Angislad20</sub> | **5** | 12 | <sub>Abidjan, Ivory Coast</sub> |
+| 219 | [Rodrigue Assohou](https://github.com/RodrigueAk47) <sub>&#64;RodrigueAk47</sub> | **5** | 12 | <sub>Côte d&#39;Ivoire</sub> |
 | 220 | [Dagbo Kady](https://github.com/dagbokady) <sub>&#64;dagbokady</sub> | **5** | 11 | <sub>Côte d&#39;Ivoire</sub> |
 | 221 | [Ismaël Diomandé](https://github.com/Benito225) <sub>&#64;Benito225</sub> | **5** | 10 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 222 | [Xpertize](https://github.com/XpertizeOfficiel) <sub>&#64;XpertizeOfficiel</sub> | **5** | 10 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
@@ -894,8 +894,8 @@
 | 252 | [Axel Hamilton Ahoumouan](https://github.com/Hamiruton) <sub>&#64;Hamiruton</sub> | **4** | 14 | <sub>Côte d&#39;Ivoire</sub> |
 | 253 | [theSlyest](https://github.com/theSlyest) <sub>&#64;theSlyest</sub> | **4** | 14 | <sub>Abidjan, Ivory Coast</sub> |
 | 254 | [Romuald BOGRO](https://github.com/Bogro) <sub>&#64;Bogro</sub> | **4** | 13 | <sub>Abidjan (Côte d&#39;Ivoire)</sub> |
-| 255 | [Arnold Atsé](https://github.com/arnoldatse) <sub>&#64;arnoldatse</sub> | **4** | 11 | <sub>Côte d&#39;Ivoire / Abidjan</sub> |
-| 256 | [Stan](https://github.com/stanjosue-dev) <sub>&#64;stanjosue-dev</sub> | **4** | 11 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 255 | [Stan](https://github.com/stanjosue-dev) <sub>&#64;stanjosue-dev</sub> | **4** | 11 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 256 | [Arnold Atsé](https://github.com/arnoldatse) <sub>&#64;arnoldatse</sub> | **4** | 10 | <sub>Côte d&#39;Ivoire / Abidjan</sub> |
 | 257 | [Timmy Kouadio-Bhegnin](https://github.com/abjshawty) <sub>&#64;abjshawty</sub> | **4** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 258 | [Ezéchiel N&#39;DRI](https://github.com/ezen-04) <sub>&#64;ezen-04</sub> | **4** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 259 | [Mamadou Ben TRAORE](https://github.com/Tmadben) <sub>&#64;Tmadben</sub> | **4** | 9 | <sub>Abidjan, Côte D&#39;Ivoire</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 15 of 151 in round 1.
+- **Location discovery:** term 18 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

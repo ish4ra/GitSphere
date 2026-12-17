@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-show-camera"><b>jxlarrea/lineageos-echo-show-camera</b></a> <sub>archived</sub><br><sub>Full camera and bluetooth enablement for LineageOS 18.1 on the Amazon Echo Show 5 (1st/2nd gen) and Echo Show 8 (1st ge…</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">5</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/YartexBot-MD"><b>GataNina-Li/YartexBot-MD</b></a><br><sub>✨️YartexBot-MD, Bot hecho por fans para fans.</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">166</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-show-camera"><b>jxlarrea/lineageos-echo-show-camera</b></a> <sub>archived</sub><br><sub>Full camera and bluetooth enablement for LineageOS 18.1 on the Amazon Echo Show 5 (1st/2nd gen) and Echo Show 8 (1st ge…</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">5</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>

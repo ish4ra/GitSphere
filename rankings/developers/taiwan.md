@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 327</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -843,9 +843,9 @@
 | 209 | [hlb](https://github.com/hlb) <sub>&#64;hlb</sub> | **292** | 22 | <sub>Taiwan</sub> |
 | 210 | [Pionxzh](https://github.com/pionxzh) <sub>&#64;pionxzh</sub> | **290** | 62 | <sub>Taiwan</sub> |
 | 211 | [leng leng](https://github.com/lltx) <sub>&#64;lltx</sub> | **289** | 139 | <sub>Taiwan</sub> |
-| 212 | [Willie](https://github.com/runkids) <sub>&#64;runkids</sub> | **289** | 58 | <sub>Taiwan</sub> |
-| 213 | [CeShine Lee](https://github.com/ceshine) <sub>&#64;ceshine</sub> | **288** | 190 | <sub>Taiwan</sub> |
-| 214 | [Toomore Chiang](https://github.com/toomore) <sub>&#64;toomore</sub> | **288** | 96 | <sub>Taipei, Taiwan</sub> |
+| 212 | [CeShine Lee](https://github.com/ceshine) <sub>&#64;ceshine</sub> | **288** | 190 | <sub>Taiwan</sub> |
+| 213 | [Toomore Chiang](https://github.com/toomore) <sub>&#64;toomore</sub> | **288** | 96 | <sub>Taipei, Taiwan</sub> |
+| 214 | [Willie](https://github.com/runkids) <sub>&#64;runkids</sub> | **288** | 58 | <sub>Taiwan</sub> |
 | 215 | [Eric ShangKuan](https://github.com/ericsk) <sub>&#64;ericsk</sub> | **287** | 60 | <sub>Taipei, Taiwan</sub> |
 | 216 | [乾太 ₍₍ ◝(･◡･)◟ ⁾⁾](https://github.com/Kantai235) <sub>&#64;Kantai235</sub> | **287** | 40 | <sub>Taiwan</sub> |
 | 217 | [李秉鴻](https://github.com/BingHongLi) <sub>&#64;BingHongLi</sub> | **286** | 61 | <sub>Taipei</sub> |
@@ -1186,10 +1186,10 @@
 | 536 | [Fyodor Y](https://github.com/fygrave) <sub>&#64;fygrave</sub> | **126** | 46 | <sub>Taiwan</sub> |
 | 537 | [Weilin Du](https://github.com/LamentXU123) <sub>&#64;LamentXU123</sub> | **126** | 39 | <sub>Taiwan</sub> |
 | 538 | [David Ko](https://github.com/innobead) <sub>&#64;innobead</sub> | **126** | 9 | <sub>Taiwan</sub> |
-| 539 | [David Peng](https://github.com/DanSnow) <sub>&#64;DanSnow</sub> | **125** | 137 | <sub>Taiwan</sub> |
-| 540 | [Ice1187](https://github.com/Ice1187) <sub>&#64;Ice1187</sub> | **125** | 61 | <sub>Taiwan</sub> |
-| 541 | [Gao Dalie (高達烈)](https://github.com/GaoDalie) <sub>&#64;GaoDalie</sub> | **125** | 45 | <sub>taiwan</sub> |
-| 542 | [Mant0u](https://github.com/mant0u0) <sub>&#64;mant0u0</sub> | **125** | 12 | <sub>Taiwan, Kaohsiung</sub> |
+| 539 | [Ice1187](https://github.com/Ice1187) <sub>&#64;Ice1187</sub> | **125** | 61 | <sub>Taiwan</sub> |
+| 540 | [Gao Dalie (高達烈)](https://github.com/GaoDalie) <sub>&#64;GaoDalie</sub> | **125** | 45 | <sub>taiwan</sub> |
+| 541 | [Mant0u](https://github.com/mant0u0) <sub>&#64;mant0u0</sub> | **125** | 12 | <sub>Taiwan, Kaohsiung</sub> |
+| 542 | [David Peng](https://github.com/DanSnow) <sub>&#64;DanSnow</sub> | **124** | 137 | <sub>Taiwan</sub> |
 | 543 | [JayChung](https://github.com/xJkit) <sub>&#64;xJkit</sub> | **124** | 129 | <sub>Taipei, Taiwan.</sub> |
 | 544 | [SamHacker](https://github.com/510208) <sub>&#64;510208</sub> | **124** | 93 | <sub>Taichung, Taiwan</sub> |
 | 545 | [CSY54](https://github.com/CSY54) <sub>&#64;CSY54</sub> | **124** | 18 | <sub>Taiwan</sub> |

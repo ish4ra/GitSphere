@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,19 +768,19 @@
 | 134 | [Black Kaiser](https://github.com/khrnchn) <sub>&#64;khrnchn</sub> | **126** | 34 | <sub>Malaysia</sub> |
 | 135 | [Aizat Faiz](https://github.com/aizatto) <sub>&#64;aizatto</sub> | **125** | 141 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 136 | [Hasan Mahmud Rhidoy](https://github.com/rhidoyhasanmahmud) <sub>&#64;rhidoyhasanmahmud</sub> | **125** | 137 | <sub>Malaysia</sub> |
-| 137 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **125** | 103 | <sub>Selangor,Malaysia</sub> |
-| 138 | [Ema Fazillah Abu Bakar](https://github.com/emafazillah) <sub>&#64;emafazillah</sub> | **125** | 38 | <sub>Malaysia</sub> |
-| 139 | [Kai Michaelis](https://github.com/flanfly) <sub>&#64;flanfly</sub> | **124** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 140 | [Kit Loong](https://github.com/kitloong) <sub>&#64;kitloong</sub> | **124** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 141 | [WJH](https://github.com/wongjiahau) <sub>&#64;wongjiahau</sub> | **123** | 153 | <sub>Malaysia</sub> |
-| 142 | [Kim Mohito](https://github.com/kimmohito) <sub>&#64;kimmohito</sub> | **123** | 79 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 137 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **124** | 103 | <sub>Selangor,Malaysia</sub> |
+| 138 | [Kai Michaelis](https://github.com/flanfly) <sub>&#64;flanfly</sub> | **124** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 139 | [Kit Loong](https://github.com/kitloong) <sub>&#64;kitloong</sub> | **124** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 140 | [WJH](https://github.com/wongjiahau) <sub>&#64;wongjiahau</sub> | **123** | 153 | <sub>Malaysia</sub> |
+| 141 | [Kim Mohito](https://github.com/kimmohito) <sub>&#64;kimmohito</sub> | **123** | 79 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 142 | [AdaniKamal](https://github.com/AdaniKamal) <sub>&#64;AdaniKamal</sub> | **123** | 75 | <sub>Malaysia</sub> |
 | 143 | [Amree Zaid](https://github.com/amree) <sub>&#64;amree</sub> | **123** | 40 | <sub>Malaysia</sub> |
-| 144 | [Sani](https://github.com/khursani8) <sub>&#64;khursani8</sub> | **122** | 127 | <sub>Kuala Lumpur</sub> |
+| 144 | [Ema Fazillah Abu Bakar](https://github.com/emafazillah) <sub>&#64;emafazillah</sub> | **123** | 38 | <sub>Malaysia</sub> |
 | 145 | [Abu Huzaifah Bin Haji Bidin](https://github.com/maercaestro) <sub>&#64;maercaestro</sub> | **122** | 93 | <sub>Kuala Lumpur</sub> |
-| 146 | [AdaniKamal](https://github.com/AdaniKamal) <sub>&#64;AdaniKamal</sub> | **122** | 75 | <sub>Malaysia</sub> |
-| 147 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **122** | 35 | <sub>Malaysia</sub> |
-| 148 | [Nero One](https://github.com/0xN1) <sub>&#64;0xN1</sub> | **122** | 22 | <sub>Shah Alam, Malaysia</sub> |
-| 149 | [Aminuddin H.](https://github.com/jeroenvisxa) <sub>&#64;jeroenvisxa</sub> | **122** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 146 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **122** | 35 | <sub>Malaysia</sub> |
+| 147 | [Nero One](https://github.com/0xN1) <sub>&#64;0xN1</sub> | **122** | 22 | <sub>Shah Alam, Malaysia</sub> |
+| 148 | [Aminuddin H.](https://github.com/jeroenvisxa) <sub>&#64;jeroenvisxa</sub> | **122** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 149 | [Sani](https://github.com/khursani8) <sub>&#64;khursani8</sub> | **121** | 127 | <sub>Kuala Lumpur</sub> |
 | 150 | [Abubakar Omer](https://github.com/Blacksuan19) <sub>&#64;Blacksuan19</sub> | **121** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 151 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **120** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
 | 152 | [TechnoLX](https://github.com/TechnoLX) <sub>&#64;TechnoLX</sub> | **120** | 19 | <sub>Sarawak</sub> |

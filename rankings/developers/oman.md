@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -960,8 +960,8 @@
 | 318 | [Abdallah WallyAllah](https://github.com/abdallah1097) <sub>&#64;abdallah1097</sub> | **6** | 27 | <sub>Muscat, Oman</sub> |
 | 319 | [Hojjat bandani](https://github.com/hojjatbandani) <sub>&#64;hojjatbandani</sub> | **6** | 26 | <sub>Oman</sub> |
 | 320 | [Aya](https://github.com/Avx11) <sub>&#64;Avx11</sub> | **6** | 25 | <sub>Sultanate of Oman</sub> |
-| 321 | [Tareq Al-Dhaifani](https://github.com/aldhaifani) <sub>&#64;aldhaifani</sub> | **6** | 23 | <sub>Muscat, Oman</sub> |
-| 322 | [Mohammed Alhadidi](https://github.com/Mohad009) <sub>&#64;Mohad009</sub> | **6** | 23 | <sub>Oman</sub> |
+| 321 | [Mohammed Alhadidi](https://github.com/Mohad009) <sub>&#64;Mohad009</sub> | **6** | 24 | <sub>Oman</sub> |
+| 322 | [Tareq Al-Dhaifani](https://github.com/aldhaifani) <sub>&#64;aldhaifani</sub> | **6** | 23 | <sub>Muscat, Oman</sub> |
 | 323 | [Faisal Al Busaidi](https://github.com/Faisal-Abdo) <sub>&#64;Faisal-Abdo</sub> | **6** | 22 | <sub>Oman</sub> |
 | 324 | [Saeed Sattari](https://github.com/SaeedSatari) <sub>&#64;SaeedSatari</sub> | **6** | 22 | <sub>Muscat - Oman</sub> |
 | 325 | [Abdul Rehman](https://github.com/abdulrehman-tech) <sub>&#64;abdulrehman-tech</sub> | **6** | 21 | <sub>Muscat, Oman</sub> |

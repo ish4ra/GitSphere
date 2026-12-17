@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,031</b></td>
+<td align="right"><b>41,032</b></td>
 <td align="right">390</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/XiaomingX"><img src="https://avatars.githubusercontent.com/u/5387930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaomingX"><b>Y11</b></a><br><sub>&#64;XiaomingX</sub></td>
-<td align="right"><b>11,417</b></td>
+<td align="right"><b>11,419</b></td>
 <td align="right">63</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/gkjohnson"><img src="https://avatars.githubusercontent.com/u/734200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkjohnson"><b>Garrett Johnson</b></a><br><sub>&#64;gkjohnson</sub></td>
-<td align="right"><b>1,885</b></td>
+<td align="right"><b>1,886</b></td>
 <td align="right">120</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/r9y9"><img src="https://avatars.githubusercontent.com/u/1220272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r9y9"><b>Ryuichi Yamamoto</b></a><br><sub>&#64;r9y9</sub></td>
-<td align="right"><b>1,741</b></td>
+<td align="right"><b>1,740</b></td>
 <td align="right">151</td>
 <td><sub>Nagoya, Japan</sub></td>
 </tr>
@@ -770,7 +770,7 @@
 | 136 | [Syoyo Fujita](https://github.com/syoyo) <sub>&#64;syoyo</sub> | **1,008** | 292 | <sub>Tokyo, Japan</sub> |
 | 137 | [bokuweb](https://github.com/bokuweb) <sub>&#64;bokuweb</sub> | **1,007** | 321 | <sub>Japan</sub> |
 | 138 | [Takuto NAKAMURA (Kyome)](https://github.com/Kyome22) <sub>&#64;Kyome22</sub> | **1,003** | 126 | <sub>Tsukuba</sub> |
-| 139 | [catnose](https://github.com/catnose99) <sub>&#64;catnose99</sub> | **1,002** | 34 | <sub>Japan</sub> |
+| 139 | [catnose](https://github.com/catnose99) <sub>&#64;catnose99</sub> | **1,003** | 34 | <sub>Japan</sub> |
 | 140 | [Yuta Hiroto](https://github.com/hiroppy) <sub>&#64;hiroppy</sub> | **999** | 275 | <sub>Tokyo / Japan</sub> |
 | 141 | [Sorah Fukumori](https://github.com/sorah) <sub>&#64;sorah</sub> | **992** | 383 | <sub>Tokyo, Japan</sub> |
 | 142 | [Takahiro Menju](https://github.com/takahirom) <sub>&#64;takahirom</sub> | **977** | 289 | <sub>Japan</sub> |
@@ -1551,14 +1551,14 @@
 | 893 | [Kimikazu Kato](https://github.com/hamukazu) <sub>&#64;hamukazu</sub> | **253** | 76 | <sub>Tokyo</sub> |
 | 894 | [miyaco](https://github.com/miyakogi) <sub>&#64;miyakogi</sub> | **253** | 70 | <sub>Japan</sub> |
 | 895 | [la](https://github.com/3UR) <sub>&#64;3UR</sub> | **253** | 17 | <sub>Tokyo</sub> |
-| 896 | [Masaya Kataoka](https://github.com/hakuturu583) <sub>&#64;hakuturu583</sub> | **252** | 256 | <sub>Kyoto</sub> |
-| 897 | [himkt](https://github.com/himkt) <sub>&#64;himkt</sub> | **252** | 201 | <sub>Tokyo, Japan</sub> |
-| 898 | [Hiromi Ogawa](https://github.com/coord-e) <sub>&#64;coord-e</sub> | **252** | 126 | <sub>Tokyo, Japan</sub> |
-| 899 | [Andrey Novikov](https://github.com/Envek) <sub>&#64;Envek</sub> | **251** | 187 | <sub>Osaka, Japan</sub> |
-| 900 | [Keiji, Yoshimi](https://github.com/walf443) <sub>&#64;walf443</sub> | **251** | 184 | <sub>Fukuoka, Japan</sub> |
-| 901 | [Chris Salzberg](https://github.com/shioyama) <sub>&#64;shioyama</sub> | **251** | 101 | <sub>Hakodate, Japan</sub> |
-| 902 | [TreeFrog Framework](https://github.com/treefrogframework) <sub>&#64;treefrogframework</sub> | **251** | 9 | <sub>Japan</sub> |
-| 903 | [Shigeru Chiba](https://github.com/chibash) <sub>&#64;chibash</sub> | **251** | 4 | <sub>Tokyo</sub> |
+| 896 | [himkt](https://github.com/himkt) <sub>&#64;himkt</sub> | **252** | 201 | <sub>Tokyo, Japan</sub> |
+| 897 | [Hiromi Ogawa](https://github.com/coord-e) <sub>&#64;coord-e</sub> | **252** | 126 | <sub>Tokyo, Japan</sub> |
+| 898 | [Andrey Novikov](https://github.com/Envek) <sub>&#64;Envek</sub> | **251** | 187 | <sub>Osaka, Japan</sub> |
+| 899 | [Keiji, Yoshimi](https://github.com/walf443) <sub>&#64;walf443</sub> | **251** | 184 | <sub>Fukuoka, Japan</sub> |
+| 900 | [Chris Salzberg](https://github.com/shioyama) <sub>&#64;shioyama</sub> | **251** | 101 | <sub>Hakodate, Japan</sub> |
+| 901 | [TreeFrog Framework](https://github.com/treefrogframework) <sub>&#64;treefrogframework</sub> | **251** | 9 | <sub>Japan</sub> |
+| 902 | [Shigeru Chiba](https://github.com/chibash) <sub>&#64;chibash</sub> | **251** | 4 | <sub>Tokyo</sub> |
+| 903 | [Masaya Kataoka](https://github.com/hakuturu583) <sub>&#64;hakuturu583</sub> | **250** | 256 | <sub>Kyoto</sub> |
 | 904 | [vorotamoroz](https://github.com/vrtmrz) <sub>&#64;vrtmrz</sub> | **250** | 62 | <sub>Osaka, Japan</sub> |
 | 905 | [Tatsuya.K](https://github.com/tatsuyakuroda) <sub>&#64;tatsuyakuroda</sub> | **250** | 60 | <sub>Japan</sub> |
 | 906 | [minami](https://github.com/knsrmnm) <sub>&#64;knsrmnm</sub> | **250** | 30 | <sub>Fukuoka, JP</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,022 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

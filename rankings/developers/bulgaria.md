@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -788,18 +788,18 @@
 | 154 | [Muksin Muksin](https://github.com/muki01) <sub>&#64;muki01</sub> | **129** | 35 | <sub>Haskovo, Bulgaria</sub> |
 | 155 | [Vladimir Georgiev](https://github.com/VladiGGeorgiev) <sub>&#64;VladiGGeorgiev</sub> | **128** | 31 | <sub>Sofia, Bulgaria</sub> |
 | 156 | [Stoycho Kyosev](https://github.com/stoychoX) <sub>&#64;stoychoX</sub> | **125** | 21 | <sub>Sofia, Bulgaria</sub> |
-| 157 | [Bojidar Marinov](https://github.com/bojidar-bg) <sub>&#64;bojidar-bg</sub> | **124** | 56 | <sub>Bulgaria</sub> |
-| 158 | [Nikola Dimitroff](https://github.com/nikoladimitroff) <sub>&#64;nikoladimitroff</sub> | **124** | 40 | <sub>Sofia, Bulgaria</sub> |
-| 159 | [Rostislav Hristov](https://github.com/asual) <sub>&#64;asual</sub> | **124** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 157 | [Nikola Dimitroff](https://github.com/nikoladimitroff) <sub>&#64;nikoladimitroff</sub> | **124** | 40 | <sub>Sofia, Bulgaria</sub> |
+| 158 | [Rostislav Hristov](https://github.com/asual) <sub>&#64;asual</sub> | **124** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 159 | [Bojidar Marinov](https://github.com/bojidar-bg) <sub>&#64;bojidar-bg</sub> | **123** | 56 | <sub>Bulgaria</sub> |
 | 160 | [Ilian Iliev](https://github.com/IlianIliev) <sub>&#64;IlianIliev</sub> | **123** | 54 | <sub>Sofia, Bulgaria</sub> |
 | 161 | [Nikolay Iliev](https://github.com/NickIliev) <sub>&#64;NickIliev</sub> | **123** | 51 | <sub>Sofia, Bulgaria</sub> |
 | 162 | [Josh Harvey](https://github.com/joshmh) <sub>&#64;joshmh</sub> | **123** | 39 | <sub>Sofia, Bulgaria</sub> |
 | 163 | [Yulia Tenincheva](https://github.com/Y-LyN-10) <sub>&#64;Y-LyN-10</sub> | **123** | 33 | <sub>Kyustendil, Bulgaria</sub> |
 | 164 | [VITALII HORNOSTAIEV](https://github.com/gvsx741) <sub>&#64;gvsx741</sub> | **123** | 9 | <sub>Varna, Bulgaria</sub> |
 | 165 | [Hual](https://github.com/Hual) <sub>&#64;Hual</sub> | **122** | 12 | <sub>Bulgaria</sub> |
-| 166 | [Lilyana Klecharova](https://github.com/lyklecharova) <sub>&#64;lyklecharova</sub> | **121** | 54 | <sub>Plovdiv,Bulgaria</sub> |
-| 167 | [Jordan Stanchev](https://github.com/JordanStanchev) <sub>&#64;JordanStanchev</sub> | **121** | 24 | <sub>Sofia, Bulgaria</sub> |
-| 168 | [Georgi Hristov](https://github.com/georgidhristov) <sub>&#64;georgidhristov</sub> | **120** | 1 | <sub>Bulgaria, Sofia</sub> |
+| 166 | [Georgi Hristov](https://github.com/georgidhristov) <sub>&#64;georgidhristov</sub> | **122** | 1 | <sub>Bulgaria, Sofia</sub> |
+| 167 | [Lilyana Klecharova](https://github.com/lyklecharova) <sub>&#64;lyklecharova</sub> | **121** | 54 | <sub>Plovdiv,Bulgaria</sub> |
+| 168 | [Jordan Stanchev](https://github.com/JordanStanchev) <sub>&#64;JordanStanchev</sub> | **121** | 24 | <sub>Sofia, Bulgaria</sub> |
 | 169 | [Lyubomir Petrov](https://github.com/lpetrov) <sub>&#64;lpetrov</sub> | **119** | 27 | <sub>Sofia, Bulgaria</sub> |
 | 170 | [Trollicus](https://github.com/Trollicus) <sub>&#64;Trollicus</sub> | **119** | 13 | <sub>Bulgaria</sub> |
 | 171 | [Vesselin Bontchev](https://github.com/bontchev) <sub>&#64;bontchev</sub> | **118** | 8 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,886 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 1,928 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

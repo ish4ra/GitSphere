@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,23 +500,23 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/redlock"><img src="https://avatars.githubusercontent.com/u/438431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redlock"><b>Fahad A. Al Khaled</b></a><br><sub>&#64;redlock</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">16</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/halacoded"><img src="https://avatars.githubusercontent.com/u/176608522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halacoded"><b>Hala Almutairi</b></a><br><sub>&#64;halacoded</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">109</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/HaiderAlboloushi180"><img src="https://avatars.githubusercontent.com/u/66678803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaiderAlboloushi180"><b>Haider Alboloushi</b></a><br><sub>&#64;HaiderAlboloushi180</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">71</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/redlock"><img src="https://avatars.githubusercontent.com/u/438431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redlock"><b>Fahad A. Al Khaled</b></a><br><sub>&#64;redlock</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">16</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -741,13 +741,13 @@
 | 107 | [Mohammed Mansour](https://github.com/MohammedMansour64) <sub>&#64;MohammedMansour64</sub> | **14** | 57 | <sub>Kuwait</sub> |
 | 108 | [Ahmed Safaa](https://github.com/Mello21century) <sub>&#64;Mello21century</sub> | **14** | 39 | <sub>Kuwait</sub> |
 | 109 | [Naser Alqimlas](https://github.com/NaserAlqimlas) <sub>&#64;NaserAlqimlas</sub> | **14** | 36 | <sub>Kuwait</sub> |
-| 110 | [Mohammad Khajah](https://github.com/mmkhajah) <sub>&#64;mmkhajah</sub> | **14** | 4 | <sub>Kuwait</sub> |
-| 111 | [Yusuf Alnasiri](https://github.com/D-Yusuf) <sub>&#64;D-Yusuf</sub> | **13** | 78 | <sub>Kuwait</sub> |
-| 112 | [Adnan Ebrahimi](https://github.com/adnanebrahimi) <sub>&#64;adnanebrahimi</sub> | **13** | 60 | <sub>Kuwait</sub> |
-| 113 | [Muhammedh Shadir](https://github.com/muhammedh-shadir) <sub>&#64;muhammedh-shadir</sub> | **13** | 36 | <sub>Kuwait</sub> |
-| 114 | [Sanavesa](https://github.com/Sanavesa) <sub>&#64;Sanavesa</sub> | **13** | 30 | <sub>Kuwait</sub> |
-| 115 | [Hussain Aqeel](https://github.com/huss-a) <sub>&#64;huss-a</sub> | **13** | 27 | <sub>Kuwait</sub> |
-| 116 | [Ehtesham](https://github.com/Ehtesham599) <sub>&#64;Ehtesham599</sub> | **13** | 16 | <sub>Kuwait</sub> |
+| 110 | [Ehtesham](https://github.com/Ehtesham599) <sub>&#64;Ehtesham599</sub> | **14** | 16 | <sub>Kuwait</sub> |
+| 111 | [Mohammad Khajah](https://github.com/mmkhajah) <sub>&#64;mmkhajah</sub> | **14** | 4 | <sub>Kuwait</sub> |
+| 112 | [Yusuf Alnasiri](https://github.com/D-Yusuf) <sub>&#64;D-Yusuf</sub> | **13** | 78 | <sub>Kuwait</sub> |
+| 113 | [Adnan Ebrahimi](https://github.com/adnanebrahimi) <sub>&#64;adnanebrahimi</sub> | **13** | 60 | <sub>Kuwait</sub> |
+| 114 | [Muhammedh Shadir](https://github.com/muhammedh-shadir) <sub>&#64;muhammedh-shadir</sub> | **13** | 36 | <sub>Kuwait</sub> |
+| 115 | [Sanavesa](https://github.com/Sanavesa) <sub>&#64;Sanavesa</sub> | **13** | 30 | <sub>Kuwait</sub> |
+| 116 | [Hussain Aqeel](https://github.com/huss-a) <sub>&#64;huss-a</sub> | **13** | 27 | <sub>Kuwait</sub> |
 | 117 | [Faheem](https://github.com/notreallyflash) <sub>&#64;notreallyflash</sub> | **13** | 9 | <sub>Kuwait</sub> |
 | 118 | [Abdulmohsen Al Sayegh](https://github.com/mohsenAlsayegh) <sub>&#64;mohsenAlsayegh</sub> | **13** | 7 | <sub>Kuwait</sub> |
 | 119 | [br0zi](https://github.com/bruno-0) <sub>&#64;bruno-0</sub> | **13** | 1 | <sub>Kuwait</sub> |

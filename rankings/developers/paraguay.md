@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">58</td>
 <td><sub>Fernando de la Mora, Central, Paraguay</sub></td>
 </tr>
@@ -821,7 +821,7 @@
 | 187 | [Túlio Monteiro da Silva](https://github.com/tuliomonteiro) <sub>&#64;tuliomonteiro</sub> | **27** | 59 | <sub>Paraguay</sub> |
 | 188 | [Lucas](https://github.com/lucvalsal) <sub>&#64;lucvalsal</sub> | **27** | 40 | <sub>Paraguay</sub> |
 | 189 | [Mike Hukiewitz](https://github.com/MHHukiewitz) <sub>&#64;MHHukiewitz</sub> | **27** | 38 | <sub>Paraguay, Cordillera</sub> |
-| 190 | [vanelo](https://github.com/vanelo) <sub>&#64;vanelo</sub> | **27** | 35 | <sub>Paraguay</sub> |
+| 190 | [vanelo](https://github.com/vanelo) <sub>&#64;vanelo</sub> | **27** | 36 | <sub>Paraguay</sub> |
 | 191 | [Hermann D. Schimpf](https://github.com/hschimpf) <sub>&#64;hschimpf</sub> | **27** | 26 | <sub>Asunción, Paraguay</sub> |
 | 192 | [RickSpider](https://github.com/RickSpider) <sub>&#64;RickSpider</sub> | **27** | 24 | <sub>Asuncion - Paraguay</sub> |
 | 193 | [Maximiliano Orue](https://github.com/MaxiOru) <sub>&#64;MaxiOru</sub> | **27** | 23 | <sub>Asunción, Paraguay</sub> |

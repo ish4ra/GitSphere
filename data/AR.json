@@ -5,7 +5,7 @@
 "country": {"code":"AR","name":"Argentina","slug":"argentina"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":708,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":708,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":109,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzEyOTQ1OA==","name":"aseprite","nameWithOwner":"aseprite/aseprite","url":"https://github.com/aseprite/aseprite","description":"Animated sprite editor & pixel art tool (Windows, macOS, Linux)","stars":41623,"forks":9752,"primaryLanguage":"C++","license":null,"createdAt":"2014-08-19T23:44:50Z","pushedAt":"2026-12-17T12:14:49Z","archived":false,"owner":{"login":"aseprite","name":"Aseprite","type":"Organization","url":"https://github.com/aseprite","location":"Argentina","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMzg5NTM3OA==","name":"dragula","nameWithOwner":"bevacqua/dragula","url":"https://github.com/bevacqua/dragula","description":":ok_hand: Drag and drop so simple it hurts","stars":22101,"forks":1905,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-04-13T21:35:38Z","pushedAt":"2024-06-07T11:46:14Z","archived":false,"owner":{"login":"bevacqua","name":"Nicolás Bevacqua","type":"User","url":"https://github.com/bevacqua","location":"Buenos Aires, Argentina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk1NTQ0OTIz","name":"httpotion","nameWithOwner":"valpackett/httpotion","url":"https://github.com/valpackett/httpotion","description":"[Deprecated because ibrowse is not maintained] HTTP client for Elixir (use Tesla please)","stars":719,"forks":99,"primaryLanguage":"Elixir","license":{"spdxId":"Unlicense"},"createdAt":"2012-08-24T19:37:32Z","pushedAt":"2022-08-02T13:03:16Z","archived":false,"owner":{"login":"valpackett","name":"Val Packett","type":"User","url":"https://github.com/valpackett","location":"Argentina ⭐⭐⭐","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzOTg2MjQwNg==","name":"clip","nameWithOwner":"dacap/clip","url":"https://github.com/dacap/clip","description":"Cross-platform C++ library to copy/paste clipboard content","stars":708,"forks":117,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2015-07-28T23:18:51Z","pushedAt":"2026-10-19T19:17:53Z","archived":false,"owner":{"login":"dacap","name":"David Capello","type":"User","url":"https://github.com/dacap","location":"Argentina","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "4759015199deabd8",
-"updatedAt": "2026-12-17T19:06:23.243Z",
+"contentHash": "dfb4151c988bbbbd",
+"updatedAt": "2026-12-17T21:07:47.117Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T19:06:23.243Z"
+"generatedAt": "2026-12-17T21:07:47.117Z"
 }

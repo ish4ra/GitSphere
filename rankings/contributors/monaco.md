@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 143</sub> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>143</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–143
+### Ranks 101–145
 
 <details>
-<summary><b>Ranks 101–143</b></summary>
+<summary><b>Ranks 101–145</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -977,6 +977,8 @@
 | 141 | [UnusualFran](https://github.com/UnusualF) <sub>&#64;UnusualF</sub> | **1** | 0 | 0 | 0 | 0 |
 | 142 | [.w2](https://github.com/w2noff) <sub>&#64;w2noff</sub> | **1** | 0 | 0 | 0 | 0 |
 | 143 | [Exoworo &#124; Argo](https://github.com/weewee-source) <sub>&#64;weewee-source</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Y not Consult](https://github.com/YnotConsult) <sub>&#64;YnotConsult</sub> | **1** | 0 | 0 | 0 | 0 |
+| 145 | [youngcrackkerr](https://github.com/youngcrackkerr) <sub>&#64;youngcrackkerr</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1039,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 375 of 383 discovered developers (8 awaiting measurement).
+- **Measured:** 382 of 383 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

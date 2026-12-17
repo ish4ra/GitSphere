@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,8 +740,8 @@
 | 106 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **15** | 38 | <sub>Lomé-TOGO</sub> |
 | 107 | [Dav Kotokou](https://github.com/Kotokou) <sub>&#64;Kotokou</sub> | **15** | 21 | <sub>Lomé, TOGO</sub> |
 | 108 | [ᴀʙᴅᴏᴜ-ᴊᴀʙᴀʀ MIKAILOU](https://github.com/Abdou-Jabar) <sub>&#64;Abdou-Jabar</sub> | **15** | 19 | <sub>Togo</sub> |
-| 109 | [Moukitat LASSISI](https://github.com/Moukitat) <sub>&#64;Moukitat</sub> | **15** | 18 | <sub>Lomé,Togo</sub> |
-| 110 | [Ørémus](https://github.com/oremuskog) <sub>&#64;oremuskog</sub> | **15** | 18 | <sub>Togo</sub> |
+| 109 | [Ørémus](https://github.com/oremuskog) <sub>&#64;oremuskog</sub> | **15** | 19 | <sub>Togo</sub> |
+| 110 | [Moukitat LASSISI](https://github.com/Moukitat) <sub>&#64;Moukitat</sub> | **15** | 18 | <sub>Lomé,Togo</sub> |
 | 111 | [Kenneth](https://github.com/knlb00) <sub>&#64;knlb00</sub> | **15** | 1 | <sub>Lomé</sub> |
 | 112 | [Taas S. Ekpaye](https://github.com/woueziou) <sub>&#64;woueziou</sub> | **14** | 76 | <sub>Lomé</sub> |
 | 113 | [Samtou](https://github.com/AssekoudaSamtou) <sub>&#64;AssekoudaSamtou</sub> | **14** | 73 | <sub>Lomé TOGO</sub> |

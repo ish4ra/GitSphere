@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -750,15 +750,15 @@
 | 116 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 224 | <sub>Novi Sad, Serbia</sub> |
 | 117 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **127** | 5 | <sub>Serbia</sub> |
 | 118 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **125** | 191 | <sub>Serbia</sub> |
-| 119 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **123** | 79 | <sub>/nix</sub> |
-| 120 | [Damjan Pavlica](https://github.com/mudroljub) <sub>&#64;mudroljub</sub> | **123** | 50 | <sub>Belgrade</sub> |
-| 121 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **123** | 47 | <sub>Serbia</sub> |
-| 122 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **123** | 4 | <sub>Novi Sad, Serbia</sub> |
-| 123 | [tooolg](https://github.com/tooolg) <sub>&#64;tooolg</sub> | **123** | 0 | <sub>lock</sub> |
-| 124 | [Arsen Arsenović](https://github.com/ArsenArsen) <sub>&#64;ArsenArsen</sub> | **122** | 66 | <sub>Belgrade, Serbia</sub> |
+| 119 | [tooolg](https://github.com/tooolg) <sub>&#64;tooolg</sub> | **124** | 0 | <sub>lock</sub> |
+| 120 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **123** | 79 | <sub>/nix</sub> |
+| 121 | [Damjan Pavlica](https://github.com/mudroljub) <sub>&#64;mudroljub</sub> | **123** | 50 | <sub>Belgrade</sub> |
+| 122 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **123** | 47 | <sub>Serbia</sub> |
+| 123 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **123** | 4 | <sub>Novi Sad, Serbia</sub> |
+| 124 | [Nemanja Nedeljković](https://github.com/nemanjan00) <sub>&#64;nemanjan00</sub> | **122** | 259 | <sub>Belgrade, Serbia</sub> |
 | 125 | [Nikola Poša](https://github.com/nikolaposa) <sub>&#64;nikolaposa</sub> | **122** | 28 | <sub>Belgrade, Serbia</sub> |
-| 126 | [Nemanja Nedeljković](https://github.com/nemanjan00) <sub>&#64;nemanjan00</sub> | **121** | 259 | <sub>Belgrade, Serbia</sub> |
-| 127 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **121** | 79 | <sub>Serbia</sub> |
+| 126 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **121** | 79 | <sub>Serbia</sub> |
+| 127 | [Arsen Arsenović](https://github.com/ArsenArsen) <sub>&#64;ArsenArsen</sub> | **121** | 66 | <sub>Belgrade, Serbia</sub> |
 | 128 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **121** | 64 | <sub>Serbia</sub> |
 | 129 | [Danijel Markovic](https://github.com/dmark1029) <sub>&#64;dmark1029</sub> | **121** | 49 | <sub>Serbia</sub> |
 | 130 | [onajlikezz](https://github.com/onajlikezz) <sub>&#64;onajlikezz</sub> | **119** | 10 | <sub>Serbia</sub> |

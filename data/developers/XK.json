@@ -56,7 +56,7 @@
   {"rank":47,"id":"MDQ6VXNlcjI3MTU5MzY0","login":"viganzeqiri","name":"Vigan","url":"https://github.com/viganzeqiri","avatarUrl":"https://avatars.githubusercontent.com/u/27159364?s=80&v=4","followers":31,"publicRepos":28,"location":"Pejë, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":48,"id":"MDQ6VXNlcjc2MjI4MDU3","login":"ValdonVitija","name":"ValdonVitijaa","url":"https://github.com/ValdonVitija","avatarUrl":"https://avatars.githubusercontent.com/u/76228057?s=80&v=4","followers":31,"publicRepos":7,"location":"Pristina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":49,"id":"MDQ6VXNlcjI3MDAyNTgy","login":"BetimShala","name":"Betim Shala","url":"https://github.com/BetimShala","avatarUrl":"https://avatars.githubusercontent.com/u/27002582?s=80&v=4","followers":29,"publicRepos":13,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":50,"id":"U_kgDOBZlT_Q","login":"blerinadurguti","name":"Blerina Durguti","url":"https://github.com/blerinadurguti","avatarUrl":"https://avatars.githubusercontent.com/u/93934589?s=80&v=4","followers":29,"publicRepos":10,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":50,"id":"U_kgDOBZlT_Q","login":"blerinadurguti","name":"Blerina Durguti","url":"https://github.com/blerinadurguti","avatarUrl":"https://avatars.githubusercontent.com/u/93934589?s=80&v=4","followers":29,"publicRepos":10,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":51,"id":"MDQ6VXNlcjE0ODQ3MzI=","login":"enishyseni","name":"Enis Hyseni","url":"https://github.com/enishyseni","avatarUrl":"https://avatars.githubusercontent.com/u/1484732?s=80&v=4","followers":28,"publicRepos":19,"location":"Kosova, Prishtina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":52,"id":"U_kgDOCNPo0g","login":"Liburn-Krasniqi","name":"Liburn Krasniqi","url":"https://github.com/Liburn-Krasniqi","avatarUrl":"https://avatars.githubusercontent.com/u/148105426?s=80&v=4","followers":28,"publicRepos":17,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":53,"id":"MDQ6VXNlcjI0MzcwMTEw","login":"shejza","name":"Shejza","url":"https://github.com/shejza","avatarUrl":"https://avatars.githubusercontent.com/u/24370110?s=80&v=4","followers":27,"publicRepos":31,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc1MzM1MDI2","login":"rinaademi","name":null,"url":"https://github.com/rinaademi","avatarUrl":"https://avatars.githubusercontent.com/u/75335026?s=80&v=4","followers":1,"publicRepos":0,"location":"Prishtine, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjI4ODkxNjQ5","login":"RinorNotorious","name":"Rinor Bivolaku","url":"https://github.com/RinorNotorious","avatarUrl":"https://avatars.githubusercontent.com/u/28891649?s=80&v=4","followers":1,"publicRepos":0,"location":"Vushtrri, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "79f1e2602ad92750",
-"updatedAt": "2026-12-17T20:25:42.587Z",
+"contentHash": "d9a0cf1869d4635f",
+"updatedAt": "2026-12-17T21:07:47.117Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T20:25:42.587Z"
+"generatedAt": "2026-12-17T21:07:47.117Z"
 }

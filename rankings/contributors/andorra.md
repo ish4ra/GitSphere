@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 204</sub> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 207</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>204</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>207</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–204
+### Ranks 101–207
 
 <details>
-<summary><b>Ranks 101–204</b></summary>
+<summary><b>Ranks 101–207</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1037,7 +1037,10 @@
 | 201 | [genimac](https://github.com/genimac) <sub>&#64;genimac</sub> | **1** | 0 | 0 | 0 | 0 |
 | 202 | [Adel](https://github.com/hardadams2-ops) <sub>&#64;hardadams2-ops</sub> | **1** | 0 | 0 | 0 | 0 |
 | 203 | [Hèctor](https://github.com/hectorprincipat) <sub>&#64;hectorprincipat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 204 | [Samuel Pimenta](https://github.com/Samuel1366) <sub>&#64;Samuel1366</sub> | **1** | 0 | 0 | 0 | 0 |
+| 204 | [Internationalyachtscharterandbrokerage](https://github.com/internationalyachtscharterandbroekrage) <sub>&#64;internationalyachtscharterandbroekrage</sub> | **1** | 0 | 0 | 0 | 0 |
+| 205 | [Iván Fresneda](https://github.com/ivanfc) <sub>&#64;ivanfc</sub> | **1** | 0 | 0 | 0 | 1 |
+| 206 | [Jaime Molina](https://github.com/JaimeMolina87) <sub>&#64;JaimeMolina87</sub> | **1** | 0 | 0 | 0 | 0 |
+| 207 | [Samuel Pimenta](https://github.com/Samuel1366) <sub>&#64;Samuel1366</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1101,7 +1104,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 425 of 498 discovered developers (73 awaiting measurement).
+- **Measured:** 433 of 498 discovered developers (65 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

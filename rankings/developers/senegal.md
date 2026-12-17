@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1246,13 +1246,13 @@
 | 596 | [Mamadou Saliou Diallo](https://github.com/zal9212) <sub>&#64;zal9212</sub> | **1** | 26 | <sub>Senegal</sub> |
 | 597 | [Pape Malick DIOP](https://github.com/YunoGr) <sub>&#64;YunoGr</sub> | **1** | 25 | <sub>Senegal, Thies</sub> |
 | 598 | [Rahime&#95;Code](https://github.com/CodeMasterSn) <sub>&#64;CodeMasterSn</sub> | **1** | 24 | <sub>Senegal, Dakar</sub> |
-| 599 | [Mipoka Henok](https://github.com/Henock96) <sub>&#64;Henock96</sub> | **1** | 24 | <sub>Senegal, Dakar</sub> |
-| 600 | [Jean Bayiha](https://github.com/jeanbayiha24) <sub>&#64;jeanbayiha24</sub> | **1** | 24 | <sub>Senegal</sub> |
-| 601 | [codeBykane](https://github.com/KaneOusmane422) <sub>&#64;KaneOusmane422</sub> | **1** | 24 | <sub>Thies,Senegal</sub> |
-| 602 | [Lionnel Patrick](https://github.com/lionnelhost) <sub>&#64;lionnelhost</sub> | **1** | 24 | <sub>Dakar - Senegal</sub> |
-| 603 | [Omar KASSE](https://github.com/okazey) <sub>&#64;okazey</sub> | **1** | 24 | <sub>Bambey, Senegal</sub> |
-| 604 | [elhadjimalick-dieye](https://github.com/elhadjimalick-dieye) <sub>&#64;elhadjimalick-dieye</sub> | **1** | 23 | <sub>senegal</sub> |
-| 605 | [Grâsty Ghyvet Samba Dinault](https://github.com/Grasty01) <sub>&#64;Grasty01</sub> | **1** | 23 | <sub>Dakar, Senegal</sub> |
+| 599 | [Grâsty Ghyvet Samba Dinault](https://github.com/Grasty01) <sub>&#64;Grasty01</sub> | **1** | 24 | <sub>Dakar, Senegal</sub> |
+| 600 | [Mipoka Henok](https://github.com/Henock96) <sub>&#64;Henock96</sub> | **1** | 24 | <sub>Senegal, Dakar</sub> |
+| 601 | [Jean Bayiha](https://github.com/jeanbayiha24) <sub>&#64;jeanbayiha24</sub> | **1** | 24 | <sub>Senegal</sub> |
+| 602 | [codeBykane](https://github.com/KaneOusmane422) <sub>&#64;KaneOusmane422</sub> | **1** | 24 | <sub>Thies,Senegal</sub> |
+| 603 | [Lionnel Patrick](https://github.com/lionnelhost) <sub>&#64;lionnelhost</sub> | **1** | 24 | <sub>Dakar - Senegal</sub> |
+| 604 | [Omar KASSE](https://github.com/okazey) <sub>&#64;okazey</sub> | **1** | 24 | <sub>Bambey, Senegal</sub> |
+| 605 | [elhadjimalick-dieye](https://github.com/elhadjimalick-dieye) <sub>&#64;elhadjimalick-dieye</sub> | **1** | 23 | <sub>senegal</sub> |
 | 606 | [BEN](https://github.com/ALIOUNEDIANKHA) <sub>&#64;ALIOUNEDIANKHA</sub> | **1** | 22 | <sub>AIMS-SENEGAL</sub> |
 | 607 | [Ousseynou Diagne](https://github.com/senegalensis) <sub>&#64;senegalensis</sub> | **1** | 22 | <sub>Dakar, Senegal</sub> |
 | 608 | [Diaramouna](https://github.com/diaramouna) <sub>&#64;diaramouna</sub> | **1** | 21 | <sub>Dakar, Senegal</sub> |

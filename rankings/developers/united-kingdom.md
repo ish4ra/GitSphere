@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nilbuild"><img src="https://avatars.githubusercontent.com/u/4921183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a><br><sub>&#64;nilbuild</sub></td>
-<td align="right"><b>41,662</b></td>
+<td align="right"><b>41,663</b></td>
 <td align="right">124</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/lissy93"><img src="https://avatars.githubusercontent.com/u/1862727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lissy93"><b>Alicia Sykes</b></a><br><sub>&#64;lissy93</sub></td>
-<td align="right"><b>7,818</b></td>
+<td align="right"><b>7,819</b></td>
 <td align="right">131</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
-<td align="right"><b>6,121</b></td>
+<td align="right"><b>6,120</b></td>
 <td align="right">920</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -967,7 +967,7 @@
 | 325 | [eric](https://github.com/ellernates) <sub>&#64;ellernates</sub> | **973** | 7 | <sub>United Kingdom</sub> |
 | 326 | [Mo Abukar](https://github.com/moabukar) <sub>&#64;moabukar</sub> | **971** | 188 | <sub>UK</sub> |
 | 327 | [Alex Young](https://github.com/alexyoung) <sub>&#64;alexyoung</sub> | **970** | 112 | <sub>London, England</sub> |
-| 328 | [Ali Asghar Ebrahimi](https://github.com/aliasgharebrahimi) <sub>&#64;aliasgharebrahimi</sub> | **969** | 9 | <sub>London</sub> |
+| 328 | [Ali Asghar Ebrahimi](https://github.com/aliasgharebrahimi) <sub>&#64;aliasgharebrahimi</sub> | **970** | 9 | <sub>London</sub> |
 | 329 | [Mark M](https://github.com/markmead) <sub>&#64;markmead</sub> | **967** | 32 | <sub>United Kingdom</sub> |
 | 330 | [Eric Azimi](https://github.com/azimidev) <sub>&#64;azimidev</sub> | **965** | 82 | <sub>London, UK</sub> |
 | 331 | [David Hewitt](https://github.com/davidhewitt) <sub>&#64;davidhewitt</sub> | **964** | 69 | <sub>Oxford, UK</sub> |
@@ -1155,7 +1155,7 @@
 | 505 | [George Corney](https://github.com/haxiomic) <sub>&#64;haxiomic</sub> | **684** | 114 | <sub>UK</sub> |
 | 506 | [Ash Allen](https://github.com/ash-jc-allen) <sub>&#64;ash-jc-allen</sub> | **682** | 72 | <sub>Preston, UK</sub> |
 | 507 | [Jose A Dianes](https://github.com/jadianes) <sub>&#64;jadianes</sub> | **682** | 31 | <sub>Cambridge, UK</sub> |
-| 508 | [Andrew Healey](https://github.com/healeycodes) <sub>&#64;healeycodes</sub> | **680** | 138 | <sub>🇬🇧</sub> |
+| 508 | [Andrew Healey](https://github.com/healeycodes) <sub>&#64;healeycodes</sub> | **681** | 138 | <sub>🇬🇧</sub> |
 | 509 | [Gustavo Pezzi](https://github.com/gustavopezzi) <sub>&#64;gustavopezzi</sub> | **680** | 94 | <sub>London UK</sub> |
 | 510 | [Thomas Paul Mann](https://github.com/thomaspaulmann) <sub>&#64;thomaspaulmann</sub> | **678** | 37 | <sub>London, UK</sub> |
 | 511 | [The Code Dealer](https://github.com/thecodedealer) <sub>&#64;thecodedealer</sub> | **677** | 82 | <sub>United Kingdom</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,126 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

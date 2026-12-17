@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/hiteshchoudhary"><img src="https://avatars.githubusercontent.com/u/11613311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a><br><sub>&#64;hiteshchoudhary</sub></td>
-<td align="right"><b>61,981</b></td>
+<td align="right"><b>61,982</b></td>
 <td align="right">130</td>
 <td><sub>India</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06</sub></td>
-<td align="right"><b>43,558</b></td>
+<td align="right"><b>43,559</b></td>
 <td align="right">348</td>
 <td><sub>Bangalore</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/in28minutes"><img src="https://avatars.githubusercontent.com/u/14139137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/in28minutes"><b>in28minutes</b></a><br><sub>&#64;in28minutes</sub></td>
-<td align="right"><b>15,346</b></td>
+<td align="right"><b>15,347</b></td>
 <td align="right">105</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/campusx-official"><img src="https://avatars.githubusercontent.com/u/53361867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/campusx-official"><b>CampusX</b></a><br><sub>&#64;campusx-official</sub></td>
-<td align="right"><b>14,537</b></td>
+<td align="right"><b>14,538</b></td>
 <td align="right">238</td>
 <td><sub>Gurgaon, India</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/liyasthomas"><img src="https://avatars.githubusercontent.com/u/10395817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liyasthomas"><b>Liyas Thomas</b></a><br><sub>&#64;liyasthomas</sub></td>
-<td align="right"><b>3,664</b></td>
+<td align="right"><b>3,663</b></td>
 <td align="right">37</td>
 <td><sub>Kerala, India</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/anil-sidhu"><img src="https://avatars.githubusercontent.com/u/14924211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anil-sidhu"><b>anil sidhu</b></a><br><sub>&#64;anil-sidhu</sub></td>
-<td align="right"><b>2,746</b></td>
+<td align="right"><b>2,747</b></td>
 <td align="right">114</td>
 <td><sub>Noida</sub></td>
 </tr>
@@ -1297,8 +1297,8 @@
 | 647 | [Abhisek Pattnaik](https://github.com/abhisekp) <sub>&#64;abhisekp</sub> | **555** | 169 | <sub>India</sub> |
 | 648 | [Vikrant Bhat](https://github.com/bhatvikrant) <sub>&#64;bhatvikrant</sub> | **553** | 144 | <sub>Noida</sub> |
 | 649 | [Anand Kumar](https://github.com/connectit2anand) <sub>&#64;connectit2anand</sub> | **553** | 19 | <sub>Bengaluru</sub> |
-| 650 | [Batchu Venkat Vishal](https://github.com/erilyth) <sub>&#64;erilyth</sub> | **552** | 134 | <sub>Hyderabad, Telangana, India</sub> |
-| 651 | [Manthan Gupta](https://github.com/manthanguptaa) <sub>&#64;manthanguptaa</sub> | **552** | 72 | <sub>India</sub> |
+| 650 | [Manthan Gupta](https://github.com/manthanguptaa) <sub>&#64;manthanguptaa</sub> | **552** | 72 | <sub>India</sub> |
+| 651 | [Batchu Venkat Vishal](https://github.com/erilyth) <sub>&#64;erilyth</sub> | **551** | 134 | <sub>Hyderabad, Telangana, India</sub> |
 | 652 | [Ujaval Gandhi](https://github.com/spatialthoughts) <sub>&#64;spatialthoughts</sub> | **551** | 45 | <sub>India</sub> |
 | 653 | [Shivam Bhadani](https://github.com/shivam-bhadani) <sub>&#64;shivam-bhadani</sub> | **550** | 36 | <sub>India</sub> |
 | 654 | [Gaurav Ghai](https://github.com/gauravghai) <sub>&#64;gauravghai</sub> | **549** | 22 | <sub>India</sub> |
@@ -1640,14 +1640,14 @@
 | 982 | [RAVI MISHRA](https://github.com/erravimishracse1) <sub>&#64;erravimishracse1</sub> | **410** | 22 | <sub>India</sub> |
 | 983 | [Khyati Agrawal](https://github.com/khyatiagrawal-2025) <sub>&#64;khyatiagrawal-2025</sub> | **410** | 18 | <sub>Uttar Pradesh, India 🇮🇳</sub> |
 | 984 | [Vivek M Agarwal](https://github.com/vivmagarwal) <sub>&#64;vivmagarwal</sub> | **409** | 249 | <sub>India</sub> |
-| 985 | [Ramsri Goutham Golla](https://github.com/ramsrigouthamg) <sub>&#64;ramsrigouthamg</sub> | **409** | 66 | <sub>Hyderabad, India</sub> |
-| 986 | [Gaurav Kesh Roushan](https://github.com/GauravKesh) <sub>&#64;GauravKesh</sub> | **409** | 56 | <sub>Bengaluru, India</sub> |
-| 987 | [Ashita Prasad](https://github.com/ashitaprasad) <sub>&#64;ashitaprasad</sub> | **409** | 23 | <sub>India</sub> |
-| 988 | [Avishkar Patil](https://github.com/avipatilpro) <sub>&#64;avipatilpro</sub> | **409** | 8 | <sub>Maharashtra, India</sub> |
-| 989 | [Sachin Gurjar](https://github.com/SachinCoder1) <sub>&#64;SachinCoder1</sub> | **408** | 103 | <sub>INDIA</sub> |
-| 990 | [Aoudumber Bade](https://github.com/Aoudumber-Bade) <sub>&#64;Aoudumber-Bade</sub> | **408** | 78 | <sub>India</sub> |
-| 991 | [Amit Merchant](https://github.com/amitmerchant1990) <sub>&#64;amitmerchant1990</sub> | **407** | 174 | <sub>Surat, Gujarat, India.</sub> |
-| 992 | [Abhishekmamidi](https://github.com/Abhishekmamidi123) <sub>&#64;Abhishekmamidi123</sub> | **407** | 71 | <sub>Bengaluru</sub> |
+| 985 | [Gaurav Kesh Roushan](https://github.com/GauravKesh) <sub>&#64;GauravKesh</sub> | **409** | 56 | <sub>Bengaluru, India</sub> |
+| 986 | [Ashita Prasad](https://github.com/ashitaprasad) <sub>&#64;ashitaprasad</sub> | **409** | 23 | <sub>India</sub> |
+| 987 | [Avishkar Patil](https://github.com/avipatilpro) <sub>&#64;avipatilpro</sub> | **409** | 8 | <sub>Maharashtra, India</sub> |
+| 988 | [Sachin Gurjar](https://github.com/SachinCoder1) <sub>&#64;SachinCoder1</sub> | **408** | 103 | <sub>INDIA</sub> |
+| 989 | [Aoudumber Bade](https://github.com/Aoudumber-Bade) <sub>&#64;Aoudumber-Bade</sub> | **408** | 78 | <sub>India</sub> |
+| 990 | [Amit Merchant](https://github.com/amitmerchant1990) <sub>&#64;amitmerchant1990</sub> | **407** | 174 | <sub>Surat, Gujarat, India.</sub> |
+| 991 | [Abhishekmamidi](https://github.com/Abhishekmamidi123) <sub>&#64;Abhishekmamidi123</sub> | **407** | 71 | <sub>Bengaluru</sub> |
+| 992 | [Ramsri Goutham Golla](https://github.com/ramsrigouthamg) <sub>&#64;ramsrigouthamg</sub> | **407** | 66 | <sub>Hyderabad, India</sub> |
 | 993 | [Shraddha Agrawal](https://github.com/shraddhaag) <sub>&#64;shraddhaag</sub> | **407** | 56 | <sub>India</sub> |
 | 994 | [Madhu Shantan](https://github.com/Madhuvod) <sub>&#64;Madhuvod</sub> | **407** | 39 | <sub>blr</sub> |
 | 995 | [Tanya](https://github.com/mishratanya2311) <sub>&#64;mishratanya2311</sub> | **407** | 13 | <sub>Ranchi , Jharkhand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,205 attributed developers are tracked; the cutoff is 405 followers.
+- Organizations are excluded. 2,215 attributed developers are tracked; the cutoff is 405 followers.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

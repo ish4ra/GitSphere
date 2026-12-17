@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smixs"><b>serge shima</b></a><br><sub>&#64;smixs</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">80</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
@@ -916,7 +916,7 @@
 | 274 | [Bunyodbek Nurmamatov](https://github.com/NurmamatovBunyodbek) <sub>&#64;NurmamatovBunyodbek</sub> | **49** | 40 | <sub>Uzbekistan</sub> |
 | 275 | [Azim Khakulov](https://github.com/khakulov) <sub>&#64;khakulov</sub> | **49** | 21 | <sub>Tashkent, Uzbekistan</sub> |
 | 276 | [Umid G&#39;aybullayev](https://github.com/gaybullayevumid) <sub>&#64;gaybullayevumid</sub> | **49** | 14 | <sub>Uzbekistan, Navoiy</sub> |
-| 277 | [Ali](https://github.com/alielbekov) <sub>&#64;alielbekov</sub> | **48** | 82 | <sub>Namangan, Uzbekistan</sub> |
+| 277 | [Ali](https://github.com/alielbekov) <sub>&#64;alielbekov</sub> | **48** | 84 | <sub>Namangan, Uzbekistan</sub> |
 | 278 | [Chingiz Gaffarov](https://github.com/ChingizPro) <sub>&#64;ChingizPro</sub> | **48** | 81 | <sub>Tashkent, Uzbekistan</sub> |
 | 279 | [Komil Sobitov](https://github.com/komildeveloper) <sub>&#64;komildeveloper</sub> | **48** | 73 | <sub>Uzbekistan, Tashkent</sub> |
 | 280 | [Suyunbek](https://github.com/Uzcoin404) <sub>&#64;Uzcoin404</sub> | **48** | 37 | <sub>Uzbekistan, Tashkent</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -806,9 +806,9 @@
 | 172 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **124** | 161 | <sub>Cape Town, South Africa</sub> |
 | 173 | [Saul van der Walt](https://github.com/SaulDoesCode) <sub>&#64;SaulDoesCode</sub> | **124** | 67 | <sub>South Africa</sub> |
 | 174 | [Riyaaz Singh](https://github.com/Riyaazct) <sub>&#64;Riyaazct</sub> | **123** | 67 | <sub>Cape Town, South Africa</sub> |
-| 175 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **122** | 215 | <sub>Cape Town</sub> |
-| 176 | [Rehno Lindeque](https://github.com/rehno-lindeque) <sub>&#64;rehno-lindeque</sub> | **122** | 189 | <sub>Pretoria, South Africa</sub> |
-| 177 | [Damien Swarts](https://github.com/damienswarts23) <sub>&#64;damienswarts23</sub> | **122** | 14 | <sub>Cape Town, South Africa</sub> |
+| 175 | [Damien Swarts](https://github.com/damienswarts23) <sub>&#64;damienswarts23</sub> | **123** | 14 | <sub>Cape Town, South Africa</sub> |
+| 176 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **122** | 215 | <sub>Cape Town</sub> |
+| 177 | [Rehno Lindeque](https://github.com/rehno-lindeque) <sub>&#64;rehno-lindeque</sub> | **122** | 189 | <sub>Pretoria, South Africa</sub> |
 | 178 | [Andre Vermeulen](https://github.com/avermeulen) <sub>&#64;avermeulen</sub> | **121** | 199 | <sub>Cape Town, South Africa</sub> |
 | 179 | [Tim Jenkin](https://github.com/Vulacode) <sub>&#64;Vulacode</sub> | **121** | 8 | <sub>Cape Town, South Africa</sub> |
 | 180 | [Jacqui Muller](https://github.com/JacquiM) <sub>&#64;JacquiM</sub> | **120** | 52 | <sub>South Africa</sub> |
@@ -1098,17 +1098,17 @@
 | 456 | [Phillip Pieterse](https://github.com/Sleek1598) <sub>&#64;Sleek1598</sub> | **56** | 4 | <sub>South Africa</sub> |
 | 457 | [Paul](https://github.com/Pushplaybang) <sub>&#64;Pushplaybang</sub> | **55** | 122 | <sub>Johannesburg, South Africa</sub> |
 | 458 | [Tinotenda Muzambi](https://github.com/TinoMuzambi) <sub>&#64;TinoMuzambi</sub> | **55** | 102 | <sub>Cape Town, South Africa</sub> |
-| 459 | [Abdimulhin Adan](https://github.com/AbdimulhinYussuf3675) <sub>&#64;AbdimulhinYussuf3675</sub> | **55** | 91 | <sub>Johannesburg, South Africa</sub> |
-| 460 | [Tshephang Mampa](https://github.com/tmampa) <sub>&#64;tmampa</sub> | **55** | 67 | <sub>Johannesburg, South Africa</sub> |
-| 461 | [Sibongile Nhlema](https://github.com/Sibongile-Nhlema) <sub>&#64;Sibongile-Nhlema</sub> | **55** | 45 | <sub>Johannesburg, South Africa</sub> |
-| 462 | [Gordon Inggs](https://github.com/Gordonei) <sub>&#64;Gordonei</sub> | **55** | 36 | <sub>Cape Town, South Africa</sub> |
-| 463 | [Dale Hendricks](https://github.com/Xperimance) <sub>&#64;Xperimance</sub> | **55** | 23 | <sub>Cape Town, South Africa</sub> |
-| 464 | [Verona Ramkumar](https://github.com/veronar) <sub>&#64;veronar</sub> | **55** | 18 | <sub>South Africa</sub> |
-| 465 | [John Moreki](https://github.com/John-Moreki) <sub>&#64;John-Moreki</sub> | **55** | 14 | <sub>South Africa</sub> |
-| 466 | [kwanele](https://github.com/kwaneleshelembe) <sub>&#64;kwaneleshelembe</sub> | **55** | 10 | <sub>Pietermaritzburg, South Africa</sub> |
-| 467 | [Joel Elyon KADIMA](https://github.com/WebBerries) <sub>&#64;WebBerries</sub> | **55** | 1 | <sub>South Africa</sub> |
-| 468 | [Robert Focke](https://github.com/shinroo) <sub>&#64;shinroo</sub> | **54** | 549 | <sub>Ballito, South Africa</sub> |
-| 469 | [Marc Magon](https://github.com/GedMarc) <sub>&#64;GedMarc</sub> | **54** | 175 | <sub>Johannesburg, South Africa</sub> |
+| 459 | [Tshephang Mampa](https://github.com/tmampa) <sub>&#64;tmampa</sub> | **55** | 67 | <sub>Johannesburg, South Africa</sub> |
+| 460 | [Sibongile Nhlema](https://github.com/Sibongile-Nhlema) <sub>&#64;Sibongile-Nhlema</sub> | **55** | 45 | <sub>Johannesburg, South Africa</sub> |
+| 461 | [Gordon Inggs](https://github.com/Gordonei) <sub>&#64;Gordonei</sub> | **55** | 36 | <sub>Cape Town, South Africa</sub> |
+| 462 | [Dale Hendricks](https://github.com/Xperimance) <sub>&#64;Xperimance</sub> | **55** | 23 | <sub>Cape Town, South Africa</sub> |
+| 463 | [Verona Ramkumar](https://github.com/veronar) <sub>&#64;veronar</sub> | **55** | 18 | <sub>South Africa</sub> |
+| 464 | [John Moreki](https://github.com/John-Moreki) <sub>&#64;John-Moreki</sub> | **55** | 14 | <sub>South Africa</sub> |
+| 465 | [kwanele](https://github.com/kwaneleshelembe) <sub>&#64;kwaneleshelembe</sub> | **55** | 10 | <sub>Pietermaritzburg, South Africa</sub> |
+| 466 | [Joel Elyon KADIMA](https://github.com/WebBerries) <sub>&#64;WebBerries</sub> | **55** | 1 | <sub>South Africa</sub> |
+| 467 | [Robert Focke](https://github.com/shinroo) <sub>&#64;shinroo</sub> | **54** | 549 | <sub>Ballito, South Africa</sub> |
+| 468 | [Marc Magon](https://github.com/GedMarc) <sub>&#64;GedMarc</sub> | **54** | 175 | <sub>Johannesburg, South Africa</sub> |
+| 469 | [Abdimulhin Adan](https://github.com/AbdimulhinYussuf3675) <sub>&#64;AbdimulhinYussuf3675</sub> | **54** | 91 | <sub>Johannesburg, South Africa</sub> |
 | 470 | [Arthur Attwell](https://github.com/arthurattwell) <sub>&#64;arthurattwell</sub> | **54** | 59 | <sub>Cape Town, South Africa</sub> |
 | 471 | [Lebogang MM Madise](https://github.com/Fruitymo) <sub>&#64;Fruitymo</sub> | **54** | 38 | <sub>South Africa</sub> |
 | 472 | [Brett Ausmeier](https://github.com/bausmeier) <sub>&#64;bausmeier</sub> | **54** | 35 | <sub>Cape Town, South Africa</sub> |

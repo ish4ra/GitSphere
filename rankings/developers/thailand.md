@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/5argon"><img src="https://avatars.githubusercontent.com/u/5653276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5argon"><b>Sirawat Pitaksarit</b></a><br><sub>&#64;5argon</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">104</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -853,16 +853,16 @@
 | 219 | [Ivan Blinkov](https://github.com/blinkov) <sub>&#64;blinkov</sub> | **125** | 67 | <sub>Chiang Mai, Thailand</sub> |
 | 220 | [Wittawas Nakkasem](https://github.com/vittee) <sub>&#64;vittee</sub> | **125** | 66 | <sub>Bangkok, Thailand</sub> |
 | 221 | [Oliver Eidel](https://github.com/olieidel) <sub>&#64;olieidel</sub> | **125** | 41 | <sub>Bangkok</sub> |
-| 222 | [Nattawut Phetmak](https://github.com/neizod) <sub>&#64;neizod</sub> | **124** | 57 | <sub>Chiang Mai, Thailand</sub> |
-| 223 | [Leo Lara](https://github.com/leolara) <sub>&#64;leolara</sub> | **124** | 53 | <sub>Chiang Mai, Thailand</sub> |
-| 224 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **123** | 105 | <sub>Thailand</sub> |
+| 222 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **125** | 4 | <sub>bangkok</sub> |
+| 223 | [Nattawut Phetmak](https://github.com/neizod) <sub>&#64;neizod</sub> | **124** | 57 | <sub>Chiang Mai, Thailand</sub> |
+| 224 | [Leo Lara](https://github.com/leolara) <sub>&#64;leolara</sub> | **124** | 53 | <sub>Chiang Mai, Thailand</sub> |
 | 225 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **123** | 86 | <sub>Thailand</sub> |
 | 226 | [Alexey Lyakhov](https://github.com/JustFly1984) <sub>&#64;JustFly1984</sub> | **123** | 45 | <sub>Thailand</sub> |
 | 227 | [AirGradient](https://github.com/airgradienthq) <sub>&#64;airgradienthq</sub> | **123** | 6 | <sub>Chiang Mai, Thailand</sub> |
-| 228 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **123** | 4 | <sub>bangkok</sub> |
-| 229 | [Phisan Sookkhee](https://github.com/numvarn) <sub>&#64;numvarn</sub> | **122** | 126 | <sub>Sisaket, Thailand</sub> |
-| 230 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **122** | 100 | <sub>Ratchaburi, Thailand</sub> |
-| 231 | [CRYBOII](https://github.com/CRYBOII) <sub>&#64;CRYBOII</sub> | **122** | 37 | <sub>Uttaradit, Thailand</sub> |
+| 228 | [Phisan Sookkhee](https://github.com/numvarn) <sub>&#64;numvarn</sub> | **122** | 128 | <sub>Sisaket, Thailand</sub> |
+| 229 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **122** | 100 | <sub>Ratchaburi, Thailand</sub> |
+| 230 | [CRYBOII](https://github.com/CRYBOII) <sub>&#64;CRYBOII</sub> | **122** | 37 | <sub>Uttaradit, Thailand</sub> |
+| 231 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **121** | 105 | <sub>Thailand</sub> |
 | 232 | [Siong-Ui Te (戴上為)](https://github.com/siongui) <sub>&#64;siongui</sub> | **121** | 97 | <sub>Ubon Ratchathani, Thailand</sub> |
 | 233 | [Kookiat Suetrong](https://github.com/kookiatsuetrong) <sub>&#64;kookiatsuetrong</sub> | **121** | 71 | <sub>Thailand</sub> |
 | 234 | [Api Phoom](https://github.com/apiphoomchu) <sub>&#64;apiphoomchu</sub> | **121** | 58 | <sub>Bangkok, Thailand</sub> |
@@ -1674,7 +1674,7 @@
 | BKK | 5 | ▏ | #62 <a href="https://github.com/tee4cute">&#64;tee4cute</a> |
 | Pathum Thani | 5 | ▏ | #98 <a href="https://github.com/CSaratakij">&#64;CSaratakij</a> |
 | Nakhon Ratchasima | 3 | ▏ | #37 <a href="https://github.com/chanwit">&#64;chanwit</a> |
-| Ratchaburi | 3 | ▏ | #230 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |
+| Ratchaburi | 3 | ▏ | #229 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |
 | ChiangMai | 3 | ▏ | #285 <a href="https://github.com/ThibaultJanBeyer">&#64;ThibaultJanBeyer</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

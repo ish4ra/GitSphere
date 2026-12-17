@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -910,7 +910,7 @@
 | 268 | [Kawthar Mohammad](https://github.com/Kawthara-M) <sub>&#64;Kawthara-M</sub> | **4** | 13 | <sub>Bahrain</sub> |
 | 269 | [Rashid Khalaf](https://github.com/rashid65) <sub>&#64;rashid65</sub> | **4** | 12 | <sub>Bahrain</sub> |
 | 270 | [Ali Khamis](https://github.com/3looy-hubs) <sub>&#64;3looy-hubs</sub> | **4** | 11 | <sub>Bahrain</sub> |
-| 271 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **4** | 10 | <sub>Bahrain</sub> |
+| 271 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **4** | 11 | <sub>Bahrain</sub> |
 | 272 | [Hasan](https://github.com/dabson31) <sub>&#64;dabson31</sub> | **4** | 9 | <sub>Bahrain</sub> |
 | 273 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **4** | 9 | <sub>Bahrain</sub> |
 | 274 | [Mohamed Elmezughi](https://github.com/M7MD1315) <sub>&#64;M7MD1315</sub> | **4** | 9 | <sub>Bahrain</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,305 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 12 of 18 in round 1.
+- **Location discovery:** term 15 of 18 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

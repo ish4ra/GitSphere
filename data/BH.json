@@ -5,7 +5,7 @@
 "country": {"code":"BH","name":"Bahrain","slug":"bahrain"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":18,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDM2ODQ4MDE=","name":"Kubernetes-Certified-Administrator","nameWithOwner":"walidshaari/Kubernetes-Certified-Administrator","url":"https://github.com/walidshaari/Kubernetes-Certified-Administrator","description":"Online resources that will help you prepare for taking the CNCF CKA 2020 \"Kubernetes Certified Administrator\" Certification exam. with time, This is not likely…","stars":4457,"forks":1599,"primaryLanguage":"Shell","license":{"spdxId":"CC-BY-SA-4.0"},"createdAt":"2017-09-15T17:40:36Z","pushedAt":"2026-09-18T08:22:52Z","archived":false,"owner":{"login":"walidshaari","name":"Walid Shaari CNJ","type":"User","url":"https://github.com/walidshaari","location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0NDcyNDAx","name":"WhatsAPI","nameWithOwner":"venomous0x/WhatsAPI","url":"https://github.com/venomous0x/WhatsAPI","description":"Interface to WhatsApp Messenger","stars":2616,"forks":2077,"primaryLanguage":null,"license":null,"createdAt":"2012-05-28T16:29:46Z","pushedAt":"2023-05-27T01:45:54Z","archived":false,"owner":{"login":"venomous0x","name":"Team Venomous","type":"Organization","url":"https://github.com/venomous0x","location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk3Njg5OTc2Ng==","name":"licorice","nameWithOwner":"anamorph/licorice","url":"https://github.com/anamorph/licorice","description":"A minimal, clean photo gallery for the cloud","stars":7,"forks":2,"primaryLanguage":"JavaScript","license":null,"createdAt":"2016-12-19T21:45:28Z","pushedAt":"2017-04-06T11:59:46Z","archived":false,"owner":{"login":"anamorph","name":"Nicolas David","type":"User","url":"https://github.com/anamorph","location":"Al-Manāmah, Capital Governorate, Kingdom of Bahrain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNjc2ODA1NzY=","name":"M5Stack-Car","nameWithOwner":"isados/M5Stack-Car","url":"https://github.com/isados/M5Stack-Car","description":"A car controlled by an M5Stack-Core watch.","stars":7,"forks":2,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2019-01-26T11:19:59Z","pushedAt":"2019-01-28T13:56:10Z","archived":false,"owner":{"login":"isados","name":"Isa AlDoseri","type":"User","url":"https://github.com/isados","location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "9de97802b40ecdb3",
-"updatedAt": "2026-12-17T17:44:15.513Z",
+"contentHash": "938143d6eccb6c71",
+"updatedAt": "2026-12-17T21:07:47.117Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-17T17:44:15.513Z"
+"generatedAt": "2026-12-17T21:07:47.117Z"
 }

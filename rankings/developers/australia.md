@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -756,7 +756,7 @@
 | 122 | [David Symonds](https://github.com/dsymonds) <sub>&#64;dsymonds</sub> | **855** | 44 | <sub>Sydney, Australia</sub> |
 | 123 | [琴梨梨OvO](https://github.com/qinlili23333) <sub>&#64;qinlili23333</sub> | **847** | 107 | <sub>Brisbane</sub> |
 | 124 | [Asherah Connor](https://github.com/kivikakk) <sub>&#64;kivikakk</sub> | **847** | 67 | <sub>Melbourne, Australia</sub> |
-| 125 | [Adam Lyttle](https://github.com/adamlyttleapps) <sub>&#64;adamlyttleapps</sub> | **834** | 13 | <sub>Melbourne, Australia</sub> |
+| 125 | [Adam Lyttle](https://github.com/adamlyttleapps) <sub>&#64;adamlyttleapps</sub> | **833** | 13 | <sub>Melbourne, Australia</sub> |
 | 126 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **831** | 75 | <sub>Melbourne</sub> |
 | 127 | [Lea Anthony](https://github.com/leaanthony) <sub>&#64;leaanthony</sub> | **830** | 201 | <sub>Sydney, Australia</sub> |
 | 128 | [Wilson Chen](https://github.com/unruledboy) <sub>&#64;unruledboy</sub> | **829** | 19 | <sub>Sydney, Australia</sub> |
@@ -943,7 +943,7 @@
 | 301 | [Jon Leighton](https://github.com/jonleighton) <sub>&#64;jonleighton</sub> | **430** | 91 | <sub>Australia</sub> |
 | 302 | [David Kean](https://github.com/davkean) <sub>&#64;davkean</sub> | **430** | 61 | <sub>Melbourne, Australia</sub> |
 | 303 | [Sashen Jayathilaka](https://github.com/SashenJayathilaka) <sub>&#64;SashenJayathilaka</sub> | **429** | 49 | <sub>Australia</sub> |
-| 304 | [Rob Edwards](https://github.com/linsalrob) <sub>&#64;linsalrob</sub> | **427** | 147 | <sub>Adelaide, Australia</sub> |
+| 304 | [Rob Edwards](https://github.com/linsalrob) <sub>&#64;linsalrob</sub> | **428** | 147 | <sub>Adelaide, Australia</sub> |
 | 305 | [Ed Hinrichsen](https://github.com/edhinrichsen) <sub>&#64;edhinrichsen</sub> | **427** | 3 | <sub>Melbourne</sub> |
 | 306 | [Ashley Davis](https://github.com/ashleydavis) <sub>&#64;ashleydavis</sub> | **426** | 222 | <sub>Brisbane, Australia</sub> |
 | 307 | [Aaron Parker](https://github.com/aaronparker) <sub>&#64;aaronparker</sub> | **424** | 30 | <sub>Melbourne, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,035 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

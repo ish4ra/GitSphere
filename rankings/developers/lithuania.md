@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">54</td>
-<td><sub>Lithuania, Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/smartapant"><img src="https://avatars.githubusercontent.com/u/3674348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smartapant"><b>Andrei Hrabouski</b></a><br><sub>&#64;smartapant</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">27</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/nickapic"><img src="https://avatars.githubusercontent.com/u/43927184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickapic"><b>Aniket Chauhan</b></a><br><sub>&#64;nickapic</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">54</td>
 <td><sub>Vilnius</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/stylemistake"><img src="https://avatars.githubusercontent.com/u/1516236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stylemistake"><b>Aleksej Komarov</b></a><br><sub>&#64;stylemistake</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">54</td>
+<td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu</sub></td>
-<td align="right"><b>4,414</b></td>
+<td align="right"><b>4,416</b></td>
 <td align="right">217</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Pyo](https://github.com/robotpilot) <sub>&#64;robotpilot</sub> | **608** | 57 | <sub>Seoul, KOREA</sub> |
 | 107 | [yceffort](https://github.com/yceffort) <sub>&#64;yceffort</sub> | **595** | 58 | <sub>Korea</sub> |
 | 108 | [Ulrich Drepper](https://github.com/drepper) <sub>&#64;drepper</sub> | **590** | 64 | <sub>Third Rock, Sol</sub> |
-| 109 | [romee](https://github.com/fivetop) <sub>&#64;fivetop</sub> | **588** | 123 | <sub>Seoul</sub> |
+| 109 | [romee](https://github.com/fivetop) <sub>&#64;fivetop</sub> | **587** | 123 | <sub>Seoul</sub> |
 | 110 | [Soyoung](https://github.com/SoYoung210) <sub>&#64;SoYoung210</sub> | **581** | 55 | <sub>Seoul, Korea</sub> |
 | 111 | [Kun](https://github.com/1ambda) <sub>&#64;1ambda</sub> | **580** | 142 | <sub>Seoul, South Korea</sub> |
 | 112 | [Keon Lee](https://github.com/keonlee9420) <sub>&#64;keonlee9420</sub> | **580** | 35 | <sub>Seoul, Republic of Korea</sub> |
@@ -766,7 +766,7 @@
 | 132 | [박우빈 (Park WooBean)](https://github.com/wbluke) <sub>&#64;wbluke</sub> | **524** | 75 | <sub>Seoul, Korea</sub> |
 | 133 | [Utku Ozbulak](https://github.com/utkuozbulak) <sub>&#64;utkuozbulak</sub> | **524** | 62 | <sub>Incheon, South Korea</sub> |
 | 134 | [Baekjoon Choi](https://github.com/Baekjoon) <sub>&#64;Baekjoon</sub> | **521** | 60 | <sub>Seoul, South korea</sub> |
-| 135 | [Hoon Jo](https://github.com/sysnet4admin) <sub>&#64;sysnet4admin</sub> | **518** | 62 | <sub>South Korea, UTC+09</sub> |
+| 135 | [Hoon Jo](https://github.com/sysnet4admin) <sub>&#64;sysnet4admin</sub> | **517** | 62 | <sub>South Korea, UTC+09</sub> |
 | 136 | [holyeye](https://github.com/holyeye) <sub>&#64;holyeye</sub> | **516** | 19 | <sub>Seoul</sub> |
 | 137 | [JongChan Choi (Rieul)](https://github.com/disjukr) <sub>&#64;disjukr</sub> | **515** | 184 | <sub>Seoul, South Korea</sub> |
 | 138 | [Myeongseok Baek](https://github.com/msbaek) <sub>&#64;msbaek</sub> | **509** | 94 | <sub>Seoul, KOREA</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

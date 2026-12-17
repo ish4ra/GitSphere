@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1232,13 +1232,13 @@
 | 582 | [Andeta Zeqiri](https://github.com/andetazeqiri) <sub>&#64;andetazeqiri</sub> | **3** | 15 | <sub>Tirana,Albania</sub> |
 | 583 | [Lion](https://github.com/LionTara) <sub>&#64;LionTara</sub> | **3** | 15 | <sub>Tirana, Albania</sub> |
 | 584 | [Ruxhino](https://github.com/Ruxhino-B) <sub>&#64;Ruxhino-B</sub> | **3** | 15 | <sub>Albania</sub> |
-| 585 | [Aldi Poshnjari](https://github.com/aldiposhnjari92) <sub>&#64;aldiposhnjari92</sub> | **3** | 14 | <sub>Tirane, Albania</sub> |
-| 586 | [arti-lab](https://github.com/arti-lab) <sub>&#64;arti-lab</sub> | **3** | 14 | <sub>Tirana, Albania</sub> |
-| 587 | [Farketari](https://github.com/farketar) <sub>&#64;farketar</sub> | **3** | 14 | <sub>Tirana, Albania</sub> |
-| 588 | [Ildi Xhaferri](https://github.com/ildixhaferri) <sub>&#64;ildixhaferri</sub> | **3** | 14 | <sub>Tirana, Albania</sub> |
-| 589 | [Enea Ruka](https://github.com/rukaenea) <sub>&#64;rukaenea</sub> | **3** | 14 | <sub>Albania</sub> |
-| 590 | [Xhoi Muca](https://github.com/XhoiMuca) <sub>&#64;XhoiMuca</sub> | **3** | 14 | <sub>Albania</sub> |
-| 591 | [Zhaklina Shelqetja](https://github.com/zhaklinashelqetja) <sub>&#64;zhaklinashelqetja</sub> | **3** | 14 | <sub>Albania</sub> |
+| 585 | [Zhaklina Shelqetja](https://github.com/zhaklinashelqetja) <sub>&#64;zhaklinashelqetja</sub> | **3** | 15 | <sub>Albania</sub> |
+| 586 | [Aldi Poshnjari](https://github.com/aldiposhnjari92) <sub>&#64;aldiposhnjari92</sub> | **3** | 14 | <sub>Tirane, Albania</sub> |
+| 587 | [arti-lab](https://github.com/arti-lab) <sub>&#64;arti-lab</sub> | **3** | 14 | <sub>Tirana, Albania</sub> |
+| 588 | [Farketari](https://github.com/farketar) <sub>&#64;farketar</sub> | **3** | 14 | <sub>Tirana, Albania</sub> |
+| 589 | [Ildi Xhaferri](https://github.com/ildixhaferri) <sub>&#64;ildixhaferri</sub> | **3** | 14 | <sub>Tirana, Albania</sub> |
+| 590 | [Enea Ruka](https://github.com/rukaenea) <sub>&#64;rukaenea</sub> | **3** | 14 | <sub>Albania</sub> |
+| 591 | [Xhoi Muca](https://github.com/XhoiMuca) <sub>&#64;XhoiMuca</sub> | **3** | 14 | <sub>Albania</sub> |
 | 592 | [Danja](https://github.com/DanjaBali) <sub>&#64;DanjaBali</sub> | **3** | 13 | <sub>Albania</sub> |
 | 593 | [northern-polaris](https://github.com/northern-polaris) <sub>&#64;northern-polaris</sub> | **3** | 13 | <sub>Tirane, Albania</sub> |
 | 594 | [Elisa Pashku](https://github.com/elisa-pashku) <sub>&#64;elisa-pashku</sub> | **3** | 12 | <sub>Tirana, Albania</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,499 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 6 of 141 in round 1.
+- **Location discovery:** term 9 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

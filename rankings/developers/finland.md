@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -797,8 +797,8 @@
 | 163 | [Tamal Sen](https://github.com/tamal-sen) <sub>&#64;tamal-sen</sub> | **224** | 10 | <sub>Finland</sub> |
 | 164 | [Forrest O.](https://github.com/forresto) <sub>&#64;forresto</sub> | **223** | 114 | <sub>Brasstown, NC / Helsinki, Finla…</sub> |
 | 165 | [Toni Spets](https://github.com/hifi) <sub>&#64;hifi</sub> | **222** | 72 | <sub>Finland</sub> |
-| 166 | [Arek Hiler](https://github.com/ivyl) <sub>&#64;ivyl</sub> | **220** | 56 | <sub>Finland</sub> |
-| 167 | [Marlon Richert](https://github.com/marlonrichert) <sub>&#64;marlonrichert</sub> | **220** | 29 | <sub>Turku, Finland</sub> |
+| 166 | [Marlon Richert](https://github.com/marlonrichert) <sub>&#64;marlonrichert</sub> | **221** | 29 | <sub>Turku, Finland</sub> |
+| 167 | [Arek Hiler](https://github.com/ivyl) <sub>&#64;ivyl</sub> | **220** | 56 | <sub>Finland</sub> |
 | 168 | [Juha Hinkula](https://github.com/juhahinkula) <sub>&#64;juhahinkula</sub> | **219** | 92 | <sub>Finland</sub> |
 | 169 | [Erik Repo](https://github.com/BiologyTools) <sub>&#64;BiologyTools</sub> | **219** | 43 | <sub>Finland</sub> |
 | 170 | [Henri Sivonen](https://github.com/hsivonen) <sub>&#64;hsivonen</sub> | **215** | 112 | <sub>Helsinki, Finland</sub> |
@@ -953,7 +953,7 @@
 | 311 | [Joonas Westlin](https://github.com/juunas11) <sub>&#64;juunas11</sub> | **122** | 50 | <sub>Finland</sub> |
 | 312 | [Timo Sand](https://github.com/deiga) <sub>&#64;deiga</sub> | **121** | 201 | <sub>Helsinki, Finland</sub> |
 | 313 | [Pontus Aurdal](https://github.com/Pwntus) <sub>&#64;Pwntus</sub> | **121** | 84 | <sub>Helsinki, Finland</sub> |
-| 314 | [Esa Juhani Ruoho](https://github.com/esaruoho) <sub>&#64;esaruoho</sub> | **121** | 72 | <sub>Vuosaari, Helsinki, Finland</sub> |
+| 314 | [Esa Juhani Ruoho](https://github.com/esaruoho) <sub>&#64;esaruoho</sub> | **121** | 73 | <sub>Vuosaari, Helsinki, Finland</sub> |
 | 315 | [gtrxAC](https://github.com/gtrxAC) <sub>&#64;gtrxAC</sub> | **121** | 47 | <sub>Finland</sub> |
 | 316 | [Lauri Juvela](https://github.com/ljuvela) <sub>&#64;ljuvela</sub> | **121** | 22 | <sub>Helsinki, Finland</sub> |
 | 317 | [Henri Salo](https://github.com/fgeek) <sub>&#64;fgeek</sub> | **121** | 2 | <sub>Finland</sub> |

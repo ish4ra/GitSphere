@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 395</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -985,17 +985,17 @@
 | 343 | [Carlos Bustillo](https://github.com/cabustillo13) <sub>&#64;cabustillo13</sub> | **128** | 92 | <sub>Mendoza, Argentina</sub> |
 | 344 | [Facundo Uferer](https://github.com/facundouferer) <sub>&#64;facundouferer</sub> | **128** | 37 | <sub>Argentina</sub> |
 | 345 | [Nicolás Pace](https://github.com/nicopace) <sub>&#64;nicopace</sub> | **127** | 207 | <sub>Argentina</sub> |
-| 346 | [Benjamín Eidelman](https://github.com/benjamine) <sub>&#64;benjamine</sub> | **127** | 134 | <sub>Buenos Aires, Argentina</sub> |
-| 347 | [Karina Kozlowski](https://github.com/karinakozlowski) <sub>&#64;karinakozlowski</sub> | **127** | 8 | <sub>Argentina</sub> |
-| 348 | [José Escoli](https://github.com/joseescoli) <sub>&#64;joseescoli</sub> | **127** | 7 | <sub>Argentina</sub> |
-| 349 | [Martín Acosta](https://github.com/tinchoz49) <sub>&#64;tinchoz49</sub> | **126** | 121 | <sub>La Plata - Buenos Aires - Argen…</sub> |
-| 350 | [Diego Lanciotti](https://github.com/cosme12) <sub>&#64;cosme12</sub> | **126** | 18 | <sub>Argentina</sub> |
-| 351 | [SFOX73](https://github.com/alejandrozapata73) <sub>&#64;alejandrozapata73</sub> | **125** | 121 | <sub>Buenos aires, C.A.B.A</sub> |
-| 352 | [Nacho Caiafa](https://github.com/NachoKai) <sub>&#64;NachoKai</sub> | **125** | 78 | <sub>Buenos Aires, Argentina</sub> |
-| 353 | [Tomás Capretto](https://github.com/tomicapretto) <sub>&#64;tomicapretto</sub> | **125** | 45 | <sub>Argentina</sub> |
-| 354 | [Mário Becker](https://github.com/mariorobertobr) <sub>&#64;mariorobertobr</sub> | **125** | 40 | <sub>Buenos Aires</sub> |
-| 355 | [mateoiba30](https://github.com/mateoiba30) <sub>&#64;mateoiba30</sub> | **125** | 22 | <sub>Argentina</sub> |
-| 356 | [eze](https://github.com/EzequielMadrid) <sub>&#64;EzequielMadrid</sub> | **125** | 2 | <sub>ARG</sub> |
+| 346 | [Karina Kozlowski](https://github.com/karinakozlowski) <sub>&#64;karinakozlowski</sub> | **127** | 8 | <sub>Argentina</sub> |
+| 347 | [José Escoli](https://github.com/joseescoli) <sub>&#64;joseescoli</sub> | **127** | 7 | <sub>Argentina</sub> |
+| 348 | [Diego Lanciotti](https://github.com/cosme12) <sub>&#64;cosme12</sub> | **126** | 18 | <sub>Argentina</sub> |
+| 349 | [Benjamín Eidelman](https://github.com/benjamine) <sub>&#64;benjamine</sub> | **125** | 134 | <sub>Buenos Aires, Argentina</sub> |
+| 350 | [SFOX73](https://github.com/alejandrozapata73) <sub>&#64;alejandrozapata73</sub> | **125** | 121 | <sub>Buenos aires, C.A.B.A</sub> |
+| 351 | [Nacho Caiafa](https://github.com/NachoKai) <sub>&#64;NachoKai</sub> | **125** | 78 | <sub>Buenos Aires, Argentina</sub> |
+| 352 | [Tomás Capretto](https://github.com/tomicapretto) <sub>&#64;tomicapretto</sub> | **125** | 45 | <sub>Argentina</sub> |
+| 353 | [Mário Becker](https://github.com/mariorobertobr) <sub>&#64;mariorobertobr</sub> | **125** | 40 | <sub>Buenos Aires</sub> |
+| 354 | [mateoiba30](https://github.com/mateoiba30) <sub>&#64;mateoiba30</sub> | **125** | 22 | <sub>Argentina</sub> |
+| 355 | [eze](https://github.com/EzequielMadrid) <sub>&#64;EzequielMadrid</sub> | **125** | 2 | <sub>ARG</sub> |
+| 356 | [Martín Acosta](https://github.com/tinchoz49) <sub>&#64;tinchoz49</sub> | **124** | 121 | <sub>La Plata - Buenos Aires - Argen…</sub> |
 | 357 | [Dario Farzati](https://github.com/lufzle) <sub>&#64;lufzle</sub> | **124** | 81 | <sub>Argentina</sub> |
 | 358 | [Matias N. Goldberg](https://github.com/darksylinc) <sub>&#64;darksylinc</sub> | **124** | 56 | <sub>Mar del Plata, Buenos Aires, Ar…</sub> |
 | 359 | [Juan Cruz Linsalata](https://github.com/linsaftw) <sub>&#64;linsaftw</sub> | **124** | 56 | <sub>Argentina</sub> |
@@ -1006,9 +1006,9 @@
 | 364 | [phlinhng](https://github.com/phlinhng) <sub>&#64;phlinhng</sub> | **123** | 140 | <sub>Formosa</sub> |
 | 365 | [Agustin Kassis](https://github.com/agustinkassis) <sub>&#64;agustinkassis</sub> | **123** | 107 | <sub>Buenos Aires, Argentina</sub> |
 | 366 | [Anthony Bañon](https://github.com/anthonybanion) <sub>&#64;anthonybanion</sub> | **123** | 17 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
-| 367 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **122** | 127 | <sub>Buenos Aires, Argentina</sub> |
-| 368 | [Elio Osés](https://github.com/eliooses) <sub>&#64;eliooses</sub> | **122** | 115 | <sub>Buenos Aires, Argentina.</sub> |
-| 369 | [Peu](https://github.com/lemonpeu) <sub>&#64;lemonpeu</sub> | **122** | 2 | <sub>Buenos Aires, Argentina</sub> |
+| 367 | [Elio Osés](https://github.com/eliooses) <sub>&#64;eliooses</sub> | **122** | 115 | <sub>Buenos Aires, Argentina.</sub> |
+| 368 | [Peu](https://github.com/lemonpeu) <sub>&#64;lemonpeu</sub> | **122** | 2 | <sub>Buenos Aires, Argentina</sub> |
+| 369 | [Juan Torchia](https://github.com/JuanTorchia) <sub>&#64;JuanTorchia</sub> | **121** | 127 | <sub>Buenos Aires, Argentina</sub> |
 | 370 | [Diego](https://github.com/dpaez) <sub>&#64;dpaez</sub> | **121** | 53 | <sub>La Plata, Buenos Aires</sub> |
 | 371 | [Alejandro Javier Asenjo Nitti](https://github.com/sonicdcer) <sub>&#64;sonicdcer</sub> | **121** | 50 | <sub>Buenos Aires, Argentina</sub> |
 | 372 | [Fabian Martinez Portantier](https://github.com/fportantier) <sub>&#64;fportantier</sub> | **121** | 31 | <sub>Buenos Aires, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,972 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,013 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

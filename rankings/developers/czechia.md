@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -934,10 +934,10 @@
 | 292 | [Jacob](https://github.com/Jacob-Mango) <sub>&#64;Jacob-Mango</sub> | **123** | 17 | <sub>Prague</sub> |
 | 293 | [Pavel &#39;Strajk&#39; Dolecek](https://github.com/Strajk) <sub>&#64;Strajk</sub> | **122** | 108 | <sub>Brno, Czech Republc</sub> |
 | 294 | [Filip Krikava](https://github.com/fikovnik) <sub>&#64;fikovnik</sub> | **122** | 99 | <sub>Czech Republic</sub> |
-| 295 | [Kamil Sacek](https://github.com/kine) <sub>&#64;kine</sub> | **122** | 50 | <sub>Brno</sub> |
-| 296 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **121** | 88 | <sub>Prague, Czech Republic</sub> |
-| 297 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **121** | 87 | <sub>Prague</sub> |
-| 298 | [Jan Jones](https://github.com/jjonescz) <sub>&#64;jjonescz</sub> | **121** | 85 | <sub>Prague, Czech Republic</sub> |
+| 295 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **121** | 88 | <sub>Prague, Czech Republic</sub> |
+| 296 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **121** | 87 | <sub>Prague</sub> |
+| 297 | [Jan Jones](https://github.com/jjonescz) <sub>&#64;jjonescz</sub> | **121** | 85 | <sub>Prague, Czech Republic</sub> |
+| 298 | [Kamil Sacek](https://github.com/kine) <sub>&#64;kine</sub> | **121** | 50 | <sub>Brno</sub> |
 | 299 | [Evgeny](https://github.com/Evalle) <sub>&#64;Evalle</sub> | **120** | 230 | <sub>Prague, Czechia</sub> |
 | 300 | [Sergei Silnov](https://github.com/kumekay) <sub>&#64;kumekay</sub> | **120** | 200 | <sub>Brno, CZ</sub> |
 | 301 | [Fatih Akturk](https://github.com/fakturk) <sub>&#64;fakturk</sub> | **120** | 93 | <sub>Prague</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,641 attributed developers are tracked; the cutoff is 19 followers.
-- **Location discovery:** term 0 of 178 in round 1.
+- **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

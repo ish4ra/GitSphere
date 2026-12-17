@@ -5,7 +5,7 @@
 "country": {"code":"BS","name":"Bahamas","slug":"bahamas"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":55,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":58,"terms":61,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOP3XgwA","name":"poe_overlay","nameWithOwner":"XileHUD/poe_overlay","url":"https://github.com/XileHUD/poe_overlay","description":"XileHUD is an advanced Path of Exile overlay with instant access to modifiers, bases, uniques, crafting currencies, gems, keystones, quest passives, and mercha…","stars":153,"forks":20,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2025-09-26T12:07:10Z","pushedAt":"2026-07-28T23:52:49Z","archived":false,"owner":{"login":"XileHUD","name":"XileHUD","type":"Organization","url":"https://github.com/XileHUD","location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMDI3Njg3MzA=","name":"storm-spec","nameWithOwner":"Storm-WG/storm-spec","url":"https://github.com/Storm-WG/storm-spec","description":"Specification for Storm: L2/L3 distributed storage and messaging with economic incentivisation leveraging LNP/BP ecosystem","stars":72,"forks":3,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2019-08-16T17:08:38Z","pushedAt":"2021-10-06T14:19:39Z","archived":false,"owner":{"login":"Storm-WG","name":"Storm: trustless storage & messaging over Bitcoin/Lightning","type":"Organization","url":"https://github.com/Storm-WG","location":"The Bitcoin Blockchain and Lightning Network [LNP/BP]","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-16"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMGbGbQ","name":"hack-the-beach","nameWithOwner":"ivoinestrachan/hack-the-beach","url":"https://github.com/ivoinestrachan/hack-the-beach","description":"A hackathon on a beach?","stars":2,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-06-07T20:44:28Z","pushedAt":"2024-07-17T00:47:29Z","archived":false,"owner":{"login":"ivoinestrachan","name":"Ivoine Strachan","type":"User","url":"https://github.com/ivoinestrachan","location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOIqoHmQ","name":"instagram-wrapped","nameWithOwner":"ivoinestrachan/instagram-wrapped","url":"https://github.com/ivoinestrachan/instagram-wrapped","description":"Lets unwrapped the year of photos and videos","stars":2,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2022-12-23T15:19:22Z","pushedAt":"2022-12-23T17:48:32Z","archived":false,"owner":{"login":"ivoinestrachan","name":"Ivoine Strachan","type":"User","url":"https://github.com/ivoinestrachan","location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "65d53b0c9ac0bdca",
-"updatedAt": "2026-12-17T17:44:15.513Z",
+"contentHash": "052751bb2dacd51e",
+"updatedAt": "2026-12-17T21:07:47.117Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-17T17:44:15.513Z"
+"generatedAt": "2026-12-17T21:07:47.117Z"
 }

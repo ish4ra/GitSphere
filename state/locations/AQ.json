@@ -6,9 +6,9 @@
 "terms": {"count":14,"fingerprint":"14:c45e00d5"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Antarctica","kind":"organizations","queue":[{"metric":[0,47],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T15:41:49.978Z","stats":{"splits":21,"leaves":21,"pages":27}},
+"active": {"term":"Antarctica","kind":"organizations","queue":[{"metric":[0,47],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-14T15:41:49.978Z","stats":{"splits":21,"leaves":21,"pages":33}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":116,"pages":71,"accounts":1437},
+"stats": {"requests":122,"pages":77,"accounts":1737},
 "updatedAt": "2026-12-14T15:41:49.978Z"
 }

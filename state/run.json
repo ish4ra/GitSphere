@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
-  "startedAt": "2026-12-17T19:46:00.247Z",
-  "finishedAt": "2026-12-17T20:25:52.833Z",
+  "startedAt": "2026-12-17T20:27:22.429Z",
+  "finishedAt": "2026-12-17T21:07:57.027Z",
   "stopReason": null,
   "steps": {
     "repositories": {
-      "requests": 154,
-      "pages": 154,
-      "splits": 17,
-      "leaves": 19,
+      "requests": 153,
+      "pages": 153,
+      "splits": 18,
+      "leaves": 17,
       "unresolved": 0,
-      "nodes": 13034,
+      "nodes": 12636,
       "failures": 0,
       "cyclesStarted": 0,
       "cycle": 2,
-      "queue": 3,
+      "queue": 4,
       "frontierAdvanced": true,
-      "seconds": 766
+      "seconds": 768
     },
     "legacy": {
       "requests": 0,
@@ -31,30 +31,30 @@
       "requests": 240,
       "pages": 240,
       "countries": 40,
-      "pointer": 3,
+      "pointer": 64,
       "backlog": 40,
-      "seconds": 591
+      "seconds": 555
     },
     "followers": {
-      "requests": 97,
-      "pages": 97,
-      "splits": 11,
-      "leaves": 14,
+      "requests": 101,
+      "pages": 101,
+      "splits": 14,
+      "leaves": 13,
       "unresolved": 0,
-      "nodes": 8025,
+      "nodes": 8074,
       "failures": 0,
       "cyclesStarted": 0,
       "cycle": 6,
-      "queue": 3,
+      "queue": 4,
       "frontierAdvanced": true,
-      "seconds": 410
+      "seconds": 423
     },
     "owners": {
       "requests": 1,
-      "ownersExpanded": 7,
-      "repositoriesStored": 95,
+      "ownersExpanded": 2,
+      "repositoriesStored": 13,
       "backlog": 0,
-      "seconds": 2
+      "seconds": 1
     },
     "revalidation": {
       "requests": 0,
@@ -73,33 +73,33 @@
     },
     "contributions": {
       "requests": 80,
-      "measured": 1389,
-      "removed": 0,
+      "measured": 1299,
+      "removed": 1,
       "failedBatches": 1,
       "deferredAccounts": 0,
       "window": {
         "from": "2025-12-17T20:00:00.000Z",
         "to": "2026-12-17T20:00:00.000Z"
       },
-      "backlog": 210,
-      "seconds": 613
+      "backlog": 300,
+      "seconds": 678
     }
   },
   "failures": [],
   "counters": {
-    "repositoriesSeen": 19851,
-    "repositoriesAttributed": 13460,
-    "ambiguousLocations": 489,
-    "unknownLocations": 5902,
-    "accountsSeen": 17808,
-    "accountsAttributed": 14273
+    "repositoriesSeen": 19309,
+    "repositoriesAttributed": 12914,
+    "ambiguousLocations": 431,
+    "unknownLocations": 5964,
+    "accountsSeen": 17114,
+    "accountsAttributed": 13554
   },
   "api": {
-    "requests": 572,
-    "pointsUsed": 563,
-    "retries": 8,
+    "requests": 575,
+    "pointsUsed": 560,
+    "retries": 12,
     "secondaryWaitMs": 60000,
-    "remaining": 4998,
+    "remaining": 4511,
     "limit": 5000,
     "resetAt": "2026-12-17T21:25:31Z"
   },
@@ -107,7 +107,7 @@
     "repositoriesMoved": 0,
     "repositoriesRemoved": 0,
     "accountsMoved": 0,
-    "accountsRemoved": 3,
+    "accountsRemoved": 1,
     "renamed": 0
   },
   "health": {
@@ -118,17 +118,17 @@
       "repositories": {
         "cycle": 2,
         "cycleAgeDays": 3,
-        "verifiedFloor": 91,
+        "verifiedFloor": 88,
         "floor": 50,
-        "lastAdvancedAt": "2026-12-17T19:58:45.308Z",
+        "lastAdvancedAt": "2026-12-17T20:40:10.128Z",
         "budgetedRunsLogged": 48
       },
       "followers": {
         "cycle": 6,
         "cycleAgeDays": 0,
-        "verifiedFloor": 128,
+        "verifiedFloor": 121,
         "floor": 100,
-        "lastAdvancedAt": "2026-12-17T20:15:26.871Z",
+        "lastAdvancedAt": "2026-12-17T20:56:28.124Z",
         "budgetedRunsLogged": 48
       }
     }
@@ -140,8 +140,8 @@
   "ok": true,
   "publication": {
     "changed": {
-      "data": 368,
-      "pages": 525
+      "data": 366,
+      "pages": 513
     },
     "counts": {
       "repositories": {
@@ -174,9 +174,9 @@
     },
     "entries": {
       "repositories": 24226,
-      "developers": 167144,
-      "contributors": 53256
+      "developers": 167296,
+      "contributors": 54118
     }
   },
-  "runtimeSeconds": 2402
+  "runtimeSeconds": 2444
 }

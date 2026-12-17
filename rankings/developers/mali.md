@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 253</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,7 +760,7 @@
 | 126 | [Lasco](https://github.com/lasco) <sub>&#64;lasco</sub> | **4** | 7 | <sub>MALI</sub> |
 | 127 | [Dr Fousseyni KANE](https://github.com/fseynikane) <sub>&#64;fseynikane</sub> | **4** | 5 | <sub>Bamako, Mali</sub> |
 | 128 | [Mamadou Gando Diallo](https://github.com/Gandoa) <sub>&#64;Gandoa</sub> | **4** | 4 | <sub>Bamako</sub> |
-| 129 | [Cheickna Omar DIAKITE](https://github.com/Cheikh-T) <sub>&#64;Cheikh-T</sub> | **4** | 2 | <sub>Bamako, bco djicoroni ACI</sub> |
+| 129 | [Cheickna Omar DIAKITE](https://github.com/Cheikh-T) <sub>&#64;Cheikh-T</sub> | **4** | 3 | <sub>Bamako, bco djicoroni ACI</sub> |
 | 130 | [O330oei](https://github.com/O330oei) <sub>&#64;O330oei</sub> | **3** | 182 | <sub>Timbuktu</sub> |
 | 131 | [Mohamed El Béchir](https://github.com/Mohamedelbechir) <sub>&#64;Mohamedelbechir</sub> | **3** | 61 | <sub>Mali</sub> |
 | 132 | [Mahamadou Simpara](https://github.com/mahamadou-simpara) <sub>&#64;mahamadou-simpara</sub> | **3** | 56 | <sub>Bamako</sub> |
