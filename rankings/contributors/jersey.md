@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/jerseyfoxcom"><img src="https://avatars.githubusercontent.com/u/20533209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerseyfoxcom"><b>Adam O&#39;Neil</b></a><br><sub>&#64;jerseyfoxcom · 0 followers</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">2</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">31</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/kagedws6"><img src="https://avatars.githubusercontent.com/u/2089760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kagedws6"><b>Patrick</b></a><br><sub>&#64;kagedws6 · 6 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">36</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/garyedwards"><img src="https://avatars.githubusercontent.com/u/122412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyedwards"><b>Gary Edwards</b></a><br><sub>&#64;garyedwards · 21 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">33</td>
@@ -358,7 +367,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/timkrins"><img src="https://avatars.githubusercontent.com/u/531798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkrins"><b>Tim Krins</b></a><br><sub>&#64;timkrins · 27 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">35</td>
@@ -367,7 +376,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/cyberkryption"><img src="https://avatars.githubusercontent.com/u/2984044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberkryption"><b>Cyberkryption</b></a><br><sub>&#64;cyberkryption · 8 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">16</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/sujan91bnks"><img src="https://avatars.githubusercontent.com/u/77631976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujan91bnks"><b>Sujan Thapa</b></a><br><sub>&#64;sujan91bnks · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">27</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/waynethewizard"><img src="https://avatars.githubusercontent.com/u/3376159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waynethewizard"><b>W.</b></a><br><sub>&#64;waynethewizard · 66 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/TafadzwaD"><img src="https://avatars.githubusercontent.com/u/28431370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TafadzwaD"><b>Tafadzwa Demba</b></a><br><sub>&#64;TafadzwaD · 29 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">24</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/elzster"><img src="https://avatars.githubusercontent.com/u/51552152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elzster"><b>Elie</b></a><br><sub>&#64;elzster · 6 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">29</td>
@@ -412,22 +421,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/samjamead"><img src="https://avatars.githubusercontent.com/u/3154415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samjamead"><b>Sam Mead</b></a><br><sub>&#64;samjamead · 6 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/jerseyfoxcom"><img src="https://avatars.githubusercontent.com/u/20533209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerseyfoxcom"><b>Adam O&#39;Neil</b></a><br><sub>&#64;jerseyfoxcom · 0 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -922,9 +922,9 @@
 | 4 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **64** | #6 |
 | 5 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #11 |
 | 6 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **32** | #9 |
-| 7 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **29** | #13 |
-| 8 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **27** | #4 |
-| 9 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **24** | #45 |
+| 7 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **31** | #36 |
+| 8 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **29** | #13 |
+| 9 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **27** | #4 |
 | 10 | [markjfine](https://github.com/markjfine) <sub>&#64;markjfine</sub> | **18** | #32 |
 
 </details>

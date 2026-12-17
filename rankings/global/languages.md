@@ -19,25 +19,25 @@ Every ranked repository grouped by its primary language.
 
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
-| 1 | **Python** | 3,371 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 3,175 | ███████▌ | 7.5M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
-| 3 | **TypeScript** | 2,376 | █████▋ | 8.9M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| 1 | **Python** | 3,373 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
+| 2 | **JavaScript** | 3,176 | ███████▌ | 7.5M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 3 | **TypeScript** | 2,375 | █████▋ | 8.9M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,195 | ██▉ | 1.1M | 239 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| 5 | **PHP** | 1,095 | ██▋ | 1.1M | 210 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
-| 6 | **Java** | 1,007 | ██▍ | 2.1M | 219 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
-| 7 | **C#** | 829 | ██ | 1.2M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
+| 5 | **PHP** | 1,096 | ██▋ | 1.1M | 210 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
+| 6 | **Java** | 1,009 | ██▍ | 2.1M | 219 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| 7 | **C#** | 827 | ██ | 1.2M | 198 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 8 | **Go** | 821 | ██ | 3.5M | 188 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
-| 9 | **C++** | 774 | █▉ | 2.1M | 204 | <a href="https://github.com/electron/electron">electron/electron</a> |
+| 9 | **C++** | 773 | █▉ | 2.1M | 204 | <a href="https://github.com/electron/electron">electron/electron</a> |
 | 10 | **Shell** | 623 | █▌ | 2.0M | 213 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
-| 11 | **C** | 602 | █▍ | 1.7M | 196 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
-| 12 | **Dart** | 602 | █▍ | 392k | 138 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| 11 | **Dart** | 605 | █▍ | 392k | 138 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| 12 | **C** | 602 | █▍ | 1.7M | 196 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
 | 13 | **Rust** | 563 | █▍ | 2.9M | 178 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 14 | **CSS** | 484 | █▏ | 489k | 184 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
 | 15 | **Kotlin** | 424 | █ | 843k | 143 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
 | 16 | **Jupyter Notebook** | 407 | █ | 1.5M | 153 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
 | 17 | **Swift** | 354 | ▉ | 872k | 128 | <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
 | 18 | **Ruby** | 307 | ▊ | 308k | 117 | <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
-| 19 | **Lua** | 203 | ▌ | 237k | 93 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
+| 19 | **Lua** | 202 | ▌ | 237k | 92 | <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
 | 20 | **Vue** | 183 | ▍ | 428k | 93 | <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
 | 21 | **Objective-C** | 138 | ▍ | 221k | 78 | <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
 | 22 | **R** | 114 | ▎ | 7.9k | 37 | <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
@@ -50,12 +50,12 @@ Every ranked repository grouped by its primary language.
 | 29 | **SCSS** | 48 | ▏ | 79k | 42 | <a href="https://github.com/IanLunn/Hover">IanLunn/Hover</a> |
 | 30 | **GDScript** | 48 | ▏ | 26k | 33 | <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
 
-<sub>194 languages in total; the 30 most common are shown.</sub>
+<sub>193 languages in total; the 30 most common are shown.</sub>
 
 ## 🏅 Top 10 per language
 
 <details>
-<summary><b>Python</b> — 3,371 repositories · ★ 12M</summary>
+<summary><b>Python</b> — 3,373 repositories · ★ 12M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 3,175 repositories · ★ 7.5M</summary>
+<summary><b>JavaScript</b> — 3,176 repositories · ★ 7.5M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -91,7 +91,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>TypeScript</b> — 2,376 repositories · ★ 8.9M</summary>
+<summary><b>TypeScript</b> — 2,375 repositories · ★ 8.9M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -127,7 +127,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>PHP</b> — 1,095 repositories · ★ 1.1M</summary>
+<summary><b>PHP</b> — 1,096 repositories · ★ 1.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -145,7 +145,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Java</b> — 1,007 repositories · ★ 2.1M</summary>
+<summary><b>Java</b> — 1,009 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -163,7 +163,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C#</b> — 829 repositories · ★ 1.2M</summary>
+<summary><b>C#</b> — 827 repositories · ★ 1.2M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -199,7 +199,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C++</b> — 774 repositories · ★ 2.1M</summary>
+<summary><b>C++</b> — 773 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -235,6 +235,24 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
+<summary><b>Dart</b> — 605 repositories · ★ 392k</summary>
+
+| # | Repository | ★ Stars | 🍴 Forks | Country |
+| --: | :-- | --: | --: | :-- |
+| 🥇 | <img src="https://github.com/localsend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/localsend/localsend"><b>localsend/localsend</b></a> | <b>103,872</b> | 6,060 | 🇩🇪 <a href="../germany.md">Germany</a> |
+| 🥈 | <img src="https://github.com/Solido.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solido/awesome-flutter"><b>Solido/awesome-flutter</b></a> | <b>62,215</b> | 6,958 | 🇫🇷 <a href="../france.md">France</a> |
+| 🥉 | <img src="https://github.com/mitesh77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitesh77/Best-Flutter-UI-Templates"><b>mitesh77/Best-Flutter-UI-Templates</b></a> | <b>22,870</b> | 4,768 | 🇮🇳 <a href="../india.md">India</a> |
+| 4 | <img src="https://github.com/ImranR98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImranR98/Obtainium"><b>ImranR98/Obtainium</b></a> | <b>22,615</b> | 748 | 🇨🇦 <a href="../canada.md">Canada</a> |
+| 5 | <img src="https://github.com/iampawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iampawan/FlutterExampleApps"><b>iampawan/FlutterExampleApps</b></a> | <b>21,487</b> | 3,745 | 🇮🇳 <a href="../india.md">India</a> |
+| 6 | <img src="https://github.com/bagisto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bagisto/opensource-ecommerce-mobile-app"><b>bagisto/opensource-ecommerce-mobile-app</b></a> | <b>16,189</b> | 345 | 🇮🇳 <a href="../india.md">India</a> |
+| 7 | <img src="https://github.com/jonataslaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonataslaw/getx"><b>jonataslaw/getx</b></a> | <b>11,198</b> | 1,846 | 🇧🇷 <a href="../brazil.md">Brazil</a> |
+| 8 | <img src="https://github.com/vandadnp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vandadnp/flutter-tips-and-tricks"><b>vandadnp/flutter-tips-and-tricks</b></a> | <b>6,781</b> | 1,098 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
+| 9 | <img src="https://github.com/TheLastGimbus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper"><b>TheLastGimbus/GooglePhotosTakeoutHelper</b></a> | <b>6,032</b> | 332 | 🇵🇱 <a href="../poland.md">Poland</a> |
+| 10 | <img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a> | <b>4,763</b> | 1,683 | 🇿🇦 <a href="../south-africa.md">South Africa</a> |
+
+</details>
+
+<details>
 <summary><b>C</b> — 602 repositories · ★ 1.7M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
@@ -249,24 +267,6 @@ Every ranked repository grouped by its primary language.
 | 8 | <img src="https://github.com/lizongying.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lizongying/my-tv"><b>lizongying/my-tv</b></a> | <b>31,958</b> | 3,571 | 🇨🇳 <a href="../china.md">China</a> |
 | 9 | <img src="https://github.com/cfenollosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cfenollosa/os-tutorial"><b>cfenollosa/os-tutorial</b></a> | <b>30,857</b> | 3,545 | 🇪🇸 <a href="../spain.md">Spain</a> |
 | 10 | <img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a> | <b>29,908</b> | 846 | 🇳🇴 <a href="../norway.md">Norway</a> |
-
-</details>
-
-<details>
-<summary><b>Dart</b> — 602 repositories · ★ 392k</summary>
-
-| # | Repository | ★ Stars | 🍴 Forks | Country |
-| --: | :-- | --: | --: | :-- |
-| 🥇 | <img src="https://github.com/localsend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/localsend/localsend"><b>localsend/localsend</b></a> | <b>103,872</b> | 6,060 | 🇩🇪 <a href="../germany.md">Germany</a> |
-| 🥈 | <img src="https://github.com/Solido.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solido/awesome-flutter"><b>Solido/awesome-flutter</b></a> | <b>62,215</b> | 6,958 | 🇫🇷 <a href="../france.md">France</a> |
-| 🥉 | <img src="https://github.com/mitesh77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitesh77/Best-Flutter-UI-Templates"><b>mitesh77/Best-Flutter-UI-Templates</b></a> | <b>22,870</b> | 4,768 | 🇮🇳 <a href="../india.md">India</a> |
-| 4 | <img src="https://github.com/ImranR98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImranR98/Obtainium"><b>ImranR98/Obtainium</b></a> | <b>22,615</b> | 748 | 🇨🇦 <a href="../canada.md">Canada</a> |
-| 5 | <img src="https://github.com/iampawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iampawan/FlutterExampleApps"><b>iampawan/FlutterExampleApps</b></a> | <b>21,487</b> | 3,745 | 🇮🇳 <a href="../india.md">India</a> |
-| 6 | <img src="https://github.com/bagisto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bagisto/opensource-ecommerce-mobile-app"><b>bagisto/opensource-ecommerce-mobile-app</b></a> | <b>16,189</b> | 345 | 🇮🇳 <a href="../india.md">India</a> |
-| 7 | <img src="https://github.com/jonataslaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonataslaw/getx"><b>jonataslaw/getx</b></a> | <b>11,198</b> | 1,846 | 🇧🇷 <a href="../brazil.md">Brazil</a> |
-| 8 | <img src="https://github.com/vandadnp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vandadnp/flutter-tips-and-tricks"><b>vandadnp/flutter-tips-and-tricks</b></a> | <b>6,781</b> | 1,098 | 🇸🇪 <a href="../sweden.md">Sweden</a> |
-| 9 | <img src="https://github.com/TheLastGimbus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper"><b>TheLastGimbus/GooglePhotosTakeoutHelper</b></a> | <b>6,032</b> | 332 | 🇵🇱 <a href="../poland.md">Poland</a> |
-| 10 | <img src="https://github.com/FilledStacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FilledStacks/flutter-tutorials"><b>FilledStacks/flutter-tutorials</b></a> | <b>4,763</b> | 1,683 | 🇿🇦 <a href="../south-africa.md">South Africa</a> |
 
 </details>
 
@@ -379,7 +379,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Lua</b> — 203 repositories · ★ 237k</summary>
+<summary><b>Lua</b> — 202 repositories · ★ 237k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

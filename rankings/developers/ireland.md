@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg</sub></td>
-<td align="right"><b>12,967</b></td>
+<td align="right"><b>12,968</b></td>
 <td align="right">206</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/Umutplvn"><img src="https://avatars.githubusercontent.com/u/120283584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Umutplvn"><b>Umut</b></a><br><sub>&#64;Umutplvn</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">79</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -514,16 +514,16 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/masbahnana"><img src="https://avatars.githubusercontent.com/u/35573203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masbahnana"><b>Nana</b></a><br><sub>&#64;masbahnana</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">78</td>
+<td><a href="https://github.com/mina1460"><img src="https://avatars.githubusercontent.com/u/49838098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mina1460"><b>Mina Ashraf</b></a><br><sub>&#64;mina1460</sub></td>
+<td align="right"><b>404</b></td>
+<td align="right">33</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/mina1460"><img src="https://avatars.githubusercontent.com/u/49838098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mina1460"><b>Mina Ashraf</b></a><br><sub>&#64;mina1460</sub></td>
-<td align="right"><b>404</b></td>
-<td align="right">33</td>
+<td><a href="https://github.com/masbahnana"><img src="https://avatars.githubusercontent.com/u/35573203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masbahnana"><b>Nana</b></a><br><sub>&#64;masbahnana</sub></td>
+<td align="right"><b>403</b></td>
+<td align="right">78</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
@@ -1577,7 +1577,7 @@
 | 919 | [Ciaran Roche](https://github.com/ciaranRoche) <sub>&#64;ciaranRoche</sub> | **46** | 211 | <sub>Waterford, Ireland</sub> |
 | 920 | [Waqar Shahid Qureshi](https://github.com/waqarsqureshi) <sub>&#64;waqarsqureshi</sub> | **46** | 147 | <sub>Ireland</sub> |
 | 921 | [Lalu Lenka](https://github.com/Lplenka) <sub>&#64;Lplenka</sub> | **46** | 118 | <sub>Dublin, Ireland</sub> |
-| 922 | [Damian Flynn](https://github.com/DamianFlynn) <sub>&#64;DamianFlynn</sub> | **46** | 112 | <sub>Ireland</sub> |
+| 922 | [Damian Flynn](https://github.com/DamianFlynn) <sub>&#64;DamianFlynn</sub> | **46** | 114 | <sub>Ireland</sub> |
 | 923 | [Tom Murphy](https://github.com/pippy360) <sub>&#64;pippy360</sub> | **46** | 97 | <sub>Dublin, Ireland</sub> |
 | 924 | [Samson Kwaku Nkrumah](https://github.com/Boanerges1996) <sub>&#64;Boanerges1996</sub> | **46** | 71 | <sub>Castletroy, Limerick Ireland.</sub> |
 | 925 | [Wal McConnell](https://github.com/wal) <sub>&#64;wal</sub> | **46** | 67 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,776 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 1,811 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

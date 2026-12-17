@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
+| <a href="../united-states.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/dmalan"><img src="https://avatars.githubusercontent.com/u/788678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmalan"><b>David J. Malan</b></a><br><sub>&#64;dmalan</sub></td>
-<td align="right"><b>37,678</b></td>
+<td align="right"><b>37,679</b></td>
 <td align="right">22</td>
 <td><sub>Cambridge, MA, USA</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds</sub></td>
-<td align="right"><b>35,993</b></td>
+<td align="right"><b>35,992</b></td>
 <td align="right">755</td>
 <td><sub>Salt Lake City, Utah, USA</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/WebDevSimplified"><img src="https://avatars.githubusercontent.com/u/39717099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WebDevSimplified"><b>WebDevSimplified</b></a><br><sub>&#64;WebDevSimplified</sub></td>
-<td align="right"><b>32,438</b></td>
+<td align="right"><b>32,437</b></td>
 <td align="right">239</td>
 <td><sub>Nebraska</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tpope"><img src="https://avatars.githubusercontent.com/u/378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpope"><b>Tim Pope</b></a><br><sub>&#64;tpope</sub></td>
-<td align="right"><b>23,645</b></td>
+<td align="right"><b>23,646</b></td>
 <td align="right">85</td>
 <td><sub>Brooklyn, NY</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw</sub></td>
-<td align="right"><b>18,411</b></td>
+<td align="right"><b>18,412</b></td>
 <td align="right">1,005</td>
 <td><sub>Half Moon Bay, California</sub></td>
 </tr>
@@ -742,7 +742,7 @@
 | 108 | [Aaron Patterson](https://github.com/tenderlove) <sub>&#64;tenderlove</sub> | **9,879** | 395 | <sub>Seattle</sub> |
 | 109 | [Peter Norvig](https://github.com/norvig) <sub>&#64;norvig</sub> | **9,860** | 5 | <sub>Palo Alto, CA, USA</sub> |
 | 110 | [Sebastian Markbåge](https://github.com/sebmarkbage) <sub>&#64;sebmarkbage</sub> | **9,620** | 77 | <sub>New York City</sub> |
-| 111 | [Chanin Nantasenamat](https://github.com/dataprofessor) <sub>&#64;dataprofessor</sub> | **9,585** | 298 | <sub>USA</sub> |
+| 111 | [Chanin Nantasenamat](https://github.com/dataprofessor) <sub>&#64;dataprofessor</sub> | **9,586** | 298 | <sub>USA</sub> |
 | 112 | [Felix Angelov](https://github.com/felangel) <sub>&#64;felangel</sub> | **9,291** | 152 | <sub>Chicago</sub> |
 | 113 | [Ilya Grigorik](https://github.com/igrigorik) <sub>&#64;igrigorik</sub> | **9,129** | 89 | <sub>Portland, OR</sub> |
 | 114 | [Hassan El Mghari](https://github.com/Nutlope) <sub>&#64;Nutlope</sub> | **9,113** | 114 | <sub>New York City, NY</sub> |
@@ -775,7 +775,7 @@
 | 141 | [Max Stoiber](https://github.com/mxstbr) <sub>&#64;mxstbr</sub> | **7,153** | 288 | <sub>San Francisco, CA</sub> |
 | 142 | [Charlie Marsh](https://github.com/charliermarsh) <sub>&#64;charliermarsh</sub> | **7,148** | 65 | <sub>Brooklyn, NY</sub> |
 | 143 | [Ahmad Awais](https://github.com/ahmadawais) <sub>&#64;ahmadawais</sub> | **7,140** | 848 | <sub>San Francisco Bay Area</sub> |
-| 144 | [立党 Lidang](https://github.com/lidangzzz) <sub>&#64;lidangzzz</sub> | **7,087** | 51 | <sub>Texas</sub> |
+| 144 | [立党 Lidang](https://github.com/lidangzzz) <sub>&#64;lidangzzz</sub> | **7,088** | 51 | <sub>Texas</sub> |
 | 145 | [Sarah Vessels](https://github.com/cheshire137) <sub>&#64;cheshire137</sub> | **7,067** | 129 | <sub>Nashville, Tennessee</sub> |
 | 146 | [Jun-Yan Zhu](https://github.com/junyanz) <sub>&#64;junyanz</sub> | **7,057** | 14 | <sub>Pittsburgh, PA</sub> |
 | 147 | [Andrew Kane](https://github.com/ankane) <sub>&#64;ankane</sub> | **6,980** | 447 | <sub>San Francisco, CA</sub> |
@@ -962,7 +962,7 @@
 | 320 | [James Smith](https://github.com/loopj) <sub>&#64;loopj</sub> | **3,714** | 123 | <sub>Bay Area</sub> |
 | 321 | [Will Vincent](https://github.com/wsvincent) <sub>&#64;wsvincent</sub> | **3,713** | 93 | <sub>Boston, USA</sub> |
 | 322 | [Gwyneth Peña-Siguenza](https://github.com/madebygps) <sub>&#64;madebygps</sub> | **3,702** | 76 | <sub>NYC</sub> |
-| 323 | [Phil Haack](https://github.com/haacked) <sub>&#64;haacked</sub> | **3,694** | 106 | <sub>Bellevue, WA</sub> |
+| 323 | [Phil Haack](https://github.com/haacked) <sub>&#64;haacked</sub> | **3,693** | 106 | <sub>Bellevue, WA</sub> |
 | 324 | [Charles Severance](https://github.com/csev) <sub>&#64;csev</sub> | **3,688** | 236 | <sub>Ann Arbor, MI USA</sub> |
 | 325 | [hzlzh](https://github.com/hzlzh) <sub>&#64;hzlzh</sub> | **3,681** | 105 | <sub>Silicon Valley</sub> |
 | 326 | [Chris McCord](https://github.com/chrismccord) <sub>&#64;chrismccord</sub> | **3,679** | 134 | <sub>Charlotte, NC</sub> |
@@ -1104,7 +1104,7 @@
 | 462 | [Riley Testut](https://github.com/rileytestut) <sub>&#64;rileytestut</sub> | **2,618** | 86 | <sub>Dallas, TX</sub> |
 | 463 | [Ashutosh Hathidara](https://github.com/ashutosh1919) <sub>&#64;ashutosh1919</sub> | **2,616** | 121 | <sub>San Francisco, CA, USA</sub> |
 | 464 | [Jeremy Soller](https://github.com/jackpot51) <sub>&#64;jackpot51</sub> | **2,613** | 106 | <sub>Colorado</sub> |
-| 465 | [0xSero](https://github.com/0xSero) <sub>&#64;0xSero</sub> | **2,606** | 153 | <sub>United States</sub> |
+| 465 | [0xSero](https://github.com/0xSero) <sub>&#64;0xSero</sub> | **2,608** | 153 | <sub>United States</sub> |
 | 466 | [Andrew Godwin](https://github.com/andrewgodwin) <sub>&#64;andrewgodwin</sub> | **2,606** | 70 | <sub>Denver, CO, USA</sub> |
 | 467 | [Joshua Peek](https://github.com/josh) <sub>&#64;josh</sub> | **2,602** | 77 | <sub>San Francisco, CA</sub> |
 | 468 | [Daniel Rosenwasser](https://github.com/DanielRosenwasser) <sub>&#64;DanielRosenwasser</sub> | **2,596** | 190 | <sub>Seattle, WA</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 1,394 followers.
+- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 1,394 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

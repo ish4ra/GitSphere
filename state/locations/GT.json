@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:cd3195a0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Guatemala","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:29:33Z","2026-11-23T02:59:04Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:04.702Z","stats":{"splits":28,"leaves":26,"pages":74}},
+"active": {"term":"Guatemala","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:29:33Z","2026-11-23T02:59:04Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:04.702Z","stats":{"splits":28,"leaves":26,"pages":80}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":74,"accounts":2553},
+"stats": {"requests":108,"pages":80,"accounts":2853},
 "updatedAt": "2026-11-23T02:59:04.702Z"
 }

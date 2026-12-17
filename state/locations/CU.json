@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:01:30.681Z",
 "terms": {"count":90,"fingerprint":"90:77cadcf3"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Cuba","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:45Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:30.681Z","stats":{"splits":29,"leaves":29,"pages":73}},
+"specIndex": 1,
+"active": {"term":"Cuba","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T09:26:50.720Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":73,"accounts":2456},
-"updatedAt": "2026-11-22T22:01:30.681Z"
+"stats": {"requests":108,"pages":79,"accounts":2732},
+"updatedAt": "2026-12-17T09:26:50.719Z"
 }

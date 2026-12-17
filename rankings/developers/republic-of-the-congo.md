@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1054,13 +1054,13 @@
 | 412 | [Cabinet de conseil stratégique et techn…](https://github.com/vertex-strategy) <sub>&#64;vertex-strategy</sub> | **0** | 9 | <sub>Congo (Brazzaville)</sub> |
 | 413 | [Ir. Cédric Mangala](https://github.com/cedricmangala96-hue) <sub>&#64;cedricmangala96-hue</sub> | **0** | 8 | <sub>Congo RD - Kinshasa</sub> |
 | 414 | [David Jonathan Bienvenu MOUKOURI](https://github.com/CG242) <sub>&#64;CG242</sub> | **0** | 8 | <sub>Congo</sub> |
-| 415 | [Socrate Mwamba Kasongo](https://github.com/SocrateEdgard) <sub>&#64;SocrateEdgard</sub> | **0** | 8 | <sub>Kolwezi République Démocratique…</sub> |
-| 416 | [Ardi Gedeon NGAMI NGATA](https://github.com/TheHeadOfTheTable) <sub>&#64;TheHeadOfTheTable</sub> | **0** | 8 | <sub>Congo Brazzaville</sub> |
-| 417 | [Dasis DIMA](https://github.com/Dasis-D) <sub>&#64;Dasis-D</sub> | **0** | 7 | <sub>Congo</sub> |
-| 418 | [destinykasigwa](https://github.com/destinykasigwa) <sub>&#64;destinykasigwa</sub> | **0** | 7 | <sub>Goma Republic Democratic of the…</sub> |
-| 419 | [David Kalunga](https://github.com/dkalunga71-coder) <sub>&#64;dkalunga71-coder</sub> | **0** | 7 | <sub>Democratic republic of congo</sub> |
-| 420 | [Ephraim TSIRIRE](https://github.com/ivanephra) <sub>&#64;ivanephra</sub> | **0** | 7 | <sub>Goma, Democratic Republic of Co…</sub> |
-| 421 | [lalalipa31-bit](https://github.com/lalalipa31-bit) <sub>&#64;lalalipa31-bit</sub> | **0** | 7 | <sub>Congo</sub> |
+| 415 | [lalalipa31-bit](https://github.com/lalalipa31-bit) <sub>&#64;lalalipa31-bit</sub> | **0** | 8 | <sub>Congo</sub> |
+| 416 | [Socrate Mwamba Kasongo](https://github.com/SocrateEdgard) <sub>&#64;SocrateEdgard</sub> | **0** | 8 | <sub>Kolwezi République Démocratique…</sub> |
+| 417 | [Ardi Gedeon NGAMI NGATA](https://github.com/TheHeadOfTheTable) <sub>&#64;TheHeadOfTheTable</sub> | **0** | 8 | <sub>Congo Brazzaville</sub> |
+| 418 | [Dasis DIMA](https://github.com/Dasis-D) <sub>&#64;Dasis-D</sub> | **0** | 7 | <sub>Congo</sub> |
+| 419 | [destinykasigwa](https://github.com/destinykasigwa) <sub>&#64;destinykasigwa</sub> | **0** | 7 | <sub>Goma Republic Democratic of the…</sub> |
+| 420 | [David Kalunga](https://github.com/dkalunga71-coder) <sub>&#64;dkalunga71-coder</sub> | **0** | 7 | <sub>Democratic republic of congo</sub> |
+| 421 | [Ephraim TSIRIRE](https://github.com/ivanephra) <sub>&#64;ivanephra</sub> | **0** | 7 | <sub>Goma, Democratic Republic of Co…</sub> |
 | 422 | [lmpxx242](https://github.com/Lumiereperfection65) <sub>&#64;Lumiereperfection65</sub> | **0** | 7 | <sub>République du Congo</sub> |
 | 423 | [Naomie Kisonia](https://github.com/naomiekisonia742-jpg) <sub>&#64;naomiekisonia742-jpg</sub> | **0** | 7 | <sub>Congo (République démocratique…</sub> |
 | 424 | [papsimeon](https://github.com/papsimeon) <sub>&#64;papsimeon</sub> | **0** | 7 | <sub>Congo Brazzaville</sub> |

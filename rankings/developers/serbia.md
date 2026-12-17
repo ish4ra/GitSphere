@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 253</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/valignatev"><img src="https://avatars.githubusercontent.com/u/7038954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valignatev"><b>Valentin Ignatev</b></a><br><sub>&#64;valignatev</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">85</td>
 <td><sub>Serbia</sub></td>
 </tr>
@@ -813,9 +813,9 @@
 | 179 | [Stefan Pejcic](https://github.com/stefanpejcic) <sub>&#64;stefanpejcic</sub> | **95** | 138 | <sub>Belgrade, Serbia</sub> |
 | 180 | [Bojan Čoka](https://github.com/coka) <sub>&#64;coka</sub> | **94** | 52 | <sub>Serbia</sub> |
 | 181 | [Igor Dimitrijević](https://github.com/igorskyflyer) <sub>&#64;igorskyflyer</sub> | **93** | 120 | <sub>Serbia</sub> |
-| 182 | [ArtBIT](https://github.com/ArtBIT) <sub>&#64;ArtBIT</sub> | **93** | 107 | <sub>Novi Sad</sub> |
-| 183 | [Žarko Dukić](https://github.com/SenseiZarkoDukic) <sub>&#64;SenseiZarkoDukic</sub> | **93** | 45 | <sub>Belgrade, Serbia</sub> |
-| 184 | [Alexander](https://github.com/a-x-) <sub>&#64;a-x-</sub> | **92** | 227 | <sub>Belgrad, Serbia</sub> |
+| 182 | [Žarko Dukić](https://github.com/SenseiZarkoDukic) <sub>&#64;SenseiZarkoDukic</sub> | **93** | 45 | <sub>Belgrade, Serbia</sub> |
+| 183 | [Alexander](https://github.com/a-x-) <sub>&#64;a-x-</sub> | **92** | 227 | <sub>Belgrad, Serbia</sub> |
+| 184 | [ArtBIT](https://github.com/ArtBIT) <sub>&#64;ArtBIT</sub> | **92** | 107 | <sub>Novi Sad</sub> |
 | 185 | [Aleksandr Koshelev](https://github.com/daevaorn) <sub>&#64;daevaorn</sub> | **92** | 43 | <sub>Belgrade, Serbia</sub> |
 | 186 | [Osip Fatkullin](https://github.com/osipxd) <sub>&#64;osipxd</sub> | **91** | 80 | <sub>Serbia</sub> |
 | 187 | [Miloš Milijašević](https://github.com/MilosM00) <sub>&#64;MilosM00</sub> | **91** | 55 | <sub>Serbia</sub> |
@@ -827,9 +827,9 @@
 | 193 | [Sasha Drmic](https://github.com/sasa95) <sub>&#64;sasa95</sub> | **88** | 18 | <sub>Serbia</sub> |
 | 194 | [Nikola Manojlović](https://github.com/nikolamanojlovic) <sub>&#64;nikolamanojlovic</sub> | **88** | 10 | <sub>Belgrade, Serbia</sub> |
 | 195 | [Pavel Čief](https://github.com/ciefp) <sub>&#64;ciefp</sub> | **87** | 68 | <sub>Kisač Serbia</sub> |
-| 196 | [Ivan Vlatković](https://github.com/ivandotv) <sub>&#64;ivandotv</sub> | **87** | 62 | <sub>Novi Sad, Serbia</sub> |
-| 197 | [Dejan Milicic](https://github.com/DejanMilicic) <sub>&#64;DejanMilicic</sub> | **86** | 123 | <sub>Serbia</sub> |
-| 198 | [Lazar Ljubenović](https://github.com/lazarljubenovic) <sub>&#64;lazarljubenovic</sub> | **86** | 120 | <sub>Niš, Serbia</sub> |
+| 196 | [Dejan Milicic](https://github.com/DejanMilicic) <sub>&#64;DejanMilicic</sub> | **86** | 123 | <sub>Serbia</sub> |
+| 197 | [Lazar Ljubenović](https://github.com/lazarljubenovic) <sub>&#64;lazarljubenovic</sub> | **86** | 120 | <sub>Niš, Serbia</sub> |
+| 198 | [Ivan Vlatković](https://github.com/ivandotv) <sub>&#64;ivandotv</sub> | **86** | 62 | <sub>Novi Sad, Serbia</sub> |
 | 199 | [Andrej Budinčević](https://github.com/anbud) <sub>&#64;anbud</sub> | **86** | 50 | <sub>Serbia</sub> |
 | 200 | [Nek.12](https://github.com/Nek-12) <sub>&#64;Nek-12</sub> | **86** | 24 | <sub>Serbia</sub> |
 | 201 | [Nemanja Milosevic](https://github.com/nmilosev) <sub>&#64;nmilosev</sub> | **85** | 60 | <sub>Novi Sad, Serbia</sub> |

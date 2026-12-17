@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/sis0k0"><img src="https://avatars.githubusercontent.com/u/7893485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sis0k0"><b>Stanimira Vlaeva</b></a><br><sub>&#64;sis0k0</sub></td>
 <td align="right"><b>463</b></td>
-<td align="right">175</td>
+<td align="right">176</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/erusev"><img src="https://avatars.githubusercontent.com/u/184170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erusev"><b>Emanuil Rusev</b></a><br><sub>&#64;erusev</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">25</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -899,9 +899,9 @@
 | 257 | [Joan Karadimov](https://github.com/joankaradimov) <sub>&#64;joankaradimov</sub> | **87** | 62 | <sub>Sofia, Bulgaria</sub> |
 | 258 | [《Hunter&lt;♡&gt;Holland》](https://github.com/hunterholland1) <sub>&#64;hunterholland1</sub> | **87** | 1 | <sub>Bulgaria</sub> |
 | 259 | [Ivan Ivanov](https://github.com/suricactus) <sub>&#64;suricactus</sub> | **86** | 72 | <sub>Ruse, Bulgaria</sub> |
-| 260 | [Daniel Gamov](https://github.com/Daniel-Gamov) <sub>&#64;Daniel-Gamov</sub> | **86** | 5 | <sub>Bulgaria</sub> |
-| 261 | [Atanas Chebishev](https://github.com/chebishev) <sub>&#64;chebishev</sub> | **85** | 72 | <sub>Plovdiv, Bulgaria</sub> |
-| 262 | [Hardware Group LTD](https://github.com/Irdroid) <sub>&#64;Irdroid</sub> | **85** | 68 | <sub>Plovdiv, Bulgaria</sub> |
+| 260 | [Hardware Group LTD](https://github.com/Irdroid) <sub>&#64;Irdroid</sub> | **86** | 68 | <sub>Plovdiv, Bulgaria</sub> |
+| 261 | [Daniel Gamov](https://github.com/Daniel-Gamov) <sub>&#64;Daniel-Gamov</sub> | **86** | 5 | <sub>Bulgaria</sub> |
+| 262 | [Atanas Chebishev](https://github.com/chebishev) <sub>&#64;chebishev</sub> | **85** | 72 | <sub>Plovdiv, Bulgaria</sub> |
 | 263 | [Stijn Tintel](https://github.com/stintel) <sub>&#64;stintel</sub> | **85** | 63 | <sub>Bulgaria</sub> |
 | 264 | [Angel Georgiev](https://github.com/AngelGeorgiev) <sub>&#64;AngelGeorgiev</sub> | **85** | 12 | <sub>Bulgaria</sub> |
 | 265 | [Filip Yordanov](https://github.com/PhilipYordanov) <sub>&#64;PhilipYordanov</sub> | **84** | 33 | <sub>Bulgaria</sub> |

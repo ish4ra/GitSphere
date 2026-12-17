@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 308</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -718,8 +718,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/simulot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simulot/immich-go"><b>simulot/immich-go</b></a><br><sub>An alternative to the immich-CLI command that doesn&#39;t depend on nodejs installation. It tries its best for importing go…</sub></td>
-<td align="right"><b>7,314</b></td>
-<td align="right">295</td>
+<td align="right"><b>7,331</b></td>
+<td align="right">296</td>
 <td>Go</td>
 </tr>
 </tbody>
@@ -761,8 +761,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7,314 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7,331 stars; 150 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

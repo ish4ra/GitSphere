@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/alchaincyf"><img src="https://avatars.githubusercontent.com/u/127714341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchaincyf"><b>花叔</b></a><br><sub>&#64;alchaincyf</sub></td>
-<td align="right"><b>13,935</b></td>
+<td align="right"><b>13,936</b></td>
 <td align="right">101</td>
 <td><sub>China</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/vinceliuice"><img src="https://avatars.githubusercontent.com/u/7604295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinceliuice"><b>Vince</b></a><br><sub>&#64;vinceliuice</sub></td>
-<td align="right"><b>5,721</b></td>
+<td align="right"><b>5,720</b></td>
 <td align="right">75</td>
 <td><sub>PingXiang / JiangXi / China</sub></td>
 </tr>
@@ -1551,8 +1551,8 @@
 | 893 | [snowdream](https://github.com/snowdream) <sub>&#64;snowdream</sub> | **857** | 102 | <sub>China</sub> |
 | 894 | [ACh Sulfate](https://github.com/cinit) <sub>&#64;cinit</sub> | **857** | 39 | <sub>China</sub> |
 | 895 | [Rui](https://github.com/ray-cast) <sub>&#64;ray-cast</sub> | **857** | 21 | <sub>Wuhan</sub> |
-| 896 | [Hanson](https://github.com/lzxb) <sub>&#64;lzxb</sub> | **855** | 98 | <sub>Shenzhen, China</sub> |
-| 897 | [huangruiteng](https://github.com/huangruiteng) <sub>&#64;huangruiteng</sub> | **855** | 25 | <sub>Beijing</sub> |
+| 896 | [huangruiteng](https://github.com/huangruiteng) <sub>&#64;huangruiteng</sub> | **856** | 25 | <sub>Beijing</sub> |
+| 897 | [Hanson](https://github.com/lzxb) <sub>&#64;lzxb</sub> | **855** | 98 | <sub>Shenzhen, China</sub> |
 | 898 | [jamesge](https://github.com/jamesge) <sub>&#64;jamesge</sub> | **855** | 3 | <sub>Shanghai, China</sub> |
 | 899 | [Xiaolong Zuo](https://github.com/xiaolongzuo) <sub>&#64;xiaolongzuo</sub> | **854** | 31 | <sub>Bei Jing in China</sub> |
 | 900 | [独立开发者&#95;猫哥](https://github.com/ducafecat) <sub>&#64;ducafecat</sub> | **853** | 136 | <sub>beijing</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 772 followers.
+- Organizations are excluded. 2,271 attributed developers are tracked; the cutoff is 772 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

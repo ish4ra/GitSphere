@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 270</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,45 +486,45 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
+<td align="right"><b>67</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/temesgeny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temesgeny/ppsx-file-generator"><b>temesgeny/ppsx-file-generator</b></a><br><sub>ppsx file generator for cve-2017-8570 (based on bhdresh/cve-2017-8570)</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Manuel-heav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manuel-heav/built"><b>Manuel-heav/built</b></a><br><sub>Built is a platform tailored for developers looking to showcase their amazing projects. Whether you&#39;re creating innovat…</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/SamAsEnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamAsEnd/laravel-needs-auto-rehash"><b>SamAsEnd/laravel-needs-auto-rehash</b></a> <sub>archived</sub><br><sub>Automates the common password &#96;Hash::needsRehash&#96; routine by hooking into the built-in event system.</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/amanuel1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amanuel1221/Parrot-operating-system-documentations"><b>amanuel1221/Parrot-operating-system-documentations</b></a><br><sub>This is parrot os installation and documentation part of my assignment submission</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/abmusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abmusi/abmusi"><b>abmusi/abmusi</b></a></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
-<td align="right"><b>66</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -740,7 +740,7 @@
 | No language detected | 8 | ████ | 744 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | Rust | 6 | ███ | 5.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | C++ | 6 | ███ | 370 | #73 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██ | 360 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| JavaScript | 4 | ██ | 361 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █ | 942 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █ | 192 | #33 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Go | 2 | █ | 148 | #40 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 56 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

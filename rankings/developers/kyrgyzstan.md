@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -914,7 +914,7 @@
 | 272 | [Scarbete](https://github.com/Scarbete) <sub>&#64;Scarbete</sub> | **13** | 96 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 273 | [Yrysgul Ergesh](https://github.com/yrysgulergesh) <sub>&#64;yrysgulergesh</sub> | **13** | 76 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 274 | [Nasirdin](https://github.com/Nasirdin) <sub>&#64;Nasirdin</sub> | **13** | 75 | <sub>Kyrgyzstan Bishkek</sub> |
-| 275 | [Dastan Mukeev](https://github.com/thedastan) <sub>&#64;thedastan</sub> | **13** | 44 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 275 | [Dastan Mukeev](https://github.com/thedastan) <sub>&#64;thedastan</sub> | **13** | 43 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 276 | [Gulnaz](https://github.com/GulnazAlisherova) <sub>&#64;GulnazAlisherova</sub> | **13** | 39 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 277 | [Doka](https://github.com/Doka-hub) <sub>&#64;Doka-hub</sub> | **13** | 36 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 278 | [Saparbaev Almaz](https://github.com/Wozw4ld) <sub>&#64;Wozw4ld</sub> | **13** | 36 | <sub>Kyrgyzstan</sub> |

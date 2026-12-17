@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 163</sub> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 164</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>163</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>164</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–163
+### Ranks 101–164
 
 <details>
-<summary><b>Ranks 101–163</b></summary>
+<summary><b>Ranks 101–164</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -968,35 +968,36 @@
 | 132 | [Ndenneh Chubu](https://github.com/ndenneh-2025) <sub>&#64;ndenneh-2025</sub> | **6** | 0 | 1 | 0 | 0 |
 | 133 | [Mustapha Dibbasey](https://github.com/mdibba) <sub>&#64;mdibba</sub> | **5** | 5 | 0 | 0 | 0 |
 | 134 | [Alieu Ndimbalane](https://github.com/ndimzKM) <sub>&#64;ndimzKM</sub> | **5** | 3 | 0 | 0 | 0 |
-| 135 | [bubajammeh](https://github.com/bubajammeh676) <sub>&#64;bubajammeh676</sub> | **5** | 2 | 1 | 0 | 0 |
-| 136 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
-| 137 | [Yankuba Camara](https://github.com/Yankuba-debug) <sub>&#64;Yankuba-debug</sub> | **4** | 3 | 1 | 0 | 0 |
-| 138 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
-| 139 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
-| 140 | [EduNexa Technologies](https://github.com/EdunexaTechnologies) <sub>&#64;EdunexaTechnologies</sub> | **4** | 1 | 0 | 0 | 0 |
-| 141 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
-| 142 | [Helping people in need of water](https://github.com/laminkoteh01-del) <sub>&#64;laminkoteh01-del</sub> | **3** | 1 | 0 | 0 | 0 |
-| 143 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
-| 144 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
-| 145 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **3** | 0 | 0 | 0 | 0 |
-| 146 | [Saidy Barry](https://github.com/abassbarry) <sub>&#64;abassbarry</sub> | **3** | 0 | 0 | 1 | 1 |
-| 147 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
-| 148 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
-| 149 | [Ousman Ceesay](https://github.com/ousmanceesay1992) <sub>&#64;ousmanceesay1992</sub> | **2** | 1 | 0 | 0 | 0 |
-| 150 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **2** | 1 | 0 | 0 | 0 |
-| 151 | [Saidy Barry](https://github.com/saidybarry) <sub>&#64;saidybarry</sub> | **2** | 0 | 1 | 0 | 0 |
-| 152 | [E.J.S.](https://github.com/ejspartygurop-png) <sub>&#64;ejspartygurop-png</sub> | **2** | 0 | 0 | 0 | 0 |
-| 153 | [Omar](https://github.com/molaminsowe27-del) <sub>&#64;molaminsowe27-del</sub> | **2** | 0 | 0 | 0 | 0 |
-| 154 | [Gladstone Walters](https://github.com/Advantagemedia1) <sub>&#64;Advantagemedia1</sub> | **2** | 0 | 0 | 0 | 0 |
-| 155 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
-| 156 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 157 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 158 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 159 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 160 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [muhammed L.Daffeh](https://github.com/daffehebrahima-afk) <sub>&#64;daffehebrahima-afk</sub> | **5** | 3 | 0 | 0 | 0 |
+| 136 | [bubajammeh](https://github.com/bubajammeh676) <sub>&#64;bubajammeh676</sub> | **5** | 2 | 1 | 0 | 0 |
+| 137 | [Abdoulie Njie](https://github.com/abdounjie) <sub>&#64;abdounjie</sub> | **5** | 0 | 0 | 0 | 0 |
+| 138 | [Yankuba Camara](https://github.com/Yankuba-debug) <sub>&#64;Yankuba-debug</sub> | **4** | 3 | 1 | 0 | 0 |
+| 139 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
+| 140 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
+| 141 | [EduNexa Technologies](https://github.com/EdunexaTechnologies) <sub>&#64;EdunexaTechnologies</sub> | **4** | 1 | 0 | 0 | 0 |
+| 142 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
+| 143 | [Helping people in need of water](https://github.com/laminkoteh01-del) <sub>&#64;laminkoteh01-del</sub> | **3** | 1 | 0 | 0 | 0 |
+| 144 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
+| 145 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
+| 146 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **3** | 0 | 0 | 0 | 0 |
+| 147 | [Saidy Barry](https://github.com/abassbarry) <sub>&#64;abassbarry</sub> | **3** | 0 | 0 | 1 | 1 |
+| 148 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
+| 149 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
+| 150 | [Ousman Ceesay](https://github.com/ousmanceesay1992) <sub>&#64;ousmanceesay1992</sub> | **2** | 1 | 0 | 0 | 0 |
+| 151 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **2** | 1 | 0 | 0 | 0 |
+| 152 | [Saidy Barry](https://github.com/saidybarry) <sub>&#64;saidybarry</sub> | **2** | 0 | 1 | 0 | 0 |
+| 153 | [E.J.S.](https://github.com/ejspartygurop-png) <sub>&#64;ejspartygurop-png</sub> | **2** | 0 | 0 | 0 | 0 |
+| 154 | [Omar](https://github.com/molaminsowe27-del) <sub>&#64;molaminsowe27-del</sub> | **2** | 0 | 0 | 0 | 0 |
+| 155 | [Gladstone Walters](https://github.com/Advantagemedia1) <sub>&#64;Advantagemedia1</sub> | **2** | 0 | 0 | 0 | 0 |
+| 156 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
+| 157 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 158 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1060,10 +1061,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 310 of 437 discovered developers (127 awaiting measurement).
+- **Measured:** 318 of 437 discovered developers (119 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 46 of 108 in round 1.
+- **Location discovery:** term 49 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

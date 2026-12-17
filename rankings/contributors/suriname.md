@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/TaufiqSultan"><img src="https://avatars.githubusercontent.com/u/35384280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaufiqSultan"><b>Taufiq Sultan</b></a><br><sub>&#64;TaufiqSultan · 4 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">46</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/rowellfortune"><img src="https://avatars.githubusercontent.com/u/14199186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowellfortune"><b>rowellfortune</b></a><br><sub>&#64;rowellfortune · 4 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">27</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/itzzferry171-maker"><img src="https://avatars.githubusercontent.com/u/282970737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzzferry171-maker"><b>Ferrence Tjokrokario</b></a><br><sub>&#64;itzzferry171-maker · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">30</td>
@@ -313,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/themike900"><img src="https://avatars.githubusercontent.com/u/124839176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themike900"><b>Michael</b></a><br><sub>&#64;themike900 · 1 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">30</td>
@@ -322,10 +313,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/BeefyDrewy"><img src="https://avatars.githubusercontent.com/u/113204351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeefyDrewy"><b>Andrew Atmonadi</b></a><br><sub>&#64;BeefyDrewy · 3 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/TaufiqSultan"><img src="https://avatars.githubusercontent.com/u/35384280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaufiqSultan"><b>Taufiq Sultan</b></a><br><sub>&#64;TaufiqSultan · 4 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

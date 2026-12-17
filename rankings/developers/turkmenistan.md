@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 785</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 785</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/AnnaPaytakov"><img src="https://avatars.githubusercontent.com/u/147969551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnnaPaytakov"><b>AnnaPaytakov</b></a><br><sub>&#64;AnnaPaytakov</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>

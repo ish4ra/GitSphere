@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -477,7 +477,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/meretracz"><img src="https://avatars.githubusercontent.com/u/136455609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meretracz"><b>Meret</b></a><br><sub>&#64;meretracz · 3 followers</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/rogerherger"><img src="https://avatars.githubusercontent.com/u/28218763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogerherger"><b>rogerherger</b></a><br><sub>&#64;rogerherger · 5 followers</sub></td>
+<td><a href="https://github.com/rogerherger"><img src="https://avatars.githubusercontent.com/u/28218763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogerherger"><b>rogerherger</b></a><br><sub>&#64;rogerherger · 4 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -748,10 +748,10 @@
 | 114 | [tsitsi-flora](https://github.com/tsitsiflora) <sub>&#64;tsitsiflora</sub> | **30** | 30 | <sub>Harare ,Zimbabwe</sub> |
 | 115 | [Rodney Mupanduki](https://github.com/rodney-m) <sub>&#64;rodney-m</sub> | **29** | 117 | <sub>Zimbabwe</sub> |
 | 116 | [Farai Mugaviri](https://github.com/foxxmg) <sub>&#64;foxxmg</sub> | **29** | 61 | <sub>Harare, Zimbabwe</sub> |
-| 117 | [Leslie D Shumba](https://github.com/layan2k) <sub>&#64;layan2k</sub> | **29** | 48 | <sub>Harare, Zimbabwe</sub> |
-| 118 | [Mpumelelo Nyathi](https://github.com/mpumzee) <sub>&#64;mpumzee</sub> | **29** | 30 | <sub>Bulawayo, ZImbabwe</sub> |
-| 119 | [Takudzwa Nyanhanga](https://github.com/abcdOfficialzw) <sub>&#64;abcdOfficialzw</sub> | **28** | 58 | <sub>Harare, Zimbabwe</sub> |
-| 120 | [Tinashe Murambinda](https://github.com/Draxeytina) <sub>&#64;Draxeytina</sub> | **28** | 54 | <sub>Zimbabwe</sub> |
+| 117 | [Mpumelelo Nyathi](https://github.com/mpumzee) <sub>&#64;mpumzee</sub> | **29** | 30 | <sub>Bulawayo, ZImbabwe</sub> |
+| 118 | [Takudzwa Nyanhanga](https://github.com/abcdOfficialzw) <sub>&#64;abcdOfficialzw</sub> | **28** | 58 | <sub>Harare, Zimbabwe</sub> |
+| 119 | [Tinashe Murambinda](https://github.com/Draxeytina) <sub>&#64;Draxeytina</sub> | **28** | 54 | <sub>Zimbabwe</sub> |
+| 120 | [Leslie D Shumba](https://github.com/layan2k) <sub>&#64;layan2k</sub> | **28** | 48 | <sub>Harare, Zimbabwe</sub> |
 | 121 | [Nicholas Gwanzura](https://github.com/NicholasGwanzura) <sub>&#64;NicholasGwanzura</sub> | **28** | 27 | <sub>Harare Zimbabwe</sub> |
 | 122 | [Charle...](https://github.com/charle-k) <sub>&#64;charle-k</sub> | **28** | 16 | <sub>Harare, Zimbabwe</sub> |
 | 123 | [Tafadzwa Kahwai](https://github.com/tafadzwaonline) <sub>&#64;tafadzwaonline</sub> | **28** | 9 | <sub>Zimbabwe</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 102</sub> |
+| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 103</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>102</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
 
 </div>
 
@@ -927,15 +927,16 @@
 </tbody>
 </table>
 
-### Ranks 101–102
+### Ranks 101–103
 
 <details>
-<summary><b>Ranks 101–102</b></summary>
+<summary><b>Ranks 101–103</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [NoorhamizahZulkeflee](https://github.com/hamizahz) <sub>&#64;hamizahz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 102 | [Rahimin Amin](https://github.com/rahiminabdulamin) <sub>&#64;rahiminabdulamin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [JPY](https://github.com/lenardrecto24-pixel) <sub>&#64;lenardrecto24-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [Rahimin Amin](https://github.com/rahiminabdulamin) <sub>&#64;rahiminabdulamin</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -995,7 +996,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 327 of 350 discovered developers (23 awaiting measurement).
+- **Measured:** 335 of 350 discovered developers (15 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

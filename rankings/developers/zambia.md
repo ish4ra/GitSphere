@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/malgamves"><img src="https://avatars.githubusercontent.com/u/25641936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malgamves"><b>Daniel Madalitso Phiri</b></a><br><sub>&#64;malgamves</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">91</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -521,24 +521,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/izzyjere"><img src="https://avatars.githubusercontent.com/u/46313732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izzyjere"><b>Wisdom Jere</b></a><br><sub>&#64;izzyjere</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">45</td>
+<td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/TracyMuso"><img src="https://avatars.githubusercontent.com/u/90801216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TracyMuso"><b>Tracy Musongole</b></a><br><sub>&#64;TracyMuso</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">72</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/kinginthenorthcodez"><img src="https://avatars.githubusercontent.com/u/94127418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinginthenorthcodez"><b>Isaac M Maqueen</b></a><br><sub>&#64;kinginthenorthcodez</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">55</td>
 <td><sub>Zambia -Lusaka</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/izzyjere"><img src="https://avatars.githubusercontent.com/u/46313732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izzyjere"><b>Wisdom Jere</b></a><br><sub>&#64;izzyjere</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">45</td>
-<td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -805,16 +805,16 @@
 | 171 | [thomasmunguya](https://github.com/thomasmunguya) <sub>&#64;thomasmunguya</sub> | **21** | 6 | <sub>Zambia</sub> |
 | 172 | [Mishieck Mwale](https://github.com/Mishieck) <sub>&#64;Mishieck</sub> | **20** | 61 | <sub>Lusaka, Zambia</sub> |
 | 173 | [Paul Kunda](https://github.com/paulouskunda) <sub>&#64;paulouskunda</sub> | **20** | 52 | <sub>Ndola, Zambia</sub> |
-| 174 | [Kennedy Kalaluka](https://github.com/Kenmind) <sub>&#64;Kenmind</sub> | **20** | 34 | <sub>Kafue, Lusaka Zambia</sub> |
-| 175 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **20** | 32 | <sub>Lusaka, zambia</sub> |
-| 176 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **20** | 25 | <sub>Lusaka, Zambia</sub> |
-| 177 | [Shihab](https://github.com/fish-afk) <sub>&#64;fish-afk</sub> | **20** | 15 | <sub>Lusaka,Zambia</sub> |
-| 178 | [Patson Tembo](https://github.com/Pateh-mj) <sub>&#64;Pateh-mj</sub> | **20** | 14 | <sub>Zambia</sub> |
-| 179 | [Mundia Mwala](https://github.com/glidematrix) <sub>&#64;glidematrix</sub> | **20** | 13 | <sub>Lusaka, Zambia</sub> |
-| 180 | [Hugh Chileshe](https://github.com/hughchileshe) <sub>&#64;hughchileshe</sub> | **20** | 3 | <sub>Lusaka, Zambia</sub> |
-| 181 | [PATIENCE JOHN MUKUPA](https://github.com/Patiencejohnmukupa) <sub>&#64;Patiencejohnmukupa</sub> | **20** | 2 | <sub>Kabwe Zambia</sub> |
-| 182 | [namycodes](https://github.com/namycodes) <sub>&#64;namycodes</sub> | **19** | 52 | <sub>Zambia</sub> |
-| 183 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **19** | 45 | <sub>Chililabombwe, Copperbelt, Zamb…</sub> |
+| 174 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **20** | 45 | <sub>Chililabombwe, Copperbelt, Zamb…</sub> |
+| 175 | [Kennedy Kalaluka](https://github.com/Kenmind) <sub>&#64;Kenmind</sub> | **20** | 34 | <sub>Kafue, Lusaka Zambia</sub> |
+| 176 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **20** | 32 | <sub>Lusaka, zambia</sub> |
+| 177 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **20** | 25 | <sub>Lusaka, Zambia</sub> |
+| 178 | [Shihab](https://github.com/fish-afk) <sub>&#64;fish-afk</sub> | **20** | 15 | <sub>Lusaka,Zambia</sub> |
+| 179 | [Patson Tembo](https://github.com/Pateh-mj) <sub>&#64;Pateh-mj</sub> | **20** | 14 | <sub>Zambia</sub> |
+| 180 | [Mundia Mwala](https://github.com/glidematrix) <sub>&#64;glidematrix</sub> | **20** | 13 | <sub>Lusaka, Zambia</sub> |
+| 181 | [Hugh Chileshe](https://github.com/hughchileshe) <sub>&#64;hughchileshe</sub> | **20** | 3 | <sub>Lusaka, Zambia</sub> |
+| 182 | [PATIENCE JOHN MUKUPA](https://github.com/Patiencejohnmukupa) <sub>&#64;Patiencejohnmukupa</sub> | **20** | 2 | <sub>Kabwe Zambia</sub> |
+| 183 | [namycodes](https://github.com/namycodes) <sub>&#64;namycodes</sub> | **19** | 52 | <sub>Zambia</sub> |
 | 184 | [Lwando Kasuba](https://github.com/lwandokasuba) <sub>&#64;lwandokasuba</sub> | **19** | 39 | <sub>Lusaka, Zambia</sub> |
 | 185 | [Dabwitso Mweemba](https://github.com/dvbwitso) <sub>&#64;dvbwitso</sub> | **19** | 21 | <sub>Lusaka, Zambia</sub> |
 | 186 | [Thomas Gondwe](https://github.com/Taombawkry) <sub>&#64;Taombawkry</sub> | **19** | 17 | <sub>Zambia</sub> |

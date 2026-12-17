@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/ToyLess78"><img src="https://avatars.githubusercontent.com/u/121128928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToyLess78"><b>Tania Bilenko</b></a><br><sub>&#64;ToyLess78</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">77</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/webtopcoder"><img src="https://avatars.githubusercontent.com/u/115404686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webtopcoder"><b>AI &#124; Full Stack Engineer &#124; DevOps</b></a><br><sub>&#64;webtopcoder</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">26</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/irevenko"><img src="https://avatars.githubusercontent.com/u/44785096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irevenko"><b>Illia Revenko</b></a><br><sub>&#64;irevenko</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine, Kharkiv</sub></td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/Mak5er"><img src="https://avatars.githubusercontent.com/u/98599732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mak5er"><b>Mak5er</b></a><br><sub>&#64;Mak5er</sub></td>
-<td align="right"><b>390</b></td>
-<td align="right">30</td>
+<td align="right"><b>391</b></td>
+<td align="right">31</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
 <tr>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [krikzz](https://github.com/krikzz) <sub>&#64;krikzz</sub> | **389** | 18 | <sub>Ukraine</sub> |
+| 101 | [krikzz](https://github.com/krikzz) <sub>&#64;krikzz</sub> | **389** | 19 | <sub>Ukraine</sub> |
 | 102 | [Andrey Nikishaev](https://github.com/creotiv) <sub>&#64;creotiv</sub> | **388** | 188 | <sub>Ukraine, Kiev UTC +03:00</sub> |
 | 103 | [Yuriy Guts](https://github.com/YuriyGuts) <sub>&#64;YuriyGuts</sub> | **386** | 47 | <sub>Lviv, Ukraine</sub> |
-| 104 | [Dmitri](https://github.com/DK22Pac) <sub>&#64;DK22Pac</sub> | **382** | 22 | <sub>Ukraine</sub> |
+| 104 | [Dmitri](https://github.com/DK22Pac) <sub>&#64;DK22Pac</sub> | **383** | 22 | <sub>Ukraine</sub> |
 | 105 | [Code Monkey King](https://github.com/maksimKorzh) <sub>&#64;maksimKorzh</sub> | **381** | 249 | <sub>Ukraine</sub> |
 | 106 | [Vitaliy Krykun](https://github.com/elitmor) <sub>&#64;elitmor</sub> | **374** | 11 | <sub>Odessa, Ukraine</sub> |
 | 107 | [Mykhailo &quot;Ninin&quot; Velykoselskyi](https://github.com/UniBreakfast) <sub>&#64;UniBreakfast</sub> | **363** | 515 | <sub>Kyiv, Ukraine</sub> |

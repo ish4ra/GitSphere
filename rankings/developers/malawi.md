@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -902,7 +902,7 @@
 | 260 | [Paul Kasusa](https://github.com/can7wysiwyg) <sub>&#64;can7wysiwyg</sub> | **10** | 24 | <sub>Blantyre, Malawi</sub> |
 | 261 | [Amelia Taylor](https://github.com/avtaylor) <sub>&#64;avtaylor</sub> | **10** | 23 | <sub>Malawi</sub> |
 | 262 | [George Sichinga](https://github.com/GeorgeSichinga) <sub>&#64;GeorgeSichinga</sub> | **10** | 20 | <sub>Malawi</sub> |
-| 263 | [Chrispine Mndala](https://github.com/Chrispine-1210) <sub>&#64;Chrispine-1210</sub> | **10** | 16 | <sub>Lilongwe, Malawi</sub> |
+| 263 | [Chrispine Mndala](https://github.com/Chrispine-1210) <sub>&#64;Chrispine-1210</sub> | **10** | 13 | <sub>Lilongwe, Malawi</sub> |
 | 264 | [Gomezgani kaunda](https://github.com/Skandaking) <sub>&#64;Skandaking</sub> | **10** | 13 | <sub>Malawi,Lilongwe</sub> |
 | 265 | [Laughwell Bota](https://github.com/Laughwellreformed) <sub>&#64;Laughwellreformed</sub> | **10** | 11 | <sub>Lilongwe, Malawi</sub> |
 | 266 | [Paul Mtali](https://github.com/indiepaul) <sub>&#64;indiepaul</sub> | **10** | 9 | <sub>Lilongwe, Malawi</sub> |

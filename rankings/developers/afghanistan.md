@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">18</td>
 <td><sub>Kabul</sub></td>
 </tr>
@@ -820,12 +820,12 @@
 | 186 | [Nasim Alizai](https://github.com/Nasim-Alizai) <sub>&#64;Nasim-Alizai</sub> | **24** | 15 | <sub>Kabul, Afghanistan</sub> |
 | 187 | [𝐁 𝐀 𝐒 𝐈 𝐑 &lt;/&gt;](https://github.com/BaSir-404) <sub>&#64;BaSir-404</sub> | **24** | 7 | <sub>Ghor Afghanistan</sub> |
 | 188 | [Rohullah Hussaini](https://github.com/HajiRohullah) <sub>&#64;HajiRohullah</sub> | **24** | 5 | <sub>Kabul, Afghanistan</sub> |
-| 189 | [Mohammad Baqeri](https://github.com/mohd-baqeri) <sub>&#64;mohd-baqeri</sub> | **23** | 34 | <sub>Afghanistan, Kabul</sub> |
-| 190 | [Fatema Mohammadi](https://github.com/fatemamodi) <sub>&#64;fatemamodi</sub> | **23** | 5 | <sub>Kabul, Afghanistan</sub> |
-| 191 | [Basir sharif](https://github.com/basirsharif) <sub>&#64;basirsharif</sub> | **22** | 791 | <sub>Afghanistan</sub> |
-| 192 | [Ahmad Nabi Ahmadi](https://github.com/ahmadi7) <sub>&#64;ahmadi7</sub> | **22** | 236 | <sub>Afghanistan</sub> |
-| 193 | [Mohammad Waris Fayiz](https://github.com/fayiz770) <sub>&#64;fayiz770</sub> | **22** | 69 | <sub>Afghanistan, Sar i pull, Sancha…</sub> |
-| 194 | [Sajjad Rajaee](https://github.com/sajjadrajaee) <sub>&#64;sajjadrajaee</sub> | **22** | 47 | <sub>Kabul, Afghanistan</sub> |
+| 189 | [Fatema Mohammadi](https://github.com/fatemamodi) <sub>&#64;fatemamodi</sub> | **23** | 5 | <sub>Kabul, Afghanistan</sub> |
+| 190 | [Basir sharif](https://github.com/basirsharif) <sub>&#64;basirsharif</sub> | **22** | 791 | <sub>Afghanistan</sub> |
+| 191 | [Ahmad Nabi Ahmadi](https://github.com/ahmadi7) <sub>&#64;ahmadi7</sub> | **22** | 236 | <sub>Afghanistan</sub> |
+| 192 | [Mohammad Waris Fayiz](https://github.com/fayiz770) <sub>&#64;fayiz770</sub> | **22** | 69 | <sub>Afghanistan, Sar i pull, Sancha…</sub> |
+| 193 | [Sajjad Rajaee](https://github.com/sajjadrajaee) <sub>&#64;sajjadrajaee</sub> | **22** | 47 | <sub>Kabul, Afghanistan</sub> |
+| 194 | [Mohammad Baqeri](https://github.com/mohd-baqeri) <sub>&#64;mohd-baqeri</sub> | **22** | 34 | <sub>Afghanistan, Kabul</sub> |
 | 195 | [Hanifa Tavassoli](https://github.com/HanifaTavassoli) <sub>&#64;HanifaTavassoli</sub> | **22** | 32 | <sub>Herat, Afghanistan</sub> |
 | 196 | [Reza Naeemi](https://github.com/0xRezaNaeemi) <sub>&#64;0xRezaNaeemi</sub> | **22** | 16 | <sub>Afghanistan</sub> |
 | 197 | [Elham Mohmand](https://github.com/elhammohmand2006-stack) <sub>&#64;elhammohmand2006-stack</sub> | **22** | 14 | <sub>Herat, Afghanistan</sub> |

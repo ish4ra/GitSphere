@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,22 +535,22 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudMabrok"><b>Mahmoud Mabrok Fouad</b></a><br><sub>&#64;MahmoudMabrok</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">372</td>
-<td><sub>Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/devmohamedamr"><img src="https://avatars.githubusercontent.com/u/21077439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmohamedamr"><b>Mohamed Amr</b></a><br><sub>&#64;devmohamedamr</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">180</td>
 <td><sub>Giza, Egypt</sub></td>
 </tr>
 <tr>
+<td align="right">75</td>
+<td><a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudMabrok"><b>Mahmoud Mabrok Fouad</b></a><br><sub>&#64;MahmoudMabrok</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">373</td>
+<td><sub>Egypt</sub></td>
+</tr>
+<tr>
 <td align="right">76</td>
 <td><a href="https://github.com/malak-sisar"><img src="https://avatars.githubusercontent.com/u/213843759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malak-sisar"><b>malak abu al roos 🇵🇸</b></a><br><sub>&#64;malak-sisar</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">7</td>
 <td><sub>Gaza ,PalestineI currently live in Cairo, Egypt</sub></td>
 </tr>
@@ -599,23 +599,23 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/AhmedYaser-Mt"><img src="https://avatars.githubusercontent.com/u/213768356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedYaser-Mt"><b>Ahmed Yaser Metwalli</b></a><br><sub>&#64;AhmedYaser-Mt</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">50</td>
 <td><sub>Al Isma&#39;iliyah, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/VincentIhab"><img src="https://avatars.githubusercontent.com/u/78121903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentIhab"><b>Vincent Ihab</b></a><br><sub>&#64;VincentIhab</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">19</td>
-<td><sub>Cairo</sub></td>
+<td><a href="https://github.com/karzocode"><img src="https://avatars.githubusercontent.com/u/229534384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karzocode"><b>Kariem Tamer</b></a><br><sub>&#64;karzocode</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">6</td>
+<td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/karzocode"><img src="https://avatars.githubusercontent.com/u/229534384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karzocode"><b>Kariem Tamer</b></a><br><sub>&#64;karzocode</sub></td>
+<td><a href="https://github.com/VincentIhab"><img src="https://avatars.githubusercontent.com/u/78121903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentIhab"><b>Vincent Ihab</b></a><br><sub>&#64;VincentIhab</sub></td>
 <td align="right"><b>404</b></td>
-<td align="right">6</td>
-<td><sub>Egypt</sub></td>
+<td align="right">19</td>
+<td><sub>Cairo</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -635,13 +635,13 @@
 <td align="right">88</td>
 <td><a href="https://github.com/SecFathy"><img src="https://avatars.githubusercontent.com/u/6282454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SecFathy"><b>Mohammed Fathy</b></a><br><sub>&#64;SecFathy</sub></td>
 <td align="right"><b>401</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/MindPatch"><img src="https://avatars.githubusercontent.com/u/45688522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MindPatch"><b>Khaled</b></a><br><sub>&#64;MindPatch</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">116</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/91ahmed"><img src="https://avatars.githubusercontent.com/u/44722367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/91ahmed"><b>Ahmed Hassan Hassan</b></a><br><sub>&#64;91ahmed</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">22</td>
 <td><sub>Egypt, Giza</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,817 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 1,876 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

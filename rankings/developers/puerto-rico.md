@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ivan-marquez"><img src="https://avatars.githubusercontent.com/u/7785035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-marquez"><b>Jose Ivan Marquez</b></a><br><sub>&#64;ivan-marquez</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">32</td>
-<td><sub>San Juan, Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/eacunafer"><img src="https://avatars.githubusercontent.com/u/11184972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eacunafer"><b>Edgar Acuna</b></a><br><sub>&#64;eacunafer</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td><sub>Mayaguez, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/lopezpagan"><img src="https://avatars.githubusercontent.com/u/1263491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lopezpagan"><b>Tony López</b></a><br><sub>&#64;lopezpagan</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">47</td>
 <td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/ivan-marquez"><img src="https://avatars.githubusercontent.com/u/7785035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-marquez"><b>Jose Ivan Marquez</b></a><br><sub>&#64;ivan-marquez</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">32</td>
+<td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>

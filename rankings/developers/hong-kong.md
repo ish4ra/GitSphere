@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 276</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsoncodehk"><b>Johnson Chu</b></a><br><sub>&#64;johnsoncodehk</sub></td>
-<td align="right"><b>1,739</b></td>
+<td align="right"><b>1,740</b></td>
 <td align="right">147</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Little-Podi"><img src="https://avatars.githubusercontent.com/u/96873712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Little-Podi"><b>Shenyuan Gao</b></a><br><sub>&#64;Little-Podi</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">15</td>
 <td><sub>Hong Kong SAR</sub></td>
 </tr>
@@ -584,23 +584,23 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/dirkarnez"><img src="https://avatars.githubusercontent.com/u/26408605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkarnez"><b>Dirk Arnez</b></a><br><sub>&#64;dirkarnez</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">3,140</td>
+<td><sub>Hong Kong</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/hupili"><img src="https://avatars.githubusercontent.com/u/1227160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hupili"><b>HU, Pili</b></a><br><sub>&#64;hupili</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">168</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><a href="https://github.com/dirkarnez"><img src="https://avatars.githubusercontent.com/u/26408605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkarnez"><b>Dirk Arnez</b></a><br><sub>&#64;dirkarnez</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">3,138</td>
-<td><sub>Hong Kong</sub></td>
-</tr>
-<tr>
 <td align="right">83</td>
 <td><a href="https://github.com/youngjunning"><img src="https://avatars.githubusercontent.com/u/13204332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngjunning"><b>俊宁</b></a><br><sub>&#64;youngjunning</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><sub>HongKong</sub></td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/yuh-yang"><img src="https://avatars.githubusercontent.com/u/43330997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuh-yang"><b>Yuhao</b></a><br><sub>&#64;yuh-yang</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">26</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,790 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,829 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

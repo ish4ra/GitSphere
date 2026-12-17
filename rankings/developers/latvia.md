@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1636,8 +1636,8 @@
 | 978 | [Viktorija Deksne](https://github.com/vdeksne) <sub>&#64;vdeksne</sub> | **5** | 64 | <sub>Riga, Latvia</sub> |
 | 979 | [AJ](https://github.com/avjgit) <sub>&#64;avjgit</sub> | **5** | 63 | <sub>Latvia</sub> |
 | 980 | [Matīss](https://github.com/Matt-478) <sub>&#64;Matt-478</sub> | **5** | 61 | <sub>Riga, Latvia</sub> |
-| 981 | [AzverexD](https://github.com/lmoboy) <sub>&#64;lmoboy</sub> | **5** | 55 | <sub>Latvia</sub> |
-| 982 | [DaRkMaN](https://github.com/darkmanlv) <sub>&#64;darkmanlv</sub> | **5** | 53 | <sub>Latvia</sub> |
+| 981 | [DaRkMaN](https://github.com/darkmanlv) <sub>&#64;darkmanlv</sub> | **5** | 55 | <sub>Latvia</sub> |
+| 982 | [AzverexD](https://github.com/lmoboy) <sub>&#64;lmoboy</sub> | **5** | 55 | <sub>Latvia</sub> |
 | 983 | [Kalvisan](https://github.com/Kalvisan) <sub>&#64;Kalvisan</sub> | **5** | 47 | <sub>Latvia</sub> |
 | 984 | [Toms Zvirbulis](https://github.com/tomszir) <sub>&#64;tomszir</sub> | **5** | 45 | <sub>Latvia</sub> |
 | 985 | [Jurijs Cerepanovs](https://github.com/cheplv) <sub>&#64;cheplv</sub> | **5** | 44 | <sub>Liepaja, Latvia</sub> |

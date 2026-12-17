@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1242,7 +1242,7 @@
 | 592 | [Jose](https://github.com/josearcosaneas) <sub>&#64;josearcosaneas</sub> | **3** | 32 | <sub>Granada</sub> |
 | 593 | [Marta Lorente](https://github.com/martaaml) <sub>&#64;martaaml</sub> | **3** | 32 | <sub>Granada</sub> |
 | 594 | [Ronny Adrian Meza Acosta](https://github.com/mezaacor) <sub>&#64;mezaacor</sub> | **3** | 32 | <sub>Granada</sub> |
-| 595 | [Bea](https://github.com/Beatriz484) <sub>&#64;Beatriz484</sub> | **3** | 28 | <sub>Granada</sub> |
+| 595 | [Bea](https://github.com/Beatriz484) <sub>&#64;Beatriz484</sub> | **3** | 30 | <sub>Granada</sub> |
 | 596 | [Alex Rodríguez](https://github.com/alexrodriguezlop) <sub>&#64;alexrodriguezlop</sub> | **3** | 26 | <sub>Granada</sub> |
 | 597 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **3** | 26 | <sub>Granada</sub> |
 | 598 | [David Martinez Diaz](https://github.com/Duva-01) <sub>&#64;Duva-01</sub> | **3** | 23 | <sub>Granada</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,194 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,310 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

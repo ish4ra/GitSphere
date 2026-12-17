@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/maticzav"><img src="https://avatars.githubusercontent.com/u/3924224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maticzav"><b>Matic Zavadlal</b></a><br><sub>&#64;maticzav</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">69</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -945,7 +945,7 @@
 | 303 | [Wei Yang](https://github.com/wolfboyyang) <sub>&#64;wolfboyyang</sub> | **25** | 114 | <sub>Velenje, Slovenia</sub> |
 | 304 | [Nace Logar](https://github.com/TheCodeDestroyer) <sub>&#64;TheCodeDestroyer</sub> | **25** | 65 | <sub>Slovenia</sub> |
 | 305 | [vizo](https://github.com/vizo) <sub>&#64;vizo</sub> | **25** | 63 | <sub>Slovenia</sub> |
-| 306 | [Kamarul Adha](https://github.com/KamarulAdha) <sub>&#64;KamarulAdha</sub> | **25** | 56 | <sub>Ljubljana, Slovenia</sub> |
+| 306 | [Kamarul Adha](https://github.com/KamarulAdha) <sub>&#64;KamarulAdha</sub> | **25** | 57 | <sub>Ljubljana, Slovenia</sub> |
 | 307 | [Dejan Strancar](https://github.com/dejanstrancar) <sub>&#64;dejanstrancar</sub> | **25** | 49 | <sub>Slovenia</sub> |
 | 308 | [Rok Andrée](https://github.com/Putr) <sub>&#64;Putr</sub> | **25** | 41 | <sub>Ljubljana, Slovenia</sub> |
 | 309 | [Gregor Alič](https://github.com/gregora) <sub>&#64;gregora</sub> | **25** | 40 | <sub>Ljubljana, Slovenia</sub> |

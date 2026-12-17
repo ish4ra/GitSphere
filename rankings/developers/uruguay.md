@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,15 +74,15 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/dangra"><img src="https://avatars.githubusercontent.com/u/37369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dangra"><b>Daniel Graña</b></a><br><sub>&#64;dangra</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">88</td>
 <td><sub>La Paloma, Rocha, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">520</td>
+<td align="right"><b>394</b></td>
+<td align="right">522</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -851,14 +851,14 @@
 | 217 | [Federico Moyá](https://github.com/f-moya) <sub>&#64;f-moya</sub> | **37** | 76 | <sub>Montevideo, Uruguay</sub> |
 | 218 | [Sebastian Perez](https://github.com/sepeca15) <sub>&#64;sepeca15</sub> | **37** | 71 | <sub>Uruguay</sub> |
 | 219 | [ximimoments](https://github.com/ximimoments) <sub>&#64;ximimoments</sub> | **37** | 60 | <sub>Uruguay, San José de mayo</sub> |
-| 220 | [Joaquin Campo](https://github.com/JoaquinCampo) <sub>&#64;JoaquinCampo</sub> | **37** | 56 | <sub>Uruguay</sub> |
-| 221 | [Agustina Corvo](https://github.com/aguscorvo) <sub>&#64;aguscorvo</sub> | **37** | 35 | <sub>Montevideo, Uruguay</sub> |
-| 222 | [Nehuén](https://github.com/nehu3n) <sub>&#64;nehu3n</sub> | **37** | 22 | <sub>Uruguay</sub> |
-| 223 | [Nicolás Ramírez](https://github.com/nramirezuy) <sub>&#64;nramirezuy</sub> | **37** | 22 | <sub>Montevideo. Uruguay</sub> |
-| 224 | [Daniel Gomez de Souza](https://github.com/eldano) <sub>&#64;eldano</sub> | **37** | 21 | <sub>Montevideo, Uruguay</sub> |
-| 225 | [Gleb Alekseev](https://github.com/galekseev) <sub>&#64;galekseev</sub> | **37** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 226 | [Luis Eduardo Fagúndez](https://github.com/profeluisfagundez) <sub>&#64;profeluisfagundez</sub> | **37** | 10 | <sub>Montevideo - Uruguay</sub> |
-| 227 | [Federico Vázquez](https://github.com/Frondor) <sub>&#64;Frondor</sub> | **36** | 63 | <sub>Montevideo, Uruguay</sub> |
+| 220 | [Agustina Corvo](https://github.com/aguscorvo) <sub>&#64;aguscorvo</sub> | **37** | 35 | <sub>Montevideo, Uruguay</sub> |
+| 221 | [Nehuén](https://github.com/nehu3n) <sub>&#64;nehu3n</sub> | **37** | 22 | <sub>Uruguay</sub> |
+| 222 | [Nicolás Ramírez](https://github.com/nramirezuy) <sub>&#64;nramirezuy</sub> | **37** | 22 | <sub>Montevideo. Uruguay</sub> |
+| 223 | [Daniel Gomez de Souza](https://github.com/eldano) <sub>&#64;eldano</sub> | **37** | 21 | <sub>Montevideo, Uruguay</sub> |
+| 224 | [Gleb Alekseev](https://github.com/galekseev) <sub>&#64;galekseev</sub> | **37** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 225 | [Luis Eduardo Fagúndez](https://github.com/profeluisfagundez) <sub>&#64;profeluisfagundez</sub> | **37** | 10 | <sub>Montevideo - Uruguay</sub> |
+| 226 | [Federico Vázquez](https://github.com/Frondor) <sub>&#64;Frondor</sub> | **36** | 63 | <sub>Montevideo, Uruguay</sub> |
+| 227 | [Joaquin Campo](https://github.com/JoaquinCampo) <sub>&#64;JoaquinCampo</sub> | **36** | 56 | <sub>Uruguay</sub> |
 | 228 | [Juan Rey](https://github.com/fernan2lopezkto) <sub>&#64;fernan2lopezkto</sub> | **36** | 34 | <sub>Montevideo, Uruguay</sub> |
 | 229 | [0xtoucan](https://github.com/0xtoucan) <sub>&#64;0xtoucan</sub> | **36** | 9 | <sub>Uruguay</sub> |
 | 230 | [Martín D&#39;Uva](https://github.com/martinduva) <sub>&#64;martinduva</sub> | **36** | 7 | <sub>Uruguay</sub> |

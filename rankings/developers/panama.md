@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -877,7 +877,7 @@
 | 243 | [Xavier Lamela](https://github.com/sirArthurDayne) <sub>&#64;sirArthurDayne</sub> | **7** | 38 | <sub>Panama</sub> |
 | 244 | [Euris J. Rodríguez V.](https://github.com/3UR12) <sub>&#64;3UR12</sub> | **7** | 34 | <sub>Panama</sub> |
 | 245 | [Jose Saavedra](https://github.com/jose137sp) <sub>&#64;jose137sp</sub> | **7** | 27 | <sub>Panama City, Panama</sub> |
-| 246 | [Victor David Montes](https://github.com/VITIDEV06) <sub>&#64;VITIDEV06</sub> | **7** | 26 | <sub>Panama, Panama, Panama City</sub> |
+| 246 | [Victor David Montes](https://github.com/VITIDEV06) <sub>&#64;VITIDEV06</sub> | **7** | 27 | <sub>Panama, Panama, Panama City</sub> |
 | 247 | [jonathan vergara](https://github.com/jonny0702) <sub>&#64;jonny0702</sub> | **7** | 25 | <sub>Panama</sub> |
 | 248 | [Franklin Pimentel](https://github.com/Franklingp) <sub>&#64;Franklingp</sub> | **7** | 24 | <sub>Panama</sub> |
 | 249 | [Sebastian Cheikh](https://github.com/SrPlugin) <sub>&#64;SrPlugin</sub> | **7** | 24 | <sub>Panama</sub> |

@@ -318,66 +318,66 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/rogerherger"><img src="https://avatars.githubusercontent.com/u/28218763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogerherger"><b>rogerherger</b></a><br><sub>&#64;rogerherger</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td><sub>Vaduz</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/marxemat"><img src="https://avatars.githubusercontent.com/u/34583234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marxemat"><b>Mathias M.</b></a><br><sub>&#64;marxemat</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/SirLewyn"><img src="https://avatars.githubusercontent.com/u/72876364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirLewyn"><b>Lewyn</b></a><br><sub>&#64;SirLewyn</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/SubmitCode"><img src="https://avatars.githubusercontent.com/u/1572916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SubmitCode"><b>Wilhelm Fritsche</b></a><br><sub>&#64;SubmitCode</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">64</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/josef-alt"><img src="https://avatars.githubusercontent.com/u/30385688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josef-alt"><b>Josef</b></a><br><sub>&#64;josef-alt</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/MahsaChoop"><img src="https://avatars.githubusercontent.com/u/113856629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahsaChoop"><b>Mahsa Choopannezhad Najafabadi</b></a><br><sub>&#64;MahsaChoop</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">10</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/gitant83"><img src="https://avatars.githubusercontent.com/u/33522374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitant83"><b>gitant83</b></a><br><sub>&#64;gitant83</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Balzers, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/xenok69"><img src="https://avatars.githubusercontent.com/u/97119602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenok69"><b>xenok1</b></a><br><sub>&#64;xenok69</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/opetznick"><img src="https://avatars.githubusercontent.com/u/793443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opetznick"><b>Oliver Petznick</b></a><br><sub>&#64;opetznick</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Vaduz, Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/rogerherger"><img src="https://avatars.githubusercontent.com/u/28218763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rogerherger"><b>rogerherger</b></a><br><sub>&#64;rogerherger</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td><sub>Vaduz</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/meretracz"><img src="https://avatars.githubusercontent.com/u/136455609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meretracz"><b>Meret</b></a><br><sub>&#64;meretracz</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">4</td>
+<td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/Sandokan-CH"><img src="https://avatars.githubusercontent.com/u/117186466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sandokan-CH"><b>Sandro Giallella</b></a><br><sub>&#64;Sandokan-CH</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td><sub>9492 Eschen, Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/LabelsCoin"><img src="https://avatars.githubusercontent.com/u/42442523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LabelsCoin"><b>LabelsCoin</b></a><br><sub>&#64;LabelsCoin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td><sub>Kirchstrasse 39, 9490 Vaduz, Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/meretracz"><img src="https://avatars.githubusercontent.com/u/136455609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meretracz"><b>Meret</b></a><br><sub>&#64;meretracz</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -942,7 +942,7 @@
 | Schaan | 13 | ██▍ | #29 <a href="https://github.com/jukindle">&#64;jukindle</a> |
 | Ruggell | 8 | █▌ | #12 <a href="https://github.com/marsop">&#64;marsop</a> |
 | Triesen | 6 | █▏ | #9 <a href="https://github.com/tinatsina">&#64;tinatsina</a> |
-| Balzers | 5 | ▉ | #49 <a href="https://github.com/gitant83">&#64;gitant83</a> |
+| Balzers | 5 | ▉ | #48 <a href="https://github.com/gitant83">&#64;gitant83</a> |
 | Eschen | 3 | ▌ | #99 <a href="https://github.com/catbears">&#64;catbears</a> |
 | Liechtenstein (LI) | 3 | ▌ | #142 <a href="https://github.com/icelookmaratkozlov">&#64;icelookmaratkozlov</a> |
 

@@ -5,7 +5,7 @@
 "country": {"code":"FM","name":"Micronesia","slug":"micronesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":51,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":26,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":59,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODgxtQw","login":"MotherSphere","name":"MotherSphere","url":"https://github.com/MotherSphere","avatarUrl":"https://avatars.githubusercontent.com/u/235695427?s=80&v=4","followers":60,"publicRepos":75,"location":"Colony","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":2,"id":"MDQ6VXNlcjU5NTI3NzE=","login":"edper","name":"Edper","url":"https://github.com/edper","avatarUrl":"https://avatars.githubusercontent.com/u/5952771?s=80&v=4","followers":4,"publicRepos":92,"location":"Federated States of Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -34,8 +34,8 @@
   {"rank":25,"id":"U_kgDOCZWcag","login":"mhaney10","name":"Melanie Haney","url":"https://github.com/mhaney10","avatarUrl":"https://avatars.githubusercontent.com/u/160799850?s=80&v=4","followers":0,"publicRepos":0,"location":"Micronesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":26,"id":"U_kgDODZys5A","login":"SadGirl2","name":"Alisa","url":"https://github.com/SadGirl2","avatarUrl":"https://avatars.githubusercontent.com/u/228371684?s=80&v=4","followers":0,"publicRepos":0,"location":"Nukan, Chuuk, FM","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "ba62d346b0ec3219",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "2a4ce125f5902647",
+"updatedAt": "2026-12-17T09:51:03.452Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T09:51:03.452Z"
 }

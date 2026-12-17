@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/tiago1820"><img src="https://avatars.githubusercontent.com/u/14056202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiago1820"><b>Tiago de Oliveira</b></a><br><sub>&#64;tiago1820</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">59</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/kredensir"><img src="https://avatars.githubusercontent.com/u/113049901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kredensir"><b>Boris Kredensir</b></a><br><sub>&#64;kredensir</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">30</td>
+<td align="right"><b>473</b></td>
+<td align="right">31</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
@@ -515,28 +515,28 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/ronibandini"><img src="https://avatars.githubusercontent.com/u/30272192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronibandini"><b>Roni Bandini</b></a><br><sub>&#64;ronibandini</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">128</td>
+<td align="right"><b>467</b></td>
+<td align="right">129</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/kzu"><img src="https://avatars.githubusercontent.com/u/169707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzu"><b>Daniel Cazzulino</b></a><br><sub>&#64;kzu</sub></td>
-<td align="right"><b>460</b></td>
-<td align="right">278</td>
-<td><sub>Buenos Aires, Argentina</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/facmartoni"><img src="https://avatars.githubusercontent.com/u/43690718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facmartoni"><b>Facundo García Martoni</b></a><br><sub>&#64;facmartoni</sub></td>
 <td align="right"><b>460</b></td>
 <td align="right">62</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
+<td align="right">73</td>
+<td><a href="https://github.com/kzu"><img src="https://avatars.githubusercontent.com/u/169707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzu"><b>Daniel Cazzulino</b></a><br><sub>&#64;kzu</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">278</td>
+<td><sub>Buenos Aires, Argentina</sub></td>
+</tr>
+<tr>
 <td align="right">74</td>
 <td><a href="https://github.com/mdev-repos"><img src="https://avatars.githubusercontent.com/u/168182203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdev-repos"><b>mdev</b></a><br><sub>&#64;mdev-repos</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">19</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Fabian-Martinez-Rincon"><img src="https://avatars.githubusercontent.com/u/55964635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabian-Martinez-Rincon"><b>Fabian Martinez</b></a><br><sub>&#64;Fabian-Martinez-Rincon</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">104</td>
 <td><sub>La Plata, Buenos Aires, Argentina</sub></td>
 </tr>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/colltoaction"><img src="https://avatars.githubusercontent.com/u/1548532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colltoaction"><b>Martin Coll</b></a><br><sub>&#64;colltoaction</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">41</td>
-<td><sub>🇦🇷</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/eordano"><img src="https://avatars.githubusercontent.com/u/42750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eordano"><b>Esteban Ordano</b></a><br><sub>&#64;eordano</sub></td>
 <td align="right"><b>400</b></td>
 <td align="right">139</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/colltoaction"><img src="https://avatars.githubusercontent.com/u/1548532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colltoaction"><b>Martin Coll</b></a><br><sub>&#64;colltoaction</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">41</td>
+<td><sub>🇦🇷</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/dileofrancoj"><img src="https://avatars.githubusercontent.com/u/27651332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dileofrancoj"><b>dileofrancoj</b></a><br><sub>&#64;dileofrancoj</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">115</td>
 <td><sub>Argentina</sub></td>
 </tr>

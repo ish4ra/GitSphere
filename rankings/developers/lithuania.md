@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/dimchansky"><img src="https://avatars.githubusercontent.com/u/91551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimchansky"><b>Dmitrij Koniajev</b></a><br><sub>&#64;dimchansky</sub></td>
+<td><a href="https://github.com/YaroST12"><img src="https://avatars.githubusercontent.com/u/26440429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaroST12"><b>Yaroslav Furman</b></a><br><sub>&#64;YaroST12</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">111</td>
+<td align="right">20</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/YaroST12"><img src="https://avatars.githubusercontent.com/u/26440429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaroST12"><b>Yaroslav Furman</b></a><br><sub>&#64;YaroST12</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/dimchansky"><img src="https://avatars.githubusercontent.com/u/91551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimchansky"><b>Dmitrij Koniajev</b></a><br><sub>&#64;dimchansky</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">111</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/api-design"><b>JawherKl/api-design</b></a><br><sub>Welcome to the API Design Study Repository! This project is a hands-on exploration of API-design, covering REST API, Gr…</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as…</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">294</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/milestones"><b>turbopape/milestones</b></a><br><sub>The Automagic Project Planner</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">21</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/azizamari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azizamari/Ncodi"><b>azizamari/Ncodi</b></a><br><sub>Tunisian Programming Language, Ncodi - Code in your own words.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/HoussemTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoussemTN/Al-quran-Al-karim"><b>HoussemTN/Al-quran-Al-karim</b></a> <sub>archived</sub><br><sub>The Noble Qur’an - Hafs from Asim &#91;Arabic Edition&#93;</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">38</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tikservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tikservices/html5-video-everywhere"><b>tikservices/html5-video-everywhere</b></a><br><sub>Higher performance and stable video watching experience on the web</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/youssefbennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbennour/AspNetCore.Starter"><b>youssefbennour/AspNetCore.Starter</b></a><br><sub>A modular-monolith ASP.NET Core starter inspired by Evolutionary-architecture</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">15</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/SLAYER-LEECHER"><b>X-SLAYER/SLAYER-LEECHER</b></a> <sub>archived</sub><br><sub>Slayer Leecher just Like any other Combo Leechers, it&#39;s a Combo Making Tool Coded By X-SLAYER. It&#39;s used to scrap and p…</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">81</td>
-<td>Visual Basic .NET</td>
 </tr>
 </tbody>
 </table>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.2k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
-| JavaScript | 10 | █████▊ | 2.6k | #25 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
+| JavaScript | 11 | ██████▎ | 2.8k | #25 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Shell | 8 | ████▋ | 6.5k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Dart | 7 | ████ | 1.4k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
@@ -746,15 +746,15 @@
 | Jupyter Notebook | 3 | █▊ | 540 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | HTML | 2 | █▏ | 871 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
-| Visual Basic .NET | 2 | █▏ | 485 | #34 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | Svelte | 2 | █▏ | 380 | #48 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
+| Visual Basic .NET | 1 | ▋ | 372 | #34 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | CSS | 1 | ▋ | 349 | #37 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 315 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #60 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 153 | #74 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
-| Astro | 1 | ▋ | 124 | #93 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
+| Astro | 1 | ▋ | 124 | #94 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 113 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 116 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

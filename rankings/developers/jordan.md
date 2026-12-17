@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1048,7 +1048,7 @@
 | 406 | [Amro AlWageei](https://github.com/AmroAl-Wageei) <sub>&#64;AmroAl-Wageei</sub> | **21** | 167 | <sub>Amman - Jordan</sub> |
 | 407 | [Jad](https://github.com/jadmadi) <sub>&#64;jadmadi</sub> | **21** | 88 | <sub>Amman, Jordan</sub> |
 | 408 | [Qusay AL-Btoush](https://github.com/qusaybtoush) <sub>&#64;qusaybtoush</sub> | **21** | 73 | <sub>Amman Jordan</sub> |
-| 409 | [Rami Zaitoun](https://github.com/MasteRminD6666) <sub>&#64;MasteRminD6666</sub> | **21** | 67 | <sub>Jordan</sub> |
+| 409 | [Rami Zaitoun](https://github.com/MasteRminD6666) <sub>&#64;MasteRminD6666</sub> | **21** | 68 | <sub>Jordan</sub> |
 | 410 | [Rwaida Almehanni](https://github.com/rwaidaAlmehanni) <sub>&#64;rwaidaAlmehanni</sub> | **21** | 66 | <sub>Amman, Jordan</sub> |
 | 411 | [Jafar Yousef](https://github.com/jaferIdrees) <sub>&#64;jaferIdrees</sub> | **21** | 60 | <sub>Jordan</sub> |
 | 412 | [Maya Mnaizel](https://github.com/mayamnaizel) <sub>&#64;mayamnaizel</sub> | **21** | 49 | <sub>Jordan</sub> |

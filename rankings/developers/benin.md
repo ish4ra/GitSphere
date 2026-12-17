@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/AvineDev"><img src="https://avatars.githubusercontent.com/u/133253126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvineDev"><b>Avine Dev</b></a><br><sub>&#64;AvineDev</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">8</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Houessou1"><img src="https://avatars.githubusercontent.com/u/111100989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Houessou1"><b>François-Xavier ALLA HOUESSOU</b></a><br><sub>&#64;Houessou1</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">11</td>
 <td><sub>Benin 🇧🇯</sub></td>
 </tr>
@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/SylvestreZodyorida"><img src="https://avatars.githubusercontent.com/u/108097763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylvestreZodyorida"><b>Sylvestre AHLONSOU</b></a><br><sub>&#64;SylvestreZodyorida</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">27</td>
-<td><sub>Cotonou Benin</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/abrahamkoloboe27"><img src="https://avatars.githubusercontent.com/u/114146395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahamkoloboe27"><b>Abraham KOLOBOE</b></a><br><sub>&#64;abrahamkoloboe27</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">99</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/AnalyticAce"><img src="https://avatars.githubusercontent.com/u/114688102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnalyticAce"><b>DOSSEH Shalom</b></a><br><sub>&#64;AnalyticAce</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Cotonou, Bénin</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/SylvestreZodyorida"><img src="https://avatars.githubusercontent.com/u/108097763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylvestreZodyorida"><b>Sylvestre AHLONSOU</b></a><br><sub>&#64;SylvestreZodyorida</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">27</td>
+<td><sub>Cotonou Benin</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Cotonou | 269 | ████████ | #1 <a href="https://github.com/JideGuru">&#64;JideGuru</a> |
 | Abomey-Calavi | 33 | █ | #9 <a href="https://github.com/prince0xdev">&#64;prince0xdev</a> |
-| Cotonou Benin | 26 | ▊ | #38 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
+| Cotonou Benin | 26 | ▊ | #40 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
 | Cotonou - Benin | 11 | ▍ | #20 <a href="https://github.com/aploon">&#64;aploon</a> |
 | Porto-Novo | 10 | ▎ | #178 <a href="https://github.com/silassare">&#64;silassare</a> |
 | Cotonou-Benin | 7 | ▎ | #75 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |
