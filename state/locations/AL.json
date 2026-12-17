@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:47:44.335Z",
 "terms": {"count":141,"fingerprint":"141:394b6fb3"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Albania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T01:08:02.479Z","stats":{"pages":7}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":79,"accounts":2715},
-"updatedAt": "2026-12-17T01:08:02.479Z"
+"stats": {"requests":114,"pages":85,"accounts":2796},
+"updatedAt": "2026-12-17T13:57:13.321Z"
 }

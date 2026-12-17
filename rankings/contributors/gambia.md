@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 164</sub> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 165</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>164</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>165</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–164
+### Ranks 101–165
 
 <details>
-<summary><b>Ranks 101–164</b></summary>
+<summary><b>Ranks 101–165</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -989,15 +989,16 @@
 | 153 | [E.J.S.](https://github.com/ejspartygurop-png) <sub>&#64;ejspartygurop-png</sub> | **2** | 0 | 0 | 0 | 0 |
 | 154 | [Omar](https://github.com/molaminsowe27-del) <sub>&#64;molaminsowe27-del</sub> | **2** | 0 | 0 | 0 | 0 |
 | 155 | [Gladstone Walters](https://github.com/Advantagemedia1) <sub>&#64;Advantagemedia1</sub> | **2** | 0 | 0 | 0 | 0 |
-| 156 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
-| 157 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 158 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 159 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 160 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **2** | 0 | 0 | 0 | 0 |
+| 157 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
+| 158 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1061,7 +1062,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 330 of 437 discovered developers (107 awaiting measurement).
+- **Measured:** 338 of 437 discovered developers (99 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 49 of 108 in round 1.

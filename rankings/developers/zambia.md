@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1124,8 +1124,8 @@
 | 482 | [Malumbo Sinkamba](https://github.com/Malumbo21) <sub>&#64;Malumbo21</sub> | **5** | 163 | <sub>Zambia , Lusaka</sub> |
 | 483 | [Joseph Mathias](https://github.com/joseph-mathias) <sub>&#64;joseph-mathias</sub> | **5** | 61 | <sub>Lusaka,Zambia</sub> |
 | 484 | [ShadeB](https://github.com/ShadeB) <sub>&#64;ShadeB</sub> | **5** | 59 | <sub>Lusaka, Zambia</sub> |
-| 485 | [Elai](https://github.com/elj40) <sub>&#64;elj40</sub> | **5** | 42 | <sub>Chisamba, Zambia</sub> |
-| 486 | [Cornelius Kasokola](https://github.com/Cornelius98) <sub>&#64;Cornelius98</sub> | **5** | 41 | <sub>Lusaka, Zambia</sub> |
+| 485 | [Cornelius Kasokola](https://github.com/Cornelius98) <sub>&#64;Cornelius98</sub> | **5** | 42 | <sub>Lusaka, Zambia</sub> |
+| 486 | [Elai](https://github.com/elj40) <sub>&#64;elj40</sub> | **5** | 42 | <sub>Chisamba, Zambia</sub> |
 | 487 | [Musole Yamboto](https://github.com/musoleio) <sub>&#64;musoleio</sub> | **5** | 33 | <sub>Lusaka, Zambia</sub> |
 | 488 | [Pashani Jaulani](https://github.com/punkalimo) <sub>&#64;punkalimo</sub> | **5** | 33 | <sub>Lusaka, Zambia</sub> |
 | 489 | [Desmond Moonga](https://github.com/DezMoon) <sub>&#64;DezMoon</sub> | **5** | 32 | <sub>Zambia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,482 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,510 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 0 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

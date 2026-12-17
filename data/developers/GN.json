@@ -171,7 +171,7 @@
   {"rank":162,"id":"U_kgDOB0oyzw","login":"Magassdev","name":"Magassdev","url":"https://github.com/Magassdev","avatarUrl":"https://avatars.githubusercontent.com/u/122303183?s=80&v=4","followers":2,"publicRepos":1,"location":"Conakry","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":163,"id":"U_kgDOB9eCBA","login":"mamadicisse","name":"Mamadi Cissé","url":"https://github.com/mamadicisse","avatarUrl":"https://avatars.githubusercontent.com/u/131564036?s=80&v=4","followers":2,"publicRepos":1,"location":"Conakry","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":164,"id":"U_kgDOBr3u_g","login":"MariamaGalle","name":"Mariama Galle Bah","url":"https://github.com/MariamaGalle","avatarUrl":"https://avatars.githubusercontent.com/u/113110782?s=80&v=4","followers":2,"publicRepos":1,"location":"Guinée, Conakry","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":165,"id":"MDQ6VXNlcjc1NTc5NA==","login":"ousmanetafsirdiallo","name":"Ousmane Tafsir Diallo","url":"https://github.com/ousmanetafsirdiallo","avatarUrl":"https://avatars.githubusercontent.com/u/755794?s=80&v=4","followers":2,"publicRepos":1,"location":"Guinea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":165,"id":"MDQ6VXNlcjc1NTc5NA==","login":"ousmanetafsirdiallo","name":"Ousmane Tafsir Diallo","url":"https://github.com/ousmanetafsirdiallo","avatarUrl":"https://avatars.githubusercontent.com/u/755794?s=80&v=4","followers":2,"publicRepos":1,"location":"Guinea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":166,"id":"MDQ6VXNlcjU0MzI5Njgx","login":"Barry-Abdoul-Hakim","name":"Barry Abdoul Hakim","url":"https://github.com/Barry-Abdoul-Hakim","avatarUrl":"https://avatars.githubusercontent.com/u/54329681?s=80&v=4","followers":2,"publicRepos":0,"location":"Conakry, Guinée","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":167,"id":"MDQ6VXNlcjEyNDA5NDMx","login":"Danso88","name":"Mahmoud Danso","url":"https://github.com/Danso88","avatarUrl":"https://avatars.githubusercontent.com/u/12409431?s=80&v=4","followers":2,"publicRepos":0,"location":"Conakry-Guinée","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":168,"id":"U_kgDOBo91Dg","login":"dkabaub","name":"Djiba KABA","url":"https://github.com/dkabaub","avatarUrl":"https://avatars.githubusercontent.com/u/110064910?s=80&v=4","followers":2,"publicRepos":0,"location":"Guinea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
@@ -535,8 +535,8 @@
   {"rank":526,"id":"U_kgDODzzJaw","login":"yaocom235","name":"Yao Fofana","url":"https://github.com/yaocom235","avatarUrl":"https://avatars.githubusercontent.com/u/255641963?s=80&v=4","followers":0,"publicRepos":0,"location":"conakry","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":527,"id":"U_kgDODxVTfA","login":"yuhtechmultiservices-rgb","name":"YUHTECH-MULTISERVICES","url":"https://github.com/yuhtechmultiservices-rgb","avatarUrl":"https://avatars.githubusercontent.com/u/253055868?s=80&v=4","followers":0,"publicRepos":0,"location":"MALABO EQUATORIAL GUINEA","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "c12780271ff87196",
-"updatedAt": "2026-12-17T13:35:47.631Z",
+"contentHash": "c3f1e4965a71e9df",
+"updatedAt": "2026-12-17T14:16:04.379Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-17T13:35:47.631Z"
+"generatedAt": "2026-12-17T14:16:04.379Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -913,18 +913,18 @@
 | 271 | [Fatimah-Dembele](https://github.com/Fatimah-Dembele) <sub>&#64;Fatimah-Dembele</sub> | **1** | 5 | <sub>Mali/Bamako</sub> |
 | 272 | [Fatoumata FOLE](https://github.com/fatou82) <sub>&#64;fatou82</sub> | **1** | 5 | <sub>Mali, Bamako</sub> |
 | 273 | [CISSE Ibrahima](https://github.com/Ibrahimacisse) <sub>&#64;Ibrahimacisse</sub> | **1** | 5 | <sub>Bamako</sub> |
-| 274 | [Issa-Bamia](https://github.com/Issa-Bamia) <sub>&#64;Issa-Bamia</sub> | **1** | 5 | <sub>Bamako, Mali</sub> |
-| 275 | [Mahamane](https://github.com/MAHAMANE24) <sub>&#64;MAHAMANE24</sub> | **1** | 5 | <sub>Bamako, Mali</sub> |
-| 276 | [Mamadou](https://github.com/Mamadou-Coulibaly) <sub>&#64;Mamadou-Coulibaly</sub> | **1** | 5 | <sub>Mali</sub> |
-| 277 | [Pierre SODIO](https://github.com/pierresodio) <sub>&#64;pierresodio</sub> | **1** | 5 | <sub>Bamako - Mali</sub> |
-| 278 | [Togonon Severin Togo](https://github.com/severintogo) <sub>&#64;severintogo</sub> | **1** | 5 | <sub>Mali</sub> |
-| 279 | [Aicha Dembele](https://github.com/Aicha-Dembele) <sub>&#64;Aicha-Dembele</sub> | **1** | 4 | <sub>Bamako</sub> |
-| 280 | [Aïssata Aya Diallo](https://github.com/Ayaaaaa21) <sub>&#64;Ayaaaaa21</sub> | **1** | 4 | <sub>Bamako, Mali</sub> |
-| 281 | [Hamady Traoré, Magistrat à la retraite](https://github.com/Balance-Sarl) <sub>&#64;Balance-Sarl</sub> | **1** | 4 | <sub>Bamako</sub> |
-| 282 | [Klaus-Rüdiger von und zu Dosendrück](https://github.com/Dazzog) <sub>&#64;Dazzog</sub> | **1** | 4 | <sub>Timbuktu</sub> |
-| 283 | [Adama Dembélé](https://github.com/dembelea) <sub>&#64;dembelea</sub> | **1** | 4 | <sub>Mali</sub> |
-| 284 | [Simon Pierre](https://github.com/dembeles) <sub>&#64;dembeles</sub> | **1** | 4 | <sub>Bamako</sub> |
-| 285 | [ibrahima&#95;Sidibe](https://github.com/ibrahimaSidibe07) <sub>&#64;ibrahimaSidibe07</sub> | **1** | 4 | <sub>Bamako,MALI</sub> |
+| 274 | [ibrahima&#95;Sidibe](https://github.com/ibrahimaSidibe07) <sub>&#64;ibrahimaSidibe07</sub> | **1** | 5 | <sub>Bamako,MALI</sub> |
+| 275 | [Issa-Bamia](https://github.com/Issa-Bamia) <sub>&#64;Issa-Bamia</sub> | **1** | 5 | <sub>Bamako, Mali</sub> |
+| 276 | [Mahamane](https://github.com/MAHAMANE24) <sub>&#64;MAHAMANE24</sub> | **1** | 5 | <sub>Bamako, Mali</sub> |
+| 277 | [Mamadou](https://github.com/Mamadou-Coulibaly) <sub>&#64;Mamadou-Coulibaly</sub> | **1** | 5 | <sub>Mali</sub> |
+| 278 | [Pierre SODIO](https://github.com/pierresodio) <sub>&#64;pierresodio</sub> | **1** | 5 | <sub>Bamako - Mali</sub> |
+| 279 | [Togonon Severin Togo](https://github.com/severintogo) <sub>&#64;severintogo</sub> | **1** | 5 | <sub>Mali</sub> |
+| 280 | [Aicha Dembele](https://github.com/Aicha-Dembele) <sub>&#64;Aicha-Dembele</sub> | **1** | 4 | <sub>Bamako</sub> |
+| 281 | [Aïssata Aya Diallo](https://github.com/Ayaaaaa21) <sub>&#64;Ayaaaaa21</sub> | **1** | 4 | <sub>Bamako, Mali</sub> |
+| 282 | [Hamady Traoré, Magistrat à la retraite](https://github.com/Balance-Sarl) <sub>&#64;Balance-Sarl</sub> | **1** | 4 | <sub>Bamako</sub> |
+| 283 | [Klaus-Rüdiger von und zu Dosendrück](https://github.com/Dazzog) <sub>&#64;Dazzog</sub> | **1** | 4 | <sub>Timbuktu</sub> |
+| 284 | [Adama Dembélé](https://github.com/dembelea) <sub>&#64;dembelea</sub> | **1** | 4 | <sub>Mali</sub> |
+| 285 | [Simon Pierre](https://github.com/dembeles) <sub>&#64;dembeles</sub> | **1** | 4 | <sub>Bamako</sub> |
 | 286 | [Mariam COULIBALY](https://github.com/MariamCoulibaly88) <sub>&#64;MariamCoulibaly88</sub> | **1** | 4 | <sub>Bamako, Mali</sub> |
 | 287 | [Moussa Samaké](https://github.com/moussasa) <sub>&#64;moussasa</sub> | **1** | 4 | <sub>Bamako</sub> |
 | 288 | [TRAORE ADAMA SEYDOU](https://github.com/adamstrvor) <sub>&#64;adamstrvor</sub> | **1** | 3 | <sub>Bamako,Mali</sub> |

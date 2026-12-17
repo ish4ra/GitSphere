@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/wachunei"><img src="https://avatars.githubusercontent.com/u/1024246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wachunei"><b>Pedro Pablo Aste Kompen</b></a><br><sub>&#64;wachunei</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">66</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -1083,17 +1083,17 @@
 | 441 | [Alvaro Véliz](https://github.com/alvaroveliz) <sub>&#64;alvaroveliz</sub> | **53** | 51 | <sub>Santiago, Chile</sub> |
 | 442 | [Bruno Quint](https://github.com/b1quint) <sub>&#64;b1quint</sub> | **53** | 40 | <sub>La Serena, Chile</sub> |
 | 443 | [Diego Salazar Jara](https://github.com/Didudocl) <sub>&#64;Didudocl</sub> | **53** | 22 | <sub>Concepción, Chile</sub> |
-| 444 | [Sergio Azócar](https://github.com/sergioazoc) <sub>&#64;sergioazoc</sub> | **53** | 16 | <sub>Chile</sub> |
-| 445 | [Matias Blanc](https://github.com/MatiasBlanc) <sub>&#64;MatiasBlanc</sub> | **53** | 15 | <sub>Coquimbo, Chile</sub> |
-| 446 | [Cristian Tala S.](https://github.com/ctala) <sub>&#64;ctala</sub> | **52** | 108 | <sub>Santiago, Chile</sub> |
-| 447 | [Allison Guzmán](https://github.com/aguzro) <sub>&#64;aguzro</sub> | **52** | 79 | <sub>Chile</sub> |
-| 448 | [José González](https://github.com/ZeegCL) <sub>&#64;ZeegCL</sub> | **52** | 58 | <sub>Osorno, Chile</sub> |
-| 449 | [Diego Perez](https://github.com/diegoperezm) <sub>&#64;diegoperezm</sub> | **52** | 56 | <sub>Chile</sub> |
-| 450 | [Felipe Oyarzo](https://github.com/jfoyarzo) <sub>&#64;jfoyarzo</sub> | **52** | 51 | <sub>Chile</sub> |
-| 451 | [Joaquín Núñez](https://github.com/joaquinnunez) <sub>&#64;joaquinnunez</sub> | **52** | 46 | <sub>Chile</sub> |
-| 452 | [Giselle Cifuentes Mankoch](https://github.com/NatSama2) <sub>&#64;NatSama2</sub> | **52** | 45 | <sub>Viña del mar, Chile</sub> |
-| 453 | [Pía Gómez](https://github.com/piagomez) <sub>&#64;piagomez</sub> | **52** | 37 | <sub>Chile</sub> |
-| 454 | [Víctor Casas](https://github.com/vicasas) <sub>&#64;vicasas</sub> | **52** | 27 | <sub>Santiago, Chile</sub> |
+| 444 | [Matias Blanc](https://github.com/MatiasBlanc) <sub>&#64;MatiasBlanc</sub> | **53** | 15 | <sub>Coquimbo, Chile</sub> |
+| 445 | [Cristian Tala S.](https://github.com/ctala) <sub>&#64;ctala</sub> | **52** | 108 | <sub>Santiago, Chile</sub> |
+| 446 | [Allison Guzmán](https://github.com/aguzro) <sub>&#64;aguzro</sub> | **52** | 79 | <sub>Chile</sub> |
+| 447 | [José González](https://github.com/ZeegCL) <sub>&#64;ZeegCL</sub> | **52** | 58 | <sub>Osorno, Chile</sub> |
+| 448 | [Diego Perez](https://github.com/diegoperezm) <sub>&#64;diegoperezm</sub> | **52** | 56 | <sub>Chile</sub> |
+| 449 | [Felipe Oyarzo](https://github.com/jfoyarzo) <sub>&#64;jfoyarzo</sub> | **52** | 51 | <sub>Chile</sub> |
+| 450 | [Joaquín Núñez](https://github.com/joaquinnunez) <sub>&#64;joaquinnunez</sub> | **52** | 46 | <sub>Chile</sub> |
+| 451 | [Giselle Cifuentes Mankoch](https://github.com/NatSama2) <sub>&#64;NatSama2</sub> | **52** | 45 | <sub>Viña del mar, Chile</sub> |
+| 452 | [Pía Gómez](https://github.com/piagomez) <sub>&#64;piagomez</sub> | **52** | 37 | <sub>Chile</sub> |
+| 453 | [Víctor Casas](https://github.com/vicasas) <sub>&#64;vicasas</sub> | **52** | 27 | <sub>Santiago, Chile</sub> |
+| 454 | [Sergio Azócar](https://github.com/sergioazoc) <sub>&#64;sergioazoc</sub> | **52** | 16 | <sub>Chile</sub> |
 | 455 | [Osvaldo Mena](https://github.com/omenar) <sub>&#64;omenar</sub> | **52** | 13 | <sub>Santiago, Chile</sub> |
 | 456 | [CTO Sellside SpA](https://github.com/CTOSellside) <sub>&#64;CTOSellside</sub> | **52** | 12 | <sub>Santiago de Chile</sub> |
 | 457 | [Diego Francisco Valenzuela Iturra](https://github.com/diegovalenzuelaiturra) <sub>&#64;diegovalenzuelaiturra</sub> | **52** | 4 | <sub>Chile</sub> |

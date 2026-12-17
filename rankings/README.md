@@ -164,7 +164,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 788</sub> |
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.2k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
-| 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.5k | <sub>shukkkur/VolleyVision · ★ 343</sub> |
+| 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.6k | <sub>shukkkur/VolleyVision · ★ 343</sub> |
 | 49 | 🇧🇳 [Brunei](./brunei.md) | 🟡 100 | 892 | <sub>Qoyyuum/mcp-metatrader5-server · ★ 253</sub> |
 | 50 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 100 | 663 | <sub>bhutanio/anon.to · ★ 119</sub> |
 | 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟡 100 | 492 | <sub>Akokonunes/Private-Nuclei-Templates · ★ 182</sub> |

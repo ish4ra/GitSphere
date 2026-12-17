@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1574,8 +1574,8 @@
 | 916 | [Dana](https://github.com/Dana-MO) <sub>&#64;Dana-MO</sub> | **9** | 78 | <sub>Amman, Jordan</sub> |
 | 917 | [Yanal Alshmalan](https://github.com/YanalShmilan) <sub>&#64;YanalShmilan</sub> | **9** | 75 | <sub>Jordan</sub> |
 | 918 | [R-Almayyas](https://github.com/RashedAlmayyas) <sub>&#64;RashedAlmayyas</sub> | **9** | 73 | <sub>jordan-amman</sub> |
-| 919 | [AbrarAlzubaidi](https://github.com/AbrarAlzubaidi) <sub>&#64;AbrarAlzubaidi</sub> | **9** | 64 | <sub>Amman/Jordan</sub> |
-| 920 | [arar suliman al tawil](https://github.com/arartawil) <sub>&#64;arartawil</sub> | **9** | 64 | <sub>Jordan Amman</sub> |
+| 919 | [arar suliman al tawil](https://github.com/arartawil) <sub>&#64;arartawil</sub> | **9** | 65 | <sub>Jordan Amman</sub> |
+| 920 | [AbrarAlzubaidi](https://github.com/AbrarAlzubaidi) <sub>&#64;AbrarAlzubaidi</sub> | **9** | 64 | <sub>Amman/Jordan</sub> |
 | 921 | [Azzam Faraj](https://github.com/AZZIE2000) <sub>&#64;AZZIE2000</sub> | **9** | 61 | <sub>Jordan</sub> |
 | 922 | [Yazan Alkharabsheh](https://github.com/yazanabdulhafez) <sub>&#64;yazanabdulhafez</sub> | **9** | 61 | <sub>Al salt /Jordan</sub> |
 | 923 | [Mostafa Albelbeisi](https://github.com/Mostafa-Albelbeisi) <sub>&#64;Mostafa-Albelbeisi</sub> | **9** | 57 | <sub>Jordan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -913,10 +913,10 @@
 | 271 | [Erik Porroa](https://github.com/eporroa) <sub>&#64;eporroa</sub> | **46** | 19 | <sub>Lima, Peru</sub> |
 | 272 | [Dany](https://github.com/xorb) <sub>&#64;xorb</sub> | **46** | 8 | <sub>Peru</sub> |
 | 273 | [Jose Flavio Quispe Irrazábal](https://github.com/jflavio11) <sub>&#64;jflavio11</sub> | **46** | 0 | <sub>Lima - Perú</sub> |
-| 274 | [Paolo Flores](https://github.com/paoloose) <sub>&#64;paoloose</sub> | **45** | 91 | <sub>Peru</sub> |
-| 275 | [Javier Pacheco](https://github.com/JPachecoZ) <sub>&#64;JPachecoZ</sub> | **45** | 50 | <sub>Lima, Peru</sub> |
-| 276 | [Kevin Rodríguez](https://github.com/kevinrodbe) <sub>&#64;kevinrodbe</sub> | **44** | 868 | <sub>Lima, Peru</sub> |
-| 277 | [memelser](https://github.com/nglmercer) <sub>&#64;nglmercer</sub> | **44** | 286 | <sub>Peru</sub> |
+| 274 | [Javier Pacheco](https://github.com/JPachecoZ) <sub>&#64;JPachecoZ</sub> | **45** | 50 | <sub>Lima, Peru</sub> |
+| 275 | [Kevin Rodríguez](https://github.com/kevinrodbe) <sub>&#64;kevinrodbe</sub> | **44** | 868 | <sub>Lima, Peru</sub> |
+| 276 | [memelser](https://github.com/nglmercer) <sub>&#64;nglmercer</sub> | **44** | 286 | <sub>Peru</sub> |
+| 277 | [Paolo Flores](https://github.com/paoloose) <sub>&#64;paoloose</sub> | **44** | 91 | <sub>Peru</sub> |
 | 278 | [Paula Asto](https://github.com/paucaro) <sub>&#64;paucaro</sub> | **44** | 57 | <sub>Arequipa, Peru</sub> |
 | 279 | [Angel Sullon](https://github.com/asullom) <sub>&#64;asullom</sub> | **44** | 34 | <sub>Juliaca, Peru</sub> |
 | 280 | [karenciita](https://github.com/karenciita) <sub>&#64;karenciita</sub> | **44** | 16 | <sub>Peru</sub> |

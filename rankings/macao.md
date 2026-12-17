@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/midikey-player"><b>ChickenD233/midikey-player</b></a><br><sub>Windows MIDI 转按键播放器。把 MIDI 文件转成键盘与鼠标输入，发送到前台窗口。内置卷帘编辑器、自定义键位方案、MIDI 设备实时演奏。</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">5</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/HaoDot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaoDot/Video2BEV-Open"><b>HaoDot/Video2BEV-Open</b></a><br><sub>Official Repo for ICCV25-Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-websocket-example"><b>wahengchang/nodejs-websocket-example</b></a><br><sub>it is an example of implementing websocket(ws) on both server and client side</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">53</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/midikey-player"><b>ChickenD233/midikey-player</b></a><br><sub>Windows MIDI 转按键播放器。把 MIDI 文件转成键盘与鼠标输入，发送到前台窗口。内置卷帘编辑器、自定义键位方案、MIDI 设备实时演奏。</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">5</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -738,7 +738,7 @@
 | Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
 | C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
 | Jupyter Notebook | 4 | █▍ | 329 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
-| C# | 4 | █▍ | 201 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
+| C# | 4 | █▍ | 202 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 337 | #23 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |

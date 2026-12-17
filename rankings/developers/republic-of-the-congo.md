@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Miles-Lg"><img src="https://avatars.githubusercontent.com/u/300925128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miles-Lg"><b>Emilio LG</b></a><br><sub>&#64;Miles-Lg</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">5</td>
-<td><sub>Pointe-Noire, Congo</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/AdamKoutou"><img src="https://avatars.githubusercontent.com/u/108718813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamKoutou"><b>Adam KOUTOU</b></a><br><sub>&#64;AdamKoutou</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td><sub>Brazzaville, Congo</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/hervinhio"><img src="https://avatars.githubusercontent.com/u/6167879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hervinhio"><b>Hervé Kyle MUTOMBO MATANDA</b></a><br><sub>&#64;hervinhio</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td><sub>Kinshasa, Democratic Republic of Congo</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/Miles-Lg"><img src="https://avatars.githubusercontent.com/u/300925128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miles-Lg"><b>Emilio LG</b></a><br><sub>&#64;Miles-Lg</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">5</td>
+<td><sub>Pointe-Noire, Congo</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

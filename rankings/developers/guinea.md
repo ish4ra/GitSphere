@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

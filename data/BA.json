@@ -5,7 +5,7 @@
 "country": {"code":"BA","name":"Bosnia & Herzegovina","slug":"bosnia-herzegovina"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":70,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":123,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":70,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":123,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyOTE1NjY0Mg==","name":"webhook","nameWithOwner":"adnanh/webhook","url":"https://github.com/adnanh/webhook","description":"webhook is a lightweight incoming webhook server to run shell commands","stars":12268,"forks":889,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2015-01-12T20:59:11Z","pushedAt":"2026-09-04T18:02:57Z","archived":false,"owner":{"login":"adnanh","name":"Adnan Hajdarević","type":"User","url":"https://github.com/adnanh","location":"Sarajevo, Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNzgxNDI3OQ==","name":"awesome-linux","nameWithOwner":"inputsh/awesome-linux","url":"https://github.com/inputsh/awesome-linux","description":":penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:","stars":5226,"forks":425,"primaryLanguage":null,"license":{"spdxId":"WTFPL"},"createdAt":"2015-06-21T15:35:53Z","pushedAt":"2023-02-04T17:02:53Z","archived":true,"owner":{"login":"inputsh","name":"Aleksandar Todorović","type":"User","url":"https://github.com/inputsh","location":"Sarajevo, Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNTk3MzY5OTk=","name":"Vigilante2Unity","nameWithOwner":"stefanvranjes/Vigilante2Unity","url":"https://github.com/stefanvranjes/Vigilante2Unity","description":"A project aimed to bring Vigilante 8: 2nd Offense to the Unity Engine. Support this project by donating! paypal.me/stefanvranjes","stars":71,"forks":10,"primaryLanguage":"C#","license":null,"createdAt":"2021-04-20T08:15:22Z","pushedAt":"2022-04-26T18:07:20Z","archived":false,"owner":{"login":"stefanvranjes","name":"Stefan Vranješ","type":"User","url":"https://github.com/stefanvranjes","location":"Banja Luka","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-16"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNjIxMTMy","name":"PHPReport","nameWithOwner":"vernes/PHPReport","url":"https://github.com/vernes/PHPReport","description":"Library for generating reports from PHP","stars":70,"forks":47,"primaryLanguage":"PHP","license":null,"createdAt":"2012-03-04T20:55:04Z","pushedAt":"2017-09-18T15:24:09Z","archived":false,"owner":{"login":"vernes","name":"Vernes Šiljegović","type":"User","url":"https://github.com/vernes","location":"Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "ed454e92d8b91d79",
-"updatedAt": "2026-12-17T09:10:53.337Z",
+"contentHash": "b3fa16be76d07e38",
+"updatedAt": "2026-12-17T14:16:04.379Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T09:10:53.337Z"
+"generatedAt": "2026-12-17T14:16:04.379Z"
 }

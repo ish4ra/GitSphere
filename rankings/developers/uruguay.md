@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -954,7 +954,7 @@
 | 312 | [Ignacio Esmite](https://github.com/nachoesmite) <sub>&#64;nachoesmite</sub> | **28** | 83 | <sub>Uruguay</sub> |
 | 313 | [Ignacio Mosca](https://github.com/ignaciomosca) <sub>&#64;ignaciomosca</sub> | **28** | 80 | <sub>Montevideo, Uruguay</sub> |
 | 314 | [Matis](https://github.com/matismasters) <sub>&#64;matismasters</sub> | **28** | 73 | <sub>Colonia del Sacramento, Uruguay</sub> |
-| 315 | [Fernando Quevedo](https://github.com/ferqueve) <sub>&#64;ferqueve</sub> | **28** | 54 | <sub>Salto, Uruguay</sub> |
+| 315 | [Fernando Quevedo](https://github.com/ferqueve) <sub>&#64;ferqueve</sub> | **28** | 55 | <sub>Salto, Uruguay</sub> |
 | 316 | [Diego Boscan](https://github.com/dboscanv) <sub>&#64;dboscanv</sub> | **28** | 46 | <sub>Montevideo, Uruguay</sub> |
 | 317 | [Lucas Lois](https://github.com/lucasloisp) <sub>&#64;lucasloisp</sub> | **28** | 33 | <sub>Montevideo, Uruguay</sub> |
 | 318 | [Facu](https://github.com/Facundoblanco10) <sub>&#64;Facundoblanco10</sub> | **28** | 32 | <sub>Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,742 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 1,776 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

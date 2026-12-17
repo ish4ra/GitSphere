@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -779,9 +779,9 @@
 | 145 | [Siddharth Venkatesan](https://github.com/neotamizhan) <sub>&#64;neotamizhan</sub> | **10** | 49 | <sub>Kuwait</sub> |
 | 146 | [Mohammad Bouland](https://github.com/boulandm) <sub>&#64;boulandm</sub> | **10** | 36 | <sub>Kuwait</sub> |
 | 147 | [غدير جاسم القطان - 452](https://github.com/galqattan) <sub>&#64;galqattan</sub> | **10** | 29 | <sub>Kuwait</sub> |
-| 148 | [Ashfaq Patwari](https://github.com/ASHFAQPATWARI) <sub>&#64;ASHFAQPATWARI</sub> | **10** | 22 | <sub>Kuwait</sub> |
-| 149 | [Mohammed Alhaddar](https://github.com/moalhaddar) <sub>&#64;moalhaddar</sub> | **10** | 22 | <sub>Kuwait</sub> |
-| 150 | [Hamad M. Adhbiyah](https://github.com/Q8HMA-zz) <sub>&#64;Q8HMA-zz</sub> | **10** | 22 | <sub>KUWAIT</sub> |
+| 148 | [Mohammed Alhaddar](https://github.com/moalhaddar) <sub>&#64;moalhaddar</sub> | **10** | 22 | <sub>Kuwait</sub> |
+| 149 | [Hamad M. Adhbiyah](https://github.com/Q8HMA-zz) <sub>&#64;Q8HMA-zz</sub> | **10** | 22 | <sub>KUWAIT</sub> |
+| 150 | [Ashfaq Patwari](https://github.com/ASHFAQPATWARI) <sub>&#64;ASHFAQPATWARI</sub> | **10** | 21 | <sub>Kuwait</sub> |
 | 151 | [Ahmad Mollaei](https://github.com/lonlydwolf) <sub>&#64;lonlydwolf</sub> | **10** | 19 | <sub>Kuwait</sub> |
 | 152 | [ABDULRAHMAN](https://github.com/abdulrhmankaizen) <sub>&#64;abdulrhmankaizen</sub> | **10** | 14 | <sub>Kuwait</sub> |
 | 153 | [Ahmed Elsman](https://github.com/Ahmed-Elsman) <sub>&#64;Ahmed-Elsman</sub> | **10** | 12 | <sub>Kuwait</sub> |

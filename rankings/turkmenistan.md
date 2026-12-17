@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 785</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 790</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/agency-website"><b>Shatlyk1011/agency-website</b></a><br><sub>Agency landing page using react, tailwind, gsap and framer motion</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 297 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| TypeScript | 13 | ████████ | 296 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
 | Python | 13 | ████████ | 202 | #7 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
 | Go | 12 | ███████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
 | JavaScript | 12 | ███████▍ | 159 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 132 in round 2.
+- **Location discovery:** term 22 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

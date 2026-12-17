@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 276</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinta"><b>Vinta Chen</b></a><br><sub>&#64;vinta</sub></td>
-<td align="right"><b>9,988</b></td>
+<td align="right"><b>9,989</b></td>
 <td align="right">29</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -864,10 +864,10 @@
 | 230 | [Zeze](https://github.com/zeze-zeze) <sub>&#64;zeze-zeze</sub> | **270** | 37 | <sub>Taiwan</sub> |
 | 231 | [Chia-Ping Tsai](https://github.com/chia7712) <sub>&#64;chia7712</sub> | **269** | 59 | <sub>Taiwan</sub> |
 | 232 | [David Lee](https://github.com/daviddwlee84) <sub>&#64;daviddwlee84</sub> | **268** | 199 | <sub>Taiwan</sub> |
-| 233 | [Jason Cheng](https://github.com/jasoncheng7115) <sub>&#64;jasoncheng7115</sub> | **267** | 125 | <sub>Taiwan</sub> |
-| 234 | [EdwardWu](https://github.com/bluehomewu) <sub>&#64;bluehomewu</sub> | **267** | 106 | <sub>Taiwan,New Taipei City</sub> |
-| 235 | [LogoCat](https://github.com/kuohsuanlo) <sub>&#64;kuohsuanlo</sub> | **266** | 100 | <sub>Taiwan</sub> |
-| 236 | [Kayac Hello](https://github.com/kayac-chang) <sub>&#64;kayac-chang</sub> | **266** | 4 | <sub>Taiwan</sub> |
+| 233 | [EdwardWu](https://github.com/bluehomewu) <sub>&#64;bluehomewu</sub> | **268** | 106 | <sub>Taiwan,New Taipei City</sub> |
+| 234 | [Jason Cheng](https://github.com/jasoncheng7115) <sub>&#64;jasoncheng7115</sub> | **267** | 125 | <sub>Taiwan</sub> |
+| 235 | [LogoCat](https://github.com/kuohsuanlo) <sub>&#64;kuohsuanlo</sub> | **266** | 101 | <sub>Taiwan</sub> |
+| 236 | [Kayac Hello](https://github.com/kayac-chang) <sub>&#64;kayac-chang</sub> | **265** | 4 | <sub>Taiwan</sub> |
 | 237 | [Jerry Wu](https://github.com/jerrywu2013) <sub>&#64;jerrywu2013</sub> | **264** | 103 | <sub>Taiwan</sub> |
 | 238 | [Haoming](https://github.com/Haoming02) <sub>&#64;Haoming02</sub> | **264** | 93 | <sub>Taiwan</sub> |
 | 239 | [Anson](https://github.com/Lu-Yi-Hsun) <sub>&#64;Lu-Yi-Hsun</sub> | **263** | 134 | <sub>TAIWAN</sub> |
@@ -890,9 +890,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [ɴᴇᴋᴏ](https://github.com/NeKoOuO) <sub>&#64;NeKoOuO</sub> | **253** | 47 | <sub>Taiwan</sub> |
-| 252 | [Jazz Yao-Tsung Wang](https://github.com/jazzwang) <sub>&#64;jazzwang</sub> | **252** | 59 | <sub>HsinChu, Taiwan</sub> |
-| 253 | [Ash Wu](https://github.com/hSATAC) <sub>&#64;hSATAC</sub> | **251** | 125 | <sub>Taiwan</sub> |
+| 251 | [Jazz Yao-Tsung Wang](https://github.com/jazzwang) <sub>&#64;jazzwang</sub> | **252** | 59 | <sub>HsinChu, Taiwan</sub> |
+| 252 | [ɴᴇᴋᴏ](https://github.com/NeKoOuO) <sub>&#64;NeKoOuO</sub> | **252** | 47 | <sub>Taiwan</sub> |
+| 253 | [Ash Wu](https://github.com/hSATAC) <sub>&#64;hSATAC</sub> | **250** | 127 | <sub>Taiwan</sub> |
 | 254 | [limbo](https://github.com/limboinf) <sub>&#64;limboinf</sub> | **250** | 53 | <sub>Taipei, Taiwan</sub> |
 | 255 | [程式人雜誌](https://github.com/programmermagazine) <sub>&#64;programmermagazine</sub> | **250** | 35 | <sub>Taiwan + Kinmen</sub> |
 | 256 | [Cheton Wu](https://github.com/cheton) <sub>&#64;cheton</sub> | **249** | 151 | <sub>Taiwan</sub> |
@@ -1040,9 +1040,9 @@
 | 398 | [PSeitz](https://github.com/PSeitz) <sub>&#64;PSeitz</sub> | **165** | 311 | <sub>Taiwan</sub> |
 | 399 | [G36maid](https://github.com/G36maid) <sub>&#64;G36maid</sub> | **165** | 158 | <sub>Taiwan</sub> |
 | 400 | [Bjorn Stromberg](https://github.com/bjornstar) <sub>&#64;bjornstar</sub> | **165** | 102 | <sub>Taipei</sub> |
-| 401 | [Kordan Ou](https://github.com/hitripod) <sub>&#64;hitripod</sub> | **165** | 87 | <sub>Taipei, Taiwan</sub> |
-| 402 | [CykuTW](https://github.com/CykuTW) <sub>&#64;CykuTW</sub> | **165** | 66 | <sub>Taiwan</sub> |
-| 403 | [Yushan Lin](https://github.com/SLMT) <sub>&#64;SLMT</sub> | **165** | 50 | <sub>Taiwan</sub> |
+| 401 | [CykuTW](https://github.com/CykuTW) <sub>&#64;CykuTW</sub> | **165** | 66 | <sub>Taiwan</sub> |
+| 402 | [Yushan Lin](https://github.com/SLMT) <sub>&#64;SLMT</sub> | **165** | 50 | <sub>Taiwan</sub> |
+| 403 | [Kordan Ou](https://github.com/hitripod) <sub>&#64;hitripod</sub> | **164** | 87 | <sub>Taipei, Taiwan</sub> |
 | 404 | [Aayush Gupta](https://github.com/theimpulson) <sub>&#64;theimpulson</sub> | **164** | 67 | <sub>New Taipei, Taiwan</sub> |
 | 405 | [Ardian Umam](https://github.com/ardianumam) <sub>&#64;ardianumam</sub> | **164** | 35 | <sub>Hsinchu, Taiwan</sub> |
 | 406 | [Allen Guan](https://github.com/nella17) <sub>&#64;nella17</sub> | **164** | 32 | <sub>Taiwan, Taipei</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,774 attributed developers are tracked; the cutoff is 69 followers.
+- Organizations are excluded. 1,809 attributed developers are tracked; the cutoff is 69 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
+| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/sephiroth74"><img src="https://avatars.githubusercontent.com/u/823858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sephiroth74"><b>Alessandro Crugnola</b></a><br><sub>&#64;sephiroth74</sub></td>
-<td align="right"><b>2,651</b></td>
+<td align="right"><b>2,652</b></td>
 <td align="right">107</td>
 <td><sub>Zürich, CH</sub></td>
 </tr>
@@ -931,7 +931,7 @@
 | 289 | [Manohar Kuse](https://github.com/mpkuse) <sub>&#64;mpkuse</sub> | **271** | 74 | <sub>Switzerland</sub> |
 | 290 | [Marc Bachmann](https://github.com/marcbachmann) <sub>&#64;marcbachmann</sub> | **270** | 136 | <sub>Zurich, Switzerland</sub> |
 | 291 | [Birk Skyum](https://github.com/birkskyum) <sub>&#64;birkskyum</sub> | **269** | 282 | <sub>Zürich, Switzerland 🇨🇭</sub> |
-| 292 | [Cornelius Roemer](https://github.com/corneliusroemer) <sub>&#64;corneliusroemer</sub> | **268** | 303 | <sub>Switzerland</sub> |
+| 292 | [Cornelius Roemer](https://github.com/corneliusroemer) <sub>&#64;corneliusroemer</sub> | **268** | 302 | <sub>Switzerland</sub> |
 | 293 | [Bas van Dijk](https://github.com/basvandijk) <sub>&#64;basvandijk</sub> | **268** | 207 | <sub>Zürich, Switzerland</sub> |
 | 294 | [Jan Hohenheim](https://github.com/janhohenheim) <sub>&#64;janhohenheim</sub> | **268** | 154 | <sub>Zurich, Switzerland</sub> |
 | 295 | [Patrick Stadler](https://github.com/pstadler) <sub>&#64;pstadler</sub> | **268** | 40 | <sub>Zürich, Switzerland</sub> |
@@ -941,14 +941,14 @@
 | 299 | [Merlin Nimier-David](https://github.com/merlinND) <sub>&#64;merlinND</sub> | **265** | 53 | <sub>Switzerland</sub> |
 | 300 | [Ilya Boyandin](https://github.com/ilyabo) <sub>&#64;ilyabo</sub> | **264** | 92 | <sub>Meilen, Switzerland</sub> |
 | 301 | [Alfonso² Peterssen](https://github.com/mukel) <sub>&#64;mukel</sub> | **264** | 42 | <sub>Zürich, Switzerland</sub> |
-| 302 | [Cyril Vallez](https://github.com/Cyrilvallez) <sub>&#64;Cyrilvallez</sub> | **262** | 20 | <sub>Lausanne, Switzerland</sub> |
+| 302 | [Cyril Vallez](https://github.com/Cyrilvallez) <sub>&#64;Cyrilvallez</sub> | **261** | 20 | <sub>Lausanne, Switzerland</sub> |
 | 303 | [Vadim Kravcenko](https://github.com/bndr) <sub>&#64;bndr</sub> | **261** | 19 | <sub>Zurich, Switzerland</sub> |
-| 304 | [Pirmin Kalberer](https://github.com/pka) <sub>&#64;pka</sub> | **260** | 171 | <sub>Zürich, Switzerland</sub> |
-| 305 | [Zen Monk Alain M. Lafon](https://github.com/munen) <sub>&#64;munen</sub> | **260** | 105 | <sub>Lambda Zen Temple (Glarus, Swit…</sub> |
-| 306 | [Tamás Koczka](https://github.com/koczkatamas) <sub>&#64;koczkatamas</sub> | **260** | 62 | <sub>Switzerland</sub> |
-| 307 | [Nicolas RUFF](https://github.com/newsoft) <sub>&#64;newsoft</sub> | **260** | 19 | <sub>Zürich, Switzerland</sub> |
-| 308 | [Laurin Brandner](https://github.com/lerboe) <sub>&#64;lerboe</sub> | **259** | 65 | <sub>Switzerland</sub> |
-| 309 | [Petr Pridal](https://github.com/klokan) <sub>&#64;klokan</sub> | **258** | 122 | <sub>Switzerland</sub> |
+| 304 | [Nicolas RUFF](https://github.com/newsoft) <sub>&#64;newsoft</sub> | **261** | 19 | <sub>Zürich, Switzerland</sub> |
+| 305 | [Tamás Koczka](https://github.com/koczkatamas) <sub>&#64;koczkatamas</sub> | **260** | 62 | <sub>Switzerland</sub> |
+| 306 | [Pirmin Kalberer](https://github.com/pka) <sub>&#64;pka</sub> | **259** | 171 | <sub>Zürich, Switzerland</sub> |
+| 307 | [Laurin Brandner](https://github.com/lerboe) <sub>&#64;lerboe</sub> | **259** | 65 | <sub>Switzerland</sub> |
+| 308 | [Petr Pridal](https://github.com/klokan) <sub>&#64;klokan</sub> | **258** | 122 | <sub>Switzerland</sub> |
+| 309 | [Zen Monk Alain M. Lafon](https://github.com/munen) <sub>&#64;munen</sub> | **258** | 105 | <sub>Lambda Zen Temple (Glarus, Swit…</sub> |
 | 310 | [Samuel Plumppu](https://github.com/Greenheart) <sub>&#64;Greenheart</sub> | **255** | 91 | <sub>Zürich, Switzerland</sub> |
 | 311 | [Jean-Yves Perrier](https://github.com/teoli2003) <sub>&#64;teoli2003</sub> | **255** | 70 | <sub>Sion, Switzerland</sub> |
 | 312 | [Pierre de la Martinière](https://github.com/martpie) <sub>&#64;martpie</sub> | **254** | 58 | <sub>Zürich, Switzerland</sub> |

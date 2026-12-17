@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,11 +760,11 @@
 | 126 | [Israa Mo](https://github.com/IsraaMoqbel) <sub>&#64;IsraaMoqbel</sub> | **45** | 39 | <sub>Palestine</sub> |
 | 127 | [Hanan Issa](https://github.com/HananHIssa) <sub>&#64;HananHIssa</sub> | **45** | 35 | <sub>Tulkarm, Palestine</sub> |
 | 128 | [Eng. Hamza Masoud](https://github.com/hamza-masoud) <sub>&#64;hamza-masoud</sub> | **45** | 4 | <sub>Palestine, Gaza</sub> |
-| 129 | [Ahmed Abuwarda](https://github.com/ahmedaabuwarda) <sub>&#64;ahmedaabuwarda</sub> | **44** | 48 | <sub>Palestine</sub> |
-| 130 | [Bashar Herbawi](https://github.com/v1rushb) <sub>&#64;v1rushb</sub> | **44** | 44 | <sub>Palestine, West Bank</sub> |
-| 131 | [Ahmad Sultan](https://github.com/abuS0ltan) <sub>&#64;abuS0ltan</sub> | **44** | 38 | <sub>Palestine</sub> |
-| 132 | [Yazeed Hamdan](https://github.com/YazeedHamdan1201133) <sub>&#64;YazeedHamdan1201133</sub> | **44** | 21 | <sub>Palestine</sub> |
-| 133 | [Obada Khalili](https://github.com/obadakhalili) <sub>&#64;obadakhalili</sub> | **43** | 58 | <sub>Palestine</sub> |
+| 129 | [Bashar Herbawi](https://github.com/v1rushb) <sub>&#64;v1rushb</sub> | **44** | 44 | <sub>Palestine, West Bank</sub> |
+| 130 | [Ahmad Sultan](https://github.com/abuS0ltan) <sub>&#64;abuS0ltan</sub> | **44** | 38 | <sub>Palestine</sub> |
+| 131 | [Yazeed Hamdan](https://github.com/YazeedHamdan1201133) <sub>&#64;YazeedHamdan1201133</sub> | **44** | 21 | <sub>Palestine</sub> |
+| 132 | [Obada Khalili](https://github.com/obadakhalili) <sub>&#64;obadakhalili</sub> | **43** | 58 | <sub>Palestine</sub> |
+| 133 | [Ahmed Abuwarda](https://github.com/ahmedaabuwarda) <sub>&#64;ahmedaabuwarda</sub> | **43** | 48 | <sub>Palestine</sub> |
 | 134 | [Rashid Al-Qobbaj](https://github.com/Rasheed-Al-Qobbaj) <sub>&#64;Rasheed-Al-Qobbaj</sub> | **43** | 48 | <sub>Palestine - Ramallah</sub> |
 | 135 | [Ismael](https://github.com/IsmaelMousa) <sub>&#64;IsmaelMousa</sub> | **43** | 37 | <sub>Palestine</sub> |
 | 136 | [Mohammed Mortaga](https://github.com/MMortaga) <sub>&#64;MMortaga</sub> | **43** | 12 | <sub>Gaza, Palestine</sub> |

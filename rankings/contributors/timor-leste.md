@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟢 219</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 77</sub> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟢 219</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 78</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>77</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/natalinoguterres"><img src="https://avatars.githubusercontent.com/u/294432456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natalinoguterres"><b>Natalino Guterres</b></a><br><sub>&#64;natalinoguterres · 0 followers</sub></td>
+<td><a href="https://github.com/mundosbarreto"><img src="https://avatars.githubusercontent.com/u/139066995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mundosbarreto"><b>mundosbarreto</b></a><br><sub>&#64;mundosbarreto · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/ncondon-dis"><img src="https://avatars.githubusercontent.com/u/256278727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncondon-dis"><b>Nicholas Condon</b></a><br><sub>&#64;ncondon-dis · 0 followers</sub></td>
+<td><a href="https://github.com/natalinoguterres"><img src="https://avatars.githubusercontent.com/u/294432456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natalinoguterres"><b>Natalino Guterres</b></a><br><sub>&#64;natalinoguterres · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -710,6 +710,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/ncondon-dis"><img src="https://avatars.githubusercontent.com/u/256278727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncondon-dis"><b>Nicholas Condon</b></a><br><sub>&#64;ncondon-dis · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/sanahosseini11"><img src="https://avatars.githubusercontent.com/u/334846543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanahosseini11"><b>Sana Hosseini</b></a><br><sub>&#64;sanahosseini11 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

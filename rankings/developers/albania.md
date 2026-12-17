@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,12 +764,12 @@
 | 130 | [Michael Shollaj](https://github.com/Michael-Shollaj) <sub>&#64;Michael-Shollaj</sub> | **19** | 43 | <sub>Albania</sub> |
 | 131 | [Gjergji Ramku](https://github.com/Gjergj) <sub>&#64;Gjergj</sub> | **19** | 33 | <sub>Albania</sub> |
 | 132 | [Sergen Skenderi](https://github.com/sergenskenderi) <sub>&#64;sergenskenderi</sub> | **19** | 18 | <sub>Tirana , Albania</sub> |
-| 133 | [Eduard Lleshi](https://github.com/eduardlleshi) <sub>&#64;eduardlleshi</sub> | **19** | 9 | <sub>Albania</sub> |
-| 134 | [Alvin](https://github.com/alvinkonda) <sub>&#64;alvinkonda</sub> | **19** | 0 | <sub>Tirana, Albania</sub> |
-| 135 | [Vasjan Çupri](https://github.com/v4sj4n) <sub>&#64;v4sj4n</sub> | **18** | 71 | <sub>Tirana, Albania</sub> |
-| 136 | [Fabricio P.](https://github.com/fabricio-p) <sub>&#64;fabricio-p</sub> | **18** | 45 | <sub>Albania</sub> |
-| 137 | [Arsi Hoxha](https://github.com/ArsiHoxha) <sub>&#64;ArsiHoxha</sub> | **18** | 36 | <sub>Durres Albania</sub> |
-| 138 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **18** | 17 | <sub>Tirane Albania</sub> |
+| 133 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **19** | 17 | <sub>Tirane Albania</sub> |
+| 134 | [Eduard Lleshi](https://github.com/eduardlleshi) <sub>&#64;eduardlleshi</sub> | **19** | 9 | <sub>Albania</sub> |
+| 135 | [Alvin](https://github.com/alvinkonda) <sub>&#64;alvinkonda</sub> | **19** | 0 | <sub>Tirana, Albania</sub> |
+| 136 | [Vasjan Çupri](https://github.com/v4sj4n) <sub>&#64;v4sj4n</sub> | **18** | 71 | <sub>Tirana, Albania</sub> |
+| 137 | [Fabricio P.](https://github.com/fabricio-p) <sub>&#64;fabricio-p</sub> | **18** | 45 | <sub>Albania</sub> |
+| 138 | [Arsi Hoxha](https://github.com/ArsiHoxha) <sub>&#64;ArsiHoxha</sub> | **18** | 36 | <sub>Durres Albania</sub> |
 | 139 | [Çlirim Furriku](https://github.com/clirimfurriku) <sub>&#64;clirimfurriku</sub> | **18** | 14 | <sub>Albania</sub> |
 | 140 | [Edison Neza](https://github.com/edisonneza) <sub>&#64;edisonneza</sub> | **18** | 14 | <sub>Durres, Albania</sub> |
 | 141 | [Eugen](https://github.com/geni94) <sub>&#64;geni94</sub> | **18** | 13 | <sub>Tirana, Albania</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,499 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 0 of 141 in round 1.
+- **Location discovery:** term 3 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

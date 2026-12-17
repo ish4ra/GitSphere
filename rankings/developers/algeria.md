@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/kariminf"><img src="https://avatars.githubusercontent.com/u/4449683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kariminf"><b>عبد الكريم عريّس</b></a><br><sub>&#64;kariminf</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">37</td>
 <td><sub>جيجل، الجزائر</sub></td>
 </tr>
@@ -932,10 +932,10 @@
 | 290 | [Omar Mokhfi](https://github.com/OmarMokhfi) <sub>&#64;OmarMokhfi</sub> | **62** | 32 | <sub>Algiers, Algeria</sub> |
 | 291 | [${ṽïηøṧ}](https://github.com/ViNoS-ab) <sub>&#64;ViNoS-ab</sub> | **62** | 24 | <sub>Algiers, Algeria</sub> |
 | 292 | [alaa](https://github.com/alaakawther) <sub>&#64;alaakawther</sub> | **62** | 7 | <sub>algeria</sub> |
-| 293 | [Belakhdar Abdeldjalil](https://github.com/zendyani) <sub>&#64;zendyani</sub> | **61** | 61 | <sub>Algeria</sub> |
-| 294 | [Tarek Ait Ahmed](https://github.com/tarek-ait) <sub>&#64;tarek-ait</sub> | **61** | 59 | <sub>Oued Smar, Algiers, Algeria</sub> |
-| 295 | [Meriem SOUBIH](https://github.com/maxviiiy) <sub>&#64;maxviiiy</sub> | **61** | 25 | <sub>Algeria</sub> |
-| 296 | [Ramzieus](https://github.com/ramzieus) <sub>&#64;ramzieus</sub> | **60** | 92 | <sub>Algiers, Algeria</sub> |
+| 293 | [Tarek Ait Ahmed](https://github.com/tarek-ait) <sub>&#64;tarek-ait</sub> | **61** | 59 | <sub>Oued Smar, Algiers, Algeria</sub> |
+| 294 | [Meriem SOUBIH](https://github.com/maxviiiy) <sub>&#64;maxviiiy</sub> | **61** | 25 | <sub>Algeria</sub> |
+| 295 | [Ramzieus](https://github.com/ramzieus) <sub>&#64;ramzieus</sub> | **60** | 92 | <sub>Algiers, Algeria</sub> |
+| 296 | [Belakhdar Abdeldjalil](https://github.com/zendyani) <sub>&#64;zendyani</sub> | **60** | 61 | <sub>Algeria</sub> |
 | 297 | [Nourine Mohammed Nadir](https://github.com/Nourine-Nadir) <sub>&#64;Nourine-Nadir</sub> | **60** | 20 | <sub>Oran, Algeria</sub> |
 | 298 | [Bilal Bentoumi](https://github.com/bilalbentoumi) <sub>&#64;bilalbentoumi</sub> | **60** | 16 | <sub>Algiers, Algeria</sub> |
 | 299 | [Wahid&#95;Slimani](https://github.com/Wahid-heisenberg) <sub>&#64;Wahid-heisenberg</sub> | **60** | 16 | <sub>Bejaia-Algeria</sub> |

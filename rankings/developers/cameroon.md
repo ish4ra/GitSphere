@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 299</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 308</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">123</td>
 <td><sub>Douala-Cameroun</sub></td>
 </tr>
@@ -957,8 +957,8 @@
 | 315 | [Wilfried DJOPA](https://github.com/wdjopa) <sub>&#64;wdjopa</sub> | **18** | 81 | <sub>Cameroon</sub> |
 | 316 | [Fred Tchiadeu](https://github.com/CamCoder337) <sub>&#64;CamCoder337</sub> | **18** | 80 | <sub>Cameroon</sub> |
 | 317 | [Kefeh](https://github.com/kefeh) <sub>&#64;kefeh</sub> | **18** | 74 | <sub>Cameroon</sub> |
-| 318 | [Nkoa Christophe](https://github.com/Christophenkoa) <sub>&#64;Christophenkoa</sub> | **18** | 67 | <sub>Buea , Cameroon</sub> |
-| 319 | [Clarence Atim](https://github.com/ClarenceAtim) <sub>&#64;ClarenceAtim</sub> | **18** | 67 | <sub>Douala Cameroon</sub> |
+| 318 | [Nkoa Christophe](https://github.com/Christophenkoa) <sub>&#64;Christophenkoa</sub> | **18** | 68 | <sub>Buea , Cameroon</sub> |
+| 319 | [Clarence Atim](https://github.com/ClarenceAtim) <sub>&#64;ClarenceAtim</sub> | **18** | 68 | <sub>Douala Cameroon</sub> |
 | 320 | [Pila Louis Asombo](https://github.com/pilalouis) <sub>&#64;pilalouis</sub> | **18** | 67 | <sub>Littoral Douala, Cameroon</sub> |
 | 321 | [usmaila abdoul](https://github.com/usmailaabdoul) <sub>&#64;usmailaabdoul</sub> | **18** | 58 | <sub>Buea, Cameroon</sub> |
 | 322 | [Amadou Olabi F.Y.](https://github.com/amadou-olabi) <sub>&#64;amadou-olabi</sub> | **18** | 56 | <sub>Akwa, Douala, LT, Cameroon</sub> |

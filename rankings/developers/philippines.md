@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -704,14 +704,14 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">66</td>
+<td align="right"><b>258</b></td>
+<td align="right">67</td>
 <td><sub>Bulacan, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/isaiah76"><img src="https://avatars.githubusercontent.com/u/136171343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaiah76"><b>Isaiah</b></a><br><sub>&#64;isaiah76</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">41</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **254** | 64 | <sub>Manila, Philippines</sub> |
+| 101 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **254** | 65 | <sub>Manila, Philippines</sub> |
 | 102 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **254** | 58 | <sub>Baguio City</sub> |
 | 103 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **253** | 71 | <sub>Philippines</sub> |
 | 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **240** | 185 | <sub>Philippines</sub> |

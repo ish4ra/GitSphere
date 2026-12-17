@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,022</b></td>
+<td align="right"><b>3,023</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/leomotors"><img src="https://avatars.githubusercontent.com/u/59821765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leomotors"><b>Nutthapat Pongtanyavichai</b></a><br><sub>&#64;leomotors</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">149</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1132,11 +1132,11 @@
 | 490 | [Theppitak Karoonboonyanan](https://github.com/thep) <sub>&#64;thep</sub> | **67** | 7 | <sub>Khon Kaen, Thailand</sub> |
 | 491 | [Teetat Thamronglak](https://github.com/ttamx) <sub>&#64;ttamx</sub> | **67** | 6 | <sub>Bangkok, Thailand</sub> |
 | 492 | [Phayao Boonon](https://github.com/iphayao) <sub>&#64;iphayao</sub> | **66** | 188 | <sub>Thailand</sub> |
-| 493 | [Pongpanot Chuaysakun](https://github.com/muchrm) <sub>&#64;muchrm</sub> | **66** | 149 | <sub>Thailand</sub> |
-| 494 | [akkradet](https://github.com/akkradet) <sub>&#64;akkradet</sub> | **66** | 70 | <sub>Thailand</sub> |
-| 495 | [Teera Laiteerapong](https://github.com/mrteera) <sub>&#64;mrteera</sub> | **66** | 64 | <sub>Thailand</sub> |
-| 496 | [Kollawat Rupanya](https://github.com/zevenfox) <sub>&#64;zevenfox</sub> | **66** | 42 | <sub>Bangkok, Thailand</sub> |
-| 497 | [Poonpipob &quot;Leon&quot; Kunlayanathee](https://github.com/shalluv) <sub>&#64;shalluv</sub> | **66** | 22 | <sub>Thailand</sub> |
+| 493 | [akkradet](https://github.com/akkradet) <sub>&#64;akkradet</sub> | **66** | 70 | <sub>Thailand</sub> |
+| 494 | [Teera Laiteerapong](https://github.com/mrteera) <sub>&#64;mrteera</sub> | **66** | 64 | <sub>Thailand</sub> |
+| 495 | [Kollawat Rupanya](https://github.com/zevenfox) <sub>&#64;zevenfox</sub> | **66** | 42 | <sub>Bangkok, Thailand</sub> |
+| 496 | [Poonpipob &quot;Leon&quot; Kunlayanathee](https://github.com/shalluv) <sub>&#64;shalluv</sub> | **66** | 22 | <sub>Thailand</sub> |
+| 497 | [Pongpanot Chuaysakun](https://github.com/muchrm) <sub>&#64;muchrm</sub> | **65** | 149 | <sub>Thailand</sub> |
 | 498 | [Piti Ongmongkolkul](https://github.com/piti118) <sub>&#64;piti118</sub> | **65** | 111 | <sub>Nakorn Pathom, Thailand</sub> |
 | 499 | [nyinyiz](https://github.com/nyinyiz) <sub>&#64;nyinyiz</sub> | **65** | 103 | <sub>Bangkok, Thailand</sub> |
 | 500 | [Art Nikpal](https://github.com/hyphop) <sub>&#64;hyphop</sub> | **65** | 95 | <sub>Koh Kood</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,736 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 1,784 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

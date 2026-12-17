@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 291</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SolAriass"><img src="https://avatars.githubusercontent.com/u/152441341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolAriass"><b>Sol Macarena Arias</b></a><br><sub>&#64;SolAriass</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">6</td>
 <td><sub>Ramos Mejía, Buenos Aires</sub></td>
 </tr>
@@ -1636,11 +1636,11 @@
 | 978 | [Daniel Leon](https://github.com/danielleond99) <sub>&#64;danielleond99</sub> | **1** | 21 | <sub>Vedado, La Habana, Cuba</sub> |
 | 979 | [Derik González Martín](https://github.com/derikgm) <sub>&#64;derikgm</sub> | **1** | 21 | <sub>Cuba</sub> |
 | 980 | [Riuklip](https://github.com/Riuklip) <sub>&#64;Riuklip</sub> | **1** | 21 | <sub>Cuba</sub> |
-| 981 | [Daniel Mastrapa](https://github.com/danielm-qva) <sub>&#64;danielm-qva</sub> | **1** | 20 | <sub>La Habana, Cuba</sub> |
-| 982 | [dayron-peeta](https://github.com/dayron-peeta) <sub>&#64;dayron-peeta</sub> | **1** | 20 | <sub>Habana Cuba</sub> |
-| 983 | [Luis Hernández Gómez](https://github.com/luishg76) <sub>&#64;luishg76</sub> | **1** | 20 | <sub>Pinar del Río, Cuba</sub> |
-| 984 | [Yordenis Correoso L](https://github.com/yordenis91) <sub>&#64;yordenis91</sub> | **1** | 20 | <sub>La Habana, Cuba</sub> |
-| 985 | [Armando Omar](https://github.com/abermudezvila08-png) <sub>&#64;abermudezvila08-png</sub> | **1** | 19 | <sub>Guanabo. La Habana. Cuba</sub> |
+| 981 | [Armando Omar](https://github.com/abermudezvila08-png) <sub>&#64;abermudezvila08-png</sub> | **1** | 20 | <sub>Guanabo. La Habana. Cuba</sub> |
+| 982 | [Daniel Mastrapa](https://github.com/danielm-qva) <sub>&#64;danielm-qva</sub> | **1** | 20 | <sub>La Habana, Cuba</sub> |
+| 983 | [dayron-peeta](https://github.com/dayron-peeta) <sub>&#64;dayron-peeta</sub> | **1** | 20 | <sub>Habana Cuba</sub> |
+| 984 | [Luis Hernández Gómez](https://github.com/luishg76) <sub>&#64;luishg76</sub> | **1** | 20 | <sub>Pinar del Río, Cuba</sub> |
+| 985 | [Yordenis Correoso L](https://github.com/yordenis91) <sub>&#64;yordenis91</sub> | **1** | 20 | <sub>La Habana, Cuba</sub> |
 | 986 | [Hayder](https://github.com/hendo9701) <sub>&#64;hendo9701</sub> | **1** | 19 | <sub>Cuba</sub> |
 | 987 | [José Alejandro Albanes Febles](https://github.com/JoseAlejandro0508) <sub>&#64;JoseAlejandro0508</sub> | **1** | 19 | <sub>Cuba</sub> |
 | 988 | [allenstr90](https://github.com/allenstr90) <sub>&#64;allenstr90</sub> | **1** | 18 | <sub>Havana, Cuba</sub> |

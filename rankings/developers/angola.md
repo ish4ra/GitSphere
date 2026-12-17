@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,9 +747,9 @@
 | 113 | [Itamar Pambo](https://github.com/itamarpambo751) <sub>&#64;itamarpambo751</sub> | **44** | 41 | <sub>Luanda, Luanda Angola</sub> |
 | 114 | [Denis](https://github.com/DenisPower1) <sub>&#64;DenisPower1</sub> | **44** | 13 | <sub>Angola/Luanda</sub> |
 | 115 | [Tilson Mateus](https://github.com/TilsonM17) <sub>&#64;TilsonM17</sub> | **43** | 50 | <sub>Angola,Luanda</sub> |
-| 116 | [José Tone](https://github.com/sickocoder) <sub>&#64;sickocoder</sub> | **43** | 35 | <sub>Luanda, Angola</sub> |
-| 117 | [Nanitamo António](https://github.com/Nanitamo) <sub>&#64;Nanitamo</sub> | **43** | 34 | <sub>Luanda-Angola</sub> |
-| 118 | [Makiese Morais](https://github.com/makiessedev) <sub>&#64;makiessedev</sub> | **42** | 42 | <sub>Luanda, Angola</sub> |
+| 116 | [Makiese Morais](https://github.com/makiessedev) <sub>&#64;makiessedev</sub> | **43** | 42 | <sub>Luanda, Angola</sub> |
+| 117 | [José Tone](https://github.com/sickocoder) <sub>&#64;sickocoder</sub> | **43** | 35 | <sub>Luanda, Angola</sub> |
+| 118 | [Nanitamo António](https://github.com/Nanitamo) <sub>&#64;Nanitamo</sub> | **43** | 34 | <sub>Luanda-Angola</sub> |
 | 119 | [Isaura Manico](https://github.com/IsauraManico) <sub>&#64;IsauraManico</sub> | **42** | 31 | <sub>Luanda,Angola</sub> |
 | 120 | [Eliana Feijó Neto](https://github.com/ElianaNeto) <sub>&#64;ElianaNeto</sub> | **42** | 26 | <sub>Angola,Luanda</sub> |
 | 121 | [Romário Nzenguele da Silva](https://github.com/RomarioNzenguele) <sub>&#64;RomarioNzenguele</sub> | **42** | 17 | <sub>Lobito, Angola</sub> |
@@ -859,7 +859,7 @@
 | 225 | [Adilson Tchameia](https://github.com/adilsontchameia) <sub>&#64;adilsontchameia</sub> | **26** | 95 | <sub>Angola-Menongue</sub> |
 | 226 | [André Hangalo](https://github.com/rickdeu) <sub>&#64;rickdeu</sub> | **26** | 74 | <sub>Angola</sub> |
 | 227 | [Geek&#95;Strong](https://github.com/GeekStrongs) <sub>&#64;GeekStrongs</sub> | **26** | 47 | <sub>Angola</sub> |
-| 228 | [Edson Rodrigues](https://github.com/ImaCod3r) <sub>&#64;ImaCod3r</sub> | **26** | 43 | <sub>Luanda, Angola</sub> |
+| 228 | [Edson Rodrigues](https://github.com/ImaCod3r) <sub>&#64;ImaCod3r</sub> | **26** | 42 | <sub>Luanda, Angola</sub> |
 | 229 | [António Miranda Quintas](https://github.com/Mirand43) <sub>&#64;Mirand43</sub> | **26** | 32 | <sub>Angola, luanda - Cassequel</sub> |
 | 230 | [Carmo Da Gama](https://github.com/CarmoDaGama) <sub>&#64;CarmoDaGama</sub> | **26** | 18 | <sub>Luanda, Angola</sub> |
 | 231 | [Miguel de Almeida](https://github.com/Guel-Almeida) <sub>&#64;Guel-Almeida</sub> | **26** | 18 | <sub>Angola</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,630 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,639 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

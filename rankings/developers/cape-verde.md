@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/Rikinshah787"><img src="https://avatars.githubusercontent.com/u/87516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rikinshah787"><b>RIKIN SHAH , CSM</b></a><br><sub>&#64;Rikinshah787</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">71</td>
+<td><sub>SF, CA</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">63</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/MauroFurtado"><img src="https://avatars.githubusercontent.com/u/186520257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauroFurtado"><b>Mauro Lucio Lopes Furtado</b></a><br><sub>&#64;MauroFurtado</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">22</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/RonyGomesK78"><img src="https://avatars.githubusercontent.com/u/60585346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RonyGomesK78"><b>Rony78K</b></a><br><sub>&#64;RonyGomesK78</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">17</td>
 <td><sub>Mindelo, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/KleitonDaRosa"><img src="https://avatars.githubusercontent.com/u/82580588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KleitonDaRosa"><b>Kleiton Da Rosa</b></a><br><sub>&#64;KleitonDaRosa</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">15</td>
 <td><sub>Mindelo - São Vicente - Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/Rikinshah787"><img src="https://avatars.githubusercontent.com/u/87516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rikinshah787"><b>RIKIN SHAH , CSM</b></a><br><sub>&#64;Rikinshah787</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td><sub>SF, CA</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

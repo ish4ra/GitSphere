@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Diablolend"><img src="https://avatars.githubusercontent.com/u/11898488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diablolend"><b>Klimentiy Satukov</b></a><br><sub>&#64;Diablolend</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">13</td>
+<td><sub>Reunion</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/zRevenge1"><img src="https://avatars.githubusercontent.com/u/76884751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zRevenge1"><b>zRevenge&#95;</b></a><br><sub>&#64;zRevenge1</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td><sub>La Réunion</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/Diablolend"><img src="https://avatars.githubusercontent.com/u/11898488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diablolend"><b>Klimentiy Satukov</b></a><br><sub>&#64;Diablolend</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Reunion</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

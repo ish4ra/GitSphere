@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1170,7 +1170,7 @@
 | 520 | [Ema322](https://github.com/Carlosmarroquin20) <sub>&#64;Carlosmarroquin20</sub> | **11** | 108 | <sub>Guatemala</sub> |
 | 521 | [JPS4321](https://github.com/JPS4321) <sub>&#64;JPS4321</sub> | **11** | 108 | <sub>Guatemala</sub> |
 | 522 | [Jose Reynoso](https://github.com/D4rk61) <sub>&#64;D4rk61</sub> | **11** | 84 | <sub>Guatemala</sub> |
-| 523 | [Albert Johanson](https://github.com/AlbertJohanson) <sub>&#64;AlbertJohanson</sub> | **11** | 78 | <sub>Mixco, Guatemala</sub> |
+| 523 | [Albert Johanson](https://github.com/AlbertJohanson) <sub>&#64;AlbertJohanson</sub> | **11** | 77 | <sub>Mixco, Guatemala</sub> |
 | 524 | [Carlos Flores](https://github.com/cresb-49) <sub>&#64;cresb-49</sub> | **11** | 75 | <sub>Guatemala</sub> |
 | 525 | [Isabel Solano](https://github.com/MaIsabelSolano) <sub>&#64;MaIsabelSolano</sub> | **11** | 68 | <sub>Guatemala</sub> |
 | 526 | [Oscar Diaz](https://github.com/odiazjs) <sub>&#64;odiazjs</sub> | **11** | 57 | <sub>Guatemala City</sub> |

@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/m23ck"><img src="https://avatars.githubusercontent.com/u/35318825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m23ck"><b>Tafarél Mack</b></a><br><sub>&#64;m23ck</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">33</td>
+<td><sub>Paramaribo/Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/eSaniello"><img src="https://avatars.githubusercontent.com/u/36887478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eSaniello"><b>Shaniel</b></a><br><sub>&#64;eSaniello</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">34</td>
 <td><sub>Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/m23ck"><img src="https://avatars.githubusercontent.com/u/35318825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m23ck"><b>Tafarél Mack</b></a><br><sub>&#64;m23ck</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">33</td>
-<td><sub>Paramaribo/Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

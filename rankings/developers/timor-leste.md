@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 219</sub> | <a href="../contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟢 77</sub></a> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 219</sub> | <a href="../contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟢 78</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,16 +736,16 @@
 | 102 | [FDSL-Collab](https://github.com/FDSL-Collab) <sub>&#64;FDSL-Collab</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
 | 103 | [Igildo Soares Brito](https://github.com/Gio030393) <sub>&#64;Gio030393</sub> | **0** | 4 | <sub>dili,timor-leste</sub> |
 | 104 | [Inacio da Costa Ximenes](https://github.com/inacioximenes2022) <sub>&#64;inacioximenes2022</sub> | **0** | 4 | <sub>Dili/Timor-Leste</sub> |
-| 105 | [Rivaldo Pedro Assis de Deus](https://github.com/Rival130) <sub>&#64;Rival130</sub> | **0** | 4 | <sub>Timor-Leste, Dili, Dom-Aleixo,…</sub> |
-| 106 | [Makerek](https://github.com/Samthreemakerek) <sub>&#64;Samthreemakerek</sub> | **0** | 4 | <sub>East Timor</sub> |
-| 107 | [Abrao Glorito DC](https://github.com/abraog) <sub>&#64;abraog</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
-| 108 | [Adriano Elu](https://github.com/AdrianoBlog038) <sub>&#64;AdrianoBlog038</sub> | **0** | 3 | <sub>Dili,Timor-Leste</sub> |
-| 109 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **0** | 3 | <sub>Dili Timor Leste</sub> |
-| 110 | [David Gomes de Araujo](https://github.com/davidgomesdearaujo25) <sub>&#64;davidgomesdearaujo25</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
-| 111 | [Gio](https://github.com/giobelo) <sub>&#64;giobelo</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
-| 112 | [Horacio Abilio](https://github.com/horacioabilio) <sub>&#64;horacioabilio</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
-| 113 | [Joao Correia Freitas](https://github.com/joaocf87510) <sub>&#64;joaocf87510</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
-| 114 | [mundosbarreto](https://github.com/mundosbarreto) <sub>&#64;mundosbarreto</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
+| 105 | [mundosbarreto](https://github.com/mundosbarreto) <sub>&#64;mundosbarreto</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 106 | [Rivaldo Pedro Assis de Deus](https://github.com/Rival130) <sub>&#64;Rival130</sub> | **0** | 4 | <sub>Timor-Leste, Dili, Dom-Aleixo,…</sub> |
+| 107 | [Makerek](https://github.com/Samthreemakerek) <sub>&#64;Samthreemakerek</sub> | **0** | 4 | <sub>East Timor</sub> |
+| 108 | [Abrao Glorito DC](https://github.com/abraog) <sub>&#64;abraog</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
+| 109 | [Adriano Elu](https://github.com/AdrianoBlog038) <sub>&#64;AdrianoBlog038</sub> | **0** | 3 | <sub>Dili,Timor-Leste</sub> |
+| 110 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **0** | 3 | <sub>Dili Timor Leste</sub> |
+| 111 | [David Gomes de Araujo](https://github.com/davidgomesdearaujo25) <sub>&#64;davidgomesdearaujo25</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
+| 112 | [Gio](https://github.com/giobelo) <sub>&#64;giobelo</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
+| 113 | [Horacio Abilio](https://github.com/horacioabilio) <sub>&#64;horacioabilio</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
+| 114 | [Joao Correia Freitas](https://github.com/joaocf87510) <sub>&#64;joaocf87510</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
 | 115 | [Welca Aman](https://github.com/welcaaman) <sub>&#64;welcaaman</sub> | **0** | 3 | <sub>Kaikoli, Dili, Timor-Leste</sub> |
 | 116 | [Marcos Ximenes](https://github.com/ximenes-oss) <sub>&#64;ximenes-oss</sub> | **0** | 3 | <sub>Dili Timor-Leste</sub> |
 | 117 | [Aquelino](https://github.com/aquelino-netizen) <sub>&#64;aquelino-netizen</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
