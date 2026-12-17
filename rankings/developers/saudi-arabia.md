@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,50 +382,50 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NawafSwe"><b>Nawaf Alsharqi</b></a><br><sub>&#64;NawafSwe</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">96</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangci"><b>orangci</b></a><br><sub>&#64;orangci</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">7</td>
+<td><sub>Riyadh, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">52</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangci"><b>orangci</b></a><br><sub>&#64;orangci</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">7</td>
-<td><sub>Riyadh, Saudi Arabia</sub></td>
-</tr>
-<tr>
 <td align="right">55</td>
-<td><a href="https://github.com/OmerAlfiel"><img src="https://avatars.githubusercontent.com/u/174686802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmerAlfiel"><b>omer ahmed</b></a><br><sub>&#64;OmerAlfiel</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">41</td>
-<td><sub>KSA</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/natbusa"><img src="https://avatars.githubusercontent.com/u/634995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natbusa"><b>Nate Busa</b></a><br><sub>&#64;natbusa</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">128</td>
 <td><sub>Neom, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/yazeed44"><img src="https://avatars.githubusercontent.com/u/5549281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yazeed44"><b>Yazeed Almuqwishi</b></a><br><sub>&#64;yazeed44</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">48</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
+<td align="right">57</td>
+<td><a href="https://github.com/OmerAlfiel"><img src="https://avatars.githubusercontent.com/u/174686802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmerAlfiel"><b>omer ahmed</b></a><br><sub>&#64;OmerAlfiel</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">41</td>
+<td><sub>KSA</sub></td>
+</tr>
+<tr>
 <td align="right">58</td>
 <td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">230</td>
+<td align="right">234</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/Nullbyte0x"><img src="https://avatars.githubusercontent.com/u/31991857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nullbyte0x"><b>Ammar Jokhadar</b></a><br><sub>&#64;Nullbyte0x</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">5</td>
+<td><sub>Jeddah, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/Ali-Hassan-Ali"><img src="https://avatars.githubusercontent.com/u/69222334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Hassan-Ali"><b>Ali Hassan Ali</b></a><br><sub>&#64;Ali-Hassan-Ali</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">59</td>
 <td><sub>Riyadh, Kingdom of Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/Nullbyte0x"><img src="https://avatars.githubusercontent.com/u/31991857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nullbyte0x"><b>Ammar Jokhadar</b></a><br><sub>&#64;Nullbyte0x</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">5</td>
-<td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,742 attributed developers are tracked; the cutoff is 14 followers.
+- Organizations are excluded. 1,766 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

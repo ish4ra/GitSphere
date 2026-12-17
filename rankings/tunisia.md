@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
-<td align="right"><b>5,687</b></td>
+<td align="right"><b>5,694</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
-<td align="right"><b>4,042</b></td>
-<td align="right">161</td>
+<td align="right"><b>4,044</b></td>
+<td align="right">160</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
-<td align="right"><b>3,610</b></td>
+<td align="right"><b>3,611</b></td>
 <td align="right">235</td>
 <td>Rust</td>
 </tr>

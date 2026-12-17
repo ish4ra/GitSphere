@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 321</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,10 +768,10 @@
 | 134 | [Chia Carlyle](https://github.com/carlylechia) <sub>&#64;carlylechia</sub> | **41** | 81 | <sub>Douala, Cameroon</sub> |
 | 135 | [mbongoelvis](https://github.com/mbongoelvis) <sub>&#64;mbongoelvis</sub> | **41** | 80 | <sub>cameroon</sub> |
 | 136 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **41** | 67 | <sub>Dschang, Cameroon</sub> |
-| 137 | [Ndorrh Oswald Ebu](https://github.com/ndorrh) <sub>&#64;ndorrh</sub> | **41** | 63 | <sub>Douala, Cameroon</sub> |
-| 138 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **41** | 14 | <sub>Yaounde, Cameroon</sub> |
-| 139 | [Blaise Massa](https://github.com/massa-ngl) <sub>&#64;massa-ngl</sub> | **41** | 7 | <sub>Bamenda, Cameroon</sub> |
-| 140 | [Menekam Kenmogne Rudy](https://github.com/Rudy-Menekam) <sub>&#64;Rudy-Menekam</sub> | **40** | 107 | <sub>Yaounde, Cameroon</sub> |
+| 137 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **41** | 14 | <sub>Yaounde, Cameroon</sub> |
+| 138 | [Blaise Massa](https://github.com/massa-ngl) <sub>&#64;massa-ngl</sub> | **41** | 7 | <sub>Bamenda, Cameroon</sub> |
+| 139 | [Menekam Kenmogne Rudy](https://github.com/Rudy-Menekam) <sub>&#64;Rudy-Menekam</sub> | **40** | 107 | <sub>Yaounde, Cameroon</sub> |
+| 140 | [Ndorrh Oswald Ebu](https://github.com/ndorrh) <sub>&#64;ndorrh</sub> | **40** | 63 | <sub>Douala, Cameroon</sub> |
 | 141 | [Kemar](https://github.com/enzomarc) <sub>&#64;enzomarc</sub> | **40** | 33 | <sub>Yaoundé, Cameroon</sub> |
 | 142 | [BAHA Ephraïm](https://github.com/jeansamist) <sub>&#64;jeansamist</sub> | **39** | 98 | <sub>Cameroon</sub> |
 | 143 | [Kambang Sinclaire](https://github.com/KambangSinclaire) <sub>&#64;KambangSinclaire</sub> | **39** | 55 | <sub>Douala, Cameroon</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/molokai"><b>tomasr/molokai</b></a><br><sub>Molokai color scheme for Vim</sub></td>
 <td align="right"><b>3,618</b></td>
-<td align="right">1,625</td>
+<td align="right">1,623</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
-<td align="right"><b>3,465</b></td>
+<td align="right"><b>3,466</b></td>
 <td align="right">707</td>
 <td>Python</td>
 </tr>

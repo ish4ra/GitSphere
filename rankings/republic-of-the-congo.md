@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 815</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 815</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CG.json">JSON</a>
 
 </div>
 
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/BlackAngel242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlackAngel242/MyTeam"><b>BlackAngel242/MyTeam</b></a><br><sub>Tour de contrôle locale en pixel art pour surveiller et piloter ses équipes d&#39;agents d&#39;IA sous Herdr.</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/yahoo-fantasy-sport"><b>josuebrunel/yahoo-fantasy-sport</b></a> <sub>archived</sub><br><sub>Python Yahoo! Fantasy Sports</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/BlackAngel242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlackAngel242/MyTeam"><b>BlackAngel242/MyTeam</b></a><br><sub>Tour de contrôle locale en pixel art pour surveiller et piloter ses équipes d&#39;agents d&#39;IA sous Herdr.</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 37 | ████████ | 763 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
-| JavaScript | 14 | ███ | 194 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
+| JavaScript | 14 | ███ | 192 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
 | HTML | 12 | ██▋ | 109 | #48 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #34 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |

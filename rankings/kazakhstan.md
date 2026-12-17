@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/ru-test-assignments"><b>Hexlet/ru-test-assignments</b></a><br><sub>Тестовые задания для самостоятельного выполнения от разных it компаний</sub></td>
-<td align="right"><b>6,780</b></td>
+<td align="right"><b>6,779</b></td>
 <td align="right">947</td>
 <td>Rich Text Format</td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/asm"><b>0xAX/asm</b></a><br><sub>Learning assembly for Linux x86&#95;64</sub></td>
-<td align="right"><b>3,684</b></td>
-<td align="right">394</td>
+<td align="right"><b>3,686</b></td>
+<td align="right">393</td>
 <td>Shell</td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;993 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;992 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -255,52 +255,52 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/matteodevenuto"><img src="https://avatars.githubusercontent.com/u/64714586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteodevenuto"><b>Matteo De Venuto</b></a><br><sub>&#64;matteodevenuto</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">12</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/Vxsilisk"><img src="https://avatars.githubusercontent.com/u/80189928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vxsilisk"><b>Bless</b></a><br><sub>&#64;Vxsilisk</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/amsmc"><img src="https://avatars.githubusercontent.com/u/186783840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amsmc"><b>Amsz</b></a><br><sub>&#64;amsmc</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/KentinGuillemot"><img src="https://avatars.githubusercontent.com/u/145775190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentinGuillemot"><b>Kentin Guillemot</b></a><br><sub>&#64;KentinGuillemot</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>Paris, Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/MaximeDebarbat"><img src="https://avatars.githubusercontent.com/u/88197226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeDebarbat"><b>Maxime Debarbat</b></a><br><sub>&#64;MaximeDebarbat</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Novenine"><img src="https://avatars.githubusercontent.com/u/9090222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Novenine"><b>NΘVΣ</b></a><br><sub>&#64;Novenine</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/silvainfm"><img src="https://avatars.githubusercontent.com/u/61249160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvainfm"><b>François-Marie Brych</b></a><br><sub>&#64;silvainfm</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">38</td>
 <td><sub>Nashville &amp; Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/matteodevenuto"><img src="https://avatars.githubusercontent.com/u/64714586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteodevenuto"><b>Matteo De Venuto</b></a><br><sub>&#64;matteodevenuto</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">12</td>
+<td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

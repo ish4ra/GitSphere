@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -781,14 +781,14 @@
 | 147 | [Ackermann Yuriy](https://github.com/yackermann) <sub>&#64;yackermann</sub> | **190** | 79 | <sub>Aotearoa / NZ</sub> |
 | 148 | [Joseph Wynn](https://github.com/wildlyinaccurate) <sub>&#64;wildlyinaccurate</sub> | **190** | 78 | <sub>Ōtautahi</sub> |
 | 149 | [Anders Langlands](https://github.com/anderslanglands) <sub>&#64;anderslanglands</sub> | **187** | 90 | <sub>Wellington, New Zealand</sub> |
-| 150 | [John Gee](https://github.com/shadowspawn) <sub>&#64;shadowspawn</sub> | **185** | 18 | <sub>Dunedin, New Zealand</sub> |
-| 151 | [Karl von Randow](https://github.com/karlvr) <sub>&#64;karlvr</sub> | **184** | 209 | <sub>Auckland, New Zealand</sub> |
+| 150 | [Karl von Randow](https://github.com/karlvr) <sub>&#64;karlvr</sub> | **184** | 209 | <sub>Auckland, New Zealand</sub> |
+| 151 | [John Gee](https://github.com/shadowspawn) <sub>&#64;shadowspawn</sub> | **184** | 18 | <sub>Dunedin, New Zealand</sub> |
 | 152 | [Pourya](https://github.com/0xpourya) <sub>&#64;0xpourya</sub> | **181** | 39 | <sub>New Zealand</sub> |
 | 153 | [Ben](https://github.com/bscottnz) <sub>&#64;bscottnz</sub> | **181** | 22 | <sub>New Zealand</sub> |
 | 154 | [Hack the Clown](https://github.com/hacktheclown) <sub>&#64;hacktheclown</sub> | **181** | 4 | <sub>New Zealand</sub> |
 | 155 | [Ivan Vanderbyl](https://github.com/ivanvanderbyl) <sub>&#64;ivanvanderbyl</sub> | **179** | 271 | <sub>Queenstown, New Zealand</sub> |
 | 156 | [Brendon J. Brewer](https://github.com/eggplantbren) <sub>&#64;eggplantbren</sub> | **179** | 165 | <sub>Auckland, New Zealand</sub> |
-| 157 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **178** | 256 | <sub>Wellington, New Zealand</sub> |
+| 157 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **178** | 258 | <sub>Wellington, New Zealand</sub> |
 | 158 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **177** | 103 | <sub>Palmerston North, New Zealand</sub> |
 | 159 | [Aaron Pearce](https://github.com/aaronpearce) <sub>&#64;aaronpearce</sub> | **177** | 36 | <sub>Rotorua, New Zealand</sub> |
 | 160 | [Will Rossiter](https://github.com/wilr) <sub>&#64;wilr</sub> | **175** | 34 | <sub>New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,772 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 1,803 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

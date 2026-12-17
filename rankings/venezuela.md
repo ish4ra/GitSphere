@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
-<td align="right"><b>5,561</b></td>
+<td align="right"><b>5,560</b></td>
 <td align="right">710</td>
 <td>Vue</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 360</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>118,827</b></td>
+<td align="right"><b>118,831</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/EduardoPires"><img src="https://avatars.githubusercontent.com/u/5068797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduardoPires"><b>Eduardo Pires</b></a><br><sub>&#64;EduardoPires</sub></td>
-<td align="right"><b>4,101</b></td>
+<td align="right"><b>4,102</b></td>
 <td align="right">86</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -802,7 +802,7 @@
 | 168 | [Lorena GM](https://github.com/Lorenalgm) <sub>&#64;Lorenalgm</sub> | **1,424** | 131 | <sub>Brasil</sub> |
 | 169 | [Robson V. Leite](https://github.com/robsonvleite) <sub>&#64;robsonvleite</sub> | **1,413** | 9 | <sub>Brasil</sub> |
 | 170 | [Juliana Negreiros](https://github.com/juunegreiros) <sub>&#64;juunegreiros</sub> | **1,392** | 75 | <sub>Sorocaba, Brazil</sub> |
-| 171 | [Hisham Muhammad](https://github.com/hishamhm) <sub>&#64;hishamhm</sub> | **1,381** | 105 | <sub>Porto Alegre, Brazil</sub> |
+| 171 | [Hisham Muhammad](https://github.com/hishamhm) <sub>&#64;hishamhm</sub> | **1,382** | 105 | <sub>Porto Alegre, Brazil</sub> |
 | 172 | [Julio Arruda](https://github.com/julioarruda) <sub>&#64;julioarruda</sub> | **1,371** | 223 | <sub>São José dos Campos - SP</sub> |
 | 173 | [Jefferson Stachelski](https://github.com/jeffhsta) <sub>&#64;jeffhsta</sub> | **1,368** | 62 | <sub>Porto Alegre, Brazil</sub> |
 | 174 | [Ivan Seidel](https://github.com/ivanseidel) <sub>&#64;ivanseidel</sub> | **1,362** | 83 | <sub>São Caetano do Sul, SP - Brasil</sub> |
@@ -835,7 +835,7 @@
 | 201 | [Isadora Stangarlin](https://github.com/isadorastan) <sub>&#64;isadorastan</sub> | **1,231** | 46 | <sub>Rio Grande do Sul</sub> |
 | 202 | [José Malcher Jr.](https://github.com/josemalcher) <sub>&#64;josemalcher</sub> | **1,229** | 677 | <sub>Brazil</sub> |
 | 203 | [Oler](https://github.com/rodrigooler) <sub>&#64;rodrigooler</sub> | **1,225** | 235 | <sub>Remote, São Paulo</sub> |
-| 204 | [Felippe Regazio](https://github.com/felippe-regazio) <sub>&#64;felippe-regazio</sub> | **1,212** | 168 | <sub>São Paulo, Brasil</sub> |
+| 204 | [Felippe Regazio](https://github.com/felippe-regazio) <sub>&#64;felippe-regazio</sub> | **1,211** | 168 | <sub>São Paulo, Brasil</sub> |
 | 205 | [Cássio Botaro](https://github.com/cassiobotaro) <sub>&#64;cassiobotaro</sub> | **1,206** | 77 | <sub>São Paulo</sub> |
 | 206 | [Karol Attekita](https://github.com/Bullas) <sub>&#64;Bullas</sub> | **1,204** | 14 | <sub>Brasil</sub> |
 | 207 | [Renan JP](https://github.com/RenanJPaula) <sub>&#64;RenanJPaula</sub> | **1,202** | 55 | <sub>Brasil</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,187 attributed developers are tracked; the cutoff is 378 followers.
+- Organizations are excluded. 2,190 attributed developers are tracked; the cutoff is 378 followers.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,28 +60,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocumentServer"><b>ONLYOFFICE/DocumentServer</b></a><br><sub>ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and…</sub></td>
-<td align="right"><b>7,215</b></td>
-<td align="right">1,349</td>
+<td align="right"><b>7,220</b></td>
+<td align="right">1,348</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DesktopEditors"><b>ONLYOFFICE/DesktopEditors</b></a><br><sub>Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations…</sub></td>
-<td align="right"><b>5,931</b></td>
-<td align="right">598</td>
+<td align="right"><b>5,954</b></td>
+<td align="right">599</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/Adminator-admin-dashboard"><b>puikinsh/Adminator-admin-dashboard</b></a><br><sub>Adminator is easy to use and well design admin dashboard template with dark mode for web apps, websites, services and m…</sub></td>
-<td align="right"><b>4,707</b></td>
+<td align="right"><b>4,705</b></td>
 <td align="right">1,755</td>
-<td>HTML</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ChiliLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChiliLabs/CHIPageControl"><b>ChiliLabs/CHIPageControl</b></a><br><sub>A set of cool animated page controls written in Swift to replace boring UIPageControl. Mady by &#64;ChiliLabs - https://chi…</sub></td>
-<td align="right"><b>3,468</b></td>
+<td align="right"><b>3,467</b></td>
 <td align="right">261</td>
 <td>Swift</td>
 </tr>
@@ -728,33 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by HTML (15 repositories)</summary>
+<summary><b>23 languages</b> — led by HTML (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 15 | ████████ | 37k | #2 <a href="https://github.com/ColorlibHQ/gentelella">ColorlibHQ/gentelella</a> |
-| JavaScript | 13 | ██████▉ | 17k | #3 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
-| Python | 9 | ████▊ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
-| No language detected | 9 | ████▊ | 9.2k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
-| Shell | 8 | ████▎ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
-| PHP | 7 | ███▊ | 6.0k | #14 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
-| C++ | 6 | ███▎ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
-| Go | 6 | ███▎ | 3.1k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |
-| Swift | 5 | ██▋ | 4.7k | #9 <a href="https://github.com/ChiliLabs/CHIPageControl">ChiliLabs/CHIPageControl</a> |
-| C | 3 | █▋ | 5.3k | #13 <a href="https://github.com/tostercx/GTAO_Booster_PoC">tostercx/GTAO&#95;Booster&#95;PoC</a> |
-| C# | 3 | █▋ | 4.5k | #10 <a href="https://github.com/ONLYOFFICE/CommunityServer">ONLYOFFICE/CommunityServer</a> |
-| TypeScript | 3 | █▋ | 1.8k | #29 <a href="https://github.com/Marcisbee/radi">Marcisbee/radi</a> |
-| Java | 3 | █▋ | 1.5k | #38 <a href="https://github.com/attenzione/android-ColorPickerPreference">attenzione/android-ColorPickerPreference</a> |
-| Astro | 1 | ▌ | 46k | #1 <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
-| GDScript | 1 | ▌ | 1.7k | #16 <a href="https://github.com/nezvers/Godot-GameTemplate">nezvers/Godot-GameTemplate</a> |
-| Smarty | 1 | ▌ | 716 | #37 <a href="https://github.com/containerum/containerum">containerum/containerum</a> |
-| Ruby | 1 | ▌ | 569 | #48 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
-| PowerShell | 1 | ▌ | 453 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
-| Rust | 1 | ▌ | 444 | #54 <a href="https://github.com/bakape/shamichan">bakape/shamichan</a> |
-| Kotlin | 1 | ▌ | 407 | #60 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
-| Batchfile | 1 | ▌ | 388 | #64 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
-| Handlebars | 1 | ▌ | 338 | #70 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
-| Objective-C | 1 | ▌ | 299 | #79 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
+| HTML | 14 | ████████ | 32k | #2 <a href="https://github.com/ColorlibHQ/gentelella">ColorlibHQ/gentelella</a> |
+| JavaScript | 14 | ████████ | 22k | #3 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
+| Python | 9 | █████▏ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
+| No language detected | 9 | █████▏ | 9.3k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
+| Shell | 8 | ████▋ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
+| PHP | 7 | ████ | 6.0k | #14 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
+| C++ | 6 | ███▍ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
+| Go | 6 | ███▍ | 3.1k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |
+| Swift | 5 | ██▉ | 4.7k | #9 <a href="https://github.com/ChiliLabs/CHIPageControl">ChiliLabs/CHIPageControl</a> |
+| C | 3 | █▊ | 5.3k | #13 <a href="https://github.com/tostercx/GTAO_Booster_PoC">tostercx/GTAO&#95;Booster&#95;PoC</a> |
+| C# | 3 | █▊ | 4.5k | #10 <a href="https://github.com/ONLYOFFICE/CommunityServer">ONLYOFFICE/CommunityServer</a> |
+| TypeScript | 3 | █▊ | 1.8k | #29 <a href="https://github.com/Marcisbee/radi">Marcisbee/radi</a> |
+| Java | 3 | █▊ | 1.5k | #38 <a href="https://github.com/attenzione/android-ColorPickerPreference">attenzione/android-ColorPickerPreference</a> |
+| Astro | 1 | ▋ | 46k | #1 <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
+| GDScript | 1 | ▋ | 1.7k | #16 <a href="https://github.com/nezvers/Godot-GameTemplate">nezvers/Godot-GameTemplate</a> |
+| Smarty | 1 | ▋ | 716 | #37 <a href="https://github.com/containerum/containerum">containerum/containerum</a> |
+| Ruby | 1 | ▋ | 569 | #48 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
+| PowerShell | 1 | ▋ | 453 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
+| Rust | 1 | ▋ | 444 | #54 <a href="https://github.com/bakape/shamichan">bakape/shamichan</a> |
+| Kotlin | 1 | ▋ | 407 | #60 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
+| Batchfile | 1 | ▋ | 388 | #64 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
+| Handlebars | 1 | ▋ | 338 | #70 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
+| Objective-C | 1 | ▋ | 299 | #79 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
 
 </details>
 

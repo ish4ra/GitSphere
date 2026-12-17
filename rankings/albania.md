@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/reanimate"><b>NiazMorshed2007/reanimate</b></a><br><sub>A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.</sub></td>
-<td align="right"><b>3,880</b></td>
-<td align="right">397</td>
+<td align="right"><b>4,035</b></td>
+<td align="right">408</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 18 | ████████ | 3.7k | #5 <a href="https://github.com/klendi/react-top-loading-bar">klendi/react-top-loading-bar</a> |
-| JavaScript | 17 | ███████▌ | 5.5k | #2 <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> |
+| JavaScript | 17 | ███████▌ | 5.6k | #2 <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> |
 | Python | 15 | ██████▋ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▋ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |

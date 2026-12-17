@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
 <td align="right"><b>4,522</b></td>
-<td align="right">883</td>
+<td align="right">890</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 152 in round 1.
+- **Location discovery:** term 2 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

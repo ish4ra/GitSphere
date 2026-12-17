@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>thedaviddias/Front-End-Checklist</b></a><br><sub>🗂 The essential checklist for modern web development, for humans and AI agents</sub></td>
-<td align="right"><b>75,013</b></td>
-<td align="right">6,770</td>
+<td align="right"><b>75,036</b></td>
+<td align="right">6,768</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
-<td align="right"><b>70,235</b></td>
-<td align="right">4,488</td>
+<td align="right"><b>70,324</b></td>
+<td align="right">4,494</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tobi/qmd"><b>tobi/qmd</b></a><br><sub>mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while…</sub></td>
-<td align="right"><b>32,050</b></td>
-<td align="right">2,027</td>
+<td align="right"><b>32,108</b></td>
+<td align="right">2,029</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/CamDavidsonPilon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers"><b>CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers</b></a><br><sub>aka &quot;Bayesian Methods for Hackers&quot;: An introduction to Bayesian methods + probabilistic programming with a computation/…</sub></td>
-<td align="right"><b>28,222</b></td>
-<td align="right">7,900</td>
+<td align="right"><b>28,226</b></td>
+<td align="right">7,899</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/mitt"><b>developit/mitt</b></a><br><sub>🥊 Tiny 200 byte functional event emitter / pubsub.</sub></td>
-<td align="right"><b>11,906</b></td>
+<td align="right"><b>11,904</b></td>
 <td align="right">496</td>
 <td>TypeScript</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/dgryski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgryski/go-perfbook"><b>dgryski/go-perfbook</b></a><br><sub>Thoughts on Go performance optimization</sub></td>
-<td align="right"><b>10,895</b></td>
+<td align="right"><b>10,894</b></td>
 <td align="right">597</td>
 <td>—</td>
 </tr>
@@ -683,36 +683,36 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/ethers-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ethers-io/ethers.js"><b>ethers-io/ethers.js</b></a><br><sub>Complete Ethereum library and wallet implementation in JavaScript.</sub></td>
-<td align="right"><b>8,729</b></td>
+<td align="right"><b>8,730</b></td>
 <td align="right">2,161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/rematch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rematch/rematch"><b>rematch/rematch</b></a> <sub>archived</sub><br><sub>The Redux Framework</sub></td>
-<td align="right"><b>8,383</b></td>
-<td align="right">408</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/dickwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dickwu/apple-design-skill"><b>dickwu/apple-design-skill</b></a><br><sub>Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible…</sub></td>
+<td align="right"><b>8,660</b></td>
+<td align="right">651</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/rematch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rematch/rematch"><b>rematch/rematch</b></a> <sub>archived</sub><br><sub>The Redux Framework</sub></td>
+<td align="right"><b>8,380</b></td>
+<td align="right">407</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/lmcinnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmcinnes/umap"><b>lmcinnes/umap</b></a><br><sub>Uniform Manifold Approximation and Projection</sub></td>
 <td align="right"><b>8,355</b></td>
 <td align="right">908</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/microbundle"><b>developit/microbundle</b></a><br><sub>📦 Zero-configuration bundler for tiny modules.</sub></td>
-<td align="right"><b>8,305</b></td>
-<td align="right">361</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/dickwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dickwu/apple-design-skill"><b>dickwu/apple-design-skill</b></a><br><sub>Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible…</sub></td>
-<td align="right"><b>8,236</b></td>
-<td align="right">614</td>
+<td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/microbundle"><b>developit/microbundle</b></a><br><sub>📦 Zero-configuration bundler for tiny modules.</sub></td>
+<td align="right"><b>8,217</b></td>
+<td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 19 | ████████ | 297k | #10 <a href="https://github.com/tobi/qmd">tobi/qmd</a> |
-| JavaScript | 17 | ███████▏ | 348k | #3 <a href="https://github.com/gorhill/uBlock">gorhill/uBlock</a> |
+| JavaScript | 17 | ███████▏ | 349k | #3 <a href="https://github.com/gorhill/uBlock">gorhill/uBlock</a> |
 | Python | 14 | █████▉ | 254k | #5 <a href="https://github.com/ziishaned/learn-regex">ziishaned/learn-regex</a> |
 | Go | 9 | ███▊ | 180k | #8 <a href="https://github.com/tailscale/tailscale">tailscale/tailscale</a> |
 | No language detected | 9 | ███▊ | 180k | #7 <a href="https://github.com/k88hudson/git-flight-rules">k88hudson/git-flight-rules</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8,187 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 8,187 stars; 150 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,43 +25,43 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,710</b></td>
+<td align="right"><b>8,716</b></td>
 <td align="right">563</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/InukaAsith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InukaAsith/TwinDesk"><b>InukaAsith/TwinDesk</b></a><br><sub>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notificat…</sub></td>
-<td align="right"><b>6,412</b></td>
-<td align="right">556</td>
+<td align="right"><b>6,665</b></td>
+<td align="right">586</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lakinduakash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakinduakash/linux-wifi-hotspot"><b>lakinduakash/linux-wifi-hotspot</b></a><br><sub>Feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface. It is also able to crea…</sub></td>
-<td align="right"><b>4,480</b></td>
-<td align="right">400</td>
+<td align="right"><b>4,484</b></td>
+<td align="right">402</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,237</b></td>
-<td align="right">131</td>
+<td align="right"><b>4,275</b></td>
+<td align="right">134</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,696</b></td>
-<td align="right">405</td>
+<td align="right"><b>3,734</b></td>
+<td align="right">380</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
 <td align="right"><b>3,485</b></td>
-<td align="right">673</td>
+<td align="right">672</td>
 <td>—</td>
 </tr>
 <tr>
@@ -732,14 +732,14 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 28 | ████████ | 23k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
+| JavaScript | 28 | ████████ | 24k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
 | Python | 14 | ████ | 8.3k | #12 <a href="https://github.com/mmz-001/knowledge_gpt">mmz-001/knowledge&#95;gpt</a> |
 | TypeScript | 8 | ██▎ | 7.3k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
 | No language detected | 8 | ██▎ | 6.6k | #6 <a href="https://github.com/chanakaudaya/solution-architecture-patterns">chanakaudaya/solution-architecture-patt…</a> |
 | C# | 6 | █▊ | 2.0k | #39 <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller">theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</a> |
 | Shell | 4 | █▏ | 6.5k | #3 <a href="https://github.com/lakinduakash/linux-wifi-hotspot">lakinduakash/linux-wifi-hotspot</a> |
 | C | 3 | ▉ | 12k | #1 <a href="https://github.com/neutralinojs/neutralinojs">neutralinojs/neutralinojs</a> |
-| Kotlin | 3 | ▉ | 8.2k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
+| Kotlin | 3 | ▉ | 8.3k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
 | Swift | 3 | ▉ | 2.0k | #20 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
 | CSS | 3 | ▉ | 1.8k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | PHP | 3 | ▉ | 1.2k | #51 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |

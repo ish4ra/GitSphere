@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 321</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/graviraja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graviraja/MLOps-Basics"><b>graviraja/MLOps-Basics</b></a></td>
+<td align="right"><b>8,920</b></td>
+<td align="right">1,765</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/theskumar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theskumar/python-dotenv"><b>theskumar/python-dotenv</b></a><br><sub>Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications f…</sub></td>
 <td align="right"><b>8,920</b></td>
 <td align="right">649</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/graviraja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graviraja/MLOps-Basics"><b>graviraja/MLOps-Basics</b></a></td>
-<td align="right"><b>8,919</b></td>
-<td align="right">1,765</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -585,15 +585,15 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/amitshekhariitbhu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amitshekhariitbhu/Android-Debug-Database"><b>amitshekhariitbhu/Android-Debug-Database</b></a><br><sub>A library for debugging android databases and shared preferences - Make Debugging Great Again</sub></td>
-<td align="right"><b>8,719</b></td>
+<td align="right"><b>8,718</b></td>
 <td align="right">880</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/repowise-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/repowise-dev/repowise"><b>repowise-dev/repowise</b></a><br><sub>Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and pr…</sub></td>
-<td align="right"><b>8,602</b></td>
-<td align="right">1,183</td>
+<td align="right"><b>8,634</b></td>
+<td align="right">1,202</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hiteshchoudhary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary/chai-backend"><b>hiteshchoudhary/chai-backend</b></a><br><sub>A video series on chai aur code youtube channel</sub></td>
-<td align="right"><b>8,515</b></td>
+<td align="right"><b>8,518</b></td>
 <td align="right">1,256</td>
 <td>JavaScript</td>
 </tr>
@@ -620,22 +620,22 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ParthJadhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthJadhav/app-store-screenshots"><b>ParthJadhav/app-store-screenshots</b></a><br><sub>end to end app store screenshot creation using AI</sub></td>
-<td align="right"><b>8,274</b></td>
-<td align="right">586</td>
+<td align="right"><b>8,315</b></td>
+<td align="right">590</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/C-Sharp"><b>TheAlgorithms/C-Sharp</b></a><br><sub>All algorithms implemented in C#.</sub></td>
-<td align="right"><b>8,228</b></td>
-<td align="right">1,701</td>
+<td align="right"><b>8,227</b></td>
+<td align="right">1,702</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Acode-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acode-Foundation/Acode"><b>Acode-Foundation/Acode</b></a><br><sub>Acode - powerful text/code editor for android/ios</sub></td>
-<td align="right"><b>8,175</b></td>
-<td align="right">1,819</td>
+<td align="right"><b>8,224</b></td>
+<td align="right">1,831</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/collabnix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/collabnix/dockerlabs"><b>collabnix/dockerlabs</b></a><br><sub>Docker - Beginners &#124; Intermediate &#124; Advanced</sub></td>
-<td align="right"><b>8,036</b></td>
+<td align="right"><b>8,035</b></td>
 <td align="right">2,160</td>
 <td>JavaScript</td>
 </tr>
@@ -669,35 +669,35 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/InterceptSuite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InterceptSuite/ProxyBridge"><b>InterceptSuite/ProxyBridge</b></a><br><sub>Proxy Client to force proxy to any Windows, MacOS, Linux, Android &amp; iOS Application TCP and UDP traffic</sub></td>
-<td align="right"><b>7,770</b></td>
-<td align="right">491</td>
+<td align="right"><b>7,834</b></td>
+<td align="right">498</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/techiescamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techiescamp/kubernetes-learning-path"><b>techiescamp/kubernetes-learning-path</b></a><br><sub>A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)</sub></td>
+<td align="right"><b>7,706</b></td>
+<td align="right">1,016</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/0xInfection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInfection/Awesome-WAF"><b>0xInfection/Awesome-WAF</b></a><br><sub>Everything about Web Application Firewalls (WAFs) from a security eyelens! 🔥</sub></td>
 <td align="right"><b>7,705</b></td>
 <td align="right">1,170</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/techiescamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techiescamp/kubernetes-learning-path"><b>techiescamp/kubernetes-learning-path</b></a><br><sub>A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)</sub></td>
-<td align="right"><b>7,705</b></td>
-<td align="right">1,017</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">96</td>
 <td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/Docker-Zero-to-Hero"><b>iam-veeramalla/Docker-Zero-to-Hero</b></a><br><sub>Repo to learn Docker with examples. Contributions are most welcome.</sub></td>
-<td align="right"><b>7,590</b></td>
-<td align="right">14,751</td>
+<td align="right"><b>7,596</b></td>
+<td align="right">14,762</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/ApoorvSaxena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApoorvSaxena/lozad.js"><b>ApoorvSaxena/lozad.js</b></a><br><sub>🔥 Highly performant, light ~1kb and configurable lazy loader in pure JS with no dependencies for responsive images, if…</sub></td>
-<td align="right"><b>7,483</b></td>
+<td align="right"><b>7,482</b></td>
 <td align="right">433</td>
 <td>JavaScript</td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Kiranism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiranism/next-shadcn-dashboard-starter"><b>Kiranism/next-shadcn-dashboard-starter</b></a><br><sub>Free, open source, AI-first admin dashboard template built with Next.js 16, shadcn/ui, Tailwind CSS, and TypeScript. Pr…</sub></td>
-<td align="right"><b>7,384</b></td>
-<td align="right">1,646</td>
+<td align="right"><b>7,394</b></td>
+<td align="right">1,645</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Shell | 3 | █ | 33k | #41 <a href="https://github.com/ramitsurana/awesome-kubernetes">ramitsurana/awesome-kubernetes</a> |
 | C# | 3 | █ | 30k | #61 <a href="https://github.com/MathewSachin/Captura">MathewSachin/Captura</a> |
 | C++ | 2 | ▋ | 70k | #15 <a href="https://github.com/TheAlgorithms/C-Plus-Plus">TheAlgorithms/C-Plus-Plus</a> |
-| C | 2 | ▋ | 30k | #27 <a href="https://github.com/TheAlgorithms/C">TheAlgorithms/C</a> |
+| C | 2 | ▋ | 31k | #27 <a href="https://github.com/TheAlgorithms/C">TheAlgorithms/C</a> |
 | CSS | 2 | ▋ | 28k | #31 <a href="https://github.com/uvdesk/community-skeleton">uvdesk/community-skeleton</a> |
 | HTML | 2 | ▋ | 23k | #49 <a href="https://github.com/adityatelange/hugo-PaperMod">adityatelange/hugo-PaperMod</a> |
 | Jupyter Notebook | 2 | ▋ | 21k | #54 <a href="https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation">AkashSingh3031/The-Complete-FAANG-Prepa…</a> |

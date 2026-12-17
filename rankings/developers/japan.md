@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/kazuho"><img src="https://avatars.githubusercontent.com/u/41567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazuho"><b>Kazuho Oku</b></a><br><sub>&#64;kazuho</sub></td>
-<td align="right"><b>1,603</b></td>
+<td align="right"><b>1,604</b></td>
 <td align="right">167</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/itchyny"><img src="https://avatars.githubusercontent.com/u/375258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itchyny"><b>itchyny</b></a><br><sub>&#64;itchyny</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,264</b></td>
 <td align="right">264</td>
 <td><sub>Kyoto, Japan</sub></td>
 </tr>
@@ -909,7 +909,7 @@
 | 267 | [hasu&#64;tmk](https://github.com/tmk) <sub>&#64;tmk</sub> | **649** | 49 | <sub>Japan</sub> |
 | 268 | [Sutou Kouhei](https://github.com/kou) <sub>&#64;kou</sub> | **642** | 447 | <sub>Tokyo, Japan</sub> |
 | 269 | [hadashiA](https://github.com/hadashiA) <sub>&#64;hadashiA</sub> | **641** | 136 | <sub>Japan</sub> |
-| 270 | [uhyo](https://github.com/uhyo) <sub>&#64;uhyo</sub> | **637** | 231 | <sub>Tokyo</sub> |
+| 270 | [uhyo](https://github.com/uhyo) <sub>&#64;uhyo</sub> | **638** | 232 | <sub>Tokyo</sub> |
 | 271 | [lovyan03](https://github.com/lovyan03) <sub>&#64;lovyan03</sub> | **633** | 51 | <sub>Japan</sub> |
 | 272 | [Yusuke Yamamoto](https://github.com/yusuke) <sub>&#64;yusuke</sub> | **627** | 173 | <sub>Tokyo, Japan</sub> |
 | 273 | [CJ](https://github.com/cj1128) <sub>&#64;cj1128</sub> | **627** | 85 | <sub>Tokyo, Japan</sub> |

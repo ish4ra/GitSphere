@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,35 +46,35 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,460</b></td>
-<td align="right">433</td>
+<td align="right"><b>7,536</b></td>
+<td align="right">437</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
-<td align="right"><b>6,933</b></td>
-<td align="right">1,433</td>
+<td align="right"><b>6,938</b></td>
+<td align="right">1,432</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Aikoyori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos"><b>Aikoyori/ProgrammingVTuberLogos</b></a><br><sub>High-quality PNGs for logos I made for fun</sub></td>
-<td align="right"><b>6,244</b></td>
+<td align="right"><b>6,240</b></td>
 <td align="right">298</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,249</b></td>
-<td align="right">1,148</td>
+<td align="right"><b>5,256</b></td>
+<td align="right">1,150</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
-<td align="right"><b>3,903</b></td>
+<td align="right"><b>3,904</b></td>
 <td align="right">438</td>
 <td>TypeScript</td>
 </tr>
@@ -748,7 +748,7 @@
 | Rust | 3 | █▌ | 2.7k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
 | CSS | 2 | █ | 7.6k | #6 <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos">Aikoyori/ProgrammingVTuberLogos</a> |
 | Swift | 2 | █ | 3.9k | #17 <a href="https://github.com/os6/nospeaker">os6/nospeaker</a> |
-| Astro | 1 | ▌ | 5.2k | #7 <a href="https://github.com/satnaing/astro-paper">satnaing/astro-paper</a> |
+| Astro | 1 | ▌ | 5.3k | #7 <a href="https://github.com/satnaing/astro-paper">satnaing/astro-paper</a> |
 | Dockerfile | 1 | ▌ | 2.0k | #26 <a href="https://github.com/lukechilds/dockerpi">lukechilds/dockerpi</a> |
 | Game Maker Language | 1 | ▌ | 1.5k | #39 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |

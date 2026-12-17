@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/adamwathan"><img src="https://avatars.githubusercontent.com/u/4323180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamwathan"><b>Adam Wathan</b></a><br><sub>&#64;adamwathan</sub></td>
-<td align="right"><b>13,429</b></td>
+<td align="right"><b>13,431</b></td>
 <td align="right">178</td>
 <td><sub>Ontario, Canada</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/gorhill"><img src="https://avatars.githubusercontent.com/u/585534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorhill"><b>Raymond Hill</b></a><br><sub>&#64;gorhill</sub></td>
-<td align="right"><b>7,259</b></td>
+<td align="right"><b>7,260</b></td>
 <td align="right">28</td>
 <td><sub>Canada / Québec</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/tobi"><img src="https://avatars.githubusercontent.com/u/347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobi"><b>Tobias Lütke</b></a><br><sub>&#64;tobi</sub></td>
-<td align="right"><b>6,768</b></td>
+<td align="right"><b>6,769</b></td>
 <td align="right">139</td>
 <td><sub>Ottawa, Canada</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/dsherret"><img src="https://avatars.githubusercontent.com/u/1609021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsherret"><b>David Sherret</b></a><br><sub>&#64;dsherret</sub></td>
-<td align="right"><b>2,135</b></td>
+<td align="right"><b>2,136</b></td>
 <td align="right">186</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/StevenBlack"><img src="https://avatars.githubusercontent.com/u/80144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenBlack"><b>Steven Black</b></a><br><sub>&#64;StevenBlack</sub></td>
-<td align="right"><b>1,977</b></td>
+<td align="right"><b>1,978</b></td>
 <td align="right">261</td>
 <td><sub>Kingston, Ontario, Canada</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/vladikoff"><img src="https://avatars.githubusercontent.com/u/128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladikoff"><b>Vlad Filippov</b></a><br><sub>&#64;vladikoff</sub></td>
-<td align="right"><b>1,961</b></td>
+<td align="right"><b>1,962</b></td>
 <td align="right">491</td>
 <td><sub>Toronto</sub></td>
 </tr>
@@ -804,7 +804,7 @@
 | 170 | [Bruno Borges](https://github.com/brunoborges) <sub>&#64;brunoborges</sub> | **1,122** | 398 | <sub>Montreal, Canada</sub> |
 | 171 | [Dmitri Sotnikov](https://github.com/yogthos) <sub>&#64;yogthos</sub> | **1,121** | 309 | <sub>Toronto, Canada</sub> |
 | 172 | [bardiafa](https://github.com/barry-far) <sub>&#64;barry-far</sub> | **1,121** | 4 | <sub>Toronto, ON</sub> |
-| 173 | [Ben Vinegar](https://github.com/benvinegar) <sub>&#64;benvinegar</sub> | **1,113** | 49 | <sub>Toronto, Canada</sub> |
+| 173 | [Ben Vinegar](https://github.com/benvinegar) <sub>&#64;benvinegar</sub> | **1,112** | 49 | <sub>Toronto, Canada</sub> |
 | 174 | [MadddMaxxx](https://github.com/ZainJavaid) <sub>&#64;ZainJavaid</sub> | **1,110** | 54 | <sub>Toronto</sub> |
 | 175 | [Arvid Kahl](https://github.com/0xmurtimus) <sub>&#64;0xmurtimus</sub> | **1,107** | 41 | <sub>Ontario, Canada</sub> |
 | 176 | [Nanda Syahrasyad](https://github.com/nandanmen) <sub>&#64;nandanmen</sub> | **1,097** | 113 | <sub>Vancouver, BC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,930 attributed developers are tracked; the cutoff is 256 followers.
+- Organizations are excluded. 1,940 attributed developers are tracked; the cutoff is 256 followers.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

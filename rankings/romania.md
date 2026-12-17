@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,28 +81,28 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,865</b></td>
+<td align="right"><b>8,879</b></td>
 <td align="right">553</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/mishoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishoo/UglifyJS-old"><b>mishoo/UglifyJS-old</b></a><br><sub>JavaScript parser / mangler / compressor / beautifier library for NodeJS</sub></td>
-<td align="right"><b>7,796</b></td>
+<td align="right"><b>7,794</b></td>
 <td align="right">653</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
-<td align="right"><b>5,913</b></td>
-<td align="right">295</td>
+<td align="right"><b>5,963</b></td>
+<td align="right">298</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alin23/Lunar"><b>alin23/Lunar</b></a><br><sub>Intelligent adaptive brightness for your external monitors</sub></td>
-<td align="right"><b>5,747</b></td>
+<td align="right"><b>5,751</b></td>
 <td align="right">151</td>
 <td>Swift</td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/soketi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soketi/soketi"><b>soketi/soketi</b></a><br><sub>Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and resilient. 📣</sub></td>
 <td align="right"><b>5,638</b></td>
-<td align="right">363</td>
+<td align="right">362</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -124,28 +124,28 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/dramatiq"><b>Bogdanp/dramatiq</b></a><br><sub>A fast and reliable background task processing library for Python 3.</sub></td>
 <td align="right"><b>5,344</b></td>
-<td align="right">388</td>
+<td align="right">390</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,716</b></td>
+<td align="right"><b>4,720</b></td>
 <td align="right">188</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/percollate"><b>danburzo/percollate</b></a><br><sub>A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.</sub></td>
-<td align="right"><b>4,706</b></td>
+<td align="right"><b>4,705</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
-<td align="right"><b>4,491</b></td>
-<td align="right">1,107</td>
+<td align="right"><b>4,492</b></td>
+<td align="right">1,111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,15 +158,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>4,049</b></td>
-<td align="right">377</td>
+<td align="right"><b>4,097</b></td>
+<td align="right">382</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/micku7zu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micku7zu/vanilla-tilt.js"><b>micku7zu/vanilla-tilt.js</b></a><br><sub>A smooth 3D tilt javascript library.</sub></td>
-<td align="right"><b>4,012</b></td>
-<td align="right">182</td>
+<td align="right"><b>4,013</b></td>
+<td align="right">184</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/axnsan12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axnsan12/drf-yasg"><b>axnsan12/drf-yasg</b></a><br><sub>Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code.</sub></td>
-<td align="right"><b>3,548</b></td>
+<td align="right"><b>3,546</b></td>
 <td align="right">441</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 11 | ███▎ | 23k | #11 <a href="https://github.com/DavidHDev/canvas-ui">DavidHDev/canvas-ui</a> |
 | Java | 7 | ██▏ | 48k | #3 <a href="https://github.com/eugenp/tutorials">eugenp/tutorials</a> |
 | PHP | 7 | ██▏ | 20k | #8 <a href="https://github.com/serbanghita/Mobile-Detect">serbanghita/Mobile-Detect</a> |
-| No language detected | 6 | █▊ | 111k | #1 <a href="https://github.com/florinpop17/app-ideas">florinpop17/app-ideas</a> |
+| No language detected | 6 | █▊ | 112k | #1 <a href="https://github.com/florinpop17/app-ideas">florinpop17/app-ideas</a> |
 | C | 3 | ▉ | 37k | #4 <a href="https://github.com/valinet/ExplorerPatcher">valinet/ExplorerPatcher</a> |
 | Swift | 3 | ▉ | 8.6k | #12 <a href="https://github.com/alin23/Lunar">alin23/Lunar</a> |
 | PowerShell | 3 | ▉ | 4.0k | #41 <a href="https://github.com/ntdevlabs/nano11">ntdevlabs/nano11</a> |

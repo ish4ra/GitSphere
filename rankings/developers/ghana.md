@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,50 +346,50 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">163</td>
-<td><sub>KNUST - Kumasi, GHANA</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">26</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
+<td align="right">48</td>
+<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">163</td>
+<td><sub>KNUST - Kumasi, GHANA</sub></td>
+</tr>
+<tr>
 <td align="right">49</td>
-<td><a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimBadger"><b>Stephen Ansah Anim</b></a><br><sub>&#64;AnimBadger</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">57</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/helooselassie"><img src="https://avatars.githubusercontent.com/u/180268346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helooselassie"><b>Selassie Kwabla Heloo</b></a><br><sub>&#64;helooselassie</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">41</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/arkhurst"><img src="https://avatars.githubusercontent.com/u/42737537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkhurst"><b>Fiifi Foh Arkhurst Jr.</b></a><br><sub>&#64;arkhurst</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">36</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">50</td>
 <td><a href="https://github.com/lesliearkorful"><img src="https://avatars.githubusercontent.com/u/4087388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesliearkorful"><b>Leslie Arkorful</b></a><br><sub>&#64;lesliearkorful</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">31</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
+<td align="right">51</td>
+<td><a href="https://github.com/AnimBadger"><img src="https://avatars.githubusercontent.com/u/109007785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimBadger"><b>Stephen Ansah Anim</b></a><br><sub>&#64;AnimBadger</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">57</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/helooselassie"><img src="https://avatars.githubusercontent.com/u/180268346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helooselassie"><b>Selassie Kwabla Heloo</b></a><br><sub>&#64;helooselassie</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">41</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
 <td align="right">53</td>
 <td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">15</td>
 <td><sub>Accra Ghana</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/KwabenBerko"><img src="https://avatars.githubusercontent.com/u/13765161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KwabenBerko"><b>Kwabena Bio Berko</b></a><br><sub>&#64;KwabenBerko</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">46</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/aquashie14"><img src="https://avatars.githubusercontent.com/u/113648017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquashie14"><b>Ama D. Quashie</b></a><br><sub>&#64;aquashie14</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">28</td>
 <td><sub>Accra</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/KwabenBerko"><img src="https://avatars.githubusercontent.com/u/13765161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KwabenBerko"><b>Kwabena Bio Berko</b></a><br><sub>&#64;KwabenBerko</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">46</td>
+<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1081,7 +1081,7 @@
 | 439 | [Emmanuel Appiah](https://github.com/Appiah) <sub>&#64;Appiah</sub> | **46** | 148 | <sub>Accra, Ghana</sub> |
 | 440 | [Nicholas Osafo Adamu](https://github.com/nodamu) <sub>&#64;nodamu</sub> | **46** | 124 | <sub>Tema, Ghana</sub> |
 | 441 | [Amoako Heskey](https://github.com/Amoako419) <sub>&#64;Amoako419</sub> | **46** | 117 | <sub>Ghana</sub> |
-| 442 | [Seth Addo](https://github.com/seths10) <sub>&#64;seths10</sub> | **46** | 100 | <sub>Accra, Ghana</sub> |
+| 442 | [Seth Addo](https://github.com/seths10) <sub>&#64;seths10</sub> | **46** | 101 | <sub>Accra, Ghana</sub> |
 | 443 | [Tiboah](https://github.com/eeTiboah) <sub>&#64;eeTiboah</sub> | **46** | 66 | <sub>Accra, Ghana</sub> |
 | 444 | [Redeemer Ntumy](https://github.com/RedeemerNtumy) <sub>&#64;RedeemerNtumy</sub> | **46** | 55 | <sub>Ghana</sub> |
 | 445 | [yawoffeh](https://github.com/yawoffeh) <sub>&#64;yawoffeh</sub> | **46** | 52 | <sub>Accra Ghana</sub> |

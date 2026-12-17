@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jackmoore"><img src="https://avatars.githubusercontent.com/u/59797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackmoore"><b>Jack Moore</b></a><br><sub>&#64;jackmoore</sub></td>
-<td align="right"><b>1,901</b></td>
+<td align="right"><b>1,900</b></td>
 <td align="right">64</td>
 <td><sub>Florida, man</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/lukawarren"><img src="https://avatars.githubusercontent.com/u/24510135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukawarren"><b>Luka Warren</b></a><br><sub>&#64;lukawarren</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">16</td>
 <td><sub>Isle of Man</sub></td>
 </tr>

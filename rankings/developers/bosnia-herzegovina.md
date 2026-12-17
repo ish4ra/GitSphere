@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 263</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/jakovljevic-mladen"><img src="https://avatars.githubusercontent.com/u/28087049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakovljevic-mladen"><b>Mladen Jakovljević</b></a><br><sub>&#64;jakovljevic-mladen</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">17</td>
+<td><sub>Banjaluka, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/mannol"><img src="https://avatars.githubusercontent.com/u/13100554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mannol"><b>Eniz Vukovic</b></a><br><sub>&#64;mannol</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/eldin90"><img src="https://avatars.githubusercontent.com/u/13372409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldin90"><b>Eldin Turkić</b></a><br><sub>&#64;eldin90</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td><sub>Lukavac, Federation of Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/jakovljevic-mladen"><img src="https://avatars.githubusercontent.com/u/28087049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakovljevic-mladen"><b>Mladen Jakovljević</b></a><br><sub>&#64;jakovljevic-mladen</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">17</td>
-<td><sub>Banjaluka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

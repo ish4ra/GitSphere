@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/LakshanRukantha"><img src="https://avatars.githubusercontent.com/u/64830641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LakshanRukantha"><b>Lakshan Rukantha</b></a><br><sub>&#64;LakshanRukantha</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">91</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/keizer619"><img src="https://avatars.githubusercontent.com/u/2918812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keizer619"><b>Tharik Kanaka</b></a><br><sub>&#64;keizer619</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">170</td>
-<td><sub>Colombo, Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/hiranthaR"><img src="https://avatars.githubusercontent.com/u/27926576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiranthaR"><b>нιяαитнα</b></a><br><sub>&#64;hiranthaR</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">73</td>
 <td><sub>Colombo,Sri lanka</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/keizer619"><img src="https://avatars.githubusercontent.com/u/2918812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keizer619"><b>Tharik Kanaka</b></a><br><sub>&#64;keizer619</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">170</td>
+<td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,528</b></td>
-<td align="right">6,502</td>
+<td align="right"><b>17,555</b></td>
+<td align="right">6,506</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/vcard-personal-portfolio"><b>codewithsadee/vcard-personal-portfolio</b></a><br><sub>vCard is a fully responsive personal portfolio website, responsive for all devices.</sub></td>
-<td align="right"><b>8,188</b></td>
-<td align="right">4,509</td>
+<td align="right"><b>8,192</b></td>
+<td align="right">4,507</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/KernelSU-Next.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KernelSU-Next/KernelSU-Next"><b>KernelSU-Next/KernelSU-Next</b></a><br><sub>An advanced Kernel based root solution for Android</sub></td>
-<td align="right"><b>5,195</b></td>
-<td align="right">1,357</td>
+<td align="right"><b>5,226</b></td>
+<td align="right">1,371</td>
 <td>C</td>
 </tr>
 <tr>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,023</b></td>
-<td align="right">672</td>
+<td align="right"><b>4,028</b></td>
+<td align="right">673</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | JavaScript | 9 | ███▋ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
 | Kotlin | 7 | ██▊ | 13k | #9 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
-| Shell | 4 | █▋ | 6.7k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
+| Shell | 4 | █▋ | 6.8k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
 | CSS | 4 | █▋ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |

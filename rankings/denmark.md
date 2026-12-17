@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,28 +53,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/porsager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/porsager/postgres"><b>porsager/postgres</b></a><br><sub>Postgres.js - The Fastest full featured PostgreSQL client</sub></td>
-<td align="right"><b>8,773</b></td>
-<td align="right">418</td>
+<td align="right"><b>8,774</b></td>
+<td align="right">421</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/EntityComponentSystemSamples"><b>Unity-Technologies/EntityComponentSystemSamples</b></a></td>
-<td align="right"><b>8,232</b></td>
+<td align="right"><b>8,231</b></td>
 <td align="right">1,713</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyamiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyamiro/serpantinum"><b>ilyamiro/serpantinum</b></a><br><sub>A shell for wayland compositors</sub></td>
-<td align="right"><b>8,028</b></td>
-<td align="right">399</td>
+<td align="right"><b>8,070</b></td>
+<td align="right">404</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/elm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elm/compiler"><b>elm/compiler</b></a><br><sub>Compiler for Elm, a functional language for reliable webapps.</sub></td>
-<td align="right"><b>7,964</b></td>
+<td align="right"><b>7,965</b></td>
 <td align="right">690</td>
 <td>Haskell</td>
 </tr>
@@ -89,13 +89,13 @@
 <td align="right">10</td>
 <td><img src="https://github.com/andreasbm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreasbm/web-skills"><b>andreasbm/web-skills</b></a><br><sub>A visual overview of useful skills to learn as a web developer</sub></td>
 <td align="right"><b>7,692</b></td>
-<td align="right">732</td>
+<td align="right">730</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/webhooksite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webhooksite/webhook.site"><b>webhooksite/webhook.site</b></a><br><sub>⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.</sub></td>
-<td align="right"><b>6,834</b></td>
+<td align="right"><b>6,833</b></td>
 <td align="right">543</td>
 <td>JavaScript</td>
 </tr>
@@ -103,34 +103,34 @@
 <td align="right">12</td>
 <td><img src="https://github.com/adamgiebl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamgiebl/neumorphism"><b>adamgiebl/neumorphism</b></a><br><sub>🎉 Generate CSS for your Neumorphism designs</sub></td>
 <td align="right"><b>6,195</b></td>
-<td align="right">324</td>
+<td align="right">325</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/michenriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michenriksen/gitrob"><b>michenriksen/gitrob</b></a> <sub>archived</sub><br><sub>Reconnaissance tool for GitHub organizations</sub></td>
-<td align="right"><b>6,193</b></td>
+<td align="right"><b>6,194</b></td>
 <td align="right">838</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/michenriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michenriksen/aquatone"><b>michenriksen/aquatone</b></a> <sub>archived</sub><br><sub>A Tool for Domain Flyovers</sub></td>
-<td align="right"><b>5,959</b></td>
+<td align="right"><b>5,957</b></td>
 <td align="right">900</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/klauspost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klauspost/compress"><b>klauspost/compress</b></a><br><sub>Optimized Go Compression Packages</sub></td>
-<td align="right"><b>5,753</b></td>
-<td align="right">458</td>
+<td align="right"><b>5,758</b></td>
+<td align="right">460</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/thebuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebuilder/react-intersection-observer"><b>thebuilder/react-intersection-observer</b></a><br><sub>React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport.</sub></td>
-<td align="right"><b>5,540</b></td>
+<td align="right"><b>5,541</b></td>
 <td align="right">187</td>
 <td>TypeScript</td>
 </tr>
@@ -138,42 +138,42 @@
 <td align="right">17</td>
 <td><img src="https://github.com/umbraco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umbraco/Umbraco-CMS"><b>umbraco/Umbraco-CMS</b></a><br><sub>Umbraco is a free and open source .NET content management system helping you deliver delightful digital experiences.</sub></td>
 <td align="right"><b>5,314</b></td>
-<td align="right">2,965</td>
+<td align="right">2,962</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Baekalfen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baekalfen/PyBoy"><b>Baekalfen/PyBoy</b></a><br><sub>Game Boy emulator written in Python</sub></td>
-<td align="right"><b>5,246</b></td>
+<td align="right"><b>5,247</b></td>
 <td align="right">547</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/FPSSample"><b>Unity-Technologies/FPSSample</b></a><br><sub>A first person multiplayer shooter example project in Unity</sub></td>
-<td align="right"><b>5,141</b></td>
+<td align="right"><b>5,142</b></td>
 <td align="right">1,864</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Digital-Logic-Sim"><b>SebLague/Digital-Logic-Sim</b></a></td>
-<td align="right"><b>4,765</b></td>
+<td align="right"><b>4,767</b></td>
 <td align="right">590</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/23/resumable.js"><b>23/resumable.js</b></a><br><sub>A JavaScript library for providing multiple simultaneous, stable, fault-tolerant and resumable/restartable uploads via…</sub></td>
-<td align="right"><b>4,724</b></td>
-<td align="right">599</td>
+<td><img src="https://github.com/code-charity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-charity/youtube"><b>code-charity/youtube</b></a><br><sub>YouTube (Video) Browser-Extension. &#91;Top1 FOSS.&#93; Enrich your experience &amp; choice! 🧰Smart features📌set &amp; forget📌100s o…</sub></td>
+<td align="right"><b>4,727</b></td>
+<td align="right">1,064</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/code-charity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-charity/youtube"><b>code-charity/youtube</b></a><br><sub>YouTube (Video) Browser-Extension. &#91;Top1 FOSS.&#93; Enrich your experience &amp; choice! 🧰Smart features📌set &amp; forget📌100s o…</sub></td>
-<td align="right"><b>4,718</b></td>
-<td align="right">1,060</td>
+<td><img src="https://github.com/23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/23/resumable.js"><b>23/resumable.js</b></a><br><sub>A JavaScript library for providing multiple simultaneous, stable, fault-tolerant and resumable/restartable uploads via…</sub></td>
+<td align="right"><b>4,724</b></td>
+<td align="right">600</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -193,71 +193,71 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/cavi-au.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cavi-au/Consent-O-Matic"><b>cavi-au/Consent-O-Matic</b></a><br><sub>Browser extension that automatically fills out cookie popups based on your preferences</sub></td>
-<td align="right"><b>4,369</b></td>
+<td align="right"><b>4,370</b></td>
 <td align="right">228</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/firecow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firecow/gitlab-ci-local"><b>firecow/gitlab-ci-local</b></a><br><sub>Tired of pushing to test your .gitlab-ci.yml?</sub></td>
-<td align="right"><b>4,180</b></td>
+<td align="right"><b>4,186</b></td>
 <td align="right">225</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/luis-almeida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luis-almeida/unveil"><b>luis-almeida/unveil</b></a><br><sub>A very lightweight jQuery plugin to lazy load images</sub></td>
-<td align="right"><b>4,077</b></td>
-<td align="right">652</td>
+<td align="right"><b>4,076</b></td>
+<td align="right">651</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/electricitymaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/electricitymaps/electricitymaps-contrib"><b>electricitymaps/electricitymaps-contrib</b></a><br><sub>The open source repository for some of the Electricity Maps data parsers</sub></td>
-<td align="right"><b>4,058</b></td>
+<td align="right"><b>4,059</b></td>
 <td align="right">1,084</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/release-drafter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/release-drafter/release-drafter"><b>release-drafter/release-drafter</b></a><br><sub>Drafts your next release notes as pull requests are merged into master.</sub></td>
-<td align="right"><b>3,957</b></td>
-<td align="right">388</td>
+<td align="right"><b>3,958</b></td>
+<td align="right">390</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Ruben2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruben2776/PicView"><b>Ruben2776/PicView</b></a><br><sub>Fast, free and customizable picture viewer</sub></td>
-<td align="right"><b>3,924</b></td>
+<td align="right"><b>3,939</b></td>
 <td align="right">217</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ly4k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ly4k/Certipy"><b>ly4k/Certipy</b></a><br><sub>Tool for Active Directory Certificate Services enumeration and abuse</sub></td>
-<td align="right"><b>3,765</b></td>
-<td align="right">507</td>
+<td align="right"><b>3,768</b></td>
+<td align="right">509</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Siccity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siccity/xNode"><b>Siccity/xNode</b></a><br><sub>Unity Node Editor: Lets you view and edit node graphs inside Unity</sub></td>
-<td align="right"><b>3,752</b></td>
-<td align="right">624</td>
+<td align="right"><b>3,751</b></td>
+<td align="right">625</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/PostProcessing"><b>Unity-Technologies/PostProcessing</b></a> <sub>archived</sub><br><sub>Post Processing Stack</sub></td>
 <td align="right"><b>3,743</b></td>
-<td align="right">733</td>
+<td align="right">732</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ramokz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokz/phantom-camera"><b>ramokz/phantom-camera</b></a><br><sub>A Camera addon for Godot 4. Inspired by Cinemachine.</sub></td>
-<td align="right"><b>3,715</b></td>
-<td align="right">152</td>
+<td align="right"><b>3,720</b></td>
+<td align="right">154</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -270,22 +270,22 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/emilbaehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilbaehr/automatic-app-landing-page"><b>emilbaehr/automatic-app-landing-page</b></a><br><sub>A Jekyll theme for automatically generating and deploying landing page sites for mobile apps.</sub></td>
-<td align="right"><b>3,621</b></td>
-<td align="right">1,779</td>
+<td align="right"><b>3,620</b></td>
+<td align="right">1,777</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/mortennobel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mortennobel/cpp-cheatsheet"><b>mortennobel/cpp-cheatsheet</b></a><br><sub>Modern C++ Cheatsheet</sub></td>
-<td align="right"><b>3,579</b></td>
-<td align="right">722</td>
+<td align="right"><b>3,580</b></td>
+<td align="right">723</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mortbopet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mortbopet/Ripes"><b>mortbopet/Ripes</b></a><br><sub>A graphical processor simulator and assembly editor for the RISC-V ISA</sub></td>
-<td align="right"><b>3,544</b></td>
-<td align="right">394</td>
+<td align="right"><b>3,549</b></td>
+<td align="right">395</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | R | 2 | ▌ | 4.6k | #59 <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
 | HTML | 2 | ▌ | 4.1k | #73 <a href="https://github.com/MarcSkovMadsen/awesome-streamlit">MarcSkovMadsen/awesome-streamlit</a> |
 | Shell | 2 | ▌ | 4.1k | #76 <a href="https://github.com/andsens/homeshick">andsens/homeshick</a> |
-| QML | 1 | ▎ | 8.0k | #7 <a href="https://github.com/ilyamiro/serpantinum">ilyamiro/serpantinum</a> |
+| QML | 1 | ▎ | 8.1k | #7 <a href="https://github.com/ilyamiro/serpantinum">ilyamiro/serpantinum</a> |
 | GDScript | 1 | ▎ | 3.7k | #34 <a href="https://github.com/ramokz/phantom-camera">ramokz/phantom-camera</a> |
 | SCSS | 1 | ▎ | 3.6k | #36 <a href="https://github.com/emilbaehr/automatic-app-landing-page">emilbaehr/automatic-app-landing-page</a> |
 | Assembly | 1 | ▎ | 2.1k | #84 <a href="https://github.com/klauspost/reedsolomon">klauspost/reedsolomon</a> |

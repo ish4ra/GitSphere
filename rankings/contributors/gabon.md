@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 361</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 169</sub> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 361</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 172</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>169</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>172</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ggboykxz"><b>Mr. ROBOT</b></a><br><sub>&#64;Ggboykxz · 30 followers</sub></td>
+<td><a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ggboykxz"><b>Mr. ROBOT</b></a><br><sub>&#64;Ggboykxz · 31 followers</sub></td>
 <td align="right"><b>4,643</b></td>
 <td align="right">2,926</td>
 <td align="right">1,470</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–169
+### Ranks 101–172
 
 <details>
-<summary><b>Ranks 101–169</b></summary>
+<summary><b>Ranks 101–172</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1002,7 +1002,10 @@
 | 166 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **1** | 0 | 0 | 0 | 0 |
 | 167 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **1** | 0 | 0 | 0 | 0 |
 | 168 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1062,8 +1065,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 353 of 361 discovered developers (8 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 361 of 361 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

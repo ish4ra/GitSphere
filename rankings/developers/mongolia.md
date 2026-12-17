@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -812,14 +812,14 @@
 | 178 | [Тэмүүлэн Содном](https://github.com/temuulens) <sub>&#64;temuulens</sub> | **9** | 32 | <sub>Ulaanbaatar Mongolia</sub> |
 | 179 | [AnarErdene](https://github.com/anarerdene) <sub>&#64;anarerdene</sub> | **9** | 29 | <sub>Mongolia</sub> |
 | 180 | [Meeeeeeeeee](https://github.com/Mmeeer) <sub>&#64;Mmeeer</sub> | **9** | 19 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 181 | [Khantushig](https://github.com/khanka0511) <sub>&#64;khanka0511</sub> | **9** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 182 | [E.Bolorshagai](https://github.com/bolorshagai94) <sub>&#64;bolorshagai94</sub> | **9** | 13 | <sub>Mongolia Ulaanbaatar</sub> |
-| 183 | [Batmunkh Erdenesaikhan](https://github.com/Batmunkh) <sub>&#64;Batmunkh</sub> | **9** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 184 | [etuka](https://github.com/theTulgaa) <sub>&#64;theTulgaa</sub> | **9** | 2 | <sub>mongolia</sub> |
-| 185 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **8** | 34 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 186 | [Altangerel Ganbaatar](https://github.com/AltangerelG) <sub>&#64;AltangerelG</sub> | **8** | 25 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 187 | [Tuvshinbat Gansukh](https://github.com/tuvshinbatgeru) <sub>&#64;tuvshinbatgeru</sub> | **8** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 188 | [Tergel Enkhtur](https://github.com/TergelEnkhtur) <sub>&#64;TergelEnkhtur</sub> | **8** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 181 | [Tergel Enkhtur](https://github.com/TergelEnkhtur) <sub>&#64;TergelEnkhtur</sub> | **9** | 18 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 182 | [Khantushig](https://github.com/khanka0511) <sub>&#64;khanka0511</sub> | **9** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 183 | [E.Bolorshagai](https://github.com/bolorshagai94) <sub>&#64;bolorshagai94</sub> | **9** | 13 | <sub>Mongolia Ulaanbaatar</sub> |
+| 184 | [Batmunkh Erdenesaikhan](https://github.com/Batmunkh) <sub>&#64;Batmunkh</sub> | **9** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 185 | [etuka](https://github.com/theTulgaa) <sub>&#64;theTulgaa</sub> | **9** | 2 | <sub>mongolia</sub> |
+| 186 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **8** | 34 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 187 | [Altangerel Ganbaatar](https://github.com/AltangerelG) <sub>&#64;AltangerelG</sub> | **8** | 25 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 188 | [Tuvshinbat Gansukh](https://github.com/tuvshinbatgeru) <sub>&#64;tuvshinbatgeru</sub> | **8** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 189 | [nbilgee](https://github.com/nbilgee) <sub>&#64;nbilgee</sub> | **8** | 11 | <sub>mongolia</sub> |
 | 190 | [Сонин-Од](https://github.com/soninod) <sub>&#64;soninod</sub> | **8** | 9 | <sub>Mongolia</sub> |
 | 191 | [Bayasgalan .B](https://github.com/algorithm-developer) <sub>&#64;algorithm-developer</sub> | **8** | 7 | <sub>Mongolia</sub> |
@@ -1684,7 +1684,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,353 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 152 in round 1.
+- **Location discovery:** term 2 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

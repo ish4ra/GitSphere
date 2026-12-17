@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,698</b></td>
+<td align="right"><b>25,699</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/florent37"><img src="https://avatars.githubusercontent.com/u/5754972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florent37"><b>Florent CHAMPIGNY</b></a><br><sub>&#64;florent37</sub></td>
-<td align="right"><b>4,113</b></td>
+<td align="right"><b>4,114</b></td>
 <td align="right">129</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/emersion"><img src="https://avatars.githubusercontent.com/u/506932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emersion"><b>Simon Ser</b></a><br><sub>&#64;emersion</sub></td>
-<td align="right"><b>2,202</b></td>
+<td align="right"><b>2,203</b></td>
 <td align="right">283</td>
 <td><sub>France</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/mnapoli"><img src="https://avatars.githubusercontent.com/u/720328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnapoli"><b>Matthieu Napoli</b></a><br><sub>&#64;mnapoli</sub></td>
-<td align="right"><b>1,571</b></td>
+<td align="right"><b>1,572</b></td>
 <td align="right">238</td>
 <td><sub>Lyon, France</sub></td>
 </tr>
@@ -1031,9 +1031,9 @@
 | 389 | [Joseph Garrone](https://github.com/garronej) <sub>&#64;garronej</sub> | **473** | 272 | <sub>Paris, France</sub> |
 | 390 | [Nouamane Tazi](https://github.com/nmntz) <sub>&#64;nmntz</sub> | **472** | 80 | <sub>Paris, France</sub> |
 | 391 | [Simon Baslé](https://github.com/simonbasle) <sub>&#64;simonbasle</sub> | **471** | 54 | <sub>Nantes, France</sub> |
-| 392 | [Leon](https://github.com/leon196) <sub>&#64;leon196</sub> | **469** | 104 | <sub>Paris, France</sub> |
-| 393 | [Raphael Vallat](https://github.com/raphaelvallat) <sub>&#64;raphaelvallat</sub> | **469** | 15 | <sub>Lyon, France</sub> |
-| 394 | [Roman Yurchak](https://github.com/rth) <sub>&#64;rth</sub> | **468** | 179 | <sub>Paris, France</sub> |
+| 392 | [Roman Yurchak](https://github.com/rth) <sub>&#64;rth</sub> | **469** | 179 | <sub>Paris, France</sub> |
+| 393 | [Leon](https://github.com/leon196) <sub>&#64;leon196</sub> | **469** | 104 | <sub>Paris, France</sub> |
+| 394 | [Raphael Vallat](https://github.com/raphaelvallat) <sub>&#64;raphaelvallat</sub> | **469** | 15 | <sub>Lyon, France</sub> |
 | 395 | [Martin Bonnin](https://github.com/martinbonnin) <sub>&#64;martinbonnin</sub> | **468** | 40 | <sub>Paris, France</sub> |
 | 396 | [Martin Laxenaire](https://github.com/martinlaxenaire) <sub>&#64;martinlaxenaire</sub> | **468** | 15 | <sub>Lyon, France</sub> |
 | 397 | [Václav Volhejn](https://github.com/vvolhejn) <sub>&#64;vvolhejn</sub> | **467** | 59 | <sub>Paris</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,010 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,011 attributed developers are tracked; the cutoff is 218 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

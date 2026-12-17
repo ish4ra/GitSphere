@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 321</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
-<td align="right"><b>4,806</b></td>
-<td align="right">508</td>
+<td align="right"><b>4,810</b></td>
+<td align="right">506</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/dzeiocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzeiocom/lucide-astro"><b>dzeiocom/lucide-astro</b></a> <sub>archived</sub><br><sub>Astro library to get the Lucide.dev icons to the Astro Framework https://lucide-astro.dzeio.com</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">8</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/CodeBoy722.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeBoy722/MediaFacer"><b>CodeBoy722/MediaFacer</b></a><br><sub>An android library aimed at helping in the structured querying of the MediaStore to get media files in the simplest way…</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">24</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/dzeiocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzeiocom/lucide-astro"><b>dzeiocom/lucide-astro</b></a> <sub>archived</sub><br><sub>Astro library to get the Lucide.dev icons to the Astro Framework https://lucide-astro.dzeio.com</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">8</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>

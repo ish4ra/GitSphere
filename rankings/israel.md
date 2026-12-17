@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 311</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/meirwah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meirwah/awesome-workflow-engines"><b>meirwah/awesome-workflow-engines</b></a><br><sub>A curated list of awesome open source workflow engines</sub></td>
-<td align="right"><b>7,974</b></td>
-<td align="right">800</td>
+<td align="right"><b>7,973</b></td>
+<td align="right">801</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/filsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filsv/iOSDeviceSupport"><b>filsv/iOSDeviceSupport</b></a><br><sub>Xcode iPhoneOS (iOS) DeviceSupport files (6.0 - 17.0)</sub></td>
-<td align="right"><b>7,190</b></td>
+<td align="right"><b>7,191</b></td>
 <td align="right">941</td>
 <td>Shell</td>
 </tr>
@@ -235,35 +235,35 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/komodorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komodorio/helm-dashboard"><b>komodorio/helm-dashboard</b></a><br><sub>The missing UI for Helm - visualize your releases</sub></td>
-<td align="right"><b>5,872</b></td>
+<td align="right"><b>5,874</b></td>
 <td align="right">367</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/cli"><b>snyk/cli</b></a><br><sub>Snyk CLI scans and monitors your projects for security vulnerabilities.</sub></td>
-<td align="right"><b>5,726</b></td>
-<td align="right">701</td>
+<td align="right"><b>5,725</b></td>
+<td align="right">702</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/omriharel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omriharel/deej"><b>omriharel/deej</b></a><br><sub>Set app volumes with real sliders! deej is an Arduino &amp; Go project to let you build your own hardware mixer for Windows…</sub></td>
-<td align="right"><b>5,543</b></td>
-<td align="right">589</td>
+<td align="right"><b>5,544</b></td>
+<td align="right">588</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/may215.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/may215/awesome-termux-hacking"><b>may215/awesome-termux-hacking</b></a><br><sub>⚡️An awesome list of the best Termux hacking tools</sub></td>
-<td align="right"><b>5,007</b></td>
-<td align="right">384</td>
+<td align="right"><b>5,011</b></td>
+<td align="right">385</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ronreiter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronreiter/interactive-tutorials"><b>ronreiter/interactive-tutorials</b></a><br><sub>Interactive Tutorials</sub></td>
-<td align="right"><b>4,869</b></td>
+<td align="right"><b>4,872</b></td>
 <td align="right">2,885</td>
 <td>Python</td>
 </tr>
@@ -277,42 +277,42 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodejs-testing-best-practices"><b>goldbergyoni/nodejs-testing-best-practices</b></a><br><sub>Beyond the basics of Node.js testing. Including a super-comprehensive best practices list and an example app (April 202…</sub></td>
-<td align="right"><b>4,417</b></td>
+<td align="right"><b>4,418</b></td>
 <td align="right">303</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/ComfyUI-LTXVideo"><b>Lightricks/ComfyUI-LTXVideo</b></a><br><sub>LTX-Video Support for ComfyUI</sub></td>
-<td align="right"><b>4,323</b></td>
-<td align="right">531</td>
+<td align="right"><b>4,335</b></td>
+<td align="right">533</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/nodejs-cli-apps-best-practices"><b>lirantal/nodejs-cli-apps-best-practices</b></a><br><sub>The largest Node.js CLI Apps best practices list ✨</sub></td>
-<td align="right"><b>4,154</b></td>
-<td align="right">167</td>
+<td align="right"><b>4,152</b></td>
+<td align="right">165</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/dockly"><b>lirantal/dockly</b></a><br><sub>Immersive terminal interface for managing docker containers and services</sub></td>
-<td align="right"><b>4,040</b></td>
+<td align="right"><b>4,041</b></td>
 <td align="right">162</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Codium-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codium-ai/AlphaCodium"><b>Codium-ai/AlphaCodium</b></a><br><sub>Official implementation for the paper: &quot;Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering&quot;&quot;</sub></td>
-<td align="right"><b>3,967</b></td>
+<td align="right"><b>3,968</b></td>
 <td align="right">296</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/eldadru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eldadru/ksniff"><b>eldadru/ksniff</b></a><br><sub>Kubectl plugin to ease sniffing on kubernetes pods using tcpdump and wireshark</sub></td>
-<td align="right"><b>3,471</b></td>
+<td align="right"><b>3,470</b></td>
 <td align="right">214</td>
 <td>Go</td>
 </tr>

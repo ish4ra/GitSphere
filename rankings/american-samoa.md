@@ -500,30 +500,30 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedance-2.5-prompts"><b>velokey-ai/awesome-seedance-2.5-prompts</b></a><br><sub>🎬 Curated Seedance 2.5 video prompts with preview frames — auto-generated README, EN/中文</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/mannheim-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mannheim-network/spacex-api"><b>mannheim-network/spacex-api</b></a><br><sub>to provide Restful API for Spacex chain</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/agentbox-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agentbox-cloud/agentbox"><b>agentbox-cloud/agentbox</b></a><br><sub>AgentBox SDK — Enterprise AI Sandbox Tools</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedream-5.0-pro-prompts"><b>velokey-ai/awesome-seedream-5.0-pro-prompts</b></a><br><sub>🎨 Curated Seedream 5.0 Pro prompts with previews — auto-generated README, EN/中文</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedance-2.5-prompts"><b>velokey-ai/awesome-seedance-2.5-prompts</b></a><br><sub>🎬 Curated Seedance 2.5 video prompts with preview frames — auto-generated README, EN/中文</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
 | Java | 14 | ███▎ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
-| Python | 10 | ██▎ | 154 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| Python | 10 | ██▎ | 155 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
 | JavaScript | 8 | █▉ | 644 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | No language detected | 8 | █▉ | 48 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
 | Go | 4 | ▉ | 877 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |

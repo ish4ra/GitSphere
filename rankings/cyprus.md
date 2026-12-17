@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,43 +60,43 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or J…</sub></td>
-<td align="right"><b>8,779</b></td>
-<td align="right">1,406</td>
+<td align="right"><b>8,818</b></td>
+<td align="right">1,410</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver"><b>semver/semver</b></a><br><sub>Semantic Versioning Specification</sub></td>
-<td align="right"><b>7,892</b></td>
-<td align="right">787</td>
+<td align="right"><b>7,894</b></td>
+<td align="right">786</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,667</b></td>
-<td align="right">850</td>
+<td align="right"><b>4,673</b></td>
+<td align="right">846</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,614</b></td>
-<td align="right">466</td>
+<td align="right"><b>4,619</b></td>
+<td align="right">467</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,204</b></td>
+<td align="right"><b>4,206</b></td>
 <td align="right">221</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,658</b></td>
-<td align="right">263</td>
+<td align="right"><b>3,659</b></td>
+<td align="right">265</td>
 <td>Rust</td>
 </tr>
 <tr>

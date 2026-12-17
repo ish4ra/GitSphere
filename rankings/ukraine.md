@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mishakorzik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishakorzik/AllHackingTools"><b>mishakorzik/AllHackingTools</b></a><br><sub>All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.</sub></td>
-<td align="right"><b>6,673</b></td>
-<td align="right">1,075</td>
+<td align="right"><b>6,691</b></td>
+<td align="right">1,080</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Koloda"><b>Yalantis/Koloda</b></a><br><sub>KolodaView is a class designed to simplify the implementation of Tinder like cards on iOS.</sub></td>
-<td align="right"><b>5,383</b></td>
+<td align="right"><b>5,384</b></td>
 <td align="right">800</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Side-Menu.Android"><b>Yalantis/Side-Menu.Android</b></a><br><sub>Side menu with some categories to choose.</sub></td>
-<td align="right"><b>5,195</b></td>
+<td align="right"><b>5,197</b></td>
 <td align="right">1,472</td>
 <td>Java</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/CliWrap"><b>Tyrrrz/CliWrap</b></a><br><sub>Library for interacting with command-line interfaces</sub></td>
-<td align="right"><b>5,023</b></td>
+<td align="right"><b>5,026</b></td>
 <td align="right">290</td>
 <td>C#</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-apis"><b>APIs-guru/graphql-apis</b></a><br><sub>📜 A collective list of public GraphQL APIs</sub></td>
-<td align="right"><b>4,707</b></td>
+<td align="right"><b>4,706</b></td>
 <td align="right">351</td>
 <td>—</td>
 </tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/openapi-directory"><b>APIs-guru/openapi-directory</b></a><br><sub>🌐 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format</sub></td>
-<td align="right"><b>4,638</b></td>
-<td align="right">780</td>
+<td align="right"><b>4,639</b></td>
+<td align="right">782</td>
 <td>—</td>
 </tr>
 <tr>
@@ -298,43 +298,43 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Context-Menu.Android"><b>Yalantis/Context-Menu.Android</b></a><br><sub>You can easily add awesome animated context menu to your app.</sub></td>
-<td align="right"><b>3,813</b></td>
+<td align="right"><b>3,814</b></td>
 <td align="right">951</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/denji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denji/awesome-http-benchmark"><b>denji/awesome-http-benchmark</b></a><br><sub>HTTP(S) benchmark tools, testing/debugging, &amp; restAPI (RESTful)</sub></td>
-<td align="right"><b>3,798</b></td>
+<td align="right"><b>3,794</b></td>
 <td align="right">266</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeExplode"><b>Tyrrrz/YoutubeExplode</b></a><br><sub>Abstraction layer over YouTube&#39;s internal API</sub></td>
+<td align="right"><b>3,771</b></td>
+<td align="right">603</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/AChep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AChep/keyguard-app"><b>AChep/keyguard-app</b></a><br><sub>A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passke…</sub></td>
 <td align="right"><b>3,771</b></td>
 <td align="right">135</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeExplode"><b>Tyrrrz/YoutubeExplode</b></a><br><sub>Abstraction layer over YouTube&#39;s internal API</sub></td>
-<td align="right"><b>3,770</b></td>
-<td align="right">604</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/StarWars.iOS"><b>Yalantis/StarWars.iOS</b></a><br><sub>This component implements transition animation to crumble view-controller into tiny pieces.</sub></td>
-<td align="right"><b>3,755</b></td>
-<td align="right">355</td>
+<td align="right"><b>3,754</b></td>
+<td align="right">354</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/stfalcon-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stfalcon-studio/ChatKit"><b>stfalcon-studio/ChatKit</b></a><br><sub>Android library. Flexible components for chat UI implementation with flexible possibilities for styling, customizing an…</sub></td>
 <td align="right"><b>3,719</b></td>
-<td align="right">813</td>
+<td align="right">812</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/FoldingTabBar.iOS"><b>Yalantis/FoldingTabBar.iOS</b></a><br><sub>Folding Tab Bar and Tab Bar Controller</sub></td>
-<td align="right"><b>3,652</b></td>
-<td align="right">448</td>
-<td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><img src="https://github.com/RevenantX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RevenantX/LiteNetLib"><b>RevenantX/LiteNetLib</b></a><br><sub>Lite reliable UDP library for Mono and .NET</sub></td>
 <td align="right"><b>3,651</b></td>
 <td align="right">536</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/FoldingTabBar.iOS"><b>Yalantis/FoldingTabBar.iOS</b></a><br><sub>Folding Tab Bar and Tab Bar Controller</sub></td>
+<td align="right"><b>3,651</b></td>
+<td align="right">448</td>
+<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -744,7 +744,7 @@
 | Kotlin | 3 | █▍ | 10k | #40 <a href="https://github.com/Yalantis/Context-Menu.Android">Yalantis/Context-Menu.Android</a> |
 | Go | 2 | █ | 7.9k | #33 <a href="https://github.com/tucnak/telebot">tucnak/telebot</a> |
 | C | 1 | ▌ | 5.2k | #28 <a href="https://github.com/foobnix/LibreraReader">foobnix/LibreraReader</a> |
-| Objective-C | 1 | ▌ | 3.7k | #47 <a href="https://github.com/Yalantis/FoldingTabBar.iOS">Yalantis/FoldingTabBar.iOS</a> |
+| Objective-C | 1 | ▌ | 3.7k | #48 <a href="https://github.com/Yalantis/FoldingTabBar.iOS">Yalantis/FoldingTabBar.iOS</a> |
 | Rust | 1 | ▌ | 2.8k | #68 <a href="https://github.com/RazrFalcon/cargo-bloat">RazrFalcon/cargo-bloat</a> |
 | PHP | 1 | ▌ | 2.2k | #89 <a href="https://github.com/dedoc/scramble">dedoc/scramble</a> |
 | Ruby | 1 | ▌ | 2.2k | #91 <a href="https://github.com/galetahub/ckeditor">galetahub/ckeditor</a> |

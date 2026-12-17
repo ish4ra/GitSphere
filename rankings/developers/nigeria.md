@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -837,7 +837,7 @@
 | 203 | [ArkhAngelLifeJiggy](https://github.com/LifeJiggy) <sub>&#64;LifeJiggy</sub> | **197** | 830 | <sub>Nigeria</sub> |
 | 204 | [Qudus Giwa](https://github.com/qudusG) <sub>&#64;qudusG</sub> | **197** | 18 | <sub>Nigeria</sub> |
 | 205 | [Imran Abdulmalik](https://github.com/isoteriksoftware) <sub>&#64;isoteriksoftware</sub> | **196** | 130 | <sub>Kaduna Nigeria</sub> |
-| 206 | [Adamu Jethro](https://github.com/JayWebtech) <sub>&#64;JayWebtech</sub> | **195** | 199 | <sub>Nigeria</sub> |
+| 206 | [Adamu Jethro](https://github.com/JayWebtech) <sub>&#64;JayWebtech</sub> | **195** | 200 | <sub>Nigeria</sub> |
 | 207 | [Victor Alagwu](https://github.com/VictorAlagwu) <sub>&#64;VictorAlagwu</sub> | **195** | 58 | <sub>Lagos, Nigeria</sub> |
 | 208 | [Femi](https://github.com/femi0911) <sub>&#64;femi0911</sub> | **195** | 57 | <sub>Lagos-Nigeria</sub> |
 | 209 | [Adefemi Adeoye](https://github.com/opeolluwa) <sub>&#64;opeolluwa</sub> | **194** | 122 | <sub>Abeokuta, Nigeria</sub> |
@@ -849,11 +849,11 @@
 | 215 | [Mubarak Usman](https://github.com/mubarakumn) <sub>&#64;mubarakumn</sub> | **191** | 32 | <sub>Nigeria</sub> |
 | 216 | [Olalekan Bello](https://github.com/OlaOluwalekan) <sub>&#64;OlaOluwalekan</sub> | **191** | 25 | <sub>Lagos, Nigeria</sub> |
 | 217 | [Maugost (MG)](https://github.com/mtellect) <sub>&#64;mtellect</sub> | **190** | 159 | <sub>Nigeria</sub> |
-| 218 | [Temitope Douglas](https://github.com/TDgraph) <sub>&#64;TDgraph</sub> | **189** | 69 | <sub>Nigeria</sub> |
+| 218 | [Temitope Douglas](https://github.com/TDgraph) <sub>&#64;TDgraph</sub> | **190** | 69 | <sub>Nigeria</sub> |
 | 219 | [Bibiwei Pere](https://github.com/Bibiwei-Pere) <sub>&#64;Bibiwei-Pere</sub> | **189** | 49 | <sub>Bayelsa, Nigeria</sub> |
-| 220 | [Temitope Ogunleye](https://github.com/topeogunleye) <sub>&#64;topeogunleye</sub> | **188** | 217 | <sub>Lagos, Nigeria</sub> |
-| 221 | [Chukwuka Ryan Favour](https://github.com/ryanfavour4) <sub>&#64;ryanfavour4</sub> | **188** | 91 | <sub>Nigeria 🇳🇬</sub> |
-| 222 | [Vera Chioma Nkanmuo](https://github.com/chiomavera) <sub>&#64;chiomavera</sub> | **188** | 31 | <sub>Nigeria</sub> |
+| 220 | [Chukwuka Ryan Favour](https://github.com/ryanfavour4) <sub>&#64;ryanfavour4</sub> | **188** | 91 | <sub>Nigeria 🇳🇬</sub> |
+| 221 | [Vera Chioma Nkanmuo](https://github.com/chiomavera) <sub>&#64;chiomavera</sub> | **188** | 31 | <sub>Nigeria</sub> |
+| 222 | [Temitope Ogunleye](https://github.com/topeogunleye) <sub>&#64;topeogunleye</sub> | **187** | 217 | <sub>Lagos, Nigeria</sub> |
 | 223 | [bumie](https://github.com/bumie-e) <sub>&#64;bumie-e</sub> | **187** | 150 | <sub>Lagos, Nigeria</sub> |
 | 224 | [Ugochukwu Charles Akajiaku](https://github.com/Akajiaku11) <sub>&#64;Akajiaku11</sub> | **187** | 55 | <sub>Portharcourt,Rivers State, Nige…</sub> |
 | 225 | [Ikechukwu Victor Chukwunyerem](https://github.com/Vhytor) <sub>&#64;Vhytor</sub> | **187** | 31 | <sub>Lagos</sub> |
@@ -872,8 +872,8 @@
 | 238 | [Faoziyyah Daud](https://github.com/faozziyyah) <sub>&#64;faozziyyah</sub> | **182** | 35 | <sub>Sagamu, Nigeria</sub> |
 | 239 | [LimitlessChuks](https://github.com/LimitlessChuks) <sub>&#64;LimitlessChuks</sub> | **181** | 7 | <sub>Nigeria</sub> |
 | 240 | [Isaac John](https://github.com/InvesturOlusegun) <sub>&#64;InvesturOlusegun</sub> | **179** | 17 | <sub>Nigeria</sub> |
-| 241 | [Favour](https://github.com/lilpolymath) <sub>&#64;lilpolymath</sub> | **178** | 147 | <sub>Nigeria</sub> |
-| 242 | [Kingsley Victor](https://github.com/kingsley-einstein) <sub>&#64;kingsley-einstein</sub> | **177** | 205 | <sub>Lagos, Nigeria</sub> |
+| 241 | [Kingsley Victor](https://github.com/kingsley-einstein) <sub>&#64;kingsley-einstein</sub> | **178** | 205 | <sub>Lagos, Nigeria</sub> |
+| 242 | [Favour](https://github.com/lilpolymath) <sub>&#64;lilpolymath</sub> | **178** | 147 | <sub>Nigeria</sub> |
 | 243 | [Bami Ogunfemi](https://github.com/bamiogunfemi) <sub>&#64;bamiogunfemi</sub> | **177** | 81 | <sub>Lagos, Nigeria</sub> |
 | 244 | [Okubanjo Oluwafunsho](https://github.com/devfunsho) <sub>&#64;devfunsho</sub> | **176** | 1 | <sub>Lagos, Nigeria</sub> |
 | 245 | [Ngozi Uloka](https://github.com/Gifftybabe) <sub>&#64;Gifftybabe</sub> | **175** | 91 | <sub>Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,966 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,030 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1050,7 +1050,7 @@
 | 408 | [Saddambek](https://github.com/nsaddambek) <sub>&#64;nsaddambek</sub> | **10** | 0 | <sub>Kyrgyzstan</sub> |
 | 409 | [★★NURISLAM★★](https://github.com/NurislamToygonbaev) <sub>&#64;NurislamToygonbaev</sub> | **9** | 70 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 410 | [Erlan Kambarov](https://github.com/batyrbek0v) <sub>&#64;batyrbek0v</sub> | **9** | 42 | <sub>Kyrgyzstan &#124; Bishkek (GMT +06:0…</sub> |
-| 411 | [Elaman Nazarkulov](https://github.com/physcom) <sub>&#64;physcom</sub> | **9** | 40 | <sub>Bishkek/Kyrgyzstan</sub> |
+| 411 | [Elaman Nazarkulov](https://github.com/physcom) <sub>&#64;physcom</sub> | **9** | 42 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 412 | [Undefined-deve1oper](https://github.com/Undefined-deve1oper) <sub>&#64;Undefined-deve1oper</sub> | **9** | 40 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 413 | [Alex Ermashev](https://github.com/esase) <sub>&#64;esase</sub> | **9** | 39 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 414 | [Alier](https://github.com/AAlier) <sub>&#64;AAlier</sub> | **9** | 37 | <sub>Bishkek, Kyrgyzstan</sub> |

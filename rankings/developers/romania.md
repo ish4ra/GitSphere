@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,25 +737,25 @@
 | 103 | [Adrian Marin](https://github.com/adrianthedev) <sub>&#64;adrianthedev</sub> | **199** | 100 | <sub>Bucharest, Romania</sub> |
 | 104 | [Razvan Lung](https://github.com/long1eu) <sub>&#64;long1eu</sub> | **198** | 104 | <sub>România</sub> |
 | 105 | [Marius Stanca](https://github.com/wmariuss) <sub>&#64;wmariuss</sub> | **197** | 11 | <sub>Bucharest</sub> |
-| 106 | [Tiberiu Ichim](https://github.com/tiberiuichim) <sub>&#64;tiberiuichim</sub> | **196** | 149 | <sub>Romania</sub> |
-| 107 | [Hetmann W. Iohan](https://github.com/hetmann) <sub>&#64;hetmann</sub> | **195** | 71 | <sub>Cluj-Napoca, Romania</sub> |
+| 106 | [Hetmann W. Iohan](https://github.com/hetmann) <sub>&#64;hetmann</sub> | **195** | 71 | <sub>Cluj-Napoca, Romania</sub> |
+| 107 | [Tiberiu Ichim](https://github.com/tiberiuichim) <sub>&#64;tiberiuichim</sub> | **194** | 149 | <sub>Romania</sub> |
 | 108 | [Octavian Dima](https://github.com/wopss) <sub>&#64;wopss</sub> | **194** | 49 | <sub>Romania</sub> |
-| 109 | [Dragoș Tiselice](https://github.com/dragostis) <sub>&#64;dragostis</sub> | **193** | 42 | <sub>Timișoara</sub> |
-| 110 | [Todor Casian Nicolae](https://github.com/lighthousand) <sub>&#64;lighthousand</sub> | **193** | 12 | <sub>Romania</sub> |
+| 109 | [Todor Casian Nicolae](https://github.com/lighthousand) <sub>&#64;lighthousand</sub> | **194** | 12 | <sub>Romania</sub> |
+| 110 | [Dragoș Tiselice](https://github.com/dragostis) <sub>&#64;dragostis</sub> | **193** | 42 | <sub>Timișoara</sub> |
 | 111 | [Vlad Temian](https://github.com/vtemian) <sub>&#64;vtemian</sub> | **192** | 185 | <sub>Timisoara</sub> |
 | 112 | [Cosmin Popovici](https://github.com/cossssmin) <sub>&#64;cossssmin</sub> | **192** | 54 | <sub>Bucharest, Romania</sub> |
 | 113 | [Marius Ungureanu](https://github.com/Therzok) <sub>&#64;Therzok</sub> | **189** | 181 | <sub>Bucharest, Romania</sub> |
 | 114 | [Alex Grozav](https://github.com/alexgrozav) <sub>&#64;alexgrozav</sub> | **189** | 30 | <sub>Timisoara, Romania</sub> |
 | 115 | [Magda Miu](https://github.com/magdamiu) <sub>&#64;magdamiu</sub> | **188** | 44 | <sub>Bucharest, Romania</sub> |
-| 116 | [Bogdan Fometescu](https://github.com/BogdanMFometescu) <sub>&#64;BogdanMFometescu</sub> | **188** | 0 | <sub>Romania</sub> |
-| 117 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **185** | 68 | <sub>Brașov, Romania</sub> |
+| 116 | [Bogdan Fometescu](https://github.com/BogdanMFometescu) <sub>&#64;BogdanMFometescu</sub> | **187** | 0 | <sub>Romania</sub> |
+| 117 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **186** | 68 | <sub>Brașov, Romania</sub> |
 | 118 | [Marius Bancila](https://github.com/mariusbancila) <sub>&#64;mariusbancila</sub> | **184** | 20 | <sub>Romania</sub> |
-| 119 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **182** | 47 | <sub>Bucharest</sub> |
-| 120 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **181** | 47 | <sub>Iași, Romania</sub> |
+| 119 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **181** | 47 | <sub>Iași, Romania</sub> |
+| 120 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **180** | 47 | <sub>Bucharest</sub> |
 | 121 | [Mihaela Chiculita](https://github.com/MihaelaChicu) <sub>&#64;MihaelaChicu</sub> | **180** | 22 | <sub>Bucharest, Romania</sub> |
-| 122 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **179** | 58 | <sub>Romania</sub> |
-| 123 | [Theodora Cristea](https://github.com/Theodora-11) <sub>&#64;Theodora-11</sub> | **179** | 18 | <sub>Romania</sub> |
-| 124 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **178** | 73 | <sub>Sibiu, Romania</sub> |
+| 122 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **179** | 73 | <sub>Sibiu, Romania</sub> |
+| 123 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **179** | 58 | <sub>Romania</sub> |
+| 124 | [Theodora Cristea](https://github.com/Theodora-11) <sub>&#64;Theodora-11</sub> | **179** | 18 | <sub>Romania</sub> |
 | 125 | [Raiber Cristian](https://github.com/cristianraiber) <sub>&#64;cristianraiber</sub> | **178** | 3 | <sub>Bucharest, Romania</sub> |
 | 126 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **175** | 72 | <sub>Romania</sub> |
 | 127 | [AMIQ Consulting](https://github.com/amiq-consulting) <sub>&#64;amiq-consulting</sub> | **173** | 33 | <sub>Bucharest, Romania</sub> |
@@ -1670,9 +1670,9 @@
 | Cluj-Napoca | 93 | ██▎ | #3 <a href="https://github.com/vladmihalcea">&#64;vladmihalcea</a> |
 | Timisoara | 41 | █ | #67 <a href="https://github.com/danpdc">&#64;danpdc</a> |
 | Iasi | 40 | █ | #13 <a href="https://github.com/RomulusMirauta">&#64;RomulusMirauta</a> |
-| Sibiu | 18 | ▌ | #124 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
+| Sibiu | 18 | ▌ | #122 <a href="https://github.com/eliandoran">&#64;eliandoran</a> |
 | Brasov | 13 | ▍ | #28 <a href="https://github.com/dangeabunea">&#64;dangeabunea</a> |
-| Timișoara | 10 | ▎ | #109 <a href="https://github.com/dragostis">&#64;dragostis</a> |
+| Timișoara | 10 | ▎ | #110 <a href="https://github.com/dragostis">&#64;dragostis</a> |
 | Cluj | 9 | ▎ | #75 <a href="https://github.com/danburzo">&#64;danburzo</a> |
 | Iași | 7 | ▏ | #83 <a href="https://github.com/alinaduca">&#64;alinaduca</a> |
 | Oradea | 7 | ▏ | #228 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,813 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 1,846 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

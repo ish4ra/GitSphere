@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/MaterialDrawer"><b>mikepenz/MaterialDrawer</b></a><br><sub>The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.</sub></td>
 <td align="right"><b>11,647</b></td>
-<td align="right">2,006</td>
+<td align="right">2,005</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/vendurehq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vendurehq/vendure"><b>vendurehq/vendure</b></a><br><sub>Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL</sub></td>
-<td align="right"><b>8,645</b></td>
-<td align="right">1,583</td>
+<td align="right"><b>8,655</b></td>
+<td align="right">1,587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -151,15 +151,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/MrLesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrLesk/Backlog.md"><b>MrLesk/Backlog.md</b></a><br><sub>Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem</sub></td>
-<td align="right"><b>7,711</b></td>
-<td align="right">523</td>
+<td align="right"><b>7,750</b></td>
+<td align="right">524</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/webmozarts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmozarts/assert"><b>webmozarts/assert</b></a><br><sub>Assertions to validate method input/output with nice error messages.</sub></td>
-<td align="right"><b>7,637</b></td>
-<td align="right">171</td>
+<td align="right"><b>7,636</b></td>
+<td align="right">172</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/W4RH4WK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/W4RH4WK/Debloat-Windows-10"><b>W4RH4WK/Debloat-Windows-10</b></a> <sub>archived</sub><br><sub>A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps</sub></td>
-<td align="right"><b>6,129</b></td>
+<td align="right"><b>6,128</b></td>
 <td align="right">775</td>
 <td>PowerShell</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/win-acme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/win-acme/win-acme"><b>win-acme/win-acme</b></a><br><sub>Automate SSL/TLS certificates on Windows with ease</sub></td>
-<td align="right"><b>5,854</b></td>
+<td align="right"><b>5,855</b></td>
 <td align="right">869</td>
 <td>C#</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/Android-Iconics"><b>mikepenz/Android-Iconics</b></a><br><sub>Android-Iconics - Use any icon font, or vector (.svg) as drawable in your application.</sub></td>
-<td align="right"><b>5,273</b></td>
+<td align="right"><b>5,275</b></td>
 <td align="right">612</td>
 <td>Kotlin</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/kimai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimai/kimai"><b>kimai/kimai</b></a><br><sub>Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can m…</sub></td>
-<td align="right"><b>5,216</b></td>
-<td align="right">902</td>
+<td align="right"><b>5,217</b></td>
+<td align="right">903</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -277,8 +277,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/amantus-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantus-ai/vibetunnel"><b>amantus-ai/vibetunnel</b></a><br><sub>Turn any browser into your terminal &amp; command your agents on the go.</sub></td>
-<td align="right"><b>4,707</b></td>
-<td align="right">335</td>
+<td align="right"><b>4,710</b></td>
+<td align="right">333</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -291,22 +291,22 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Dav1dde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dav1dde/glad"><b>Dav1dde/glad</b></a><br><sub>Multi-Language Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specs.</sub></td>
-<td align="right"><b>4,643</b></td>
-<td align="right">515</td>
+<td align="right"><b>4,644</b></td>
+<td align="right">516</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/AboutLibraries"><b>mikepenz/AboutLibraries</b></a><br><sub>AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and p…</sub></td>
-<td align="right"><b>4,529</b></td>
+<td align="right"><b>4,531</b></td>
 <td align="right">619</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/earlyoom"><b>rfjakob/earlyoom</b></a><br><sub>earlyoom - Early OOM Daemon for Linux</sub></td>
-<td align="right"><b>4,441</b></td>
-<td align="right">218</td>
+<td align="right"><b>4,450</b></td>
+<td align="right">220</td>
 <td>C</td>
 </tr>
 <tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/lektor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lektor/lektor"><b>lektor/lektor</b></a><br><sub>The lektor static file content management system</sub></td>
-<td align="right"><b>3,953</b></td>
-<td align="right">325</td>
+<td align="right"><b>3,956</b></td>
+<td align="right">328</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -347,37 +347,37 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/mherrmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mherrmann/fbs"><b>mherrmann/fbs</b></a><br><sub>Create Python GUIs with Qt in minutes</sub></td>
-<td align="right"><b>3,920</b></td>
+<td align="right"><b>3,919</b></td>
 <td align="right">194</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/pimcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pimcore/pimcore"><b>pimcore/pimcore</b></a><br><sub>Core Framework for the Open Core Data &amp; Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS &amp; Digital Commerce)</sub></td>
-<td align="right"><b>3,899</b></td>
-<td align="right">1,507</td>
+<td align="right"><b>3,900</b></td>
+<td align="right">1,509</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/DavidXanatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidXanatos/TaskExplorer"><b>DavidXanatos/TaskExplorer</b></a><br><sub>Power full Task Manager for Windows and Linux</sub></td>
-<td align="right"><b>3,888</b></td>
+<td align="right"><b>3,889</b></td>
 <td align="right">305</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/FastAdapter"><b>mikepenz/FastAdapter</b></a> <sub>archived</sub><br><sub>The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction...</sub></td>
-<td align="right"><b>3,877</b></td>
-<td align="right">490</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/01mf02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01mf02/jaq"><b>01mf02/jaq</b></a><br><sub>A jq clone focussed on correctness, speed, and simplicity</sub></td>
+<td align="right"><b>3,880</b></td>
+<td align="right">136</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/01mf02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01mf02/jaq"><b>01mf02/jaq</b></a><br><sub>A jq clone focussed on correctness, speed, and simplicity</sub></td>
-<td align="right"><b>3,876</b></td>
-<td align="right">136</td>
-<td>Rust</td>
+<td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/FastAdapter"><b>mikepenz/FastAdapter</b></a> <sub>archived</sub><br><sub>The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction...</sub></td>
+<td align="right"><b>3,877</b></td>
+<td align="right">489</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">52</td>

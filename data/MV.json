@@ -5,7 +5,7 @@
 "country": {"code":"MV","name":"Maldives","slug":"maldives"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":43,"terms":68,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":46,"terms":68,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOG-LsGA","name":"seerr","nameWithOwner":"seerr-team/seerr","url":"https://github.com/seerr-team/seerr","description":"Open-source media request and discovery manager for Jellyfin, Plex, and Emby.","stars":13555,"forks":1186,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-03-09T09:18:22Z","pushedAt":"2026-12-17T14:10:35Z","archived":false,"owner":{"login":"seerr-team","name":"Seerr Team","type":"Organization","url":"https://github.com/seerr-team","location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOGKumxQ","name":"ImStudio","nameWithOwner":"Raais/ImStudio","url":"https://github.com/Raais/ImStudio","description":"GUI layout designer for Dear ImGui","stars":933,"forks":82,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2021-10-05T16:47:56Z","pushedAt":"2023-08-01T06:30:42Z","archived":false,"owner":{"login":"Raais","name":null,"type":"User","url":"https://github.com/Raais","location":"Malé, Maldives","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTQ4MjY2MQ==","name":"ThaanaText","nameWithOwner":"ajaaibu/ThaanaText","url":"https://github.com/ajaaibu/ThaanaText","description":"Sketch Plugin to generate thaana strings, paragraphs, articles","stars":7,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2014-05-06T05:50:24Z","pushedAt":"2014-05-06T06:01:01Z","archived":false,"owner":{"login":"ajaaibu","name":"Ahmed Ali","type":"User","url":"https://github.com/ajaaibu","location":"Maldives","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMzU2MjU2","name":"phearman","nameWithOwner":"inash/phearman","url":"https://github.com/inash/phearman","description":"PHP library for Gearman","stars":7,"forks":1,"primaryLanguage":"PHP","license":null,"createdAt":"2012-02-04T23:31:06Z","pushedAt":"2012-12-26T23:05:14Z","archived":false,"owner":{"login":"inash","name":"Inash Zubair","type":"User","url":"https://github.com/inash","location":"Male', Maldives","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "3cccdebf4cebb781",
-"updatedAt": "2026-12-17T15:38:53.049Z",
+"contentHash": "bcb1a1c78edaf929",
+"updatedAt": "2026-12-17T16:20:31.834Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T15:38:53.049Z"
+"generatedAt": "2026-12-17T16:20:31.834Z"
 }

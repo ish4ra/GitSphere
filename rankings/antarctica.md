@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,23 +45,23 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
+<td align="right"><b>6,150</b></td>
+<td align="right">316</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,140</b></td>
+<td align="right"><b>6,141</b></td>
 <td align="right">380</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">5</td>
-<td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>6,128</b></td>
-<td align="right">313</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>3,990</b></td>
-<td align="right">4,147</td>
+<td align="right"><b>4,010</b></td>
+<td align="right">4,176</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Shell | 13 | ████████ | 6.3k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
 | Python | 10 | ██████▏ | 4.0k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
 | Go | 9 | █████▌ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
-| TypeScript | 8 | ████▉ | 16k | #5 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
+| TypeScript | 8 | ████▉ | 16k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
 | C# | 8 | ████▉ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
 | JavaScript | 8 | ████▉ | 2.1k | #22 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern">TerraFirmaGreg-Team/Modpack-Modern</a> |
 | No language detected | 7 | ████▎ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |
@@ -743,7 +743,7 @@
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
 | Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Dockerfile | 4 | ██▌ | 972 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
-| Rust | 3 | █▉ | 6.4k | #4 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
+| Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 355 | #48 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |

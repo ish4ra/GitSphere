@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">19</td>
+<td align="right"><b>105</b></td>
+<td align="right">20</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | Python | 7 | ███ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ███ | 830 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | C++ | 3 | █▎ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Rust | 3 | █▎ | 320 | #26 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
+| Rust | 3 | █▎ | 321 | #26 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
 | Go | 3 | █▎ | 317 | #29 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | CSS | 3 | █▎ | 197 | #44 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C# | 2 | ▉ | 180 | #32 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,13 +747,13 @@
 | 113 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **28** | 177 | <sub>La Paz - Bolivia</sub> |
 | 114 | [LuisRocha](https://github.com/Luiss2080) <sub>&#64;Luiss2080</sub> | **28** | 82 | <sub>Santa Cruz - Bolivia</sub> |
 | 115 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **28** | 69 | <sub>La Paz (Bolivia)</sub> |
-| 116 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **28** | 58 | <sub>La Paz - Bolivia</sub> |
-| 117 | [Felix Daniel Coca Calvimontes](https://github.com/drkpkg) <sub>&#64;drkpkg</sub> | **28** | 50 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 118 | [Marco Antonio](https://github.com/51114u9) <sub>&#64;51114u9</sub> | **28** | 24 | <sub>Bolivia</sub> |
-| 119 | [Alexander Sanchez](https://github.com/AlexanderASH) <sub>&#64;AlexanderASH</sub> | **28** | 17 | <sub>Bolivia, Santa Cruz</sub> |
-| 120 | [Melany Ventura](https://github.com/ux-ventura) <sub>&#64;ux-ventura</sub> | **28** | 12 | <sub>Bolivia</sub> |
-| 121 | [Paolo Joaquin Pinto](https://github.com/paolojoaquinp) <sub>&#64;paolojoaquinp</sub> | **27** | 126 | <sub>La Paz, Bolivia</sub> |
-| 122 | [Kevin Vasquez B.](https://github.com/kevinvasquezb) <sub>&#64;kevinvasquezb</sub> | **27** | 59 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 116 | [Kevin Vasquez B.](https://github.com/kevinvasquezb) <sub>&#64;kevinvasquezb</sub> | **28** | 60 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 117 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **28** | 58 | <sub>La Paz - Bolivia</sub> |
+| 118 | [Felix Daniel Coca Calvimontes](https://github.com/drkpkg) <sub>&#64;drkpkg</sub> | **28** | 50 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 119 | [Marco Antonio](https://github.com/51114u9) <sub>&#64;51114u9</sub> | **28** | 24 | <sub>Bolivia</sub> |
+| 120 | [Alexander Sanchez](https://github.com/AlexanderASH) <sub>&#64;AlexanderASH</sub> | **28** | 17 | <sub>Bolivia, Santa Cruz</sub> |
+| 121 | [Melany Ventura](https://github.com/ux-ventura) <sub>&#64;ux-ventura</sub> | **28** | 12 | <sub>Bolivia</sub> |
+| 122 | [Paolo Joaquin Pinto](https://github.com/paolojoaquinp) <sub>&#64;paolojoaquinp</sub> | **27** | 126 | <sub>La Paz, Bolivia</sub> |
 | 123 | [Michael Zabala (Mike)](https://github.com/phreakphreak) <sub>&#64;phreakphreak</sub> | **27** | 53 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 124 | [Devnar](https://github.com/LuisCalleLazo) <sub>&#64;LuisCalleLazo</sub> | **27** | 44 | <sub>La Paz, Bolivia</sub> |
 | 125 | [Andres Huerta](https://github.com/Andres2310) <sub>&#64;Andres2310</sub> | **27** | 21 | <sub>La paz, Bolivia</sub> |

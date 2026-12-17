@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Macedonia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-14T08:49:10Z","2026-11-30T11:45:32Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2017-05-01T05:52:47Z","2022-02-14T08:49:09Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-01T05:52:46Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-30T11:45:32.161Z","stats":{"splits":29,"leaves":27,"pages":58}},
+"active": {"term":"Macedonia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-14T08:49:10Z","2026-11-30T11:45:32Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2017-05-01T05:52:47Z","2022-02-14T08:49:09Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-01T05:52:46Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-30T11:45:32.161Z","stats":{"splits":29,"leaves":27,"pages":64}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":106,"pages":77,"accounts":2580},
+"stats": {"requests":112,"pages":83,"accounts":2880},
 "updatedAt": "2026-11-30T11:45:32.161Z"
 }

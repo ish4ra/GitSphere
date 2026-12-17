@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/ggwave"><b>ggerganov/ggwave</b></a><br><sub>Tiny data-over-sound library</sub></td>
-<td align="right"><b>7,974</b></td>
-<td align="right">490</td>
+<td align="right"><b>7,985</b></td>
+<td align="right">491</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/spantaleev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy"><b>spantaleev/matrix-docker-ansible-deploy</b></a><br><sub>🐳 Matrix (An open network for secure, decentralized communication) server setup using Ansible and Docker</sub></td>
-<td align="right"><b>6,543</b></td>
-<td align="right">1,175</td>
+<td align="right"><b>6,542</b></td>
+<td align="right">1,173</td>
 <td>Jinja</td>
 </tr>
 <tr>
@@ -74,43 +74,43 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-bash-scripting"><b>bobbyiliev/introduction-to-bash-scripting</b></a><br><sub>Free Introduction to Bash Scripting eBook</sub></td>
-<td align="right"><b>6,410</b></td>
-<td align="right">675</td>
+<td align="right"><b>6,413</b></td>
+<td align="right">676</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide"><b>HackSoftware/Django-Styleguide</b></a><br><sub>Django styleguide used in HackSoft projects</sub></td>
-<td align="right"><b>6,325</b></td>
+<td align="right"><b>6,324</b></td>
 <td align="right">616</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/prelude"><b>bbatsov/prelude</b></a><br><sub>Prelude is an enhanced Emacs 29.1+ distribution that should make your experience with Emacs both more pleasant and more…</sub></td>
-<td align="right"><b>5,349</b></td>
+<td align="right"><b>5,350</b></td>
 <td align="right">1,857</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/NaughtyAttributes"><b>dbrizov/NaughtyAttributes</b></a><br><sub>Attribute Extensions for Unity</sub></td>
-<td align="right"><b>5,237</b></td>
+<td align="right"><b>5,232</b></td>
 <td align="right">504</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/vakata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vakata/jstree"><b>vakata/jstree</b></a><br><sub>jquery tree plugin</sub></td>
-<td align="right"><b>5,177</b></td>
-<td align="right">1,355</td>
+<td align="right"><b>5,174</b></td>
+<td align="right">1,354</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/radzenhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radzenhq/radzen-blazor"><b>radzenhq/radzen-blazor</b></a><br><sub>Radzen Blazor is the most sophisticated free UI component library for Blazor: 160+ native components including DataGrid…</sub></td>
 <td align="right"><b>4,398</b></td>
-<td align="right">965</td>
+<td align="right">968</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -137,22 +137,22 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
-<td align="right"><b>4,042</b></td>
-<td align="right">1,393</td>
+<td align="right"><b>4,041</b></td>
+<td align="right">1,392</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>4,012</b></td>
-<td align="right">873</td>
+<td align="right"><b>4,018</b></td>
+<td align="right">879</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,860</b></td>
-<td align="right">472</td>
+<td align="right"><b>3,863</b></td>
+<td align="right">473</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/microweber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/microweber/microweber"><b>microweber/microweber</b></a><br><sub>Drag and Drop Website Builder and CMS with E-commerce</sub></td>
-<td align="right"><b>3,444</b></td>
+<td align="right"><b>3,448</b></td>
 <td align="right">934</td>
 <td>HTML</td>
 </tr>

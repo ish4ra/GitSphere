@@ -775,8 +775,8 @@
 | 141 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 26 | <sub>St. Joseph, Barbados</sub> |
 | 142 | [Thomas Clarke](https://github.com/toonkii) <sub>&#64;toonkii</sub> | **0** | 24 | <sub>Barbados</sub> |
 | 143 | [Alicia A Harewood](https://github.com/theLitcyCoder) <sub>&#64;theLitcyCoder</sub> | **0** | 23 | <sub>Barbados</sub> |
-| 144 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **0** | 16 | <sub>Barbados</sub> |
-| 145 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 15 | <sub>Barbados</sub> |
+| 144 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 17 | <sub>Barbados</sub> |
+| 145 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **0** | 16 | <sub>Barbados</sub> |
 | 146 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **0** | 14 | <sub>Barbados</sub> |
 | 147 | [Damar](https://github.com/dreameromari) <sub>&#64;dreameromari</sub> | **0** | 14 | <sub>Barbados</sub> |
 | 148 | [Deron Barker](https://github.com/Ogdirdy) <sub>&#64;Ogdirdy</sub> | **0** | 14 | <sub>Barbados</sub> |

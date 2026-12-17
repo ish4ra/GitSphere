@@ -6,9 +6,9 @@
 "terms": {"count":161,"fingerprint":"161:151a06d9"},
 "termIndex": 5,
 "specIndex": 0,
-"active": {"term":"Myanmar","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-28T11:55:51.200Z","stats":{"splits":27,"leaves":26,"pages":65}},
+"active": {"term":"Myanmar","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-06T16:26:23Z","2026-11-28T11:55:51Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-12T20:56:54Z","2024-07-06T16:26:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-30T05:57:56Z","2022-02-12T20:56:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-30T05:57:55Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-28T11:55:51.200Z","stats":{"splits":30,"leaves":27,"pages":68}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":81,"accounts":2470},
+"stats": {"requests":114,"pages":84,"accounts":2571},
 "updatedAt": "2026-11-28T11:55:51.200Z"
 }

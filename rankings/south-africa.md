@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,22 +38,22 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；购买任何机场，首选月付，随用随续，用得更安心；A…</sub></td>
-<td align="right"><b>8,345</b></td>
-<td align="right">112</td>
+<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡🤔🙋遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；✅⚠️🔔购买任何机场，(强烈)建议月付…</sub></td>
+<td align="right"><b>8,407</b></td>
+<td align="right">114</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/Notepad3"><b>rizonesoft/Notepad3</b></a><br><sub>Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code…</sub></td>
-<td align="right"><b>6,839</b></td>
-<td align="right">424</td>
-<td>C</td>
+<td align="right"><b>6,844</b></td>
+<td align="right">425</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker"><b>mitchellkrogza/nginx-ultimate-bad-bot-blocker</b></a><br><sub>Nginx Block Bad Bots, Spam Referrer Blocker, Vulnerability Scanners, User-Agents, Malware, Adware, Ransomware, Maliciou…</sub></td>
-<td align="right"><b>4,888</b></td>
+<td align="right"><b>4,887</b></td>
 <td align="right">531</td>
 <td>Shell</td>
 </tr>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Adblock4limbo"><b>limbopro/Adblock4limbo</b></a><br><sub>毒奶去网页广告计划用户脚本 For Quantumult X &amp; Surge &amp; Shadowrocket &amp; Loon &amp; Stash &amp; 油猴 ；1.导航 2.通过 JS/CSS 移除特定网站网页广告 —— 搜索引擎（Bing/Goo…</sub></td>
-<td align="right"><b>4,607</b></td>
+<td align="right"><b>4,608</b></td>
 <td align="right">240</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,586</b></td>
+<td align="right"><b>3,590</b></td>
 <td align="right">243</td>
 <td>JavaScript</td>
 </tr>
@@ -740,11 +740,12 @@
 | Shell | 5 | █▊ | 9.1k | #5 <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker">mitchellkrogza/nginx-ultimate-bad-bot-b…</a> |
 | Dart | 5 | █▊ | 7.2k | #6 <a href="https://github.com/FilledStacks/flutter-tutorials">FilledStacks/flutter-tutorials</a> |
 | Java | 5 | █▊ | 5.1k | #10 <a href="https://github.com/sannies/mp4parser">sannies/mp4parser</a> |
-| C | 3 | █ | 8.7k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
 | HTML | 3 | █ | 4.6k | #9 <a href="https://github.com/Trixarian/NetherSX2-patch">Trixarian/NetherSX2-patch</a> |
 | Go | 3 | █ | 4.1k | #12 <a href="https://github.com/TCNOco/TcNo-Acc-Switcher">TCNOco/TcNo-Acc-Switcher</a> |
 | PHP | 3 | █ | 1.5k | #50 <a href="https://github.com/darrenjacoby/intervention">darrenjacoby/intervention</a> |
 | C# | 3 | █ | 1.4k | #52 <a href="https://github.com/FortuneN/FineCodeCoverage">FortuneN/FineCodeCoverage</a> |
+| C++ | 2 | ▊ | 7.2k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
+| C | 2 | ▊ | 1.8k | #25 <a href="https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker">mitchellkrogza/apache-ultimate-bad-bot-…</a> |
 | CSS | 2 | ▊ | 1.6k | #33 <a href="https://github.com/micah5/PSone.css">micah5/PSone.css</a> |
 | Swift | 2 | ▊ | 1.1k | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Ruby | 2 | ▊ | 874 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
@@ -755,7 +756,6 @@
 | Elixir | 1 | ▍ | 512 | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Kotlin | 1 | ▍ | 433 | #74 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
 | Pascal | 1 | ▍ | 373 | #84 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
-| C++ | 1 | ▍ | 359 | #88 <a href="https://github.com/hfjooste/UltimateStarterKit">hfjooste/UltimateStarterKit</a> |
 | AutoHotkey | 1 | ▍ | 340 | #97 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
 
 </details>

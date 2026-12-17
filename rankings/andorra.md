@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | <a href="./contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/John-Lluch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/John-Lluch/SWRevealViewController"><b>John-Lluch/SWRevealViewController</b></a><br><sub>A UIViewController subclass for presenting side view controllers inspired on the FaceBook and Wunderlist apps, done rig…</sub></td>
-<td align="right"><b>4,463</b></td>
+<td align="right"><b>4,462</b></td>
 <td align="right">958</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/orbital"><b>AlexAltea/orbital</b></a><br><sub>Experimental PlayStation 4 emulator</sub></td>
-<td align="right"><b>3,648</b></td>
+<td align="right"><b>3,645</b></td>
 <td align="right">273</td>
 <td>C</td>
 </tr>

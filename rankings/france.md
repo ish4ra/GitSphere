@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FR.json">JSON</a>
 
 </div>
 
@@ -606,35 +606,35 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Xfennec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xfennec/progress"><b>Xfennec/progress</b></a><br><sub>Linux tool to show progress for cp, mv, dd, ... (formerly known as cv)</sub></td>
-<td align="right"><b>8,857</b></td>
+<td align="right"><b>8,854</b></td>
 <td align="right">310</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/jd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jd/tenacity"><b>jd/tenacity</b></a><br><sub>Retrying library for Python</sub></td>
-<td align="right"><b>8,848</b></td>
-<td align="right">430</td>
+<td align="right"><b>8,850</b></td>
+<td align="right">432</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/groue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groue/GRDB.swift"><b>groue/GRDB.swift</b></a><br><sub>A toolkit for SQLite databases, with a focus on application development</sub></td>
-<td align="right"><b>8,783</b></td>
-<td align="right">1,134</td>
+<td align="right"><b>8,787</b></td>
+<td align="right">1,140</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/TheRobotStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRobotStudio/SO-ARM100"><b>TheRobotStudio/SO-ARM100</b></a><br><sub>Standard Open Arm 100</sub></td>
-<td align="right"><b>8,502</b></td>
-<td align="right">799</td>
+<td align="right"><b>8,552</b></td>
+<td align="right">805</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/baskerville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baskerville/bspwm"><b>baskerville/bspwm</b></a><br><sub>A tiling window manager based on binary space partitioning</sub></td>
-<td align="right"><b>8,351</b></td>
+<td align="right"><b>8,352</b></td>
 <td align="right">441</td>
 <td>C</td>
 </tr>
@@ -642,28 +642,28 @@
 <td align="right">89</td>
 <td><img src="https://github.com/samber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samber/awesome-prometheus-alerts"><b>samber/awesome-prometheus-alerts</b></a><br><sub>🚨 Collection of Prometheus alerting rules</sub></td>
 <td align="right"><b>8,286</b></td>
-<td align="right">1,172</td>
+<td align="right">1,174</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/cryptpad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptpad/cryptpad"><b>cryptpad/cryptpad</b></a><br><sub>Collaborative office suite, end-to-end encrypted and open-source.</sub></td>
-<td align="right"><b>8,137</b></td>
-<td align="right">886</td>
+<td align="right"><b>8,144</b></td>
+<td align="right">888</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/florent37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florent37/MaterialViewPager"><b>florent37/MaterialViewPager</b></a> <sub>archived</sub><br><sub>A Material Design ViewPager easy to use library</sub></td>
-<td align="right"><b>8,054</b></td>
+<td align="right"><b>8,053</b></td>
 <td align="right">1,456</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Dolibarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dolibarr/dolibarr"><b>Dolibarr/dolibarr</b></a><br><sub>Dolibarr ERP CRM is a modern software package to manage your company or foundation&#39;s activity (contacts, suppliers, inv…</sub></td>
-<td align="right"><b>7,971</b></td>
-<td align="right">3,660</td>
+<td align="right"><b>7,986</b></td>
+<td align="right">3,669</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -676,35 +676,35 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Abdess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdess/retrobios"><b>Abdess/retrobios</b></a><br><sub>BIOS and firmware files for emulators, put in the right folder and checked: RetroArch, Batocera, Recalbox, EmuDeck, Ret…</sub></td>
-<td align="right"><b>7,908</b></td>
+<td align="right"><b>7,927</b></td>
 <td align="right">733</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/martin-olivier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martin-olivier/airgorah"><b>martin-olivier/airgorah</b></a><br><sub>A WiFi security auditing software</sub></td>
+<td align="right"><b>7,864</b></td>
+<td align="right">1,184</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/gregberge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregberge/loadable-components"><b>gregberge/loadable-components</b></a><br><sub>The recommended Code Splitting library for React ✂️✨</sub></td>
 <td align="right"><b>7,789</b></td>
 <td align="right">384</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/martin-olivier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martin-olivier/airgorah"><b>martin-olivier/airgorah</b></a><br><sub>A WiFi security auditing software</sub></td>
-<td align="right"><b>7,741</b></td>
-<td align="right">1,153</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">97</td>
 <td><img src="https://github.com/FlorianBruniaux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlorianBruniaux/claude-code-ultimate-guide"><b>FlorianBruniaux/claude-code-ultimate-guide</b></a><br><sub>The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready…</sub></td>
-<td align="right"><b>7,699</b></td>
-<td align="right">963</td>
+<td align="right"><b>7,726</b></td>
+<td align="right">965</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/ninenines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninenines/cowboy"><b>ninenines/cowboy</b></a><br><sub>Small, fast, modern HTTP server for Erlang/OTP.</sub></td>
-<td align="right"><b>7,527</b></td>
+<td align="right"><b>7,526</b></td>
 <td align="right">1,179</td>
 <td>Erlang</td>
 </tr>
@@ -718,8 +718,8 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/julienXX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/julienXX/terminal-notifier"><b>julienXX/terminal-notifier</b></a><br><sub>Send User Notifications on macOS from the command-line.</sub></td>
-<td align="right"><b>7,400</b></td>
-<td align="right">367</td>
+<td align="right"><b>7,403</b></td>
+<td align="right">366</td>
 <td>Objective-C</td>
 </tr>
 </tbody>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7,400 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 7,403 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -5,7 +5,7 @@
 "country": {"code":"MH","name":"Marshall Islands","slug":"marshall-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":45,"measuredAccounts":45,"measurementBacklog":0,"window":{"from":"2025-12-15T12:00:00Z","to":"2026-12-15T12:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":62,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":45,"measuredAccounts":45,"measurementBacklog":0,"window":{"from":"2025-12-15T12:00:00Z","to":"2026-12-15T12:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":62,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOBkdKfA","login":"baolood","name":"BAO LE DAO","url":"https://github.com/baolood","avatarUrl":"https://avatars.githubusercontent.com/u/105335420?s=80&v=4","followers":1,"publicRepos":2,"location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15","contributions":{"public":1846,"commits":1414,"pullRequests":431,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}},
   {"rank":2,"id":"U_kgDODx7tXA","login":"djan-guy","name":"djan-guy","url":"https://github.com/djan-guy","avatarUrl":"https://avatars.githubusercontent.com/u/253685084?s=80&v=4","followers":7,"publicRepos":6,"location":"lib/src/django","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17","contributions":{"public":66,"commits":57,"pullRequests":0,"reviews":0,"issues":0,"repositories":6,"windowFrom":"2025-12-17T07:00:00Z","windowTo":"2026-12-17T07:00:00Z","measuredOn":"2026-12-17"}},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"U_kgDOEdquuQ","login":"inappropriatejoy","name":"!𝖲𝖳𝖠𝖳𝖨𝖢","url":"https://github.com/inappropriatejoy","avatarUrl":"https://avatars.githubusercontent.com/u/299544249?s=80&v=4","followers":5,"publicRepos":0,"location":"At Lib, Unstable Fandom, lower beach, collecting clovers or anywhere my bsfs, Leah, is that","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T07:00:00Z","windowTo":"2026-12-16T07:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":11,"id":"U_kgDODGffDw","login":"langidrik","name":"Newton Langidrik","url":"https://github.com/langidrik","avatarUrl":"https://avatars.githubusercontent.com/u/208133903?s=80&v=4","followers":0,"publicRepos":2,"location":"Majuro","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-16T06:00:00Z","windowTo":"2026-12-16T06:00:00Z","measuredOn":"2026-12-16"}}
 ],
-"contentHash": "2f90289c9254c0fe",
-"updatedAt": "2026-12-17T10:29:48.156Z",
+"contentHash": "72d2f318d3c144fd",
+"updatedAt": "2026-12-17T16:20:31.834Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-17T10:29:48.156Z"
+"generatedAt": "2026-12-17T16:20:31.834Z"
 }

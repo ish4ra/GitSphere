@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/poshan-p"><img src="https://avatars.githubusercontent.com/u/75898715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poshan-p"><b>Poshan Peeroo</b></a><br><sub>&#64;poshan-p</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">15</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/HoneyHauwa"><img src="https://avatars.githubusercontent.com/u/153628929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoneyHauwa"><b>Hauwa Abubakar</b></a><br><sub>&#64;HoneyHauwa</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td><sub>mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/poshan-p"><img src="https://avatars.githubusercontent.com/u/75898715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poshan-p"><b>Poshan Peeroo</b></a><br><sub>&#64;poshan-p</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">15</td>
+<td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 94 in round 1.
+- **Location discovery:** term 10 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟡 527</sub></a> | <a href="./contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟡 527</sub></a> | <a href="./contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,31 +367,31 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/ACMAD-Niamey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACMAD-Niamey/africas2s"><b>ACMAD-Niamey/africas2s</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/Komche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Komche/phoneinformations"><b>Komche/phoneinformations</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/petrozavodsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petrozavodsky/sypex-dumper-php-8"><b>petrozavodsky/sypex-dumper-php-8</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/abass-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abass-dev/chat-app"><b>abass-dev/chat-app</b></a><br><sub>This ChatApp/web application is proposed for beginners in order to learn the back-end and front-end before moving on to…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/ACMAD-Niamey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACMAD-Niamey/africas2s"><b>ACMAD-Niamey/africas2s</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 118 multi-repository owners are queued for expansion.
-- **Location discovery:** term 44 of 65 in round 1.
+- **Location discovery:** term 47 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
