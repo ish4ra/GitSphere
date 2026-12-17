@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HelloZeroNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelloZeroNet/ZeroNet"><b>HelloZeroNet/ZeroNet</b></a><br><sub>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</sub></td>
-<td align="right"><b>18,771</b></td>
-<td align="right">2,280</td>
+<td align="right"><b>18,765</b></td>
+<td align="right">2,278</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/wuzz"><b>asciimoo/wuzz</b></a><br><sub>Interactive cli tool for HTTP inspection</sub></td>
-<td align="right"><b>10,771</b></td>
+<td align="right"><b>10,770</b></td>
 <td align="right">410</td>
 <td>Go</td>
 </tr>

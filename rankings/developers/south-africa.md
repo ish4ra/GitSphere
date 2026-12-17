@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -634,23 +634,23 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/naeem2000"><img src="https://avatars.githubusercontent.com/u/73929659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naeem2000"><b>Naeem Carr</b></a><br><sub>&#64;naeem2000</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">17</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">18</td>
+<td><sub>Johannesburg</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">101</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">18</td>
-<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -942,11 +942,11 @@
 | 300 | [Karl Fischer](https://github.com/kmf) <sub>&#64;kmf</sub> | **81** | 235 | <sub>Pretoria, South Africa</sub> |
 | 301 | [Thabang Montja](https://github.com/Thabangmontja) <sub>&#64;Thabangmontja</sub> | **81** | 22 | <sub>Gauteng, South Africa</sub> |
 | 302 | [Rouan van der Ende](https://github.com/rvdende) <sub>&#64;rvdende</sub> | **80** | 152 | <sub>South Africa</sub> |
-| 303 | [ScriptLine](https://github.com/ScriptLineStudios) <sub>&#64;ScriptLineStudios</sub> | **80** | 99 | <sub>South Africa</sub> |
-| 304 | [Gino Swanepoel](https://github.com/ginoleeswan) <sub>&#64;ginoleeswan</sub> | **80** | 22 | <sub>South Africa</sub> |
-| 305 | [Jonathan](https://github.com/ULTRA-VIPER-156) <sub>&#64;ULTRA-VIPER-156</sub> | **80** | 6 | <sub>South Africa</sub> |
-| 306 | [Allan Pead](https://github.com/apead) <sub>&#64;apead</sub> | **79** | 127 | <sub>Cape Town, South Africa</sub> |
-| 307 | [Shaqeel Less](https://github.com/MogammadShaqeelless16) <sub>&#64;MogammadShaqeelless16</sub> | **79** | 123 | <sub>Cape town South Africa</sub> |
+| 303 | [Gino Swanepoel](https://github.com/ginoleeswan) <sub>&#64;ginoleeswan</sub> | **80** | 22 | <sub>South Africa</sub> |
+| 304 | [Jonathan](https://github.com/ULTRA-VIPER-156) <sub>&#64;ULTRA-VIPER-156</sub> | **80** | 6 | <sub>South Africa</sub> |
+| 305 | [Allan Pead](https://github.com/apead) <sub>&#64;apead</sub> | **79** | 127 | <sub>Cape Town, South Africa</sub> |
+| 306 | [Shaqeel Less](https://github.com/MogammadShaqeelless16) <sub>&#64;MogammadShaqeelless16</sub> | **79** | 123 | <sub>Cape town South Africa</sub> |
+| 307 | [ScriptLine](https://github.com/ScriptLineStudios) <sub>&#64;ScriptLineStudios</sub> | **79** | 99 | <sub>South Africa</sub> |
 | 308 | [Ontisitse Manyeneng](https://github.com/ONTI98) <sub>&#64;ONTI98</sub> | **79** | 40 | <sub>Pretoria,South Africa</sub> |
 | 309 | [Darren Jacoby](https://github.com/darrenjacoby) <sub>&#64;darrenjacoby</sub> | **79** | 0 | <sub>Cape Town</sub> |
 | 310 | [Christopher Maile](https://github.com/Swifilaboroka) <sub>&#64;Swifilaboroka</sub> | **78** | 2,132 | <sub>South Africa</sub> |

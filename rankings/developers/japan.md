@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,029</b></td>
+<td align="right"><b>41,030</b></td>
 <td align="right">390</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rui314"><img src="https://avatars.githubusercontent.com/u/47400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rui314"><b>Rui Ueyama</b></a><br><sub>&#64;rui314</sub></td>
-<td align="right"><b>6,868</b></td>
+<td align="right"><b>6,869</b></td>
 <td align="right">51</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/TaroYamada08"><img src="https://avatars.githubusercontent.com/u/26717838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaroYamada08"><b>Taro Yamada</b></a><br><sub>&#64;TaroYamada08</sub></td>
-<td align="right"><b>3,999</b></td>
+<td align="right"><b>3,998</b></td>
 <td align="right">194</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/privatenumber"><img src="https://avatars.githubusercontent.com/u/1075694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privatenumber"><b>Hiroki Osame</b></a><br><sub>&#64;privatenumber</sub></td>
-<td align="right"><b>3,994</b></td>
+<td align="right"><b>3,995</b></td>
 <td align="right">164</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/bee-san"><img src="https://avatars.githubusercontent.com/u/10378052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bee-san"><b>Autumn (Bee)</b></a><br><sub>&#64;bee-san</sub></td>
-<td align="right"><b>2,340</b></td>
+<td align="right"><b>2,339</b></td>
 <td align="right">296</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/mumoshu"><img src="https://avatars.githubusercontent.com/u/22009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mumoshu"><b>Yusuke Kuoka</b></a><br><sub>&#64;mumoshu</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,256</b></td>
 <td align="right">320</td>
 <td><sub>Kagawa, Japan</sub></td>
 </tr>
@@ -854,7 +854,7 @@
 | 220 | [skanehira](https://github.com/skanehira) <sub>&#64;skanehira</sub> | **745** | 352 | <sub>Japan</sub> |
 | 221 | [Blaž Hrastnik](https://github.com/archseer) <sub>&#64;archseer</sub> | **744** | 105 | <sub>Tokyo, Japan</sub> |
 | 222 | [Jianming &quot;Ash&quot; Chen](https://github.com/ashchan) <sub>&#64;ashchan</sub> | **742** | 46 | <sub>Saitama Japan</sub> |
-| 223 | [Masaki ISHIYAMA](https://github.com/babarot) <sub>&#64;babarot</sub> | **736** | 344 | <sub>Tokyo, Japan</sub> |
+| 223 | [Masaki ISHIYAMA](https://github.com/babarot) <sub>&#64;babarot</sub> | **738** | 344 | <sub>Tokyo, Japan</sub> |
 | 224 | [Tomoki Hayashi](https://github.com/kan-bayashi) <sub>&#64;kan-bayashi</sub> | **735** | 41 | <sub>Nagoya</sub> |
 | 225 | [小莫](https://github.com/houko) <sub>&#64;houko</sub> | **733** | 67 | <sub>Tokyo</sub> |
 | 226 | [Tatsunori Tanaka](https://github.com/bytatsu0302) <sub>&#64;bytatsu0302</sub> | **733** | 0 | <sub>Tokyo</sub> |
@@ -1195,11 +1195,11 @@
 | 545 | [Yu](https://github.com/YuiM) <sub>&#64;YuiM</sub> | **365** | 16 | <sub>fukuoka</sub> |
 | 546 | [Yuan Yifan](https://github.com/TsingJyujing) <sub>&#64;TsingJyujing</sub> | **364** | 115 | <sub>Japan</sub> |
 | 547 | [Paul O&#39;Leary McCann](https://github.com/polm) <sub>&#64;polm</sub> | **363** | 134 | <sub>🗼Tokyo</sub> |
-| 548 | [Koichi NAKAMURA](https://github.com/nineties) <sub>&#64;nineties</sub> | **362** | 37 | <sub>Tokyo, Japan</sub> |
-| 549 | [Drizzle](https://github.com/DrizzleRisk) <sub>&#64;DrizzleRisk</sub> | **361** | 85 | <sub>Tokyo</sub> |
-| 550 | [Takuya Okamoto](https://github.com/takuoka) <sub>&#64;takuoka</sub> | **361** | 72 | <sub>Tokyo, Japan</sub> |
-| 551 | [桂素伟](https://github.com/axzxs2001) <sub>&#64;axzxs2001</sub> | **361** | 70 | <sub>Tokyo</sub> |
-| 552 | [Dayuan Jiang](https://github.com/DayuanJiang) <sub>&#64;DayuanJiang</sub> | **361** | 54 | <sub>Tokyo</sub> |
+| 548 | [Dayuan Jiang](https://github.com/DayuanJiang) <sub>&#64;DayuanJiang</sub> | **362** | 54 | <sub>Tokyo</sub> |
+| 549 | [Koichi NAKAMURA](https://github.com/nineties) <sub>&#64;nineties</sub> | **362** | 37 | <sub>Tokyo, Japan</sub> |
+| 550 | [Drizzle](https://github.com/DrizzleRisk) <sub>&#64;DrizzleRisk</sub> | **361** | 85 | <sub>Tokyo</sub> |
+| 551 | [Takuya Okamoto](https://github.com/takuoka) <sub>&#64;takuoka</sub> | **361** | 72 | <sub>Tokyo, Japan</sub> |
+| 552 | [桂素伟](https://github.com/axzxs2001) <sub>&#64;axzxs2001</sub> | **361** | 70 | <sub>Tokyo</sub> |
 | 553 | [Furkan Onder](https://github.com/furkanonder) <sub>&#64;furkanonder</sub> | **361** | 23 | <sub>Tokyo/Japan</sub> |
 | 554 | [Ryo Suzuki](https://github.com/Reputeless) <sub>&#64;Reputeless</sub> | **359** | 79 | <sub>Japan</sub> |
 | 555 | [Tomonori Ueno](https://github.com/tuepon) <sub>&#64;tuepon</sub> | **359** | 53 | <sub>Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,957 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 1,986 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

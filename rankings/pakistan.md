@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,36 +39,36 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook"><b>streetwriters/notesnook</b></a><br><sub>A fully open source &amp; end-to-end encrypted note taking alternative to Evernote.</sub></td>
-<td align="right"><b>15,057</b></td>
-<td align="right">1,062</td>
+<td align="right"><b>15,076</b></td>
+<td align="right">1,061</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,434</b></td>
-<td align="right">1,858</td>
+<td align="right"><b>13,450</b></td>
+<td align="right">1,860</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><b>FareedKhan-dev/kimi-k3-in-c</b></a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framew…</sub></td>
-<td align="right"><b>13,301</b></td>
+<td align="right"><b>13,332</b></td>
 <td align="right">2,071</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,109</b></td>
-<td align="right">379</td>
+<td align="right"><b>13,165</b></td>
+<td align="right">389</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace"><b>Fractal-Compute-Orchestrations/FractalWorkspace</b></a><br><sub>A unified ecosystem and workspace for large-scale federated learning of Large Models &amp; LLMS. Store compute as Wifi</sub></td>
-<td align="right"><b>9,128</b></td>
-<td align="right">15</td>
+<td align="right"><b>9,117</b></td>
+<td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>

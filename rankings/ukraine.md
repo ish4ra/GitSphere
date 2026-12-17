@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/spaceship-prompt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spaceship-prompt/spaceship-prompt"><b>spaceship-prompt/spaceship-prompt</b></a><br><sub>🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt</sub></td>
 <td align="right"><b>20,615</b></td>
-<td align="right">970</td>
+<td align="right">968</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -67,22 +67,22 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openchamber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openchamber/openchamber"><b>openchamber/openchamber</b></a><br><sub>Agentic Development Environment based on OpenCode AI agent</sub></td>
-<td align="right"><b>13,729</b></td>
-<td align="right">1,624</td>
+<td align="right"><b>13,814</b></td>
+<td align="right">1,649</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/DiscordChatExporter"><b>Tyrrrz/DiscordChatExporter</b></a><br><sub>Saves Discord chat logs to a file</sub></td>
-<td align="right"><b>12,561</b></td>
-<td align="right">1,054</td>
+<td align="right"><b>12,574</b></td>
+<td align="right">1,055</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/retejs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/retejs/rete"><b>retejs/rete</b></a><br><sub>JavaScript framework for visual programming</sub></td>
 <td align="right"><b>12,337</b></td>
-<td align="right">762</td>
+<td align="right">763</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/uCrop"><b>Yalantis/uCrop</b></a><br><sub>Image Cropping Library for Android</sub></td>
 <td align="right"><b>12,075</b></td>
-<td align="right">2,223</td>
+<td align="right">2,221</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/platformio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platformio/platformio-core"><b>platformio/platformio-core</b></a><br><sub>Your Gateway to Embedded Software Development Excellence :alien:</sub></td>
-<td align="right"><b>9,693</b></td>
-<td align="right">926</td>
+<td align="right"><b>9,704</b></td>
+<td align="right">927</td>
 <td>Python</td>
 </tr>
 <tr>

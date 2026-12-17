@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,689</b></td>
+<td align="right"><b>25,698</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/brunosimon"><img src="https://avatars.githubusercontent.com/u/5439991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunosimon"><b>Bruno Simon</b></a><br><sub>&#64;brunosimon</sub></td>
-<td align="right"><b>22,679</b></td>
+<td align="right"><b>22,680</b></td>
 <td align="right">83</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Akryum"><img src="https://avatars.githubusercontent.com/u/2798204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akryum"><b>Guillaume Chau</b></a><br><sub>&#64;Akryum</sub></td>
-<td align="right"><b>5,329</b></td>
+<td align="right"><b>5,328</b></td>
 <td align="right">223</td>
 <td><sub>France</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/GitSquared"><img src="https://avatars.githubusercontent.com/u/24496417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GitSquared"><b>Gabriel Saillard</b></a><br><sub>&#64;GitSquared</sub></td>
-<td align="right"><b>2,233</b></td>
+<td align="right"><b>2,234</b></td>
 <td align="right">24</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/gpeyre"><img src="https://avatars.githubusercontent.com/u/5560142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpeyre"><b>Gabriel Peyré</b></a><br><sub>&#64;gpeyre</sub></td>
-<td align="right"><b>1,491</b></td>
+<td align="right"><b>1,490</b></td>
 <td align="right">63</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/CorentinTh"><img src="https://avatars.githubusercontent.com/u/25065347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorentinTh"><b>Corentin Thomasset</b></a><br><sub>&#64;CorentinTh</sub></td>
+<td align="right"><b>1,452</b></td>
+<td align="right">69</td>
+<td><sub>France - Lyon</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/romainpiel"><img src="https://avatars.githubusercontent.com/u/464320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romainpiel"><b>Romain Piel</b></a><br><sub>&#64;romainpiel</sub></td>
 <td align="right"><b>1,452</b></td>
 <td align="right">63</td>
 <td><sub>Auch, France</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/CorentinTh"><img src="https://avatars.githubusercontent.com/u/25065347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorentinTh"><b>Corentin Thomasset</b></a><br><sub>&#64;CorentinTh</sub></td>
-<td align="right"><b>1,451</b></td>
-<td align="right">69</td>
-<td><sub>France - Lyon</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Nadim Kobeissi](https://github.com/nadimkobeissi) <sub>&#64;nadimkobeissi</sub> | **1,383** | 26 | <sub>Paris, France</sub> |
-| 102 | [Remi](https://github.com/Cadene) <sub>&#64;Cadene</sub> | **1,366** | 102 | <sub>Paris</sub> |
+| 102 | [Remi](https://github.com/Cadene) <sub>&#64;Cadene</sub> | **1,365** | 102 | <sub>Paris</sub> |
 | 103 | [Stéphane ROBERT](https://github.com/stephrobert) <sub>&#64;stephrobert</sub> | **1,363** | 57 | <sub>Saint Brieuc</sub> |
 | 104 | [Julien Az](https://github.com/JustFS) <sub>&#64;JustFS</sub> | **1,350** | 131 | <sub>Bordeaux, France</sub> |
 | 105 | [Martin Görner](https://github.com/martin-gorner) <sub>&#64;martin-gorner</sub> | **1,326** | 6 | <sub>Lyon, France</sub> |
@@ -862,7 +862,7 @@
 | 228 | [Sylvestre Ledru](https://github.com/sylvestre) <sub>&#64;sylvestre</sub> | **762** | 271 | <sub>France</sub> |
 | 229 | [Baptiste Arnaud](https://github.com/baptisteArno) <sub>&#64;baptisteArno</sub> | **762** | 149 | <sub>Paris, France</sub> |
 | 230 | [Christophe Porteneuve](https://github.com/tdd) <sub>&#64;tdd</sub> | **761** | 76 | <sub>Paris, France</sub> |
-| 231 | [Denys Séguret](https://github.com/Canop) <sub>&#64;Canop</sub> | **757** | 175 | <sub>Lyon, France</sub> |
+| 231 | [Denys Séguret](https://github.com/Canop) <sub>&#64;Canop</sub> | **758** | 175 | <sub>Lyon, France</sub> |
 | 232 | [Angel Uriot](https://github.com/angeluriot) <sub>&#64;angeluriot</sub> | **751** | 44 | <sub>France</sub> |
 | 233 | [Zoria](https://github.com/THZoria) <sub>&#64;THZoria</sub> | **747** | 35 | <sub>France</sub> |
 | 234 | [Ludovic Fernandez](https://github.com/ldez) <sub>&#64;ldez</sub> | **746** | 287 | <sub>France</sub> |

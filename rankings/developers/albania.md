@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 273</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">29</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/treshi"><img src="https://avatars.githubusercontent.com/u/9460646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/treshi"><b>piccolo tv</b></a><br><sub>&#64;treshi</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">6</td>
+<td><sub>albania</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/jp7677"><img src="https://avatars.githubusercontent.com/u/17219293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp7677"><b>Jens Peters</b></a><br><sub>&#64;jp7677</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>CET/CEST</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/treshi"><img src="https://avatars.githubusercontent.com/u/9460646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/treshi"><b>piccolo tv</b></a><br><sub>&#64;treshi</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">6</td>
-<td><sub>albania</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

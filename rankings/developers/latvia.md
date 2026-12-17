@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -775,14 +775,14 @@
 | 141 | [Lauris](https://github.com/lalolel) <sub>&#64;lalolel</sub> | **38** | 8 | <sub>Latvia</sub> |
 | 142 | [Aiva Jaundžeikare](https://github.com/MiAmigaAiva) <sub>&#64;MiAmigaAiva</sub> | **37** | 22 | <sub>Latvia</sub> |
 | 143 | [Triassic](https://github.com/RealTriassic) <sub>&#64;RealTriassic</sub> | **37** | 12 | <sub>Riga, Latvia</sub> |
-| 144 | [Shallon Maria](https://github.com/Shallon20) <sub>&#64;Shallon20</sub> | **36** | 47 | <sub>Latvia</sub> |
-| 145 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 46 | <sub>Latvia</sub> |
-| 146 | [Robert Sergeev](https://github.com/robertsergeev) <sub>&#64;robertsergeev</sub> | **36** | 27 | <sub>Riga, Latvia</sub> |
-| 147 | [Maris Lagzdins](https://github.com/DeveloperMaris) <sub>&#64;DeveloperMaris</sub> | **35** | 30 | <sub>Ventspils, Latvia</sub> |
-| 148 | [Ceren Turhan](https://github.com/Tugba-Ceren) <sub>&#64;Tugba-Ceren</sub> | **35** | 18 | <sub>Latvia ,Riga</sub> |
-| 149 | [Vjačeslavs Jegorovs](https://github.com/WheretIB) <sub>&#64;WheretIB</sub> | **35** | 11 | <sub>Latvia</sub> |
-| 150 | [Igors Vaitkus](https://github.com/unlitdev) <sub>&#64;unlitdev</sub> | **35** | 1 | <sub>Latvia</sub> |
-| 151 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **34** | 115 | <sub>Latvia</sub> |
+| 144 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 46 | <sub>Latvia</sub> |
+| 145 | [Robert Sergeev](https://github.com/robertsergeev) <sub>&#64;robertsergeev</sub> | **36** | 27 | <sub>Riga, Latvia</sub> |
+| 146 | [Maris Lagzdins](https://github.com/DeveloperMaris) <sub>&#64;DeveloperMaris</sub> | **35** | 30 | <sub>Ventspils, Latvia</sub> |
+| 147 | [Ceren Turhan](https://github.com/Tugba-Ceren) <sub>&#64;Tugba-Ceren</sub> | **35** | 18 | <sub>Latvia ,Riga</sub> |
+| 148 | [Vjačeslavs Jegorovs](https://github.com/WheretIB) <sub>&#64;WheretIB</sub> | **35** | 11 | <sub>Latvia</sub> |
+| 149 | [Igors Vaitkus](https://github.com/unlitdev) <sub>&#64;unlitdev</sub> | **35** | 1 | <sub>Latvia</sub> |
+| 150 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **34** | 115 | <sub>Latvia</sub> |
+| 151 | [Shallon Maria](https://github.com/Shallon20) <sub>&#64;Shallon20</sub> | **34** | 47 | <sub>Latvia</sub> |
 | 152 | [Pavel Birukov](https://github.com/pablobirukov) <sub>&#64;pablobirukov</sub> | **34** | 35 | <sub>Riga, Latvia</sub> |
 | 153 | [Padmaraj Nidagundi](https://github.com/padmarajnidagundi) <sub>&#64;padmarajnidagundi</sub> | **34** | 29 | <sub>Latvia, Riga</sub> |
 | 154 | [Shvembldr](https://github.com/Shvembldr) <sub>&#64;Shvembldr</sub> | **34** | 4 | <sub>Latvia</sub> |
@@ -1674,7 +1674,7 @@
 | Liepaja | 4 | ▏ | #279 <a href="https://github.com/FaZeRs">&#64;FaZeRs</a> |
 | Sigulda | 4 | ▏ | #426 <a href="https://github.com/darbinieks">&#64;darbinieks</a> |
 | Cesis | 3 | ▏ | #86 <a href="https://github.com/rihardsgravis">&#64;rihardsgravis</a> |
-| Ventspils | 3 | ▏ | #147 <a href="https://github.com/DeveloperMaris">&#64;DeveloperMaris</a> |
+| Ventspils | 3 | ▏ | #146 <a href="https://github.com/DeveloperMaris">&#64;DeveloperMaris</a> |
 | Latvija | 3 | ▏ | #332 <a href="https://github.com/polarikus">&#64;polarikus</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,727 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,728 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

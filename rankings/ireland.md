@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;519k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;520k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IE.json">JSON</a>
 
 </div>
 
@@ -25,49 +25,49 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MunGell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunGell/awesome-for-beginners"><b>MunGell/awesome-for-beginners</b></a><br><sub>A list of awesome beginners-friendly projects.</sub></td>
-<td align="right"><b>92,437</b></td>
-<td align="right">8,103</td>
+<td align="right"><b>92,554</b></td>
+<td align="right">8,107</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/tashfeenahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><sub>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any…</sub></td>
-<td align="right"><b>65,443</b></td>
-<td align="right">9,809</td>
+<td align="right"><b>66,417</b></td>
+<td align="right">10,006</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/rufus"><b>pbatard/rufus</b></a><br><sub>The Reliable USB Formatting Utility</sub></td>
-<td align="right"><b>38,691</b></td>
-<td align="right">3,227</td>
+<td align="right"><b>38,721</b></td>
+<td align="right">3,232</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/intro.js"><b>usablica/intro.js</b></a><br><sub>Lightweight, user-friendly onboarding tour library</sub></td>
-<td align="right"><b>23,464</b></td>
+<td align="right"><b>23,465</b></td>
 <td align="right">2,540</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose"><b>cesanta/mongoose</b></a><br><sub>Embedded web server, with TCP/IP network stack, MQTT and Websocket</sub></td>
-<td align="right"><b>13,182</b></td>
-<td align="right">2,957</td>
+<td align="right"><b>13,187</b></td>
+<td align="right">2,958</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ttroy50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttroy50/cmake-examples"><b>ttroy50/cmake-examples</b></a><br><sub>Useful CMake Examples</sub></td>
-<td align="right"><b>13,072</b></td>
-<td align="right">2,503</td>
+<td align="right"><b>13,069</b></td>
+<td align="right">2,502</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/inversify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversify/InversifyJS"><b>inversify/InversifyJS</b></a><br><sub>Powerful and lightweight inversion of control container. Moved to https://github.com/inversify/monorepo</sub></td>
-<td align="right"><b>12,038</b></td>
+<td align="right"><b>12,037</b></td>
 <td align="right">705</td>
 <td>TypeScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 58k | #8 <a href="https://github.com/miguelgrinberg/flasky">miguelgrinberg/flasky</a> |
-| TypeScript | 13 | █████▌ | 140k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
+| TypeScript | 13 | █████▌ | 141k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
 | C | 12 | █████ | 76k | #3 <a href="https://github.com/pbatard/rufus">pbatard/rufus</a> |
 | JavaScript | 7 | ███ | 21k | #12 <a href="https://github.com/techfort/LokiJS">techfort/LokiJS</a> |
 | Go | 7 | ███ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |

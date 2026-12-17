@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
-<td align="right"><b>45,718</b></td>
-<td align="right">18,055</td>
+<td align="right"><b>45,717</b></td>
+<td align="right">18,056</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/gentelella"><b>ColorlibHQ/gentelella</b></a><br><sub>Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.</sub></td>
-<td align="right"><b>21,595</b></td>
-<td align="right">6,816</td>
+<td align="right"><b>21,599</b></td>
+<td align="right">6,814</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
-<td align="right"><b>10,614</b></td>
-<td align="right">1,068</td>
-<td>Python</td>
+<td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
+<td align="right"><b>10,635</b></td>
+<td align="right">1,293</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
-<td align="right"><b>10,609</b></td>
-<td align="right">1,317</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
+<td align="right"><b>10,625</b></td>
+<td align="right">1,071</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lauris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauris/awesome-scala"><b>lauris/awesome-scala</b></a><br><sub>A community driven list of useful Scala libraries, frameworks and software.</sub></td>
-<td align="right"><b>9,271</b></td>
+<td align="right"><b>9,270</b></td>
 <td align="right">1,255</td>
 <td>Python</td>
 </tr>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | HTML | 15 | ████████ | 37k | #2 <a href="https://github.com/ColorlibHQ/gentelella">ColorlibHQ/gentelella</a> |
-| JavaScript | 13 | ██████▉ | 17k | #4 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
-| Python | 9 | ████▊ | 27k | #3 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
+| JavaScript | 13 | ██████▉ | 17k | #3 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
+| Python | 9 | ████▊ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
 | No language detected | 9 | ████▊ | 9.2k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
 | Shell | 8 | ████▎ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
 | PHP | 7 | ███▊ | 6.0k | #14 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,477</b></td>
+<td align="right"><b>2,478</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -938,12 +938,12 @@
 | 296 | [Bjossi](https://github.com/BjornGunnarsson) <sub>&#64;BjornGunnarsson</sub> | **19** | 0 | <sub>Iceland</sub> |
 | 297 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **18** | 79 | <sub>Reykjavik, Iceland</sub> |
 | 298 | [Arnar Yngvason](https://github.com/demux) <sub>&#64;demux</sub> | **18** | 49 | <sub>Reykjavík, Iceland</sub> |
-| 299 | [Viðar Svansson](https://github.com/pjesi) <sub>&#64;pjesi</sub> | **18** | 15 | <sub>Iceland</sub> |
-| 300 | [Zig](https://github.com/rwxzig) <sub>&#64;rwxzig</sub> | **18** | 11 | <sub>Reykjavík, Iceland</sub> |
-| 301 | [Kári Snær Kárason](https://github.com/kariskarason) <sub>&#64;kariskarason</sub> | **18** | 6 | <sub>Kópavogur, Iceland</sub> |
-| 302 | [Ragnar Thrastarson](https://github.com/ragnarheidar) <sub>&#64;ragnarheidar</sub> | **18** | 5 | <sub>Reykjavik, Iceland</sub> |
-| 303 | [Baldvin Dagur Rúnarsson](https://github.com/baldvin) <sub>&#64;baldvin</sub> | **18** | 3 | <sub>Akureyri, Iceland</sub> |
-| 304 | [N0rther](https://github.com/N0rther) <sub>&#64;N0rther</sub> | **17** | 28 | <sub>Iceland</sub> |
+| 299 | [N0rther](https://github.com/N0rther) <sub>&#64;N0rther</sub> | **18** | 28 | <sub>Iceland</sub> |
+| 300 | [Viðar Svansson](https://github.com/pjesi) <sub>&#64;pjesi</sub> | **18** | 15 | <sub>Iceland</sub> |
+| 301 | [Zig](https://github.com/rwxzig) <sub>&#64;rwxzig</sub> | **18** | 11 | <sub>Reykjavík, Iceland</sub> |
+| 302 | [Kári Snær Kárason](https://github.com/kariskarason) <sub>&#64;kariskarason</sub> | **18** | 6 | <sub>Kópavogur, Iceland</sub> |
+| 303 | [Ragnar Thrastarson](https://github.com/ragnarheidar) <sub>&#64;ragnarheidar</sub> | **18** | 5 | <sub>Reykjavik, Iceland</sub> |
+| 304 | [Baldvin Dagur Rúnarsson](https://github.com/baldvin) <sub>&#64;baldvin</sub> | **18** | 3 | <sub>Akureyri, Iceland</sub> |
 | 305 | [Guðrún Ísabella Kjartansdóttir](https://github.com/gudrunisabella777) <sub>&#64;gudrunisabella777</sub> | **17** | 23 | <sub>Iceland</sub> |
 | 306 | [Sigurður Árni Svanbergsson](https://github.com/siggiarni) <sub>&#64;siggiarni</sub> | **17** | 17 | <sub>Iceland</sub> |
 | 307 | [Jón Trausti](https://github.com/raRaRa) <sub>&#64;raRaRa</sub> | **17** | 15 | <sub>Iceland</sub> |
@@ -1670,7 +1670,7 @@
 | Reykjavik | 118 | ████▉ | #25 <a href="https://github.com/thormagnusson">&#64;thormagnusson</a> |
 | Akureyri | 13 | ▌ | #203 <a href="https://github.com/Magnussmari">&#64;Magnussmari</a> |
 | Null Island | 10 | ▍ | #2 <a href="https://github.com/jh3y">&#64;jh3y</a> |
-| Kópavogur | 8 | ▍ | #301 <a href="https://github.com/kariskarason">&#64;kariskarason</a> |
+| Kópavogur | 8 | ▍ | #302 <a href="https://github.com/kariskarason">&#64;kariskarason</a> |
 | Vancouver Island | 6 | ▎ | #34 <a href="https://github.com/AdamWhitcroft">&#64;AdamWhitcroft</a> |
 | Reykjavik Iceland | 6 | ▎ | #189 <a href="https://github.com/dcashpeterson">&#64;dcashpeterson</a> |
 | Reykjavík Iceland | 5 | ▎ | #124 <a href="https://github.com/gusthavosouza">&#64;gusthavosouza</a> |

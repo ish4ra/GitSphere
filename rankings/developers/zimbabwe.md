@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">66</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
@@ -771,10 +771,10 @@
 | 137 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **25** | 64 | <sub>Zimbabwe</sub> |
 | 138 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
 | 139 | [Brian Musakwa](https://github.com/digreatbrian) <sub>&#64;digreatbrian</sub> | **25** | 45 | <sub>Zimbabwe</sub> |
-| 140 | [Achim Munene](https://github.com/Kayt) <sub>&#64;Kayt</sub> | **25** | 45 | <sub>Harare, Zimbabwe</sub> |
-| 141 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **25** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
-| 142 | [Stanley Makazhe](https://github.com/devt3000) <sub>&#64;devt3000</sub> | **25** | 28 | <sub>Masvingo, Zimbabwe</sub> |
-| 143 | [Makura Tapiwa](https://github.com/tapiwanigel07) <sub>&#64;tapiwanigel07</sub> | **25** | 11 | <sub>Harare,Zimbabwe</sub> |
+| 140 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **25** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
+| 141 | [Stanley Makazhe](https://github.com/devt3000) <sub>&#64;devt3000</sub> | **25** | 28 | <sub>Masvingo, Zimbabwe</sub> |
+| 142 | [Makura Tapiwa](https://github.com/tapiwanigel07) <sub>&#64;tapiwanigel07</sub> | **25** | 11 | <sub>Harare,Zimbabwe</sub> |
+| 143 | [Achim Munene](https://github.com/Kayt) <sub>&#64;Kayt</sub> | **24** | 45 | <sub>Harare, Zimbabwe</sub> |
 | 144 | [Sicelo Sitsha](https://github.com/sicelo17) <sub>&#64;sicelo17</sub> | **24** | 40 | <sub>Zimbabwe</sub> |
 | 145 | [Kuda Masangomai](https://github.com/Kudamasangomai) <sub>&#64;Kudamasangomai</sub> | **24** | 34 | <sub>Zimbabwe</sub> |
 | 146 | [PMagombedze](https://github.com/PMagombedze) <sub>&#64;PMagombedze</sub> | **24** | 29 | <sub>Zimbabwe</sub> |

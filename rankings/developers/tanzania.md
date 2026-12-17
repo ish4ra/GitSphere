@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,31 +423,31 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/mrshanas"><img src="https://avatars.githubusercontent.com/u/87828025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrshanas"><b>Shanas</b></a><br><sub>&#64;mrshanas</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">58</td>
+<td><sub>Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/yesayasoftware"><img src="https://avatars.githubusercontent.com/u/18540067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesayasoftware"><b>Yesaya Software</b></a><br><sub>&#64;yesayasoftware</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">48</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Mdsoln"><img src="https://avatars.githubusercontent.com/u/129853045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mdsoln"><b>Muddy Fakih</b></a><br><sub>&#64;Mdsoln</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">26</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/bmbxmd-tech"><img src="https://avatars.githubusercontent.com/u/211218954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmbxmd-tech"><b>bmb tech</b></a><br><sub>&#64;bmbxmd-tech</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">17</td>
 <td><sub>Arusha Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/mrshanas"><img src="https://avatars.githubusercontent.com/u/87828025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrshanas"><b>Shanas</b></a><br><sub>&#64;mrshanas</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">58</td>
-<td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

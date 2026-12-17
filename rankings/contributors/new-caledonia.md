@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/romain-lavoix"><img src="https://avatars.githubusercontent.com/u/92861064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romain-lavoix"><b>Romain Lavoix</b></a><br><sub>&#64;romain-lavoix · 0 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">89</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/timvasseur-dev"><img src="https://avatars.githubusercontent.com/u/314120519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timvasseur-dev"><b>Timothee Vasseur</b></a><br><sub>&#64;timvasseur-dev · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">79</td>
@@ -277,20 +286,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/tguyader"><img src="https://avatars.githubusercontent.com/u/84302977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tguyader"><b>Thomas Guyader</b></a><br><sub>&#64;tguyader · 1 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">63</td>
 <td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/romain-lavoix"><img src="https://avatars.githubusercontent.com/u/92861064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romain-lavoix"><b>Romain Lavoix</b></a><br><sub>&#64;romain-lavoix · 0 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">85</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/jlefur"><img src="https://avatars.githubusercontent.com/u/28783116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlefur"><b>Jean LE FUR</b></a><br><sub>&#64;jlefur · 1 followers</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">70</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/qdanneville"><img src="https://avatars.githubusercontent.com/u/36731000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdanneville"><b>quentin danneville</b></a><br><sub>&#64;qdanneville · 10 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">54</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/pluaki"><img src="https://avatars.githubusercontent.com/u/62574957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pluaki"><b>Pipiena LUAKI</b></a><br><sub>&#64;pluaki · 1 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">50</td>
@@ -340,7 +349,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/fabmdln"><img src="https://avatars.githubusercontent.com/u/257908181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabmdln"><b>Fabien Madelaine</b></a><br><sub>&#64;fabmdln · 0 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">56</td>
@@ -349,22 +358,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><a href="https://github.com/maitredede"><img src="https://avatars.githubusercontent.com/u/1765408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitredede"><b>Damien DALY</b></a><br><sub>&#64;maitredede · 15 followers</sub></td>
+<td align="right">38</td>
+<td><a href="https://github.com/maitredede"><img src="https://avatars.githubusercontent.com/u/1765408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitredede"><b>Damien DALY</b></a><br><sub>&#64;maitredede · 14 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">19</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">14</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/jlefur"><img src="https://avatars.githubusercontent.com/u/28783116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlefur"><b>Jean LE FUR</b></a><br><sub>&#64;jlefur · 1 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">54</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1024,7 +1024,7 @@
 | 5 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
 | 6 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
 | 7 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
-| 8 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #37 |
+| 8 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #38 |
 | 9 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #24 |
 | 10 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **6** | #6 |
 
@@ -1034,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 318 of 320 discovered developers (2 awaiting measurement).
+- **Measured:** 320 of 320 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 47 of 65 in round 1.

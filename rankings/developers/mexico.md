@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -792,14 +792,14 @@
 | 158 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **213** | 30 | <sub>México</sub> |
 | 159 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **212** | 41 | <sub>Mexico</sub> |
 | 160 | [Alvaro Capaceta](https://github.com/INGCapaDev) <sub>&#64;INGCapaDev</sub> | **212** | 18 | <sub>Mazatlan, Sinaloa, Mexico.</sub> |
-| 161 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **207** | 82 | <sub>Mexico City</sub> |
-| 162 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **206** | 149 | <sub>México</sub> |
+| 161 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **208** | 149 | <sub>México</sub> |
+| 162 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **206** | 82 | <sub>Mexico City</sub> |
 | 163 | [Norberto Ortigoza](https://github.com/hiphoox) <sub>&#64;hiphoox</sub> | **206** | 67 | <sub>Mexico DF</sub> |
 | 164 | [Código IoT](https://github.com/codigo-iot) <sub>&#64;codigo-iot</sub> | **205** | 110 | <sub>CDMX</sub> |
 | 165 | [C Alonso C Ortega](https://github.com/AlonsoK28) <sub>&#64;AlonsoK28</sub> | **204** | 31 | <sub>México</sub> |
 | 166 | [Nhomar &#91;Vauxoo&#93;](https://github.com/nhomar) <sub>&#64;nhomar</sub> | **202** | 73 | <sub>Colima - México</sub> |
-| 167 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **201** | 56 | <sub>Mexico</sub> |
-| 168 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **200** | 95 | <sub>Mexico CIty</sub> |
+| 167 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **200** | 95 | <sub>Mexico CIty</sub> |
+| 168 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **199** | 57 | <sub>Mexico</sub> |
 | 169 | [Oscar Javier Blancarte Iturralde](https://github.com/oscarjb1) <sub>&#64;oscarjb1</sub> | **198** | 37 | <sub>Mexico City</sub> |
 | 170 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **197** | 737 | <sub>Michoacán , México</sub> |
 | 171 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |

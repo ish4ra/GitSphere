@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 252</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">110</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>

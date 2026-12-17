@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
-<td align="right"><b>16,386</b></td>
-<td align="right">4,013</td>
+<td align="right"><b>16,388</b></td>
+<td align="right">4,011</td>
 <td>—</td>
 </tr>
 <tr>

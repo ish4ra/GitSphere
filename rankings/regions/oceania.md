@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,404 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,156 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>1,506 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,404 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,156 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>1,529 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -23,22 +23,22 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a> | <b>84,503</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 🥈 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a> | <b>53,642</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 🥉 | <img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a> | <b>43,191</b> | Shell | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 4 | <img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a> | <b>38,995</b> | TypeScript | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
-| 5 | <img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a> | <b>38,415</b> | TypeScript | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 6 | <img src="https://github.com/wailsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wailsapp/wails"><b>wailsapp/wails</b></a> | <b>37,354</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 7 | <img src="https://github.com/BVLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BVLC/caffe"><b>BVLC/caffe</b></a> | <b>34,541</b> | C++ | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 8 | <img src="https://github.com/atlassian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlassian/react-beautiful-dnd"><b>atlassian/react-beautiful-dnd</b></a> <sub>archived</sub> | <b>33,863</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 9 | <img src="https://github.com/sampotts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sampotts/plyr"><b>sampotts/plyr</b></a> | <b>29,962</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 10 | <img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a> | <b>29,943</b> | Jupyter Notebook | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
+| 🥇 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a> | <b>84,493</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥈 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a> | <b>53,624</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥉 | <img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a> | <b>43,497</b> | Shell | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 4 | <img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a> | <b>39,007</b> | TypeScript | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
+| 5 | <img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a> | <b>38,518</b> | TypeScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 6 | <img src="https://github.com/wailsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wailsapp/wails"><b>wailsapp/wails</b></a> | <b>37,371</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 7 | <img src="https://github.com/BVLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BVLC/caffe"><b>BVLC/caffe</b></a> | <b>34,537</b> | C++ | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 8 | <img src="https://github.com/atlassian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlassian/react-beautiful-dnd"><b>atlassian/react-beautiful-dnd</b></a> <sub>archived</sub> | <b>33,860</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 9 | <img src="https://github.com/lemomo-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemomo-ai/lemo-opuscar"><b>lemomo-ai/lemo-opuscar</b></a> | <b>30,520</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 10 | <img src="https://github.com/authelia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/authelia/authelia"><b>authelia/authelia</b></a> | <b>29,952</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
 
 ### 👥 Top developers in Oceania
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,085</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,087</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5948934?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a> <sub>&#64;nicknochnack</sub> | <b>13,158</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,124</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,481</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
@@ -72,8 +72,8 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇦🇺 <a href="../australia.md">Australia</a> | 🟢 <a href="../australia.md">100</a> | 1.4M | 🟢 <a href="../developers/australia.md">1,000</a> | 🟡 <a href="../contributors/australia.md">359</a> |
-| 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 390k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">298</a> |
+| 🇦🇺 <a href="../australia.md">Australia</a> | 🟢 <a href="../australia.md">100</a> | 1.4M | 🟢 <a href="../developers/australia.md">1,000</a> | 🟡 <a href="../contributors/australia.md">367</a> |
+| 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 390k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">304</a> |
 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | 🟢 <a href="../christmas-island.md">100</a> | 3.0k | 🟢 <a href="../developers/christmas-island.md">67</a> | 🟢 <a href="../contributors/christmas-island.md">17</a> |
 | 🇨🇨 <a href="../cocos-keeling-islands.md">Cocos (Keeling) Islands</a> | 🟢 <a href="../cocos-keeling-islands.md">66</a> | 33 | 🟢 <a href="../developers/cocos-keeling-islands.md">3</a> | 🟢 <a href="../contributors/cocos-keeling-islands.md">1</a> |
 | 🇳🇫 <a href="../norfolk-island.md">Norfolk Island</a> | 🟢 <a href="../norfolk-island.md">23</a> | 10 | 🟢 <a href="../developers/norfolk-island.md">6</a> | 🟢 <a href="../contributors/norfolk-island.md">2</a> |
@@ -82,10 +82,10 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇫🇯 <a href="../fiji.md">Fiji</a> | 🟡 <a href="../fiji.md">100</a> | 2.8k | 🟡 <a href="../developers/fiji.md">1,000</a> | 🟡 <a href="../contributors/fiji.md">219</a> |
+| 🇫🇯 <a href="../fiji.md">Fiji</a> | 🟡 <a href="../fiji.md">100</a> | 2.8k | 🟡 <a href="../developers/fiji.md">1,000</a> | 🟡 <a href="../contributors/fiji.md">224</a> |
 | 🇳🇨 <a href="../new-caledonia.md">New Caledonia</a> | 🟡 <a href="../new-caledonia.md">100</a> | 2.3k | 🟡 <a href="../developers/new-caledonia.md">320</a> | 🟡 <a href="../contributors/new-caledonia.md">137</a> |
 | 🇸🇧 <a href="../solomon-islands.md">Solomon Islands</a> | 🟢 <a href="../solomon-islands.md">100</a> | 489 | 🟢 <a href="../developers/solomon-islands.md">96</a> | 🟢 <a href="../contributors/solomon-islands.md">29</a> |
-| 🇵🇬 <a href="../papua-new-guinea.md">Papua New Guinea</a> | 🟡 <a href="../papua-new-guinea.md">100</a> | 302 | 🟡 <a href="../developers/papua-new-guinea.md">750</a> | 🟡 <a href="../contributors/papua-new-guinea.md">185</a> |
+| 🇵🇬 <a href="../papua-new-guinea.md">Papua New Guinea</a> | 🟡 <a href="../papua-new-guinea.md">100</a> | 302 | 🟡 <a href="../developers/papua-new-guinea.md">750</a> | 🟡 <a href="../contributors/papua-new-guinea.md">189</a> |
 | 🇻🇺 <a href="../vanuatu.md">Vanuatu</a> | 🟢 <a href="../vanuatu.md">100</a> | 54 | 🟢 <a href="../developers/vanuatu.md">80</a> | 🟢 <a href="../contributors/vanuatu.md">20</a> |
 
 ### Micronesia

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 374</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 131</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>131</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -71,12 +71,12 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Kx96xx"><img src="https://avatars.githubusercontent.com/u/69074246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kx96xx"><b>Karl Hulse</b></a><br><sub>&#64;Kx96xx · 0 followers</sub></td>
-<td align="right"><b>656</b></td>
-<td align="right">440</td>
-<td align="right">205</td>
+<td><a href="https://github.com/Kx96xx"><img src="https://avatars.githubusercontent.com/u/69074246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kx96xx"><b>Karl Hulse</b></a><br><sub>&#64;Kx96xx · 1 followers</sub></td>
+<td align="right"><b>679</b></td>
+<td align="right">452</td>
+<td align="right">214</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–130
+### Ranks 101–131
 
 <details>
-<summary><b>Ranks 101–130</b></summary>
+<summary><b>Ranks 101–131</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -964,6 +964,7 @@
 | 128 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **1** | 0 | 0 | 0 | 1 |
 | 129 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **1** | 0 | 0 | 0 | 0 |
 | 130 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -975,7 +976,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **487** | #1 |
-| 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **205** | #6 |
+| 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **214** | #6 |
 | 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
 | 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **104** | #13 |
 | 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **54** | #4 |
@@ -1022,8 +1023,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 370 of 374 discovered developers (4 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 374 of 374 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

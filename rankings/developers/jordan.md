@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 201</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl</sub></td>
 <td align="right"><b>211</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><sub>Amman ,Jordan</sub></td>
 </tr>
 <tr>
@@ -984,7 +984,7 @@
 | 342 | [Ma&#39;moun othman](https://github.com/mamounothman) <sub>&#64;mamounothman</sub> | **24** | 224 | <sub>Amman, Jordan</sub> |
 | 343 | [dasgoll](https://github.com/dasgoll) <sub>&#64;dasgoll</sub> | **24** | 100 | <sub>Amman, Jordan</sub> |
 | 344 | [Ashrf Obeidat](https://github.com/ashrf288) <sub>&#64;ashrf288</sub> | **24** | 75 | <sub>jordan</sub> |
-| 345 | [Ammar Al-Haroun](https://github.com/loplop05) <sub>&#64;loplop05</sub> | **24** | 61 | <sub>Jordan</sub> |
+| 345 | [Ammar Al-Haroun](https://github.com/loplop05) <sub>&#64;loplop05</sub> | **24** | 62 | <sub>Jordan</sub> |
 | 346 | [Niveen AL Smadi](https://github.com/NiveenAlSmadi) <sub>&#64;NiveenAlSmadi</sub> | **24** | 61 | <sub>Jordan</sub> |
 | 347 | [Sanad abujbra](https://github.com/sanadwj) <sub>&#64;sanadwj</sub> | **24** | 57 | <sub>Amman-Jordan</sub> |
 | 348 | [Miral Al-Abdullah](https://github.com/Miral-Alabdullah) <sub>&#64;Miral-Alabdullah</sub> | **24** | 46 | <sub>Jordan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,724 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,734 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

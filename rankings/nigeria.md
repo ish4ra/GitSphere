@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;134k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
 
 </div>
 
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
-<td align="right"><b>32,047</b></td>
-<td align="right">660</td>
+<td align="right"><b>32,084</b></td>
+<td align="right">663</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</sub></td>
-<td align="right"><b>17,867</b></td>
-<td align="right">894</td>
+<td align="right"><b>18,251</b></td>
+<td align="right">911</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
-<td align="right"><b>10,817</b></td>
-<td align="right">5,530</td>
+<td align="right"><b>10,815</b></td>
+<td align="right">5,529</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | HTML | 7 | ███▏ | 7.0k | #8 <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">calistus-igwilo/nitda-blockchain-schola…</a> |
 | C# | 5 | ██▎ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
-| Rust | 2 | ▉ | 19k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
+| Rust | 2 | ▉ | 20k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | Dart | 2 | ▉ | 658 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | C | 2 | ▉ | 519 | #62 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
 | Kotlin | 2 | ▉ | 385 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |

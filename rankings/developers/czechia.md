@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -769,8 +769,8 @@
 | 135 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **218** | 188 | <sub>Prague</sub> |
 | 136 | [Jan Pochyla](https://github.com/jpochyla) <sub>&#64;jpochyla</sub> | **217** | 42 | <sub>Prague</sub> |
 | 137 | [Petr Zemek](https://github.com/s3rvac) <sub>&#64;s3rvac</sub> | **214** | 40 | <sub>Brno, Czech Republic</sub> |
-| 138 | [Jan Tvrdík](https://github.com/JanTvrdik) <sub>&#64;JanTvrdik</sub> | **213** | 109 | <sub>Prague</sub> |
-| 139 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **212** | 112 | <sub>Prague, Czechia</sub> |
+| 138 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **212** | 112 | <sub>Prague, Czechia</sub> |
+| 139 | [Jan Tvrdík](https://github.com/JanTvrdik) <sub>&#64;JanTvrdik</sub> | **212** | 109 | <sub>Prague</sub> |
 | 140 | [Martin Janiczek](https://github.com/Janiczek) <sub>&#64;Janiczek</sub> | **211** | 138 | <sub>Ostrava, CZ</sub> |
 | 141 | [Martin Kavík](https://github.com/MartinKavik) <sub>&#64;MartinKavik</sub> | **210** | 143 | <sub>Prague</sub> |
 | 142 | [0xM4R71N](https://github.com/0xMartin) <sub>&#64;0xMartin</sub> | **210** | 38 | <sub>Czech Republic</sub> |
@@ -781,12 +781,12 @@
 | 147 | [Tomas Vondra](https://github.com/tvondra) <sub>&#64;tvondra</sub> | **204** | 113 | <sub>Prague</sub> |
 | 148 | [Marcel Dopita](https://github.com/moneytoo) <sub>&#64;moneytoo</sub> | **204** | 23 | <sub>Czech Republic</sub> |
 | 149 | [Patrik Simek](https://github.com/patriksimek) <sub>&#64;patriksimek</sub> | **203** | 48 | <sub>Prague, Czechia</sub> |
-| 150 | [Martin Zikmund](https://github.com/MartinZikmund) <sub>&#64;MartinZikmund</sub> | **202** | 211 | <sub>Prague, Czech Republic</sub> |
-| 151 | [Vojtěch Krása](https://github.com/krasa) <sub>&#64;krasa</sub> | **202** | 77 | <sub>Czech Republic</sub> |
-| 152 | [Vojtech Ruzicka](https://github.com/vojtechruz) <sub>&#64;vojtechruz</sub> | **202** | 63 | <sub>Prague, Czech Republic</sub> |
-| 153 | [John Linhart](https://github.com/escopecz) <sub>&#64;escopecz</sub> | **202** | 52 | <sub>Prague</sub> |
-| 154 | [Czechball](https://github.com/Czechball) <sub>&#64;Czechball</sub> | **202** | 43 | <sub>Czech Republic</sub> |
-| 155 | [Nikita Kuznetsov](https://github.com/KuznetsovNikita) <sub>&#64;KuznetsovNikita</sub> | **202** | 4 | <sub>Czech Republic</sub> |
+| 150 | [Vojtěch Krása](https://github.com/krasa) <sub>&#64;krasa</sub> | **202** | 77 | <sub>Czech Republic</sub> |
+| 151 | [Vojtech Ruzicka](https://github.com/vojtechruz) <sub>&#64;vojtechruz</sub> | **202** | 63 | <sub>Prague, Czech Republic</sub> |
+| 152 | [John Linhart](https://github.com/escopecz) <sub>&#64;escopecz</sub> | **202** | 52 | <sub>Prague</sub> |
+| 153 | [Czechball](https://github.com/Czechball) <sub>&#64;Czechball</sub> | **202** | 43 | <sub>Czech Republic</sub> |
+| 154 | [Nikita Kuznetsov](https://github.com/KuznetsovNikita) <sub>&#64;KuznetsovNikita</sub> | **202** | 4 | <sub>Czech Republic</sub> |
+| 155 | [Martin Zikmund](https://github.com/MartinZikmund) <sub>&#64;MartinZikmund</sub> | **201** | 211 | <sub>Prague, Czech Republic</sub> |
 | 156 | [Josef Šimánek](https://github.com/simi) <sub>&#64;simi</sub> | **197** | 392 | <sub>Prague, Czech republic</sub> |
 | 157 | [Ladislav Prskavec](https://github.com/abtris) <sub>&#64;abtris</sub> | **196** | 248 | <sub>Prague, Czech Republic</sub> |
 | 158 | [Kamil Tomšík](https://github.com/cztomsik) <sub>&#64;cztomsik</sub> | **196** | 11 | <sub>Brno, Czech Republic</sub> |

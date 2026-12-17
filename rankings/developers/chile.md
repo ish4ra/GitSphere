@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/bidah"><img src="https://avatars.githubusercontent.com/u/1574028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bidah"><b>Rodrigo Figueroa</b></a><br><sub>&#64;bidah</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">389</td>
+<td align="right">390</td>
 <td><sub>Maitencillo, Valparaiso, Chile.</sub></td>
 </tr>
 <tr>
@@ -868,11 +868,11 @@
 | 234 | [Daniel Santibáñez Polanco](https://github.com/dansanti) <sub>&#64;dansanti</sub> | **81** | 77 | <sub>Melipilla-Chile</sub> |
 | 235 | [Katerina Peñaloza](https://github.com/KaterinaPenaloza) <sub>&#64;KaterinaPenaloza</sub> | **81** | 23 | <sub>Chile</sub> |
 | 236 | [Oscar Cornejo Aguila](https://github.com/oscarcornejo) <sub>&#64;oscarcornejo</sub> | **80** | 99 | <sub>Santiago, Chile</sub> |
-| 237 | [Deivid Ignacio Parra](https://github.com/Deivid21) <sub>&#64;Deivid21</sub> | **80** | 92 | <sub>Santiago, Chile</sub> |
-| 238 | [Iair Linker](https://github.com/iair) <sub>&#64;iair</sub> | **80** | 90 | <sub>Chile</sub> |
-| 239 | [Javier Lopatin](https://github.com/JavierLopatin) <sub>&#64;JavierLopatin</sub> | **80** | 36 | <sub>Santiago, Chile</sub> |
-| 240 | [Jaime Hernández](https://github.com/devjaime) <sub>&#64;devjaime</sub> | **79** | 494 | <sub>Santiago de Chile</sub> |
-| 241 | [Pato Pérez](https://github.com/prezdev88) <sub>&#64;prezdev88</sub> | **79** | 131 | <sub>Chile</sub> |
+| 237 | [Iair Linker](https://github.com/iair) <sub>&#64;iair</sub> | **80** | 90 | <sub>Chile</sub> |
+| 238 | [Javier Lopatin](https://github.com/JavierLopatin) <sub>&#64;JavierLopatin</sub> | **80** | 36 | <sub>Santiago, Chile</sub> |
+| 239 | [Jaime Hernández](https://github.com/devjaime) <sub>&#64;devjaime</sub> | **79** | 494 | <sub>Santiago de Chile</sub> |
+| 240 | [Pato Pérez](https://github.com/prezdev88) <sub>&#64;prezdev88</sub> | **79** | 131 | <sub>Chile</sub> |
+| 241 | [Deivid Ignacio Parra](https://github.com/Deivid21) <sub>&#64;Deivid21</sub> | **79** | 92 | <sub>Santiago, Chile</sub> |
 | 242 | [Nelson Lopez](https://github.com/darltrash) <sub>&#64;darltrash</sub> | **79** | 61 | <sub>Chile</sub> |
 | 243 | [Gonzalo De Spírito](https://github.com/gdespirito) <sub>&#64;gdespirito</sub> | **79** | 57 | <sub>Santiago, Chile</sub> |
 | 244 | [Rodrigo Gaona](https://github.com/Gaonuk) <sub>&#64;Gaonuk</sub> | **79** | 50 | <sub>Santiago, Chile.</sub> |

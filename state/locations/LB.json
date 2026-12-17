@@ -6,9 +6,9 @@
 "terms": {"count":61,"fingerprint":"61:676a4599"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Lebanon","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-12T10:26:31Z","2026-11-23T12:44:16Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2024-07-02T08:08:45Z","2025-09-12T10:26:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:33:13Z","2024-07-02T08:08:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:22:09Z","2022-02-09T03:33:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:08Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:44:16.626Z","stats":{"splits":31,"leaves":27,"pages":77}},
+"active": {"term":"Lebanon","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-12T10:26:31Z","2026-11-23T12:44:16Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2024-07-02T08:08:45Z","2025-09-12T10:26:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:33:13Z","2024-07-02T08:08:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:22:09Z","2022-02-09T03:33:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:08Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:44:16.626Z","stats":{"splits":31,"leaves":27,"pages":83}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":77,"accounts":2716},
+"stats": {"requests":114,"pages":83,"accounts":3016},
 "updatedAt": "2026-11-23T12:44:16.626Z"
 }

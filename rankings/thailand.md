@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,559</b></td>
-<td align="right">636</td>
+<td align="right"><b>19,500</b></td>
+<td align="right">639</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,326</b></td>
-<td align="right">2,589</td>
+<td align="right"><b>17,361</b></td>
+<td align="right">2,590</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,252</b></td>
-<td align="right">2,332</td>
+<td align="right"><b>11,269</b></td>
+<td align="right">2,343</td>
 <td>C#</td>
 </tr>
 <tr>

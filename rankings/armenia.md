@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
-<td align="right"><b>10,194</b></td>
-<td align="right">6,051</td>
+<td align="right"><b>10,195</b></td>
+<td align="right">6,050</td>
 <td>C#</td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;30k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VE.json">JSON</a>
 
 </div>
 
@@ -360,45 +360,45 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">13</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/sweetie.nvim"><b>NTBBloodbath/sweetie.nvim</b></a><br><sub>A clean, delightful and highly customizable Neovim colorscheme written in Lua</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/eink-calendar"><b>martinberlin/eink-calendar</b></a><br><sub>A very easy, almost zero-configuration, ESP8266/ESP32 E-ink calendar. Caution: UNMAINTAINED Please use CalEPD / Cale-idf</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">8</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/dotfiles"><b>VonHeikemen/dotfiles</b></a></td>
 <td align="right"><b>103</b></td>
 <td align="right">14</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Dockershelf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dockershelf/dockershelf"><b>Dockershelf/dockershelf</b></a><br><sub>A repository containing useful, lightweight and reliable dockerfiles.</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">13</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Ezzz-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezzz-dev/OTHire"><b>Ezzz-dev/OTHire</b></a><br><sub>OpenTibia Server for Tibia 7.72</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">78</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">12</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -744,7 +744,7 @@
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Shell | 4 | ██▎ | 499 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
-| Kotlin | 2 | █▏ | 746 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 764 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 306 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 102</sub> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 104</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>102</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>104</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -927,15 +927,17 @@
 </tbody>
 </table>
 
-### Ranks 101–102
+### Ranks 101–104
 
 <details>
-<summary><b>Ranks 101–102</b></summary>
+<summary><b>Ranks 101–104</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [CloudCarib](https://github.com/Scott-CloudCarib) <sub>&#64;Scott-CloudCarib</sub> | **1** | 0 | 0 | 0 | 1 |
-| 102 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [Jayuice123](https://github.com/jermainevdouglas-byte) <sub>&#64;jermainevdouglas-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [Jose Saporito](https://github.com/jose-hirooks) <sub>&#64;jose-hirooks</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [CloudCarib](https://github.com/Scott-CloudCarib) <sub>&#64;Scott-CloudCarib</sub> | **1** | 0 | 0 | 0 | 1 |
+| 104 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -992,7 +994,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 371 of 416 discovered developers (45 awaiting measurement).
+- **Measured:** 379 of 416 discovered developers (37 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 52 of 61 in round 1.

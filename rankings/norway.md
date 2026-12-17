@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;605k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;606k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
 
 </div>
 
@@ -25,49 +25,49 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>122,876</b></td>
-<td align="right">13,932</td>
+<td align="right"><b>123,239</b></td>
+<td align="right">13,976</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>47,076</b></td>
-<td align="right">2,438</td>
+<td align="right"><b>47,202</b></td>
+<td align="right">2,445</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
 <td align="right"><b>29,908</b></td>
-<td align="right">846</td>
+<td align="right">850</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/tipsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tipsy/profile-summary-for-github"><b>tipsy/profile-summary-for-github</b></a><br><sub>Tool for visualizing GitHub profiles</sub></td>
-<td align="right"><b>19,942</b></td>
-<td align="right">509</td>
+<td align="right"><b>19,943</b></td>
+<td align="right">508</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AndyMik90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyMik90/Aperant"><b>AndyMik90/Aperant</b></a><br><sub>Autonomous multi-session AI coding</sub></td>
-<td align="right"><b>14,631</b></td>
+<td align="right"><b>14,633</b></td>
 <td align="right">1,869</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unleash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unleash/unleash"><b>Unleash/unleash</b></a><br><sub>Open-source feature management platform</sub></td>
-<td align="right"><b>14,380</b></td>
-<td align="right">933</td>
+<td align="right"><b>14,396</b></td>
+<td align="right">936</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/remark"><b>gnab/remark</b></a><br><sub>A simple, in-browser, markdown-driven slideshow tool.</sub></td>
-<td align="right"><b>12,995</b></td>
+<td align="right"><b>12,993</b></td>
 <td align="right">867</td>
 <td>JavaScript</td>
 </tr>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/highcharts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highcharts/highcharts"><b>highcharts/highcharts</b></a><br><sub>Highcharts JS, the JavaScript charting framework</sub></td>
 <td align="right"><b>12,506</b></td>
-<td align="right">3,873</td>
+<td align="right">3,875</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
-<td align="right"><b>9,595</b></td>
-<td align="right">435</td>
+<td align="right"><b>9,597</b></td>
+<td align="right">439</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 12 | ████████ | 153k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
+| Python | 12 | ████████ | 154k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
 | JavaScript | 12 | ████████ | 56k | #7 <a href="https://github.com/gnab/remark">gnab/remark</a> |
 | Swift | 12 | ████████ | 35k | #27 <a href="https://github.com/hyperoslo/ImagePicker">hyperoslo/ImagePicker</a> |
 | TypeScript | 11 | ███████▍ | 112k | #2 <a href="https://github.com/mifi/lossless-cut">mifi/lossless-cut</a> |

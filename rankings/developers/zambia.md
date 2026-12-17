@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 260</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -942,7 +942,7 @@
 | 300 | [Moses Sabao](https://github.com/mosessabao) <sub>&#64;mosessabao</sub> | **11** | 2 | <sub>Lusaka, Zambia</sub> |
 | 301 | [Joseph (Matthias) Nchimunya](https://github.com/nchimunyascripts) <sub>&#64;nchimunyascripts</sub> | **10** | 74 | <sub>Lusaka, Zambia</sub> |
 | 302 | [Innocent Manda](https://github.com/Chipatenii) <sub>&#64;Chipatenii</sub> | **10** | 58 | <sub>Zambia</sub> |
-| 303 | [Kanai](https://github.com/kanaisteve) <sub>&#64;kanaisteve</sub> | **10** | 37 | <sub>Lusaka, Zambia</sub> |
+| 303 | [Kanai](https://github.com/kanaisteve) <sub>&#64;kanaisteve</sub> | **10** | 36 | <sub>Lusaka, Zambia</sub> |
 | 304 | [Charles Malama](https://github.com/CodeK1ng) <sub>&#64;CodeK1ng</sub> | **10** | 33 | <sub>Lusaka, Zambia</sub> |
 | 305 | [Mwale Kalenga](https://github.com/Mwalek) <sub>&#64;Mwalek</sub> | **10** | 32 | <sub>Lusaka, Zambia</sub> |
 | 306 | [Andrew Nkhata](https://github.com/andray-nkhatel) <sub>&#64;andray-nkhatel</sub> | **10** | 27 | <sub>Lusaka, Zambia</sub> |

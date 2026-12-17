@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 308</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
+<td align="right"><b>785</b></td>
+<td align="right">6</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/mssm199996"><img src="https://avatars.githubusercontent.com/u/50867911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mssm199996"><b>MOULEY SLIMANE Sidi Mohamed</b></a><br><sub>&#64;mssm199996</sub></td>
 <td align="right"><b>768</b></td>
 <td align="right">39</td>
 <td><sub>Algeria, Tlemcen</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/skuza-oss"><img src="https://avatars.githubusercontent.com/u/343916803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuza-oss"><b>SKUZA</b></a><br><sub>&#64;skuza-oss</sub></td>
-<td align="right"><b>766</b></td>
-<td align="right">6</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -480,28 +480,28 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/kossa"><img src="https://avatars.githubusercontent.com/u/1175584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kossa"><b>Kouceyla</b></a><br><sub>&#64;kossa</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">34</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/boussadjra"><img src="https://avatars.githubusercontent.com/u/11801238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boussadjra"><b>Brahim</b></a><br><sub>&#64;boussadjra</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">38</td>
 <td><sub>Hadj Mechri Laghout ⇄ Bab Ezzouar Algiers, Alge…</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/ahmaddahbi"><img src="https://avatars.githubusercontent.com/u/301920879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmaddahbi"><b>Abdelkader B.</b></a><br><sub>&#64;ahmaddahbi</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">1</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/mdouaour"><img src="https://avatars.githubusercontent.com/u/19255519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdouaour"><b>Mohammed Yassine Douaouria</b></a><br><sub>&#64;mdouaour</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">111</td>
 <td><sub>Algeria</sub></td>
 </tr>

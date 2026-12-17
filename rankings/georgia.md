@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,9 +25,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,432</b></td>
-<td align="right">630</td>
-<td>TypeScript</td>
+<td align="right"><b>9,449</b></td>
+<td align="right">633</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by TypeScript (19 repositories)</summary>
+<summary><b>21 languages</b> — led by JavaScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 19 | ████████ | 21k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | JavaScript | 19 | ████████ | 11k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
+| TypeScript | 18 | ███████▋ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
 | Python | 12 | █████ | 6.8k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
 | C# | 10 | ████▎ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
 | PHP | 10 | ████▎ | 5.4k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
@@ -741,12 +741,12 @@
 | Shell | 3 | █▎ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | HTML | 3 | █▎ | 1.8k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
 | Swift | 3 | █▎ | 1.1k | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
+| Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | Java | 2 | ▉ | 957 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #78 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
 | Rust | 1 | ▍ | 2.0k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
-| Go | 1 | ▍ | 1.7k | #11 <a href="https://github.com/n7olkachev/imgdiff">n7olkachev/imgdiff</a> |
 | Jupyter Notebook | 1 | ▍ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
 | CoffeeScript | 1 | ▍ | 1.2k | #16 <a href="https://github.com/andreyvit/json-diff">andreyvit/json-diff</a> |
 | GDScript | 1 | ▍ | 424 | #42 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |

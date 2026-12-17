@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 790</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 790</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/romanamangeldiev"><img src="https://avatars.githubusercontent.com/u/101743798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romanamangeldiev"><b>Roman Amangeldiev</b></a><br><sub>&#64;romanamangeldiev</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">2</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -809,7 +809,7 @@
 | 175 | [Toyjan Yaziyev](https://github.com/yaziyevtoyjan) <sub>&#64;yaziyevtoyjan</sub> | **8** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
 | 176 | [rovshen99](https://github.com/rovshen99) <sub>&#64;rovshen99</sub> | **8** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
 | 177 | [Ahmed Batyrov](https://github.com/ahmedbatyrov) <sub>&#64;ahmedbatyrov</sub> | **8** | 7 | <sub>Turkmenistan, Mary</sub> |
-| 178 | [ChinGiz](https://github.com/CodeAssasinKing) <sub>&#64;CodeAssasinKing</sub> | **8** | 6 | <sub>Turkmenistan</sub> |
+| 178 | [ChinGiz](https://github.com/CodeAssasinKing) <sub>&#64;CodeAssasinKing</sub> | **8** | 7 | <sub>Turkmenistan</sub> |
 | 179 | [Gurbangeldi](https://github.com/GurbanMC) <sub>&#64;GurbanMC</sub> | **8** | 3 | <sub>Turkemenistan/Ashgabat</sub> |
 | 180 | [Myrat](https://github.com/myrat1334) <sub>&#64;myrat1334</sub> | **8** | 3 | <sub>Turkmenistan</sub> |
 | 181 | [Suxanoff](https://github.com/The-Suhan) <sub>&#64;The-Suhan</sub> | **8** | 3 | <sub>Ashgabat, Turkmenistan</sub> |

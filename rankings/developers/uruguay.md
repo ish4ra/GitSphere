@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/MauroEldritch"><img src="https://avatars.githubusercontent.com/u/1292978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauroEldritch"><b>Mauro Eldritch</b></a><br><sub>&#64;MauroEldritch</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">29</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -809,12 +809,12 @@
 | 175 | [Laura Diaz](https://github.com/lalidiaz) <sub>&#64;lalidiaz</sub> | **44** | 50 | <sub>Montevideo, Uruguay</sub> |
 | 176 | [Ivan L&#39;olivier](https://github.com/ivanlolivier) <sub>&#64;ivanlolivier</sub> | **44** | 30 | <sub>Montevideo, Uruguay</sub> |
 | 177 | [Nicolas Gorga](https://github.com/NicolasGorga) <sub>&#64;NicolasGorga</sub> | **44** | 24 | <sub>Uruguay, Montevideo</sub> |
-| 178 | [Enmanuel Delgado](https://github.com/enmanuel52) <sub>&#64;enmanuel52</sub> | **44** | 22 | <sub>Montevideo, Uruguay</sub> |
-| 179 | [Donato Aguirre](https://github.com/donatoaguirre24) <sub>&#64;donatoaguirre24</sub> | **44** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 180 | [Marcelo Ramos](https://github.com/marcelor) <sub>&#64;marcelor</sub> | **43** | 38 | <sub>Montevideo, Uruguay</sub> |
-| 181 | [Mateo Gallo](https://github.com/mateogall0) <sub>&#64;mateogall0</sub> | **43** | 36 | <sub>Uruguay</sub> |
-| 182 | [Luar Roji](https://github.com/cyberplant) <sub>&#64;cyberplant</sub> | **43** | 33 | <sub>Montevideo, Uruguay</sub> |
-| 183 | [VLADIMIR KOBZEV](https://github.com/kobzevvv) <sub>&#64;kobzevvv</sub> | **43** | 27 | <sub>Uruguay, Montevideo</sub> |
+| 178 | [Donato Aguirre](https://github.com/donatoaguirre24) <sub>&#64;donatoaguirre24</sub> | **44** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 179 | [Marcelo Ramos](https://github.com/marcelor) <sub>&#64;marcelor</sub> | **43** | 38 | <sub>Montevideo, Uruguay</sub> |
+| 180 | [Mateo Gallo](https://github.com/mateogall0) <sub>&#64;mateogall0</sub> | **43** | 36 | <sub>Uruguay</sub> |
+| 181 | [Luar Roji](https://github.com/cyberplant) <sub>&#64;cyberplant</sub> | **43** | 33 | <sub>Montevideo, Uruguay</sub> |
+| 182 | [VLADIMIR KOBZEV](https://github.com/kobzevvv) <sub>&#64;kobzevvv</sub> | **43** | 27 | <sub>Uruguay, Montevideo</sub> |
+| 183 | [Enmanuel Delgado](https://github.com/enmanuel52) <sub>&#64;enmanuel52</sub> | **43** | 22 | <sub>Montevideo, Uruguay</sub> |
 | 184 | [Eugix](https://github.com/EugeniaMatto) <sub>&#64;EugeniaMatto</sub> | **43** | 20 | <sub>Montevideo, Uruguay</sub> |
 | 185 | [Marcus Lundstedt](https://github.com/SuecoMarcus) <sub>&#64;SuecoMarcus</sub> | **43** | 11 | <sub>Montevideo, Uruguay</sub> |
 | 186 | [Nicolas Santos](https://github.com/nsantos16) <sub>&#64;nsantos16</sub> | **42** | 29 | <sub>Uruguay,Montevideo</sub> |

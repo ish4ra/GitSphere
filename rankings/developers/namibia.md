@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,45 +402,45 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/RaoulBock"><img src="https://avatars.githubusercontent.com/u/52930905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaoulBock"><b>RAOUL BOCK</b></a><br><sub>&#64;RaoulBock</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">22</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/rhapsodic-numrod"><img src="https://avatars.githubusercontent.com/u/48629623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhapsodic-numrod"><b>Profiliu</b></a><br><sub>&#64;rhapsodic-numrod</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td><sub>Windhoek Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/mariwidecode"><img src="https://avatars.githubusercontent.com/u/324843781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariwidecode"><b>Mario Hainana</b></a><br><sub>&#64;mariwidecode</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td><sub>Windhoek Namibia (Khomas)</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/mou-rush"><img src="https://avatars.githubusercontent.com/u/69241623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mou-rush"><b>Moureen</b></a><br><sub>&#64;mou-rush</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">92</td>
 <td><sub>Swakopmund, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/DanKibwikaAkillix"><img src="https://avatars.githubusercontent.com/u/137364889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanKibwikaAkillix"><b>DanKibwikaAkillix</b></a><br><sub>&#64;DanKibwikaAkillix</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">36</td>
 <td><sub>namibia/Windeok</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">22</td>
 <td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/RaoulBock"><img src="https://avatars.githubusercontent.com/u/52930905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaoulBock"><b>RAOUL BOCK</b></a><br><sub>&#64;RaoulBock</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">22</td>
+<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Windhoek | 370 | ████████ | #2 <a href="https://github.com/Justin-sketch">&#64;Justin-sketch</a> |
-| Windhoek Namibia | 44 | █ | #56 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
+| Windhoek Namibia | 44 | █ | #55 <a href="https://github.com/rhapsodic-numrod">&#64;rhapsodic-numrod</a> |
 | Walvis Bay | 14 | ▎ | #5 <a href="https://github.com/Lucas-Erkana">&#64;Lucas-Erkana</a> |
 | Swakopmund | 11 | ▎ | #33 <a href="https://github.com/rolandihms">&#64;rolandihms</a> |
 | Namibia Windhoek | 6 | ▏ | #120 <a href="https://github.com/antonlungameni">&#64;antonlungameni</a> |

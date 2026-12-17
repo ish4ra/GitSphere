@@ -48,7 +48,7 @@
   {"rank":39,"id":"MDQ6VXNlcjgxMzg1NTUy","login":"Anna-Kostiuk","name":"Anna Kostiuk","url":"https://github.com/Anna-Kostiuk","avatarUrl":"https://avatars.githubusercontent.com/u/81385552?s=80&v=4","followers":1,"publicRepos":8,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":40,"id":"MDQ6VXNlcjE0OTM4Mjc1","login":"eliapasqualini","name":"Elia Pasqualini","url":"https://github.com/eliapasqualini","avatarUrl":"https://avatars.githubusercontent.com/u/14938275?s=80&v=4","followers":1,"publicRepos":8,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":41,"id":"U_kgDODHjnNQ","login":"andreafabbri97","name":"Andrea Fabbri","url":"https://github.com/andreafabbri97","avatarUrl":"https://avatars.githubusercontent.com/u/209250101?s=80&v=4","followers":1,"publicRepos":7,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":42,"id":"MDQ6VXNlcjE0NTY0MzA=","login":"andreaventuri","name":"Andrea","url":"https://github.com/andreaventuri","avatarUrl":"https://avatars.githubusercontent.com/u/1456430?s=80&v=4","followers":1,"publicRepos":7,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":42,"id":"MDQ6VXNlcjE0NTY0MzA=","login":"andreaventuri","name":"Andrea","url":"https://github.com/andreaventuri","avatarUrl":"https://avatars.githubusercontent.com/u/1456430?s=80&v=4","followers":1,"publicRepos":7,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":43,"id":"MDQ6VXNlcjM1NTA5Mzkx","login":"brunodotgg","name":"Bruno","url":"https://github.com/brunodotgg","avatarUrl":"https://avatars.githubusercontent.com/u/35509391?s=80&v=4","followers":1,"publicRepos":6,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":44,"id":"MDQ6VXNlcjE1MTIxMzgx","login":"pigorg","name":"alessandro gnola","url":"https://github.com/pigorg","avatarUrl":"https://avatars.githubusercontent.com/u/15121381?s=80&v=4","followers":1,"publicRepos":6,"location":"san marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":45,"id":"MDQ6VXNlcjYxNjkwMTQ1","login":"matteorossi-thespacesm","name":null,"url":"https://github.com/matteorossi-thespacesm","avatarUrl":"https://avatars.githubusercontent.com/u/61690145?s=80&v=4","followers":1,"publicRepos":5,"location":"Strada Cardio 58 47899 Serravalle San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -137,8 +137,8 @@
   {"rank":128,"id":"MDQ6VXNlcjMxNzMxOTAw","login":"TaraNico","name":"Nicola Lazzari","url":"https://github.com/TaraNico","avatarUrl":"https://avatars.githubusercontent.com/u/31731900?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":129,"id":"MDQ6VXNlcjEzODg0MDQ5","login":"willysm","name":"William","url":"https://github.com/willysm","avatarUrl":"https://avatars.githubusercontent.com/u/13884049?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "447f3762fbf64e51",
-"updatedAt": "2026-12-17T14:55:45.047Z",
+"contentHash": "d3878c133ad7afac",
+"updatedAt": "2026-12-17T15:38:53.049Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T14:55:45.047Z"
+"generatedAt": "2026-12-17T15:38:53.049Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,15 +151,15 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">21</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">8</td>
+<td align="right"><b>203</b></td>
+<td align="right">7</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -780,8 +780,8 @@
 | 146 | [Arthur Kalule](https://github.com/kalsmic) <sub>&#64;kalsmic</sub> | **53** | 193 | <sub>Uganda</sub> |
 | 147 | [Martin Joseph Lubowa](https://github.com/martin-creator) <sub>&#64;martin-creator</sub> | **53** | 172 | <sub>Kampala-Uganda</sub> |
 | 148 | [Isaac Obella](https://github.com/wizlif) <sub>&#64;wizlif</sub> | **53** | 107 | <sub>Uganda</sub> |
-| 149 | [Tumusiime Ezra](https://github.com/jet2018) <sub>&#64;jet2018</sub> | **53** | 93 | <sub>Kampala Uganda</sub> |
-| 150 | [Mugoya Dihfahsih](https://github.com/Dihfahsih1) <sub>&#64;Dihfahsih1</sub> | **52** | 112 | <sub>Kampala, Uganda</sub> |
+| 149 | [Mugoya Dihfahsih](https://github.com/Dihfahsih1) <sub>&#64;Dihfahsih1</sub> | **52** | 112 | <sub>Kampala, Uganda</sub> |
+| 150 | [Tumusiime Ezra](https://github.com/jet2018) <sub>&#64;jet2018</sub> | **52** | 93 | <sub>Kampala Uganda</sub> |
 | 151 | [Peter Bukama Mulinzi](https://github.com/pbmulinzi) <sub>&#64;pbmulinzi</sub> | **52** | 2 | <sub>Kampala Uganda</sub> |
 | 152 | [Leader Ruvuna](https://github.com/leaderruvuna) <sub>&#64;leaderruvuna</sub> | **51** | 0 | <sub>kampala</sub> |
 | 153 | [emmilly immaculate](https://github.com/maqamylee0) <sub>&#64;maqamylee0</sub> | **50** | 202 | <sub>Uganda</sub> |

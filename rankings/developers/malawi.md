@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/macneil265"><img src="https://avatars.githubusercontent.com/u/33123884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macneil265"><b>Mac Neil</b></a><br><sub>&#64;macneil265</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">4</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/PreciousNyasulu"><img src="https://avatars.githubusercontent.com/u/62704803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PreciousNyasulu"><b>Precious Nyasulu</b></a><br><sub>&#64;PreciousNyasulu</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">39</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>

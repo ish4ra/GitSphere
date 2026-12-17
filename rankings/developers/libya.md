@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -745,10 +745,10 @@
 | 111 | [AlMA PRO LEADER](https://github.com/almapro) <sub>&#64;almapro</sub> | **21** | 20 | <sub>Libya</sub> |
 | 112 | [Faraj Alhapony](https://github.com/alhaponyfaraj) <sub>&#64;alhaponyfaraj</sub> | **21** | 15 | <sub>Benghazi, Libya</sub> |
 | 113 | [Faisal Faraj](https://github.com/FaisalFaraj) <sub>&#64;FaisalFaraj</sub> | **21** | 12 | <sub>Libya</sub> |
-| 114 | [Ahmed Gharghar](https://github.com/ahmed-gharghar) <sub>&#64;ahmed-gharghar</sub> | **21** | 10 | <sub>Libya</sub> |
-| 115 | [حسن أحمد أبومنيار](https://github.com/Hasan-AbouMinyar) <sub>&#64;Hasan-AbouMinyar</sub> | **21** | 6 | <sub>Tripoli - Libya</sub> |
-| 116 | [Mohammed Nouh](https://github.com/mNouh94) <sub>&#64;mNouh94</sub> | **21** | 2 | <sub>Libya, Tripoli</sub> |
-| 117 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **20** | 20 | <sub>Libya</sub> |
+| 114 | [حسن أحمد أبومنيار](https://github.com/Hasan-AbouMinyar) <sub>&#64;Hasan-AbouMinyar</sub> | **21** | 6 | <sub>Tripoli - Libya</sub> |
+| 115 | [Mohammed Nouh](https://github.com/mNouh94) <sub>&#64;mNouh94</sub> | **21** | 2 | <sub>Libya, Tripoli</sub> |
+| 116 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **20** | 20 | <sub>Libya</sub> |
+| 117 | [Ahmed Gharghar](https://github.com/ahmed-gharghar) <sub>&#64;ahmed-gharghar</sub> | **20** | 10 | <sub>Libya</sub> |
 | 118 | [Ibrahim H. Sluma](https://github.com/MrLibya) <sub>&#64;MrLibya</sub> | **20** | 10 | <sub>Libya</sub> |
 | 119 | [Ayoub Alfurjani](https://github.com/ZeroGDrive) <sub>&#64;ZeroGDrive</sub> | **20** | 5 | <sub>Libya</sub> |
 | 120 | [Abdulrahman Ellafi](https://github.com/AbdoEllafi04) <sub>&#64;AbdoEllafi04</sub> | **20** | 4 | <sub>Tripoli, Libya</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 10 of 108 in round 1.
+- **Location discovery:** term 13 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 159</sub></a> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,9 +813,9 @@
 | 179 | [Julien BARRAU](https://github.com/Julien-BARRAU) <sub>&#64;Julien-BARRAU</sub> | **1** | 1 | <sub>La Réunion</sub> |
 | 180 | [ludonara](https://github.com/ludonara) <sub>&#64;ludonara</sub> | **1** | 1 | <sub>Réunion</sub> |
 | 181 | [Maxime FONTAINE](https://github.com/Max-Fontaine) <sub>&#64;Max-Fontaine</sub> | **1** | 1 | <sub>Réunion</sub> |
-| 182 | [Raccoon974](https://github.com/azimakbaraly) <sub>&#64;azimakbaraly</sub> | **1** | 0 | <sub>Saint-Denis, La Réunion</sub> |
-| 183 | [Brunov974](https://github.com/BrunoV974) <sub>&#64;BrunoV974</sub> | **1** | 0 | <sub>La Réunion</sub> |
-| 184 | [Simon DOIGNEAUX](https://github.com/charter974) <sub>&#64;charter974</sub> | **1** | 0 | <sub>Le TAMPON</sub> |
+| 182 | [Simon DOIGNEAUX](https://github.com/SDoigneaux) <sub>&#64;SDoigneaux</sub> | **1** | 1 | <sub>Le TAMPON</sub> |
+| 183 | [Raccoon974](https://github.com/azimakbaraly) <sub>&#64;azimakbaraly</sub> | **1** | 0 | <sub>Saint-Denis, La Réunion</sub> |
+| 184 | [Brunov974](https://github.com/BrunoV974) <sub>&#64;BrunoV974</sub> | **1** | 0 | <sub>La Réunion</sub> |
 | 185 | [Dany Derigon](https://github.com/danyderigon) <sub>&#64;danyderigon</sub> | **1** | 0 | <sub>La Réunion</sub> |
 | 186 | [Fabrice KBIDI](https://github.com/fkbidi) <sub>&#64;fkbidi</sub> | **1** | 0 | <sub>La Réunion</sub> |
 | 187 | [Franky.re](https://github.com/FrankyTecher) <sub>&#64;FrankyTecher</sub> | **1** | 0 | <sub>La Réunion</sub> |

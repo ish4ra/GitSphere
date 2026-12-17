@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,51 +647,51 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/Alek07"><img src="https://avatars.githubusercontent.com/u/35198616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alek07"><b>Alek Rutherford</b></a><br><sub>&#64;Alek07</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">22</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/Vortecsmaster"><img src="https://avatars.githubusercontent.com/u/19583760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vortecsmaster"><b>Vortecs</b></a><br><sub>&#64;Vortecsmaster</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/infrony"><img src="https://avatars.githubusercontent.com/u/1005749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infrony"><b>Rodney Guillen</b></a><br><sub>&#64;infrony</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">11</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/luisgvalera"><img src="https://avatars.githubusercontent.com/u/61433922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisgvalera"><b>Luis Valera</b></a><br><sub>&#64;luisgvalera</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Emilylamasprogramadora"><img src="https://avatars.githubusercontent.com/u/338217899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emilylamasprogramadora"><b>EmilyLaMasProgramadora</b></a><br><sub>&#64;Emilylamasprogramadora</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Extibax"><img src="https://avatars.githubusercontent.com/u/29496152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Extibax"><b>Juan Bedoya (Bedoya Dev)</b></a><br><sub>&#64;Extibax</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">65</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ralphdev"><img src="https://avatars.githubusercontent.com/u/16153863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralphdev"><b>Rafael Martínez</b></a><br><sub>&#64;ralphdev</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">35</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/Alek07"><img src="https://avatars.githubusercontent.com/u/35198616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alek07"><b>Alek Rutherford</b></a><br><sub>&#64;Alek07</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">22</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,14 +774,14 @@
 | 140 | [Abdullah Safi](https://github.com/Abdullah-Safi-8656) <sub>&#64;Abdullah-Safi-8656</sub> | **33** | 32 | <sub>Afghanistan</sub> |
 | 141 | [Hasib](https://github.com/Pooya-Azizi) <sub>&#64;Pooya-Azizi</sub> | **33** | 0 | <sub>Afghanistan Kabul</sub> |
 | 142 | [Mahram Hossain Nazary](https://github.com/mhnazary) <sub>&#64;mhnazary</sub> | **32** | 54 | <sub>Kabul, Afghanistan</sub> |
-| 143 | [Mohammad Suliman joya](https://github.com/SulimanJoya) <sub>&#64;SulimanJoya</sub> | **32** | 30 | <sub>Kabul, Afghanistan</sub> |
-| 144 | [Alisina](https://github.com/real-ali) <sub>&#64;real-ali</sub> | **32** | 28 | <sub>Afghanistan</sub> |
-| 145 | [Reza Habibi](https://github.com/RezaHabibi1001) <sub>&#64;RezaHabibi1001</sub> | **32** | 19 | <sub>Afghanistan</sub> |
-| 146 | [Tofan Khoshal](https://github.com/tofankhoshal91-pixel) <sub>&#64;tofankhoshal91-pixel</sub> | **32** | 1 | <sub>Afghanistan</sub> |
-| 147 | [Dawlatzai Ghousi](https://github.com/dghousi) <sub>&#64;dghousi</sub> | **31** | 122 | <sub>Kabul, Afghanistan</sub> |
-| 148 | [Abdullah](https://github.com/abdullah97-pro) <sub>&#64;abdullah97-pro</sub> | **31** | 69 | <sub>Afghanistan</sub> |
-| 149 | [Hamid Hussainy](https://github.com/Hamid313-coder) <sub>&#64;Hamid313-coder</sub> | **31** | 58 | <sub>Herat, Afghanistan</sub> |
-| 150 | [Yasin mohammadi](https://github.com/yasin1376) <sub>&#64;yasin1376</sub> | **31** | 34 | <sub>Afghanistan</sub> |
+| 143 | [Alisina](https://github.com/real-ali) <sub>&#64;real-ali</sub> | **32** | 28 | <sub>Afghanistan</sub> |
+| 144 | [Reza Habibi](https://github.com/RezaHabibi1001) <sub>&#64;RezaHabibi1001</sub> | **32** | 19 | <sub>Afghanistan</sub> |
+| 145 | [Tofan Khoshal](https://github.com/tofankhoshal91-pixel) <sub>&#64;tofankhoshal91-pixel</sub> | **32** | 1 | <sub>Afghanistan</sub> |
+| 146 | [Dawlatzai Ghousi](https://github.com/dghousi) <sub>&#64;dghousi</sub> | **31** | 122 | <sub>Kabul, Afghanistan</sub> |
+| 147 | [Abdullah](https://github.com/abdullah97-pro) <sub>&#64;abdullah97-pro</sub> | **31** | 69 | <sub>Afghanistan</sub> |
+| 148 | [Hamid Hussainy](https://github.com/Hamid313-coder) <sub>&#64;Hamid313-coder</sub> | **31** | 58 | <sub>Herat, Afghanistan</sub> |
+| 149 | [Yasin mohammadi](https://github.com/yasin1376) <sub>&#64;yasin1376</sub> | **31** | 34 | <sub>Afghanistan</sub> |
+| 150 | [Mohammad Suliman joya](https://github.com/SulimanJoya) <sub>&#64;SulimanJoya</sub> | **31** | 30 | <sub>Kabul, Afghanistan</sub> |
 | 151 | [Esmatullah Najrabi](https://github.com/EsmatullahNajrabi) <sub>&#64;EsmatullahNajrabi</sub> | **31** | 13 | <sub>Kabul, Afghanistan</sub> |
 | 152 | [Marwa Sayed](https://github.com/Marwa-Sayed12) <sub>&#64;Marwa-Sayed12</sub> | **30** | 69 | <sub>Afghanistan</sub> |
 | 153 | [Marzia Jalili](https://github.com/MarziaJalili) <sub>&#64;MarziaJalili</sub> | **30** | 62 | <sub>Afghanistan</sub> |

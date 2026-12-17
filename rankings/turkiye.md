@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 266</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,36 +25,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/prompts.chat"><b>f/prompts.chat</b></a><br><sub>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-ho…</sub></td>
-<td align="right"><b>180,014</b></td>
-<td align="right">22,860</td>
+<td align="right"><b>180,208</b></td>
+<td align="right">22,873</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AykutSarac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AykutSarac/jsoncrack.com"><b>AykutSarac/jsoncrack.com</b></a><br><sub>✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML an…</sub></td>
-<td align="right"><b>44,724</b></td>
-<td align="right">3,586</td>
+<td align="right"><b>44,730</b></td>
+<td align="right">3,585</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/daisyui"><b>saadeghi/daisyui</b></a><br><sub>🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library</sub></td>
-<td align="right"><b>43,199</b></td>
+<td align="right"><b>43,212</b></td>
 <td align="right">1,752</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/academic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/academic/awesome-datascience"><b>academic/awesome-datascience</b></a><br><sub>:memo: An awesome Data Science repository to learn and apply for real world problems.</sub></td>
-<td align="right"><b>30,416</b></td>
+<td align="right"><b>30,419</b></td>
 <td align="right">6,718</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/hasaneyldrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasaneyldrm/exercises-dataset"><b>hasaneyldrm/exercises-dataset</b></a><br><sub>1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group &amp; equipment data, and step-by-step in…</sub></td>
-<td align="right"><b>24,483</b></td>
-<td align="right">3,143</td>
+<td align="right"><b>24,523</b></td>
+<td align="right">3,149</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -67,43 +67,43 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/fatih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatih/vim-go"><b>fatih/vim-go</b></a><br><sub>Go development plugin for Vim</sub></td>
-<td align="right"><b>16,220</b></td>
-<td align="right">1,422</td>
+<td align="right"><b>16,222</b></td>
+<td align="right">1,421</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/primefaces.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/primefaces/primevue"><b>primefaces/primevue</b></a><br><sub>Next Generation Vue UI Component Library</sub></td>
-<td align="right"><b>14,449</b></td>
+<td align="right"><b>14,448</b></td>
 <td align="right">1,796</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/primefaces.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/primefaces/primeng"><b>primefaces/primeng</b></a><br><sub>The Most Complete Angular UI Component Library</sub></td>
-<td align="right"><b>12,489</b></td>
-<td align="right">5,045</td>
+<td align="right"><b>12,487</b></td>
+<td align="right">5,043</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/hakanyalcinkaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakanyalcinkaya/kodluyoruz-frontend-101-egitimi"><b>hakanyalcinkaya/kodluyoruz-frontend-101-egitimi</b></a><br><sub>Kodluyoruz için Hazırladığım Video Eğitim Seti Repo&#39;sudur. Tüm Eğitimlerime: https://linktr.ee/hakanyalcinkaya adresind…</sub></td>
 <td align="right"><b>10,875</b></td>
-<td align="right">3,949</td>
+<td align="right">3,947</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/gokcehan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokcehan/lf"><b>gokcehan/lf</b></a><br><sub>Terminal file manager</sub></td>
-<td align="right"><b>9,626</b></td>
-<td align="right">396</td>
+<td align="right"><b>9,632</b></td>
+<td align="right">397</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/oguzhaninan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oguzhaninan/Stacer"><b>oguzhaninan/Stacer</b></a><br><sub>Linux System Optimizer and Monitoring - https://oguzhaninan.github.io/Stacer-Web</sub></td>
-<td align="right"><b>9,345</b></td>
-<td align="right">625</td>
+<td align="right"><b>9,347</b></td>
+<td align="right">628</td>
 <td>C++</td>
 </tr>
 <tr>

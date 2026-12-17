@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟡 886</sub></a> | <a href="./contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟡 886</sub></a> | <a href="./contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 237</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>13,524</b></td>
-<td align="right">1,185</td>
+<td align="right"><b>13,555</b></td>
+<td align="right">1,186</td>
 <td>TypeScript</td>
 </tr>
 <tr>

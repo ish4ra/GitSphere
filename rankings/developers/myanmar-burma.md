@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Hein-HtetSan"><img src="https://avatars.githubusercontent.com/u/99192842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hein-HtetSan"><b>dev&#64;hnhts</b></a><br><sub>&#64;Hein-HtetSan</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">89</td>
 <td><sub>Myanmar, Yangon</sub></td>
 </tr>
@@ -793,10 +793,10 @@
 | 159 | [ZALKO](https://github.com/mmktw07) <sub>&#64;mmktw07</sub> | **35** | 4 | <sub>Myanmar</sub> |
 | 160 | [Kyaw Naing Win](https://github.com/knwin) <sub>&#64;knwin</sub> | **34** | 66 | <sub>Myanmar</sub> |
 | 161 | [Aung Khaing Khant](https://github.com/jironemo) <sub>&#64;jironemo</sub> | **34** | 59 | <sub>Mandalay, Myanmar</sub> |
-| 162 | [Pyae Phyo Aung](https://github.com/felixaung) <sub>&#64;felixaung</sub> | **34** | 6 | <sub>Yangon, Myanmar</sub> |
-| 163 | [KHUN TUN LAR](https://github.com/khuntunlar) <sub>&#64;khuntunlar</sub> | **33** | 105 | <sub>Bogyoke Aung San RD,Pinlon St,T…</sub> |
-| 164 | [0xl0v3r](https://github.com/Code-L0V3R) <sub>&#64;Code-L0V3R</sub> | **33** | 56 | <sub>Myanmar</sub> |
-| 165 | [Mg Pyue](https://github.com/farout101) <sub>&#64;farout101</sub> | **33** | 55 | <sub>Yangon, Myanmar</sub> |
+| 162 | [Mg Pyue](https://github.com/farout101) <sub>&#64;farout101</sub> | **34** | 55 | <sub>Yangon, Myanmar</sub> |
+| 163 | [Pyae Phyo Aung](https://github.com/felixaung) <sub>&#64;felixaung</sub> | **34** | 6 | <sub>Yangon, Myanmar</sub> |
+| 164 | [KHUN TUN LAR](https://github.com/khuntunlar) <sub>&#64;khuntunlar</sub> | **33** | 105 | <sub>Bogyoke Aung San RD,Pinlon St,T…</sub> |
+| 165 | [0xl0v3r](https://github.com/Code-L0V3R) <sub>&#64;Code-L0V3R</sub> | **33** | 56 | <sub>Myanmar</sub> |
 | 166 | [Than Htut Zaw](https://github.com/thanhtutzaw) <sub>&#64;thanhtutzaw</sub> | **33** | 49 | <sub>Yangon, Myanmar</sub> |
 | 167 | [Thin Thinzar Htet](https://github.com/ThinThinzarHtet) <sub>&#64;ThinThinzarHtet</sub> | **33** | 35 | <sub>Yangon, Myanmar</sub> |
 | 168 | [Htet Aung Hlyan](https://github.com/HAstral) <sub>&#64;HAstral</sub> | **33** | 25 | <sub>Yangon,Myanmar</sub> |

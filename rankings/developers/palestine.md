@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ibrahim-sisar"><img src="https://avatars.githubusercontent.com/u/180776661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahim-sisar"><b>ibrahim abu al roos</b></a><br><sub>&#64;ibrahim-sisar</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">25</td>
 <td><sub>Gaza,Palestine</sub></td>
 </tr>
@@ -1011,8 +1011,8 @@
 | 369 | [Obada Yehia Abu Musameh](https://github.com/obadatech01) <sub>&#64;obadatech01</sub> | **19** | 56 | <sub>Palestine, Gaza Strip</sub> |
 | 370 | [Nsralla Hassan](https://github.com/Nsralla) <sub>&#64;Nsralla</sub> | **19** | 49 | <sub>Palestine</sub> |
 | 371 | [Yaseen Joba](https://github.com/yaseenjoba) <sub>&#64;yaseenjoba</sub> | **19** | 49 | <sub>Palestine - Hebron</sub> |
-| 372 | [Mohammed Awad](https://github.com/xMohammedAwad) <sub>&#64;xMohammedAwad</sub> | **19** | 48 | <sub>Palestine, Gaza strip</sub> |
-| 373 | [Walaa-Volidis](https://github.com/Walaa-Volidis) <sub>&#64;Walaa-Volidis</sub> | **19** | 47 | <sub>Palestine</sub> |
+| 372 | [Walaa-Volidis](https://github.com/Walaa-Volidis) <sub>&#64;Walaa-Volidis</sub> | **19** | 48 | <sub>Palestine</sub> |
+| 373 | [Mohammed Awad](https://github.com/xMohammedAwad) <sub>&#64;xMohammedAwad</sub> | **19** | 48 | <sub>Palestine, Gaza strip</sub> |
 | 374 | [Deema AL-Maqadma](https://github.com/Deema-AL-Maqadma) <sub>&#64;Deema-AL-Maqadma</sub> | **19** | 43 | <sub>Palestine - Gaza</sub> |
 | 375 | [Salah ElDin Saeed Abu Saif](https://github.com/salahsaeed19) <sub>&#64;salahsaeed19</sub> | **19** | 39 | <sub>Palestine, Gaza</sub> |
 | 376 | [itworksig](https://github.com/itworksig) <sub>&#64;itworksig</sub> | **19** | 33 | <sub>Palestine</sub> |

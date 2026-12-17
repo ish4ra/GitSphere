@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
-<td align="right"><b>16,331</b></td>
+<td align="right"><b>16,332</b></td>
 <td align="right">1,348</td>
 <td>—</td>
 </tr>

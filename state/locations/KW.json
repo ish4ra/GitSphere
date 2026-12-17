@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:43:06.324Z",
 "terms": {"count":32,"fingerprint":"32:218a3faf"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Kuwait","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:21:33Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:43:06.324Z","stats":{"splits":29,"leaves":29,"pages":75}},
+"specIndex": 1,
+"active": {"term":"Kuwait","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T15:17:30.945Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":104,"pages":75,"accounts":2552},
-"updatedAt": "2026-11-23T12:43:06.324Z"
+"stats": {"requests":110,"pages":81,"accounts":2827},
+"updatedAt": "2026-12-17T15:17:30.945Z"
 }

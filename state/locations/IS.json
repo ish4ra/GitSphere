@@ -6,9 +6,9 @@
 "terms": {"count":107,"fingerprint":"107:727d5b93"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Iceland","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T10:06:03.686Z","stats":{"pages":2}},
+"active": {"term":"Iceland","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T10:06:03.686Z","stats":{"pages":8}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":80,"accounts":2845},
+"stats": {"requests":114,"pages":86,"accounts":3145},
 "updatedAt": "2026-12-17T10:06:03.686Z"
 }

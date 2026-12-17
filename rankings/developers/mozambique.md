@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -792,20 +792,20 @@
 | 158 | [Edson Tomas](https://github.com/edsontomas54) <sub>&#64;edsontomas54</sub> | **19** | 27 | <sub>Mozambique, Maputo</sub> |
 | 159 | [Filipe Mangue](https://github.com/FilipeMangue) <sub>&#64;FilipeMangue</sub> | **19** | 14 | <sub>Maputo, Mozambique</sub> |
 | 160 | [Elton Vilanculo](https://github.com/eltonvilanculo) <sub>&#64;eltonvilanculo</sub> | **18** | 81 | <sub>Mozambique</sub> |
-| 161 | [Ladino Anselmo](https://github.com/7adans) <sub>&#64;7adans</sub> | **18** | 60 | <sub>Maputo, Mozambique</sub> |
-| 162 | [David Junior](https://github.com/David-Jr) <sub>&#64;David-Jr</sub> | **18** | 50 | <sub>Maputo, Mozambique</sub> |
-| 163 | [Sérgio Adil Dulobu](https://github.com/adildulobu) <sub>&#64;adildulobu</sub> | **18** | 44 | <sub>Mozambique</sub> |
-| 164 | [Cláudio Tomás](https://github.com/claudi-tm) <sub>&#64;claudi-tm</sub> | **18** | 25 | <sub>Mozambique</sub> |
-| 165 | [Christian](https://github.com/chr1stian-og) <sub>&#64;chr1stian-og</sub> | **18** | 22 | <sub>Maputo, Mozambique</sub> |
-| 166 | [Romano Ivan Pedro](https://github.com/roomano) <sub>&#64;roomano</sub> | **18** | 21 | <sub>Cidade de Maputo, Maputo, Mozam…</sub> |
-| 167 | [Manuel Camões](https://github.com/ManuelCamoes13) <sub>&#64;ManuelCamoes13</sub> | **18** | 14 | <sub>Mozambique</sub> |
-| 168 | [Arlindo Cossa Junior](https://github.com/arlindo0x73) <sub>&#64;arlindo0x73</sub> | **18** | 13 | <sub>Mozambique</sub> |
-| 169 | [Jeremias Tivane](https://github.com/Jeremias-Tivane) <sub>&#64;Jeremias-Tivane</sub> | **18** | 10 | <sub>Maputo, Mozambique</sub> |
-| 170 | [Onésimo Metro](https://github.com/onesimoGit) <sub>&#64;onesimoGit</sub> | **18** | 9 | <sub>Maputo - Mozambique</sub> |
-| 171 | [Adilson Mandlate](https://github.com/adilsonmandlate) <sub>&#64;adilsonmandlate</sub> | **18** | 8 | <sub>Mozambique</sub> |
-| 172 | [Cripton Baloi](https://github.com/258CriptonBaloi) <sub>&#64;258CriptonBaloi</sub> | **18** | 3 | <sub>Mozambique</sub> |
-| 173 | [José Nhantumbo](https://github.com/jozzn) <sub>&#64;jozzn</sub> | **18** | 1 | <sub>Mozambique, Maputp</sub> |
-| 174 | [Agostinho Dos Santos](https://github.com/Agostinhodossantos) <sub>&#64;Agostinhodossantos</sub> | **17** | 97 | <sub>Maputo, Mozambique</sub> |
+| 161 | [David Junior](https://github.com/David-Jr) <sub>&#64;David-Jr</sub> | **18** | 50 | <sub>Maputo, Mozambique</sub> |
+| 162 | [Sérgio Adil Dulobu](https://github.com/adildulobu) <sub>&#64;adildulobu</sub> | **18** | 44 | <sub>Mozambique</sub> |
+| 163 | [Cláudio Tomás](https://github.com/claudi-tm) <sub>&#64;claudi-tm</sub> | **18** | 25 | <sub>Mozambique</sub> |
+| 164 | [Christian](https://github.com/chr1stian-og) <sub>&#64;chr1stian-og</sub> | **18** | 22 | <sub>Maputo, Mozambique</sub> |
+| 165 | [Romano Ivan Pedro](https://github.com/roomano) <sub>&#64;roomano</sub> | **18** | 21 | <sub>Cidade de Maputo, Maputo, Mozam…</sub> |
+| 166 | [Manuel Camões](https://github.com/ManuelCamoes13) <sub>&#64;ManuelCamoes13</sub> | **18** | 14 | <sub>Mozambique</sub> |
+| 167 | [Arlindo Cossa Junior](https://github.com/arlindo0x73) <sub>&#64;arlindo0x73</sub> | **18** | 13 | <sub>Mozambique</sub> |
+| 168 | [Jeremias Tivane](https://github.com/Jeremias-Tivane) <sub>&#64;Jeremias-Tivane</sub> | **18** | 10 | <sub>Maputo, Mozambique</sub> |
+| 169 | [Onésimo Metro](https://github.com/onesimoGit) <sub>&#64;onesimoGit</sub> | **18** | 9 | <sub>Maputo - Mozambique</sub> |
+| 170 | [Adilson Mandlate](https://github.com/adilsonmandlate) <sub>&#64;adilsonmandlate</sub> | **18** | 8 | <sub>Mozambique</sub> |
+| 171 | [Cripton Baloi](https://github.com/258CriptonBaloi) <sub>&#64;258CriptonBaloi</sub> | **18** | 3 | <sub>Mozambique</sub> |
+| 172 | [José Nhantumbo](https://github.com/jozzn) <sub>&#64;jozzn</sub> | **18** | 1 | <sub>Mozambique, Maputp</sub> |
+| 173 | [Agostinho Dos Santos](https://github.com/Agostinhodossantos) <sub>&#64;Agostinhodossantos</sub> | **17** | 97 | <sub>Maputo, Mozambique</sub> |
+| 174 | [Ladino Anselmo](https://github.com/7adans) <sub>&#64;7adans</sub> | **17** | 60 | <sub>Maputo, Mozambique</sub> |
 | 175 | [Melvin Tivane](https://github.com/melvintivane) <sub>&#64;melvintivane</sub> | **17** | 40 | <sub>Maputo, Mozambique</sub> |
 | 176 | [Al Yasir](https://github.com/samjamsh) <sub>&#64;samjamsh</sub> | **17** | 37 | <sub>Mozambique</sub> |
 | 177 | [gelsonmatavela](https://github.com/gelsonmatavela) <sub>&#64;gelsonmatavela</sub> | **17** | 34 | <sub>Beira - Sofala: Mozambique</sub> |
@@ -1680,7 +1680,7 @@
 | Tete | 5 | ▏ | #92 <a href="https://github.com/carlosmaemo">&#64;carlosmaemo</a> |
 | Mozambique - Maputo | 5 | ▏ | #491 <a href="https://github.com/CauaAlfa">&#64;CauaAlfa</a> |
 | Quelimane | 4 | ▏ | #10 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
-| Cidade de Maputo | 4 | ▏ | #166 <a href="https://github.com/roomano">&#64;roomano</a> |
+| Cidade de Maputo | 4 | ▏ | #165 <a href="https://github.com/roomano">&#64;roomano</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

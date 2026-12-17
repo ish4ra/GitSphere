@@ -6,9 +6,9 @@
 "terms": {"count":136,"fingerprint":"136:76da565a"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Latvia","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:46:22.546Z","stats":{"splits":27,"leaves":27,"pages":81}},
+"active": {"term":"Latvia","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-02T08:10:36Z","2026-11-23T12:46:22Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2022-02-09T03:34:48Z","2024-07-02T08:10:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:23:12Z","2022-02-09T03:34:47Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:23:11Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:46:22.546Z","stats":{"splits":30,"leaves":27,"pages":84}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":108,"pages":81,"accounts":2873},
+"stats": {"requests":114,"pages":84,"accounts":3023},
 "updatedAt": "2026-11-23T12:46:22.546Z"
 }

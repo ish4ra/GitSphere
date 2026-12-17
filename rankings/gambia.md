@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | <a href="./contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | <a href="./contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 169</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;417 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;420 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
 
 </div>
 
@@ -31,38 +31,38 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><img src="https://github.com/turkbull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turkbull/FutureClient-v3.1"><b>turkbull/FutureClient-v3.1</b></a></td>
+<td align="right"><b>18</b></td>
+<td align="right">2</td>
+<td>GLSL</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><img src="https://github.com/PaAmatJow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap"><b>PaAmatJow/awwwards-landing-page-next-framermotion-gsap</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><img src="https://github.com/mathewharb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System"><b>mathewharb/SCHOOL-MANAGEMENT-System</b></a><br><sub>This is an online school management system developed in PHP using the Codeigniter Framework</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">18</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><img src="https://github.com/geniuskidkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geniuskidkanyi/aic8800"><b>geniuskidkanyi/aic8800</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><img src="https://github.com/Michael-Jalloh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Michael-Jalloh/SyncDeck"><b>Michael-Jalloh/SyncDeck</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><img src="https://github.com/turkbull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turkbull/FutureClient-v3.1"><b>turkbull/FutureClient-v3.1</b></a></td>
-<td align="right"><b>15</b></td>
-<td align="right">2</td>
-<td>GLSL</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -732,18 +732,18 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 22 | ████████ | 75 | #2 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
+| TypeScript | 22 | ████████ | 75 | #3 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
 | JavaScript | 16 | █████▉ | 44 | #25 <a href="https://github.com/thanos14million605/FoodyDrop">thanos14million605/FoodyDrop</a> |
 | HTML | 15 | █████▌ | 63 | #8 <a href="https://github.com/Integify/pr-playground">Integify/pr-playground</a> |
 | Python | 10 | ███▋ | 40 | #9 <a href="https://github.com/Michael-Jalloh/ipwebcam">Michael-Jalloh/ipwebcam</a> |
 | No language detected | 8 | ██▉ | 29 | #13 <a href="https://github.com/jattanjie21/awesome-tools">jattanjie21/awesome-tools</a> |
 | Java | 5 | █▉ | 17 | #20 <a href="https://github.com/Michael-Jalloh/Vibrate">Michael-Jalloh/Vibrate</a> |
 | CSS | 4 | █▌ | 9 | #37 <a href="https://github.com/jassehomar/phonebook-app">jassehomar/phonebook-app</a> |
-| PHP | 3 | █▏ | 23 | #3 <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System">mathewharb/SCHOOL-MANAGEMENT-System</a> |
-| GDScript | 2 | ▊ | 26 | #5 <a href="https://github.com/Michael-Jalloh/SyncDeck">Michael-Jalloh/SyncDeck</a> |
-| GLSL | 2 | ▊ | 21 | #6 <a href="https://github.com/turkbull/FutureClient-v3.1">turkbull/FutureClient-v3.1</a> |
+| PHP | 3 | █▏ | 23 | #4 <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System">mathewharb/SCHOOL-MANAGEMENT-System</a> |
+| GDScript | 2 | ▊ | 26 | #6 <a href="https://github.com/Michael-Jalloh/SyncDeck">Michael-Jalloh/SyncDeck</a> |
+| GLSL | 2 | ▊ | 24 | #2 <a href="https://github.com/turkbull/FutureClient-v3.1">turkbull/FutureClient-v3.1</a> |
 | Shell | 2 | ▊ | 21 | #1 <a href="https://github.com/jattanjie21/plan-and-build">jattanjie21/plan-and-build</a> |
-| C | 2 | ▊ | 18 | #4 <a href="https://github.com/geniuskidkanyi/aic8800">geniuskidkanyi/aic8800</a> |
+| C | 2 | ▊ | 18 | #5 <a href="https://github.com/geniuskidkanyi/aic8800">geniuskidkanyi/aic8800</a> |
 | C# | 2 | ▊ | 5 | #38 <a href="https://github.com/jattanjie21/CSharp-Practice">jattanjie21/CSharp-Practice</a> |
 | Jupyter Notebook | 2 | ▊ | 4 | #58 <a href="https://github.com/assanlaye/crop-planting-prediction">assanlaye/crop-planting-prediction</a> |
 | Vue | 2 | ▊ | 4 | #64 <a href="https://github.com/alagiesellu/base_app">alagiesellu/base&#95;app</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 115 multi-repository owners are queued for expansion.
-- **Location discovery:** term 49 of 108 in round 1.
+- **Location discovery:** term 52 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 304</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1646,7 +1646,7 @@
 | 988 | [José Alejandro Albanes Febles](https://github.com/JoseAlejandro0508) <sub>&#64;JoseAlejandro0508</sub> | **1** | 19 | <sub>Cuba</sub> |
 | 989 | [allenstr90](https://github.com/allenstr90) <sub>&#64;allenstr90</sub> | **1** | 18 | <sub>Havana, Cuba</sub> |
 | 990 | [Carlos López](https://github.com/clgil) <sub>&#64;clgil</sub> | **1** | 18 | <sub>Santa Clara, Villa Clara, Cuba</sub> |
-| 991 | [Jose A del Toro Gonzalez](https://github.com/LuciferEvil01) <sub>&#64;LuciferEvil01</sub> | **1** | 18 | <sub>Habana,Cuba</sub> |
+| 991 | [Jose A del Toro Gonzalez](https://github.com/JoseAgustindelToro) <sub>&#64;JoseAgustindelToro</sub> | **1** | 18 | <sub>La Habana, Cuba</sub> |
 | 992 | [Abel G.](https://github.com/rabelgm) <sub>&#64;rabelgm</sub> | **1** | 17 | <sub>Havana, Cuba</sub> |
 | 993 | [Konstantin](https://github.com/mayakovsky28) <sub>&#64;mayakovsky28</sub> | **1** | 16 | <sub>Havana, Cuba</sub> |
 | 994 | [Ramón Carrazana Escalona](https://github.com/ramoncarrazanae) <sub>&#64;ramoncarrazanae</sub> | **1** | 16 | <sub>Cuba</sub> |
@@ -1667,8 +1667,8 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Havana | 149 | ████████ | #21 <a href="https://github.com/daironln">&#64;daironln</a> |
-| La Habana | 143 | ███████▋ | #7 <a href="https://github.com/LFrench03">&#64;LFrench03</a> |
-| Habana | 36 | █▉ | #5 <a href="https://github.com/Aran-tm">&#64;Aran-tm</a> |
+| La Habana | 144 | ███████▊ | #7 <a href="https://github.com/LFrench03">&#64;LFrench03</a> |
+| Habana | 35 | █▉ | #5 <a href="https://github.com/Aran-tm">&#64;Aran-tm</a> |
 | Matanzas | 17 | ▉ | #93 <a href="https://github.com/melisapo">&#64;melisapo</a> |
 | Santa Clara | 15 | ▊ | #57 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
 | Santiago de Cuba | 14 | ▊ | #27 <a href="https://github.com/RoldanIsaac">&#64;RoldanIsaac</a> |

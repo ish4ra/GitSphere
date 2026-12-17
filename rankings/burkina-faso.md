@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 774</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 774</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,7 +276,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/MF-Open-Space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MF-Open-Space/ETF"><b>MF-Open-Space/ETF</b></a><br><sub>A practical framework for building correct software and developing engineering judgment, with or without AI.</sub></td>
+<td><img src="https://github.com/MF-Open-Space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MF-Open-Space/7SWE-TF"><b>MF-Open-Space/7SWE-TF</b></a><br><sub>A practical framework for building correct software and developing engineering judgment, with or without AI.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>—</td>
