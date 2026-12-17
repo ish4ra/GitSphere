@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Kodiqa-Solutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kodiqa-Solutions/VaultS3"><b>Kodiqa-Solutions/VaultS3</b></a><br><sub>Lightweight, S3-compatible object storage server with built-in web dashboard. Single binary, low memory, encryption at…</sub></td>
-<td align="right"><b>1,749</b></td>
-<td align="right">105</td>
+<td align="right"><b>1,751</b></td>
+<td align="right">107</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/react-router-devtools"><b>code-forge-io/react-router-devtools</b></a><br><sub>Debug your apps, find hydration errors, trace your network and more in your react-router app with these devtools</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>973</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/codaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codaxy/cxjs"><b>codaxy/cxjs</b></a><br><sub>CxJS - Advanced JavaScript UI framework for admin and dashboard applications with ready to use grid, form and chart com…</sub></td>
 <td align="right"><b>492</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

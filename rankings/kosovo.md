@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/arditbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arditbe/UltronAI"><b>arditbe/UltronAI</b></a><br><sub>ULTRON: an AI that lives in your Mac. It hears you, watches through your webcam, takes over your apps and unlocks your…</sub></td>
-<td align="right"><b>42</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/egzonpllana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egzonpllana/network-layer-swift-6"><b>egzonpllana/network-layer-swift-6</b></a><br><sub>Building a generic, thread-safe Networking Layer in Swift 6, using the latest Swift concurrency APIs and thread-safe me…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -736,14 +736,14 @@
 | C# | 10 | ████▌ | 322 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | PHP | 9 | ████ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | TypeScript | 9 | ████ | 522 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
-| JavaScript | 9 | ████ | 489 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| JavaScript | 9 | ████ | 491 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | Java | 6 | ██▋ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | Swift | 6 | ██▋ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | Go | 5 | ██▎ | 984 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
 | CSS | 5 | ██▎ | 136 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | No language detected | 4 | █▊ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Vue | 4 | █▊ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
-| C++ | 3 | █▍ | 71 | #49 <a href="https://github.com/YyepPo/Data_Driven_Projectile">YyepPo/Data&#95;Driven&#95;Projectile</a> |
+| C++ | 3 | █▍ | 72 | #49 <a href="https://github.com/YyepPo/Data_Driven_Projectile">YyepPo/Data&#95;Driven&#95;Projectile</a> |
 | HTML | 2 | ▉ | 68 | #42 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | ▉ | 39 | #62 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | Lua | 2 | ▉ | 36 | #66 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |

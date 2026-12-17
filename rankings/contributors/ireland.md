@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg · 12,968 followers</sub></td>
+<td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg · 12,966 followers</sub></td>
 <td align="right"><b>852</b></td>
 <td align="right">465</td>
 <td align="right">110</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Fortune-Ndlovu"><img src="https://avatars.githubusercontent.com/u/109510679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fortune-Ndlovu"><b>Fortune Ndlovu</b></a><br><sub>&#64;Fortune-Ndlovu · 108 followers</sub></td>
+<td><a href="https://github.com/Fortune-Ndlovu"><img src="https://avatars.githubusercontent.com/u/109510679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fortune-Ndlovu"><b>Fortune Ndlovu</b></a><br><sub>&#64;Fortune-Ndlovu · 105 followers</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">365</td>
 <td align="right">125</td>

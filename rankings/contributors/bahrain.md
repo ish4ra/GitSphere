@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 241</sub> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 242</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>241</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>242</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–241
+### Ranks 101–242
 
 <details>
-<summary><b>Ranks 101–241</b></summary>
+<summary><b>Ranks 101–242</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1049,32 +1049,33 @@
 | 213 | [Ahmed Alaali](https://github.com/tron1c) <sub>&#64;tron1c</sub> | **5** | 3 | 0 | 0 | 0 |
 | 214 | [Angelos Kalofas](https://github.com/akalofas) <sub>&#64;akalofas</sub> | **5** | 3 | 0 | 0 | 0 |
 | 215 | [Mohammed Alhalwachi](https://github.com/MohammedAlhalwachi) <sub>&#64;MohammedAlhalwachi</sub> | **5** | 2 | 1 | 0 | 0 |
-| 216 | [Nicolas David](https://github.com/anamorph) <sub>&#64;anamorph</sub> | **4** | 4 | 0 | 0 | 0 |
-| 217 | [9T9 IT](https://github.com/f-9t9it) <sub>&#64;f-9t9it</sub> | **4** | 3 | 0 | 0 | 0 |
-| 218 | [mAZIN](https://github.com/1-u) <sub>&#64;1-u</sub> | **4** | 3 | 0 | 0 | 0 |
-| 219 | [OSAMA ALGHASRA](https://github.com/ghasra) <sub>&#64;ghasra</sub> | **4** | 3 | 0 | 0 | 0 |
-| 220 | [Ather Akber](https://github.com/sayedather) <sub>&#64;sayedather</sub> | **4** | 1 | 0 | 0 | 0 |
-| 221 | [The Vibe Coder](https://github.com/tichagodwill) <sub>&#64;tichagodwill</sub> | **3** | 3 | 0 | 0 | 0 |
-| 222 | [rehan](https://github.com/rehans-Life) <sub>&#64;rehans-Life</sub> | **3** | 2 | 0 | 0 | 0 |
-| 223 | [Ahmed Naser](https://github.com/a7md0) <sub>&#64;a7md0</sub> | **3** | 1 | 0 | 0 | 2 |
-| 224 | [Bdr](https://github.com/dpasquazzo) <sub>&#64;dpasquazzo</sub> | **3** | 1 | 0 | 0 | 0 |
-| 225 | [Mohammed Maqdoom](https://github.com/musaibxandra) <sub>&#64;musaibxandra</sub> | **3** | 1 | 0 | 0 | 0 |
-| 226 | [Hamad Fuad](https://github.com/ihamadfuad) <sub>&#64;ihamadfuad</sub> | **3** | 0 | 0 | 0 | 0 |
-| 227 | [Hitin](https://github.com/hitinder) <sub>&#64;hitinder</sub> | **3** | 0 | 0 | 0 | 1 |
-| 228 | [0xRar](https://github.com/0xRar) <sub>&#64;0xRar</sub> | **2** | 2 | 0 | 0 | 0 |
-| 229 | [Abid Khan](https://github.com/Abidkhan1) <sub>&#64;Abidkhan1</sub> | **2** | 1 | 0 | 0 | 0 |
-| 230 | [Sayed Mahmood Alaali](https://github.com/alaali) <sub>&#64;alaali</sub> | **2** | 0 | 0 | 0 | 0 |
-| 231 | [Hanson Pereira](https://github.com/hansonpereira) <sub>&#64;hansonpereira</sub> | **2** | 0 | 0 | 0 | 0 |
-| 232 | [MA](https://github.com/mahdiatubly) <sub>&#64;mahdiatubly</sub> | **1** | 1 | 0 | 0 | 0 |
-| 233 | [0xMarco](https://github.com/0acf) <sub>&#64;0acf</sub> | **1** | 1 | 0 | 0 | 0 |
-| 234 | [mmaskati](https://github.com/mmaskati) <sub>&#64;mmaskati</sub> | **1** | 0 | 0 | 0 | 0 |
-| 235 | [Muzammil Nasir](https://github.com/Muzzy73) <sub>&#64;Muzzy73</sub> | **1** | 0 | 0 | 0 | 0 |
-| 236 | [Abdul Renish R](https://github.com/arenishr) <sub>&#64;arenishr</sub> | **1** | 0 | 0 | 0 | 0 |
-| 237 | [Hamza Al-Mahdi](https://github.com/hamzaalmahdi) <sub>&#64;hamzaalmahdi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 238 | [Vinod Kumar](https://github.com/vinodkumarbheel61) <sub>&#64;vinodkumarbheel61</sub> | **1** | 0 | 0 | 0 | 0 |
-| 239 | [ali hadi](https://github.com/alihadi202) <sub>&#64;alihadi202</sub> | **1** | 0 | 0 | 0 | 0 |
-| 240 | [raghumuppa](https://github.com/raghumuppa) <sub>&#64;raghumuppa</sub> | **1** | 0 | 0 | 0 | 1 |
-| 241 | [Fatema](https://github.com/fjalafoo) <sub>&#64;fjalafoo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 216 | [Mohamed Abdulla](https://github.com/mohalnassery) <sub>&#64;mohalnassery</sub> | **5** | 2 | 0 | 0 | 0 |
+| 217 | [Nicolas David](https://github.com/anamorph) <sub>&#64;anamorph</sub> | **4** | 4 | 0 | 0 | 0 |
+| 218 | [9T9 IT](https://github.com/f-9t9it) <sub>&#64;f-9t9it</sub> | **4** | 3 | 0 | 0 | 0 |
+| 219 | [mAZIN](https://github.com/1-u) <sub>&#64;1-u</sub> | **4** | 3 | 0 | 0 | 0 |
+| 220 | [OSAMA ALGHASRA](https://github.com/ghasra) <sub>&#64;ghasra</sub> | **4** | 3 | 0 | 0 | 0 |
+| 221 | [Ather Akber](https://github.com/sayedather) <sub>&#64;sayedather</sub> | **4** | 1 | 0 | 0 | 0 |
+| 222 | [The Vibe Coder](https://github.com/tichagodwill) <sub>&#64;tichagodwill</sub> | **3** | 3 | 0 | 0 | 0 |
+| 223 | [rehan](https://github.com/rehans-Life) <sub>&#64;rehans-Life</sub> | **3** | 2 | 0 | 0 | 0 |
+| 224 | [Ahmed Naser](https://github.com/a7md0) <sub>&#64;a7md0</sub> | **3** | 1 | 0 | 0 | 2 |
+| 225 | [Bdr](https://github.com/dpasquazzo) <sub>&#64;dpasquazzo</sub> | **3** | 1 | 0 | 0 | 0 |
+| 226 | [Mohammed Maqdoom](https://github.com/musaibxandra) <sub>&#64;musaibxandra</sub> | **3** | 1 | 0 | 0 | 0 |
+| 227 | [Hamad Fuad](https://github.com/ihamadfuad) <sub>&#64;ihamadfuad</sub> | **3** | 0 | 0 | 0 | 0 |
+| 228 | [Hitin](https://github.com/hitinder) <sub>&#64;hitinder</sub> | **3** | 0 | 0 | 0 | 1 |
+| 229 | [0xRar](https://github.com/0xRar) <sub>&#64;0xRar</sub> | **2** | 2 | 0 | 0 | 0 |
+| 230 | [Abid Khan](https://github.com/Abidkhan1) <sub>&#64;Abidkhan1</sub> | **2** | 1 | 0 | 0 | 0 |
+| 231 | [Sayed Mahmood Alaali](https://github.com/alaali) <sub>&#64;alaali</sub> | **2** | 0 | 0 | 0 | 0 |
+| 232 | [Hanson Pereira](https://github.com/hansonpereira) <sub>&#64;hansonpereira</sub> | **2** | 0 | 0 | 0 | 0 |
+| 233 | [MA](https://github.com/mahdiatubly) <sub>&#64;mahdiatubly</sub> | **1** | 1 | 0 | 0 | 0 |
+| 234 | [0xMarco](https://github.com/0acf) <sub>&#64;0acf</sub> | **1** | 1 | 0 | 0 | 0 |
+| 235 | [mmaskati](https://github.com/mmaskati) <sub>&#64;mmaskati</sub> | **1** | 0 | 0 | 0 | 0 |
+| 236 | [Muzammil Nasir](https://github.com/Muzzy73) <sub>&#64;Muzzy73</sub> | **1** | 0 | 0 | 0 | 0 |
+| 237 | [Abdul Renish R](https://github.com/arenishr) <sub>&#64;arenishr</sub> | **1** | 0 | 0 | 0 | 0 |
+| 238 | [Hamza Al-Mahdi](https://github.com/hamzaalmahdi) <sub>&#64;hamzaalmahdi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 239 | [Vinod Kumar](https://github.com/vinodkumarbheel61) <sub>&#64;vinodkumarbheel61</sub> | **1** | 0 | 0 | 0 | 0 |
+| 240 | [ali hadi](https://github.com/alihadi202) <sub>&#64;alihadi202</sub> | **1** | 0 | 0 | 0 | 0 |
+| 241 | [raghumuppa](https://github.com/raghumuppa) <sub>&#64;raghumuppa</sub> | **1** | 0 | 0 | 0 | 1 |
+| 242 | [Fatema](https://github.com/fjalafoo) <sub>&#64;fjalafoo</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1138,10 +1139,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 300 of 1,300 discovered developers (1,000 awaiting measurement).
+- **Measured:** 301 of 1,300 discovered developers (999 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 18 in round 1.
+- **Location discovery:** term 3 of 18 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

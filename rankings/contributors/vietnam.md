@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnd"><b>Tam Nguyen Duc</b></a><br><sub>&#64;tamnd · 334 followers</sub></td>
+<td><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnd"><b>Tam Nguyen Duc</b></a><br><sub>&#64;tamnd · 335 followers</sub></td>
 <td align="right"><b>91,679</b></td>
 <td align="right">75,760</td>
 <td align="right">8,821</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/sanemat"><img src="https://avatars.githubusercontent.com/u/75448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanemat"><b>Matt Murahashi Kenichi</b></a><br><sub>&#64;sanemat · 218 followers</sub></td>
+<td><a href="https://github.com/sanemat"><img src="https://avatars.githubusercontent.com/u/75448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanemat"><b>Matt Murahashi Kenichi</b></a><br><sub>&#64;sanemat · 216 followers</sub></td>
 <td align="right"><b>1,063</b></td>
 <td align="right">764</td>
 <td align="right">177</td>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/afgprogrammer"><img src="https://avatars.githubusercontent.com/u/17293422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afgprogrammer"><b>Mohammad Rahmani</b></a><br><sub>&#64;afgprogrammer</sub></td>
-<td align="right"><b>3,459</b></td>
+<td align="right"><b>3,458</b></td>
 <td align="right">70</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">17</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
@@ -353,24 +353,24 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/Mahdia-Hassani"><img src="https://avatars.githubusercontent.com/u/221473604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdia-Hassani"><b>Mahdia Hassani</b></a><br><sub>&#64;Mahdia-Hassani</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">14</td>
+<td><sub>Kabul Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/emadrasooli"><img src="https://avatars.githubusercontent.com/u/155413103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emadrasooli"><b>Emad Rasooli</b></a><br><sub>&#64;emadrasooli</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">31</td>
 <td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Khosrow-hub"><img src="https://avatars.githubusercontent.com/u/234679356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khosrow-hub"><b>Khosrow Samadi</b></a><br><sub>&#64;Khosrow-hub</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">18</td>
 <td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Mahdia-Hassani"><img src="https://avatars.githubusercontent.com/u/221473604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdia-Hassani"><b>Mahdia Hassani</b></a><br><sub>&#64;Mahdia-Hassani</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">13</td>
-<td><sub>Kabul Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/M-Zahir-Akbari"><img src="https://avatars.githubusercontent.com/u/112478015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-Zahir-Akbari"><b>Mohammad Zahir Akbari</b></a><br><sub>&#64;M-Zahir-Akbari</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">10</td>
-<td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/Ahmad-Wali-Sh"><img src="https://avatars.githubusercontent.com/u/98882683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmad-Wali-Sh"><b>Ahmad Wali Sharify</b></a><br><sub>&#64;Ahmad-Wali-Sh</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">17</td>
 <td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/M-Zahir-Akbari"><img src="https://avatars.githubusercontent.com/u/112478015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-Zahir-Akbari"><b>Mohammad Zahir Akbari</b></a><br><sub>&#64;M-Zahir-Akbari</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">10</td>
+<td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>

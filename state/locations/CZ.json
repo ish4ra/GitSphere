@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Czechia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T16:31:46Z","2026-11-22T22:02:20Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,0],"created":["2017-04-27T11:01:11Z","2022-02-08T16:31:45Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:20.933Z","stats":{"splits":29,"leaves":27,"pages":67}},
+"active": {"term":"Czechia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T16:31:46Z","2026-11-22T22:02:20Z"],"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0},{"metric":[0,0],"created":["2017-04-27T11:01:11Z","2022-02-08T16:31:45Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:20.933Z","stats":{"splits":29,"leaves":27,"pages":73}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":96,"pages":67,"accounts":2245},
+"stats": {"requests":102,"pages":73,"accounts":2545},
 "updatedAt": "2026-11-22T22:02:20.933Z"
 }

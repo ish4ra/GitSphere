@@ -132,7 +132,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 257k | <sub>vxcontrol/pentagi · ★ 36k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 199k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 196k | <sub>AdguardTeam/AdGuardHome · ★ 39k</sub> |
-| 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 167k | <sub>htr-tech/zphisher · ★ 18k</sub> |
+| 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 168k | <sub>htr-tech/zphisher · ★ 18k</sub> |
 | 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 125k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 122k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 117k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
@@ -148,7 +148,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 29 | 🇮🇶 [Iraq](./iraq.md) | 🟡 100 | 27k | <sub>PawanOsman/OpenCursor · ★ 6.1k</sub> |
 | 30 | 🇲🇴 [Macao](./macao.md) | 🟡 100 | 25k | <sub>spiritLHLS/ecs · ★ 7.4k</sub> |
 | 31 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 100 | 22k | <sub>al1abb/invoify · ★ 6.4k</sub> |
-| 32 | 🇯🇴 [Jordan](./jordan.md) | 🟢 100 | 19k | <sub>tjoudeh/AngularJSAuthentication · ★ 1.2k</sub> |
+| 32 | 🇯🇴 [Jordan](./jordan.md) | 🟢 100 | 20k | <sub>tjoudeh/AngularJSAuthentication · ★ 1.2k</sub> |
 | 33 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 100 | 19k | <sub>anasty17/mirror-leech-telegram-bot · ★ 4.4k</sub> |
 | 34 | 🇲🇻 [Maldives](./maldives.md) | 🟡 100 | 18k | <sub>seerr-team/seerr · ★ 14k</sub> |
 | 35 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 100 | 15k | <sub>openlibrecommunity/olcrtc · ★ 2.0k</sub> |
@@ -258,12 +258,12 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.3k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
 | 24 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 565</sub> |
-| 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 918 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
+| 25 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 929 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 817 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 810 | <sub>XileHUD/poe&#95;overlay · ★ 153</sub> |
-| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 792 | <sub>astros3x/Astri · ★ 131</sub> |
+| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 794 | <sub>astros3x/Astri · ★ 131</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 457 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
-| 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 393 | <sub>peakshift/bitcoin-ux · ★ 42</sub> |
+| 30 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 392 | <sub>peakshift/bitcoin-ux · ★ 41</sub> |
 | 31 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 324 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 122</sub> |
 | 32 | 🇲🇸 [Montserrat](./montserrat.md) | 🟢 100 | 213 | <sub>m3f157O/combine&#95;harvester · ★ 109</sub> |
 | 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 190 | <sub>findonflow/find · ★ 33</sub> |
@@ -315,8 +315,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 100 | 489 | <sub>h-a-s-k/clewd · ★ 127</sub> |
 | 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 302 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 39</sub> |
 | 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 249 | <sub>duboviy/minicache · ★ 79</sub> |
-| 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟡 100 | 185 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 120</sub> |
-| 14 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 125 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
+| 13 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 125 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
+| 14 | 🇫🇲 [Micronesia](./micronesia.md) | 🟡 100 | 125 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 120</sub> |
 | 15 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 100 | 103 | <sub>realjarvis69/NintenDeck · ★ 24</sub> |
 | 16 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 62 | 99 | <sub>gsouf/google-url · ★ 57</sub> |
 | 17 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 79 | <sub>njustup70/Reactor70 · ★ 8</sub> |

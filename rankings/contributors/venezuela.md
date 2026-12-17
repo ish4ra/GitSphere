@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol · 109 followers</sub></td>
+<td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol · 108 followers</sub></td>
 <td align="right"><b>4,124</b></td>
 <td align="right">3,061</td>
 <td align="right">1,050</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/akrista"><img src="https://avatars.githubusercontent.com/u/23145794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akrista"><b>Jorge Thomas - Akrista</b></a><br><sub>&#64;akrista · 110 followers</sub></td>
+<td><a href="https://github.com/akrista"><img src="https://avatars.githubusercontent.com/u/23145794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akrista"><b>Jorge Thomas - Akrista</b></a><br><sub>&#64;akrista · 108 followers</sub></td>
 <td align="right"><b>468</b></td>
 <td align="right">424</td>
 <td align="right">5</td>

@@ -918,7 +918,7 @@
 | 276 | [WhitePacket](https://github.com/whitepacket) <sub>&#64;whitepacket</sub> | **106** | 0 | <sub>Bangkok Thailand</sub> |
 | 277 | [Pakkapon Phongthawee](https://github.com/pureexe) <sub>&#64;pureexe</sub> | **105** | 289 | <sub>Wang Chan, Rayong, Thailand</sub> |
 | 278 | [V5n](https://github.com/ReiiYuki) <sub>&#64;ReiiYuki</sub> | **105** | 288 | <sub>Bangkok, Thailand</sub> |
-| 279 | [Strick Yak (Henry Strickland) (whence,…](https://github.com/strickyak) <sub>&#64;strickyak</sub> | **105** | 152 | <sub>SFO--SJC--ATL--BUD--BKK</sub> |
+| 279 | [Strick Yak (Henry Strickland) (whence,…](https://github.com/strickyak) <sub>&#64;strickyak</sub> | **105** | 153 | <sub>SFO--SJC--ATL--BUD--BKK</sub> |
 | 280 | [Pichet Itngam](https://github.com/notsu) <sub>&#64;notsu</sub> | **105** | 42 | <sub>Bangkok, Thailand</sub> |
 | 281 | [SINUT WATTANARPORN](https://github.com/Blue-Cheesecake) <sub>&#64;Blue-Cheesecake</sub> | **105** | 39 | <sub>Bangkok, Thailand</sub> |
 | 282 | [Allen Kim](https://github.com/allenkim67) <sub>&#64;allenkim67</sub> | **105** | 15 | <sub>Bangkok, Thailand</sub> |

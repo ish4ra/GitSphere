@@ -661,24 +661,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/hope-elearning-web"><b>phyohtetarkar/hope-elearning-web</b></a><br><sub>E-learning frontend project using micro-frontend architecture</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/knwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knwin/OpenTopography-DEM-Downloader-qgis-plugin"><b>knwin/OpenTopography-DEM-Downloader-qgis-plugin</b></a><br><sub>QGIS plugin to dwonload DEMs from OpenTopography.org</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/PyaeSoneAungRgn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyaeSoneAungRgn/atomic-locks-middleware"><b>PyaeSoneAungRgn/atomic-locks-middleware</b></a><br><sub>A package designed to ensure that only one request is processed at a time.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/hope-elearning-web"><b>phyohtetarkar/hope-elearning-web</b></a><br><sub>E-learning frontend project using micro-frontend architecture</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">14</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>

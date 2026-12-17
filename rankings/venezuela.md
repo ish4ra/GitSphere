@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/YV3399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YV3399/737-800YV"><b>YV3399/737-800YV</b></a><br><sub>Boeing 737-800YV for Flightgear</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>Nasal</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/JesusJimenezG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JesusJimenezG/platzidl"><b>JesusJimenezG/platzidl</b></a><br><sub>Descarga automatizada de Platzi</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>

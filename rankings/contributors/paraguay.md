@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon · 55 followers</sub></td>
+<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon · 54 followers</sub></td>
 <td align="right"><b>912</b></td>
 <td align="right">900</td>
 <td align="right">1</td>

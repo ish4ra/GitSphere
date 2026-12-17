@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani</sub></td>
-<td align="right"><b>2,832</b></td>
+<td align="right"><b>2,850</b></td>
 <td align="right">723</td>
 <td><sub>Mzimba, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza</sub></td>
-<td align="right"><b>1,432</b></td>
+<td align="right"><b>1,435</b></td>
 <td align="right">51</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><sub>Chilomoni, Blantyre</sub></td>
 </tr>
 <tr>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/KhoTheProgrammer"><img src="https://avatars.githubusercontent.com/u/131029503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhoTheProgrammer"><b>Kondwani Padyera</b></a><br><sub>&#64;KhoTheProgrammer</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">29</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/brian-mw"><img src="https://avatars.githubusercontent.com/u/42282752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-mw"><b>Brian Msyamboza</b></a><br><sub>&#64;brian-mw</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">7</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ceekays"><img src="https://avatars.githubusercontent.com/u/71360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceekays"><b>Edmond Kachale</b></a><br><sub>&#64;ceekays</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">47</td>
 <td><sub>Blantyre, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/KhoTheProgrammer"><img src="https://avatars.githubusercontent.com/u/131029503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhoTheProgrammer"><b>Kondwani Padyera</b></a><br><sub>&#64;KhoTheProgrammer</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">29</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

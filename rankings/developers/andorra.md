@@ -486,30 +486,30 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">20</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/francrodriguez"><img src="https://avatars.githubusercontent.com/u/2232647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francrodriguez"><b>Franc Rodriguez</b></a><br><sub>&#64;francrodriguez</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">15</td>
 <td><sub>Andorra la Vella, Andorra, Europe</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/joanbono-bf"><img src="https://avatars.githubusercontent.com/u/61155548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joanbono-bf"><b>Joan Bono</b></a><br><sub>&#64;joanbono-bf</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/xdaniortega"><img src="https://avatars.githubusercontent.com/u/48654090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xdaniortega"><b>BlockByVlog</b></a><br><sub>&#64;xdaniortega</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">47</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">20</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

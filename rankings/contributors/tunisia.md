@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/ibrahimelothmani"><img src="https://avatars.githubusercontent.com/u/141041774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimelothmani"><b>Ibrahim El Othmani</b></a><br><sub>&#64;ibrahimelothmani · 107 followers</sub></td>
+<td><a href="https://github.com/ibrahimelothmani"><img src="https://avatars.githubusercontent.com/u/141041774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimelothmani"><b>Ibrahim El Othmani</b></a><br><sub>&#64;ibrahimelothmani · 105 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">313</td>
 <td align="right">3</td>

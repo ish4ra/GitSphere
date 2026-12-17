@@ -486,24 +486,24 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/ttrpgtools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttrpgtools/nimblesheet"><b>ttrpgtools/nimblesheet</b></a><br><sub>A character sheet / lightweight encounter manager for Nimble 2 TTRPG.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/exceldna-diagnostics-serilog"><b>augustoproiete/exceldna-diagnostics-serilog</b></a><br><sub>Integrate Excel-DNA Diagnostic Logging with your Serilog logging pipeling within your Excel-DNA add-in</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>

@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/mehdiraized"><img src="https://avatars.githubusercontent.com/u/4368004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehdiraized"><b>Mehdi Rezaei</b></a><br><sub>&#64;mehdiraized</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -738,8 +738,8 @@
 | 104 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
 | 105 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **67** | 1 | <sub>Yerevan, Armenia</sub> |
 | 106 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **67** | 0 | <sub>Yerevan</sub> |
-| 107 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **66** | 47 | <sub>Armenia</sub> |
-| 108 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
+| 107 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
+| 108 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |
 | 109 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **65** | 39 | <sub>Armenia</sub> |
 | 110 | [Pavel Makarenko](https://github.com/m1ome) <sub>&#64;m1ome</sub> | **64** | 165 | <sub>Armenia, Yerevan</sub> |
 | 111 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **63** | 55 | <sub>Armenia, Yerevan</sub> |

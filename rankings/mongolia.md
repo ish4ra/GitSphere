@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/uptime.js"><b>tortuvshin/uptime.js</b></a> <sub>archived</sub><br><sub>:octocat: Uptime monitor in Node.js that send status changes to Chatbots</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">14</td>
+<td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/sharavsambuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharavsambuu/learning-drl"><b>sharavsambuu/learning-drl</b></a><br><sub>Personal Deep Reinforcement Learning exps.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/unobatbayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unobatbayar/problem-solving"><b>unobatbayar/problem-solving</b></a><br><sub>Solving programming problems</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/zolbooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zolbooo/re-devcontainer-features"><b>zolbooo/re-devcontainer-features</b></a><br><sub>Devcontainer features for reverse engineering</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/helicopteresdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helicopteresdc/BlackCat-Badge"><b>helicopteresdc/BlackCat-Badge</b></a><br><sub>Хар муур (BlackCat) Limited 30ш Badge-н жишээ код, Arduino сангийн функцууд, hardware documentation-г орууллаа</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/kyuna0312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyuna0312/Word2VectorMongolia"><b>kyuna0312/Word2VectorMongolia</b></a> <sub>archived</sub><br><sub>Монгол дата нь дээр тулгууралсан ялгалт</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sharavsambuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharavsambuu/Little-Python-Ball-Game"><b>sharavsambuu/Little-Python-Ball-Game</b></a><br><sub>My old physics ball game written around 2009.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/grove"><b>tortuvshin/grove</b></a><br><sub>Build a curated directory from Markdown files. An open-source Astro framework that publishes a searchable site, README…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/0x01369.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x01369/Ip-Logger"><b>0x01369/Ip-Logger</b></a><br><sub>IP-Logger Request-Logger</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/oyusec"><b>ByamB4/oyusec</b></a><br><sub>Make it better place to learn, practice, compete in security field in :mongolia:</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by TypeScript (17 repositories)</summary>
+<summary><b>22 languages</b> — led by TypeScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 17 | ████████ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
-| Dart | 11 | █████▏ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
-| JavaScript | 11 | █████▏ | 474 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
-| Java | 9 | ████▎ | 674 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
-| PHP | 8 | ███▊ | 196 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
-| Python | 7 | ███▎ | 256 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
-| No language detected | 6 | ██▉ | 53 | #64 <a href="https://github.com/Flew2k/Flew2k">Flew2k/Flew2k</a> |
-| Kotlin | 4 | █▉ | 71 | #34 <a href="https://github.com/tortuvshin/slight">tortuvshin/slight</a> |
-| Shell | 4 | █▉ | 59 | #43 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |
+| TypeScript | 18 | ████████ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
+| Dart | 11 | ████▉ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
+| JavaScript | 11 | ████▉ | 474 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
+| Java | 9 | ████ | 674 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
+| PHP | 8 | ███▌ | 196 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
+| Python | 6 | ██▋ | 249 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
+| No language detected | 6 | ██▋ | 53 | #64 <a href="https://github.com/Flew2k/Flew2k">Flew2k/Flew2k</a> |
+| Kotlin | 4 | █▊ | 71 | #34 <a href="https://github.com/tortuvshin/slight">tortuvshin/slight</a> |
+| Shell | 4 | █▊ | 59 | #43 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |
 | Go | 3 | █▍ | 329 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
 | C++ | 3 | █▍ | 90 | #19 <a href="https://github.com/bilguun0203/WSL-ArchLinux">bilguun0203/WSL-ArchLinux</a> |
 | CSS | 3 | █▍ | 35 | #52 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
-| Ruby | 2 | █ | 67 | #21 <a href="https://github.com/ochko/markdoc">ochko/markdoc</a> |
-| Jupyter Notebook | 2 | █ | 51 | #31 <a href="https://github.com/sharavsambuu/mongolian-text-classification">sharavsambuu/mongolian-text-classificat…</a> |
-| HTML | 2 | █ | 46 | #32 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
-| Rust | 2 | █ | 20 | #70 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
+| Ruby | 2 | ▉ | 67 | #21 <a href="https://github.com/ochko/markdoc">ochko/markdoc</a> |
+| Jupyter Notebook | 2 | ▉ | 51 | #31 <a href="https://github.com/sharavsambuu/mongolian-text-classification">sharavsambuu/mongolian-text-classificat…</a> |
+| HTML | 2 | ▉ | 46 | #32 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
+| Rust | 2 | ▉ | 20 | #70 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
 | Astro | 1 | ▌ | 4.5k | #1 <a href="https://github.com/tortuvshin/open-apps">tortuvshin/open-apps</a> |
 | ActionScript | 1 | ▌ | 35 | #28 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
 | Scheme | 1 | ▌ | 22 | #45 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
@@ -762,7 +762,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 6 stars; 149 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 152</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/bestK1ngArthur"><img src="https://avatars.githubusercontent.com/u/9194359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestK1ngArthur"><b>Artem Belkov</b></a><br><sub>&#64;bestK1ngArthur</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">0</td>
+<td align="right">48</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/darwinanddavis"><img src="https://avatars.githubusercontent.com/u/19680844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwinanddavis"><b>Matt Malishev</b></a><br><sub>&#64;darwinanddavis</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">0</td>
+<td align="right">77</td>
 <td><sub>Tbilisi, GE</sub></td>
 </tr>
 <tr>
@@ -771,8 +771,8 @@
 | 137 | [Vladislav Syabruk](https://github.com/syabruk) <sub>&#64;syabruk</sub> | **33** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 138 | [Dmitrii Gorbunov](https://github.com/fuwaneko) <sub>&#64;fuwaneko</sub> | **32** | 9 | <sub>ბათუმი, საქართველო</sub> |
 | 139 | [Nika Kutsniashvili](https://github.com/nickberckley) <sub>&#64;nickberckley</sub> | **31** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 140 | [Irina Sorokina](https://github.com/IraSoro) <sub>&#64;IraSoro</sub> | **30** | 6 | <sub>Batumi, Georgia</sub> |
-| 141 | [Geo Vlasov](https://github.com/gvlasov) <sub>&#64;gvlasov</sub> | **30** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 140 | [Geo Vlasov](https://github.com/gvlasov) <sub>&#64;gvlasov</sub> | **30** | 116 | <sub>Tbilisi, Georgia</sub> |
+| 141 | [Irina Sorokina](https://github.com/IraSoro) <sub>&#64;IraSoro</sub> | **30** | 6 | <sub>Batumi, Georgia</sub> |
 | 142 | [Shota Ioramashvili](https://github.com/ioramashvili) <sub>&#64;ioramashvili</sub> | **29** | 15 | <sub>Tbilisi, Georgia</sub> |
 | 143 | [dominnya](https://github.com/dominnya) <sub>&#64;dominnya</sub> | **29** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 144 | [T0ha](https://github.com/T0ha) <sub>&#64;T0ha</sub> | **29** | 0 | <sub>Batumi, Georgia</sub> |
@@ -824,9 +824,9 @@
 | 190 | [გიორგი George Dav](https://github.com/EarlGeorge) <sub>&#64;EarlGeorge</sub> | **9** | 11 | <sub>Tbilisi</sub> |
 | 191 | [Jaba Macharashvili](https://github.com/jaba0x) <sub>&#64;jaba0x</sub> | **9** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 192 | [Giorgi Patsatsia](https://github.com/patsatsia) <sub>&#64;patsatsia</sub> | **8** | 4 | <sub>Tbilisi, Georgia</sub> |
-| 193 | [Nikita Vasilevsky](https://github.com/Nigrimmist) <sub>&#64;Nigrimmist</sub> | **8** | 0 | <sub>Batumi, Georgia</sub> |
-| 194 | [paufau](https://github.com/paufau) <sub>&#64;paufau</sub> | **8** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 195 | [Konstantin](https://github.com/SGrappelli) <sub>&#64;SGrappelli</sub> | **8** | 0 | <sub>Batumi, Georgia</sub> |
+| 193 | [Konstantin](https://github.com/SGrappelli) <sub>&#64;SGrappelli</sub> | **8** | 2 | <sub>Batumi, Georgia</sub> |
+| 194 | [Nikita Vasilevsky](https://github.com/Nigrimmist) <sub>&#64;Nigrimmist</sub> | **8** | 0 | <sub>Batumi, Georgia</sub> |
+| 195 | [paufau](https://github.com/paufau) <sub>&#64;paufau</sub> | **8** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 196 | [Giorgi Anakidze](https://github.com/gpskwlkr) <sub>&#64;gpskwlkr</sub> | **7** | 12 | <sub>Tbilisi</sub> |
 | 197 | [Astamur Ladariya](https://github.com/reques6e) <sub>&#64;reques6e</sub> | **7** | 1 | <sub>Gudauta, Abkhazia</sub> |
 | 198 | [Aleksandr Suvorov](https://github.com/alxsuv) <sub>&#64;alxsuv</sub> | **7** | 0 | <sub>Tbilisi, Georgia</sub> |

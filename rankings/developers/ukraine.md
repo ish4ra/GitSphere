@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Tyrrrz"><img src="https://avatars.githubusercontent.com/u/1935960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tyrrrz"><b>Oleksii Holub</b></a><br><sub>&#64;Tyrrrz</sub></td>
-<td align="right"><b>2,975</b></td>
+<td align="right"><b>2,974</b></td>
 <td align="right">42</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/vshymanskyy"><img src="https://avatars.githubusercontent.com/u/1506708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshymanskyy"><b>Volodymyr Shymanskyy</b></a><br><sub>&#64;vshymanskyy</sub></td>
-<td align="right"><b>1,223</b></td>
+<td align="right"><b>1,222</b></td>
 <td align="right">112</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>911</b></td>
+<td align="right"><b>915</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1133,8 +1133,8 @@
 | 491 | [Oleg Butuzov](https://github.com/butuzov) <sub>&#64;butuzov</sub> | **93** | 28 | <sub>Kyiv, Ukraine</sub> |
 | 492 | [Daniil-SV](https://github.com/Daniil-SV) <sub>&#64;Daniil-SV</sub> | **93** | 25 | <sub>Ukraine</sub> |
 | 493 | [Denys Popov](https://github.com/denys-popov) <sub>&#64;denys-popov</sub> | **93** | 11 | <sub>Ukraine, Kyiv / US, San Jose</sub> |
-| 494 | [Boxiu Lee](https://github.com/Chronostasys) <sub>&#64;Chronostasys</sub> | **93** | 0 | <sub>HUST</sub> |
-| 495 | [PTRo](https://github.com/GitPTRo) <sub>&#64;GitPTRo</sub> | **93** | 0 | <sub>Ukraine</sub> |
+| 494 | [PTRo](https://github.com/GitPTRo) <sub>&#64;GitPTRo</sub> | **93** | 0 | <sub>Ukraine</sub> |
+| 495 | [Boxiu Lee](https://github.com/Chronostasys) <sub>&#64;Chronostasys</sub> | **92** | 79 | <sub>HUST</sub> |
 | 496 | [Nguyen Nhu Viet](https://github.com/Bidon15) <sub>&#64;Bidon15</sub> | **92** | 77 | <sub>Odesa, Ukraine</sub> |
 | 497 | [Philip Vasilchenko](https://github.com/ArtFeel) <sub>&#64;ArtFeel</sub> | **92** | 54 | <sub>Ukraine, Kyiv</sub> |
 | 498 | [Anton Babaskin](https://github.com/Anton-Babaskin) <sub>&#64;Anton-Babaskin</sub> | **92** | 38 | <sub>Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,410 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 1,409 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

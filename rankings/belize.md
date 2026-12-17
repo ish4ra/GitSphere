@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟡 374</sub></a> | <a href="./contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟡 374</sub></a> | <a href="./contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;792 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;794 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/DrianeDiojanPerez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrianeDiojanPerez/lazyssh"><b>DrianeDiojanPerez/lazyssh</b></a><br><sub>A simple SSH connection manager TUI.</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/donaldtmcknight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldtmcknight/microDecon"><b>donaldtmcknight/microDecon</b></a><br><sub>An R package for removing contamination from metabarcoding (e.g., microbiome) datasets post-sequencing</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>R</td>
 </tr>
@@ -741,12 +741,12 @@
 | C++ | 5 | █▋ | 77 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
 | TypeScript | 5 | █▋ | 14 | #26 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
 | C | 4 | █▎ | 17 | #14 <a href="https://github.com/AlexDev404/SquirrelOS">AlexDev404/SquirrelOS</a> |
-| Rust | 2 | ▋ | 57 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
+| Rust | 2 | ▋ | 58 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
 | PHP | 2 | ▋ | 39 | #6 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
 | Dart | 2 | ▋ | 9 | #24 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
 | CSS | 2 | ▋ | 5 | #47 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |
 | Solidity | 2 | ▋ | 4 | #60 <a href="https://github.com/nova-network-inc/nova-token">nova-network-inc/nova-token</a> |
-| R | 1 | ▍ | 21 | #9 <a href="https://github.com/donaldtmcknight/microDecon">donaldtmcknight/microDecon</a> |
+| R | 1 | ▍ | 22 | #9 <a href="https://github.com/donaldtmcknight/microDecon">donaldtmcknight/microDecon</a> |
 | Vue | 1 | ▍ | 17 | #10 <a href="https://github.com/wagerr/wagerr-electron-app">wagerr/wagerr-electron-app</a> |
 | C# | 1 | ▍ | 4 | #28 <a href="https://github.com/AlexDev404/Aurora-v2">AlexDev404/Aurora-v2</a> |
 | Nix | 1 | ▍ | 4 | #34 <a href="https://github.com/andreshungbz/nixconfig">andreshungbz/nixconfig</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 115 multi-repository owners are queued for expansion.
-- **Location discovery:** term 44 of 48 in round 1.
+- **Location discovery:** term 47 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

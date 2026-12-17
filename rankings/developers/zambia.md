@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engineervix"><b>Victor Miti</b></a><br><sub>&#64;engineervix</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">127</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -325,38 +325,38 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Emment-Yamikani"><img src="https://avatars.githubusercontent.com/u/42191820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emment-Yamikani"><b>Emment Yamikani Banda</b></a><br><sub>&#64;Emment-Yamikani</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">7</td>
-<td><sub>ZAMBEZI, ZAMBIA.</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/GiftBanda"><img src="https://avatars.githubusercontent.com/u/43656421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiftBanda"><b>Gift Banda</b></a><br><sub>&#64;GiftBanda</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">107</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Big-Zude"><img src="https://avatars.githubusercontent.com/u/40924941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Zude"><b>Zude Mwango</b></a><br><sub>&#64;Big-Zude</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">63</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Joebbrien"><img src="https://avatars.githubusercontent.com/u/17196342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joebbrien"><b>Joebbrien</b></a><br><sub>&#64;Joebbrien</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">25</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/JacobChikwanda"><img src="https://avatars.githubusercontent.com/u/92438604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacobChikwanda"><b>Jacob Chikwanda</b></a><br><sub>&#64;JacobChikwanda</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">14</td>
 <td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/Emment-Yamikani"><img src="https://avatars.githubusercontent.com/u/42191820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emment-Yamikani"><b>Emment Yamikani Banda</b></a><br><sub>&#64;Emment-Yamikani</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">7</td>
+<td><sub>ZAMBEZI, ZAMBIA.</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -367,16 +367,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizzoz"><b>Chizzo Cheese</b></a><br><sub>&#64;Chizzoz</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">52</td>
+<td><a href="https://github.com/Munsa1"><img src="https://avatars.githubusercontent.com/u/81932478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munsa1"><b>Munsa Mibenge</b></a><br><sub>&#64;Munsa1</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">78</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Munsa1"><img src="https://avatars.githubusercontent.com/u/81932478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munsa1"><b>Munsa Mibenge</b></a><br><sub>&#64;Munsa1</sub></td>
+<td><a href="https://github.com/Chizzoz"><img src="https://avatars.githubusercontent.com/u/17289498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizzoz"><b>Chizzo Cheese</b></a><br><sub>&#64;Chizzoz</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">78</td>
+<td align="right">52</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>

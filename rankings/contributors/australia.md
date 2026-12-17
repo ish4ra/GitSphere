@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/australia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 295</sub> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/australia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 296</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>295</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;585k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>296</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;585k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AU.json">JSON</a>
 
 </div>
 
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/siliconjungle"><img src="https://avatars.githubusercontent.com/u/71357672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siliconjungle"><b>James Addison</b></a><br><sub>&#64;siliconjungle · 383 followers</sub></td>
+<td><a href="https://github.com/siliconjungle"><img src="https://avatars.githubusercontent.com/u/71357672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siliconjungle"><b>James Addison</b></a><br><sub>&#64;siliconjungle · 384 followers</sub></td>
 <td align="right"><b>11,375</b></td>
 <td align="right">10,130</td>
 <td align="right">1,202</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSaffron"><b>Sam</b></a><br><sub>&#64;SamSaffron · 1,474 followers</sub></td>
+<td><a href="https://github.com/SamSaffron"><img src="https://avatars.githubusercontent.com/u/5213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSaffron"><b>Sam</b></a><br><sub>&#64;SamSaffron · 1,475 followers</sub></td>
 <td align="right"><b>3,599</b></td>
 <td align="right">2,806</td>
 <td align="right">491</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–295
+### Ranks 101–296
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–295</b></summary>
+<summary><b>Ranks 251–296</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1101,42 +1101,43 @@
 | 257 | [Miles McBain](https://github.com/MilesMcBain) <sub>&#64;MilesMcBain</sub> | **31** | 13 | 0 | 0 | 17 |
 | 258 | [Genevieve Buckley](https://github.com/GenevieveBuckley) <sub>&#64;GenevieveBuckley</sub> | **30** | 16 | 2 | 4 | 3 |
 | 259 | [Tony Arnold](https://github.com/tonyarnold) <sub>&#64;tonyarnold</sub> | **30** | 14 | 5 | 2 | 6 |
-| 260 | [George Wilson](https://github.com/gwils) <sub>&#64;gwils</sub> | **26** | 21 | 1 | 1 | 0 |
-| 261 | [Craig Morris](https://github.com/morrislaptop) <sub>&#64;morrislaptop</sub> | **26** | 12 | 6 | 3 | 2 |
-| 262 | [Kory Nunn](https://github.com/KoryNunn) <sub>&#64;KoryNunn</sub> | **26** | 12 | 10 | 0 | 1 |
-| 263 | [Krayon](https://github.com/krayon) <sub>&#64;krayon</sub> | **25** | 14 | 0 | 0 | 1 |
-| 264 | [Abartan Dhakal](https://github.com/haxormad) <sub>&#64;haxormad</sub> | **21** | 1 | 1 | 0 | 0 |
-| 265 | [zoidsec](https://github.com/ethicalhackingplayground) <sub>&#64;ethicalhackingplayground</sub> | **19** | 17 | 0 | 0 | 0 |
-| 266 | [Alex Ghiculescu](https://github.com/ghiculescu) <sub>&#64;ghiculescu</sub> | **19** | 5 | 3 | 4 | 4 |
-| 267 | [Eugene Ware](https://github.com/eugeneware) <sub>&#64;eugeneware</sub> | **19** | 2 | 6 | 1 | 4 |
-| 268 | [Katie B](https://github.com/roachhd) <sub>&#64;roachhd</sub> | **18** | 7 | 0 | 0 | 0 |
-| 269 | [xiangyuan](https://github.com/xiangyuan) <sub>&#64;xiangyuan</sub> | **18** | 2 | 0 | 0 | 0 |
-| 270 | [Glenn Sarti](https://github.com/glennsarti) <sub>&#64;glennsarti</sub> | **16** | 15 | 0 | 0 | 1 |
-| 271 | [Steve Mao](https://github.com/stevemao) <sub>&#64;stevemao</sub> | **16** | 14 | 0 | 0 | 1 |
-| 272 | [Hailey Somerville](https://github.com/haileys) <sub>&#64;haileys</sub> | **16** | 6 | 2 | 0 | 2 |
-| 273 | [Denis Tokarev](https://github.com/devlato) <sub>&#64;devlato</sub> | **16** | 6 | 1 | 0 | 5 |
-| 274 | [Miquel Ramírez](https://github.com/miquelramirez) <sub>&#64;miquelramirez</sub> | **14** | 0 | 0 | 1 | 0 |
-| 275 | [Ash McKenzie](https://github.com/ashmckenzie) <sub>&#64;ashmckenzie</sub> | **13** | 0 | 4 | 9 | 0 |
-| 276 | [Jackson Storm](https://github.com/TangleSpace) <sub>&#64;TangleSpace</sub> | **13** | 0 | 0 | 0 | 0 |
-| 277 | [anh-vunguyen](https://github.com/anh-vunguyen) <sub>&#64;anh-vunguyen</sub> | **12** | 10 | 0 | 0 | 0 |
-| 278 | [Maurice Butler](https://github.com/MauriceButler) <sub>&#64;MauriceButler</sub> | **11** | 8 | 3 | 0 | 0 |
-| 279 | [Dennis O&#39;Keeffe](https://github.com/okeeffed) <sub>&#64;okeeffed</sub> | **11** | 7 | 4 | 0 | 0 |
-| 280 | [Samuel Bishop](https://github.com/techdragon) <sub>&#64;techdragon</sub> | **11** | 5 | 0 | 0 | 1 |
-| 281 | [Mathias Felipe](https://github.com/mathiasfls) <sub>&#64;mathiasfls</sub> | **10** | 5 | 0 | 0 | 0 |
-| 282 | [Will Thames](https://github.com/willthames) <sub>&#64;willthames</sub> | **9** | 2 | 4 | 0 | 2 |
-| 283 | [Basarat Ali Syed](https://github.com/basarat) <sub>&#64;basarat</sub> | **8** | 7 | 0 | 0 | 0 |
-| 284 | [Tim Gates](https://github.com/timgates42) <sub>&#64;timgates42</sub> | **8** | 0 | 3 | 1 | 1 |
-| 285 | [Matt Flynn](https://github.com/flynnwebdev) <sub>&#64;flynnwebdev</sub> | **7** | 4 | 0 | 0 | 3 |
-| 286 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **6** | 6 | 0 | 0 | 0 |
-| 287 | [Josh Morony](https://github.com/joshuamorony) <sub>&#64;joshuamorony</sub> | **6** | 4 | 1 | 0 | 0 |
-| 288 | [Rhommel Lamas](https://github.com/rhoml) <sub>&#64;rhoml</sub> | **4** | 0 | 1 | 0 | 0 |
-| 289 | [Harrison Cole](https://github.com/Hc747) <sub>&#64;Hc747</sub> | **4** | 0 | 0 | 0 | 0 |
-| 290 | [Burin Choomnuan](https://github.com/agilecreativity) <sub>&#64;agilecreativity</sub> | **2** | 0 | 0 | 2 | 0 |
-| 291 | [Artem Govorov](https://github.com/ArtemGovorov) <sub>&#64;ArtemGovorov</sub> | **1** | 1 | 0 | 0 | 0 |
-| 292 | [WizardOfOzzie](https://github.com/wizardofozzie) <sub>&#64;wizardofozzie</sub> | **1** | 0 | 0 | 0 | 1 |
-| 293 | [DT](https://github.com/epoch) <sub>&#64;epoch</sub> | **1** | 0 | 0 | 0 | 1 |
-| 294 | [Budi Irawan](https://github.com/deerawan) <sub>&#64;deerawan</sub> | **1** | 0 | 0 | 0 | 1 |
-| 295 | [Ross Crawford-d&#39;Heureuse](https://github.com/rosscdh) <sub>&#64;rosscdh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 260 | [Ajay Ghimire](https://github.com/AjayGhimire1998) <sub>&#64;AjayGhimire1998</sub> | **27** | 26 | 0 | 0 | 0 |
+| 261 | [George Wilson](https://github.com/gwils) <sub>&#64;gwils</sub> | **26** | 21 | 1 | 1 | 0 |
+| 262 | [Craig Morris](https://github.com/morrislaptop) <sub>&#64;morrislaptop</sub> | **26** | 12 | 6 | 3 | 2 |
+| 263 | [Kory Nunn](https://github.com/KoryNunn) <sub>&#64;KoryNunn</sub> | **26** | 12 | 10 | 0 | 1 |
+| 264 | [Krayon](https://github.com/krayon) <sub>&#64;krayon</sub> | **25** | 14 | 0 | 0 | 1 |
+| 265 | [Abartan Dhakal](https://github.com/haxormad) <sub>&#64;haxormad</sub> | **21** | 1 | 1 | 0 | 0 |
+| 266 | [zoidsec](https://github.com/ethicalhackingplayground) <sub>&#64;ethicalhackingplayground</sub> | **19** | 17 | 0 | 0 | 0 |
+| 267 | [Alex Ghiculescu](https://github.com/ghiculescu) <sub>&#64;ghiculescu</sub> | **19** | 5 | 3 | 4 | 4 |
+| 268 | [Eugene Ware](https://github.com/eugeneware) <sub>&#64;eugeneware</sub> | **19** | 2 | 6 | 1 | 4 |
+| 269 | [Katie B](https://github.com/roachhd) <sub>&#64;roachhd</sub> | **18** | 7 | 0 | 0 | 0 |
+| 270 | [xiangyuan](https://github.com/xiangyuan) <sub>&#64;xiangyuan</sub> | **18** | 2 | 0 | 0 | 0 |
+| 271 | [Glenn Sarti](https://github.com/glennsarti) <sub>&#64;glennsarti</sub> | **16** | 15 | 0 | 0 | 1 |
+| 272 | [Steve Mao](https://github.com/stevemao) <sub>&#64;stevemao</sub> | **16** | 14 | 0 | 0 | 1 |
+| 273 | [Hailey Somerville](https://github.com/haileys) <sub>&#64;haileys</sub> | **16** | 6 | 2 | 0 | 2 |
+| 274 | [Denis Tokarev](https://github.com/devlato) <sub>&#64;devlato</sub> | **16** | 6 | 1 | 0 | 5 |
+| 275 | [Miquel Ramírez](https://github.com/miquelramirez) <sub>&#64;miquelramirez</sub> | **14** | 0 | 0 | 1 | 0 |
+| 276 | [Ash McKenzie](https://github.com/ashmckenzie) <sub>&#64;ashmckenzie</sub> | **13** | 0 | 4 | 9 | 0 |
+| 277 | [Jackson Storm](https://github.com/TangleSpace) <sub>&#64;TangleSpace</sub> | **13** | 0 | 0 | 0 | 0 |
+| 278 | [anh-vunguyen](https://github.com/anh-vunguyen) <sub>&#64;anh-vunguyen</sub> | **12** | 10 | 0 | 0 | 0 |
+| 279 | [Maurice Butler](https://github.com/MauriceButler) <sub>&#64;MauriceButler</sub> | **11** | 8 | 3 | 0 | 0 |
+| 280 | [Dennis O&#39;Keeffe](https://github.com/okeeffed) <sub>&#64;okeeffed</sub> | **11** | 7 | 4 | 0 | 0 |
+| 281 | [Samuel Bishop](https://github.com/techdragon) <sub>&#64;techdragon</sub> | **11** | 5 | 0 | 0 | 1 |
+| 282 | [Mathias Felipe](https://github.com/mathiasfls) <sub>&#64;mathiasfls</sub> | **10** | 5 | 0 | 0 | 0 |
+| 283 | [Will Thames](https://github.com/willthames) <sub>&#64;willthames</sub> | **9** | 2 | 4 | 0 | 2 |
+| 284 | [Basarat Ali Syed](https://github.com/basarat) <sub>&#64;basarat</sub> | **8** | 7 | 0 | 0 | 0 |
+| 285 | [Tim Gates](https://github.com/timgates42) <sub>&#64;timgates42</sub> | **8** | 0 | 3 | 1 | 1 |
+| 286 | [Matt Flynn](https://github.com/flynnwebdev) <sub>&#64;flynnwebdev</sub> | **7** | 4 | 0 | 0 | 3 |
+| 287 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **6** | 6 | 0 | 0 | 0 |
+| 288 | [Josh Morony](https://github.com/joshuamorony) <sub>&#64;joshuamorony</sub> | **6** | 4 | 1 | 0 | 0 |
+| 289 | [Rhommel Lamas](https://github.com/rhoml) <sub>&#64;rhoml</sub> | **4** | 0 | 1 | 0 | 0 |
+| 290 | [Harrison Cole](https://github.com/Hc747) <sub>&#64;Hc747</sub> | **4** | 0 | 0 | 0 | 0 |
+| 291 | [Burin Choomnuan](https://github.com/agilecreativity) <sub>&#64;agilecreativity</sub> | **2** | 0 | 0 | 2 | 0 |
+| 292 | [Artem Govorov](https://github.com/ArtemGovorov) <sub>&#64;ArtemGovorov</sub> | **1** | 1 | 0 | 0 | 0 |
+| 293 | [WizardOfOzzie](https://github.com/wizardofozzie) <sub>&#64;wizardofozzie</sub> | **1** | 0 | 0 | 0 | 1 |
+| 294 | [DT](https://github.com/epoch) <sub>&#64;epoch</sub> | **1** | 0 | 0 | 0 | 1 |
+| 295 | [Budi Irawan](https://github.com/deerawan) <sub>&#64;deerawan</sub> | **1** | 0 | 0 | 0 | 1 |
+| 296 | [Ross Crawford-d&#39;Heureuse](https://github.com/rosscdh) <sub>&#64;rosscdh</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1200,7 +1201,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 301 of 1,882 discovered developers (1,581 awaiting measurement).
+- **Measured:** 302 of 1,909 discovered developers (1,607 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

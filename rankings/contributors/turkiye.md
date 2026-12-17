@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardatan"><b>Arda TANRIKULU</b></a><br><sub>&#64;ardatan · 791 followers</sub></td>
+<td><a href="https://github.com/ardatan"><img src="https://avatars.githubusercontent.com/u/20847995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardatan"><b>Arda TANRIKULU</b></a><br><sub>&#64;ardatan · 790 followers</sub></td>
 <td align="right"><b>2,304</b></td>
 <td align="right">1,261</td>
 <td align="right">596</td>

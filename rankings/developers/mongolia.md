@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tortuvshin"><b>Turtuvshin Byambaa</b></a><br><sub>&#64;tortuvshin</sub></td>
-<td align="right"><b>1,659</b></td>
+<td align="right"><b>1,658</b></td>
 <td align="right">48</td>
 <td><sub>Mongolia</sub></td>
 </tr>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/khaschuluu"><img src="https://avatars.githubusercontent.com/u/194378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaschuluu"><b>KHASCHULUU Munkhbayar</b></a><br><sub>&#64;khaschuluu</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>

@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/broisnees"><img src="https://avatars.githubusercontent.com/u/98168009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broisnees"><b>Nischal Dahal</b></a><br><sub>&#64;broisnees · 105 followers</sub></td>
+<td><a href="https://github.com/broisnees"><img src="https://avatars.githubusercontent.com/u/98168009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broisnees"><b>Nischal Dahal</b></a><br><sub>&#64;broisnees · 106 followers</sub></td>
 <td align="right"><b>6,520</b></td>
 <td align="right">5,659</td>
 <td align="right">754</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/ShoomanKhatri"><img src="https://avatars.githubusercontent.com/u/112597601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoomanKhatri"><b>Shooman Khatri</b></a><br><sub>&#64;ShoomanKhatri · 98 followers</sub></td>
+<td><a href="https://github.com/ShoomanKhatri"><img src="https://avatars.githubusercontent.com/u/112597601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoomanKhatri"><b>Shooman Khatri</b></a><br><sub>&#64;ShoomanKhatri · 97 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">167</td>
 <td align="right">3</td>

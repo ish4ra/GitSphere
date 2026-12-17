@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/InjectiveFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InjectiveFoundation/injective-core"><b>InjectiveFoundation/injective-core</b></a></td>
 <td align="right"><b>66</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>—</td>
 </tr>
 <tr>

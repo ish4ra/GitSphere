@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":80,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":22,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjEwMDQwMTcw","login":"alfnitacoder","name":"AlffieGeorge","url":"https://github.com/alfnitacoder","avatarUrl":"https://avatars.githubusercontent.com/u/10040170?s=80&v=4","followers":16,"publicRepos":17,"location":"Port Vila","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
+  {"rank":1,"id":"MDQ6VXNlcjEwMDQwMTcw","login":"alfnitacoder","name":"AlffieGeorge","url":"https://github.com/alfnitacoder","avatarUrl":"https://avatars.githubusercontent.com/u/10040170?s=80&v=4","followers":16,"publicRepos":17,"location":"Port Vila","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjUzMzU2","login":"Pharm2Phork","name":"Pharm2phork Project","url":"https://github.com/Pharm2Phork","avatarUrl":"https://avatars.githubusercontent.com/u/53356?s=80&v=4","followers":9,"publicRepos":4,"location":"Port Vila, Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":3,"id":"MDQ6VXNlcjUwOTIzODUz","login":"a-blu3","name":"A","url":"https://github.com/a-blu3","avatarUrl":"https://avatars.githubusercontent.com/u/50923853?s=80&v=4","followers":7,"publicRepos":0,"location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":4,"id":"MDQ6VXNlcjIxMjAxMDI1","login":"drnicholebrown","name":null,"url":"https://github.com/drnicholebrown","avatarUrl":"https://avatars.githubusercontent.com/u/21201025?s=80&v=4","followers":6,"publicRepos":0,"location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -88,8 +88,8 @@
   {"rank":79,"id":"MDQ6VXNlcjE0MjMzMjU2","login":"valeriefernandez","name":"wedding photographer Vanuatu","url":"https://github.com/valeriefernandez","avatarUrl":"https://avatars.githubusercontent.com/u/14233256?s=80&v=4","followers":0,"publicRepos":0,"location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":80,"id":"U_kgDOB2BYpA","login":"yzs-1","name":"yzs","url":"https://github.com/yzs-1","avatarUrl":"https://avatars.githubusercontent.com/u/123754660?s=80&v=4","followers":0,"publicRepos":0,"location":"vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "61142abd1c2199ec",
-"updatedAt": "2026-12-16T17:50:16.713Z",
+"contentHash": "f10e44f7f01de876",
+"updatedAt": "2026-12-17T06:29:00.847Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-16T17:50:16.713Z"
+"generatedAt": "2026-12-17T06:29:00.847Z"
 }

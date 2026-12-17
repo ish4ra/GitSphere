@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/raimbekovm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raimbekovm/cs231n-2025-notes"><b>raimbekovm/cs231n-2025-notes</b></a><br><sub>CS231n notes, CS231n lecture notes — Stanford CS231n 2025: deep learning for computer vision notes</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
@@ -409,23 +409,23 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/kymuco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kymuco/chatgpt-web-adapter"><b>kymuco/chatgpt-web-adapter</b></a><br><sub>Python SDK &amp; CLI for authenticated ChatGPT web sessions (Direct HTTP), plus experimental integrations for other AI web…</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/delletenebre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delletenebre/SerialManager2"><b>delletenebre/SerialManager2</b></a><br><sub>Control an Android device from Arduino or vice versa</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-birthday"><b>bashu/django-birthday</b></a><br><sub>🎂 django-birthday is a helper library to work with birthdays in models</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/kymuco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kymuco/chatgpt-web-adapter"><b>kymuco/chatgpt-web-adapter</b></a><br><sub>Python SDK &amp; CLI for authenticated ChatGPT web sessions (Direct HTTP), plus experimental integrations for other AI web…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Lua | 1 | ▎ | 61 | #34 <a href="https://github.com/artur-shaik/jc.nvim">artur-shaik/jc.nvim</a> |
 | SourcePawn | 1 | ▎ | 35 | #49 <a href="https://github.com/Emana202/L4D2-Survivor-Bot-AI-Improver">Emana202/L4D2-Survivor-Bot-AI-Improver</a> |
 | SCSS | 1 | ▎ | 28 | #54 <a href="https://github.com/Problem-With-Pr0blems/flowers">Problem-With-Pr0blems/flowers</a> |
-| Java | 1 | ▎ | 24 | #56 <a href="https://github.com/delletenebre/SerialManager2">delletenebre/SerialManager2</a> |
+| Java | 1 | ▎ | 24 | #57 <a href="https://github.com/delletenebre/SerialManager2">delletenebre/SerialManager2</a> |
 | QML | 1 | ▎ | 19 | #66 <a href="https://github.com/buzzySmile/qml-image-viewer">buzzySmile/qml-image-viewer</a> |
 | CSS | 1 | ▎ | 14 | #99 <a href="https://github.com/MorgueMorg/Recipes-Web-Blog">MorgueMorg/Recipes-Web-Blog</a> |
 | HTML | 1 | ▎ | 14 | #97 <a href="https://github.com/Aibek2005osh/HTML">Aibek2005osh/HTML</a> |

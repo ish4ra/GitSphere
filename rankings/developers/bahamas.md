@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Azure2020"><img src="https://avatars.githubusercontent.com/u/42578308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azure2020"><b>Azure2020</b></a><br><sub>&#64;Azure2020</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td><sub>Bahamas</sub></td>
 </tr>
@@ -1086,7 +1086,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 416 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 43 of 61 in round 1.
+- **Location discovery:** term 46 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

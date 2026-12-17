@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟡 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 99</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 99</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 44 of 47 in round 1.
+- **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

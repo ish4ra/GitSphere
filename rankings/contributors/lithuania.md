@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/jvitkauskas"><img src="https://avatars.githubusercontent.com/u/9928675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvitkauskas"><b>Julius Vitkauskas</b></a><br><sub>&#64;jvitkauskas · 66 followers</sub></td>
+<td><a href="https://github.com/jvitkauskas"><img src="https://avatars.githubusercontent.com/u/9928675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvitkauskas"><b>Julius Vitkauskas</b></a><br><sub>&#64;jvitkauskas · 67 followers</sub></td>
 <td align="right"><b>1,333</b></td>
 <td align="right">1,115</td>
 <td align="right">171</td>

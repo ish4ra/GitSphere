@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">39</td>
 <td><sub>Damascus</sub></td>
 </tr>
@@ -756,32 +756,32 @@
 | 122 | [Mohmad Al Kahal](https://github.com/Mohmadkahal22) <sub>&#64;Mohmadkahal22</sub> | **21** | 9 | <sub>Syria</sub> |
 | 123 | [Wajd Heshme](https://github.com/WajdMHeshme) <sub>&#64;WajdMHeshme</sub> | **20** | 38 | <sub>Lattakia, Syria</sub> |
 | 124 | [Bayan Shehadeh](https://github.com/BayanShehadeh) <sub>&#64;BayanShehadeh</sub> | **20** | 32 | <sub>Syria</sub> |
-| 125 | [Muhammad Sayyah Ghunaim](https://github.com/Muhammad-S-Gh) <sub>&#64;Muhammad-S-Gh</sub> | **20** | 12 | <sub>Damascus, Syria</sub> |
-| 126 | [Iyad Alanssary](https://github.com/IyadAlanssary) <sub>&#64;IyadAlanssary</sub> | **20** | 6 | <sub>Damascus, Syria</sub> |
-| 127 | [youssef h malla](https://github.com/Youssefmalla777) <sub>&#64;Youssefmalla777</sub> | **20** | 6 | <sub>alhasakah-syria</sub> |
-| 128 | [Lana](https://github.com/lana-alghobari) <sub>&#64;lana-alghobari</sub> | **20** | 5 | <sub>Syria</sub> |
-| 129 | [Yazan Tulaimat](https://github.com/YazanTulaimat) <sub>&#64;YazanTulaimat</sub> | **20** | 1 | <sub>Damascus, Syria</sub> |
-| 130 | [Philip Droubi](https://github.com/Philip-Droubi) <sub>&#64;Philip-Droubi</sub> | **19** | 58 | <sub>Damascuse, Syria</sub> |
-| 131 | [Mouiad](https://github.com/Mouiad-JRA) <sub>&#64;Mouiad-JRA</sub> | **19** | 41 | <sub>Syria</sub> |
-| 132 | [Huda Shakir](https://github.com/Huda-sh) <sub>&#64;Huda-sh</sub> | **19** | 31 | <sub>Damascus, Syria</sub> |
-| 133 | [Mouaz Alkhodari](https://github.com/mouazAlkhodari) <sub>&#64;mouazAlkhodari</sub> | **19** | 22 | <sub>Damascus, Syria</sub> |
-| 134 | [Nawaf Mahsoun](https://github.com/NawafMahs) <sub>&#64;NawafMahs</sub> | **19** | 21 | <sub>Syria,Aleppo</sub> |
-| 135 | [Khaled Marwan Khaled](https://github.com/KhaledMarwanKh) <sub>&#64;KhaledMarwanKh</sub> | **19** | 17 | <sub>Syria</sub> |
-| 136 | [Karem Mounir Saad](https://github.com/KaremSD) <sub>&#64;KaremSD</sub> | **19** | 13 | <sub>Syria , Damascus</sub> |
-| 137 | [Abdulrahman Nahhas](https://github.com/AbdulrahmanNahhas) <sub>&#64;AbdulrahmanNahhas</sub> | **19** | 12 | <sub>Syria</sub> |
-| 138 | [Mohammad Al Hallaq](https://github.com/moHaHa) <sub>&#64;moHaHa</sub> | **18** | 126 | <sub>Syria</sub> |
-| 139 | [Nidal Bakir](https://github.com/Nidal-Bakir) <sub>&#64;Nidal-Bakir</sub> | **18** | 99 | <sub>Syria</sub> |
-| 140 | [Wassem Keddah](https://github.com/wnabil) <sub>&#64;wnabil</sub> | **18** | 24 | <sub>Damascus, Syria</sub> |
-| 141 | [Malak omar alhesen](https://github.com/malak963) <sub>&#64;malak963</sub> | **18** | 17 | <sub>Syria -aleppo</sub> |
-| 142 | [Saeed N. Altout](https://github.com/Saeed-Altout) <sub>&#64;Saeed-Altout</sub> | **18** | 16 | <sub>Damascus, Syria</sub> |
-| 143 | [FIRAS AL-ABLOOG](https://github.com/FIRAS-AL-ABLOOG) <sub>&#64;FIRAS-AL-ABLOOG</sub> | **18** | 14 | <sub>Syria , Damascus</sub> |
-| 144 | [tlh&#39;](https://github.com/niyuki) <sub>&#64;niyuki</sub> | **18** | 12 | <sub>Syria</sub> |
-| 145 | [Dalia Alkilani](https://github.com/Daliaalkilani) <sub>&#64;Daliaalkilani</sub> | **18** | 8 | <sub>Hama,Syria</sub> |
-| 146 | [Muhammad Hassoud](https://github.com/Hassoud) <sub>&#64;Hassoud</sub> | **18** | 6 | <sub>Syria</sub> |
-| 147 | [Youssuf Shakweh](https://github.com/youssufshakweh) <sub>&#64;youssufshakweh</sub> | **18** | 5 | <sub>Syria</sub> |
-| 148 | [Suliman Awad](https://github.com/suliman-99) <sub>&#64;suliman-99</sub> | **17** | 24 | <sub>Damascus, Syria</sub> |
-| 149 | [Abd Alrzaq Najieb](https://github.com/ABDALRZAQ345) <sub>&#64;ABDALRZAQ345</sub> | **17** | 18 | <sub>Damascus , Syria</sub> |
-| 150 | [Khaled Sukkar](https://github.com/khaledsukkar2) <sub>&#64;khaledsukkar2</sub> | **17** | 17 | <sub>Damascus, Syria</sub> |
+| 125 | [Khaled Sukkar](https://github.com/khaledsukkar2) <sub>&#64;khaledsukkar2</sub> | **20** | 17 | <sub>Damascus, Syria</sub> |
+| 126 | [Muhammad Sayyah Ghunaim](https://github.com/Muhammad-S-Gh) <sub>&#64;Muhammad-S-Gh</sub> | **20** | 12 | <sub>Damascus, Syria</sub> |
+| 127 | [Iyad Alanssary](https://github.com/IyadAlanssary) <sub>&#64;IyadAlanssary</sub> | **20** | 6 | <sub>Damascus, Syria</sub> |
+| 128 | [youssef h malla](https://github.com/Youssefmalla777) <sub>&#64;Youssefmalla777</sub> | **20** | 6 | <sub>alhasakah-syria</sub> |
+| 129 | [Lana](https://github.com/lana-alghobari) <sub>&#64;lana-alghobari</sub> | **20** | 5 | <sub>Syria</sub> |
+| 130 | [Yazan Tulaimat](https://github.com/YazanTulaimat) <sub>&#64;YazanTulaimat</sub> | **20** | 1 | <sub>Damascus, Syria</sub> |
+| 131 | [Philip Droubi](https://github.com/Philip-Droubi) <sub>&#64;Philip-Droubi</sub> | **19** | 58 | <sub>Damascuse, Syria</sub> |
+| 132 | [Mouiad](https://github.com/Mouiad-JRA) <sub>&#64;Mouiad-JRA</sub> | **19** | 41 | <sub>Syria</sub> |
+| 133 | [Huda Shakir](https://github.com/Huda-sh) <sub>&#64;Huda-sh</sub> | **19** | 31 | <sub>Damascus, Syria</sub> |
+| 134 | [Mouaz Alkhodari](https://github.com/mouazAlkhodari) <sub>&#64;mouazAlkhodari</sub> | **19** | 22 | <sub>Damascus, Syria</sub> |
+| 135 | [Nawaf Mahsoun](https://github.com/NawafMahs) <sub>&#64;NawafMahs</sub> | **19** | 21 | <sub>Syria,Aleppo</sub> |
+| 136 | [Khaled Marwan Khaled](https://github.com/KhaledMarwanKh) <sub>&#64;KhaledMarwanKh</sub> | **19** | 17 | <sub>Syria</sub> |
+| 137 | [Karem Mounir Saad](https://github.com/KaremSD) <sub>&#64;KaremSD</sub> | **19** | 13 | <sub>Syria , Damascus</sub> |
+| 138 | [Abdulrahman Nahhas](https://github.com/AbdulrahmanNahhas) <sub>&#64;AbdulrahmanNahhas</sub> | **19** | 12 | <sub>Syria</sub> |
+| 139 | [Mohammad Al Hallaq](https://github.com/moHaHa) <sub>&#64;moHaHa</sub> | **18** | 126 | <sub>Syria</sub> |
+| 140 | [Nidal Bakir](https://github.com/Nidal-Bakir) <sub>&#64;Nidal-Bakir</sub> | **18** | 99 | <sub>Syria</sub> |
+| 141 | [Wassem Keddah](https://github.com/wnabil) <sub>&#64;wnabil</sub> | **18** | 24 | <sub>Damascus, Syria</sub> |
+| 142 | [Malak omar alhesen](https://github.com/malak963) <sub>&#64;malak963</sub> | **18** | 17 | <sub>Syria -aleppo</sub> |
+| 143 | [Saeed N. Altout](https://github.com/Saeed-Altout) <sub>&#64;Saeed-Altout</sub> | **18** | 16 | <sub>Damascus, Syria</sub> |
+| 144 | [FIRAS AL-ABLOOG](https://github.com/FIRAS-AL-ABLOOG) <sub>&#64;FIRAS-AL-ABLOOG</sub> | **18** | 14 | <sub>Syria , Damascus</sub> |
+| 145 | [tlh&#39;](https://github.com/niyuki) <sub>&#64;niyuki</sub> | **18** | 12 | <sub>Syria</sub> |
+| 146 | [Dalia Alkilani](https://github.com/Daliaalkilani) <sub>&#64;Daliaalkilani</sub> | **18** | 8 | <sub>Hama,Syria</sub> |
+| 147 | [Muhammad Hassoud](https://github.com/Hassoud) <sub>&#64;Hassoud</sub> | **18** | 6 | <sub>Syria</sub> |
+| 148 | [Youssuf Shakweh](https://github.com/youssufshakweh) <sub>&#64;youssufshakweh</sub> | **18** | 5 | <sub>Syria</sub> |
+| 149 | [Suliman Awad](https://github.com/suliman-99) <sub>&#64;suliman-99</sub> | **17** | 24 | <sub>Damascus, Syria</sub> |
+| 150 | [Abd Alrzaq Najieb](https://github.com/ABDALRZAQ345) <sub>&#64;ABDALRZAQ345</sub> | **17** | 18 | <sub>Damascus , Syria</sub> |
 | 151 | [Moayad Alaa Alden](https://github.com/Moayad30) <sub>&#64;Moayad30</sub> | **17** | 16 | <sub>syria</sub> |
 | 152 | [Emad Kerhily](https://github.com/emadof85) <sub>&#64;emadof85</sub> | **17** | 15 | <sub>Syria-Damascus</sub> |
 | 153 | [Oday Awad](https://github.com/oday-awad) <sub>&#64;oday-awad</sub> | **17** | 13 | <sub>Damascus - Syria</sub> |
@@ -1679,7 +1679,7 @@
 | Aleppo - Syria | 8 | ▍ | #21 <a href="https://github.com/Eng-Hasan-Hajjar">&#64;Eng-Hasan-Hajjar</a> |
 | Damascus Syria | 7 | ▎ | #1 <a href="https://github.com/meory101">&#64;meory101</a> |
 | Syria-Damascus | 7 | ▎ | #35 <a href="https://github.com/JaafarRezk">&#64;JaafarRezk</a> |
-| Hama | 6 | ▎ | #145 <a href="https://github.com/Daliaalkilani">&#64;Daliaalkilani</a> |
+| Hama | 6 | ▎ | #146 <a href="https://github.com/Daliaalkilani">&#64;Daliaalkilani</a> |
 | Syria - Lattakia | 5 | ▎ | #111 <a href="https://github.com/fatimabitar">&#64;fatimabitar</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

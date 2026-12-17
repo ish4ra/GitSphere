@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/LaurianeMD"><img src="https://avatars.githubusercontent.com/u/127349712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurianeMD"><b>Lauriane Mbagdje Dorenan</b></a><br><sub>&#64;LaurianeMD · 88 followers</sub></td>
+<td><a href="https://github.com/LaurianeMD"><img src="https://avatars.githubusercontent.com/u/127349712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurianeMD"><b>Lauriane Mbagdje Dorenan</b></a><br><sub>&#64;LaurianeMD · 86 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">196</td>
 <td align="right">41</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/loxadim"><img src="https://avatars.githubusercontent.com/u/1301333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loxadim"><b>babacar lô</b></a><br><sub>&#64;loxadim · 69 followers</sub></td>
+<td><a href="https://github.com/loxadim"><img src="https://avatars.githubusercontent.com/u/1301333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loxadim"><b>babacar lô</b></a><br><sub>&#64;loxadim · 67 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">47</td>
 <td align="right">1</td>

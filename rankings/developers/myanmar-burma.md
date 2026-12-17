@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MM.json">JSON</a>
 
 </div>
 
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">88</td>
+<td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/AungWinnHtut"><img src="https://avatars.githubusercontent.com/u/12848180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AungWinnHtut"><b>Dr. Aung Win Htut</b></a><br><sub>&#64;AungWinnHtut</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">231</td>
 <td><sub>Pyin Oo Lwin</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">88</td>
-<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">81</td>
-<td><sub>Myanmar(Burma)</sub></td>
+<td><a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirankarki"><b>Aung Kyaw Phyo</b></a><br><sub>&#64;kirankarki</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">171</td>
+<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/jin-kaung-1919"><img src="https://avatars.githubusercontent.com/u/63915059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jin-kaung-1919"><b>GK</b></a><br><sub>&#64;jin-kaung-1919</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">24</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirankarki"><b>Aung Kyaw Phyo</b></a><br><sub>&#64;kirankarki</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">172</td>
-<td><sub>Yangon, Myanmar</sub></td>
+<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">81</td>
+<td><sub>Myanmar(Burma)</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -598,24 +598,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/pndaza"><img src="https://avatars.githubusercontent.com/u/37981688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pndaza"><b>pndaza</b></a><br><sub>&#64;pndaza</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">60</td>
+<td><sub>Mawlamyine, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/NaingAungLuu"><img src="https://avatars.githubusercontent.com/u/45328771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaingAungLuu"><b>Naing Aung Luu</b></a><br><sub>&#64;NaingAungLuu</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">37</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/aungkoman"><img src="https://avatars.githubusercontent.com/u/19356481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aungkoman"><b>Aung Ko Man</b></a><br><sub>&#64;aungkoman</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">227</td>
 <td><sub>Mandalay,Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/pndaza"><img src="https://avatars.githubusercontent.com/u/37981688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pndaza"><b>pndaza</b></a><br><sub>&#64;pndaza</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">60</td>
-<td><sub>Mawlamyine, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/Thant998"><img src="https://avatars.githubusercontent.com/u/95152361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thant998"><b>Minn Thant</b></a><br><sub>&#64;Thant998</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">28</td>
+<td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/soeminnminn"><img src="https://avatars.githubusercontent.com/u/4714665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soeminnminn"><b>Soe Minn Minn</b></a><br><sub>&#64;soeminnminn</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">49</td>
 <td><sub>Yangon, Myanmar.</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/Thant998"><img src="https://avatars.githubusercontent.com/u/95152361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thant998"><b>Minn Thant</b></a><br><sub>&#64;Thant998</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">28</td>
-<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/r1skkam"><img src="https://avatars.githubusercontent.com/u/58542375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r1skkam"><b>Kam Khan Sang</b></a><br><sub>&#64;r1skkam</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">134</td>
-<td><sub>Yangon, Myanmar (Burma)</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/mg-kh"><img src="https://avatars.githubusercontent.com/u/47512802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mg-kh"><b>Kaung Htet</b></a><br><sub>&#64;mg-kh</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">12</td>
+<td><sub>Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/HanZawNyein"><img src="https://avatars.githubusercontent.com/u/103014946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HanZawNyein"><b>Agga</b></a><br><sub>&#64;HanZawNyein</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">201</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 </tbody>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Agga](https://github.com/HanZawNyein) <sub>&#64;HanZawNyein</sub> | **54** | 201 | <sub>Myanmar</sub> |
+| 101 | [Kam Khan Sang](https://github.com/r1skkam) <sub>&#64;r1skkam</sub> | **54** | 134 | <sub>Yangon, Myanmar (Burma)</sub> |
 | 102 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **54** | 110 | <sub>Myanmar</sub> |
 | 103 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
 | 104 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **54** | 25 | <sub>Myanmar</sub> |
 | 105 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **53** | 78 | <sub>Myanmar</sub> |
-| 106 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **51** | 46 | <sub>Mandalay, Myanmar</sub> |
+| 106 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **52** | 46 | <sub>Mandalay, Myanmar</sub> |
 | 107 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
 | 108 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **49** | 70 | <sub>Yangon, Myanmar</sub> |
 | 109 | [Mg Chit](https://github.com/mgchit-coding) <sub>&#64;mgchit-coding</sub> | **49** | 23 | <sub>Yangon, Myanmar</sub> |
@@ -1673,7 +1673,7 @@
 | Magway | 8 | ▏ | #504 <a href="https://github.com/oakkeraung03-pixel">&#64;oakkeraung03-pixel</a> |
 | Myeik | 7 | ▏ | #55 <a href="https://github.com/Kaung-Myat-Hun">&#64;Kaung-Myat-Hun</a> |
 | Yangon Myanmar | 7 | ▏ | #63 <a href="https://github.com/thetmyoekhaing">&#64;thetmyoekhaing</a> |
-| Mawlamyine | 4 | ▏ | #85 <a href="https://github.com/pndaza">&#64;pndaza</a> |
+| Mawlamyine | 4 | ▏ | #83 <a href="https://github.com/pndaza">&#64;pndaza</a> |
 | Pyin Oo Lwin | 3 | ▏ | #9 <a href="https://github.com/winhtut">&#64;winhtut</a> |
 | Rangoon | 3 | ▏ | #336 <a href="https://github.com/kaungyarzar">&#64;kaungyarzar</a> |
 | Myanmar Yangon | 3 | ▏ | #470 <a href="https://github.com/Phyomyatmin646">&#64;Phyomyatmin646</a> |

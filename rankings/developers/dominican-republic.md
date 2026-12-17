@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/jzabala"><img src="https://avatars.githubusercontent.com/u/1315054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzabala"><b>Johnny Zabala</b></a><br><sub>&#64;jzabala</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">33</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/luisvent"><img src="https://avatars.githubusercontent.com/u/16118002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisvent"><b>Luis Ventura</b></a><br><sub>&#64;luisvent</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">43</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,612 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,660 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

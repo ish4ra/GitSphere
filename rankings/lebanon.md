@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mhdhaidarah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdhaidarah/RouterOS-Library"><b>mhdhaidarah/RouterOS-Library</b></a></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">9</td>
 <td>RouterOS Script</td>
 </tr>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/callmephil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmephil/SunWellCore"><b>callmephil/SunWellCore</b></a><br><sub>This is lite distribution of SunWellCore. (Sunwell.pl)</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">61</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/john70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/john70/JianshenVideoEditorWeb"><b>john70/JianshenVideoEditorWeb</b></a><br><sub>《剪神》简介：一个跨平台Web（音频/视频）在线剪辑神器！A cross-platform Web (audio/video) online editing artifact!</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/gmail_analyzer"><b>mhasbini/gmail&#95;analyzer</b></a><br><sub>Show statistics of your Gmail account</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/callmephil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmephil/SunWellCore"><b>callmephil/SunWellCore</b></a><br><sub>This is lite distribution of SunWellCore. (Sunwell.pl)</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">61</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -736,7 +736,7 @@
 | Python | 12 | ██████▉ | 5.7k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
 | No language detected | 9 | █████▏ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
 | TypeScript | 9 | █████▏ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
-| C++ | 7 | ████ | 689 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
+| C++ | 7 | ████ | 688 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ███▍ | 849 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▉ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▎ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
@@ -752,7 +752,7 @@
 | Shell | 2 | █▏ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
 | Go | 1 | ▋ | 137 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |
 | Hack | 1 | ▋ | 71 | #49 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
-| RouterOS Script | 1 | ▋ | 68 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
+| RouterOS Script | 1 | ▋ | 70 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
 | Gleam | 1 | ▋ | 64 | #55 <a href="https://github.com/MAHcodes/gleez">MAHcodes/gleez</a> |
 | GDScript | 1 | ▋ | 61 | #59 <a href="https://github.com/OmarBalita/HudMod-Public">OmarBalita/HudMod-Public</a> |
 | Lua | 1 | ▋ | 52 | #70 <a href="https://github.com/MarcHamamji/runner.nvim">MarcHamamji/runner.nvim</a> |

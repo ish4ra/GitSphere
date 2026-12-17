@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchon"><b>Jeongho Nam</b></a><br><sub>&#64;samchon</sub></td>
-<td align="right"><b>2,252</b></td>
+<td align="right"><b>2,250</b></td>
 <td align="right">222</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revfactory"><b>Minho Hwang</b></a><br><sub>&#64;revfactory</sub></td>
-<td align="right"><b>1,108</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">343</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -791,7 +791,7 @@
 | 157 | [Rooam Lee](https://github.com/leewr9) <sub>&#64;leewr9</sub> | **475** | 13 | <sub>Republic of Korea</sub> |
 | 158 | [Donghyun Cho](https://github.com/devHudi) <sub>&#64;devHudi</sub> | **473** | 60 | <sub>Seoul, Republic of Korea</sub> |
 | 159 | [Myeonggu Kim](https://github.com/KnifeLemon) <sub>&#64;KnifeLemon</sub> | **472** | 30 | <sub>South Korea</sub> |
-| 160 | [Cruz](https://github.com/cruisediary) <sub>&#64;cruisediary</sub> | **471** | 99 | <sub>Seoul</sub> |
+| 160 | [Cruz](https://github.com/cruisediary) <sub>&#64;cruisediary</sub> | **469** | 99 | <sub>Seoul</sub> |
 | 161 | [Jeounghui Nah](https://github.com/justiceHui) <sub>&#64;justiceHui</sub> | **469** | 43 | <sub>Seoul, Republic of Korea</sub> |
 | 162 | [bryandlee](https://github.com/bryandlee) <sub>&#64;bryandlee</sub> | **464** | 13 | <sub>Seoul, Korea</sub> |
 | 163 | [Ceyda Cinarel (재이다)](https://github.com/cceyda) <sub>&#64;cceyda</sub> | **462** | 94 | <sub>Seoul, Korea</sub> |
@@ -871,9 +871,9 @@
 | 237 | [Harold O&#39;Harriet](https://github.com/neubotics) <sub>&#64;neubotics</sub> | **367** | 6 | <sub>Sol, Milky Way</sub> |
 | 238 | [한창희](https://github.com/changhee123) <sub>&#64;changhee123</sub> | **366** | 14 | <sub>seoul</sub> |
 | 239 | [h](https://github.com/hwan001) <sub>&#64;hwan001</sub> | **365** | 3 | <sub>korea</sub> |
-| 240 | [Geunhyeok LEE](https://github.com/leegeunhyeok) <sub>&#64;leegeunhyeok</sub> | **363** | 205 | <sub>Seoul, Republic of Korea</sub> |
-| 241 | [madvirus](https://github.com/madvirus) <sub>&#64;madvirus</sub> | **363** | 58 | <sub>Seoul</sub> |
-| 242 | [Hyeonsoo Lee](https://github.com/sooperset) <sub>&#64;sooperset</sub> | **363** | 37 | <sub>Seoul, South Korea</sub> |
+| 240 | [Hyeonsoo Lee](https://github.com/sooperset) <sub>&#64;sooperset</sub> | **364** | 37 | <sub>Seoul, South Korea</sub> |
+| 241 | [Geunhyeok LEE](https://github.com/leegeunhyeok) <sub>&#64;leegeunhyeok</sub> | **363** | 205 | <sub>Seoul, Republic of Korea</sub> |
+| 242 | [madvirus](https://github.com/madvirus) <sub>&#64;madvirus</sub> | **363** | 58 | <sub>Seoul</sub> |
 | 243 | [Song Chiwon](https://github.com/iamchiwon) <sub>&#64;iamchiwon</sub> | **360** | 154 | <sub>Seoul, Republic of Korea</sub> |
 | 244 | [Namjun Kim](https://github.com/namjunemy) <sub>&#64;namjunemy</sub> | **360** | 58 | <sub>Seoul, Korea</sub> |
 | 245 | [Jinwoo Kim](https://github.com/pookjw) <sub>&#64;pookjw</sub> | **359** | 261 | <sub>Seoul, Republic of Korea</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,869 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 1,873 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

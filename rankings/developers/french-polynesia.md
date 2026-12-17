@@ -612,14 +612,14 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Adaki-Nightcore"><img src="https://avatars.githubusercontent.com/u/90817986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adaki-Nightcore"><b>Adaki</b></a><br><sub>&#64;Adaki-Nightcore</sub></td>
+<td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea</sub></td>
+<td><a href="https://github.com/Adaki-Nightcore"><img src="https://avatars.githubusercontent.com/u/90817986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adaki-Nightcore"><b>Adaki</b></a><br><sub>&#64;Adaki-Nightcore</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>French Polynesia</sub></td>

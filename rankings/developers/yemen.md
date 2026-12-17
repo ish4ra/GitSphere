@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,503</b></td>
+<td align="right"><b>7,500</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/akramghaleb"><img src="https://avatars.githubusercontent.com/u/46090581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akramghaleb"><b>Akram Ghaleb</b></a><br><sub>&#64;akramghaleb</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">223</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -445,51 +445,51 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/kmutahar"><img src="https://avatars.githubusercontent.com/u/18140052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmutahar"><b>Khaldoon Mutahar</b></a><br><sub>&#64;kmutahar</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>50</b></td>
 <td align="right">10</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammar-1993"><b>Ammar Al-Najjar</b></a><br><sub>&#64;Ammar-1993</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">29</td>
+<td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/Alsharie"><img src="https://avatars.githubusercontent.com/u/39643416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alsharie"><b>Alsharie</b></a><br><sub>&#64;Alsharie</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">27</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Bahraq"><img src="https://avatars.githubusercontent.com/u/34341704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bahraq"><b>Mohammad A. Bahraq</b></a><br><sub>&#64;Bahraq</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">6</td>
 <td><sub>Yemen - Hadramout - Mukalla</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Brosfeer"><img src="https://avatars.githubusercontent.com/u/128252823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brosfeer"><b>Sharafaldain Al-Sheikh</b></a><br><sub>&#64;Brosfeer</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">4</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZikaZaki"><b>Zakariya Al-Khamisi</b></a><br><sub>&#64;ZikaZaki</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">193</td>
 <td><sub>Berlin Street, Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/haithmak"><img src="https://avatars.githubusercontent.com/u/55598225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haithmak"><b>HaithMak</b></a><br><sub>&#64;haithmak</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">78</td>
 <td><sub>Yemen - Sana&#39;a</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammar-1993"><b>Ammar Al-Najjar</b></a><br><sub>&#64;Ammar-1993</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">29</td>
-<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MokarmDev"><b>Mokarm Mohammed</b></a><br><sub>&#64;MokarmDev</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">6</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Sana&#39;a | 85 | ████████ | #2 <a href="https://github.com/OsamaAlmamri">&#64;OsamaAlmamri</a> |
 | Sana&#39;a Yemen | 26 | ██▌ | #8 <a href="https://github.com/omaralalwi">&#64;omaralalwi</a> |
-| Yemen - Sana&#39;a | 22 | ██▏ | #66 <a href="https://github.com/haithmak">&#64;haithmak</a> |
+| Yemen - Sana&#39;a | 22 | ██▏ | #67 <a href="https://github.com/haithmak">&#64;haithmak</a> |
 | Yemen Sana&#39;a | 13 | █▎ | #38 <a href="https://github.com/EzzalddeenAli">&#64;EzzalddeenAli</a> |
 | Sanaa | 12 | █▏ | #54 <a href="https://github.com/AhmedSaadi0">&#64;AhmedSaadi0</a> |
 | Taiz | 12 | █▏ | #128 <a href="https://github.com/731MY">&#64;731MY</a> |

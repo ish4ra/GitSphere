@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Joseph-Abdullaah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joseph-Abdullaah/FX-currency-converter"><b>Joseph-Abdullaah/FX-currency-converter</b></a><br><sub>A foreign exchange currency converter app that lets users convert currencies using live exchange rates, track historica…</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 17 | ██████▊ | 574 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
 | Dart | 13 | █████▎ | 174 | #19 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
 | Python | 12 | ████▊ | 713 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
-| TypeScript | 12 | ████▊ | 270 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
+| TypeScript | 12 | ████▊ | 271 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Rust | 7 | ██▊ | 522 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
 | Jupyter Notebook | 4 | █▋ | 408 | #4 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 3 | █▎ | 26 | #59 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |

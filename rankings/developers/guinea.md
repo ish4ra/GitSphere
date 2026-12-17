@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/evanxg852000"><img src="https://avatars.githubusercontent.com/u/468277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evanxg852000"><b>Evance Soumaoro</b></a><br><sub>&#64;evanxg852000</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">82</td>
 <td><sub>Conakry - Guinea</sub></td>
 </tr>

@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/burnt-exe"><img src="https://avatars.githubusercontent.com/u/126121348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burnt-exe"><b>Raydo M</b></a><br><sub>&#64;burnt-exe · 107 followers</sub></td>
+<td><a href="https://github.com/burnt-exe"><img src="https://avatars.githubusercontent.com/u/126121348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burnt-exe"><b>Raydo M</b></a><br><sub>&#64;burnt-exe · 105 followers</sub></td>
 <td align="right"><b>8,723</b></td>
 <td align="right">7,191</td>
 <td align="right">1,388</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 961 followers</sub></td>
+<td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki · 960 followers</sub></td>
 <td align="right"><b>1,316</b></td>
 <td align="right">472</td>
 <td align="right">500</td>

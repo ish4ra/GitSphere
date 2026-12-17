@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Omar-Obando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar-Obando/Youtube-Livestream-bot"><b>Omar-Obando/Youtube-Livestream-bot</b></a><br><sub>YouTube Livestream Bot – Phoenix Edition: Boosts livestream viewership by simulating visits with proxies while bypassin…</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/FSSRepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FSSRepo/cleo-editor-android"><b>FSSRepo/cleo-editor-android</b></a><br><sub>CLEO Editor for android, unofficial application for modding GTA:SA Android</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/felixicaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/felixicaza/astro-templates"><b>felixicaza/astro-templates</b></a><br><sub>🚀 A collection of Astro templates.</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">1</td>
-<td>Astro</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><img src="https://github.com/CrisLottz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrisLottz/workforce-management"><b>CrisLottz/workforce-management</b></a><br><sub>Timetracking application</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/felixicaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/felixicaza/astro-templates"><b>felixicaza/astro-templates</b></a><br><sub>🚀 A collection of Astro templates.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>Astro</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -747,8 +747,8 @@
 | Solidity | 2 | █▏ | 66 | #18 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
 | Vue | 2 | █▏ | 55 | #33 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |
 | C | 2 | █▏ | 41 | #29 <a href="https://github.com/JezerM/sea-greeter">JezerM/sea-greeter</a> |
-| Astro | 2 | █▏ | 34 | #49 <a href="https://github.com/felixicaza/codepen-concept">felixicaza/codepen-concept</a> |
-| PHP | 2 | █▏ | 28 | #53 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
+| Astro | 2 | █▏ | 33 | #49 <a href="https://github.com/felixicaza/codepen-concept">felixicaza/codepen-concept</a> |
+| PHP | 2 | █▏ | 28 | #52 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
 | Swift | 2 | █▏ | 23 | #59 <a href="https://github.com/louis1001/layer-explosion">louis1001/layer-explosion</a> |
 | Rust | 2 | █▏ | 22 | #72 <a href="https://github.com/antonygiomarxdev/synapse">antonygiomarxdev/synapse</a> |
 | Kotlin | 1 | ▌ | 139 | #8 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |

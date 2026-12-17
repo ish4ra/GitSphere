@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/underscoDe"><img src="https://avatars.githubusercontent.com/u/65609383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/underscoDe"><b>Arsene Awounou</b></a><br><sub>&#64;underscoDe</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">51</td>
 <td><sub>Benin-Cotonou</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>LADJOHOUNLOU Ismael</b></a><br><sub>&#64;GeneralTradingSarl</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">26</td>
 <td><sub>Benin</sub></td>
 </tr>
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,065 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 2 of 86 in round 1.
+- Organizations are excluded. 1,066 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 5 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian · 105 followers</sub></td>
+<td><a href="https://github.com/BananaChristian"><img src="https://avatars.githubusercontent.com/u/91086239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BananaChristian"><b>Unforgivable</b></a><br><sub>&#64;BananaChristian · 107 followers</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">446</td>
 <td align="right">37</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/afrog33k"><img src="https://avatars.githubusercontent.com/u/712518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afrog33k"><b>Ronald Adonyo</b></a><br><sub>&#64;afrog33k · 32 followers</sub></td>
+<td><a href="https://github.com/afrog33k"><img src="https://avatars.githubusercontent.com/u/712518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afrog33k"><b>Ronald Adonyo</b></a><br><sub>&#64;afrog33k · 31 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">119</td>
 <td align="right">21</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SD.json">JSON</a>
 
 </div>
 
@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/omarhussienosman"><img src="https://avatars.githubusercontent.com/u/51265755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarhussienosman"><b>omarhussienosman</b></a><br><sub>&#64;omarhussienosman</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">9</td>
-<td><sub>Sudan - Khartoom</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/Amar-Dev1"><img src="https://avatars.githubusercontent.com/u/172403664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amar-Dev1"><b>Amar</b></a><br><sub>&#64;Amar-Dev1</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">47</td>
 <td><sub>Sudan, Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/attaryz"><img src="https://avatars.githubusercontent.com/u/37246509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/attaryz"><b>Abdullah Ali</b></a><br><sub>&#64;attaryz</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">90</td>
 <td><sub>Khartoum, Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/omarhussienosman"><img src="https://avatars.githubusercontent.com/u/51265755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarhussienosman"><b>omarhussienosman</b></a><br><sub>&#64;omarhussienosman</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">9</td>
+<td><sub>Sudan - Khartoom</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/galalen"><img src="https://avatars.githubusercontent.com/u/16897043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galalen"><b>Mohammed Galalen</b></a><br><sub>&#64;galalen</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">22</td>
 <td><sub>Sudan</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/maysarax"><img src="https://avatars.githubusercontent.com/u/13748303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maysarax"><b>maysara</b></a><br><sub>&#64;maysarax</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">45</td>
-<td><sub>Khartoum,Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/YahyaAtta"><img src="https://avatars.githubusercontent.com/u/109026844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahyaAtta"><b>YAHYA ATTA</b></a><br><sub>&#64;YahyaAtta</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
 <td><sub>Sudan Khartoum</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/maysarax"><img src="https://avatars.githubusercontent.com/u/13748303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maysarax"><b>maysara</b></a><br><sub>&#64;maysarax</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">45</td>
+<td><sub>Khartoum,Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

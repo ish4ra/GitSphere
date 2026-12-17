@@ -17,7 +17,7 @@
   {"rank":8,"id":"MDQ6VXNlcjYyMzg0OTE4","login":"Zakanawaner","name":"MarioCarballo","url":"https://github.com/Zakanawaner","avatarUrl":"https://avatars.githubusercontent.com/u/62384918?s=80&v=4","followers":5,"publicRepos":21,"location":"Kourou, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":9,"id":"MDQ6VXNlcjY2MTc1Mjg=","login":"finnpiatscheck","name":"Finn Piatscheck","url":"https://github.com/finnpiatscheck","avatarUrl":"https://avatars.githubusercontent.com/u/6617528?s=80&v=4","followers":5,"publicRepos":7,"location":"Kourou, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":10,"id":"MDQ6VXNlcjExOTg2MTkx","login":"andrenajp","name":"andrena solution","url":"https://github.com/andrenajp","avatarUrl":"https://avatars.githubusercontent.com/u/11986191?s=80&v=4","followers":4,"publicRepos":21,"location":"Guyane française","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":11,"id":"MDQ6VXNlcjc5NDQ2MDQ=","login":"highotutorn","name":"Dawn Alexander","url":"https://github.com/highotutorn","avatarUrl":"https://avatars.githubusercontent.com/u/7944604?s=80&v=4","followers":4,"publicRepos":17,"location":"Elizabethberg, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":11,"id":"MDQ6VXNlcjc5NDQ2MDQ=","login":"highotutorn","name":"Dawn Alexander","url":"https://github.com/highotutorn","avatarUrl":"https://avatars.githubusercontent.com/u/7944604?s=80&v=4","followers":4,"publicRepos":17,"location":"Elizabethberg, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":12,"id":"U_kgDOB7qM-g","login":"baffy-req","name":"Thomas Boyd DDS","url":"https://github.com/baffy-req","avatarUrl":"https://avatars.githubusercontent.com/u/129666298?s=80&v=4","followers":4,"publicRepos":15,"location":"Amandafurt, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":13,"id":"MDQ6VXNlcjUwMDY3MjY=","login":"Shyrka973","name":null,"url":"https://github.com/Shyrka973","avatarUrl":"https://avatars.githubusercontent.com/u/5006726?s=80&v=4","followers":4,"publicRepos":13,"location":"Kourou / French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":14,"id":"MDQ6VXNlcjE5NTE2NDk3","login":"Dunvii","name":"Dunvii","url":"https://github.com/Dunvii","avatarUrl":"https://avatars.githubusercontent.com/u/19516497?s=80&v=4","followers":4,"publicRepos":10,"location":"French Guiana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -89,8 +89,8 @@
   {"rank":80,"id":"MDQ6VXNlcjI5ODM2MjA4","login":"t-launay","name":"Thierry Launay","url":"https://github.com/t-launay","avatarUrl":"https://avatars.githubusercontent.com/u/29836208?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayenne, French Guiana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":81,"id":"U_kgDODniKUg","login":"ygparker11-sys","name":"YG parker","url":"https://github.com/ygparker11-sys","avatarUrl":"https://avatars.githubusercontent.com/u/242780754?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint-Laurent-du-Maroni, Guyane française","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "c20d4378d614db83",
-"updatedAt": "2026-12-16T17:50:16.713Z",
+"contentHash": "fb3dfaacb6a48778",
+"updatedAt": "2026-12-17T06:29:00.847Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-16T17:50:16.713Z"
+"generatedAt": "2026-12-17T06:29:00.847Z"
 }

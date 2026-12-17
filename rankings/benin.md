@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/expert-mt5"><b>GeneralTradingSarl/expert-mt5</b></a><br><sub>Curated collection of optimized MetaTrader 5 Expert Advisors, with screenshots and documentation.</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>MQL5</td>
 </tr>
 <tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_scripts"><b>GeneralTradingSarl/mql5&#95;scripts</b></a><br><sub>Collection of 299+ open-source MQL5 scripts for MetaTrader 5: forex trading automation and analysis tools.</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">8</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/golang-wehook"><b>koladev32/golang-wehook</b></a><br><sub>A simple repository showcasing how to build an architecture with webhook delivery using Golang.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/-mql5_scripts"><b>GeneralTradingSarl/-mql5&#95;scripts</b></a><br><sub>Collection of 299+ open-source MQL5 scripts for MetaTrader 5: forex trading automation and analysis tools.</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">8</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql4_experts"><b>GeneralTradingSarl/mql4&#95;experts</b></a><br><sub>Collection of 1,129+ open-source MQL4 Expert Advisors for MetaTrader 4: algorithmic trading robots with source code.</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td>MQL4</td>
 </tr>
 <tr>
@@ -619,87 +619,87 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/NemesisX1"><b>NemesisX1/NemesisX1</b></a><br><sub>Me in a nutshell</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">8</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/node-docker-tutorial"><b>koladev32/node-docker-tutorial</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/django-react-auth-app"><b>koladev32/django-react-auth-app</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/tcisse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcisse/react-ui-components"><b>tcisse/react-ui-components</b></a><br><sub>Drawer, Table and Modal package</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mrstev3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrstev3n/balise-skills"><b>mrstev3n/balise-skills</b></a><br><sub>Catalogue francophone de skills portables pour Claude Code, Codex, Cursor, le Figma Agent et Figma Make, fondé sur le s…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mrstev3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrstev3n/figma-widgets-on-github"><b>mrstev3n/figma-widgets-on-github</b></a><br><sub>A list of Figma widgets and related resources that have been shared on Github.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flutter-web-samples"><b>JideGuru/flutter-web-samples</b></a><br><sub>Flutter Web Samples</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/otp-widget-vue"><b>lbgm/otp-widget-vue</b></a><br><sub>OTP code input widget for Vue</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/stangandaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stangandaho/declas"><b>stangandaho/declas</b></a><br><sub>Species detection and classification software designed to handle efficiently camera trap data.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/quantsphere-terminal"><b>GeneralTradingSarl/quantsphere-terminal</b></a><br><sub>Institutional-grade quantitative finance terminal: C++20 engine + Python. Options pricing (Black-Scholes, Heston, Merto…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/issotina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issotina/mns"><b>issotina/mns</b></a><br><sub>Dgram Server to query phone number information (carrier) over DNS protocol</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/fedapay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedapay/fedapay-node"><b>fedapay/fedapay-node</b></a><br><sub>NodeJs library for FedaPay Api</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/NemesisX1"><b>NemesisX1/NemesisX1</b></a><br><sub>Me in a nutshell</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">8</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -738,9 +738,9 @@
 | JavaScript | 6 | █▋ | 355 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | Vue | 4 | █▏ | 153 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
-| MQL5 | 3 | ▊ | 74 | #49 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
+| MQL5 | 3 | ▊ | 75 | #49 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▊ | 64 | #59 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
-| No language detected | 3 | ▊ | 51 | #58 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
+| No language detected | 3 | ▊ | 53 | #58 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
 | Jupyter Notebook | 2 | ▌ | 146 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | PHP | 2 | ▌ | 105 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Go | 2 | ▌ | 69 | #38 <a href="https://github.com/Transfa/sendhooks-engine">Transfa/sendhooks-engine</a> |
@@ -751,7 +751,7 @@
 | MQL4 | 1 | ▎ | 24 | #61 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
 | Astro | 1 | ▎ | 17 | #79 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
 | C++ | 1 | ▎ | 16 | #82 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
-| Zig | 1 | ▎ | 13 | #95 <a href="https://github.com/issotina/mns">issotina/mns</a> |
+| Zig | 1 | ▎ | 13 | #96 <a href="https://github.com/issotina/mns">issotina/mns</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
 - 110 multi-repository owners are queued for expansion.
-- **Location discovery:** term 2 of 86 in round 1.
+- **Location discovery:** term 5 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

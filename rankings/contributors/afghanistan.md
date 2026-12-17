@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Mahdia-Hassani"><img src="https://avatars.githubusercontent.com/u/221473604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdia-Hassani"><b>Mahdia Hassani</b></a><br><sub>&#64;Mahdia-Hassani · 71 followers</sub></td>
+<td><a href="https://github.com/Mahdia-Hassani"><img src="https://avatars.githubusercontent.com/u/221473604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdia-Hassani"><b>Mahdia Hassani</b></a><br><sub>&#64;Mahdia-Hassani · 72 followers</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">292</td>
 <td align="right">3</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006 · 104 followers</sub></td>
+<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006 · 105 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
@@ -1122,7 +1122,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 303 of 1,526 discovered developers (1,223 awaiting measurement).
+- **Measured:** 304 of 1,526 discovered developers (1,222 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

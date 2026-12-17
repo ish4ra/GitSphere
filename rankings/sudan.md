@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/star4droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/star4droid/Star2D"><b>star4droid/Star2D</b></a><br><sub>Game engine for android</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">15</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/galalen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galalen/btail"><b>galalen/btail</b></a><br><sub>Interactive File Tail Viewer</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">1</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/star4droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/star4droid/Star2D"><b>star4droid/Star2D</b></a><br><sub>Game engine for android</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">15</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -739,7 +739,7 @@
 | Go | 9 | █████▌ | 485 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
 | TypeScript | 6 | ███▊ | 51 | #31 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
 | Vue | 5 | ███▏ | 515 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
-| Java | 4 | ██▌ | 109 | #9 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
+| Java | 4 | ██▌ | 110 | #8 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
 | Dart | 4 | ██▌ | 36 | #44 <a href="https://github.com/amolood/Universal-Remote">amolood/Universal-Remote</a> |
 | Kotlin | 4 | ██▌ | 26 | #56 <a href="https://github.com/kldMohammed/portfolio-kobweb">kldMohammed/portfolio-kobweb</a> |
 | CSS | 3 | █▉ | 43 | #23 <a href="https://github.com/the94air/larastrator">the94air/larastrator</a> |

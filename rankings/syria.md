@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/DMouayad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DMouayad/my_quran"><b>DMouayad/my&#95;quran</b></a><br><sub>Lightweight, offline Quran with advanced search</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
@@ -737,7 +737,7 @@
 | JavaScript | 13 | █████▌ | 961 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | TypeScript | 8 | ███▍ | 589 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
-| Dart | 7 | ███ | 379 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
+| Dart | 7 | ███ | 380 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 300 | #27 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |

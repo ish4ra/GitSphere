@@ -598,128 +598,128 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/BrawEmbed123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrawEmbed123/bybit-signal-trading-bot"><b>BrawEmbed123/bybit-signal-trading-bot</b></a><br><sub>Community-driven Bybit signal trading bot with TradingView webhooks and Telegram control</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/utecrobotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utecrobotics/ur5"><b>utecrobotics/ur5</b></a><br><sub>UR5 Robot with a Robotiq gripper</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">38</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ghondar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghondar/react-native-vlc-player"><b>ghondar/react-native-vlc-player</b></a><br><sub>VLC Player for react-native</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">37</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/gerardokaztro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardokaztro/cloudsec-ninja"><b>gerardokaztro/cloudsec-ninja</b></a><br><sub>Become a CloudSecurity Engineer using the AWS Cloud for free. ☁️🔐🥷</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">22</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/soymichaelpacheco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichaelpacheco/flores-amarillas-tres"><b>soymichaelpacheco/flores-amarillas-tres</b></a><br><sub>PROYECTO 2: FLORES AMARILLAS</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">361</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/cruzdiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruzdiego/HorizontalFloatingHeaderLayout"><b>cruzdiego/HorizontalFloatingHeaderLayout</b></a><br><sub>Floating headers with horizontal scrolling layout for UICollectionView, inspired by iOS native Emoji Keyboard layout</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">21</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Benjacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjacho/belongs-to-many-field-nova"><b>Benjacho/belongs-to-many-field-nova</b></a><br><sub>Belongs To Many field Laravel nova to represent many to many relationship in field.</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">87</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/DeepSecurity-Pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepSecurity-Pe/GoGhost"><b>DeepSecurity-Pe/GoGhost</b></a><br><sub>High Performance, lightweight, portable Open Source tool for mass SMBGhost Scan</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">28</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ernestorivero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestorivero/Ubigeo-Peru"><b>ernestorivero/Ubigeo-Peru</b></a><br><sub>Base de datos de departamentos, provincias y distritos del Perú (UBIGEO) actualizada al 2019 (El INEI ha actualizado ha…</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">137</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/yova03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yova03/kui-lang"><b>yova03/kui-lang</b></a><br><sub>KUI academic Markdown compiler with native PDF rendering.</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/sqla-wrapper"><b>jpsca/sqla-wrapper</b></a> <sub>archived</sub><br><sub>A friendly wrapper for modern SQLAlchemy and Alembic</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/next-nprogress"><b>sergiodxa/next-nprogress</b></a> <sub>archived</sub><br><sub>Next.js HOC to integrate NProgress inside your app</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/rcjuancarlosuwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcjuancarlosuwu/flutter_movie_ticket"><b>rcjuancarlosuwu/flutter&#95;movie&#95;ticket</b></a><br><sub>Flutter Movie Tickets App with Animations</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">40</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bzapata95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bzapata95/instagram-clone"><b>bzapata95/instagram-clone</b></a><br><sub>A Instagram clone with (Nodejs, Postgres, ReactJS, Styled components)</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/rafnixg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafnixg/rafnixg"><b>rafnixg/rafnixg</b></a><br><sub>Personal README for GitHub Profile</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/bjrmatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bjrmatos/electron-workers"><b>bjrmatos/electron-workers</b></a><br><sub>Run electron scripts in managed workers :rocket:</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">9</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/javierlecca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javierlecca/nodejs-hexagonal-architecture-and-unit-test"><b>javierlecca/nodejs-hexagonal-architecture-and-unit-test</b></a><br><sub>This is a project to explain hexagonal architecture and unit tests in node.js</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -733,10 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 15 | ████████ | 12k | #6 <a href="https://github.com/CristianOlivera1/openvid">CristianOlivera1/openvid</a> |
-| JavaScript | 14 | ███████▌ | 11k | #1 <a href="https://github.com/hpneo/gmaps">hpneo/gmaps</a> |
+| JavaScript | 13 | ██████▉ | 11k | #1 <a href="https://github.com/hpneo/gmaps">hpneo/gmaps</a> |
 | Python | 12 | ██████▍ | 9.1k | #9 <a href="https://github.com/rafaelmardojai/blanket">rafaelmardojai/blanket</a> |
 | Java | 6 | ███▎ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
 | CSS | 5 | ██▋ | 5.0k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
+| HTML | 4 | ██▏ | 2.0k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | C | 4 | ██▏ | 1.4k | #30 <a href="https://github.com/CoreyKaylor/Lightning.NET">CoreyKaylor/Lightning.NET</a> |
 | Swift | 4 | ██▏ | 1.2k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▏ | 1.2k | #32 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
@@ -744,7 +745,6 @@
 | Dart | 4 | ██▏ | 892 | #45 <a href="https://github.com/Frave07/Flutter-Delivery-App">Frave07/Flutter-Delivery-App</a> |
 | C++ | 3 | █▋ | 8.2k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
 | Kotlin | 3 | █▋ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
-| HTML | 3 | █▋ | 1.8k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | Jupyter Notebook | 3 | █▋ | 1.3k | #18 <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience">DataScienceResearchPeru/OpenSource-Road…</a> |
 | C# | 3 | █▋ | 1.3k | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
 | Go | 3 | █▋ | 602 | #59 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 141 stars; 150 attributed candidates are tracked.
 - 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

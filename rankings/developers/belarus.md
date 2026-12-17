@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/feschenko"><img src="https://avatars.githubusercontent.com/u/57315983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feschenko"><b>Kirill Feschenko</b></a><br><sub>&#64;feschenko</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">10</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -528,31 +528,31 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/KebiLab"><img src="https://avatars.githubusercontent.com/u/220215881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KebiLab"><b>KebiLab</b></a><br><sub>&#64;KebiLab</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">23</td>
-<td><sub>Gomel, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/spanickroon"><img src="https://avatars.githubusercontent.com/u/37241257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spanickroon"><b>Nikita Koznev</b></a><br><sub>&#64;spanickroon</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">19</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/cyberspace-dev"><img src="https://avatars.githubusercontent.com/u/56455130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberspace-dev"><b>cyberspace-admin</b></a><br><sub>&#64;cyberspace-dev</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">1</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/vladimirkozak"><img src="https://avatars.githubusercontent.com/u/52894331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimirkozak"><b>Vladimir Koz</b></a><br><sub>&#64;vladimirkozak</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">42</td>
 <td><sub>Belarus, Mogilev</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/KebiLab"><img src="https://avatars.githubusercontent.com/u/220215881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KebiLab"><b>KebiLab</b></a><br><sub>&#64;KebiLab</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">23</td>
+<td><sub>Gomel, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -577,16 +577,16 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Alexander-Domanov"><img src="https://avatars.githubusercontent.com/u/74902666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Domanov"><b>Alexander Domanov</b></a><br><sub>&#64;Alexander-Domanov</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">25</td>
+<td><a href="https://github.com/paulradzkov"><img src="https://avatars.githubusercontent.com/u/475929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulradzkov"><b>Paul Radzkov</b></a><br><sub>&#64;paulradzkov</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">19</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/paulradzkov"><img src="https://avatars.githubusercontent.com/u/475929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulradzkov"><b>Paul Radzkov</b></a><br><sub>&#64;paulradzkov</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">19</td>
+<td><a href="https://github.com/Alexander-Domanov"><img src="https://avatars.githubusercontent.com/u/74902666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Domanov"><b>Alexander Domanov</b></a><br><sub>&#64;Alexander-Domanov</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">25</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,711 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,784 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

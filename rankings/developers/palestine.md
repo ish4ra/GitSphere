@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sondosaabed"><img src="https://avatars.githubusercontent.com/u/65151701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondosaabed"><b>Sondos Ahmad Aabed</b></a><br><sub>&#64;sondosaabed</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">127</td>
 <td><sub>Code for Palestine, Al-Bireh</sub></td>
 </tr>
@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/baitcenter"><img src="https://avatars.githubusercontent.com/u/48670895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baitcenter"><b>Basel Ajarmeh</b></a><br><sub>&#64;baitcenter</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">1,478</td>
+<td><a href="https://github.com/A7mad-PSE"><img src="https://avatars.githubusercontent.com/u/202563312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7mad-PSE"><b>Ahmad Ali-Hasan</b></a><br><sub>&#64;A7mad-PSE</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">11</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/A7mad-PSE"><img src="https://avatars.githubusercontent.com/u/202563312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7mad-PSE"><b>Ahmad Ali-Hasan</b></a><br><sub>&#64;A7mad-PSE</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">11</td>
+<td><a href="https://github.com/baitcenter"><img src="https://avatars.githubusercontent.com/u/48670895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baitcenter"><b>Basel Ajarmeh</b></a><br><sub>&#64;baitcenter</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">1,478</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
@@ -346,45 +346,45 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/JamilaHajAhmad"><img src="https://avatars.githubusercontent.com/u/124258273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamilaHajAhmad"><b>Jamila HajAhmad</b></a><br><sub>&#64;JamilaHajAhmad</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">35</td>
-<td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/DoaaOsamaK"><img src="https://avatars.githubusercontent.com/u/147305995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoaaOsamaK"><b>DoaaOsamaK</b></a><br><sub>&#64;DoaaOsamaK</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">41</td>
 <td><sub>Palestine-Tulkarm</sub></td>
 </tr>
 <tr>
+<td align="right">48</td>
+<td><a href="https://github.com/Basmala-Sabbah"><img src="https://avatars.githubusercontent.com/u/199144589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Basmala-Sabbah"><b>Basmala Sabbah 🌸</b></a><br><sub>&#64;Basmala-Sabbah</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">43</td>
+<td><sub>Tulkarm-Palestine</sub></td>
+</tr>
+<tr>
 <td align="right">49</td>
-<td><a href="https://github.com/abdalazeezS"><img src="https://avatars.githubusercontent.com/u/78351407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalazeezS"><b>Abdalazeez Shahateet</b></a><br><sub>&#64;abdalazeezS</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/JamilaHajAhmad"><img src="https://avatars.githubusercontent.com/u/124258273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamilaHajAhmad"><b>Jamila HajAhmad</b></a><br><sub>&#64;JamilaHajAhmad</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">35</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/abdalazeezS"><img src="https://avatars.githubusercontent.com/u/78351407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalazeezS"><b>Abdalazeez Shahateet</b></a><br><sub>&#64;abdalazeezS</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">10</td>
+<td><sub>Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/ahmadRagheb"><img src="https://avatars.githubusercontent.com/u/23044675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadRagheb"><b>ahmadRagheb</b></a><br><sub>&#64;ahmadRagheb</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">127</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Amid68"><img src="https://avatars.githubusercontent.com/u/101926910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amid68"><b>Amid عميد</b></a><br><sub>&#64;Amid68</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">85</td>
 <td><sub>Nablus, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/Basmala-Sabbah"><img src="https://avatars.githubusercontent.com/u/199144589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Basmala-Sabbah"><b>Basmala Sabbah 🌸</b></a><br><sub>&#64;Basmala-Sabbah</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">43</td>
-<td><sub>Tulkarm-Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/kemzops"><img src="https://avatars.githubusercontent.com/u/52936496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemzops"><b>Aziz Mazouz Jaber</b></a><br><sub>&#64;kemzops</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
@@ -486,99 +486,99 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Hadeel-Abdaljalil"><img src="https://avatars.githubusercontent.com/u/125190059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadeel-Abdaljalil"><b>Hadeel-Abdaljalil</b></a><br><sub>&#64;Hadeel-Abdaljalil</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">20</td>
+<td><sub>Salfit, Palestine.</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/razannael"><img src="https://avatars.githubusercontent.com/u/127951072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razannael"><b>Razan Tohimer</b></a><br><sub>&#64;razannael</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">59</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/SalahQerem"><img src="https://avatars.githubusercontent.com/u/95977142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalahQerem"><b>Salah Al-Din Qerem</b></a><br><sub>&#64;SalahQerem</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">29</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Abdalrhman-Mohammad"><img src="https://avatars.githubusercontent.com/u/118562424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalrhman-Mohammad"><b>Abdalrhman-Mohammad</b></a><br><sub>&#64;Abdalrhman-Mohammad</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">23</td>
 <td><sub>Tulkarm - Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><a href="https://github.com/Hadeel-Abdaljalil"><img src="https://avatars.githubusercontent.com/u/125190059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadeel-Abdaljalil"><b>Hadeel-Abdaljalil</b></a><br><sub>&#64;Hadeel-Abdaljalil</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">20</td>
-<td><sub>Salfit, Palestine.</sub></td>
-</tr>
-<tr>
 <td align="right">71</td>
 <td><a href="https://github.com/safety-crew"><img src="https://avatars.githubusercontent.com/u/153456442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safety-crew"><b>Aman Abuelayyan</b></a><br><sub>&#64;safety-crew</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">31</td>
 <td><sub>Tulkarm, Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/abd-alaziz-almufti"><img src="https://avatars.githubusercontent.com/u/251867674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abd-alaziz-almufti"><b>Abdalaziz Almufti</b></a><br><sub>&#64;abd-alaziz-almufti</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">9</td>
-<td><sub>Gaza, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/Ismael-Safadi"><img src="https://avatars.githubusercontent.com/u/31775833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ismael-Safadi"><b>Ismael-Safadi</b></a><br><sub>&#64;Ismael-Safadi</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">30</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/SwAt1563"><img src="https://avatars.githubusercontent.com/u/79475839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SwAt1563"><b>Qutaiba Olayyan</b></a><br><sub>&#64;SwAt1563</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">41</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Batoul-Shaheen"><img src="https://avatars.githubusercontent.com/u/124446183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batoul-Shaheen"><b>Batool Shaheen</b></a><br><sub>&#64;Batoul-Shaheen</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">19</td>
-<td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
+<td align="right">74</td>
 <td><a href="https://github.com/AhmedSafi97"><img src="https://avatars.githubusercontent.com/u/50768052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedSafi97"><b>Ahmed Safi</b></a><br><sub>&#64;AhmedSafi97</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">12</td>
 <td><sub>Palestine, Gaza</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">75</td>
+<td><a href="https://github.com/abd-alaziz-almufti"><img src="https://avatars.githubusercontent.com/u/251867674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abd-alaziz-almufti"><b>Abdalaziz Almufti</b></a><br><sub>&#64;abd-alaziz-almufti</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">10</td>
+<td><sub>Gaza, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/AbdullahShublaq"><img src="https://avatars.githubusercontent.com/u/41561253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahShublaq"><b>Abdullah Mohammed Shublaq</b></a><br><sub>&#64;AbdullahShublaq</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">78</td>
 <td><sub>Palestine, Gaza</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/haneen-daoud"><img src="https://avatars.githubusercontent.com/u/148853128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haneen-daoud"><b>Haneen daoud</b></a><br><sub>&#64;haneen-daoud</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">31</td>
 <td><sub>Palestine - Qalqilia</sub></td>
 </tr>
 <tr>
+<td align="right">78</td>
+<td><a href="https://github.com/Batoul-Shaheen"><img src="https://avatars.githubusercontent.com/u/124446183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batoul-Shaheen"><b>Batool Shaheen</b></a><br><sub>&#64;Batoul-Shaheen</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">19</td>
+<td><sub>Palestine</sub></td>
+</tr>
+<tr>
 <td align="right">79</td>
 <td><a href="https://github.com/aya-alharazin"><img src="https://avatars.githubusercontent.com/u/170799901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aya-alharazin"><b>Aya Alharazin</b></a><br><sub>&#64;aya-alharazin</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">39</td>
 <td><sub>Gaza - Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/nadajaradat"><img src="https://avatars.githubusercontent.com/u/86928581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadajaradat"><b>Nada Jaradat</b></a><br><sub>&#64;nadajaradat</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">14</td>
 <td><sub>palestine</sub></td>
 </tr>

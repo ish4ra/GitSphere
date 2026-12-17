@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/Shipow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shipow/SearchOfTheWild"><b>Shipow/SearchOfTheWild</b></a><br><sub>⚔ Search engine for Zelda Breath of the Wild &#91;BotW&#93;</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 42 of 120 in round 1.
+- **Location discovery:** term 45 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

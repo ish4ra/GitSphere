@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/Chizzoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chizzoz/airtel-money-expressjs"><b>Chizzoz/airtel-money-expressjs</b></a><br><sub>Airtel Money Developer API ExpressJS Client</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">10</td>
+<td><img src="https://github.com/Mulubwa17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mulubwa17/ci-cd-to-digitalocean-with-github-actions"><b>Mulubwa17/ci-cd-to-digitalocean-with-github-actions</b></a><br><sub>Deploying to digital ocean using GitHub actions</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/Mulubwa17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mulubwa17/ci-cd-to-digitalocean-with-github-actions"><b>Mulubwa17/ci-cd-to-digitalocean-with-github-actions</b></a><br><sub>Deploying to digital ocean using GitHub actions</sub></td>
+<td><img src="https://github.com/Chizzoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chizzoz/airtel-money-expressjs"><b>Chizzoz/airtel-money-expressjs</b></a><br><sub>Airtel Money Developer API ExpressJS Client</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">60</td>
+<td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 25 | ████████ | 634 | #6 <a href="https://github.com/chandachewe10/loan-management-system">chandachewe10/loan-management-system</a> |
+| JavaScript | 25 | ████████ | 633 | #6 <a href="https://github.com/chandachewe10/loan-management-system">chandachewe10/loan-management-system</a> |
 | Python | 20 | ██████▍ | 1.0k | #4 <a href="https://github.com/ritchiemwewa/oxdork">ritchiemwewa/oxdork</a> |
 | No language detected | 14 | ████▌ | 4.7k | #1 <a href="https://github.com/malgamves/CommunityWriterPrograms">malgamves/CommunityWriterPrograms</a> |
 | TypeScript | 7 | ██▎ | 200 | #12 <a href="https://github.com/Marktawa/blog-strapi">Marktawa/blog-strapi</a> |

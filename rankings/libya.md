@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/IMYdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMYdev/OpenFPS"><b>IMYdev/OpenFPS</b></a><br><sub>Experimental First Person Shooter Made With Godot 4</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>GLSL</td>
 </tr>
 <tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/alti3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alti3/stk-mcp"><b>alti3/stk-mcp</b></a><br><sub>An MCP server allowing LLMs to interact with Ansys/AGI STK - Digital Mission Engineering Software</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>

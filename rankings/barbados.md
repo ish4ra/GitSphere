@@ -255,35 +255,35 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/daley-mottley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daley-mottley/saas-landing-page"><b>daley-mottley/saas-landing-page</b></a><br><sub>A modern, high-converting SaaS landing page built with React, TypeScript, and Tailwind CSS. Features smooth animations,…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><img src="https://github.com/FundCount.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FundCount/ts-rx-rest"><b>FundCount/ts-rx-rest</b></a><br><sub>RxJs Http client for Typescript</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><img src="https://github.com/diondree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diondree/stencil-vue2-output-target"><b>diondree/stencil-vue2-output-target</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><img src="https://github.com/diondree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diondree/node-express-handlebars-starter"><b>diondree/node-express-handlebars-starter</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><img src="https://github.com/daley-mottley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daley-mottley/chatgpt-clone"><b>daley-mottley/chatgpt-clone</b></a><br><sub>A modern, responsive ChatGPT clone built with React, TypeScript, and Tailwind CSS. This project features a clean interf…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/daley-mottley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daley-mottley/saas-landing-page"><b>daley-mottley/saas-landing-page</b></a><br><sub>A modern, high-converting SaaS landing page built with React, TypeScript, and Tailwind CSS. Features smooth animations,…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -734,12 +734,12 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 23 | ████████ | 405 | #3 <a href="https://github.com/adevbuildingstuff/ethereum-solidity-course-updated-code">adevbuildingstuff/ethereum-solidity-cou…</a> |
 | No language detected | 12 | ████▏ | 211 | #4 <a href="https://github.com/lukehefson/ex-githubber-companies">lukehefson/ex-githubber-companies</a> |
-| TypeScript | 12 | ████▏ | 185 | #5 <a href="https://github.com/iRoachie/react-native-material-tabs">iRoachie/react-native-material-tabs</a> |
+| TypeScript | 12 | ████▏ | 184 | #5 <a href="https://github.com/iRoachie/react-native-material-tabs">iRoachie/react-native-material-tabs</a> |
 | Java | 10 | ███▌ | 2.0k | #1 <a href="https://github.com/kaku2015/ColorfulNews">kaku2015/ColorfulNews</a> |
 | Python | 8 | ██▊ | 100 | #11 <a href="https://github.com/hammertoe/crypto_balancer">hammertoe/crypto&#95;balancer</a> |
 | HTML | 7 | ██▍ | 95 | #8 <a href="https://github.com/kaku2015/PrivacySafeDocs">kaku2015/PrivacySafeDocs</a> |
 | PHP | 4 | █▍ | 33 | #19 <a href="https://github.com/daley-mottley/customer-support-bot">daley-mottley/customer-support-bot</a> |
-| CSS | 3 | █ | 16 | #37 <a href="https://github.com/diondree/node-express-handlebars-starter">diondree/node-express-handlebars-starter</a> |
+| CSS | 3 | █ | 16 | #36 <a href="https://github.com/diondree/node-express-handlebars-starter">diondree/node-express-handlebars-starter</a> |
 | Ruby | 3 | █ | 7 | #66 <a href="https://github.com/shaquillehinds/ffmpeg">shaquillehinds/ffmpeg</a> |
 | SCSS | 2 | ▊ | 48 | #13 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |
 | C# | 2 | ▊ | 22 | #17 <a href="https://github.com/kaku2015/OnePassWindows">kaku2015/OnePassWindows</a> |

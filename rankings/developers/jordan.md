@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Natshah"><img src="https://avatars.githubusercontent.com/u/1641992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natshah"><b>Rajab Natshah</b></a><br><sub>&#64;Natshah</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">33</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -278,13 +278,13 @@
 <td align="right">37</td>
 <td><a href="https://github.com/ezzabuzaid"><img src="https://avatars.githubusercontent.com/u/29958503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzabuzaid"><b>ezzabuzaid</b></a><br><sub>&#64;ezzabuzaid</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/khaledAlzeer"><img src="https://avatars.githubusercontent.com/u/174632543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledAlzeer"><b>Khaled Alzeer</b></a><br><sub>&#64;khaledAlzeer</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">80</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/MeqdamAlqudah"><img src="https://avatars.githubusercontent.com/u/74744787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdamAlqudah"><b>Meqdam Qudah</b></a><br><sub>&#64;MeqdamAlqudah</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">68</td>
-<td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/Moe-Salim91156"><img src="https://avatars.githubusercontent.com/u/130252722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moe-Salim91156"><b>Mohammad Salim</b></a><br><sub>&#64;Moe-Salim91156</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">30</td>
 <td><sub>Amman/Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/abdalrahmanalkayyali02"><img src="https://avatars.githubusercontent.com/u/130096783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalrahmanalkayyali02"><b>abedalrahman alkayyali</b></a><br><sub>&#64;abdalrahmanalkayyali02</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">13</td>
 <td><sub>jordan , amman</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/MeqdamAlqudah"><img src="https://avatars.githubusercontent.com/u/74744787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdamAlqudah"><b>Meqdam Qudah</b></a><br><sub>&#64;MeqdamAlqudah</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">68</td>
+<td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

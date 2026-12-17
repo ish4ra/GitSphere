@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/rhoopr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhoopr/kei"><b>rhoopr/kei</b></a><br><sub>Fast, parallel backups for cloud-hosted photos and videos - one-time exports, local mirrors, and unattended Docker runs.</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/social-motion-agent"><b>aievolutionpl/social-motion-agent</b></a><br><sub>AI-assisted films, websites and UI motion with Kinetic Film, HyperFrames, Style Atlas and Unslop. By AI EVOLUTION POLSK…</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/agent-design-taste"><b>aievolutionpl/agent-design-taste</b></a><br><sub>Design Taste skill for AI agents — 17 style DNA folders, live gallery, decision engine, anti-slop rules, taste scoring.…</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 1.3k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
 | Java | 16 | ██████▍ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
-| Python | 13 | █████▎ | 358 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| Python | 13 | █████▎ | 359 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | PHP | 7 | ██▊ | 59 | #38 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
 | HTML | 6 | ██▍ | 237 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
 | No language detected | 6 | ██▍ | 120 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
@@ -742,7 +742,7 @@
 | Kotlin | 5 | ██ | 189 | #19 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | Go | 3 | █▎ | 104 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
 | C# | 3 | █▎ | 14 | #69 <a href="https://github.com/connorhaigh/SpelunkyWad">connorhaigh/SpelunkyWad</a> |
-| Rust | 2 | ▊ | 175 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
+| Rust | 2 | ▊ | 176 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | Shell | 2 | ▊ | 10 | #75 <a href="https://github.com/brianokeefe/Movuploader">brianokeefe/Movuploader</a> |
 | Swift | 2 | ▊ | 10 | #70 <a href="https://github.com/martinblampied/DropShadows">martinblampied/DropShadows</a> |
 | Objective-C | 1 | ▍ | 415 | #5 <a href="https://github.com/martinblampied/MBTwitterScroll">martinblampied/MBTwitterScroll</a> |

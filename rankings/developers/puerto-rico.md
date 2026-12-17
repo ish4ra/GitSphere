@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
 
 </div>
 
@@ -255,16 +255,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Josep1992"><img src="https://avatars.githubusercontent.com/u/24502597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josep1992"><b>Josep López</b></a><br><sub>&#64;Josep1992</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">2</td>
+<td><a href="https://github.com/pedrocruzio"><img src="https://avatars.githubusercontent.com/u/25227327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocruzio"><b>Pedro Cruz</b></a><br><sub>&#64;pedrocruzio</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">80</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/pedrocruzio"><img src="https://avatars.githubusercontent.com/u/25227327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocruzio"><b>Pedro Cruz</b></a><br><sub>&#64;pedrocruzio</sub></td>
+<td><a href="https://github.com/Josep1992"><img src="https://avatars.githubusercontent.com/u/24502597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josep1992"><b>Josep López</b></a><br><sub>&#64;Josep1992</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">80</td>
+<td align="right">2</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/juaniquillo"><img src="https://avatars.githubusercontent.com/u/93321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juaniquillo"><b>Victor Sanchez</b></a><br><sub>&#64;juaniquillo</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">28</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/manolito94"><img src="https://avatars.githubusercontent.com/u/10547923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manolito94"><b>Manuel A Soto Cruz</b></a><br><sub>&#64;manolito94</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">1</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/rickymunizjr"><img src="https://avatars.githubusercontent.com/u/1891780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickymunizjr"><b>Ric</b></a><br><sub>&#64;rickymunizjr</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">12</td>
 <td><sub>Bayamon, Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/manolito94"><img src="https://avatars.githubusercontent.com/u/10547923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manolito94"><b>Manuel A Soto Cruz</b></a><br><sub>&#64;manolito94</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">1</td>
+<td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1671,7 +1671,7 @@
 | Mayaguez | 12 | ▉ | #30 <a href="https://github.com/LuisMontejo">&#64;LuisMontejo</a> |
 | Caguas | 10 | ▊ | #136 <a href="https://github.com/donedgardo">&#64;donedgardo</a> |
 | Guaynabo | 8 | ▌ | #144 <a href="https://github.com/jasonco-dev">&#64;jasonco-dev</a> |
-| Bayamon | 7 | ▌ | #55 <a href="https://github.com/rickymunizjr">&#64;rickymunizjr</a> |
+| Bayamon | 7 | ▌ | #54 <a href="https://github.com/rickymunizjr">&#64;rickymunizjr</a> |
 | Carolina | 7 | ▌ | #131 <a href="https://github.com/francheska-guzman">&#64;francheska-guzman</a> |
 | Ponce | 6 | ▍ | #68 <a href="https://github.com/Pachecodes">&#64;Pachecodes</a> |
 | Bayamón | 5 | ▍ | #21 <a href="https://github.com/rnegron">&#64;rnegron</a> |

@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/vshymanskyy"><img src="https://avatars.githubusercontent.com/u/1506708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshymanskyy"><b>Volodymyr Shymanskyy</b></a><br><sub>&#64;vshymanskyy · 1,223 followers</sub></td>
+<td><a href="https://github.com/vshymanskyy"><img src="https://avatars.githubusercontent.com/u/1506708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vshymanskyy"><b>Volodymyr Shymanskyy</b></a><br><sub>&#64;vshymanskyy · 1,222 followers</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">354</td>
 <td align="right">21</td>
@@ -1112,7 +1112,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 239 of 1,410 discovered developers (1,171 awaiting measurement).
+- **Measured:** 239 of 1,409 discovered developers (1,170 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

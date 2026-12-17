@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood · 608 followers</sub></td>
+<td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood · 609 followers</sub></td>
 <td align="right"><b>1,138</b></td>
 <td align="right">627</td>
 <td align="right">12</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4 · 66 followers</sub></td>
+<td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4 · 72 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">18</td>
 <td align="right">1</td>

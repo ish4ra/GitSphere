@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟡 336</sub></a> | <a href="./contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟡 336</sub></a> | <a href="./contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/fundingrate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fundingrate/fundingrate-frontend"><b>fundingrate/fundingrate-frontend</b></a><br><sub>Fundingrate Provider Dashboard</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>

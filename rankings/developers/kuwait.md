@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/abdallahelsokary"><img src="https://avatars.githubusercontent.com/u/14831376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahelsokary"><b>Abdallah Elsokary</b></a><br><sub>&#64;abdallahelsokary</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">9</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -395,23 +395,23 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/malthunayan"><img src="https://avatars.githubusercontent.com/u/53401880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malthunayan"><b>Mohammad Al-Thunayan</b></a><br><sub>&#64;malthunayan</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">71</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Jimmar"><img src="https://avatars.githubusercontent.com/u/1254082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jimmar"><b>Jafar Abdulrasoul</b></a><br><sub>&#64;Jimmar</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>

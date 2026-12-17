@@ -122,22 +122,22 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">18</td>
-<td><sub>Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Jacobamv"><img src="https://avatars.githubusercontent.com/u/56736396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacobamv"><b>Jacob Akhmedov</b></a><br><sub>&#64;Jacobamv</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">28</td>
 <td><sub>Dushanbe/Tajikistan</sub></td>
 </tr>
 <tr>
+<td align="right">16</td>
+<td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">18</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
 <td align="right">17</td>
 <td><a href="https://github.com/awtb"><img src="https://avatars.githubusercontent.com/u/56587546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awtb"><b>Ilyas Qalandarzoda</b></a><br><sub>&#64;awtb</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">17</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>

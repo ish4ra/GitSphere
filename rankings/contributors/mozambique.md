@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD · 50 followers</sub></td>
+<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD · 51 followers</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">329</td>
 <td align="right">40</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo · 195 followers</sub></td>
+<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo · 194 followers</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">162</td>
 <td align="right">0</td>

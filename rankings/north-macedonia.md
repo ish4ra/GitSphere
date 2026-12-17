@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/mobidonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mobidonia/whatsdesk"><b>mobidonia/whatsdesk</b></a><br><sub>🚀 WhatsDesk is an open-source WhatsApp marketing and automation platform designed to help businesses manage conversati…</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/codeverbojan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeverbojan/remotion-cinematic"><b>codeverbojan/remotion-cinematic</b></a><br><sub>Create product demo videos from screenshots, recordings or app data. Editable Remotion presets for landscape, portrait…</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>

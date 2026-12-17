@@ -66,16 +66,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
+<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">137</td>
+<td align="right">6</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">137</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -353,24 +353,24 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">71</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/emagombe"><img src="https://avatars.githubusercontent.com/u/33861085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emagombe"><b>Edson Magombe</b></a><br><sub>&#64;emagombe</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/edsonmichaque"><img src="https://avatars.githubusercontent.com/u/6823987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsonmichaque"><b>Edson Michaque</b></a><br><sub>&#64;edsonmichaque</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">157</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">71</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

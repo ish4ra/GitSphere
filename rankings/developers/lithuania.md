@@ -405,7 +405,7 @@
 <td><a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiedriusS"><b>Giedrius Statkevičius</b></a><br><sub>&#64;GiedriusS</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">71</td>
-<td><sub>Lithuania</sub></td>
+<td><sub>Kaunas</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -737,10 +737,10 @@
 | 103 | [Vidmantas Kabošis](https://github.com/vidmantas) <sub>&#64;vidmantas</sub> | **69** | 15 | <sub>Vilnius, Lithuania</sub> |
 | 104 | [Tomas Vaičiūnas](https://github.com/RunMilkyWay) <sub>&#64;RunMilkyWay</sub> | **69** | 6 | <sub>Panevežys, Lithuania</sub> |
 | 105 | [Gytis Ivaskevicius](https://github.com/gytis-ivaskevicius) <sub>&#64;gytis-ivaskevicius</sub> | **68** | 0 | <sub>Vilnius</sub> |
-| 106 | [Zil Norvilis](https://github.com/zilton7) <sub>&#64;zilton7</sub> | **67** | 94 | <sub>Lithuania</sub> |
-| 107 | [Vytautas](https://github.com/vytkuklys) <sub>&#64;vytkuklys</sub> | **67** | 76 | <sub>Lithuania</sub> |
-| 108 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **67** | 70 | <sub>Kaunas, Lithuania</sub> |
-| 109 | [Julius Vitkauskas](https://github.com/jvitkauskas) <sub>&#64;jvitkauskas</sub> | **66** | 108 | <sub>Lithuania</sub> |
+| 106 | [Julius Vitkauskas](https://github.com/jvitkauskas) <sub>&#64;jvitkauskas</sub> | **67** | 108 | <sub>Lithuania</sub> |
+| 107 | [Zil Norvilis](https://github.com/zilton7) <sub>&#64;zilton7</sub> | **67** | 94 | <sub>Lithuania</sub> |
+| 108 | [Vytautas](https://github.com/vytkuklys) <sub>&#64;vytkuklys</sub> | **67** | 76 | <sub>Lithuania</sub> |
+| 109 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **67** | 70 | <sub>Kaunas, Lithuania</sub> |
 | 110 | [Jurgis](https://github.com/chemicstry) <sub>&#64;chemicstry</sub> | **66** | 103 | <sub>Lithuania</sub> |
 | 111 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **66** | 33 | <sub>Vilnius, Lithuania</sub> |
 | 112 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **66** | 30 | <sub>Lithuania, Vilnius</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Vilnius | 439 | ████████ | #1 <a href="https://github.com/PovilasKorop">&#64;PovilasKorop</a> |
-| Kaunas | 81 | █▌ | #2 <a href="https://github.com/aras-p">&#64;aras-p</a> |
+| Kaunas | 82 | █▌ | #2 <a href="https://github.com/aras-p">&#64;aras-p</a> |
 | Klaipėda | 7 | ▏ | #82 <a href="https://github.com/osvaldasvalutis">&#64;osvaldasvalutis</a> |
 | Klaipeda | 6 | ▏ | #150 <a href="https://github.com/fosron">&#64;fosron</a> |
 | Šiauliai | 3 | ▏ | #8 <a href="https://github.com/rokups">&#64;rokups</a> |

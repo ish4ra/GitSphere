@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/dennismutuku2005"><img src="https://avatars.githubusercontent.com/u/171595654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennismutuku2005"><b>DENNIS MUUO</b></a><br><sub>&#64;dennismutuku2005 · 106 followers</sub></td>
+<td><a href="https://github.com/dennismutuku2005"><img src="https://avatars.githubusercontent.com/u/171595654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennismutuku2005"><b>DENNIS MUUO</b></a><br><sub>&#64;dennismutuku2005 · 107 followers</sub></td>
 <td align="right"><b>2,528</b></td>
 <td align="right">2,451</td>
 <td align="right">17</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/divin3circle"><img src="https://avatars.githubusercontent.com/u/119014867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divin3circle"><b>Sylus Abel</b></a><br><sub>&#64;divin3circle · 110 followers</sub></td>
+<td><a href="https://github.com/divin3circle"><img src="https://avatars.githubusercontent.com/u/119014867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divin3circle"><b>Sylus Abel</b></a><br><sub>&#64;divin3circle · 108 followers</sub></td>
 <td align="right"><b>1,279</b></td>
 <td align="right">1,122</td>
 <td align="right">97</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/nyakiomaina"><img src="https://avatars.githubusercontent.com/u/40521084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyakiomaina"><b>Nyakio Maina</b></a><br><sub>&#64;nyakiomaina · 105 followers</sub></td>
+<td><a href="https://github.com/nyakiomaina"><img src="https://avatars.githubusercontent.com/u/40521084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyakiomaina"><b>Nyakio Maina</b></a><br><sub>&#64;nyakiomaina · 106 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">193</td>
 <td align="right">88</td>

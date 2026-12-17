@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-forms-and-validations"><b>ionicthemes/ionic-forms-and-validations</b></a><br><sub>📝 Ionic Tutorial - Learn to use Forms and Validations in Ionic Angular apps. Get a FREE Ionic 5 Forms Starter App and…</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">104</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/pln-fing-udelar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pln-fing-udelar/fast-krippendorff"><b>pln-fing-udelar/fast-krippendorff</b></a><br><sub>Fast computation of Krippendorff&#39;s alpha agreement measure in Python.</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">19</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/pln-fing-udelar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pln-fing-udelar/fast-krippendorff"><b>pln-fing-udelar/fast-krippendorff</b></a><br><sub>Fast computation of Krippendorff&#39;s alpha agreement measure in Python.</sub></td>
+<td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-forms-and-validations"><b>ionicthemes/ionic-forms-and-validations</b></a><br><sub>📝 Ionic Tutorial - Learn to use Forms and Validations in Ionic Angular apps. Get a FREE Ionic 5 Forms Starter App and…</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">19</td>
-<td>Python</td>
+<td align="right">102</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>

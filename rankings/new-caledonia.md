@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/forecastxgb-r-package"><b>ellisp/forecastxgb-r-package</b></a><br><sub>An R package for time series models and forecasts with xgboost compatible with {forecast} S3 classes</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">39</td>
 <td>HTML</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/pmietlicki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmietlicki/docker-rustdesk-web-client"><b>pmietlicki/docker-rustdesk-web-client</b></a><br><sub>An Ubuntu-based Docker image for running rustdesk web client. Includes all dependencies and configurations.</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
@@ -735,8 +735,8 @@
 | R | 19 | ████████ | 341 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
 | JavaScript | 13 | █████▌ | 116 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
 | Python | 10 | ████▎ | 178 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
-| HTML | 7 | ███ | 251 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
-| Shell | 7 | ███ | 61 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
+| HTML | 7 | ███ | 250 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
+| Shell | 7 | ███ | 62 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
 | C | 6 | ██▌ | 41 | #32 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
 | No language detected | 5 | ██▏ | 58 | #19 <a href="https://github.com/adriens/ollama-models">adriens/ollama-models</a> |
 | C++ | 4 | █▋ | 29 | #22 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |

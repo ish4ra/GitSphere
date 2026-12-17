@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/Quetzal-1-CubeSat-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quetzal-1-CubeSat-Team/quetzal1-flight-software"><b>Quetzal-1-CubeSat-Team/quetzal1-flight-software</b></a><br><sub>Flight software for the Quetzal-1 mission. This repository contains the flight-proven code of the satellite&#39;s Electrica…</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/CianCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CianCoders/feathers-example-fileupload"><b>CianCoders/feathers-example-fileupload</b></a><br><sub>A feathers file upload example, using feathers-blob.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Quetzal-1-CubeSat-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quetzal-1-CubeSat-Team/quetzal1-flight-software"><b>Quetzal-1-CubeSat-Team/quetzal1-flight-software</b></a><br><sub>Flight software for the Quetzal-1 mission. This repository contains the flight-proven code of the satellite&#39;s Electrica…</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">3</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/JoseLorenzana272.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseLorenzana272/fortress-in-a-box"><b>JoseLorenzana272/fortress-in-a-box</b></a><br><sub>Open-source Kubernetes security stack with automated scanning, policy enforcement, runtime detection, and self-healing.</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/Wilsmac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wilsmac/NatsukiBot"><b>Wilsmac/NatsukiBot</b></a><br><sub>Hasta pronto</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -737,11 +737,11 @@
 | No language detected | 10 | ██████▏ | 793 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | C# | 5 | ███▏ | 275 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Java | 5 | ███▏ | 212 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
-| Shell | 5 | ███▏ | 156 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
+| Shell | 5 | ███▏ | 157 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Swift | 4 | ██▌ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
 | PHP | 4 | ██▌ | 395 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | HTML | 4 | ██▌ | 230 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
-| C++ | 4 | ██▌ | 196 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
+| C++ | 4 | ██▌ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
 | Dart | 3 | █▉ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
 | TypeScript | 3 | █▉ | 800 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | Objective-C | 3 | █▉ | 567 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |

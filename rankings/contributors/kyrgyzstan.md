@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm · 54 followers</sub></td>
+<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm · 53 followers</sub></td>
 <td align="right"><b>1,762</b></td>
 <td align="right">845</td>
 <td align="right">854</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/eszdman"><img src="https://avatars.githubusercontent.com/u/45270494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eszdman"><b>eszdman</b></a><br><sub>&#64;eszdman · 103 followers</sub></td>
+<td><a href="https://github.com/eszdman"><img src="https://avatars.githubusercontent.com/u/45270494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eszdman"><b>eszdman</b></a><br><sub>&#64;eszdman · 104 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">197</td>
 <td align="right">0</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/2bj"><img src="https://avatars.githubusercontent.com/u/71068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2bj"><b>Bakyt</b></a><br><sub>&#64;2bj · 63 followers</sub></td>
+<td><a href="https://github.com/2bj"><img src="https://avatars.githubusercontent.com/u/71068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2bj"><b>Bakyt</b></a><br><sub>&#64;2bj · 61 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">7</td>
 <td align="right">20</td>

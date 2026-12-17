@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Walkercito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walkercito/CopyClip"><b>Walkercito/CopyClip</b></a><br><sub>A native, open-source clipboard manager for Linux, inspired by the Windows clipboard. Fast, lightweight, and keyboard-f…</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/PushoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PushoDev/proyecto-inventario"><b>PushoDev/proyecto-inventario</b></a><br><sub>Proyecto de Logística del Negocio (Maquetado)</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/UserZero075.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UserZero075/Business-Management-Dashboard"><b>UserZero075/Business-Management-Dashboard</b></a><br><sub>DevFast Manager is an open-source business management platform for small teams and startups. It allows you to manage pr…</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/isaacvr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacvr/manim-js"><b>isaacvr/manim-js</b></a><br><sub>Manim-like animation framework for the web.</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -735,8 +735,8 @@
 | Python | 25 | ████████ | 1.0k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
 | No language detected | 8 | ██▌ | 455 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Shell | 8 | ██▌ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
-| TypeScript | 8 | ██▌ | 207 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
-| C++ | 7 | ██▎ | 820 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
+| TypeScript | 8 | ██▌ | 208 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
+| C++ | 7 | ██▎ | 821 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | JavaScript | 7 | ██▎ | 196 | #27 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | C# | 6 | █▉ | 197 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Rust | 5 | █▋ | 581 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |

@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/RDPerera"><img src="https://avatars.githubusercontent.com/u/39415471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDPerera"><b>Dilan Perera</b></a><br><sub>&#64;RDPerera · 106 followers</sub></td>
+<td><a href="https://github.com/RDPerera"><img src="https://avatars.githubusercontent.com/u/39415471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDPerera"><b>Dilan Perera</b></a><br><sub>&#64;RDPerera · 105 followers</sub></td>
 <td align="right"><b>1,243</b></td>
 <td align="right">840</td>
 <td align="right">227</td>

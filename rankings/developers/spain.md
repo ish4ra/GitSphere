@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Alan-TheGentleman"><img src="https://avatars.githubusercontent.com/u/6935240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alan-TheGentleman"><b>Alan Buscaglia</b></a><br><sub>&#64;Alan-TheGentleman</sub></td>
-<td align="right"><b>2,340</b></td>
+<td align="right"><b>2,341</b></td>
 <td align="right">47</td>
 <td><sub>Spain, Barcelona</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/ngosang"><img src="https://avatars.githubusercontent.com/u/10577978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngosang"><b>Diego Heras</b></a><br><sub>&#64;ngosang</sub></td>
-<td align="right"><b>1,389</b></td>
+<td align="right"><b>1,390</b></td>
 <td align="right">52</td>
 <td><sub>Madrid, Spain</sub></td>
 </tr>
@@ -950,7 +950,7 @@
 | 308 | [Marc Pomar](https://github.com/boyander) <sub>&#64;boyander</sub> | **337** | 53 | <sub>Madrid, Ibiza</sub> |
 | 309 | [Seyed Mostafa Hashemian](https://github.com/SMOSTAFAH1) <sub>&#64;SMOSTAFAH1</sub> | **337** | 13 | <sub>Spain, Madrid</sub> |
 | 310 | [Manuel Romero](https://github.com/mrm8488) <sub>&#64;mrm8488</sub> | **335** | 323 | <sub>Madrid, Spain</sub> |
-| 311 | [Salvador Díaz Fau](https://github.com/salvadordf) <sub>&#64;salvadordf</sub> | **334** | 33 | <sub>Zaragoza, Spain</sub> |
+| 311 | [Salvador Díaz Fau](https://github.com/salvadordf) <sub>&#64;salvadordf</sub> | **335** | 33 | <sub>Zaragoza, Spain</sub> |
 | 312 | [Iceyami](https://github.com/iceYami) <sub>&#64;iceYami</sub> | **334** | 25 | <sub>Madrid (Spain)</sub> |
 | 313 | [Adolfo Sanz De Diego](https://github.com/asanzdiego) <sub>&#64;asanzdiego</sub> | **333** | 91 | <sub>Madrid</sub> |
 | 314 | [chanti.dev](https://github.com/devch-tech) <sub>&#64;devch-tech</sub> | **333** | 10 | <sub>Madrid</sub> |

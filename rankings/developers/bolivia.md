@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin</sub></td>
-<td align="right"><b>2,489</b></td>
+<td align="right"><b>2,487</b></td>
 <td align="right">110</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -820,15 +820,15 @@
 | 186 | [Alejandra Murillo](https://github.com/alemurillo104) <sub>&#64;alemurillo104</sub> | **20** | 45 | <sub>Bolivia</sub> |
 | 187 | [Jose Carlos Gutiérrez](https://github.com/Jose20025) <sub>&#64;Jose20025</sub> | **20** | 18 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 188 | [Rodrigo Ruiz](https://github.com/rodrigouz) <sub>&#64;rodrigouz</sub> | **20** | 2 | <sub>Bolivia</sub> |
-| 189 | [Willyams Yujra](https://github.com/yracnet) <sub>&#64;yracnet</sub> | **19** | 111 | <sub>Bolivia</sub> |
-| 190 | [Oliver Zulett](https://github.com/OliverZulett) <sub>&#64;OliverZulett</sub> | **19** | 81 | <sub>La paz Bolivia</sub> |
-| 191 | [Rafael Villca Poggian](https://github.com/nubol23) <sub>&#64;nubol23</sub> | **19** | 56 | <sub>Bolivia</sub> |
-| 192 | [Fernando Averanga](https://github.com/nandes2062) <sub>&#64;nandes2062</sub> | **19** | 51 | <sub>La Paz, Bolivia</sub> |
-| 193 | [Alvardud](https://github.com/Alvardud) <sub>&#64;Alvardud</sub> | **19** | 44 | <sub>La Paz - Bolivia</sub> |
-| 194 | [Luis Fernando Morón Dorado](https://github.com/luifermoron) <sub>&#64;luifermoron</sub> | **19** | 35 | <sub>Santa Cruz Bolivia</sub> |
-| 195 | [Franco](https://github.com/Francovg18) <sub>&#64;Francovg18</sub> | **19** | 20 | <sub>Bolivia</sub> |
-| 196 | [Cesar Nilton Vincenty Funes](https://github.com/cesarnvf) <sub>&#64;cesarnvf</sub> | **19** | 1 | <sub>Bolivia</sub> |
-| 197 | [Skueletor](https://github.com/Skueletor) <sub>&#64;Skueletor</sub> | **18** | 149 | <sub>Bolivia</sub> |
+| 189 | [Oliver Zulett](https://github.com/OliverZulett) <sub>&#64;OliverZulett</sub> | **19** | 81 | <sub>La paz Bolivia</sub> |
+| 190 | [Rafael Villca Poggian](https://github.com/nubol23) <sub>&#64;nubol23</sub> | **19** | 56 | <sub>Bolivia</sub> |
+| 191 | [Fernando Averanga](https://github.com/nandes2062) <sub>&#64;nandes2062</sub> | **19** | 51 | <sub>La Paz, Bolivia</sub> |
+| 192 | [Alvardud](https://github.com/Alvardud) <sub>&#64;Alvardud</sub> | **19** | 44 | <sub>La Paz - Bolivia</sub> |
+| 193 | [Luis Fernando Morón Dorado](https://github.com/luifermoron) <sub>&#64;luifermoron</sub> | **19** | 35 | <sub>Santa Cruz Bolivia</sub> |
+| 194 | [Franco](https://github.com/Francovg18) <sub>&#64;Francovg18</sub> | **19** | 20 | <sub>Bolivia</sub> |
+| 195 | [Cesar Nilton Vincenty Funes](https://github.com/cesarnvf) <sub>&#64;cesarnvf</sub> | **19** | 1 | <sub>Bolivia</sub> |
+| 196 | [Skueletor](https://github.com/Skueletor) <sub>&#64;Skueletor</sub> | **18** | 149 | <sub>Bolivia</sub> |
+| 197 | [Willyams Yujra](https://github.com/yracnet) <sub>&#64;yracnet</sub> | **18** | 111 | <sub>Bolivia</sub> |
 | 198 | [Kevin B. Gomez Rocha](https://github.com/runinbk) <sub>&#64;runinbk</sub> | **18** | 85 | <sub>Santa Cruz - Bolivia</sub> |
 | 199 | [Henrry Raúl Chuquimia Hernani](https://github.com/Taxxx) <sub>&#64;Taxxx</sub> | **18** | 81 | <sub>La Paz - Bolivia</sub> |
 | 200 | [Kenji Kawaida](https://github.com/kenjikv) <sub>&#64;kenjikv</sub> | **18** | 72 | <sub>Bolivia - Santa Cruz</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,654 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,677 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -472,23 +472,23 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/ollama-admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ollama-admin/ollama-admin"><b>ollama-admin/ollama-admin</b></a><br><sub>Ollama Admin gives you visibility and control over what&#39;s actually happening on your GPUs: which models are loaded, how…</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/web3bothub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web3bothub/soniclabs-arcade-bot"><b>web3bothub/soniclabs-arcade-bot</b></a> <sub>archived</sub><br><sub>soniclabs arcade bot for daily tasks</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/ollama-admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ollama-admin/ollama-admin"><b>ollama-admin/ollama-admin</b></a><br><sub>Ollama Admin gives you visibility and control over what&#39;s actually happening on your GPUs: which models are loaded, how…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/tap1r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tap1r/mongodb-scripts"><b>tap1r/mongodb-scripts</b></a><br><sub>mongosh scripts and operator notes for MongoDB. Storage stats, compaction, defrag, and replica-set tooling, plus TLS, K…</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -500,45 +500,45 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/trebormc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trebormc/ddev-ai-workspace"><b>trebormc/ddev-ai-workspace</b></a><br><sub>AI-powered Drupal development workspace: orchestrates DDEV add-ons for OpenCode, Claude Code, and Ralph</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">2</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/cadetill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cadetill/gmlib_v1"><b>cadetill/gmlib&#95;v1</b></a><br><sub>Google Maps Library v1 (closed)</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">24</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/matchilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matchilling/gatsby-remark-emojis"><b>matchilling/gatsby-remark-emojis</b></a><br><sub>:rocket: Processes emoji in markdown and inlines &lt;img&gt; tags with the corresponding base64 representation of the image.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/cadetill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cadetill/gmlib_v2"><b>cadetill/gmlib&#95;v2</b></a><br><sub>Google Maps Library v2 is an open source library that encapsulates the Google Maps API.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">9</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/acastellana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acastellana/marble-curriculum"><b>acastellana/marble-curriculum</b></a><br><sub>Marble Skill Taxonomy as a read-only GenSwarms object (curriculum graph: topics, prerequisites, learning frontier)</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">3</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/deep-js-research"><b>ericrisco/deep-js-research</b></a><br><sub>Una alternativa open source a DeepResearch de OpenAI (200$/mes) que permite investigar cualquier tema y generar documen…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/trebormc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trebormc/ddev-ai-workspace"><b>trebormc/ddev-ai-workspace</b></a><br><sub>AI-powered Drupal development workspace: orchestrates DDEV add-ons for OpenCode, Claude Code, and Ralph</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">1</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/insanerask77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insanerask77/headscale-easy"><b>insanerask77/headscale-easy</b></a><br><sub>A simple, self-hosted way to deploy and manage Headscale — with a web UI, authentication, HTTPS, DNS, ACLs, backups, an…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><img src="https://github.com/madmongo1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madmongo1/boost_channels"><b>madmongo1/boost&#95;channels</b></a><br><sub>Experimental library to test feasabiltity of go-like channels built on Asio</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/insanerask77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insanerask77/headscale-easy"><b>insanerask77/headscale-easy</b></a><br><sub>A simple, self-hosted way to deploy and manage Headscale — with a web UI, authentication, HTTPS, DNS, ACLs, backups, an…</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">3</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
 | Python | 19 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| TypeScript | 9 | ███▊ | 593 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| TypeScript | 9 | ███▊ | 594 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.2k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | Elixir | 6 | ██▌ | 429 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
@@ -746,8 +746,8 @@
 | Objective-C | 2 | ▉ | 4.9k | #1 <a href="https://github.com/John-Lluch/SWRevealViewController">John-Lluch/SWRevealViewController</a> |
 | Java | 2 | ▉ | 418 | #15 <a href="https://github.com/facundomedica/fast_qr_reader_view">facundomedica/fast&#95;qr&#95;reader&#95;view</a> |
 | Groovy | 2 | ▉ | 108 | #43 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
-| Pascal | 2 | ▉ | 60 | #69 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
-| Shell | 2 | ▉ | 50 | #74 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
+| Pascal | 2 | ▉ | 60 | #70 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
+| Shell | 2 | ▉ | 51 | #69 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
 | Go | 1 | ▍ | 553 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
 | CSS | 1 | ▍ | 302 | #14 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #23 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |

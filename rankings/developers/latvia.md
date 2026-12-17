@@ -778,9 +778,9 @@
 | 144 | [Shallon Maria](https://github.com/Shallon20) <sub>&#64;Shallon20</sub> | **36** | 47 | <sub>Latvia</sub> |
 | 145 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 46 | <sub>Latvia</sub> |
 | 146 | [Robert Sergeev](https://github.com/robertsergeev) <sub>&#64;robertsergeev</sub> | **36** | 27 | <sub>Riga, Latvia</sub> |
-| 147 | [Vjačeslavs Jegorovs](https://github.com/WheretIB) <sub>&#64;WheretIB</sub> | **36** | 11 | <sub>Latvia</sub> |
-| 148 | [Maris Lagzdins](https://github.com/DeveloperMaris) <sub>&#64;DeveloperMaris</sub> | **35** | 30 | <sub>Ventspils, Latvia</sub> |
-| 149 | [Ceren Turhan](https://github.com/Tugba-Ceren) <sub>&#64;Tugba-Ceren</sub> | **35** | 18 | <sub>Latvia ,Riga</sub> |
+| 147 | [Maris Lagzdins](https://github.com/DeveloperMaris) <sub>&#64;DeveloperMaris</sub> | **35** | 30 | <sub>Ventspils, Latvia</sub> |
+| 148 | [Ceren Turhan](https://github.com/Tugba-Ceren) <sub>&#64;Tugba-Ceren</sub> | **35** | 18 | <sub>Latvia ,Riga</sub> |
+| 149 | [Vjačeslavs Jegorovs](https://github.com/WheretIB) <sub>&#64;WheretIB</sub> | **35** | 11 | <sub>Latvia</sub> |
 | 150 | [Igors Vaitkus](https://github.com/unlitdev) <sub>&#64;unlitdev</sub> | **35** | 1 | <sub>Latvia</sub> |
 | 151 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **34** | 115 | <sub>Latvia</sub> |
 | 152 | [Pavel Birukov](https://github.com/pablobirukov) <sub>&#64;pablobirukov</sub> | **34** | 35 | <sub>Riga, Latvia</sub> |
@@ -1674,7 +1674,7 @@
 | Liepaja | 4 | ▏ | #279 <a href="https://github.com/FaZeRs">&#64;FaZeRs</a> |
 | Sigulda | 4 | ▏ | #426 <a href="https://github.com/darbinieks">&#64;darbinieks</a> |
 | Cesis | 3 | ▏ | #86 <a href="https://github.com/rihardsgravis">&#64;rihardsgravis</a> |
-| Ventspils | 3 | ▏ | #148 <a href="https://github.com/DeveloperMaris">&#64;DeveloperMaris</a> |
+| Ventspils | 3 | ▏ | #147 <a href="https://github.com/DeveloperMaris">&#64;DeveloperMaris</a> |
 | Latvija | 3 | ▏ | #332 <a href="https://github.com/polarikus">&#64;polarikus</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

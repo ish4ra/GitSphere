@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ngabovictor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngabovictor/Rwanda"><b>ngabovictor/Rwanda</b></a><br><sub>Rwandan Provinces, Districts, Sectors, Cells, and Villages in JSON format</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>

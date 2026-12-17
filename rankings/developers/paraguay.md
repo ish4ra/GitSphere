@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/RicardoBeltranRamirez"><img src="https://avatars.githubusercontent.com/u/5245542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicardoBeltranRamirez"><b>Ricardo Ramírez</b></a><br><sub>&#64;RicardoBeltranRamirez</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">9</td>
-<td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/mrocha98"><img src="https://avatars.githubusercontent.com/u/42144731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrocha98"><b>Matheus Rocha</b></a><br><sub>&#64;mrocha98</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">132</td>
 <td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/RicardoBeltranRamirez"><img src="https://avatars.githubusercontent.com/u/5245542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicardoBeltranRamirez"><b>Ricardo Ramírez</b></a><br><sub>&#64;RicardoBeltranRamirez</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">9</td>
+<td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -437,23 +437,23 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/guilleheizen"><img src="https://avatars.githubusercontent.com/u/10975501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guilleheizen"><b>Guille Heizen</b></a><br><sub>&#64;guilleheizen</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">24</td>
-<td><sub>Asunción - Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/alefq"><img src="https://avatars.githubusercontent.com/u/1305312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alefq"><b>Ale Feltes Quenhan</b></a><br><sub>&#64;alefq</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">77</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
+<td align="right">61</td>
+<td><a href="https://github.com/guilleheizen"><img src="https://avatars.githubusercontent.com/u/10975501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guilleheizen"><b>Guille Heizen</b></a><br><sub>&#64;guilleheizen</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">24</td>
+<td><sub>Asunción - Paraguay</sub></td>
+</tr>
+<tr>
 <td align="right">62</td>
 <td><a href="https://github.com/kiquetal"><img src="https://avatars.githubusercontent.com/u/5652772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiquetal"><b>Enrique\m/Talavera</b></a><br><sub>&#64;kiquetal</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">561</td>
+<td align="right">563</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -472,38 +472,38 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/maxwellweb"><img src="https://avatars.githubusercontent.com/u/55344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellweb"><b>Max Soares</b></a><br><sub>&#64;maxwellweb</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">26</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/unacorbatanegra"><img src="https://avatars.githubusercontent.com/u/44511181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unacorbatanegra"><b>Nicolas Lopez</b></a><br><sub>&#64;unacorbatanegra</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">48</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><a href="https://github.com/maxwellweb"><img src="https://avatars.githubusercontent.com/u/55344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellweb"><b>Max Soares</b></a><br><sub>&#64;maxwellweb</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">26</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
 <td align="right">67</td>
-<td><a href="https://github.com/mgueyraud"><img src="https://avatars.githubusercontent.com/u/9916318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgueyraud"><b>Mario Gueyraud</b></a><br><sub>&#64;mgueyraud</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">30</td>
-<td><sub>Asuncion, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/the-dark-soldier"><img src="https://avatars.githubusercontent.com/u/28790924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-dark-soldier"><b>darksoldier</b></a><br><sub>&#64;the-dark-soldier</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">2</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/jufrancopy"><img src="https://avatars.githubusercontent.com/u/20654197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufrancopy"><b>Julio Franco</b></a><br><sub>&#64;jufrancopy</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">50</td>
 <td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/mgueyraud"><img src="https://avatars.githubusercontent.com/u/9916318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgueyraud"><b>Mario Gueyraud</b></a><br><sub>&#64;mgueyraud</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">30</td>
+<td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -514,16 +514,16 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon</sub></td>
+<td><a href="https://github.com/Centurion95"><img src="https://avatars.githubusercontent.com/u/22380683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centurion95"><b>Rodrigo Centurión</b></a><br><sub>&#64;Centurion95</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">73</td>
+<td align="right">45</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Centurion95"><img src="https://avatars.githubusercontent.com/u/22380683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centurion95"><b>Rodrigo Centurión</b></a><br><sub>&#64;Centurion95</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">45</td>
+<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">73</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/cameraphp"><img src="https://avatars.githubusercontent.com/u/1247571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cameraphp"><b>Juan Pablo Gonzalez Camera</b></a><br><sub>&#64;cameraphp</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">35</td>
+<td><sub>San Juan Bautista, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/luchobenitez"><img src="https://avatars.githubusercontent.com/u/1523065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luchobenitez"><b>luchobenitez</b></a><br><sub>&#64;luchobenitez</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">16</td>
 <td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/cameraphp"><img src="https://avatars.githubusercontent.com/u/1247571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cameraphp"><b>Juan Pablo Gonzalez Camera</b></a><br><sub>&#64;cameraphp</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">35</td>
-<td><sub>San Juan Bautista, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

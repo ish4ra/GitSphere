@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/roman-struchev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roman-struchev/tinkoff-invest"><b>roman-struchev/tinkoff-invest</b></a><br><sub>Торговый робот для Тинкофф Инвестиций. Разработан в рамках Tinkoff Invest Robot Contest</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -690,21 +690,21 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Cipher"><b>oykos-development-hub/Cipher</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · Auto-inject &#124; Windows 10/11</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Krnl-loader"><b>oykos-development-hub/Krnl-loader</b></a><br><sub>Roblox executor &#124; Level 7 · sUNC 98% · UNC 100% &#124; Windows 10/11</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/oykos-development-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oykos-development-hub/Vertex-executor"><b>oykos-development-hub/Vertex-executor</b></a><br><sub>Roblox executor &#124; Level 7 · HWID lock · Level 8 &#124; Windows 10/11</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
@@ -738,7 +738,7 @@
 | Java | 10 | ████ | 918 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
 | Python | 9 | ███▋ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
 | TypeScript | 6 | ██▍ | 1.0k | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
-| Lua | 4 | █▋ | 168 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
+| Lua | 4 | █▋ | 165 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Shell | 3 | █▎ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
 | PHP | 3 | █▎ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▎ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |

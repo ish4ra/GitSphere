@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>

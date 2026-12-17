@@ -437,7 +437,7 @@
   {"rank":428,"id":"U_kgDOB2WQuQ","login":"jonathann941","name":"NIYOKWIZERA JONATHAN","url":"https://github.com/jonathann941","avatarUrl":"https://avatars.githubusercontent.com/u/124096697?s=80&v=4","followers":0,"publicRepos":6,"location":"BUJUMBURA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
   {"rank":429,"id":"U_kgDODPUizg","login":"osint8002","name":"KaO’sint","url":"https://github.com/osint8002","avatarUrl":"https://avatars.githubusercontent.com/u/217391822?s=80&v=4","followers":0,"publicRepos":6,"location":"Bujumbura","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
   {"rank":430,"id":"U_kgDODx_4gg","login":"Ruphin406","name":"Ruphin Deluna","url":"https://github.com/Ruphin406","avatarUrl":"https://avatars.githubusercontent.com/u/253753474?s=80&v=4","followers":0,"publicRepos":6,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
-  {"rank":431,"id":"MDQ6VXNlcjY3NDc2MjU3","login":"aug-mx","name":"Augustin NDUWIMANA","url":"https://github.com/aug-mx","avatarUrl":"https://avatars.githubusercontent.com/u/67476257?s=80&v=4","followers":0,"publicRepos":5,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":431,"id":"MDQ6VXNlcjY3NDc2MjU3","login":"aug-mx","name":"Augustin NDUWIMANA","url":"https://github.com/aug-mx","avatarUrl":"https://avatars.githubusercontent.com/u/67476257?s=80&v=4","followers":0,"publicRepos":5,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":432,"id":"MDQ6VXNlcjUwMzk0Mjc4","login":"BorisHkl","name":"Hkl","url":"https://github.com/BorisHkl","avatarUrl":"https://avatars.githubusercontent.com/u/50394278?s=80&v=4","followers":0,"publicRepos":5,"location":"Bujumbura, Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":433,"id":"U_kgDOC8WXtA","login":"Lucky2574","name":"Ismael Iradukunda","url":"https://github.com/Lucky2574","avatarUrl":"https://avatars.githubusercontent.com/u/197498804?s=80&v=4","followers":0,"publicRepos":5,"location":"Bujumbura","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":434,"id":"U_kgDODtatpw","login":"MigadaroStudio","name":"Migadaro Studio™","url":"https://github.com/MigadaroStudio","avatarUrl":"https://avatars.githubusercontent.com/u/248950183?s=80&v=4","followers":0,"publicRepos":5,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
@@ -688,10 +688,10 @@
   {"rank":679,"id":"U_kgDOEOInew","login":"xphiveteam","name":"XP Hive","url":"https://github.com/xphiveteam","avatarUrl":"https://avatars.githubusercontent.com/u/283256699?s=80&v=4","followers":0,"publicRepos":0,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
   {"rank":680,"id":"U_kgDOFDfzzA","login":"yves-nd","name":"Yves Ndayizeye","url":"https://github.com/yves-nd","avatarUrl":"https://avatars.githubusercontent.com/u/339211212?s=80&v=4","followers":0,"publicRepos":0,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
   {"rank":681,"id":"MDQ6VXNlcjg2MzQxMzYx","login":"Zebulonkuzo","name":"Zebulon KUZORYIMANA","url":"https://github.com/Zebulonkuzo","avatarUrl":"https://avatars.githubusercontent.com/u/86341361?s=80&v=4","followers":0,"publicRepos":0,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-11"},
-  {"rank":682,"id":"U_kgDOBjEqSw","login":"ZEREFsky","name":"Mary Sanek","url":"https://github.com/ZEREFsky","avatarUrl":"https://avatars.githubusercontent.com/u/103885387?s=80&v=4","followers":0,"publicRepos":0,"location":"Bubanza","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-10"}
+  {"rank":682,"id":"U_kgDOBjEqSw","login":"ZEREFsky","name":"Mary Sanek","url":"https://github.com/ZEREFsky","avatarUrl":"https://avatars.githubusercontent.com/u/103885387?s=80&v=4","followers":0,"publicRepos":0,"location":"Bubanza","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "13af5582a1380a0e",
-"updatedAt": "2026-12-17T01:22:25.471Z",
+"contentHash": "714894bdf0f12cc9",
+"updatedAt": "2026-12-17T06:29:00.847Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T01:22:25.471Z"
+"generatedAt": "2026-12-17T06:29:00.847Z"
 }

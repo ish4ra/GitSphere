@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">216</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">72</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">216</td>
+<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

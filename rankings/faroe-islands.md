@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/raylibAPL"><b>Brian-ED/raylibAPL</b></a><br><sub>raylibAPL is a library made to write cross-platform graphical applications using the Dyalog APL programming language</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/awesome-bqn"><b>Brian-ED/awesome-bqn</b></a><br><sub>A list of awesome libraries for BQN</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/raylibAPL"><b>Brian-ED/raylibAPL</b></a><br><sub>raylibAPL is a library made to write cross-platform graphical applications using the Dyalog APL programming language</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -735,12 +735,12 @@
 | JavaScript | 16 | ████████ | 212 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
 | Python | 14 | ███████ | 32 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
 | TypeScript | 12 | ██████ | 45 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
-| No language detected | 8 | ████ | 24 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
+| No language detected | 8 | ████ | 24 | #19 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
 | Rust | 6 | ███ | 401 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
 | BQN | 6 | ███ | 79 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
 | HTML | 5 | ██▌ | 61 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
 | C# | 5 | ██▌ | 15 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
-| C | 4 | ██ | 27 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
+| C | 4 | ██ | 26 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
 | Jupyter Notebook | 3 | █▌ | 4 | #47 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
 | Scala | 2 | █ | 19 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
 | Java | 2 | █ | 12 | #18 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |

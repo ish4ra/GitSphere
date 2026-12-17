@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;918 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;929 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 </div>
 
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/JObersi10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JObersi10/apple-music-tv"><b>JObersi10/apple-music-tv</b></a><br><sub>Native, open-source Apple Music client for Android TV, Google TV &amp; Fire TV (NVIDIA Shield, Chromecast, Fire TV Stick) —…</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/schroef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schroef/Rigify-Save-Presets"><b>schroef/Rigify-Save-Presets</b></a><br><sub>Easy method so save rig setups as presets</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">13</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><img src="https://github.com/JObersi10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JObersi10/apple-music-tv"><b>JObersi10/apple-music-tv</b></a><br><sub>Native, open-source Apple Music client for Android TV, Google TV &amp; Fire TV (NVIDIA Shield, Chromecast, Fire TV Stick) —…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">11</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -739,7 +739,7 @@
 | PHP | 8 | ███▌ | 14 | #17 <a href="https://github.com/DevataDev/DRMUY-2.0">DevataDev/DRMUY-2.0</a> |
 | Pascal | 6 | ██▋ | 21 | #18 <a href="https://github.com/dwarfland/Browse500">dwarfland/Browse500</a> |
 | C# | 4 | █▊ | 11 | #16 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
-| Kotlin | 3 | █▍ | 46 | #7 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
+| Kotlin | 3 | █▍ | 57 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
 | Swift | 2 | ▉ | 123 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
 | CSS | 2 | ▉ | 4 | #35 <a href="https://github.com/weyert/gatsby-dokku">weyert/gatsby-dokku</a> |
 | Solidity | 2 | ▉ | 3 | #38 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |

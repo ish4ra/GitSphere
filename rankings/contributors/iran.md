@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/mpourismaiel"><img src="https://avatars.githubusercontent.com/u/14017717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpourismaiel"><b>Mahdi Pourismaiel</b></a><br><sub>&#64;mpourismaiel · 108 followers</sub></td>
+<td><a href="https://github.com/mpourismaiel"><img src="https://avatars.githubusercontent.com/u/14017717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpourismaiel"><b>Mahdi Pourismaiel</b></a><br><sub>&#64;mpourismaiel · 106 followers</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">601</td>
 <td align="right">3</td>

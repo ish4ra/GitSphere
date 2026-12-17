@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/zoteus"><b>oscardvs/zoteus</b></a><br><sub>Zotero MCP server: search, citations, add by DOI, safe writes, semantic search and PDF page images for Claude, ChatGPT…</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-slam-challenge-2021"><b>Hilti-Research/hilti-slam-challenge-2021</b></a></td>
 <td align="right"><b>75</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/zoteus"><b>oscardvs/zoteus</b></a><br><sub>Zotero MCP server: search, citations, add by DOI, safe writes, semantic search and PDF page images for Claude, ChatGPT…</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/mrmotchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmotchy/ticket-bot"><b>mrmotchy/ticket-bot</b></a><br><sub>⚒ high-end ticket bot with discord buttons</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Erlang | 8 | ██▉ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
 | Go | 7 | ██▌ | 170 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
-| TypeScript | 5 | █▉ | 515 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 5 | █▉ | 517 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 271 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |

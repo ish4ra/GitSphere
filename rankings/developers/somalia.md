@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">138</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">48</td>
 <td><sub>somalia</sub></td>
 </tr>
@@ -248,24 +248,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">25</td>
+<td><sub>hargeisa somalia</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/faaraxcabdulaahi"><img src="https://avatars.githubusercontent.com/u/143447104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faaraxcabdulaahi"><b>faarax&#95;cabdulaahi 💻</b></a><br><sub>&#64;faaraxcabdulaahi</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">67</td>
 <td><sub>East Africa-Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/abzalan"><img src="https://avatars.githubusercontent.com/u/124435563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abzalan"><b>Abdizalaan H Abdi</b></a><br><sub>&#64;abzalan</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">9</td>
 <td><sub>Mogadishu, Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/mupashirbare"><img src="https://avatars.githubusercontent.com/u/173057945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mupashirbare"><b>Mubashir-Bashiir</b></a><br><sub>&#64;mupashirbare</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">13</td>
-<td><sub>Mogadisho somalia</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -276,10 +276,10 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">25</td>
-<td><sub>hargeisa somalia</sub></td>
+<td><a href="https://github.com/mupashirbare"><img src="https://avatars.githubusercontent.com/u/173057945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mupashirbare"><b>Mubashir-Bashiir</b></a><br><sub>&#64;mupashirbare</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">13</td>
+<td><sub>Mogadisho somalia</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/abdirizak-alaaja"><img src="https://avatars.githubusercontent.com/u/102373033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdirizak-alaaja"><b>Abdirisak abdullahi hussein</b></a><br><sub>&#64;abdirizak-alaaja</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">17</td>
+<td align="right">21</td>
 <td><sub>Mogadishu , Somalia</sub></td>
 </tr>
 <tr>
@@ -1677,9 +1677,9 @@
 | Bosaso | 9 | ▍ | #269 <a href="https://github.com/aisha-eliwad">&#64;aisha-eliwad</a> |
 | Mogdisho | 7 | ▎ | #22 <a href="https://github.com/ENG-CJ">&#64;ENG-CJ</a> |
 | Somalia-Mogadishu | 6 | ▎ | #4 <a href="https://github.com/Sharmasheeno">&#64;Sharmasheeno</a> |
-| Mogadisho somalia | 6 | ▎ | #35 <a href="https://github.com/mupashirbare">&#64;mupashirbare</a> |
+| Mogadisho somalia | 6 | ▎ | #37 <a href="https://github.com/mupashirbare">&#64;mupashirbare</a> |
 | Somalia - Mogadishu | 4 | ▏ | #23 <a href="https://github.com/Hasson23">&#64;Hasson23</a> |
-| Hargeisa Somalia | 4 | ▏ | #37 <a href="https://github.com/afnaan4">&#64;afnaan4</a> |
+| Hargeisa Somalia | 4 | ▏ | #33 <a href="https://github.com/afnaan4">&#64;afnaan4</a> |
 | Muqdisho | 4 | ▏ | #176 <a href="https://github.com/inshaar-Seylici">&#64;inshaar-Seylici</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

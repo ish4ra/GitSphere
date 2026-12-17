@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
 <td align="right"><b>44</b></td>
-<td align="right">9</td>
+<td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -381,31 +381,31 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/DavFilsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavFilsDev/aqi-dashboard"><b>DavFilsDev/aqi-dashboard</b></a><br><sub>Hourly ETL pipeline storing air quality for 9 cities in a Neon Postgres warehouse, visualised with Next.js and Tremor,…</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><img src="https://github.com/Kenainy-aizen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenainy-aizen/GestionFournisseur"><b>Kenainy-aizen/GestionFournisseur</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Kenainy-aizen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenainy-aizen/Kenainy-aizen"><b>Kenainy-aizen/Kenainy-aizen</b></a><br><sub>My personal repository</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Kenainy-aizen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenainy-aizen/test-astro"><b>Kenainy-aizen/test-astro</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>Astro</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/DavFilsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavFilsDev/aqi-dashboard"><b>DavFilsDev/aqi-dashboard</b></a><br><sub>Hourly ETL pipeline storing air quality for 9 cities in a Neon Postgres warehouse, visualised with Next.js and Tremor,…</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/tsiresymila1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsiresymila1/flutter_better_auth"><b>tsiresymila1/flutter&#95;better&#95;auth</b></a><br><sub>BetterAuth for Dart/Flutter</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">12</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/upnp-client-rs"><b>tsirysndr/upnp-client-rs</b></a><br><sub>This is a UPnP client library for Rust.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">6</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/tsiresymila1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsiresymila1/flutter_better_auth"><b>tsiresymila1/flutter&#95;better&#95;auth</b></a><br><sub>BetterAuth for Dart/Flutter</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">12</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/hatixntsoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hatixntsoa/open.claude"><b>hatixntsoa/open.claude</b></a><br><sub>OpenSource Version Of Claude Code (mirrored)</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">28</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/rasolofonirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasolofonirina/quotes-gasy"><b>rasolofonirina/quotes-gasy</b></a><br><sub>Quotes Gasy aka QG dia mitahiry quotes-na malagasy nalaza na malaza.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">46</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/hatixntsoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hatixntsoa/open.claude"><b>hatixntsoa/open.claude</b></a><br><sub>OpenSource Version Of Claude Code (mirrored)</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">28</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -749,9 +749,9 @@
 | Vue | 1 | ▍ | 67 | #23 <a href="https://github.com/MJaonary/vueflow-chat-flow-builder">MJaonary/vueflow-chat-flow-builder</a> |
 | ASL | 1 | ▍ | 49 | #31 <a href="https://github.com/barijaona/OpenCore_GA-Z170X-Gaming5">barijaona/OpenCore&#95;GA-Z170X-Gaming5</a> |
 | SCSS | 1 | ▍ | 42 | #40 <a href="https://github.com/julkwel/bonane">julkwel/bonane</a> |
-| Astro | 1 | ▍ | 33 | #55 <a href="https://github.com/Kenainy-aizen/test-astro">Kenainy-aizen/test-astro</a> |
+| Astro | 1 | ▍ | 33 | #54 <a href="https://github.com/Kenainy-aizen/test-astro">Kenainy-aizen/test-astro</a> |
 | C# | 1 | ▍ | 31 | #60 <a href="https://github.com/Kenainy-aizen/NetworkLogAnalyzer">Kenainy-aizen/NetworkLogAnalyzer</a> |
-| HTML | 1 | ▍ | 30 | #61 <a href="https://github.com/tsiresymila1/flutter_better_auth">tsiresymila1/flutter&#95;better&#95;auth</a> |
+| HTML | 1 | ▍ | 29 | #62 <a href="https://github.com/tsiresymila1/flutter_better_auth">tsiresymila1/flutter&#95;better&#95;auth</a> |
 | MQL5 | 1 | ▍ | 20 | #78 <a href="https://github.com/Don-Gio/QuantumTius">Don-Gio/QuantumTius</a> |
 | Assembly | 1 | ▍ | 18 | #87 <a href="https://github.com/julkwel/Hello-World">julkwel/Hello-World</a> |
 | Go | 1 | ▍ | 16 | #100 <a href="https://github.com/tsirysndr/mvola-go">tsirysndr/mvola-go</a> |

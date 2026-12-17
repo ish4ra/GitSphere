@@ -479,10 +479,10 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">21</td>
-<td><sub>Kazakstan</sub></td>
+<td><a href="https://github.com/weeebdev"><img src="https://avatars.githubusercontent.com/u/48881444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weeebdev"><b>Adil Akhmetov</b></a><br><sub>&#64;weeebdev</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">104</td>
+<td><sub>Almaty</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -493,10 +493,10 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/weeebdev"><img src="https://avatars.githubusercontent.com/u/48881444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weeebdev"><b>Adil Akhmetov</b></a><br><sub>&#64;weeebdev</sub></td>
+<td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">104</td>
-<td><sub>Almaty</sub></td>
+<td align="right">21</td>
+<td><sub>Kazakstan</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

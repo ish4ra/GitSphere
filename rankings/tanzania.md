@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/joeljamestech2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeljamestech2/JOEL-XMD"><b>joeljamestech2/JOEL-XMD</b></a><br><sub>JOEL XMD WHATSAPP BOT A POWERFUL WHATSAPP BOT CREATED BY JOELJAMESTECH</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">301</td>
 <td>JavaScript</td>
 </tr>

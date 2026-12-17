@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/SamuelRioTz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamuelRioTz/SimpleDisplay"><b>SamuelRioTz/SimpleDisplay</b></a><br><sub>Lightweight macOS menu bar app to manage displays and create virtual monitors</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">15</td>
+<td align="right"><b>69</b></td>
+<td align="right">16</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/emmi-lili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmi-lili/emmi-lili"><b>emmi-lili/emmi-lili</b></a></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/uabarahona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uabarahona/blazor-tailwindcss-template"><b>uabarahona/blazor-tailwindcss-template</b></a> <sub>archived</sub><br><sub>This template demostrates the integration of tailwindcss with blazor and covers important features like hot-reload and…</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">8</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/Pentesting-Mobile"><b>Snifer/Pentesting-Mobile</b></a><br><sub>Pentesting Mobile apps and resources www.sniferl4bs.com</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/uabarahona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uabarahona/blazor-tailwindcss-template"><b>uabarahona/blazor-tailwindcss-template</b></a> <sub>archived</sub><br><sub>This template demostrates the integration of tailwindcss with blazor and covers important features like hot-reload and…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">8</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -741,7 +741,7 @@
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | JavaScript | 4 | █▍ | 134 | #40 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | C | 4 | █▍ | 132 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
-| Swift | 3 | █ | 128 | #27 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
+| Swift | 3 | █ | 131 | #27 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
 | Jupyter Notebook | 3 | █ | 88 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | Ruby | 2 | ▋ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
 | C++ | 2 | ▋ | 548 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
@@ -749,7 +749,7 @@
 | C# | 2 | ▋ | 95 | #26 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Shell | 2 | ▋ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▋ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
-| HTML | 2 | ▋ | 63 | #46 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
+| HTML | 2 | ▋ | 62 | #47 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
 | Smali | 1 | ▍ | 155 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
 | Typst | 1 | ▍ | 54 | #33 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
 | TeX | 1 | ▍ | 41 | #45 <a href="https://github.com/cr0wg4n/plantilla-latex-tesis-proyecto-de-grado">cr0wg4n/plantilla-latex-tesis-proyecto-…</a> |

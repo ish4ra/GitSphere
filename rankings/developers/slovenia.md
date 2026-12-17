@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/pavlin-policar"><img src="https://avatars.githubusercontent.com/u/5758119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlin-policar"><b>Pavlin Poličar</b></a><br><sub>&#64;pavlin-policar</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/miharekar"><img src="https://avatars.githubusercontent.com/u/986645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miharekar"><b>Miha Rekar</b></a><br><sub>&#64;miharekar</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">92</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/mxmou"><img src="https://avatars.githubusercontent.com/u/51849865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxmou"><b>Maximouse</b></a><br><sub>&#64;mxmou</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">21</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -522,30 +522,30 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/SretenPeric05"><img src="https://avatars.githubusercontent.com/u/87679591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SretenPeric05"><b>Sreten</b></a><br><sub>&#64;SretenPeric05</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">28</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/blazoncek"><img src="https://avatars.githubusercontent.com/u/7722392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blazoncek"><b>Blaž Kristan</b></a><br><sub>&#64;blazoncek</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">21</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/tfius"><img src="https://avatars.githubusercontent.com/u/1674145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfius"><b>Tadej Fius</b></a><br><sub>&#64;tfius</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">255</td>
-<td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/mitkonikov"><img src="https://avatars.githubusercontent.com/u/6832136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitkonikov"><b>Mitko Nikov</b></a><br><sub>&#64;mitkonikov</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">49</td>
 <td><sub>Maribor, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/tfius"><img src="https://avatars.githubusercontent.com/u/1674145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfius"><b>Tadej Fius</b></a><br><sub>&#64;tfius</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">257</td>
+<td><sub>Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -563,31 +563,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/pitastrudl"><img src="https://avatars.githubusercontent.com/u/2771072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pitastrudl"><b>Arun Bahl</b></a><br><sub>&#64;pitastrudl</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">40</td>
-<td><sub>Ljubljana, Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/ntadej"><img src="https://avatars.githubusercontent.com/u/805384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntadej"><b>Tadej Novak</b></a><br><sub>&#64;ntadej</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">65</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/rkrajnc"><img src="https://avatars.githubusercontent.com/u/941597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rkrajnc"><b>Rok Krajnc</b></a><br><sub>&#64;rkrajnc</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">62</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/aikenahac"><img src="https://avatars.githubusercontent.com/u/30961404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aikenahac"><b>Aiken Tine Ahac</b></a><br><sub>&#64;aikenahac</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">53</td>
 <td><sub>Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/pitastrudl"><img src="https://avatars.githubusercontent.com/u/2771072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pitastrudl"><b>Arun Bahl</b></a><br><sub>&#64;pitastrudl</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">40</td>
+<td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/jernejsk"><img src="https://avatars.githubusercontent.com/u/15807605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jernejsk"><b>Jernej Škrabec</b></a><br><sub>&#64;jernejsk</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
@@ -735,18 +735,18 @@
 | 101 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
 | 102 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **65** | 23 | <sub>Slovenia</sub> |
 | 103 | [Gašper Dobrovoljc](https://github.com/gapidobri) <sub>&#64;gapidobri</sub> | **64** | 107 | <sub>Slovenia</sub> |
-| 104 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **64** | 59 | <sub>Ljubljana, Slovenia</sub> |
-| 105 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
-| 106 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
-| 107 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **63** | 121 | <sub>SubWork, Bled, Slovenia</sub> |
+| 104 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
+| 105 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
+| 106 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **63** | 121 | <sub>SubWork, Bled, Slovenia</sub> |
+| 107 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **63** | 59 | <sub>Ljubljana, Slovenia</sub> |
 | 108 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
 | 109 | [Alexander Pletnev](https://github.com/RusAlex) <sub>&#64;RusAlex</sub> | **62** | 47 | <sub>Litija, Slovenia</sub> |
-| 110 | [Srđan Prodanović](https://github.com/some1else) <sub>&#64;some1else</sub> | **62** | 43 | <sub>Slovenia</sub> |
-| 111 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **61** | 51 | <sub>Koper, Slovenia</sub> |
-| 112 | [Matija Mazi](https://github.com/mmazi) <sub>&#64;mmazi</sub> | **61** | 47 | <sub>Ljubljana, Slovenia</sub> |
+| 110 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **61** | 54 | <sub>Koper, Slovenia</sub> |
+| 111 | [Matija Mazi](https://github.com/mmazi) <sub>&#64;mmazi</sub> | **61** | 47 | <sub>Ljubljana, Slovenia</sub> |
+| 112 | [Srđan Prodanović](https://github.com/some1else) <sub>&#64;some1else</sub> | **61** | 43 | <sub>Slovenia</sub> |
 | 113 | [saptashwab](https://github.com/suvoooo) <sub>&#64;suvoooo</sub> | **61** | 21 | <sub>Vipava</sub> |
 | 114 | [Miha Skalic](https://github.com/miha-skalic) <sub>&#64;miha-skalic</sub> | **61** | 18 | <sub>Ljubljana</sub> |
-| 115 | [Marko Engelman](https://github.com/markoengelman) <sub>&#64;markoengelman</sub> | **61** | 8 | <sub>Slovenia</sub> |
+| 115 | [Marko Engelman](https://github.com/markoengelman) <sub>&#64;markoengelman</sub> | **61** | 9 | <sub>Slovenia</sub> |
 | 116 | [Rok Mandeljc](https://github.com/rokm) <sub>&#64;rokm</sub> | **60** | 69 | <sub>Ljubljana, Slovenia</sub> |
 | 117 | [Gašper Spagnolo](https://github.com/spagnoloG) <sub>&#64;spagnoloG</sub> | **60** | 48 | <sub>Slovenia</sub> |
 | 118 | [Ziga Zajc](https://github.com/zigazajc007) <sub>&#64;zigazajc007</sub> | **60** | 43 | <sub>Slovenia</sub> |

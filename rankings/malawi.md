@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election"><b>Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidential&#95;Election</b></a><br><sub>This software prompts the user to enter total number of published centers, total number of registered votes, total numb…</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">2</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/JimmyXtesla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JimmyXtesla/BILN"><b>JimmyXtesla/BILN</b></a><br><sub>The Bioinformatician’s Interactive Lab Notebook (BILN) is a smart, dynamic system for tracking experiments, datasets, a…</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">4</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election"><b>Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidential&#95;Election</b></a><br><sub>This software prompts the user to enter total number of published centers, total number of registered votes, total numb…</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">2</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -80,66 +80,66 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool"><b>Iankulani/Accurate-Cyber-Defense-Assembly-Tool</b></a><br><sub>Accurate-Cyber-Defense-Assembly-Tool is a lightweight, high-performance cybersecurity utility developed using Assembly…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">7</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/baobab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baobab/bart"><b>baobab/bart</b></a><br><sub>Baobab Health Anti-retroviral Treatment</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">8</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool"><b>Iankulani/Accurate-Cyber-Defense-Assembly-Tool</b></a><br><sub>Accurate-Cyber-Defense-Assembly-Tool is a lightweight, high-performance cybersecurity utility developed using Assembly…</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">7</td>
-<td>Assembly</td>
+<td align="right">11</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Iankulani"><b>Iankulani/Iankulani</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">3</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/mitosisX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitosisX/Limekit"><b>mitosisX/Limekit</b></a><br><sub>Cross-platform desktop GUIs in Lua, built on Qt. 60+ widgets, charts, SQLite and editor completion. Make apps with Lime…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/baobab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baobab/mateme"><b>baobab/mateme</b></a><br><sub>Patient registration and outpatient diagnosis system to be used with OpenMRS</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">20</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Iankulani"><b>Iankulani/Iankulani</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Box-Beta-Version"><b>Iankulani/Accurate-Cyber-Box-Beta-Version</b></a><br><sub>Accurate-Cyber-Box – Beta Version is an advanced cybersecurity readiness platform designed to strengthen defensive capa…</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Iankulani-Iankulani"><b>Iankulani/Iankulani-Iankulani</b></a><br><sub>Hello, World! I&#39;m &#64;Iankulani</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/tnmdevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tnmdevs/ussd"><b>tnmdevs/ussd</b></a><br><sub>USSD Adapter for Laravel PHP</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Bright-Phiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bright-Phiri/JavaFX-Library-Management-Information-System"><b>Bright-Phiri/JavaFX-Library-Management-Information-System</b></a><br><sub>A computerized system for Libraries to manage books, manage students, calculate fines, produce reports and manage daily…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">7</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Iankulani-Iankulani"><b>Iankulani/Iankulani-Iankulani</b></a><br><sub>Hello, World! I&#39;m &#64;Iankulani</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -290,80 +290,80 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/vengeance_bot"><b>Iankulani/vengeance&#95;bot</b></a><br><sub>Vengeance Bot is a next-generation, modular command-and-control (C2) framework designed for authorized penetration test…</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo"><b>StevenKamwaza/RoleBaseAuthAPI&#95;Demo</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><img src="https://github.com/malawi-ministry-of-health-dhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malawi-ministry-of-health-dhd/malawi-react-map"><b>malawi-ministry-of-health-dhd/malawi-react-map</b></a><br><sub>An Interactive SVG Map of Malawi and its Districts</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/HBFLEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HBFLEX/spacelabs-firestoreorm"><b>HBFLEX/spacelabs-firestoreorm</b></a><br><sub>A firebase, firestore ORM for node js</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/michsethowusu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michsethowusu/kasanoma"><b>michsethowusu/kasanoma</b></a><br><sub>Offline-first TTS models for African languages</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Bright-Phiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bright-Phiri/JavaFX-Antiviral-Treatment-Client-Management-Information-System"><b>Bright-Phiri/JavaFX-Antiviral-Treatment-Client-Management-Information-System</b></a><br><sub>A system designed for hospitals to ensure the integrity of record keeping, patient tracking, and drug dispensary.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/ecommerce-system"><b>Cyber-prince-k/ecommerce-system</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/portfolio"><b>Cyber-prince-k/portfolio</b></a><br><sub>this all about prince</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/queue-management-system"><b>Cyber-prince-k/queue-management-system</b></a><br><sub>this all about management of patient queue at hospitals and asigning them to defferent depqrtments.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/zintasa-hourly-internet-access-control"><b>Cyber-prince-k/zintasa-hourly-internet-access-control</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/golang-malawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/golang-malawi/geneveev"><b>golang-malawi/geneveev</b></a> <sub>archived</sub><br><sub>A command-line tool to generate Yup, Zod schemas and Dart classes from Go structs</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/vengeance_bot"><b>Iankulani/vengeance&#95;bot</b></a><br><sub>Vengeance Bot is a next-generation, modular command-and-control (C2) framework designed for authorized penetration test…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -423,108 +423,108 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/resistance_bot"><b>Iankulani/resistance&#95;bot</b></a><br><sub>Resistance Bot is a next-generation cybersecurity command-and-control framework engineered for professional penetration…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/lusayo-nyondo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusayo-nyondo/cookiecutter_djangoapp"><b>lusayo-nyondo/cookiecutter&#95;djangoapp</b></a><br><sub>This is my cookiecutter repo for starting my django projects.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/baobab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baobab/firefox-daemon"><b>baobab/firefox-daemon</b></a><br><sub>Firefox daemon application to use firefox as a thin-client daemon</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Accurate-Cyber-Defense.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Accurate-Cyber-Defense/Accurate-Cyber-Defense-Purple-Hat-Bot"><b>Accurate-Cyber-Defense/Accurate-Cyber-Defense-Purple-Hat-Bot</b></a><br><sub>Accurate Cyber Defense Purple Hat Bot is a lightweight cyber security tool designed to detect and monitor threats in re…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/blue_swan"><b>Iankulani/blue&#95;swan</b></a><br><sub>Blue Swan is an enterprise-grade cybersecurity platform designed to help organizations monitor, protect, and manage the…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ACT91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACT91/GhostVault"><b>ACT91/GhostVault</b></a><br><sub>A cross-platform Python tool for text-based steganography on image and audio files. Hide secret messages in IMAGES and…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/rebellion_bot"><b>Iankulani/rebellion&#95;bot</b></a><br><sub>Rebellion Bot is an advanced cybersecurity tool developed by Accurate Cyber Defense to support security professionals,…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/RedsonNgwira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedsonNgwira/sonder"><b>RedsonNgwira/sonder</b></a><br><sub>Self-hosted social simulation engine. Describe a scene. AI agents with real personalities spawn inside it and start liv…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/StevenKamwaza"><b>StevenKamwaza/StevenKamwaza</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Chzmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chzmo/Portfolio"><b>Chzmo/Portfolio</b></a><br><sub>Portfolio</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/students-portal-sample"><b>Cyber-prince-k/students-portal-sample</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Cyber-Drill-Bot-CLI"><b>Iankulani/Accurate-Cyber-Defense-Cyber-Drill-Bot-CLI</b></a><br><sub>Accurate-Cyber-Defense-Cyber-Drill-Bot-CLI is a lightweight yet powerful command-line interface (CLI) tool designed to…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-DNS-Traffic-Generator"><b>Iankulani/Accurate-Cyber-Defense-DNS-Traffic-Generator</b></a><br><sub>Accurate-Cyber-Defense-DNS-Traffic-Generator is a cutting-edge cybersecurity tool designed to simulate, analyze, and st…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/accurate-deep-scanner"><b>Iankulani/accurate-deep-scanner</b></a><br><sub>Accurate-Deep-Scanner is an advanced penetration testing tool designed for seamless integration with Telegram, allowing…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Next-Gen-Network-Scanning-Tool"><b>Iankulani/Next-Gen-Network-Scanning-Tool</b></a><br><sub>The Next-Gen Network Scanning Tool is a high-speed and reliable network scanner developed in C# for advanced cyber defe…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/resistance_bot"><b>Iankulani/resistance&#95;bot</b></a><br><sub>Resistance Bot is a next-generation cybersecurity command-and-control framework engineered for professional penetration…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -732,23 +732,23 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 437 | #4 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
+| Python | 29 | ████████ | 438 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
 | JavaScript | 11 | ███ | 285 | #1 <a href="https://github.com/ngomile/anigrab">ngomile/anigrab</a> |
-| No language detected | 10 | ██▊ | 193 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
+| No language detected | 10 | ██▊ | 199 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
 | Go | 7 | █▉ | 210 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
-| Rust | 6 | █▋ | 130 | #5 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
-| HTML | 6 | █▋ | 67 | #46 <a href="https://github.com/Cyber-prince-k/portfolio">Cyber-prince-k/portfolio</a> |
+| Rust | 6 | █▋ | 133 | #4 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
+| HTML | 6 | █▋ | 67 | #45 <a href="https://github.com/Cyber-prince-k/portfolio">Cyber-prince-k/portfolio</a> |
 | Java | 5 | █▍ | 151 | #2 <a href="https://github.com/creditdatamw/zerocell">creditdatamw/zerocell</a> |
-| PHP | 5 | █▍ | 73 | #15 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
+| PHP | 5 | █▍ | 73 | #16 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
 | Dart | 5 | █▍ | 57 | #28 <a href="https://github.com/doreanbyte/katswiri">doreanbyte/katswiri</a> |
 | TypeScript | 4 | █▏ | 107 | #6 <a href="https://github.com/jonace-mpelule/the-express-boilerplate">jonace-mpelule/the-express-boilerplate</a> |
 | C++ | 3 | ▉ | 43 | #23 <a href="https://github.com/StevenKamwaza/weather-staion-iot">StevenKamwaza/weather-staion-iot</a> |
-| C# | 3 | ▉ | 37 | #40 <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo">StevenKamwaza/RoleBaseAuthAPI&#95;Demo</a> |
-| Ruby | 2 | ▌ | 78 | #9 <a href="https://github.com/baobab/bart">baobab/bart</a> |
-| Assembly | 1 | ▎ | 42 | #10 <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool">Iankulani/Accurate-Cyber-Defense-Assemb…</a> |
+| C# | 3 | ▉ | 37 | #39 <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo">StevenKamwaza/RoleBaseAuthAPI&#95;Demo</a> |
+| Ruby | 2 | ▌ | 78 | #10 <a href="https://github.com/baobab/bart">baobab/bart</a> |
+| Assembly | 1 | ▎ | 45 | #9 <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool">Iankulani/Accurate-Cyber-Defense-Assemb…</a> |
 | Lua | 1 | ▎ | 26 | #20 <a href="https://github.com/mitosisX/Limer-Limekit">mitosisX/Limer-Limekit</a> |
 | Vue | 1 | ▎ | 15 | #34 <a href="https://github.com/zikani03/papermaker">zikani03/papermaker</a> |
-| Jupyter Notebook | 1 | ▎ | 13 | #43 <a href="https://github.com/michsethowusu/kasanoma">michsethowusu/kasanoma</a> |
+| Jupyter Notebook | 1 | ▎ | 13 | #42 <a href="https://github.com/michsethowusu/kasanoma">michsethowusu/kasanoma</a> |
 
 </details>
 

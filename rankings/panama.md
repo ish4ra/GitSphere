@@ -227,31 +227,31 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/rwsrc-v3.7.0.2"><b>sigmaco/rwsrc-v3.7.0.2</b></a><br><sub>RenderWare (Graphics) 3.7.0.2 — PC-Windows</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">18</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/backendskills"><b>globalmpc/backendskills</b></a><br><sub>Skills that stop AI agents from writing backend code that passes the demo and breaks in production. Critical mistakes:…</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/vibe-bill"><b>globalmpc/vibe-bill</b></a><br><sub>Claude Code skill that estimates what your vibe-coded app will cost to run at 100 / 1k / 10k / 100k users, flags code p…</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/yohendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohendry/arduino_L298N"><b>yohendry/arduino&#95;L298N</b></a><br><sub>personal L298N Dual H-Bridge library for controlling via PWN 2 motors</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">26</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/rwsrc-v3.7.0.2"><b>sigmaco/rwsrc-v3.7.0.2</b></a><br><sub>RenderWare (Graphics) 3.7.0.2 — PC-Windows</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">18</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/rwsdk-v3.7.0.2"><b>sigmaco/rwsdk-v3.7.0.2</b></a><br><sub>RenderWare (Graphics) SDK 3.7.0.2 — PC-Windows</sub></td>
-<td align="right"><b>42</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
@@ -735,9 +735,9 @@
 | JavaScript | 21 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
 | TypeScript | 14 | █████▍ | 7.2k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
 | No language detected | 9 | ███▍ | 683 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
-| C++ | 9 | ███▍ | 263 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
+| C++ | 9 | ███▍ | 263 | #33 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
-| C | 7 | ██▋ | 311 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| C | 7 | ██▋ | 314 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▌ | 205 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Java | 4 | █▌ | 130 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | Rust | 4 | █▌ | 129 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |

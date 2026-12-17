@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/zed-nim"><b>foxoman/zed-nim</b></a><br><sub>Nim support for Zed Editor</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">5</td>
 <td>Tree-sitter Query</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">6</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">3</td>
+<td>Nim</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/nRafinia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nRafinia/Emby.Subtitle.Subscene"><b>nRafinia/Emby.Subtitle.Subscene</b></a><br><sub>Subscene subtitle provider for Emby</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/HPouyanmehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HPouyanmehr/muxt"><b>HPouyanmehr/muxt</b></a><br><sub>A Next.js + MUI v5 starter to start your project faster.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">2</td>
-<td>Nim</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -742,7 +742,7 @@
 | TeX | 3 | ▉ | 81 | #34 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
 | Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
 | HTML | 2 | ▋ | 67 | #40 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
-| Nim | 2 | ▋ | 64 | #39 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
+| Nim | 2 | ▋ | 65 | #39 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
 | PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
 | Rust | 2 | ▋ | 50 | #48 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
@@ -751,7 +751,7 @@
 | C | 1 | ▎ | 99 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▎ | 76 | #21 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▎ | 59 | #27 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
-| Tree-sitter Query | 1 | ▎ | 53 | #28 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
+| Tree-sitter Query | 1 | ▎ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
 | Java | 1 | ▎ | 36 | #38 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
 | Shell | 1 | ▎ | 24 | #61 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
 | PLpgSQL | 1 | ▎ | 21 | #70 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |

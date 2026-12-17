@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/edenkollcinaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenkollcinaku/ExpressiveUI"><b>edenkollcinaku/ExpressiveUI</b></a><br><sub>Material 3 Expressive components for SwiftUI</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">1</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/adlai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adlai/scalpl"><b>adlai/scalpl</b></a><br><sub>volatility harvester prototype</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">20</td>
 <td>Common Lisp</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/edenkollcinaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenkollcinaku/ExpressiveUI"><b>edenkollcinaku/ExpressiveUI</b></a><br><sub>Material 3 Expressive components for SwiftUI</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">1</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/olso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olso/go-wasm-cat-game-on-canvas-with-docker"><b>olso/go-wasm-cat-game-on-canvas-with-docker</b></a><br><sub>The world’s easiest introduction to WebAssembly with Golang</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">6</td>
+<td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -598,45 +598,45 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/mario-neb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-neb/diyflutter"><b>mario-neb/diyflutter</b></a><br><sub>Do It Yourself. A flutter starter app with production-ready architecture that follows DDD. Covers Firebase authenticati…</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">5</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis_website"><b>deniscerri/ytdlnis&#95;website</b></a><br><sub>Official Website of YTDLnis App</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Zaaim-Halim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaaim-Halim/spring-boot-ECommerce-web-application"><b>Zaaim-Halim/spring-boot-ECommerce-web-application</b></a><br><sub>a simple eCommerce web app that iam developing using spring boot , thymeleaf , mysql , spring security ..</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/snapchat-message-bot"><b>redianmarku/snapchat-message-bot</b></a><br><sub>A bot that can send messages to the list of chats in snapchat.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/Stickr.js"><b>banago/Stickr.js</b></a><br><sub>Contained Sticky Scrolling jQuery Plugin</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/kocaqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kocaqi/PetStoreAndClinic"><b>kocaqi/PetStoreAndClinic</b></a><br><sub>Spring Boot + React Software for a Pet Shop and Veterinary</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/mario-neb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-neb/diyflutter"><b>mario-neb/diyflutter</b></a><br><sub>Do It Yourself. A flutter starter app with production-ready architecture that follows DDD. Covers Firebase authenticati…</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">5</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/elisvathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisvathi/tessera"><b>elisvathi/tessera</b></a></td>
+<td align="right"><b>27</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/redispade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redispade/device_xiaomi_markw_twrp"><b>redispade/device&#95;xiaomi&#95;markw&#95;twrp</b></a> <sub>archived</sub><br><sub>Treble twrp for xiaomi redmi 4 prime (markw)</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/nertilpoci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nertilpoci/VisualStudio-Output-Filter-Extension"><b>nertilpoci/VisualStudio-Output-Filter-Extension</b></a><br><sub>Provide new output windows which can be filtered by tags so you can debug on section of code at a time</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/vasilirigels.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasilirigels/travel-app"><b>vasilirigels/travel-app</b></a><br><sub>Hilink Travel Web App</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/elisvathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisvathi/tessera"><b>elisvathi/tessera</b></a></td>
-<td align="right"><b>26</b></td>
-<td align="right">3</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -742,18 +742,18 @@
 | HTML | 3 | █▍ | 603 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 442 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 86 | #82 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
-| C++ | 2 | ▉ | 707 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
+| C++ | 2 | ▉ | 708 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | ▉ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
-| Swift | 2 | ▉ | 535 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| Swift | 2 | ▉ | 537 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | ▉ | 115 | #38 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | ▉ | 79 | #60 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
 | Elixir | 1 | ▌ | 424 | #13 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
 | Nix | 1 | ▌ | 230 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
 | Zig | 1 | ▌ | 105 | #31 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
-| Common Lisp | 1 | ▌ | 62 | #46 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
+| Common Lisp | 1 | ▌ | 62 | #47 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
 | HCL | 1 | ▌ | 38 | #76 <a href="https://github.com/zeroabsolute/Terraform-AWS-ECS">zeroabsolute/Terraform-AWS-ECS</a> |
-| Dart | 1 | ▌ | 31 | #83 <a href="https://github.com/mario-neb/diyflutter">mario-neb/diyflutter</a> |
+| Dart | 1 | ▌ | 29 | #88 <a href="https://github.com/mario-neb/diyflutter">mario-neb/diyflutter</a> |
 
 </details>
 

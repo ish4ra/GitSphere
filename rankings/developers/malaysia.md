@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MY.json">JSON</a>
 
 </div>
 
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/iChun"><img src="https://avatars.githubusercontent.com/u/2298444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iChun"><b>iChun</b></a><br><sub>&#64;iChun</sub></td>
-<td align="right"><b>509</b></td>
+<td align="right"><b>510</b></td>
 <td align="right">58</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/RamadhanAmizudin"><img src="https://avatars.githubusercontent.com/u/2631784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamadhanAmizudin"><b>Ramadhan Amizudin</b></a><br><sub>&#64;RamadhanAmizudin</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">55</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -816,13 +816,13 @@
 | 182 | [Eric Teubert](https://github.com/eteubert) <sub>&#64;eteubert</sub> | **109** | 60 | <sub>Malaysia</sub> |
 | 183 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **109** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 184 | [Johnson](https://github.com/superoo7) <sub>&#64;superoo7</sub> | **108** | 212 | <sub>Malaysia</sub> |
-| 185 | [Fahmi Fisal](https://github.com/Justryuz) <sub>&#64;Justryuz</sub> | **107** | 124 | <sub>Malaysia, Selangor</sub> |
-| 186 | [Nash Muhandes](https://github.com/nashmuhandes) <sub>&#64;nashmuhandes</sub> | **107** | 74 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 187 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **107** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 188 | [Fadhli Rahim](https://github.com/fadhlirahim) <sub>&#64;fadhlirahim</sub> | **107** | 33 | <sub>Malaysia</sub> |
-| 189 | [#1 green lover](https://github.com/aphmalaysia) <sub>&#64;aphmalaysia</sub> | **107** | 1 | <sub>not rlly in the hetalia fandom,…</sub> |
-| 190 | [John yk](https://github.com/aldano-ark) <sub>&#64;aldano-ark</sub> | **106** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 191 | [Amir Muazzam](https://github.com/larryTheCoder) <sub>&#64;larryTheCoder</sub> | **106** | 36 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 185 | [#1 green lover](https://github.com/aphmalaysia) <sub>&#64;aphmalaysia</sub> | **108** | 1 | <sub>not rlly in the hetalia fandom,…</sub> |
+| 186 | [Fahmi Fisal](https://github.com/Justryuz) <sub>&#64;Justryuz</sub> | **107** | 124 | <sub>Malaysia, Selangor</sub> |
+| 187 | [Nash Muhandes](https://github.com/nashmuhandes) <sub>&#64;nashmuhandes</sub> | **107** | 74 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 188 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **107** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 189 | [Fadhli Rahim](https://github.com/fadhlirahim) <sub>&#64;fadhlirahim</sub> | **107** | 33 | <sub>Malaysia</sub> |
+| 190 | [Amir Muazzam](https://github.com/larryTheCoder) <sub>&#64;larryTheCoder</sub> | **106** | 37 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 191 | [John yk](https://github.com/aldano-ark) <sub>&#64;aldano-ark</sub> | **105** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 192 | [Ong Zhi Zheng](https://github.com/ongzzzzzz) <sub>&#64;ongzzzzzz</sub> | **104** | 81 | <sub>Penang, Malaysia</sub> |
 | 193 | [Naimul Haque](https://github.com/naimulcsx) <sub>&#64;naimulcsx</sub> | **104** | 18 | <sub>Malaysia</sub> |
 | 194 | [Salimi](https://github.com/salimi-my) <sub>&#64;salimi-my</sub> | **103** | 39 | <sub>Malaysia</sub> |

@@ -136,24 +136,24 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_mediatek_4.19"><b>bengris32/android&#95;kernel&#95;mediatek&#95;4.19</b></a><br><sub>A star and a follow would be appreciated, you know?</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">25</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/releases"><b>bengris32/releases</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/allantrabuco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allantrabuco/react-calendar"><b>allantrabuco/react-calendar</b></a><br><sub>Calendar like Google Calendar (React + Material-UI)</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_mediatek_4.19"><b>bengris32/android&#95;kernel&#95;mediatek&#95;4.19</b></a><br><sub>A star and a follow would be appreciated, you know?</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">23</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/PerpetualBeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerpetualBeta/ActiveSpace"><b>PerpetualBeta/ActiveSpace</b></a><br><sub>A macOS menu-bar app that shows your current Mission Control space number and lets you switch spaces by clicking.</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Python | 14 | ████████ | 243 | #10 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
 | TypeScript | 11 | ██████▎ | 338 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
 | No language detected | 10 | █████▊ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
-| C | 10 | █████▊ | 225 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
+| C | 10 | █████▊ | 230 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
 | C# | 6 | ███▍ | 44 | #36 <a href="https://github.com/braydie/Scientist.NET">braydie/Scientist.NET</a> |
 | CSS | 5 | ██▉ | 105 | #12 <a href="https://github.com/braydie/PragProgTips">braydie/PragProgTips</a> |
 | Swift | 5 | ██▉ | 37 | #35 <a href="https://github.com/PerpetualBeta/WindowPin">PerpetualBeta/WindowPin</a> |

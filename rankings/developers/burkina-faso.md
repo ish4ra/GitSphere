@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 716</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 716</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 240</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/faso-dev"><img src="https://avatars.githubusercontent.com/u/40303326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faso-dev"><b>Clovis S.J Onadja</b></a><br><sub>&#64;faso-dev</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">131</td>
 <td><sub>Burkina-Faso,Ouagadougou</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bsrodrigue"><img src="https://avatars.githubusercontent.com/u/50233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsrodrigue"><b>Badini Rachid Rodrigue</b></a><br><sub>&#64;bsrodrigue</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">15</td>
 <td><sub>Burkina Faso - Ouagadougou</sub></td>
 </tr>
@@ -297,31 +297,31 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/KABORE-DEV"><img src="https://avatars.githubusercontent.com/u/125933389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KABORE-DEV"><b>Frank Baowendsom KABORE</b></a><br><sub>&#64;KABORE-DEV</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">13</td>
-<td><sub>Bobo - Dioulasso , Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/Sopur"><img src="https://avatars.githubusercontent.com/u/64606245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sopur"><b>Sopur</b></a><br><sub>&#64;Sopur</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Near you</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/07gitgp01"><img src="https://avatars.githubusercontent.com/u/121047534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07gitgp01"><b>W.Paulin GUIGMA</b></a><br><sub>&#64;07gitgp01</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td><sub>BURKINA FASO/OUAGADOUGOU</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/christelle-dehoumon"><img src="https://avatars.githubusercontent.com/u/210102332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christelle-dehoumon"><b>Christelle DEHOUMON</b></a><br><sub>&#64;christelle-dehoumon</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td><sub>Ouagadougou, Burkina- Faso</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/KABORE-DEV"><img src="https://avatars.githubusercontent.com/u/125933389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KABORE-DEV"><b>Frank Baowendsom KABORE</b></a><br><sub>&#64;KABORE-DEV</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">13</td>
+<td><sub>Bobo - Dioulasso , Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1397,7 +1397,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 716 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 39 of 115 in round 1.
+- **Location discovery:** term 42 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

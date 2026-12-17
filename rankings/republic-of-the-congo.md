@@ -199,31 +199,31 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/munganga"><b>Osiris-Balonga/munganga</b></a><br><sub>MVP académique de prise de rendez-vous médical à Brazzaville</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Self-Driving-Car---python-Genetic-Algorithm"><b>Josephbakulikira/Self-Driving-Car---python-Genetic-Algorithm</b></a><br><sub>Spline , Curve editor with pygame ( catmul rom spline ) with pygame python</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Simple-3D-Graphic-pygame"><b>Josephbakulikira/Simple-3D-Graphic-pygame</b></a><br><sub>3D Engine perspective projection with python - PYGAME</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/docn-ui"><b>Osiris-Balonga/docn-ui</b></a><br><sub>Composable PDF templates and physical formats, with a shadcn/ui documentation experience.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/munganga"><b>Osiris-Balonga/munganga</b></a><br><sub>MVP académique de prise de rendez-vous médical à Brazzaville</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -738,7 +738,7 @@
 | No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #34 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | Go | 5 | █▏ | 99 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
-| TypeScript | 5 | █▏ | 59 | #28 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
+| TypeScript | 5 | █▏ | 59 | #29 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
 | PHP | 2 | ▍ | 20 | #39 <a href="https://github.com/lepresk/momo-api">lepresk/momo-api</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
 | Dart | 1 | ▎ | 10 | #52 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |

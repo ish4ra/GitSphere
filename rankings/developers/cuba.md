@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Innavoj"><img src="https://avatars.githubusercontent.com/u/145022054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innavoj"><b>Innavoj</b></a><br><sub>&#64;Innavoj</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">12</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -584,52 +584,52 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/oneohthree"><img src="https://avatars.githubusercontent.com/u/7398832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneohthree"><b>Yoel Torres</b></a><br><sub>&#64;oneohthree</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">9</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/SnowBlackQueen"><img src="https://avatars.githubusercontent.com/u/111626657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SnowBlackQueen"><b>Nanda Morales</b></a><br><sub>&#64;SnowBlackQueen</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/alexfdezsauco"><img src="https://avatars.githubusercontent.com/u/1785664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexfdezsauco"><b>Igr Alexánder Fernández Saúco</b></a><br><sub>&#64;alexfdezsauco</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">37</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/UserZero075"><img src="https://avatars.githubusercontent.com/u/98463850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UserZero075"><b>UserZero075</b></a><br><sub>&#64;UserZero075</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/cz9dev"><img src="https://avatars.githubusercontent.com/u/97544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cz9dev"><b>Carlos Zaldívar</b></a><br><sub>&#64;cz9dev</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">16</td>
 <td><sub>Holguín, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Power-el-Tanke"><img src="https://avatars.githubusercontent.com/u/254214157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Power-el-Tanke"><b>Power</b></a><br><sub>&#64;Power-el-Tanke</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">14</td>
 <td><sub>Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Alejandro-Figueiras"><img src="https://avatars.githubusercontent.com/u/65029253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandro-Figueiras"><b>Alejandro</b></a><br><sub>&#64;Alejandro-Figueiras</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">11</td>
 <td><sub>Holguín, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/oneohthree"><img src="https://avatars.githubusercontent.com/u/7398832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneohthree"><b>Yoel Torres</b></a><br><sub>&#64;oneohthree</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">9</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/kurosaki1976"><img src="https://avatars.githubusercontent.com/u/54046045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurosaki1976"><b>Ixen Rodríguez Pérez</b></a><br><sub>&#64;kurosaki1976</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">17</td>
-<td><sub>Nueva Gerona, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/hydra1990"><img src="https://avatars.githubusercontent.com/u/51375909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydra1990"><b>Dairelys García Rivas</b></a><br><sub>&#64;hydra1990</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danro-dev"><b>Daniel Rojas Grass</b></a><br><sub>&#64;danro-dev</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">79</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/kurosaki1976"><img src="https://avatars.githubusercontent.com/u/54046045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurosaki1976"><b>Ixen Rodríguez Pérez</b></a><br><sub>&#64;kurosaki1976</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">17</td>
+<td><sub>Nueva Gerona, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,519 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,556 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

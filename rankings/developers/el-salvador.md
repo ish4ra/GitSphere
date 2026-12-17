@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/adibis"><img src="https://avatars.githubusercontent.com/u/219119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibis"><b>Aditya Shevade</b></a><br><sub>&#64;adibis</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">39</td>
+<td><sub>California, US</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/huazhouwang"><img src="https://avatars.githubusercontent.com/u/9532423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huazhouwang"><b>&#95;&#95;huazhou</b></a><br><sub>&#64;huazhouwang</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">23</td>
 <td><sub>El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/adibis"><img src="https://avatars.githubusercontent.com/u/219119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibis"><b>Aditya Shevade</b></a><br><sub>&#64;adibis</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">0</td>
-<td><sub>California, US</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

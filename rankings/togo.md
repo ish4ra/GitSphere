@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/flutter_bottle"><b>omarfarouk228/flutter&#95;bottle</b></a><br><sub>Flutter UI showcase: a bottle product app</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/C2P-Python-Essentiel"><b>Paskod121/C2P-Python-Essentiel</b></a><br><sub>&gt; Un espace ouvert pour apprendre Python à partir de zéro, avec des projets, des défis, des cours et des ressources pra…</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -735,12 +735,12 @@
 | Dart | 17 | ████████ | 252 | #16 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
 | JavaScript | 14 | ██████▋ | 193 | #8 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 179 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
-| Python | 12 | █████▋ | 292 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
-| TypeScript | 7 | ███▎ | 135 | #15 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| Python | 12 | █████▋ | 293 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
+| TypeScript | 7 | ███▎ | 134 | #15 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
 | Java | 4 | █▉ | 105 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | HTML | 4 | █▉ | 80 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | Kotlin | 4 | █▉ | 60 | #13 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
-| C++ | 4 | █▉ | 53 | #27 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
+| C++ | 4 | █▉ | 53 | #26 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
 | Go | 4 | █▉ | 47 | #40 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
 | CSS | 4 | █▉ | 34 | #64 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | Rust | 3 | █▍ | 443 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |

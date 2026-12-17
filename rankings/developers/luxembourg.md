@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/JulienPascal"><img src="https://avatars.githubusercontent.com/u/15772983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JulienPascal"><b>Julien Pascal</b></a><br><sub>&#64;JulienPascal</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
