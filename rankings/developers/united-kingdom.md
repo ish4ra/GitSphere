@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelcolvin"><b>Samuel Colvin</b></a><br><sub>&#64;samuelcolvin</sub></td>
-<td align="right"><b>6,792</b></td>
+<td align="right"><b>6,793</b></td>
 <td align="right">316</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/milsaware"><img src="https://avatars.githubusercontent.com/u/95859352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milsaware"><b>milsaware</b></a><br><sub>&#64;milsaware</sub></td>
-<td align="right"><b>6,061</b></td>
+<td align="right"><b>6,062</b></td>
 <td align="right">23</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/wez"><img src="https://avatars.githubusercontent.com/u/117777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wez"><b>Wez Furlong</b></a><br><sub>&#64;wez</sub></td>
-<td align="right"><b>3,981</b></td>
+<td align="right"><b>3,982</b></td>
 <td align="right">133</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -806,7 +806,7 @@
 | 172 | [Edan Kwan](https://github.com/edankwan) <sub>&#64;edankwan</sub> | **1,551** | 42 | <sub>Bristol UK</sub> |
 | 173 | [ultraembedded](https://github.com/ultraembedded) <sub>&#64;ultraembedded</sub> | **1,548** | 71 | <sub>UK</sub> |
 | 174 | [John Arundel](https://github.com/bitfield) <sub>&#64;bitfield</sub> | **1,529** | 131 | <sub>Cornwall, UK</sub> |
-| 175 | [Liam Galvin](https://github.com/liamg) <sub>&#64;liamg</sub> | **1,525** | 153 | <sub>New Forest, United Kingdom</sub> |
+| 175 | [Liam Galvin](https://github.com/liamg) <sub>&#64;liamg</sub> | **1,526** | 153 | <sub>New Forest, United Kingdom</sub> |
 | 176 | [Craig Davison](https://github.com/davisonio) <sub>&#64;davisonio</sub> | **1,525** | 30 | <sub>London, UK</sub> |
 | 177 | [James Coglan](https://github.com/jcoglan) <sub>&#64;jcoglan</sub> | **1,513** | 145 | <sub>London</sub> |
 | 178 | [Umar Hansa](https://github.com/umaar) <sub>&#64;umaar</sub> | **1,511** | 490 | <sub>London</sub> |

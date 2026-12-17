@@ -6,9 +6,9 @@
 "terms": {"count":126,"fingerprint":"126:363186cc"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Moldova","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:01:49.190Z","stats":{"splits":25,"leaves":24,"pages":35}},
+"active": {"term":"Moldova","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-13T04:01:49.190Z","stats":{"splits":25,"leaves":24,"pages":41}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":35,"accounts":674},
+"stats": {"requests":66,"pages":41,"accounts":974},
 "updatedAt": "2026-12-13T04:01:49.190Z"
 }

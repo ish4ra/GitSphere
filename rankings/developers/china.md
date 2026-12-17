@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liyupi"><b>程序员鱼皮</b></a><br><sub>&#64;liyupi</sub></td>
-<td align="right"><b>25,222</b></td>
+<td align="right"><b>25,221</b></td>
 <td align="right">146</td>
 <td><sub>China Shanghai</sub></td>
 </tr>
@@ -913,7 +913,7 @@
 | 271 | [小林coding](https://github.com/xiaolincoder) <sub>&#64;xiaolincoder</sub> | **2,290** | 10 | <sub>ShenZhen, China</sub> |
 | 272 | [daofeng](https://github.com/lexburner) <sub>&#64;lexburner</sub> | **2,281** | 56 | <sub>Hangzhou, China</sub> |
 | 273 | [C. L. Wang](https://github.com/SpikeKing) <sub>&#64;SpikeKing</sub> | **2,276** | 161 | <sub>China</sub> |
-| 274 | [nilaoda](https://github.com/nilaoda) <sub>&#64;nilaoda</sub> | **2,273** | 92 | <sub>China</sub> |
+| 274 | [nilaoda](https://github.com/nilaoda) <sub>&#64;nilaoda</sub> | **2,274** | 92 | <sub>China</sub> |
 | 275 | [Zilin Zhu](https://github.com/zhuzilin) <sub>&#64;zhuzilin</sub> | **2,273** | 85 | <sub>Beijing</sub> |
 | 276 | [xiaoyaocz](https://github.com/xiaoyaocz) <sub>&#64;xiaoyaocz</sub> | **2,272** | 18 | <sub>China</sub> |
 | 277 | [轻微](https://github.com/zzz40500) <sub>&#64;zzz40500</sub> | **2,246** | 47 | <sub>Shanghai China</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,271 attributed developers are tracked; the cutoff is 772 followers.
+- Organizations are excluded. 2,277 attributed developers are tracked; the cutoff is 772 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

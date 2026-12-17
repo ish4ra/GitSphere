@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/slimani-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slimani-dev/muraqib"><b>slimani-dev/muraqib</b></a><br><sub>A unified, developer-first homelab dashboard. Monitor and orchestrate your infrastructure, containers, and media from a…</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>

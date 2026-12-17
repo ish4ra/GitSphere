@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 716</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 716</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1097,16 +1097,16 @@
 | 455 | [Ben Dev](https://github.com/Ben-dev226) <sub>&#64;Ben-dev226</sub> | **0** | 6 | <sub>Burkina Faso</sub> |
 | 456 | [BAZIE BENOIT](https://github.com/benbazie) <sub>&#64;benbazie</sub> | **0** | 6 | <sub>Burkina Faso</sub> |
 | 457 | [Alfred BARGO](https://github.com/Fredi80505) <sub>&#64;Fredi80505</sub> | **0** | 6 | <sub>Burkina Faso/Koukougou</sub> |
-| 458 | [Samira](https://github.com/Sami-BMG) <sub>&#64;Sami-BMG</sub> | **0** | 6 | <sub>Burkina Faso</sub> |
-| 459 | [YAMEOGO Rasmané](https://github.com/yamrasmane) <sub>&#64;yamrasmane</sub> | **0** | 6 | <sub>Ouagadougou/BURKINA FASO</sub> |
-| 460 | [Aboubacar&#95;WAGUE](https://github.com/aboub-ctrl) <sub>&#64;aboub-ctrl</sub> | **0** | 5 | <sub>BURKINA FASO</sub> |
-| 461 | [bacharboss](https://github.com/bachar227) <sub>&#64;bachar227</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
-| 462 | [Ben&#95;Idriss](https://github.com/Benidriss64) <sub>&#64;Benidriss64</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
-| 463 | [Carlos KY](https://github.com/carlos-ky) <sub>&#64;carlos-ky</sub> | **0** | 5 | <sub>ouagadougou, Burkina Faso</sub> |
-| 464 | [Kéren Minimteebo Ouédraogo](https://github.com/KerenOuedraogo) <sub>&#64;KerenOuedraogo</sub> | **0** | 5 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 465 | [Mahamadou Ilboudo](https://github.com/madilb37) <sub>&#64;madilb37</sub> | **0** | 5 | <sub>Burkina Faso/West Africa</sub> |
-| 466 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
-| 467 | [Moscenk](https://github.com/Moscenk) <sub>&#64;Moscenk</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
+| 458 | [Moscenk](https://github.com/Moscenk) <sub>&#64;Moscenk</sub> | **0** | 6 | <sub>Burkina Faso</sub> |
+| 459 | [Samira](https://github.com/Sami-BMG) <sub>&#64;Sami-BMG</sub> | **0** | 6 | <sub>Burkina Faso</sub> |
+| 460 | [YAMEOGO Rasmané](https://github.com/yamrasmane) <sub>&#64;yamrasmane</sub> | **0** | 6 | <sub>Ouagadougou/BURKINA FASO</sub> |
+| 461 | [Aboubacar&#95;WAGUE](https://github.com/aboub-ctrl) <sub>&#64;aboub-ctrl</sub> | **0** | 5 | <sub>BURKINA FASO</sub> |
+| 462 | [bacharboss](https://github.com/bachar227) <sub>&#64;bachar227</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
+| 463 | [Ben&#95;Idriss](https://github.com/Benidriss64) <sub>&#64;Benidriss64</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
+| 464 | [Carlos KY](https://github.com/carlos-ky) <sub>&#64;carlos-ky</sub> | **0** | 5 | <sub>ouagadougou, Burkina Faso</sub> |
+| 465 | [Kéren Minimteebo Ouédraogo](https://github.com/KerenOuedraogo) <sub>&#64;KerenOuedraogo</sub> | **0** | 5 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 466 | [Mahamadou Ilboudo](https://github.com/madilb37) <sub>&#64;madilb37</sub> | **0** | 5 | <sub>Burkina Faso/West Africa</sub> |
+| 467 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
 | 468 | [ERIC OUANGRAWA](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **0** | 5 | <sub>Burkina Faso</sub> |
 | 469 | [Sadé Christian Béatus](https://github.com/Sade-christian-beatus) <sub>&#64;Sade-christian-beatus</sub> | **0** | 5 | <sub>Burkina Faso - Africa</sub> |
 | 470 | [SANOU FATOGOMA](https://github.com/SANOU199) <sub>&#64;SANOU199</sub> | **0** | 5 | <sub>BURKINA Faso</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,22 +39,22 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jacksonpf1"><img src="https://avatars.githubusercontent.com/u/83138568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacksonpf1"><b>Jackson Paredes Ferranti</b></a><br><sub>&#64;jacksonpf1</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">19</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/samuelmarina"><img src="https://avatars.githubusercontent.com/u/59328925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelmarina"><b>Samuel Mariña</b></a><br><sub>&#64;samuelmarina</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">29</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jestevez"><img src="https://avatars.githubusercontent.com/u/775669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestevez"><b>Jose Luis Estevez</b></a><br><sub>&#64;jestevez</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">171</td>
+<td align="right"><b>320</b></td>
+<td align="right">172</td>
 <td><sub>Caracas - Venezuela</sub></td>
 </tr>
 <tr>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/martinberlin"><img src="https://avatars.githubusercontent.com/u/2692928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinberlin"><b>Martin Fasani</b></a><br><sub>&#64;martinberlin</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">85</td>
-<td><sub>Berlin &#124; Barcelona</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/gutoccs"><img src="https://avatars.githubusercontent.com/u/1091742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutoccs"><b>Gustavo Escobar Cobos</b></a><br><sub>&#64;gutoccs</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">7</td>
 <td><sub>Caracas, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/martinberlin"><img src="https://avatars.githubusercontent.com/u/2692928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinberlin"><b>Martin Fasani</b></a><br><sub>&#64;martinberlin</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">85</td>
+<td><sub>Berlin &#124; Barcelona</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

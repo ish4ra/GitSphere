@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 89</sub> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 90</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/edulearnconnect"><img src="https://avatars.githubusercontent.com/u/52224067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edulearnconnect"><b>EduLearn Connect</b></a><br><sub>&#64;edulearnconnect · 0 followers</sub></td>
+<td><a href="https://github.com/accounting-futures-options-exchange"><img src="https://avatars.githubusercontent.com/u/264576386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/accounting-futures-options-exchange"><b>Accounting Futures &amp; Options Exchange</b></a><br><sub>&#64;accounting-futures-options-exchange · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/gmr0780"><img src="https://avatars.githubusercontent.com/u/10449713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmr0780"><b>Greg</b></a><br><sub>&#64;gmr0780 · 0 followers</sub></td>
+<td><a href="https://github.com/edulearnconnect"><img src="https://avatars.githubusercontent.com/u/52224067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edulearnconnect"><b>EduLearn Connect</b></a><br><sub>&#64;edulearnconnect · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -809,6 +809,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/gmr0780"><img src="https://avatars.githubusercontent.com/u/10449713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmr0780"><b>Greg</b></a><br><sub>&#64;gmr0780 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/Scott-CloudCarib"><img src="https://avatars.githubusercontent.com/u/19366152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scott-CloudCarib"><b>CloudCarib</b></a><br><sub>&#64;Scott-CloudCarib · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -817,7 +826,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/TsarMario-bot"><img src="https://avatars.githubusercontent.com/u/227642876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsarMario-bot"><b>TsarMario</b></a><br><sub>&#64;TsarMario-bot · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -881,7 +890,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 340 of 416 discovered developers (76 awaiting measurement).
+- **Measured:** 345 of 416 discovered developers (71 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 49 of 61 in round 1.

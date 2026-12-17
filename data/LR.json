@@ -5,7 +5,7 @@
 "country": {"code":"LR","name":"Liberia","slug":"liberia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":42,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":42,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGLA3vg","name":"biliDownloader_GUI","nameWithOwner":"JimmyLiang-lzm/biliDownloader_GUI","url":"https://github.com/JimmyLiang-lzm/biliDownloader_GUI","description":"B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊","stars":867,"forks":73,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-06T12:24:40Z","pushedAt":"2023-04-07T00:34:09Z","archived":false,"owner":{"login":"JimmyLiang-lzm","name":"Jimmy Liang","type":"User","url":"https://github.com/JimmyLiang-lzm","location":"BUAA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MjU2MDY1","name":"livingstyleguide","nameWithOwner":"livingstyleguide/livingstyleguide","url":"https://github.com/livingstyleguide/livingstyleguide","description":"Easily create front-end style guides with Markdown and Sass/SCSS.","stars":866,"forks":81,"primaryLanguage":"Ruby","license":{"spdxId":"NOASSERTION"},"createdAt":"2012-12-20T10:38:38Z","pushedAt":"2019-10-24T16:57:44Z","archived":false,"owner":{"login":"livingstyleguide","name":"LivingStyleGuide","type":"Organization","url":"https://github.com/livingstyleguide","location":"Sasstown","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOK336Qg","name":"room_designer_gpt","nameWithOwner":"Deviskalo/room_designer_gpt","url":"https://github.com/Deviskalo/room_designer_gpt","description":null,"stars":1,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-12-10T01:29:58Z","pushedAt":"2023-12-10T01:31:19Z","archived":false,"owner":{"login":"Deviskalo","name":"Dev Iskalo","type":"User","url":"https://github.com/Deviskalo","location":"Monrovia, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOGKsiGw","name":"Art277.html","nameWithOwner":"Jonathandahn/Art277.html","url":"https://github.com/Jonathandahn/Art277.html","description":null,"stars":1,"forks":1,"primaryLanguage":"HTML","license":null,"createdAt":"2021-10-05T15:11:01Z","pushedAt":"2021-10-19T18:45:37Z","archived":false,"owner":{"login":"Jonathandahn","name":"Jonathan wehyee","type":"User","url":"https://github.com/Jonathandahn","location":"Monrovia","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "d1d0d0cb0d19f77f",
-"updatedAt": "2026-12-17T07:51:38.073Z",
+"contentHash": "9201acfa88c2c571",
+"updatedAt": "2026-12-17T10:29:48.156Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T07:51:38.073Z"
+"generatedAt": "2026-12-17T10:29:48.156Z"
 }

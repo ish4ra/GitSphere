@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -638,6 +638,15 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/corbolt"><img src="https://avatars.githubusercontent.com/u/5024395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corbolt"><b>Cornelius</b></a><br><sub>&#64;corbolt · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/xArchitekt"><img src="https://avatars.githubusercontent.com/u/256471745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xArchitekt"><b>Emmanuel Leonidas</b></a><br><sub>&#64;xArchitekt · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -646,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/peterbeck"><img src="https://avatars.githubusercontent.com/u/561186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterbeck"><b>Peter Beck</b></a><br><sub>&#64;peterbeck · 13 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -655,7 +664,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/phios-johannes-lang"><img src="https://avatars.githubusercontent.com/u/332480534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phios-johannes-lang"><b>phios-johannes-lang</b></a><br><sub>&#64;phios-johannes-lang · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -664,20 +673,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/pathwrit"><img src="https://avatars.githubusercontent.com/u/269493550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pathwrit"><b>pathwrit</b></a><br><sub>&#64;pathwrit · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/corbolt"><img src="https://avatars.githubusercontent.com/u/5024395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corbolt"><b>Cornelius</b></a><br><sub>&#64;corbolt · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

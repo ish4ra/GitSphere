@@ -404,19 +404,19 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/saifbechan"><img src="https://avatars.githubusercontent.com/u/211370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saifbechan"><b>Saif Bechan</b></a><br><sub>&#64;saifbechan · 9 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">10</td>
-<td align="right">6</td>
+<td><a href="https://github.com/TechCheetah"><img src="https://avatars.githubusercontent.com/u/172773573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechCheetah"><b>Eugenio Díaz</b></a><br><sub>&#64;TechCheetah · 1 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/TechCheetah"><img src="https://avatars.githubusercontent.com/u/172773573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechCheetah"><b>Eugenio Díaz</b></a><br><sub>&#64;TechCheetah · 1 followers</sub></td>
+<td><a href="https://github.com/saifbechan"><img src="https://avatars.githubusercontent.com/u/211370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saifbechan"><b>Saif Bechan</b></a><br><sub>&#64;saifbechan · 9 followers</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">14</td>
-<td align="right">0</td>
+<td align="right">9</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

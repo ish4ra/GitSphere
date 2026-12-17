@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 135</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–134
+### Ranks 101–135
 
 <details>
-<summary><b>Ranks 101–134</b></summary>
+<summary><b>Ranks 101–135</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -954,20 +954,21 @@
 | 118 | [AAAAAAAA?????](https://github.com/Angel-ahhh) <sub>&#64;Angel-ahhh</sub> | **2** | 1 | 0 | 0 | 0 |
 | 119 | [annagrahmme](https://github.com/annagrahmme) <sub>&#64;annagrahmme</sub> | **2** | 1 | 0 | 0 | 0 |
 | 120 | [Oeuf](https://github.com/BrokenMasquerade) <sub>&#64;BrokenMasquerade</sub> | **2** | 1 | 0 | 0 | 0 |
-| 121 | [lxufeishi](https://github.com/feishixu) <sub>&#64;feishixu</sub> | **2** | 1 | 0 | 0 | 0 |
-| 122 | [jeongwooan](https://github.com/jeongwooan) <sub>&#64;jeongwooan</sub> | **2** | 0 | 0 | 0 | 0 |
-| 123 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **2** | 0 | 0 | 0 | 0 |
-| 124 | [stroopwafel-gaming](https://github.com/stroopwafel-gaming) <sub>&#64;stroopwafel-gaming</sub> | **2** | 0 | 0 | 0 | 0 |
-| 125 | [MyeongGun Kim](https://github.com/x1hy9) <sub>&#64;x1hy9</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [chihongze](https://github.com/chihongze) <sub>&#64;chihongze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
-| 131 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
-| 132 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [Cristian Mesta Gonzalez](https://github.com/crrrrrristian) <sub>&#64;crrrrrristian</sub> | **2** | 1 | 0 | 0 | 0 |
+| 122 | [lxufeishi](https://github.com/feishixu) <sub>&#64;feishixu</sub> | **2** | 1 | 0 | 0 | 0 |
+| 123 | [jeongwooan](https://github.com/jeongwooan) <sub>&#64;jeongwooan</sub> | **2** | 0 | 0 | 0 | 0 |
+| 124 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **2** | 0 | 0 | 0 | 0 |
+| 125 | [stroopwafel-gaming](https://github.com/stroopwafel-gaming) <sub>&#64;stroopwafel-gaming</sub> | **2** | 0 | 0 | 0 | 0 |
+| 126 | [MyeongGun Kim](https://github.com/x1hy9) <sub>&#64;x1hy9</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [chihongze](https://github.com/chihongze) <sub>&#64;chihongze</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
+| 132 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [azertyiuop](https://github.com/azertyiuop) <sub>&#64;azertyiuop</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1027,10 +1028,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 287 of 565 discovered developers (278 awaiting measurement).
+- **Measured:** 291 of 565 discovered developers (274 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 43 of 130 in round 1.
+- **Location discovery:** term 46 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

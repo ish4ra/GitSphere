@@ -6,9 +6,9 @@
 "terms": {"count":174,"fingerprint":"174:3acc9df8"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Cambodia","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:21:37.692Z","stats":{"splits":24,"leaves":24,"pages":36}},
+"active": {"term":"Cambodia","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:21:37.692Z","stats":{"splits":25,"leaves":24,"pages":41}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":60,"pages":36,"accounts":727},
+"stats": {"requests":66,"pages":41,"accounts":977},
 "updatedAt": "2026-12-12T18:21:37.692Z"
 }

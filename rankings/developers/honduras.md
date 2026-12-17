@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/BryanAnariba"><img src="https://avatars.githubusercontent.com/u/43623601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryanAnariba"><b>Bryan Anariba</b></a><br><sub>&#64;BryanAnariba</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -799,9 +799,9 @@
 | 165 | [Enzo Altamirano](https://github.com/AltaciosTheDev) <sub>&#64;AltaciosTheDev</sub> | **12** | 91 | <sub>Honduras</sub> |
 | 166 | [Akin Ramirez](https://github.com/akinramirez) <sub>&#64;akinramirez</sub> | **12** | 69 | <sub>Tegucigalpa / Honduras</sub> |
 | 167 | [Fabian1](https://github.com/fabianlanza) <sub>&#64;fabianlanza</sub> | **12** | 42 | <sub>Honduras</sub> |
-| 168 | [Edy S.](https://github.com/EddxSotz) <sub>&#64;EddxSotz</sub> | **12** | 40 | <sub>Honduras</sub> |
-| 169 | [{ Sinoé Code }](https://github.com/sinoe9891) <sub>&#64;sinoe9891</sub> | **12** | 40 | <sub>Honduras</sub> |
-| 170 | [Daniel Banariba](https://github.com/danielbanariba) <sub>&#64;danielbanariba</sub> | **12** | 39 | <sub>Honduras</sub> |
+| 168 | [Daniel Banariba](https://github.com/danielbanariba) <sub>&#64;danielbanariba</sub> | **12** | 40 | <sub>Honduras</sub> |
+| 169 | [Edy S.](https://github.com/EddxSotz) <sub>&#64;EddxSotz</sub> | **12** | 40 | <sub>Honduras</sub> |
+| 170 | [{ Sinoé Code }](https://github.com/sinoe9891) <sub>&#64;sinoe9891</sub> | **12** | 40 | <sub>Honduras</sub> |
 | 171 | [Neutrovertido](https://github.com/Neutrovertido) <sub>&#64;Neutrovertido</sub> | **12** | 37 | <sub>Honduras</sub> |
 | 172 | [Eliab&#95;Evora](https://github.com/EvoraHn) <sub>&#64;EvoraHn</sub> | **12** | 33 | <sub>Honduras( Siguateque, Comayagua…</sub> |
 | 173 | [Edgar Benedetto](https://github.com/benedetto597) <sub>&#64;benedetto597</sub> | **12** | 30 | <sub>Honduras, Francisco Morazan.</sub> |

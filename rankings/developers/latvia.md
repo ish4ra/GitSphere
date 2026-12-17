@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sunny250984"><img src="https://avatars.githubusercontent.com/u/113693244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunny250984"><b>Sunny</b></a><br><sub>&#64;sunny250984</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">30</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/Druvis-Timma"><img src="https://avatars.githubusercontent.com/u/59503032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Druvis-Timma"><b>Druvis Timma</b></a><br><sub>&#64;Druvis-Timma</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">2</td>
+<td><sub>Riga</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/ridzenis"><img src="https://avatars.githubusercontent.com/u/5196821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridzenis"><b>Richard Dzenis</b></a><br><sub>&#64;ridzenis</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">68</td>
 <td><sub>Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/Druvis-Timma"><img src="https://avatars.githubusercontent.com/u/59503032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Druvis-Timma"><b>Druvis Timma</b></a><br><sub>&#64;Druvis-Timma</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">2</td>
-<td><sub>Riga</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,694 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,727 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

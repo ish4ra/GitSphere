@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 249</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -908,7 +908,7 @@
 | 266 | [Amanti Lulo](https://github.com/diskmanti) <sub>&#64;diskmanti</sub> | **9** | 20 | <sub>Tirana, Albania</sub> |
 | 267 | [Shpetim Shabanaj](https://github.com/Shpetim10) <sub>&#64;Shpetim10</sub> | **9** | 20 | <sub>Tirana, Albania</sub> |
 | 268 | [Joan Kabello](https://github.com/joankabello) <sub>&#64;joankabello</sub> | **9** | 19 | <sub>Albania</sub> |
-| 269 | [Mateo Hoxha](https://github.com/mateohoxha) <sub>&#64;mateohoxha</sub> | **9** | 18 | <sub>Albania</sub> |
+| 269 | [Mateo Hoxha](https://github.com/mateohoxha) <sub>&#64;mateohoxha</sub> | **9** | 17 | <sub>Albania</sub> |
 | 270 | [Dhimiter Bundo](https://github.com/dhimiterbundo) <sub>&#64;dhimiterbundo</sub> | **9** | 16 | <sub>Tirane Albania</sub> |
 | 271 | [Klevin Delimeta](https://github.com/klevinism) <sub>&#64;klevinism</sub> | **9** | 15 | <sub>Albania, Tirane</sub> |
 | 272 | [Benjamin Snyder](https://github.com/verlonad) <sub>&#64;verlonad</sub> | **9** | 15 | <sub>Troybury, Albania</sub> |

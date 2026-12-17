@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,15 +710,15 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Villanuevand"><img src="https://avatars.githubusercontent.com/u/1209238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Villanuevand"><b>Andrés Villanueva</b></a><br><sub>&#64;Villanuevand</sub></td>
-<td align="right"><b>366</b></td>
+<td><a href="https://github.com/impronunciable"><img src="https://avatars.githubusercontent.com/u/165799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/impronunciable"><b>Dan Zajdband</b></a><br><sub>&#64;impronunciable</sub></td>
+<td align="right"><b>365</b></td>
 <td align="right">83</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/impronunciable"><img src="https://avatars.githubusercontent.com/u/165799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/impronunciable"><b>Dan Zajdband</b></a><br><sub>&#64;impronunciable</sub></td>
-<td align="right"><b>365</b></td>
+<td><a href="https://github.com/Villanuevand"><img src="https://avatars.githubusercontent.com/u/1209238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Villanuevand"><b>Andrés Villanueva</b></a><br><sub>&#64;Villanuevand</sub></td>
+<td align="right"><b>364</b></td>
 <td align="right">83</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -733,22 +733,22 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Pablo Impallari](https://github.com/impallari) <sub>&#64;impallari</sub> | **359** | 26 | <sub>Rosario, Argentina</sub> |
-| 102 | [Yanina Bellini Saibene](https://github.com/yabellini) <sub>&#64;yabellini</sub> | **355** | 131 | <sub>Santa Rosa, La Pampa, Argentina</sub> |
-| 103 | [Nicolas Godoy Hassan](https://github.com/nicolasmgh) <sub>&#64;nicolasmgh</sub> | **355** | 12 | <sub>Argentina</sub> |
-| 104 | [Gabriel Calcagni](https://github.com/solidsnk86) <sub>&#64;solidsnk86</sub> | **348** | 54 | <sub>Concarán, San luis, Argentina.</sub> |
+| 102 | [Nicolas Godoy Hassan](https://github.com/nicolasmgh) <sub>&#64;nicolasmgh</sub> | **357** | 12 | <sub>Argentina</sub> |
+| 103 | [Yanina Bellini Saibene](https://github.com/yabellini) <sub>&#64;yabellini</sub> | **355** | 131 | <sub>Santa Rosa, La Pampa, Argentina</sub> |
+| 104 | [Gabriel Calcagni](https://github.com/solidsnk86) <sub>&#64;solidsnk86</sub> | **347** | 54 | <sub>Concarán, San luis, Argentina.</sub> |
 | 105 | [Matías Raúl Ibarra](https://github.com/MatiasRaulIbarra) <sub>&#64;MatiasRaulIbarra</sub> | **342** | 55 | <sub>Córdoba-Argentina</sub> |
 | 106 | [Lucas Dalto (Cursito)](https://github.com/soydaltogit) <sub>&#64;soydaltogit</sub> | **339** | 4 | <sub>Buenos Aires</sub> |
-| 107 | [Pablo Martín Rovira](https://github.com/sairov) <sub>&#64;sairov</sub> | **330** | 36 | <sub>Argentina</sub> |
-| 108 | [Pablo López](https://github.com/PabloLopez23) <sub>&#64;PabloLopez23</sub> | **329** | 11 | <sub>Corrientes, Argentina</sub> |
+| 107 | [Pablo López](https://github.com/PabloLopez23) <sub>&#64;PabloLopez23</sub> | **331** | 11 | <sub>Corrientes, Argentina</sub> |
+| 108 | [Pablo Martín Rovira](https://github.com/sairov) <sub>&#64;sairov</sub> | **330** | 36 | <sub>Argentina</sub> |
 | 109 | [WorldLanguages](https://github.com/WorldLanguages) <sub>&#64;WorldLanguages</sub> | **329** | 10 | <sub>Buenos Aires, Argentina</sub> |
-| 110 | [Ignacio J. Perez Portal](https://github.com/ItsIgnacioPortal) <sub>&#64;ItsIgnacioPortal</sub> | **327** | 103 | <sub>Jujuy, Argentina</sub> |
+| 110 | [Ignacio J. Perez Portal](https://github.com/ItsIgnacioPortal) <sub>&#64;ItsIgnacioPortal</sub> | **327** | 104 | <sub>Jujuy, Argentina</sub> |
 | 111 | [Sebastian Waisbrot](https://github.com/seppo0010) <sub>&#64;seppo0010</sub> | **326** | 276 | <sub>Buenos Aires, Argentina</sub> |
 | 112 | [Damián Silvani](https://github.com/munshkr) <sub>&#64;munshkr</sub> | **326** | 184 | <sub>Buenos Aires, Argentina</sub> |
-| 113 | [Adriano Tisera](https://github.com/Axenide) <sub>&#64;Axenide</sub> | **320** | 44 | <sub>Mendoza, Argentina.</sub> |
+| 113 | [Adriano Tisera](https://github.com/Axenide) <sub>&#64;Axenide</sub> | **321** | 45 | <sub>Mendoza, Argentina.</sub> |
 | 114 | [.ᐟ.ᐟ 𝓀𝒾𝓁𝓁𝒷𝓇𝒾𝒸𝓀𝓈/ 𝒿𝒶𝓈𝓅𝑒𝓇](https://github.com/killbrickedd) <sub>&#64;killbrickedd</sub> | **319** | 1 | <sub>Argentina // pt: near bakery or…</sub> |
 | 115 | [Agustina Rojas](https://github.com/agusrnfr) <sub>&#64;agusrnfr</sub> | **317** | 29 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
-| 116 | [Julia Medina](https://github.com/curita) <sub>&#64;curita</sub> | **316** | 10 | <sub>Córdoba, Argentina</sub> |
-| 117 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **315** | 370 | <sub>Córdoba, Argentina</sub> |
+| 116 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **315** | 371 | <sub>Córdoba, Argentina</sub> |
+| 117 | [Julia Medina](https://github.com/curita) <sub>&#64;curita</sub> | **315** | 10 | <sub>Córdoba, Argentina</sub> |
 | 118 | [Camilo Manuel Cangaro](https://github.com/Ccangaro747) <sub>&#64;Ccangaro747</sub> | **314** | 14 | <sub>Buenos Aires (AR)</sub> |
 | 119 | [Belu Camandone](https://github.com/bcamandone) <sub>&#64;bcamandone</sub> | **313** | 13 | <sub>Santa fe, Argentina</sub> |
 | 120 | [vexislinki57](https://github.com/leandrogallo-dev) <sub>&#64;leandrogallo-dev</sub> | **308** | 10 | <sub>Argentina</sub> |

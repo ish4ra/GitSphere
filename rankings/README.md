@@ -158,7 +158,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 39 | 🇸🇾 [Syria](./syria.md) | 🟡 100 | 11k | <sub>evoiz/Agentic-Design-Patterns · ★ 4.3k</sub> |
 | 40 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 100 | 11k | <sub>EwingYangs/awesome-open-gpt · ★ 6.1k</sub> |
 | 41 | 🇶🇦 [Qatar](./qatar.md) | 🟡 100 | 10k | <sub>Offensive-Panda/ShadowDumper · ★ 595</sub> |
-| 42 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 9.8k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
+| 42 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 9.9k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
 | 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.1k | <sub>eszdman/PhotonCamera · ★ 1.1k</sub> |
 | 44 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.8k | <sub>skmail/responsive-viewer · ★ 847</sub> |
 | 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 788</sub> |

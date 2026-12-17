@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 321</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.4M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.4M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BR.json">JSON</a>
 
 </div>
 
@@ -1647,15 +1647,15 @@
 | 989 | [Edward Wible](https://github.com/aew) <sub>&#64;aew</sub> | **382** | 1 | <sub>São Paulo, Brazil</sub> |
 | 990 | [Denis Isidoro](https://github.com/denisidoro) <sub>&#64;denisidoro</sub> | **381** | 87 | <sub>Brazil</sub> |
 | 991 | [Eustáquio Rangel](https://github.com/taq) <sub>&#64;taq</sub> | **381** | 53 | <sub>São José do Rio Preto, SP, Bras…</sub> |
-| 992 | [Amanda Vilela](https://github.com/amandavilela) <sub>&#64;amandavilela</sub> | **381** | 40 | <sub>Sorocaba, Brazil</sub> |
-| 993 | [João Flávio Santos](https://github.com/joaoflaviosantos) <sub>&#64;joaoflaviosantos</sub> | **381** | 3 | <sub>Criciúma-SC, Brazil</sub> |
-| 994 | [Daniel Santos](https://github.com/DanielSant0s) <sub>&#64;DanielSant0s</sub> | **380** | 77 | <sub>João Pessoa, Brazil</sub> |
+| 992 | [Amanda Vilela](https://github.com/amandavilela) <sub>&#64;amandavilela</sub> | **381** | 41 | <sub>Sorocaba, Brazil</sub> |
+| 993 | [Daniel Santos](https://github.com/DanielSant0s) <sub>&#64;DanielSant0s</sub> | **380** | 77 | <sub>João Pessoa, Brazil</sub> |
+| 994 | [João Flávio Santos](https://github.com/joaoflaviosantos) <sub>&#64;joaoflaviosantos</sub> | **380** | 3 | <sub>Criciúma-SC, Brazil</sub> |
 | 995 | [Thiago Cerqueira](https://github.com/Teagar) <sub>&#64;Teagar</sub> | **379** | 116 | <sub>Brazil</sub> |
 | 996 | [Valdir da Costa Júnior](https://github.com/JuniorDjjr) <sub>&#64;JuniorDjjr</sub> | **379** | 58 | <sub>Brasil, Ibitinga - SP</sub> |
 | 997 | [joao-siilva](https://github.com/joao-siilva) <sub>&#64;joao-siilva</sub> | **379** | 5 | <sub>Recife</sub> |
-| 998 | [Glauco Todesco](https://github.com/glaucotodesco) <sub>&#64;glaucotodesco</sub> | **378** | 216 | <sub>Brazil</sub> |
-| 999 | [Gabriel Geronazzo](https://github.com/ImGabreuw) <sub>&#64;ImGabreuw</sub> | **378** | 179 | <sub>Brazil</sub> |
-| 1000 | [Vinicius](https://github.com/dotnoise) <sub>&#64;dotnoise</sub> | **378** | 45 | <sub>Brazil</sub> |
+| 998 | [Breno Ariel](https://github.com/B-Ariel) <sub>&#64;B-Ariel</sub> | **379** | 4 | <sub>Rio de Janeiro, Brasil</sub> |
+| 999 | [Glauco Todesco](https://github.com/glaucotodesco) <sub>&#64;glaucotodesco</sub> | **378** | 216 | <sub>Brazil</sub> |
+| 1000 | [Gabriel Geronazzo](https://github.com/ImGabreuw) <sub>&#64;ImGabreuw</sub> | **378** | 178 | <sub>Brazil</sub> |
 
 </details>
 
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | São Paulo | 170 | ████████ | #16 <a href="https://github.com/teteusAraujo">&#64;teteusAraujo</a> |
 | Brasil | 76 | ███▋ | #3 <a href="https://github.com/filipedeschamps">&#64;filipedeschamps</a> |
-| Rio de Janeiro | 48 | ██▎ | #1 <a href="https://github.com/gustavoguanabara">&#64;gustavoguanabara</a> |
+| Rio de Janeiro | 49 | ██▎ | #1 <a href="https://github.com/gustavoguanabara">&#64;gustavoguanabara</a> |
 | Florianópolis | 21 | █ | #24 <a href="https://github.com/rodrigobranas">&#64;rodrigobranas</a> |
 | Recife | 17 | ▊ | #83 <a href="https://github.com/aclaraamorim">&#64;aclaraamorim</a> |
 | Belo Horizonte | 17 | ▊ | #119 <a href="https://github.com/joaopauloaramuni">&#64;joaopauloaramuni</a> |

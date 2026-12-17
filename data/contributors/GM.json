@@ -5,7 +5,7 @@
 "country": {"code":"GM","name":"Gambia","slug":"gambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":437,"measuredAccounts":318,"measurementBacklog":119,"window":{"from":"2025-12-15T12:00:00Z","to":"2026-12-15T12:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":108,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":437,"measuredAccounts":322,"measurementBacklog":115,"window":{"from":"2025-12-15T12:00:00Z","to":"2026-12-15T12:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":108,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODfpKDw","login":"jangafrica-learning","name":"JangAfrika","url":"https://github.com/jangafrica-learning","avatarUrl":"https://avatars.githubusercontent.com/u/234506767?s=80&v=4","followers":0,"publicRepos":7,"location":"Gunjur","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15","contributions":{"public":1622,"commits":1615,"pullRequests":0,"reviews":0,"issues":0,"repositories":7,"windowFrom":"2025-12-15T12:00:00Z","windowTo":"2026-12-15T12:00:00Z","measuredOn":"2026-12-15"}},
   {"rank":2,"id":"U_kgDOFJXOBw","login":"silkysingz94-oss","name":"Ansu Singhateh","url":"https://github.com/silkysingz94-oss","avatarUrl":"https://avatars.githubusercontent.com/u/345361927?s=80&v=4","followers":0,"publicRepos":132,"location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":886,"commits":784,"pullRequests":0,"reviews":0,"issues":0,"repositories":101,"windowFrom":"2025-12-13T21:00:00Z","windowTo":"2026-12-13T21:00:00Z","measuredOn":"2026-12-13"}},
@@ -172,8 +172,8 @@
   {"rank":163,"id":"MDQ6VXNlcjUyNzcwMTU1","login":"CisseK","name":"Mariam","url":"https://github.com/CisseK","avatarUrl":"https://avatars.githubusercontent.com/u/52770155?s=80&v=4","followers":0,"publicRepos":10,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-04T19:00:00Z","windowTo":"2026-12-04T19:00:00Z","measuredOn":"2026-12-04"}},
   {"rank":164,"id":"U_kgDODk8u6A","login":"sowekalilou3-alt","name":"Kalilu","url":"https://github.com/sowekalilou3-alt","avatarUrl":"https://avatars.githubusercontent.com/u/240070376?s=80&v=4","followers":0,"publicRepos":2,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T07:00:00Z","windowTo":"2026-12-17T07:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "0e1f44f5037073c2",
-"updatedAt": "2026-12-17T09:51:03.452Z",
+"contentHash": "5ceff0c907e7ca55",
+"updatedAt": "2026-12-17T10:29:48.156Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-17T09:51:03.452Z"
+"generatedAt": "2026-12-17T10:29:48.156Z"
 }

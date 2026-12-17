@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 287</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/pqoqubbw"><img src="https://avatars.githubusercontent.com/u/71014515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pqoqubbw"><b>dmytro</b></a><br><sub>&#64;pqoqubbw</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">24</td>
 <td><sub>Hungary, Budapest</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/dretax"><img src="https://avatars.githubusercontent.com/u/1114109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dretax"><b>DreTaX</b></a><br><sub>&#64;dretax</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">91</td>
 <td><sub>Hungary</sub></td>
 </tr>

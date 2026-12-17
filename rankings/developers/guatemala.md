@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1067,7 +1067,7 @@
 | 425 | [Miguel Enrique Alvarez Merlos](https://github.com/Foxy20122012) <sub>&#64;Foxy20122012</sub> | **13** | 83 | <sub>Guatemala</sub> |
 | 426 | [Juan](https://github.com/solaresjuan98) <sub>&#64;solaresjuan98</sub> | **13** | 82 | <sub>Guatemala</sub> |
 | 427 | [Andrea Amaya](https://github.com/andreamalin) <sub>&#64;andreamalin</sub> | **13** | 81 | <sub>Guatemala</sub> |
-| 428 | [Werner García](https://github.com/virlatinus) <sub>&#64;virlatinus</sub> | **13** | 80 | <sub>Guatemala</sub> |
+| 428 | [Werner García](https://github.com/virlatinus) <sub>&#64;virlatinus</sub> | **13** | 81 | <sub>Guatemala</sub> |
 | 429 | [Roberto Figueroa](https://github.com/RobertoFigueroa) <sub>&#64;RobertoFigueroa</sub> | **13** | 78 | <sub>Guatemala</sub> |
 | 430 | [Luis Urbina](https://github.com/virtualmonkey) <sub>&#64;virtualmonkey</sub> | **13** | 76 | <sub>Guatemala</sub> |
 | 431 | [Rolando José Garcia Escobar](https://github.com/rolaescobar) <sub>&#64;rolaescobar</sub> | **13** | 72 | <sub>Guatemala</sub> |

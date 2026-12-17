@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 267</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Mavros-Lykos"><img src="https://avatars.githubusercontent.com/u/87313168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mavros-Lykos"><b>Charaka Hashan</b></a><br><sub>&#64;Mavros-Lykos</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">56</td>
 <td><sub>Veyangoda, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/RavinduRB"><img src="https://avatars.githubusercontent.com/u/167113225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RavinduRB"><b>Ravindu Bandara</b></a><br><sub>&#64;RavinduRB</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">77</td>
 <td><sub>Colombo,Srilanka</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,771 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 1,805 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

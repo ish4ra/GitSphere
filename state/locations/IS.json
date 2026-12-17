@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T03:02:20.848Z",
 "terms": {"count":107,"fingerprint":"107:727d5b93"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Iceland","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:10Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:20.848Z","stats":{"splits":28,"leaves":28,"pages":74}},
+"specIndex": 1,
+"active": {"term":"Iceland","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T10:06:03.686Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":74,"accounts":2574},
-"updatedAt": "2026-11-23T03:02:20.848Z"
+"stats": {"requests":108,"pages":80,"accounts":2845},
+"updatedAt": "2026-12-17T10:06:03.686Z"
 }

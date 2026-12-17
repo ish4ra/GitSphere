@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:b41dd1e1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kenya","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:37.853Z","stats":{"splits":24,"leaves":23,"pages":78}},
+"active": {"term":"Kenya","kind":"users","queue":[{"metric":[18,23],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:37.853Z","stats":{"splits":25,"leaves":23,"pages":83}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":78,"accounts":3002},
+"stats": {"requests":108,"pages":83,"accounts":3252},
 "updatedAt": "2026-11-23T03:03:37.852Z"
 }

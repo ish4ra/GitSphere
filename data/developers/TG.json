@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1300,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":37,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOBkHfUg","login":"bekmarc","name":"K. Marco BEKOUTARE","url":"https://github.com/bekmarc","avatarUrl":"https://avatars.githubusercontent.com/u/104980306?s=80&v=4","followers":380,"publicRepos":124,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":1,"id":"U_kgDOBkHfUg","login":"bekmarc","name":"K. Marco BEKOUTARE","url":"https://github.com/bekmarc","avatarUrl":"https://avatars.githubusercontent.com/u/104980306?s=80&v=4","followers":379,"publicRepos":126,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjc4Mjg1MTM0","login":"mayonorris","name":"Mayo Takémsi Norris KADANGA","url":"https://github.com/mayonorris","avatarUrl":"https://avatars.githubusercontent.com/u/78285134?s=80&v=4","followers":208,"publicRepos":37,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":3,"id":"U_kgDOB1O2jw","login":"IrouKaizen","name":"irouKaizen","url":"https://github.com/IrouKaizen","avatarUrl":"https://avatars.githubusercontent.com/u/122926735?s=80&v=4","followers":197,"publicRepos":116,"location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"MDQ6VXNlcjYxNzk4NTY5","login":"kpidiba","name":"KaizenCoder","url":"https://github.com/kpidiba","avatarUrl":"https://avatars.githubusercontent.com/u/61798569?s=80&v=4","followers":145,"publicRepos":55,"location":"Lomé-Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -746,7 +746,7 @@
   {"rank":737,"id":"MDQ6VXNlcjI5NjQzOTE0","login":"rvwehk","name":"Herve Wotodjo","url":"https://github.com/rvwehk","avatarUrl":"https://avatars.githubusercontent.com/u/29643914?s=80&v=4","followers":0,"publicRepos":26,"location":"Lomé - Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":738,"id":"U_kgDOCJRzCg","login":"felix25-xio","name":"NAKOTY sanwogou","url":"https://github.com/felix25-xio","avatarUrl":"https://avatars.githubusercontent.com/u/143946506?s=80&v=4","followers":0,"publicRepos":25,"location":"Lomé-TOGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":739,"id":"U_kgDOC4u1OQ","login":"kjd-dktech","name":"Kodjo Jean DEGBEVI","url":"https://github.com/kjd-dktech","avatarUrl":"https://avatars.githubusercontent.com/u/193705273?s=80&v=4","followers":0,"publicRepos":25,"location":"Lomé, TOGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":740,"id":"U_kgDOC2bgvQ","login":"AntonyDevPro23","name":"SodahlonAntony","url":"https://github.com/AntonyDevPro23","avatarUrl":"https://avatars.githubusercontent.com/u/191291581?s=80&v=4","followers":0,"publicRepos":24,"location":"Lomé-Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
+  {"rank":740,"id":"U_kgDOC2bgvQ","login":"AntonyDevPro23","name":"SodahlonAntony","url":"https://github.com/AntonyDevPro23","avatarUrl":"https://avatars.githubusercontent.com/u/191291581?s=80&v=4","followers":0,"publicRepos":24,"location":"Lomé-Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":741,"id":"MDQ6VXNlcjM5MjgyNzQ4","login":"coolmec","name":"Jaffar MOUKAILA","url":"https://github.com/coolmec","avatarUrl":"https://avatars.githubusercontent.com/u/39282748?s=80&v=4","followers":0,"publicRepos":24,"location":"Lomé, TOGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":742,"id":"U_kgDOBvM_JA","login":"DavidLegend007","name":"David AMOUZOU GLIKPA","url":"https://github.com/DavidLegend007","avatarUrl":"https://avatars.githubusercontent.com/u/116604708?s=80&v=4","followers":0,"publicRepos":24,"location":"Lomé - TOGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":743,"id":"U_kgDOC1hhRQ","login":"Emmanuel-Prince-T","name":"TAHE Emmanuel","url":"https://github.com/Emmanuel-Prince-T","avatarUrl":"https://avatars.githubusercontent.com/u/190341445?s=80&v=4","followers":0,"publicRepos":24,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODUIwFQ","login":"benoitfiokouna6-png","name":"Benoit FIOKOUNA","url":"https://github.com/benoitfiokouna6-png","avatarUrl":"https://avatars.githubusercontent.com/u/222441493?s=80&v=4","followers":0,"publicRepos":2,"location":"Lomé,Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjYzNDEyNTcy","login":"beriyt","name":"Awo","url":"https://github.com/beriyt","avatarUrl":"https://avatars.githubusercontent.com/u/63412572?s=80&v=4","followers":0,"publicRepos":2,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "b6574cc6b856b44a",
-"updatedAt": "2026-12-17T08:31:17.594Z",
+"contentHash": "ed6aefeada0c724c",
+"updatedAt": "2026-12-17T10:29:48.156Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-17T08:31:17.594Z"
+"generatedAt": "2026-12-17T10:29:48.156Z"
 }

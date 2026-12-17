@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 264</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/MuyleangIng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuyleangIng/MekongTunnel"><b>MuyleangIng/MekongTunnel</b></a><br><sub>Expose localhost to the internet via SSH remote port forwarding. Self-hosted ngrok alternative written in Go. Self-host…</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">7</td>
-<td>Go</td>
+<td><img src="https://github.com/yimankaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yimankaing/react-native-bluetooth-printer"><b>yimankaing/react-native-bluetooth-printer</b></a><br><sub>print text and image from react native</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">17</td>
+<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by TypeScript (22 repositories)</summary>
+<summary><b>17 languages</b> — led by TypeScript (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 22 | ████████ | 1.5k | #14 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
 | Python | 15 | █████▌ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
+| Java | 14 | █████▏ | 1.3k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
 | JavaScript | 13 | ████▊ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
-| Java | 13 | ████▊ | 1.2k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
 | Dart | 6 | ██▏ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
 | Ruby | 4 | █▌ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
 | HTML | 4 | █▌ | 633 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
@@ -749,7 +749,6 @@
 | C# | 1 | ▍ | 76 | #47 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
 | Objective-C | 1 | ▍ | 69 | #55 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
 | Swift | 1 | ▍ | 51 | #77 <a href="https://github.com/cheat2001/eyebreak">cheat2001/eyebreak</a> |
-| Go | 1 | ▍ | 39 | #100 <a href="https://github.com/MuyleangIng/MekongTunnel">MuyleangIng/MekongTunnel</a> |
 
 </details>
 
@@ -758,8 +757,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 39 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

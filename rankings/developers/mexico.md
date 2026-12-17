@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">276</td>
-<td><sub>Mexico City</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/rulpalacios"><img src="https://avatars.githubusercontent.com/u/12384199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rulpalacios"><b>Raúl Palacios</b></a><br><sub>&#64;rulpalacios</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">75</td>
 <td><sub>México</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">276</td>
+<td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/c4arl0s"><img src="https://avatars.githubusercontent.com/u/24994818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4arl0s"><b>Santiago</b></a><br><sub>&#64;c4arl0s</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">228</td>
 <td><sub>México City</sub></td>
 </tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/marcode24"><img src="https://avatars.githubusercontent.com/u/66341675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcode24"><b>Marco Cruz</b></a><br><sub>&#64;marcode24</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">81</td>
-<td><sub>Mexico, City</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/malibb"><img src="https://avatars.githubusercontent.com/u/16376217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malibb"><b>Malinali Becerril Bernal</b></a><br><sub>&#64;malibb</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">109</td>
 <td><sub>CDMX</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/marcode24"><img src="https://avatars.githubusercontent.com/u/66341675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcode24"><b>Marco Cruz</b></a><br><sub>&#64;marcode24</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">81</td>
+<td><sub>Mexico, City</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>

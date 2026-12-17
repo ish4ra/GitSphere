@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,669</b></td>
+<td align="right"><b>22,670</b></td>
 <td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/PetteriAimonen"><img src="https://avatars.githubusercontent.com/u/922265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetteriAimonen"><b>Petteri Aimonen</b></a><br><sub>&#64;PetteriAimonen</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>373</b></td>
 <td align="right">82</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
@@ -627,23 +627,23 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/jonikorpi"><img src="https://avatars.githubusercontent.com/u/621255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonikorpi"><b>Joni Korpi</b></a><br><sub>&#64;jonikorpi</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">45</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode</sub></td>
+<td><a href="https://github.com/anttiviljami"><img src="https://avatars.githubusercontent.com/u/6105650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anttiviljami"><b>Viljami Kuosmanen</b></a><br><sub>&#64;anttiviljami</sub></td>
 <td align="right"><b>349</b></td>
-<td align="right">354</td>
-<td><sub>Jyväskylä, Finland</sub></td>
+<td align="right">151</td>
+<td><sub>Kangasala, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/anttiviljami"><img src="https://avatars.githubusercontent.com/u/6105650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anttiviljami"><b>Viljami Kuosmanen</b></a><br><sub>&#64;anttiviljami</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">151</td>
-<td><sub>Kangasala, Finland</sub></td>
+<td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">354</td>
+<td><sub>Jyväskylä, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/SomeoneToIgnore"><img src="https://avatars.githubusercontent.com/u/2690773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomeoneToIgnore"><b>Kirill Bulatov</b></a><br><sub>&#64;SomeoneToIgnore</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">15</td>
+<td><sub>Turku, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/cniska"><img src="https://avatars.githubusercontent.com/u/1044868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cniska"><b>Christoffer Niska</b></a><br><sub>&#64;cniska</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">139</td>
 <td><sub>Helsinki, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/SomeoneToIgnore"><img src="https://avatars.githubusercontent.com/u/2690773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomeoneToIgnore"><b>Kirill Bulatov</b></a><br><sub>&#64;SomeoneToIgnore</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">15</td>
-<td><sub>Turku, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:f1f1ae27"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"South Korea","kind":"users","queue":[{"metric":[24,29],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:42:51.276Z","stats":{"splits":24,"leaves":23,"pages":76}},
+"active": {"term":"South Korea","kind":"users","queue":[{"metric":[24,29],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:42:51.276Z","stats":{"splits":24,"leaves":23,"pages":82}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":100,"pages":76,"accounts":2815},
+"stats": {"requests":106,"pages":82,"accounts":3115},
 "updatedAt": "2026-11-23T12:42:51.276Z"
 }

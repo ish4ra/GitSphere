@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/byron-villegas"><img src="https://avatars.githubusercontent.com/u/96267011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byron-villegas"><b>Byron Villegas Moya</b></a><br><sub>&#64;byron-villegas</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">37</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/jsanbae"><img src="https://avatars.githubusercontent.com/u/5470429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsanbae"><b>Javier Sánchez Baeza</b></a><br><sub>&#64;jsanbae</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">29</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -955,14 +955,14 @@
 | 313 | [Apuromafo](https://github.com/apuromafo) <sub>&#64;apuromafo</sub> | **66** | 14 | <sub>Chile</sub> |
 | 314 | [Matías Espinoza](https://github.com/KrozT) <sub>&#64;KrozT</sub> | **66** | 9 | <sub>Santiago, Chile</sub> |
 | 315 | [Rafael Méndez Pacheco](https://github.com/bm0x) <sub>&#64;bm0x</sub> | **65** | 287 | <sub>Los Ángeles, Bio-Bio, Chile</sub> |
-| 316 | [Juan Latorre](https://github.com/juanlatorre) <sub>&#64;juanlatorre</sub> | **65** | 98 | <sub>Valdivia, Chile</sub> |
-| 317 | [Jose Salomon Contreras](https://github.com/jovicon) <sub>&#64;jovicon</sub> | **65** | 96 | <sub>Santiago de Chile</sub> |
-| 318 | [Raimundo Herrera](https://github.com/rjherrera) <sub>&#64;rjherrera</sub> | **65** | 49 | <sub>Santiago, Chile</sub> |
-| 319 | [Drak](https://github.com/cyber-drak) <sub>&#64;cyber-drak</sub> | **65** | 45 | <sub>Chile</sub> |
-| 320 | [Diego Andai](https://github.com/DiegoAndai) <sub>&#64;DiegoAndai</sub> | **65** | 33 | <sub>Santiago, Chile</sub> |
-| 321 | [Ignacio Solar](https://github.com/solarc3) <sub>&#64;solarc3</sub> | **65** | 21 | <sub>Santiago, Chile</sub> |
-| 322 | [Rodrigo Peña](https://github.com/rodrigopv) <sub>&#64;rodrigopv</sub> | **65** | 18 | <sub>Santiago, Chile</sub> |
-| 323 | [Gilberto La Rosa](https://github.com/gilbertoxdev) <sub>&#64;gilbertoxdev</sub> | **65** | 4 | <sub>Chile</sub> |
+| 316 | [Jose Salomon Contreras](https://github.com/jovicon) <sub>&#64;jovicon</sub> | **65** | 96 | <sub>Santiago de Chile</sub> |
+| 317 | [Raimundo Herrera](https://github.com/rjherrera) <sub>&#64;rjherrera</sub> | **65** | 49 | <sub>Santiago, Chile</sub> |
+| 318 | [Drak](https://github.com/cyber-drak) <sub>&#64;cyber-drak</sub> | **65** | 45 | <sub>Chile</sub> |
+| 319 | [Diego Andai](https://github.com/DiegoAndai) <sub>&#64;DiegoAndai</sub> | **65** | 33 | <sub>Santiago, Chile</sub> |
+| 320 | [Ignacio Solar](https://github.com/solarc3) <sub>&#64;solarc3</sub> | **65** | 21 | <sub>Santiago, Chile</sub> |
+| 321 | [Rodrigo Peña](https://github.com/rodrigopv) <sub>&#64;rodrigopv</sub> | **65** | 18 | <sub>Santiago, Chile</sub> |
+| 322 | [Gilberto La Rosa](https://github.com/gilbertoxdev) <sub>&#64;gilbertoxdev</sub> | **65** | 4 | <sub>Chile</sub> |
+| 323 | [Juan Latorre](https://github.com/juanlatorre) <sub>&#64;juanlatorre</sub> | **64** | 98 | <sub>Valdivia, Chile</sub> |
 | 324 | [Fabian Ramirez](https://github.com/dokshor) <sub>&#64;dokshor</sub> | **64** | 73 | <sub>Temuco, Chile</sub> |
 | 325 | [Diego Alvarez S.](https://github.com/dialvarezs) <sub>&#64;dialvarezs</sub> | **64** | 51 | <sub>Punta Arenas, Chile</sub> |
 | 326 | [Marcelo Fuentes](https://github.com/mfuentesg) <sub>&#64;mfuentesg</sub> | **64** | 46 | <sub>Chile</sub> |

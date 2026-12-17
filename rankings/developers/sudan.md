@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">3</td>
 <td><sub>Spanish + Eng ノ mcyt/ DW / jjk /roblox ⠀ ⠀⠀⠀ ⠀⠀…</sub></td>
 </tr>
@@ -1453,11 +1453,11 @@
 | 795 | [Mohamed Mustafa](https://github.com/Alhigzi) <sub>&#64;Alhigzi</sub> | **0** | 20 | <sub>Sudan</sub> |
 | 796 | [mohammed&#95;ali](https://github.com/Xmood96) <sub>&#64;Xmood96</sub> | **0** | 20 | <sub>sudan</sub> |
 | 797 | [Ahmed Ali](https://github.com/Ahmed-Hinsoo) <sub>&#64;Ahmed-Hinsoo</sub> | **0** | 19 | <sub>Sudan</sub> |
-| 798 | [Gabril Ahmed](https://github.com/Gabril-Pro) <sub>&#64;Gabril-Pro</sub> | **0** | 19 | <sub>sudan</sub> |
-| 799 | [gasimyahia](https://github.com/gasimyahia) <sub>&#64;gasimyahia</sub> | **0** | 19 | <sub>Sudan - Khratoum</sub> |
-| 800 | [AYMEN.](https://github.com/itsaymendevs) <sub>&#64;itsaymendevs</sub> | **0** | 19 | <sub>Khartoum, Sudan</sub> |
-| 801 | [Waleed Ibrahim](https://github.com/Waleed-Ibrahim14) <sub>&#64;Waleed-Ibrahim14</sub> | **0** | 19 | <sub>sudan</sub> |
-| 802 | [ahmed jamal](https://github.com/ahmedjamal007) <sub>&#64;ahmedjamal007</sub> | **0** | 18 | <sub>sudan</sub> |
+| 798 | [ahmed jamal](https://github.com/ahmedjamal007) <sub>&#64;ahmedjamal007</sub> | **0** | 19 | <sub>sudan</sub> |
+| 799 | [Gabril Ahmed](https://github.com/Gabril-Pro) <sub>&#64;Gabril-Pro</sub> | **0** | 19 | <sub>sudan</sub> |
+| 800 | [gasimyahia](https://github.com/gasimyahia) <sub>&#64;gasimyahia</sub> | **0** | 19 | <sub>Sudan - Khratoum</sub> |
+| 801 | [AYMEN.](https://github.com/itsaymendevs) <sub>&#64;itsaymendevs</sub> | **0** | 19 | <sub>Khartoum, Sudan</sub> |
+| 802 | [Waleed Ibrahim](https://github.com/Waleed-Ibrahim14) <sub>&#64;Waleed-Ibrahim14</sub> | **0** | 19 | <sub>sudan</sub> |
 | 803 | [idrisahmed1998](https://github.com/idrisahmed1998) <sub>&#64;idrisahmed1998</sub> | **0** | 18 | <sub>Sudan &lt; Khartoum</sub> |
 | 804 | [waleed](https://github.com/waleedmohammedsaeed) <sub>&#64;waleedmohammedsaeed</sub> | **0** | 18 | <sub>khartoum-sudan</sub> |
 | 805 | [Altayeb Yousif](https://github.com/Altayeb1422) <sub>&#64;Altayeb1422</sub> | **0** | 17 | <sub>Khartoum, Sudan</sub> |

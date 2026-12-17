@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/ZeroIQs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroIQs/Zerohub"><b>ZeroIQs/Zerohub</b></a></td>
 <td align="right"><b>70</b></td>
 <td align="right">1</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/super-roomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/super-roomi/Dyno-Music"><b>super-roomi/Dyno-Music</b></a><br><sub>A Playwright script that scrapes the dab.yeet.su music site. The purpose of the app is to allow the user to automate th…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/taxiOnline"><b>muhammedessa/taxiOnline</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">27</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/python-tiktok-Report"><b>raf-4/python-tiktok-Report</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Ledear-Hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ledear-Hacker/Spy-Eagle"><b>Ledear-Hacker/Spy-Eagle</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Top10REMOTEACCES"><b>Ha3MrX/Top10REMOTEACCES</b></a><br><sub>Top10REMOTEACCES FOR KALI LINUX 2018.1 Windows+Android</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/laravel-6-7-8"><b>muhammedessa/laravel-6-7-8</b></a></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/abdulbasit-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard"><b>abdulbasit-dev/laravel-windmill-dashboard</b></a><br><sub>Ready Laravel Admin Dashboard with Windmill Template</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">3</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/YaseenAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YaseenAbdullah/coronavirus"><b>YaseenAbdullah/coronavirus</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mohammedkmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammedkmo/OpenTable"><b>mohammedkmo/OpenTable</b></a><br><sub>A clean, fast SQL editor for the desktop. PostgreSQL, MySQL/MariaDB and SQLite — locally or through an SSH tunnel.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/nuvio-plugins"><b>mo7AmMeD64/nuvio-plugins</b></a><br><sub>Plugins For Nuvio</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/python_hacks"><b>muhammedessa/python&#95;hacks</b></a><br><sub>scapy python</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/MhdAljuboori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MhdAljuboori/AnimatorPinegrowPlugin"><b>MhdAljuboori/AnimatorPinegrowPlugin</b></a><br><sub>Animator plugin brings animation to Pinegrow</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/su0f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su0f/iOS-Wireless-Scanner-API"><b>su0f/iOS-Wireless-Scanner-API</b></a><br><sub>A simplification of low level api of telephony in a cute singleton &#42;&#42; Only for jailbroken devices &#42;&#42;</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/OneAboveAll1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneAboveAll1964/ft-app"><b>OneAboveAll1964/ft-app</b></a></td>
-<td align="right"><b>29</b></td>
-<td align="right">19</td>
-<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -734,14 +734,14 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 22 | ████████ | 5.4k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
 | TypeScript | 14 | █████▏ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
-| JavaScript | 8 | ██▉ | 453 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
+| JavaScript | 9 | ███▎ | 488 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
 | Shell | 7 | ██▌ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
 | PHP | 6 | ██▏ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | Dart | 6 | ██▏ | 864 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
-| No language detected | 6 | ██▏ | 560 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| No language detected | 6 | ██▏ | 561 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | C# | 5 | █▉ | 922 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | C++ | 4 | █▌ | 400 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 4 | █▌ | 308 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| Kotlin | 3 | █▏ | 279 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 3 | █▏ | 208 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Objective-C | 2 | ▊ | 738 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
@@ -749,11 +749,11 @@
 | Svelte | 2 | ▊ | 110 | #42 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
-| PowerShell | 1 | ▍ | 70 | #46 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
+| PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Hack | 1 | ▍ | 48 | #68 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | HTML | 1 | ▍ | 37 | #79 <a href="https://github.com/DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS">DevAloshe/BlockChain-Based-Document-Ver…</a> |
 | Go | 1 | ▍ | 36 | #82 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
-| Blade | 1 | ▍ | 32 | #93 <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard">abdulbasit-dev/laravel-windmill-dashboa…</a> |
+| Blade | 1 | ▍ | 32 | #94 <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard">abdulbasit-dev/laravel-windmill-dashboa…</a> |
 
 </details>
 
@@ -762,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 29 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

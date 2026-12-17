@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -783,8 +783,8 @@
 | 149 | [Jasmina Shonazmi](https://github.com/Jas-mine19) <sub>&#64;Jas-mine19</sub> | **12** | 26 | <sub>Dushanbe,Tajikistan</sub> |
 | 150 | [Muzaffar Nazarkhudoev](https://github.com/mnazarkhudoev) <sub>&#64;mnazarkhudoev</sub> | **12** | 23 | <sub>Dushanbe, Tajikistan</sub> |
 | 151 | [Mahmud Sharipov](https://github.com/mahmud-sharipov) <sub>&#64;mahmud-sharipov</sub> | **12** | 22 | <sub>Tajikistan</sub> |
-| 152 | [MuhammadsolehNusratzoda](https://github.com/MuhammadsolehNusratzoda) <sub>&#64;MuhammadsolehNusratzoda</sub> | **12** | 13 | <sub>Tajikistan , Dushanbe, Fayzabad…</sub> |
-| 153 | [Asad](https://github.com/asadbr) <sub>&#64;asadbr</sub> | **12** | 12 | <sub>Tajikistan</sub> |
+| 152 | [Asad](https://github.com/asadbr) <sub>&#64;asadbr</sub> | **12** | 12 | <sub>Tajikistan</sub> |
+| 153 | [MuhammadsolehNusratzoda](https://github.com/MuhammadsolehNusratzoda) <sub>&#64;MuhammadsolehNusratzoda</sub> | **12** | 12 | <sub>Tajikistan , Dushanbe, Fayzabad…</sub> |
 | 154 | [Muhammad](https://github.com/dvmuhammad) <sub>&#64;dvmuhammad</sub> | **12** | 11 | <sub>Tajikistan</sub> |
 | 155 | [Nosiri Khusrav](https://github.com/khusravkhon) <sub>&#64;khusravkhon</sub> | **12** | 8 | <sub>Tadjikistan, Khujand</sub> |
 | 156 | [Jamoliddin](https://github.com/JamolHojahon) <sub>&#64;JamolHojahon</sub> | **12** | 5 | <sub>Tajikistan, Dushanbe</sub> |

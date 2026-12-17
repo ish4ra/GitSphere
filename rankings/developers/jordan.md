@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/nancyalaswad90"><img src="https://avatars.githubusercontent.com/u/36210723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nancyalaswad90"><b>Ms. Nancy Al Aswad</b></a><br><sub>&#64;nancyalaswad90</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">156</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefinetlyNotAI"><b>Shahm Najeeb</b></a><br><sub>&#64;DefinetlyNotAI</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">53</td>
-<td><sub>Jordan, Amman</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/Ahmad-Sawalqeh"><img src="https://avatars.githubusercontent.com/u/53290785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmad-Sawalqeh"><b>Ahmad Sawalqeh</b></a><br><sub>&#64;Ahmad-Sawalqeh</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">111</td>
 <td><sub>Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefinetlyNotAI"><b>Shahm Najeeb</b></a><br><sub>&#64;DefinetlyNotAI</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">53</td>
+<td><sub>Jordan, Amman</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -570,45 +570,45 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">65</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/VoidReg"><img src="https://avatars.githubusercontent.com/u/141011344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VoidReg"><b>VoidReg</b></a><br><sub>&#64;VoidReg</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">25</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/talalus"><img src="https://avatars.githubusercontent.com/u/3689740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talalus"><b>Talal Suhail</b></a><br><sub>&#64;talalus</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">21</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Abusalah0"><img src="https://avatars.githubusercontent.com/u/59089096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abusalah0"><b>Abdelrahman Salah</b></a><br><sub>&#64;Abusalah0</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">27</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/MohammadMakhoul"><img src="https://avatars.githubusercontent.com/u/236531689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadMakhoul"><b>Mohammad Makhoul</b></a><br><sub>&#64;MohammadMakhoul</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">10</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/hsen-dev"><img src="https://avatars.githubusercontent.com/u/838769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsen-dev"><b>Ria</b></a><br><sub>&#64;hsen-dev</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">0</td>
 <td><sub>ir</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">65</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,691 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,724 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

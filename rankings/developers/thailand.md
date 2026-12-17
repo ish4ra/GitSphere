@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 262</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 265</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,021</b></td>
+<td align="right"><b>3,024</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/myugan"><img src="https://avatars.githubusercontent.com/u/20453528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myugan"><b>Muhammad Yuga N.</b></a><br><sub>&#64;myugan</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">43</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -409,31 +409,31 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">21</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/NRTnarathip"><img src="https://avatars.githubusercontent.com/u/61742272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NRTnarathip"><b>NRTnarathip</b></a><br><sub>&#64;NRTnarathip</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">51</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><a href="https://github.com/B12Plan"><img src="https://avatars.githubusercontent.com/u/161447350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B12Plan"><b>Krungtep</b></a><br><sub>&#64;B12Plan</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">16</td>
-<td><sub>Bangkok</sub></td>
+<td align="right">57</td>
+<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">21</td>
+<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><b>Khaled</b></a><br><sub>&#64;c6feeef2c20750e87212949bb8362b73</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">205</td>
 <td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/B12Plan"><img src="https://avatars.githubusercontent.com/u/161447350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B12Plan"><b>Krungtep</b></a><br><sub>&#64;B12Plan</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">16</td>
+<td><sub>Bangkok</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">1,141</td>
-<td><sub>Chiang Mai</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/tee4cute"><img src="https://avatars.githubusercontent.com/u/4979546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tee4cute"><b>Natthaphong Ruengpanyawut</b></a><br><sub>&#64;tee4cute</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">3</td>
 <td><sub>BKK, TH.</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">1,143</td>
+<td><sub>Chiang Mai</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -1671,7 +1671,7 @@
 | Bangkok Thailand | 20 | ▍ | #15 <a href="https://github.com/ohmiler">&#64;ohmiler</a> |
 | Phuket | 16 | ▎ | #2 <a href="https://github.com/chatman-media">&#64;chatman-media</a> |
 | Nonthaburi | 7 | ▏ | #138 <a href="https://github.com/ratiw">&#64;ratiw</a> |
-| BKK | 5 | ▏ | #63 <a href="https://github.com/tee4cute">&#64;tee4cute</a> |
+| BKK | 5 | ▏ | #62 <a href="https://github.com/tee4cute">&#64;tee4cute</a> |
 | Pathum Thani | 5 | ▏ | #97 <a href="https://github.com/CSaratakij">&#64;CSaratakij</a> |
 | Nakhon Ratchasima | 3 | ▏ | #37 <a href="https://github.com/chanwit">&#64;chanwit</a> |
 | Ratchaburi | 3 | ▏ | #229 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |

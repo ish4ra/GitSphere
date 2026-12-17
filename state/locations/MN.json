@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:80a2b438"},
 "termIndex": 0,
 "specIndex": 1,
-"active": null,
+"active": {"term":"Mongolia","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T10:12:30.072Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":73,"accounts":2500},
+"stats": {"requests":108,"pages":79,"accounts":2800},
 "updatedAt": "2026-12-17T07:28:45.489Z"
 }

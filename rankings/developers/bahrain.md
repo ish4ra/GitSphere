@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 272</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Zain Mayoof](https://github.com/ZainMayoof) <sub>&#64;ZainMayoof</sub> | **11** | 19 | <sub>Bahrain</sub> |
 | 102 | [Abdulla Madan](https://github.com/Amadan04) <sub>&#64;Amadan04</sub> | **11** | 16 | <sub>Bahrain</sub> |
-| 103 | [Nayef](https://github.com/coronas2k) <sub>&#64;coronas2k</sub> | **11** | 13 | <sub>Bahrain</sub> |
+| 103 | [Nayef](https://github.com/coronas2k) <sub>&#64;coronas2k</sub> | **11** | 14 | <sub>Bahrain</sub> |
 | 104 | [Mohamed Redha Abdulla](https://github.com/mohaabdulla) <sub>&#64;mohaabdulla</sub> | **11** | 9 | <sub>Bahrain</sub> |
 | 105 | [Najim](https://github.com/NajimAlfutini) <sub>&#64;NajimAlfutini</sub> | **11** | 9 | <sub>Bahrain</sub> |
 | 106 | [Jaffar Abdulameer Jaffar Zaid](https://github.com/jaffarzaid) <sub>&#64;jaffarzaid</sub> | **11** | 7 | <sub>Bahrain</sub> |

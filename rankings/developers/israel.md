@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/borisf"><img src="https://avatars.githubusercontent.com/u/747680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borisf"><b>Boris Farber</b></a><br><sub>&#64;borisf</sub></td>
+<td><a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoodini"><b>Yuval Avidani</b></a><br><sub>&#64;hoodini</sub></td>
 <td align="right"><b>349</b></td>
-<td align="right">5</td>
-<td><sub>Tel Aviv, Israel</sub></td>
+<td align="right">145</td>
+<td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoodini"><b>Yuval Avidani</b></a><br><sub>&#64;hoodini</sub></td>
+<td><a href="https://github.com/borisf"><img src="https://avatars.githubusercontent.com/u/747680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borisf"><b>Boris Farber</b></a><br><sub>&#64;borisf</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">144</td>
-<td><sub>Israel</sub></td>
+<td align="right">5</td>
+<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/chavi362"><img src="https://avatars.githubusercontent.com/u/140444217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chavi362"><b>chavi362</b></a><br><sub>&#64;chavi362</sub></td>
+<td><a href="https://github.com/yuval-alaluf"><img src="https://avatars.githubusercontent.com/u/37438467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuval-alaluf"><b>yuval-alaluf</b></a><br><sub>&#64;yuval-alaluf</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">48</td>
+<td align="right">7</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/yuval-alaluf"><img src="https://avatars.githubusercontent.com/u/37438467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuval-alaluf"><b>yuval-alaluf</b></a><br><sub>&#64;yuval-alaluf</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/chavi362"><img src="https://avatars.githubusercontent.com/u/140444217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chavi362"><b>chavi362</b></a><br><sub>&#64;chavi362</sub></td>
+<td align="right"><b>327</b></td>
+<td align="right">48</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -459,21 +459,21 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">104</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ealush"><b>Evyatar Alush</b></a><br><sub>&#64;ealush</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">77</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>

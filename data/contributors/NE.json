@@ -5,7 +5,7 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":527,"measuredAccounts":292,"measurementBacklog":235,"window":{"from":"2025-12-14T00:00:00Z","to":"2026-12-14T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":41,"terms":65,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":527,"measuredAccounts":296,"measurementBacklog":231,"window":{"from":"2025-12-14T00:00:00Z","to":"2026-12-14T00:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":41,"terms":65,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCLaU1Q","login":"Yacine-ai-tech","name":"Seybou Siddo Yacine","url":"https://github.com/Yacine-ai-tech","avatarUrl":"https://avatars.githubusercontent.com/u/146183381?s=80&v=4","followers":5,"publicRepos":61,"location":"Niamey, Niger","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-14","contributions":{"public":7044,"commits":6180,"pullRequests":498,"reviews":42,"issues":288,"repositories":24,"windowFrom":"2025-12-14T00:00:00Z","windowTo":"2026-12-14T00:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"U_kgDOC5SXgg","login":"akaletekoffilevis","name":"akaletekoffilevis","url":"https://github.com/akaletekoffilevis","avatarUrl":"https://avatars.githubusercontent.com/u/194287490?s=80&v=4","followers":62,"publicRepos":81,"location":"Niger / Niamey","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-13","contributions":{"public":2100,"commits":1884,"pullRequests":115,"reviews":3,"issues":15,"repositories":80,"windowFrom":"2025-12-13T22:00:00Z","windowTo":"2026-12-13T22:00:00Z","measuredOn":"2026-12-13"}},
@@ -187,8 +187,8 @@
   {"rank":178,"id":"U_kgDOCOfWcg","login":"Iroroko","name":"Mahamadou","url":"https://github.com/Iroroko","avatarUrl":"https://avatars.githubusercontent.com/u/149411442?s=80&v=4","followers":0,"publicRepos":2,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T09:00:00Z","windowTo":"2026-12-17T09:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":179,"id":"U_kgDOB36pAQ","login":"Marc875-ui","name":"Marc Rolland Ngoupeyi","url":"https://github.com/Marc875-ui","avatarUrl":"https://avatars.githubusercontent.com/u/125741313?s=80&v=4","followers":0,"publicRepos":2,"location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T09:00:00Z","windowTo":"2026-12-17T09:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "aeb7d5c3f041c7d5",
-"updatedAt": "2026-12-17T09:51:03.452Z",
+"contentHash": "3128ec3c9c599cbe",
+"updatedAt": "2026-12-17T10:29:48.156Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-17T09:51:03.452Z"
+"generatedAt": "2026-12-17T10:29:48.156Z"
 }
