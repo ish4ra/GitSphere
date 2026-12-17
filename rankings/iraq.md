@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 650</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 893</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 161</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/is-L7N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/is-L7N/SignerPy"><b>is-L7N/SignerPy</b></a><br><sub>easy library to generate x-argus x-ladon x-gorgen x-khronos and params for tiktok</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Mhamad6000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mhamad6000/retroui-svelte"><b>Mhamad6000/retroui-svelte</b></a><br><sub>A retro-styled UI component library for Svelte applications.</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">4</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">4</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/humannames"><b>FinNLP/humannames</b></a><br><sub>📦 A list, huge one (~200K) of human male/female first/last names.</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/Ledear-Hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ledear-Hacker/LEDEAR_HACKING"><b>Ledear-Hacker/LEDEAR&#95;HACKING</b></a></td>
 <td align="right"><b>63</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/routersploit"><b>Ha3MrX/routersploit</b></a><br><sub>A router Sploit is the core of anyone&#39;s internet experience, but sadly most people don&#39;t spend much time setting up thi…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/sydney-ai"><b>PawanOsman/sydney-ai</b></a><br><sub>NodeJS Client for the new Bing AI ChatBot (Sydney GPT4)</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/humannames"><b>FinNLP/humannames</b></a><br><sub>📦 A list, huge one (~200K) of human male/female first/last names.</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">10</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -535,192 +535,192 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/pageton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageton/tui-design-skill"><b>pageton/tui-design-skill</b></a><br><sub>Production-grade AI skill for designing and building polished terminal UIs — Bubble Tea, Textual, Ratatui, and Ink. Wor…</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Authorization-Nuclei-Templates"><b>Lu3ky13/Authorization-Nuclei-Templates</b></a><br><sub>Authorization-Nuclei-Templates</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/Dart-language-projects"><b>muhammedessa/Dart-language-projects</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">45</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/omer73364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer73364/lazy-load-list"><b>omer73364/lazy-load-list</b></a><br><sub>Lazy Load List is a lightweight web package that loads items in lazy way..</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/coupon-uikit"><b>devmuaz/coupon-uikit</b></a><br><sub>A simple package that provides you with some widgets and cutom clippers which implements the shape of a coupon card.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/MA24th.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MA24th/WiFiHunter"><b>MA24th/WiFiHunter</b></a><br><sub>The WiFi Penetration Toolkit</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/omer73364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer73364/uTube"><b>omer73364/uTube</b></a><br><sub>Download videos, playlists and audios from YouTube, Instagram, Facebook and X (Twitter)</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/HussainDerry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HussainDerry/secure-preferences"><b>HussainDerry/secure-preferences</b></a><br><sub>A library that provides an encrypted version of the Android shared preferences.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/the-braveknight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-braveknight/Lenovo-Y520-macOS"><b>the-braveknight/Lenovo-Y520-macOS</b></a><br><sub>Set of tools, scripts &amp; patches to install macOS on Lenovo Legion Y520/Y720 (Kaby Lake) machines.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/somarkn99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somarkn99/laravel-telegram-gateway"><b>somarkn99/laravel-telegram-gateway</b></a><br><sub>A Laravel package to send verification codes via Telegram using the Telegram Gateway API. Easily integrate Telegram-bas…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/UE-Dumper"><b>McDaived/UE-Dumper</b></a><br><sub>A Windows tool that extracts Unreal Engine game data from a running process and generates a full C++ SDK — class hierar…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/taxiOnline"><b>muhammedessa/taxiOnline</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">27</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/python-tiktok-Report"><b>raf-4/python-tiktok-Report</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Ledear-Hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ledear-Hacker/Spy-Eagle"><b>Ledear-Hacker/Spy-Eagle</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Top10REMOTEACCES"><b>Ha3MrX/Top10REMOTEACCES</b></a><br><sub>Top10REMOTEACCES FOR KALI LINUX 2018.1 Windows+Android</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/laravel-6-7-8"><b>muhammedessa/laravel-6-7-8</b></a></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/abdulbasit-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard"><b>abdulbasit-dev/laravel-windmill-dashboard</b></a><br><sub>Ready Laravel Admin Dashboard with Windmill Template</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">3</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
+<td><img src="https://github.com/YaseenAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YaseenAbdullah/coronavirus"><b>YaseenAbdullah/coronavirus</b></a></td>
+<td align="right"><b>31</b></td>
+<td align="right">13</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/mohammedkmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammedkmo/OpenTable"><b>mohammedkmo/OpenTable</b></a><br><sub>A clean, fast SQL editor for the desktop. PostgreSQL, MySQL/MariaDB and SQLite — locally or through an SSH tunnel.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/nuvio-plugins"><b>mo7AmMeD64/nuvio-plugins</b></a><br><sub>Plugins For Nuvio</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/python_hacks"><b>muhammedessa/python&#95;hacks</b></a><br><sub>scapy python</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/MhdAljuboori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MhdAljuboori/AnimatorPinegrowPlugin"><b>MhdAljuboori/AnimatorPinegrowPlugin</b></a><br><sub>Animator plugin brings animation to Pinegrow</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/su0f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su0f/iOS-Wireless-Scanner-API"><b>su0f/iOS-Wireless-Scanner-API</b></a><br><sub>A simplification of low level api of telephony in a cute singleton &#42;&#42; Only for jailbroken devices &#42;&#42;</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/OneAboveAll1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneAboveAll1964/ft-app"><b>OneAboveAll1964/ft-app</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">19</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Aziz-AXG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aziz-AXG/Aziz-AXG"><b>Aziz-AXG/Aziz-AXG</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
+<td><img src="https://github.com/arivan-amin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arivan-amin/maya-cbs-microservices"><b>arivan-amin/maya-cbs-microservices</b></a><br><sub>Modern microservices backend, built with Java 25 and Spring Boot 4. Designed using Clean Architecture, SOLID principles…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">7</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Unauthorized-Access-to-Metadata-and-User-Data-like-CTF"><b>Lu3ky13/Unauthorized-Access-to-Metadata-and-User-Data-like-CTF</b></a><br><sub>Unauthorized Access to Metadata and User Data like CTF</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/the-braveknight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-braveknight/Lenovo-X50-macOS"><b>the-braveknight/Lenovo-X50-macOS</b></a><br><sub>Set of tools, scripts &amp; patches to install macOS on Lenovo Haswell machines</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">15</td>
-<td>Makefile</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/HayderHatem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HayderHatem/filament-excel-import"><b>HayderHatem/filament-excel-import</b></a><br><sub>A powerful Excel import extension for Filament PHP v3 that enables importing data from various Excel file formats with…</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">14</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/react-vue-turborepo-starter"><b>munafio/react-vue-turborepo-starter</b></a><br><sub>Turborepo starter with React (Next.js), Vue (Nuxt.js), tailwindCSS, and TypeScript</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (22 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 22 | ████████ | 5.4k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
-| TypeScript | 14 | █████▏ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
-| JavaScript | 9 | ███▎ | 479 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
-| PHP | 7 | ██▌ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
-| Shell | 7 | ██▌ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
-| No language detected | 7 | ██▌ | 589 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
-| C# | 5 | █▉ | 922 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
-| Dart | 5 | █▉ | 833 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
-| C++ | 4 | █▌ | 400 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 4 | █▌ | 308 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Java | 3 | █▏ | 206 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Python | 23 | ████████ | 5.4k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
+| TypeScript | 14 | ████▉ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
+| JavaScript | 8 | ██▊ | 453 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
+| Shell | 7 | ██▍ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
+| No language detected | 7 | ██▍ | 589 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| PHP | 6 | ██▏ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
+| Dart | 6 | ██▏ | 864 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
+| C# | 5 | █▊ | 922 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
+| C++ | 4 | █▍ | 400 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| Kotlin | 4 | █▍ | 308 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| Java | 4 | █▍ | 236 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Objective-C | 2 | ▊ | 738 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Swift | 2 | ▊ | 262 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
-| Svelte | 1 | ▍ | 75 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
+| Svelte | 1 | ▍ | 75 | #42 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #46 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Hack | 1 | ▍ | 48 | #68 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
-| Blade | 1 | ▍ | 32 | #89 <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard">abdulbasit-dev/laravel-windmill-dashboa…</a> |
-| Makefile | 1 | ▍ | 27 | #98 <a href="https://github.com/the-braveknight/Lenovo-X50-macOS">the-braveknight/Lenovo-X50-macOS</a> |
+| Blade | 1 | ▍ | 32 | #90 <a href="https://github.com/abdulbasit-dev/laravel-windmill-dashboard">abdulbasit-dev/laravel-windmill-dashboa…</a> |
 
 </details>
 
@@ -761,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 27 stars; 150 attributed candidates are tracked.
-- 109 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 28 stars; 150 attributed candidates are tracked.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

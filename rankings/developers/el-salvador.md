@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/huytd"><img src="https://avatars.githubusercontent.com/u/613943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huytd"><b>Huy</b></a><br><sub>&#64;huytd</sub></td>
-<td align="right"><b>1,888</b></td>
+<td align="right"><b>1,887</b></td>
 <td align="right">443</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sosedoff"><img src="https://avatars.githubusercontent.com/u/71051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sosedoff"><b>Dan Sosedoff</b></a><br><sub>&#64;sosedoff</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">160</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/dgerardoflores"><img src="https://avatars.githubusercontent.com/u/30551778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgerardoflores"><b>Gerardo Flores</b></a><br><sub>&#64;dgerardoflores</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">10</td>
+<td align="right"><b>129</b></td>
+<td align="right">11</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Anonymous-Roys"><img src="https://avatars.githubusercontent.com/u/123913432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anonymous-Roys"><b>Arhin David Kwabena</b></a><br><sub>&#64;Anonymous-Roys</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">98</td>
 <td><sub>Virginia, US</sub></td>
 </tr>
@@ -737,9 +737,9 @@
 | 103 | [William Amaya](https://github.com/williamprogramer) <sub>&#64;williamprogramer</sub> | **44** | 6 | <sub>El Salvador</sub> |
 | 104 | [Jianrong Yu](https://github.com/YuJianrong) <sub>&#64;YuJianrong</sub> | **44** | 0 | <sub>San Francisco, US</sub> |
 | 105 | [Robert](https://github.com/Elixir-Software-Developer) <sub>&#64;Elixir-Software-Developer</sub> | **43** | 24 | <sub>San Salvador, El Salvador</sub> |
-| 106 | [Eliseo Arévalo](https://github.com/eliseo-arevalo) <sub>&#64;eliseo-arevalo</sub> | **42** | 71 | <sub>San Salvador, El Salvador</sub> |
-| 107 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **42** | 42 | <sub>El Salvador</sub> |
-| 108 | [Jaime Mejía](https://github.com/jaimemejia) <sub>&#64;jaimemejia</sub> | **42** | 6 | <sub>El Salvador</sub> |
+| 106 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **42** | 42 | <sub>El Salvador</sub> |
+| 107 | [Jaime Mejía](https://github.com/jaimemejia) <sub>&#64;jaimemejia</sub> | **42** | 6 | <sub>El Salvador</sub> |
+| 108 | [Eliseo Arévalo](https://github.com/eliseo-arevalo) <sub>&#64;eliseo-arevalo</sub> | **41** | 71 | <sub>San Salvador, El Salvador</sub> |
 | 109 | [Mark Seaborn](https://github.com/mseaborn) <sub>&#64;mseaborn</sub> | **41** | 0 | <sub>California, US</sub> |
 | 110 | [Alejandro Avalos](https://github.com/Avalojandro) <sub>&#64;Avalojandro</sub> | **40** | 60 | <sub>El Salvador</sub> |
 | 111 | [Irvin Sandoval](https://github.com/Irvandoval) <sub>&#64;Irvandoval</sub> | **40** | 44 | <sub>Soyapango, El Salvador</sub> |

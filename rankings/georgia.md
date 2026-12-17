@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 147</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 516</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/db-ui"><b>n7olkachev/db-ui</b></a><br><sub>simple database management UI</sub></td>
-<td align="right"><b>199</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/swift-pretextkit"><b>tornikegomareli/swift-pretextkit</b></a><br><sub>Swift port of chenglou/pretext, arithmetic text measurement for Apple platforms</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">10</td>
 <td>Swift</td>
 </tr>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 188 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 187 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

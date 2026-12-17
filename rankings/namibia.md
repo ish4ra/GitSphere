@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/longsizhuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/longsizhuo/openInvest"><b>longsizhuo/openInvest</b></a><br><sub>Research-grade investment decision engine for AI agents: isolated multi-agent committee, auditable verdicts, backtests…</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 219 | #18 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
 | TypeScript | 16 | ██████▊ | 220 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 13 | █████▌ | 577 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Python | 13 | █████▌ | 578 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 12 | █████ | 92 | #37 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 9 | ███▊ | 240 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███▍ | 102 | #13 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |

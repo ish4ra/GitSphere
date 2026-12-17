@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 629</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 830</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/angkorgit"><b>cheat2001/angkorgit</b></a><br><sub>Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">30</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/mrrhak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrhak/icons_launcher"><b>mrrhak/icons&#95;launcher</b></a><br><sub>Icons Launcher - A command-line tool that simplifies the task of updating your Flutter app&#39;s launcher icon. Full flexib…</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">16</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/angkorgit"><b>cheat2001/angkorgit</b></a><br><sub>Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">29</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/calledarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calledarian/airdrums"><b>calledarian/airdrums</b></a></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/eyebreak"><b>cheat2001/eyebreak</b></a><br><sub>A minimalistic, distraction-free macOS app that helps reduce digital eye strain by following the scientifically-backed…</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">7</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/asurraa-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asurraa-labs/react-vite2-ts-antd"><b>asurraa-labs/react-vite2-ts-antd</b></a><br><sub>Minimal React TypeScript with Vite 2 and Antd Starter</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/joechea-aupp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joechea-aupp/github_tut"><b>joechea-aupp/github&#95;tut</b></a><br><sub>Github 1️⃣0️⃣1️⃣</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">119</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-supabase-dashboard"><b>Chensokheng/next-supabase-dashboard</b></a></td>
 <td align="right"><b>50</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-14-supabase-ssr"><b>Chensokheng/next-14-supabase-ssr</b></a></td>
 <td align="right"><b>50</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/cheat2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheat2001/eyebreak"><b>cheat2001/eyebreak</b></a><br><sub>A minimalistic, distraction-free macOS app that helps reduce digital eye strain by following the scientifically-backed…</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">7</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -732,13 +732,13 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 22 | ████████ | 1.5k | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
+| TypeScript | 22 | ████████ | 1.5k | #14 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
 | Python | 15 | █████▌ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
 | JavaScript | 13 | ████▊ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
 | Java | 13 | ████▊ | 1.2k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
 | Dart | 6 | ██▏ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
 | Ruby | 4 | █▌ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
-| HTML | 4 | █▌ | 632 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
+| HTML | 4 | █▌ | 633 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
 | No language detected | 4 | █▌ | 391 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
 | Vue | 4 | █▌ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
 | Lua | 3 | █▏ | 274 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
@@ -748,7 +748,7 @@
 | Jupyter Notebook | 1 | ▍ | 249 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
 | C# | 1 | ▍ | 76 | #47 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
 | Objective-C | 1 | ▍ | 69 | #55 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
-| Swift | 1 | ▍ | 50 | #81 <a href="https://github.com/cheat2001/eyebreak">cheat2001/eyebreak</a> |
+| Swift | 1 | ▍ | 51 | #77 <a href="https://github.com/cheat2001/eyebreak">cheat2001/eyebreak</a> |
 | Go | 1 | ▍ | 39 | #100 <a href="https://github.com/MuyleangIng/MekongTunnel">MuyleangIng/MekongTunnel</a> |
 
 </details>
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 39 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

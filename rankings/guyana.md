@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 280</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 98</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟢 280</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 101</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Kademlia"><b>JoshuaKissoon/Kademlia</b></a><br><sub>A Java implementation of Kademlia Routing Protocol and DHT</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">71</td>
 <td>Java</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/LUCKYS1NGHH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUCKYS1NGHH/dotfiles"><b>LUCKYS1NGHH/dotfiles</b></a><br><sub>My Arch Hyprland Setup Dotfiles, Runs smooth in No-GPU systems with nice looks.</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
@@ -735,7 +735,7 @@
 | No language detected | 16 | ████████ | 43 | #18 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | Python | 11 | █████▌ | 37 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
-| Java | 10 | █████ | 236 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
+| Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
 | TypeScript | 8 | ████ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
 | PHP | 5 | ██▌ | 40 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
 | HTML | 5 | ██▌ | 12 | #29 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
@@ -745,7 +745,7 @@
 | Ruby | 3 | █▌ | 3 | #84 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
 | QML | 2 | █ | 265 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
 | C | 2 | █ | 68 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
-| Shell | 2 | █ | 66 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
+| Shell | 2 | █ | 65 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
 | C# | 2 | █ | 4 | #53 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |
 | Liquid | 1 | ▌ | 149 | #4 <a href="https://github.com/panoply/syncify">panoply/syncify</a> |
 | BitBake | 1 | ▌ | 85 | #6 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |

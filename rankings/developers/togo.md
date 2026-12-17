@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 195</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 201</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Juste120"><img src="https://avatars.githubusercontent.com/u/118111865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juste120"><b>PAKOU Komi Juste</b></a><br><sub>&#64;Juste120</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">26</td>
-<td><sub>Lomé, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">74</td>
 <td><sub>Lome,TOGO</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/Juste120"><img src="https://avatars.githubusercontent.com/u/118111865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juste120"><b>PAKOU Komi Juste</b></a><br><sub>&#64;Juste120</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">16</td>
+<td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -844,8 +844,8 @@
 | 210 | [Marcus](https://github.com/marcusholloway17) <sub>&#64;marcusholloway17</sub> | **7** | 35 | <sub>Togo, Lomé</sub> |
 | 211 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **7** | 34 | <sub>Lomé, TOGO</sub> |
 | 212 | [Didier Mahaux](https://github.com/dmao) <sub>&#64;dmao</sub> | **7** | 28 | <sub>Lomé, Togo</sub> |
-| 213 | [GOUNTANTE yendoukoa](https://github.com/GYFX35) <sub>&#64;GYFX35</sub> | **7** | 26 | <sub>Togo</sub> |
-| 214 | [Prince Nafis TOURE](https://github.com/nafis589) <sub>&#64;nafis589</sub> | **7** | 26 | <sub>Lome, TOGO</sub> |
+| 213 | [Prince Nafis TOURE](https://github.com/nafis589) <sub>&#64;nafis589</sub> | **7** | 27 | <sub>Lome, TOGO</sub> |
+| 214 | [GOUNTANTE yendoukoa](https://github.com/GYFX35) <sub>&#64;GYFX35</sub> | **7** | 26 | <sub>Togo</sub> |
 | 215 | [Kudayah Sassou Horacio Herve](https://github.com/horacioskrp) <sub>&#64;horacioskrp</sub> | **7** | 24 | <sub>Togo-Lomé</sub> |
 | 216 | [Théophile Doumashie](https://github.com/theophile-doumashie) <sub>&#64;theophile-doumashie</sub> | **7** | 20 | <sub>Lomé, Togo</sub> |
 | 217 | [Nazim](https://github.com/nsconsult) <sub>&#64;nsconsult</sub> | **7** | 19 | <sub>TOGO - Lome</sub> |

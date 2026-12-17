@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 85</sub> |
+| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KY.json">JSON</a>
 
 </div>
 
@@ -789,6 +789,15 @@
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/PensumRegernativeMedicine"><img src="https://avatars.githubusercontent.com/u/323922122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PensumRegernativeMedicine"><b>Pensum Regenerative Medicine</b></a><br><sub>&#64;PensumRegernativeMedicine · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -852,10 +861,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 275 of 306 discovered developers (31 awaiting measurement).
+- **Measured:** 283 of 306 discovered developers (23 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 40 of 67 in round 1.
+- **Location discovery:** term 43 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,16 +234,16 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/kripod"><img src="https://avatars.githubusercontent.com/u/14854048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kripod"><b>Kristóf Poduszló</b></a><br><sub>&#64;kripod</sub></td>
+<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj</sub></td>
 <td align="right"><b>319</b></td>
-<td align="right">206</td>
+<td align="right">48</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/kripod"><img src="https://avatars.githubusercontent.com/u/14854048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kripod"><b>Kristóf Poduszló</b></a><br><sub>&#64;kripod</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">206</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Denilson-Semedo"><img src="https://avatars.githubusercontent.com/u/55548914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denilson-Semedo"><b>Denilson Tavares</b></a><br><sub>&#64;Denilson-Semedo</sub></td>
+<td><a href="https://github.com/gaborfodor"><img src="https://avatars.githubusercontent.com/u/5063584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaborfodor"><b>Gábor Fodor</b></a><br><sub>&#64;gaborfodor</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">31</td>
-<td><sub>Budapest, Hungary</sub></td>
+<td align="right">8</td>
+<td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Yxonyx"><img src="https://avatars.githubusercontent.com/u/190767200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yxonyx"><b>Jonatan Kaiser</b></a><br><sub>&#64;Yxonyx</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">12</td>
-<td><sub>Budapest</sub></td>
+<td><a href="https://github.com/vigoo"><img src="https://avatars.githubusercontent.com/u/2292489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigoo"><b>Daniel Vigovszky</b></a><br><sub>&#64;vigoo</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">134</td>
+<td><sub>Hungary</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Gábor Fodor](https://github.com/gaborfodor) <sub>&#64;gaborfodor</sub> | **127** | 8 | <sub>Budapest</sub> |
-| 102 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **126** | 134 | <sub>Hungary</sub> |
-| 103 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **125** | 47 | <sub>Desk</sub> |
+| 101 | [Jonatan Kaiser](https://github.com/Yxonyx) <sub>&#64;Yxonyx</sub> | **126** | 12 | <sub>Budapest</sub> |
+| 102 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **125** | 47 | <sub>Desk</sub> |
+| 103 | [Denilson Tavares](https://github.com/Denilson-Semedo) <sub>&#64;Denilson-Semedo</sub> | **125** | 31 | <sub>Budapest, Hungary</sub> |
 | 104 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **125** | 26 | <sub>Hungary</sub> |
 | 105 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
 | 106 | [Sipos Miklos](https://github.com/siposm) <sub>&#64;siposm</sub> | **123** | 59 | <sub>Budapest, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,569 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 1,651 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

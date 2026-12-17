@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-autouploader"><b>redianmarku/tiktok-autouploader</b></a><br><sub>A python script that can automatically upload in Tiktok.</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -465,16 +465,16 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-video-reporter"><b>redianmarku/tiktok-video-reporter</b></a><br><sub>A Tiktok bot built in python that can send a lot of reports automatically in any Tiktok Video.</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">36</td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/ig-dmbot-acc"><b>redianmarku/ig-dmbot-acc</b></a><br><sub>Instagram DM bot with account switcher feature.</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/ig-dmbot-acc"><b>redianmarku/ig-dmbot-acc</b></a><br><sub>Instagram DM bot with account switcher feature.</sub></td>
+<td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-video-reporter"><b>redianmarku/tiktok-video-reporter</b></a><br><sub>A Tiktok bot built in python that can send a lot of reports automatically in any Tiktok Video.</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">34</td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>

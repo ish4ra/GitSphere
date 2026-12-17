@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/YaiLung"><img src="https://avatars.githubusercontent.com/u/124432226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaiLung"><b>Олег Владимирович</b></a><br><sub>&#64;YaiLung</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">22</td>
 <td><sub>Bishkek</sub></td>
 </tr>
@@ -877,7 +877,7 @@
 | 243 | [Alibek Altynbek uulu](https://github.com/mealibekaltynbekuulu) <sub>&#64;mealibekaltynbekuulu</sub> | **15** | 2 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 244 | [Iskhak Asanov](https://github.com/asanoviskhak) <sub>&#64;asanoviskhak</sub> | **14** | 76 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 245 | [Oleg Smirnov](https://github.com/sovaz1997) <sub>&#64;sovaz1997</sub> | **14** | 53 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 246 | [Jasurbek Sadiev](https://github.com/JasurSadiev) <sub>&#64;JasurSadiev</sub> | **14** | 50 | <sub>Kyrgyzstan, Naryn</sub> |
+| 246 | [Jasurbek Sadiev](https://github.com/JasurSadiev) <sub>&#64;JasurSadiev</sub> | **14** | 51 | <sub>Kyrgyzstan, Naryn</sub> |
 | 247 | [Islam Os.](https://github.com/iosmonbekov) <sub>&#64;iosmonbekov</sub> | **14** | 49 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 248 | [Langa](https://github.com/LangaMad) <sub>&#64;LangaMad</sub> | **14** | 42 | <sub>Kyrgyzstan</sub> |
 | 249 | [Eugene Horohorin](https://github.com/ehorohorin) <sub>&#64;ehorohorin</sub> | **14** | 40 | <sub>Kyrgyzstan, Bishkek</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,523 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,571 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

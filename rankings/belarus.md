@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/indiesoftby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indiesoftby/defold-scene3d"><b>indiesoftby/defold-scene3d</b></a><br><sub>Scene3D is a collection of scripts, materials and tools to help you develop 3D games with the Defold game engine.</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">12</td>
 <td>Lua</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/yzh44yzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yzh44yzh/elixir_course"><b>yzh44yzh/elixir&#95;course</b></a><br><sub>Elixir language training course, part 1</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">41</td>
 <td>TeX</td>
 </tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitExtensions"><b>Nice3point/RevitExtensions</b></a><br><sub>Extensions for Revit plugin development</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">46</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/design-patterns"><b>YauhenKavalchuk/design-patterns</b></a><br><sub>Код учебного курса “JavaScript Паттерны” на YouTube-канале webDev (https://tinyurl.com/m2yabk7z)</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitExtensions"><b>Nice3point/RevitExtensions</b></a><br><sub>Extensions for Revit plugin development</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">46</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -757,9 +757,9 @@
 | Objective-C | 1 | ▋ | 242 | #60 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |
 | Ren&#39;Py | 1 | ▋ | 208 | #69 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
 | Pascal | 1 | ▋ | 202 | #74 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
-| Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
-| TeX | 1 | ▋ | 182 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
+| Lua | 1 | ▋ | 192 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
+| TeX | 1 | ▋ | 181 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
 | ASL | 1 | ▋ | 162 | #92 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #98 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 

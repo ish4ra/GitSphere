@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">455</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -1018,7 +1018,7 @@
 | 376 | [Mushood Badulla](https://github.com/Mushood) <sub>&#64;Mushood</sub> | **3** | 26 | <sub>Mauritius</sub> |
 | 377 | [Andy Ranaivo](https://github.com/AndyKoloina) <sub>&#64;AndyKoloina</sub> | **3** | 25 | <sub>Mauritius</sub> |
 | 378 | [Justin Mayer](https://github.com/ReyJust) <sub>&#64;ReyJust</sub> | **3** | 24 | <sub>Mauritius</sub> |
-| 379 | [ㅤ𝗦𝗧ꫝ𝗜𝗡...𖣐ㅤ](https://github.com/iamevanss) <sub>&#64;iamevanss</sub> | **3** | 21 | <sub>Port Louis Mauritius</sub> |
+| 379 | [ㅤ𝗦𝗧ꫝ𝗜𝗡...𖣐ㅤ](https://github.com/iamevanss) <sub>&#64;iamevanss</sub> | **3** | 22 | <sub>Port Louis Mauritius</sub> |
 | 380 | [Maxime Morel-Bailly](https://github.com/maxime-morel) <sub>&#64;maxime-morel</sub> | **3** | 20 | <sub>Mauritius</sub> |
 | 381 | [Muntaswir Waliyullah](https://github.com/muntaswir72562) <sub>&#64;muntaswir72562</sub> | **3** | 20 | <sub>Mauritius</sub> |
 | 382 | [Wyxos](https://github.com/wyxos) <sub>&#64;wyxos</sub> | **3** | 19 | <sub>Mauritius</sub> |

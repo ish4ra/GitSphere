@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/aaschmid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaschmid/gradle-cpd-plugin"><b>aaschmid/gradle-cpd-plugin</b></a><br><sub>Gradle plugin to find duplicate code using PMDs copy/paste detection (= CPD).</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">16</td>
 <td>Java</td>
 </tr>
@@ -748,7 +748,7 @@
 | HTML | 2 | ▉ | 49 | #33 <a href="https://github.com/GalsenDev221/galsen.ui">GalsenDev221/galsen.ui</a> |
 | Swift | 2 | ▉ | 34 | #59 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
 | Rust | 2 | ▉ | 33 | #62 <a href="https://github.com/abdoufermat5/bayesian-ssh">abdoufermat5/bayesian-ssh</a> |
-| Java | 1 | ▌ | 104 | #9 <a href="https://github.com/aaschmid/gradle-cpd-plugin">aaschmid/gradle-cpd-plugin</a> |
+| Java | 1 | ▌ | 105 | #9 <a href="https://github.com/aaschmid/gradle-cpd-plugin">aaschmid/gradle-cpd-plugin</a> |
 | Kotlin | 1 | ▌ | 65 | #14 <a href="https://github.com/rygelouv/networkcall-sample">rygelouv/networkcall-sample</a> |
 | PostScript | 1 | ▌ | 27 | #43 <a href="https://github.com/makhtardiouf/d2d">makhtardiouf/d2d</a> |
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/neemesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neemesis/Handyman"><b>neemesis/Handyman</b></a><br><sub>Make your PC your handyman!</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">3</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/EienMosu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EienMosu/MERN-Shopping-App"><b>EienMosu/MERN-Shopping-App</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/purescript-ffi-utils"><b>Risto-Stevcev/purescript-ffi-utils</b></a> <sub>archived</sub><br><sub>A utility library for the purescript foreign function interface</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">6</td>
-<td>PureScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by JavaScript (15 repositories)</summary>
+<summary><b>23 languages</b> — led by JavaScript (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -740,8 +740,8 @@
 | Swift | 6 | ███▎ | 1.3k | #5 <a href="https://github.com/sasojadrovski/SJFluidSegmentedControl">sasojadrovski/SJFluidSegmentedControl</a> |
 | PHP | 4 | ██▏ | 437 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
 | OCaml | 4 | ██▏ | 337 | #17 <a href="https://github.com/Risto-Stevcev/bastet">Risto-Stevcev/bastet</a> |
+| C# | 4 | ██▏ | 157 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | No language detected | 3 | █▋ | 173 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
-| C# | 3 | █▋ | 135 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
 | HTML | 2 | █▏ | 857 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
 | CSS | 2 | █▏ | 427 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |
@@ -755,7 +755,6 @@
 | Astro | 1 | ▌ | 36 | #68 <a href="https://github.com/DBozhinovski/astro-theme-ltree">DBozhinovski/astro-theme-ltree</a> |
 | SCSS | 1 | ▌ | 26 | #78 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |
 | Haskell | 1 | ▌ | 25 | #85 <a href="https://github.com/Risto-Stevcev/haskell-church-encodings">Risto-Stevcev/haskell-church-encodings</a> |
-| PureScript | 1 | ▌ | 21 | #100 <a href="https://github.com/Risto-Stevcev/purescript-ffi-utils">Risto-Stevcev/purescript-ffi-utils</a> |
 
 </details>
 
@@ -764,8 +763,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

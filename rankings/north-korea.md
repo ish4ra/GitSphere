@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/classy-watch-pack"><b>0x4f53/classy-watch-pack</b></a><br><sub>Classy watchfaces for Wear OS 3.0 devices.</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">1</td>
+<td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
@@ -479,38 +479,38 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/gRPClyzer"><b>0x4f53/gRPClyzer</b></a><br><sub>A fast gRPC enumeration and pentesting utility</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/ESP32c3-Super-Mini-Scipts"><b>aMiscreant/ESP32c3-Super-Mini-Scipts</b></a><br><sub>This repository contains a collection of Wi-Fi/Encryption/Bluetooth related scripts designed for the ESP32-C3 Super Min…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/l0ji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l0ji/bluroma-py"><b>l0ji/bluroma-py</b></a> <sub>archived</sub><br><sub>A Pleroma-like Bluesky client</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/portscan"><b>norksec/portscan</b></a><br><sub>Simple python portscanner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/SRDL-Net"><b>VisionVerse/SRDL-Net</b></a><br><sub>Foggy Remote Sensing Change Detection</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/gRPClyzer"><b>0x4f53/gRPClyzer</b></a><br><sub>A fast gRPC enumeration and pentesting utility</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 7.3k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
 | No language detected | 16 | ████▊ | 923 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
-| Go | 10 | ███ | 862 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
+| Go | 10 | ███ | 861 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | Java | 6 | █▊ | 34 | #36 <a href="https://github.com/0x4f53/GetPerms">0x4f53/GetPerms</a> |
 | JavaScript | 5 | █▌ | 46 | #26 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | C | 5 | █▌ | 20 | #49 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
@@ -768,7 +768,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 37 of 130 in round 1.
+- **Location discovery:** term 40 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

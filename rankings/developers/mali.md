@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 776</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 181</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 776</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -899,9 +899,9 @@
 | 257 | [Mohamed MAIGA](https://github.com/maiga-m) <sub>&#64;maiga-m</sub> | **1** | 8 | <sub>Bamako</sub> |
 | 258 | [Bourama Sangaré](https://github.com/BouramaSang) <sub>&#64;BouramaSang</sub> | **1** | 7 | <sub>Mali</sub> |
 | 259 | [Gansane Sayoba](https://github.com/gansane94) <sub>&#64;gansane94</sub> | **1** | 7 | <sub>Mali</sub> |
-| 260 | [Sekou KEITA](https://github.com/sekou-keita) <sub>&#64;sekou-keita</sub> | **1** | 7 | <sub>Bamako</sub> |
-| 261 | [Fakoly](https://github.com/Fakoly) <sub>&#64;Fakoly</sub> | **1** | 6 | <sub>Mali - Bamako</sub> |
-| 262 | [Mahamadou Boubacar Maiga](https://github.com/mahamadoubmaiga2025-hub) <sub>&#64;mahamadoubmaiga2025-hub</sub> | **1** | 6 | <sub>Bamako</sub> |
+| 260 | [Mahamadou Boubacar Maiga](https://github.com/mahamadoubmaiga2025-hub) <sub>&#64;mahamadoubmaiga2025-hub</sub> | **1** | 7 | <sub>Bamako</sub> |
+| 261 | [Sekou KEITA](https://github.com/sekou-keita) <sub>&#64;sekou-keita</sub> | **1** | 7 | <sub>Bamako</sub> |
+| 262 | [Fakoly](https://github.com/Fakoly) <sub>&#64;Fakoly</sub> | **1** | 6 | <sub>Mali - Bamako</sub> |
 | 263 | [Mohamed Ali Dia](https://github.com/Mohamed-Ali-Dia) <sub>&#64;Mohamed-Ali-Dia</sub> | **1** | 6 | <sub>Bamako, Mali</sub> |
 | 264 | [Panga Azazia](https://github.com/Panga-az) <sub>&#64;Panga-az</sub> | **1** | 6 | <sub>Bamako</sub> |
 | 265 | [YayaDev](https://github.com/Yt027) <sub>&#64;Yt027</sub> | **1** | 6 | <sub>Bamako, Mali</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/smswithoutborders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smswithoutborders/RelaySMS-Android"><b>smswithoutborders/RelaySMS-Android</b></a><br><sub>SWOB relies heavily on the security of the messages it transmits. We accomplish this by using tools like Android Apps w…</sub></td>
 <td align="right"><b>177</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/threecn"><b>ln-dev7/threecn</b></a><br><sub>3D scenes for shadcn/ui. One command away.</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">6</td>
+<td align="right"><b>65</b></td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,38 +416,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/LebToki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LebToki/Laragon-Dashboard"><b>LebToki/Laragon-Dashboard</b></a><br><sub>A comprehensive web-based dashboard for managing Laragon development environment - MAMP competitor for Windows with mod…</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">14</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/samih93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samih93/e_commerce_app"><b>samih93/e&#95;commerce&#95;app</b></a></td>
 <td align="right"><b>61</b></td>
 <td align="right">26</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/LebToki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LebToki/Laragon-Dashboard"><b>LebToki/Laragon-Dashboard</b></a><br><sub>A comprehensive web-based dashboard for managing Laragon development environment - MAMP competitor for Windows with mod…</sub></td>
+<td align="right">59</td>
+<td><img src="https://github.com/OmarBalita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarBalita/HudMod-Public"><b>OmarBalita/HudMod-Public</b></a><br><sub>Open source, fast, lightweight video editor with advanced tools.</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">14</td>
-<td>PHP</td>
+<td align="right">3</td>
+<td>GDScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/SchemaMapper"><b>munchy-bytes/SchemaMapper</b></a><br><sub>A .NET class library that allows you to import data from different sources into a unified destination</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/Arabic-Empathetic-Chatbot"><b>aub-mind/Arabic-Empathetic-Chatbot</b></a><br><sub>Seq2Seq-based open domain empathetic conversational model for Arabic: Dataset &amp; Model</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">13</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/OmarBalita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarBalita/HudMod-Public"><b>OmarBalita/HudMod-Public</b></a><br><sub>Open source, fast, lightweight video editor with advanced tools.</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">3</td>
-<td>GDScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -737,7 +737,7 @@
 | No language detected | 9 | █████▏ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
 | TypeScript | 9 | █████▏ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
 | C++ | 7 | ████ | 689 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
-| PHP | 6 | ███▍ | 848 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
+| PHP | 6 | ███▍ | 849 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▉ | 334 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▎ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
 | Rust | 4 | ██▎ | 392 | #16 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
@@ -754,7 +754,7 @@
 | Hack | 1 | ▋ | 71 | #49 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
 | RouterOS Script | 1 | ▋ | 68 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
 | Gleam | 1 | ▋ | 64 | #55 <a href="https://github.com/MAHcodes/gleez">MAHcodes/gleez</a> |
-| GDScript | 1 | ▋ | 60 | #61 <a href="https://github.com/OmarBalita/HudMod-Public">OmarBalita/HudMod-Public</a> |
+| GDScript | 1 | ▋ | 61 | #59 <a href="https://github.com/OmarBalita/HudMod-Public">OmarBalita/HudMod-Public</a> |
 | Lua | 1 | ▋ | 52 | #70 <a href="https://github.com/MarcHamamji/runner.nvim">MarcHamamji/runner.nvim</a> |
 
 </details>

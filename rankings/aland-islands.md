@@ -94,7 +94,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/terraform-jenkins"><b>rahulwagh/terraform-jenkins</b></a></td>
+<td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/terraform-jenkins"><b>rahulwagh/terraform-jenkins</b></a><br><sub>Terraform that builds a Jenkins server on AWS (VPC, EC2, ALB, ACM, Route 53). Phase 1 of the DevOps project on jhooq.co…</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">592</td>
 <td>HCL</td>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/azure-terraform"><b>rahulwagh/azure-terraform</b></a></td>
 <td align="right"><b>4</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>HCL</td>
 </tr>
 <tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 87</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 86</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 14</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>87</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
 
 </div>
 
@@ -624,28 +624,21 @@
 <td align="right">0</td>
 <td>—</td>
 </tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/thesteinagen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesteinagen/thesteinagen"><b>thesteinagen/thesteinagen</b></a><br><sub>About Me</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
 </tbody>
 </table>
 
 ## 🧩 By language
 
 <details>
-<summary><b>11 languages</b> — led by No language detected (25 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 25 | ████████ | 2 | #6 <a href="https://github.com/CousinRicky/POV-Ray-Object-Collection">CousinRicky/POV-Ray-Object-Collection</a> |
-| HTML | 20 | ██████▍ | 4 | #9 <a href="https://github.com/CousinRicky/POV-Spectrum">CousinRicky/POV-Spectrum</a> |
-| POV-Ray SDL | 19 | ██████▏ | 10 | #1 <a href="https://github.com/CousinRicky/POV-BrightStar5">CousinRicky/POV-BrightStar5</a> |
-| R | 10 | ███▎ | 0 | #40 <a href="https://github.com/david-hensley/vi-flo-engine">david-hensley/vi-flo-engine</a> |
-| CSS | 4 | █▎ | 0 | #69 <a href="https://github.com/snurse91/City-Skyline">snurse91/City-Skyline</a> |
+| No language detected | 24 | ████████ | 2 | #6 <a href="https://github.com/CousinRicky/POV-Ray-Object-Collection">CousinRicky/POV-Ray-Object-Collection</a> |
+| HTML | 20 | ██████▋ | 4 | #9 <a href="https://github.com/CousinRicky/POV-Spectrum">CousinRicky/POV-Spectrum</a> |
+| POV-Ray SDL | 19 | ██████▍ | 10 | #1 <a href="https://github.com/CousinRicky/POV-BrightStar5">CousinRicky/POV-BrightStar5</a> |
+| R | 10 | ███▍ | 0 | #40 <a href="https://github.com/david-hensley/vi-flo-engine">david-hensley/vi-flo-engine</a> |
+| CSS | 4 | █▍ | 0 | #69 <a href="https://github.com/snurse91/City-Skyline">snurse91/City-Skyline</a> |
 | Python | 3 | █ | 0 | #14 <a href="https://github.com/0catx/random-ass-game-py">0catx/random-ass-game-py</a> |
 | PowerShell | 2 | ▋ | 0 | #18 <a href="https://github.com/blakeg83/AgentInstructions">blakeg83/AgentInstructions</a> |
 | C# | 1 | ▍ | 0 | #19 <a href="https://github.com/blakeg83/taiga-mcp">blakeg83/taiga-mcp</a> |
@@ -660,7 +653,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 87 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 86 attributed candidates are tracked.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

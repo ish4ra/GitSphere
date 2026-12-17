@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 207</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,21 +795,21 @@
 | 161 | [Lloyd Hughes](https://github.com/system123) <sub>&#64;system123</sub> | **129** | 46 | <sub>Cape Town</sub> |
 | 162 | [David Cramer](https://github.com/DavidCramer) <sub>&#64;DavidCramer</sub> | **128** | 100 | <sub>Hilton, South Africa</sub> |
 | 163 | [Daniel Lochner](https://github.com/daniellochner) <sub>&#64;daniellochner</sub> | **128** | 13 | <sub>South Africa</sub> |
-| 164 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **127** | 111 | <sub>Pretoria</sub> |
-| 165 | [Francois Botha](https://github.com/igitur) <sub>&#64;igitur</sub> | **126** | 307 | <sub>Cape Town, South Africa</sub> |
-| 166 | [Ross MacArthur](https://github.com/rossmacarthur) <sub>&#64;rossmacarthur</sub> | **126** | 67 | <sub>Cape Town, South Africa, Earth,…</sub> |
-| 167 | [Pi](https://github.com/PiDelport) <sub>&#64;PiDelport</sub> | **125** | 214 | <sub>Cape Town, South Africa</sub> |
-| 168 | [Paul Watson](https://github.com/paulmwatson) <sub>&#64;paulmwatson</sub> | **125** | 134 | <sub>Cape Town, South Africa</sub> |
-| 169 | [Saul van der Walt](https://github.com/SaulDoesCode) <sub>&#64;SaulDoesCode</sub> | **125** | 67 | <sub>South Africa</sub> |
-| 170 | [Axulo Technologies (Axulo Inc.)](https://github.com/Axulo-Inc) <sub>&#64;Axulo-Inc</sub> | **125** | 30 | <sub>Johannesburg</sub> |
-| 171 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **124** | 161 | <sub>Cape Town, South Africa</sub> |
-| 172 | [Riyaaz Singh](https://github.com/Riyaazct) <sub>&#64;Riyaazct</sub> | **124** | 67 | <sub>Cape Town, South Africa</sub> |
-| 173 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **123** | 214 | <sub>Cape Town</sub> |
-| 174 | [Phathu Mutamba](https://github.com/P2-codes) <sub>&#64;P2-codes</sub> | **123** | 3 | <sub>South Africa</sub> |
-| 175 | [Rehno Lindeque](https://github.com/rehno-lindeque) <sub>&#64;rehno-lindeque</sub> | **122** | 189 | <sub>Pretoria, South Africa</sub> |
-| 176 | [Andre Vermeulen](https://github.com/avermeulen) <sub>&#64;avermeulen</sub> | **121** | 199 | <sub>Cape Town, South Africa</sub> |
-| 177 | [Jacqui Muller](https://github.com/JacquiM) <sub>&#64;JacquiM</sub> | **121** | 52 | <sub>South Africa</sub> |
-| 178 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **121** | 27 | <sub>uMhlanga, Durban.</sub> |
+| 164 | [Axulo Technologies (Axulo Inc.)](https://github.com/Axulo-Inc) <sub>&#64;Axulo-Inc</sub> | **127** | 30 | <sub>Johannesburg</sub> |
+| 165 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **127** | 27 | <sub>uMhlanga, Durban.</sub> |
+| 166 | [Francois Botha](https://github.com/igitur) <sub>&#64;igitur</sub> | **126** | 308 | <sub>Cape Town, South Africa</sub> |
+| 167 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **126** | 111 | <sub>Pretoria</sub> |
+| 168 | [Ross MacArthur](https://github.com/rossmacarthur) <sub>&#64;rossmacarthur</sub> | **126** | 67 | <sub>Cape Town, South Africa, Earth,…</sub> |
+| 169 | [Pi](https://github.com/PiDelport) <sub>&#64;PiDelport</sub> | **125** | 214 | <sub>Cape Town, South Africa</sub> |
+| 170 | [Paul Watson](https://github.com/paulmwatson) <sub>&#64;paulmwatson</sub> | **125** | 134 | <sub>Cape Town, South Africa</sub> |
+| 171 | [Phathu Mutamba](https://github.com/P2-codes) <sub>&#64;P2-codes</sub> | **125** | 3 | <sub>South Africa</sub> |
+| 172 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **124** | 161 | <sub>Cape Town, South Africa</sub> |
+| 173 | [Saul van der Walt](https://github.com/SaulDoesCode) <sub>&#64;SaulDoesCode</sub> | **124** | 67 | <sub>South Africa</sub> |
+| 174 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **123** | 214 | <sub>Cape Town</sub> |
+| 175 | [Riyaaz Singh](https://github.com/Riyaazct) <sub>&#64;Riyaazct</sub> | **123** | 67 | <sub>Cape Town, South Africa</sub> |
+| 176 | [Rehno Lindeque](https://github.com/rehno-lindeque) <sub>&#64;rehno-lindeque</sub> | **122** | 189 | <sub>Pretoria, South Africa</sub> |
+| 177 | [Andre Vermeulen](https://github.com/avermeulen) <sub>&#64;avermeulen</sub> | **121** | 199 | <sub>Cape Town, South Africa</sub> |
+| 178 | [Jacqui Muller](https://github.com/JacquiM) <sub>&#64;JacquiM</sub> | **121** | 52 | <sub>South Africa</sub> |
 | 179 | [Damien Swarts](https://github.com/damienswarts23) <sub>&#64;damienswarts23</sub> | **121** | 14 | <sub>Cape Town, South Africa</sub> |
 | 180 | [Tim Jenkin](https://github.com/Vulacode) <sub>&#64;Vulacode</sub> | **121** | 8 | <sub>Cape Town, South Africa</sub> |
 | 181 | [Jason Chalom](https://github.com/TRex22) <sub>&#64;TRex22</sub> | **119** | 172 | <sub>Johannesburg, Gauteng, South Af…</sub> |

@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,227** repositories ranked
+**250** countries and territories · **24,226** repositories ranked
 
 <sub>🟢 132 published · 🟡 118 provisional</sub>
 
@@ -68,7 +68,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 15 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 100 | 11k | <sub>samccone/bundle-buddy · ★ 2.9k</sub> |
 | 16 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 100 | 10k | <sub>rahul-thakoor/balena-rpiplay · ★ 1.4k</sub> |
 | 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.6k | <sub>kurogai/100-redteam-projects · ★ 2.9k</sub> |
-| 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.4k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
+| 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.5k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.3k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.6k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 21 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
@@ -273,7 +273,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 51 | 31 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
 | 38 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 86 | 23 | <sub>bluepnwage/yalography-website · ★ 1</sub> |
 | 39 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 24 | 19 | <sub>Hackteam-Red/redteam-ai-benchmark · ★ 4</sub> |
-| 40 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 87 | 16 | <sub>CousinRicky/POV-BrightStar5 · ★ 2</sub> |
+| 40 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 86 | 16 | <sub>CousinRicky/POV-BrightStar5 · ★ 2</sub> |
 | 41 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 41 | — | <sub>Biscuiterie975/Biscuiterie · ★ 0</sub> |
 
 ### 🌎 South America

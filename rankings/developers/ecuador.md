@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 183</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/stsewd"><img src="https://avatars.githubusercontent.com/u/4975310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stsewd"><b>Santos Gallegos</b></a><br><sub>&#64;stsewd</sub></td>
-<td align="right"><b>540</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">113</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/simonsan"><img src="https://avatars.githubusercontent.com/u/14062932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonsan"><b>simonsan</b></a><br><sub>&#64;simonsan</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">455</td>
-<td><sub>CUBE</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/omarjcm"><img src="https://avatars.githubusercontent.com/u/632376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarjcm"><b>Guillermo Pizarro</b></a><br><sub>&#64;omarjcm</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">68</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/simonsan"><img src="https://avatars.githubusercontent.com/u/14062932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonsan"><b>simonsan</b></a><br><sub>&#64;simonsan</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">455</td>
+<td><sub>CUBE</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

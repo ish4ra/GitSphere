@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,9 +737,9 @@
 | 103 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
 | 104 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **54** | 25 | <sub>Myanmar</sub> |
 | 105 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **53** | 78 | <sub>Myanmar</sub> |
-| 106 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **51** | 70 | <sub>Yangon, Myanmar</sub> |
-| 107 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **51** | 46 | <sub>Mandalay, Myanmar</sub> |
-| 108 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
+| 106 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **51** | 46 | <sub>Mandalay, Myanmar</sub> |
+| 107 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
+| 108 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **49** | 70 | <sub>Yangon, Myanmar</sub> |
 | 109 | [Mg Chit](https://github.com/mgchit-coding) <sub>&#64;mgchit-coding</sub> | **49** | 23 | <sub>Yangon, Myanmar</sub> |
 | 110 | [SiThuTun](https://github.com/SiThuTuntimehacker) <sub>&#64;SiThuTuntimehacker</sub> | **48** | 26 | <sub>Myanmar</sub> |
 | 111 | [Zay Yar Lin Tun](https://github.com/Zayar-12) <sub>&#64;Zayar-12</sub> | **48** | 25 | <sub>Taunggyi, Shan State , Myanmar</sub> |

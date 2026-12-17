@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,23 +311,23 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">55</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/lugovsky"><img src="https://avatars.githubusercontent.com/u/2788046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lugovsky"><b>Vladimir Lugovsky</b></a><br><sub>&#64;lugovsky</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">42</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/vb100"><img src="https://avatars.githubusercontent.com/u/29836346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vb100"><b>Vytautas Bielinskas</b></a><br><sub>&#64;vb100</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">84</td>
+<td align="right">83</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">55</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
@@ -907,10 +907,10 @@
 | 265 | [Ramojus](https://github.com/rnikontas) <sub>&#64;rnikontas</sub> | **33** | 0 | <sub>Lithuania</sub> |
 | 266 | [Augustas](https://github.com/AugustasV) <sub>&#64;AugustasV</sub> | **32** | 142 | <sub>Lithuania</sub> |
 | 267 | [Vaidas Pilkauskas](https://github.com/liucijus) <sub>&#64;liucijus</sub> | **32** | 69 | <sub>Vilnius, Lithuania</sub> |
-| 268 | [Valdas](https://github.com/valdas) <sub>&#64;valdas</sub> | **32** | 67 | <sub>Vilnius, Lithuania</sub> |
-| 269 | [Rytis Karpuška](https://github.com/Jauler) <sub>&#64;Jauler</sub> | **32** | 40 | <sub>Vilnius, Lithuania</sub> |
-| 270 | [Tautvidas Sipavičius](https://github.com/flakas) <sub>&#64;flakas</sub> | **32** | 26 | <sub>Lithuania</sub> |
-| 271 | [Tumas](https://github.com/Tumas) <sub>&#64;Tumas</sub> | **32** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 268 | [Rytis Karpuška](https://github.com/Jauler) <sub>&#64;Jauler</sub> | **32** | 40 | <sub>Vilnius, Lithuania</sub> |
+| 269 | [Tautvidas Sipavičius](https://github.com/flakas) <sub>&#64;flakas</sub> | **32** | 26 | <sub>Lithuania</sub> |
+| 270 | [Tumas](https://github.com/Tumas) <sub>&#64;Tumas</sub> | **32** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 271 | [Valdas](https://github.com/valdas) <sub>&#64;valdas</sub> | **31** | 67 | <sub>Vilnius, Lithuania</sub> |
 | 272 | [Jonas Kubilius](https://github.com/qbilius) <sub>&#64;qbilius</sub> | **31** | 33 | <sub>Vilnius, Lithuania</sub> |
 | 273 | [Anthony Borushko](https://github.com/twinpixxx) <sub>&#64;twinpixxx</sub> | **31** | 31 | <sub>Vilnius, Lithuania</sub> |
 | 274 | [Giedrius](https://github.com/4Giedrius) <sub>&#64;4Giedrius</sub> | **31** | 22 | <sub>Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,650 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,693 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

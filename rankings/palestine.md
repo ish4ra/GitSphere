@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/obadakhalili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obadakhalili/visual-filter"><b>obadakhalili/visual-filter</b></a><br><sub>:male&#95;detective: A headless unopinionated advanced visual filtering component for Vue 2 and 3</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Privacy-Security-FOSS-Resources"><b>MrM8BRH/Privacy-Security-FOSS-Resources</b></a><br><sub>A diverse collection of privacy, security, and FOSS resources in English and Arabic, encompassing tools, extensions, op…</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/ASammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ASammour/bad-words-AR"><b>ASammour/bad-words-AR</b></a><br><sub>كود بسيط بالجافا سكريبت لكشف النصوص التي تحتوي على ألفاظ نابية</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/ferasbusiness666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ferasbusiness666/ReconForge"><b>ferasbusiness666/ReconForge</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">3</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Privacy-Security-FOSS-Resources"><b>MrM8BRH/Privacy-Security-FOSS-Resources</b></a><br><sub>A diverse collection of privacy, security, and FOSS resources in English and Arabic, encompassing tools, extensions, op…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">2</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -735,7 +735,7 @@
 | JavaScript | 14 | ████████ | 541 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
 | Python | 12 | ██████▉ | 959 | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | TypeScript | 11 | ██████▎ | 1.6k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
-| No language detected | 8 | ████▋ | 391 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
+| No language detected | 8 | ████▋ | 390 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 473 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | PHP | 7 | ████ | 333 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Kotlin | 7 | ████ | 198 | #28 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |

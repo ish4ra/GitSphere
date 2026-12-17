@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/RODIMUSIRL"><img src="https://avatars.githubusercontent.com/u/191278183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RODIMUSIRL"><b>(˵◝ ⩊ ◜˵マ</b></a><br><sub>&#64;RODIMUSIRL</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">3</td>
 <td><sub>I am mostly at the tranformers area or island!</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/ChristianNally"><img src="https://avatars.githubusercontent.com/u/48358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianNally"><b>Christian Nally</b></a><br><sub>&#64;ChristianNally</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">56</td>
 <td><sub>Galiano Island, BC</sub></td>
 </tr>
@@ -780,8 +780,8 @@
 | 146 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 43 | <sub>Reykjavik, Iceland</sub> |
 | 147 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **55** | 38 | <sub>Reykjavík, Iceland</sub> |
 | 148 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **55** | 35 | <sub>Iceland</sub> |
-| 149 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **53** | 14 | <sub>Iceland</sub> |
-| 150 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **53** | 0 | <sub>Remote Island</sub> |
+| 149 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **54** | 0 | <sub>Remote Island</sub> |
+| 150 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **53** | 14 | <sub>Iceland</sub> |
 | 151 | [Pac.](https://github.com/pacman2108) <sub>&#64;pacman2108</sub> | **52** | 180 | <sub>Reykjavik</sub> |
 | 152 | [Yara Polana](https://github.com/yarapolana) <sub>&#64;yarapolana</sub> | **52** | 47 | <sub>Iceland</sub> |
 | 153 | [Arnar Þór Sveinsson](https://github.com/arnarthor) <sub>&#64;arnarthor</sub> | **51** | 66 | <sub>Iceland</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,476 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,502 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

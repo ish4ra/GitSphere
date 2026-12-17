@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,13 +795,13 @@
 | 161 | [Canciu Costin](https://github.com/CanciuCostin) <sub>&#64;CanciuCostin</sub> | **136** | 15 | <sub>Bucharest</sub> |
 | 162 | [Anton Kulaga](https://github.com/antonkulaga) <sub>&#64;antonkulaga</sub> | **133** | 250 | <sub>Bucharest, Romania</sub> |
 | 163 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **131** | 29 | <sub>Bucharest</sub> |
-| 164 | [Dan Munteanu](https://github.com/danmunteanu) <sub>&#64;danmunteanu</sub> | **130** | 12 | <sub>Baia Mare, Romania</sub> |
-| 165 | [Florin C](https://github.com/voltlog) <sub>&#64;voltlog</sub> | **129** | 26 | <sub>Constanta, Romania</sub> |
+| 164 | [Florin C](https://github.com/voltlog) <sub>&#64;voltlog</sub> | **129** | 26 | <sub>Constanta, Romania</sub> |
+| 165 | [Ajero Franklin](https://github.com/Franklindot04) <sub>&#64;Franklindot04</sub> | **128** | 33 | <sub>Bucharest</sub> |
 | 166 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **128** | 21 | <sub>Sibiu, Romania</sub> |
 | 167 | [Alex Suhan](https://github.com/asuhan) <sub>&#64;asuhan</sub> | **128** | 18 | <sub>Bucharest</sub> |
-| 168 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **127** | 63 | <sub>Romania</sub> |
-| 169 | [Costin Moise](https://github.com/necenzurat) <sub>&#64;necenzurat</sub> | **127** | 51 | <sub>Bucharest, Romania</sub> |
-| 170 | [Ajero Franklin](https://github.com/Franklindot04) <sub>&#64;Franklindot04</sub> | **127** | 33 | <sub>Bucharest</sub> |
+| 168 | [Dan Munteanu](https://github.com/danmunteanu) <sub>&#64;danmunteanu</sub> | **128** | 12 | <sub>Baia Mare, Romania</sub> |
+| 169 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **127** | 63 | <sub>Romania</sub> |
+| 170 | [Costin Moise](https://github.com/necenzurat) <sub>&#64;necenzurat</sub> | **127** | 51 | <sub>Bucharest, Romania</sub> |
 | 171 | [Dragoș Rotaru](https://github.com/rdragos) <sub>&#64;rdragos</sub> | **126** | 36 | <sub>Bucharest, Romania</sub> |
 | 172 | [Dan Cojocar](https://github.com/dancojocar) <sub>&#64;dancojocar</sub> | **125** | 134 | <sub>Cluj-Napoca</sub> |
 | 173 | [Dread Knight](https://github.com/DreadKnight) <sub>&#64;DreadKnight</sub> | **124** | 41 | <sub>Romania</sub> |
@@ -975,11 +975,11 @@
 | 333 | [Silviu Alexandru Avram](https://github.com/silviuaavram) <sub>&#64;silviuaavram</sub> | **70** | 27 | <sub>Bucharest, Romania</sub> |
 | 334 | [Luca Constantin](https://github.com/LucaConstantin) <sub>&#64;LucaConstantin</sub> | **70** | 11 | <sub>Romania, Arges, Pitesti</sub> |
 | 335 | [Cristi Vîjdea](https://github.com/axnsan12) <sub>&#64;axnsan12</sub> | **70** | 0 | <sub>Timișoara</sub> |
-| 336 | [Sorin Jurcut](https://github.com/lorddarq) <sub>&#64;lorddarq</sub> | **69** | 104 | <sub>Timisoara,Romania</sub> |
-| 337 | [Michael Spieler](https://github.com/msplr) <sub>&#64;msplr</sub> | **69** | 62 | <sub>Bucharest, Romania</sub> |
-| 338 | [Tim Reznichenko](https://github.com/imbaniac) <sub>&#64;imbaniac</sub> | **69** | 41 | <sub>Romania</sub> |
-| 339 | [Alexandru Somai](https://github.com/alexsomai) <sub>&#64;alexsomai</sub> | **69** | 37 | <sub>Cluj-Napoca, Romania</sub> |
-| 340 | [Lucian Ursu](https://github.com/LucianU) <sub>&#64;LucianU</sub> | **69** | 25 | <sub>Romania</sub> |
+| 336 | [Michael Spieler](https://github.com/msplr) <sub>&#64;msplr</sub> | **69** | 62 | <sub>Bucharest, Romania</sub> |
+| 337 | [Tim Reznichenko](https://github.com/imbaniac) <sub>&#64;imbaniac</sub> | **69** | 41 | <sub>Romania</sub> |
+| 338 | [Alexandru Somai](https://github.com/alexsomai) <sub>&#64;alexsomai</sub> | **69** | 37 | <sub>Cluj-Napoca, Romania</sub> |
+| 339 | [Lucian Ursu](https://github.com/LucianU) <sub>&#64;LucianU</sub> | **69** | 25 | <sub>Romania</sub> |
+| 340 | [Sorin Jurcut](https://github.com/lorddarq) <sub>&#64;lorddarq</sub> | **68** | 107 | <sub>Timisoara,Romania</sub> |
 | 341 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **68** | 89 | <sub>Timisoara, Romania</sub> |
 | 342 | [Serban Petrescu](https://github.com/serban-petrescu) <sub>&#64;serban-petrescu</sub> | **68** | 63 | <sub>Cluj-Napoca, Romania</sub> |
 | 343 | [Eduard](https://github.com/MrAugu) <sub>&#64;MrAugu</sub> | **68** | 52 | <sub>Romania</sub> |
@@ -1677,7 +1677,7 @@
 | Iași | 7 | ▏ | #83 <a href="https://github.com/alinaduca">&#64;alinaduca</a> |
 | Oradea | 7 | ▏ | #227 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
 | Cluj Napoca | 6 | ▏ | #84 <a href="https://github.com/alexnm">&#64;alexnm</a> |
-| Constanta | 6 | ▏ | #165 <a href="https://github.com/voltlog">&#64;voltlog</a> |
+| Constanta | 6 | ▏ | #164 <a href="https://github.com/voltlog">&#64;voltlog</a> |
 | România | 4 | ▏ | #18 <a href="https://github.com/alexandru">&#64;alexandru</a> |
 | București | 4 | ▏ | #94 <a href="https://github.com/lnicola">&#64;lnicola</a> |
 | Craiova | 4 | ▏ | #159 <a href="https://github.com/tehniq3">&#64;tehniq3</a> |

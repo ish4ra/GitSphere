@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -1031,9 +1031,9 @@
 | 389 | [Antarctic&#95;Singularity](https://github.com/Antarctic-Singularity) <sub>&#64;Antarctic-Singularity</sub> | **1** | 9 | <sub>Antarctica</sub> |
 | 390 | [fhsec](https://github.com/fhsec) <sub>&#64;fhsec</sub> | **1** | 9 | <sub>Antarctica</sub> |
 | 391 | [Andrey](https://github.com/lekarto) <sub>&#64;lekarto</sub> | **1** | 9 | <sub>Antarctica</sub> |
-| 392 | [企鹅企企](https://github.com/doraFX) <sub>&#64;doraFX</sub> | **1** | 8 | <sub>Antarctica</sub> |
-| 393 | [John Caruso](https://github.com/JohnnyBoy91) <sub>&#64;JohnnyBoy91</sub> | **1** | 8 | <sub>Antarctica</sub> |
-| 394 | [paradoxsh](https://github.com/Paradoxsh) <sub>&#64;Paradoxsh</sub> | **1** | 8 | <sub>Antarctica :)</sub> |
+| 392 | [paradoxsh](https://github.com/Paradoxsh) <sub>&#64;Paradoxsh</sub> | **1** | 9 | <sub>Antarctica :)</sub> |
+| 393 | [企鹅企企](https://github.com/doraFX) <sub>&#64;doraFX</sub> | **1** | 8 | <sub>Antarctica</sub> |
+| 394 | [John Caruso](https://github.com/JohnnyBoy91) <sub>&#64;JohnnyBoy91</sub> | **1** | 8 | <sub>Antarctica</sub> |
 | 395 | [Revilo](https://github.com/Revilo126) <sub>&#64;Revilo126</sub> | **1** | 8 | <sub>Antarctica</sub> |
 | 396 | [Sylpha](https://github.com/StargazerSylpha) <sub>&#64;StargazerSylpha</sub> | **1** | 8 | <sub>Antarctica</sub> |
 | 397 | [The-Emperor10](https://github.com/The-Emperor10) <sub>&#64;The-Emperor10</sub> | **1** | 8 | <sub>Not Antarctica</sub> |

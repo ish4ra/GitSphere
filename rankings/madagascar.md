@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MG.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/tunein-cli"><b>tsirysndr/tunein-cli</b></a><br><sub>Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">10</td>
 <td>PureScript</td>
 </tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/bsdkrun"><b>tsirysndr/bsdkrun</b></a><br><sub>Instant MicroVMs/Unikernels for macOS and Linux</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">2</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/bsdkrun"><b>tsirysndr/bsdkrun</b></a><br><sub>Instant MicroVMs/Unikernels for macOS and Linux</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">2</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -741,7 +741,7 @@
 | Lua | 4 | █▋ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | Java | 3 | █▎ | 95 | #34 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | C | 3 | █▎ | 74 | #56 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
-| PureScript | 2 | ▊ | 163 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
+| PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Dart | 2 | ▊ | 41 | #75 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | Shell | 1 | ▍ | 158 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |
 | R | 1 | ▍ | 120 | #9 <a href="https://github.com/netZoo/netZooR">netZoo/netZooR</a> |

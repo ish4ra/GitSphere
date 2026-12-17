@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/juliourena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliourena/plaintext"><b>juliourena/plaintext</b></a></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">39</td>
 <td>PowerShell</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/checkboxes.js"><b>rmariuzzo/checkboxes.js</b></a><br><sub>☑️ A jQuery plugin that gives you nice powers over your checkboxes.</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/sphericart"><b>lab-cosmo/sphericart</b></a><br><sub>Multi-language library for the calculation of spherical harmonics in Cartesian coordinates</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
 | Dart | 2 | ▌ | 186 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
-| PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
+| PowerShell | 1 | ▎ | 184 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
 | Dockerfile | 1 | ▎ | 111 | #44 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |

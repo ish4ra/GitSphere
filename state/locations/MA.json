@@ -6,9 +6,9 @@
 "terms": {"count":173,"fingerprint":"173:728ce1d1"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Morocco","kind":"users","queue":[{"metric":[18,23],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:46:47.727Z","stats":{"splits":24,"leaves":22,"pages":61}},
+"active": {"term":"Morocco","kind":"users","queue":[{"metric":[12,17],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:46:47.727Z","stats":{"splits":24,"leaves":23,"pages":67}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":85,"pages":61,"accounts":2058},
+"stats": {"requests":91,"pages":67,"accounts":2312},
 "updatedAt": "2026-11-23T12:46:47.727Z"
 }

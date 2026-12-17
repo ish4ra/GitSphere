@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Guerra24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guerra24/LRReader"><b>Guerra24/LRReader</b></a><br><sub>A feature-complete reader and client for LANraragi</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 13 | ████████ | 3.9k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
 | JavaScript | 11 | ██████▊ | 994 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
 | No language detected | 10 | ██████▏ | 793 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
-| C# | 5 | ███▏ | 276 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
+| C# | 5 | ███▏ | 275 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Java | 5 | ███▏ | 212 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | Shell | 5 | ███▏ | 156 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Swift | 4 | ██▌ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |

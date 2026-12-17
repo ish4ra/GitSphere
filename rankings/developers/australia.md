@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 286</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/nicknochnack"><img src="https://avatars.githubusercontent.com/u/5948934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a><br><sub>&#64;nicknochnack</sub></td>
-<td align="right"><b>13,158</b></td>
+<td align="right"><b>13,159</b></td>
 <td align="right">221</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rstacruz"><img src="https://avatars.githubusercontent.com/u/74385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a><br><sub>&#64;rstacruz</sub></td>
-<td align="right"><b>6,740</b></td>
+<td align="right"><b>6,739</b></td>
 <td align="right">604</td>
 <td><sub>Melbourne, AU</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/redguardtoo"><img src="https://avatars.githubusercontent.com/u/184553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redguardtoo"><b>Chen Bin</b></a><br><sub>&#64;redguardtoo</sub></td>
-<td align="right"><b>2,265</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">75</td>
 <td><sub>Sydney</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/infosec-au"><img src="https://avatars.githubusercontent.com/u/5241936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infosec-au"><b>Shubs</b></a><br><sub>&#64;infosec-au</sub></td>
-<td align="right"><b>1,935</b></td>
+<td align="right"><b>1,936</b></td>
 <td align="right">43</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/philnash"><img src="https://avatars.githubusercontent.com/u/31462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philnash"><b>Phil Nash</b></a><br><sub>&#64;philnash</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,059</b></td>
 <td align="right">345</td>
 <td><sub>Melbourne</sub></td>
 </tr>
@@ -783,7 +783,7 @@
 | 149 | [Vasilios](https://github.com/cetanu) <sub>&#64;cetanu</sub> | **714** | 39 | <sub>Sydney</sub> |
 | 150 | [Kim Morrison](https://github.com/kim-em) <sub>&#64;kim-em</sub> | **708** | 312 | <sub>Canberra</sub> |
 | 151 | [Jichao Ouyang](https://github.com/jcouyang) <sub>&#64;jcouyang</sub> | **706** | 182 | <sub>Melbourne, AU</sub> |
-| 152 | [Sam Thorogood](https://github.com/samthor) <sub>&#64;samthor</sub> | **706** | 114 | <sub>Sydney, Australia</sub> |
+| 152 | [Sam Thorogood](https://github.com/samthor) <sub>&#64;samthor</sub> | **704** | 114 | <sub>Sydney, Australia</sub> |
 | 153 | [Danny Ma](https://github.com/datawithdanny) <sub>&#64;datawithdanny</sub> | **701** | 22 | <sub>Sydney, Australia</sub> |
 | 154 | [WizardOfOzzie](https://github.com/wizardofozzie) <sub>&#64;wizardofozzie</sub> | **693** | 184 | <sub>Vienna, Australia</sub> |
 | 155 | [Jayden Seric](https://github.com/jaydenseric) <sub>&#64;jaydenseric</sub> | **692** | 106 | <sub>Melbourne, Australia</sub> |
@@ -842,7 +842,7 @@
 | 208 | [Eldar Marcussen](https://github.com/wireghoul) <sub>&#64;wireghoul</sub> | **571** | 63 | <sub>Melbourne, Australia</sub> |
 | 209 | [∏I](https://github.com/NiREvil) <sub>&#64;NiREvil</sub> | **569** | 18 | <sub>Melbourne, VIC , Australia</sub> |
 | 210 | [Alyssa Coghlan](https://github.com/ncoghlan) <sub>&#64;ncoghlan</sub> | **568** | 143 | <sub>Australia</sub> |
-| 211 | [Jordan Borean](https://github.com/jborean93) <sub>&#64;jborean93</sub> | **564** | 211 | <sub>Brisbane Australia</sub> |
+| 211 | [Jordan Borean](https://github.com/jborean93) <sub>&#64;jborean93</sub> | **563** | 211 | <sub>Brisbane Australia</sub> |
 | 212 | [Jeremy HU](https://github.com/huxingyi) <sub>&#64;huxingyi</sub> | **562** | 23 | <sub>Sydney, Australia</sub> |
 | 213 | [Jonathan Hedley](https://github.com/jhy) <sub>&#64;jhy</sub> | **559** | 8 | <sub>NSW, Australia</sub> |
 | 214 | [Emi Tanaka](https://github.com/emitanaka) <sub>&#64;emitanaka</sub> | **549** | 156 | <sub>Canberra, Australia</sub> |
@@ -890,13 +890,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Tim Sharpe](https://github.com/rodjek) <sub>&#64;rodjek</sub> | **495** | 121 | <sub>Sydney, Australia</sub> |
-| 252 | [John Barton](https://github.com/joho) <sub>&#64;joho</sub> | **495** | 75 | <sub>Melbourne, Australia</sub> |
+| 251 | [John Barton](https://github.com/joho) <sub>&#64;joho</sub> | **496** | 75 | <sub>Melbourne, Australia</sub> |
+| 252 | [Tim Sharpe](https://github.com/rodjek) <sub>&#64;rodjek</sub> | **495** | 121 | <sub>Sydney, Australia</sub> |
 | 253 | [Jack Whitmore](https://github.com/JackWhitmore) <sub>&#64;JackWhitmore</sub> | **494** | 49 | <sub>Sydney, Australia</sub> |
 | 254 | [Eric Guo](https://github.com/Eric-Guo) <sub>&#64;Eric-Guo</sub> | **490** | 362 | <sub>Perth, Australia</sub> |
 | 255 | [Aaron Lun](https://github.com/LTLA) <sub>&#64;LTLA</sub> | **490** | 172 | <sub>Sydney</sub> |
-| 256 | [Anton Malinski](https://github.com/Malinskiy) <sub>&#64;Malinskiy</sub> | **488** | 112 | <sub>Brisbane, Australia</sub> |
-| 257 | [Trevor Stephens](https://github.com/trevorstephens) <sub>&#64;trevorstephens</sub> | **487** | 7 | <sub>Melbourne, Australia</sub> |
+| 256 | [Trevor Stephens](https://github.com/trevorstephens) <sub>&#64;trevorstephens</sub> | **487** | 7 | <sub>Melbourne, Australia</sub> |
+| 257 | [Anton Malinski](https://github.com/Malinskiy) <sub>&#64;Malinskiy</sub> | **486** | 112 | <sub>Brisbane, Australia</sub> |
 | 258 | [Owen Lamont](https://github.com/owenlamont) <sub>&#64;owenlamont</sub> | **486** | 44 | <sub>Perth, Australia</sub> |
 | 259 | [DelphiWorlds](https://github.com/DelphiWorlds) <sub>&#64;DelphiWorlds</sub> | **486** | 40 | <sub>Adelaide, Australia</sub> |
 | 260 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **483** | 364 | <sub>Brisbane, Australia</sub> |
@@ -1014,9 +1014,9 @@
 | 372 | [wassname (Michael J Clark)](https://github.com/wassname) <sub>&#64;wassname</sub> | **363** | 332 | <sub>Perth, Australia.</sub> |
 | 373 | [Xiufeng Guo](https://github.com/showfom) <sub>&#64;showfom</sub> | **363** | 131 | <sub>Sydney, Australia</sub> |
 | 374 | [Henry Zhuang](https://github.com/ngot) <sub>&#64;ngot</sub> | **363** | 106 | <sub>Sydney, Australia</sub> |
-| 375 | [mike douges](https://github.com/itsdouges) <sub>&#64;itsdouges</sub> | **362** | 119 | <sub>Canberra, Australia</sub> |
-| 376 | [Ben Trengrove](https://github.com/bentrengrove) <sub>&#64;bentrengrove</sub> | **362** | 26 | <sub>Melbourne, Australia</sub> |
-| 377 | [Paul McCarty](https://github.com/6mile) <sub>&#64;6mile</sub> | **361** | 120 | <sub>Australia</sub> |
+| 375 | [Ben Trengrove](https://github.com/bentrengrove) <sub>&#64;bentrengrove</sub> | **362** | 26 | <sub>Melbourne, Australia</sub> |
+| 376 | [Paul McCarty](https://github.com/6mile) <sub>&#64;6mile</sub> | **361** | 120 | <sub>Australia</sub> |
+| 377 | [mike douges](https://github.com/itsdouges) <sub>&#64;itsdouges</sub> | **361** | 119 | <sub>Canberra, Australia</sub> |
 | 378 | [Geoffrey McRae](https://github.com/gnif) <sub>&#64;gnif</sub> | **361** | 64 | <sub>Australia, ACT</sub> |
 | 379 | [Mark Wolfe](https://github.com/wolfeidau) <sub>&#64;wolfeidau</sub> | **360** | 490 | <sub>Melbourne, Australia</sub> |
 | 380 | [Adam H. Sparks](https://github.com/adamhsparks) <sub>&#64;adamhsparks</sub> | **360** | 94 | <sub>Perth, Western Australia, Austr…</sub> |
@@ -1267,12 +1267,12 @@
 | 617 | [Shain Singh](https://github.com/shsingh) <sub>&#64;shsingh</sub> | **239** | 20 | <sub>Melbourne, Australia</sub> |
 | 618 | [Brent Shepherd](https://github.com/thenbrent) <sub>&#64;thenbrent</sub> | **239** | 16 | <sub>Sunshine Coast, QLD</sub> |
 | 619 | [Matt](https://github.com/hoff-dot-world) <sub>&#64;hoff-dot-world</sub> | **239** | 9 | <sub>AUSTRALIA</sub> |
-| 620 | [David Wengier](https://github.com/davidwengier) <sub>&#64;davidwengier</sub> | **238** | 135 | <sub>Melbourne, Australia</sub> |
-| 621 | [Benny Guo (三钻)](https://github.com/bennyxguo) <sub>&#64;bennyxguo</sub> | **238** | 99 | <sub>Sydney, Australia</sub> |
-| 622 | [Ben Fulcher](https://github.com/benfulcher) <sub>&#64;benfulcher</sub> | **238** | 67 | <sub>Sydney, Australia</sub> |
-| 623 | [CMCDragonkai](https://github.com/CMCDragonkai) <sub>&#64;CMCDragonkai</sub> | **238** | 13 | <sub>Sydney, Australia</sub> |
-| 624 | [Tim McGilchrist](https://github.com/tmcgilchrist) <sub>&#64;tmcgilchrist</sub> | **237** | 602 | <sub>Sydney, Australia</sub> |
-| 625 | [James Healy](https://github.com/yob) <sub>&#64;yob</sub> | **237** | 143 | <sub>Melbourne, Australia</sub> |
+| 620 | [Benny Guo (三钻)](https://github.com/bennyxguo) <sub>&#64;bennyxguo</sub> | **238** | 99 | <sub>Sydney, Australia</sub> |
+| 621 | [Ben Fulcher](https://github.com/benfulcher) <sub>&#64;benfulcher</sub> | **238** | 67 | <sub>Sydney, Australia</sub> |
+| 622 | [CMCDragonkai](https://github.com/CMCDragonkai) <sub>&#64;CMCDragonkai</sub> | **238** | 13 | <sub>Sydney, Australia</sub> |
+| 623 | [Tim McGilchrist](https://github.com/tmcgilchrist) <sub>&#64;tmcgilchrist</sub> | **237** | 602 | <sub>Sydney, Australia</sub> |
+| 624 | [James Healy](https://github.com/yob) <sub>&#64;yob</sub> | **237** | 143 | <sub>Melbourne, Australia</sub> |
+| 625 | [David Wengier](https://github.com/davidwengier) <sub>&#64;davidwengier</sub> | **237** | 135 | <sub>Melbourne, Australia</sub> |
 | 626 | [Alex Black](https://github.com/AlexDBlack) <sub>&#64;AlexDBlack</sub> | **237** | 0 | <sub>Melbourne, Australia</sub> |
 | 627 | [nikhil karkra](https://github.com/karkranikhil) <sub>&#64;karkranikhil</sub> | **236** | 477 | <sub>Melbourne, Australia</sub> |
 | 628 | [Nigel Stewart](https://github.com/nigels-com) <sub>&#64;nigels-com</sub> | **236** | 119 | <sub>Brisbane, Australia</sub> |
@@ -1324,7 +1324,7 @@
 | 674 | [Albert Still](https://github.com/albertstill) <sub>&#64;albertstill</sub> | **221** | 61 | <sub>Sydney, Australia</sub> |
 | 675 | [Isaac Elliott](https://github.com/LightAndLight) <sub>&#64;LightAndLight</sub> | **220** | 194 | <sub>Australia</sub> |
 | 676 | [James Goldie](https://github.com/jimjam-slam) <sub>&#64;jimjam-slam</sub> | **220** | 144 | <sub>Melbourne, Australia</sub> |
-| 677 | [Paul Annesley](https://github.com/pda) <sub>&#64;pda</sub> | **219** | 86 | <sub>Adelaide, Australia</sub> |
+| 677 | [Paul Annesley](https://github.com/pda) <sub>&#64;pda</sub> | **220** | 86 | <sub>Adelaide, Australia</sub> |
 | 678 | [Dylan Falconer](https://github.com/Falconerd) <sub>&#64;Falconerd</sub> | **219** | 71 | <sub>Melbourne, Australia</sub> |
 | 679 | [Sk Tanzir Mehedi](https://github.com/tanzirmehedi) <sub>&#64;tanzirmehedi</sub> | **219** | 45 | <sub>Australia</sub> |
 | 680 | [Cheng Zhang](https://github.com/chengzhag) <sub>&#64;chengzhag</sub> | **219** | 41 | <sub>Melbourne, Australia</sub> |

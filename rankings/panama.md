@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/QLCodec"><b>Oil3/QLCodec</b></a><br><sub>Quick Look Previewer extension to &#39;quicklook-play&#39; every video and audio formats not natively supported by macOS.</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
@@ -742,7 +742,7 @@
 | Java | 4 | █▌ | 130 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | Rust | 4 | █▌ | 129 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Ruby | 3 | █▏ | 150 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
-| Swift | 2 | ▊ | 355 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
+| Swift | 2 | ▊ | 357 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | HTML | 2 | ▊ | 68 | #38 <a href="https://github.com/CMBill/lxgw-wenkai-web">CMBill/lxgw-wenkai-web</a> |
 | Shell | 2 | ▊ | 29 | #80 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
 | Cuda | 1 | ▍ | 367 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |

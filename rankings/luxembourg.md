@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/Ningbarbosa8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ningbarbosa8/autodesk-flame-2026"><b>Ningbarbosa8/autodesk-flame-2026</b></a><br><sub>Autodesk Flame 2026 is compositing and visual effects software that lets artists finish high-end shots and grade footag…</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/wierklu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wierklu/ciphereditor"><b>wierklu/ciphereditor</b></a><br><sub>Web app for cryptography, coding and data encouraging beginners and pros alike to explore new operations and build own…</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/museek-plus"><b>eLvErDe/museek-plus</b></a><br><sub>Museek+: Client/server mode client for the SoulSeek peer-to-peer system</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kissalexandra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kissalexandra/Kayoko"><b>kissalexandra/Kayoko</b></a> <sub>archived</sub><br><sub>Clipboard manager for iOS.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">44</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/neopixl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neopixl/PixlUI"><b>neopixl/PixlUI</b></a><br><sub>Custom visual components</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">47</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ULHPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ULHPC/tutorials"><b>ULHPC/tutorials</b></a><br><sub>Tutorials for the usage of the Uni.lu HPC platform</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">48</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -742,13 +742,13 @@
 | JavaScript | 4 | █▌ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
-| HTML | 4 | █▌ | 805 | #59 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
+| HTML | 3 | █▏ | 651 | #59 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
 | CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
+| Rust | 2 | ▊ | 1.3k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
 | Pascal | 2 | ▊ | 634 | #42 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
 | Dockerfile | 2 | ▊ | 515 | #52 <a href="https://github.com/qdm12/godevcontainer">qdm12/godevcontainer</a> |
-| Rust | 1 | ▍ | 1.1k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
 | PowerShell | 1 | ▍ | 593 | #24 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |
 | Elixir | 1 | ▍ | 457 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 269 | #57 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
@@ -756,7 +756,7 @@
 | Svelte | 1 | ▍ | 213 | #76 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
 | Prolog | 1 | ▍ | 211 | #79 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
 | Scala | 1 | ▍ | 176 | #89 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
-| Objective-C | 1 | ▍ | 160 | #98 <a href="https://github.com/kissalexandra/Kayoko">kissalexandra/Kayoko</a> |
+| Objective-C | 1 | ▍ | 160 | #99 <a href="https://github.com/kissalexandra/Kayoko">kissalexandra/Kayoko</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

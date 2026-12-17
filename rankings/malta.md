@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/drag-rs"><b>crabnebula-dev/drag-rs</b></a><br><sub>Draggable for GUI apps</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -605,45 +605,45 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">9</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/DanieleGravina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanieleGravina/divergence-and-quality-diversity"><b>DanieleGravina/divergence-and-quality-diversity</b></a><br><sub>A collection of papers on divergence and quality diversity</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/TF2"><b>CM2Walki/TF2</b></a><br><sub>Dockerfile for automated build of a TF2 gameserver: https://hub.docker.com/r/cm2network/tf2/</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">32</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/mysql-dump-split"><b>ripienaar/mysql-dump-split</b></a> <sub>archived</sub><br><sub>Ruby script that splits a MySQL dump into a file per table.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">28</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/football_ai_commentary"><b>ChintanTrivedi/football&#95;ai&#95;commentary</b></a><br><sub>AI generating real-time football commentary</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/andrewbrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewbrg/deb-dev-machine"><b>andrewbrg/deb-dev-machine</b></a><br><sub>Quickly install common dev tools on Debian 10</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">19</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">9</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -739,7 +739,7 @@
 | No language detected | 8 | ███▊ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
 | TypeScript | 7 | ███▎ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
 | Shell | 6 | ██▉ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
-| C | 5 | ██▍ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
+| C | 5 | ██▍ | 1.0k | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
 | HTML | 3 | █▍ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | Rust | 3 | █▍ | 740 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
 | Java | 3 | █▍ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |

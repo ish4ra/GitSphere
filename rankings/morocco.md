@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
+<td align="right"><b>570</b></td>
+<td align="right">120</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-sidekiq"><b>seuros/capistrano-sidekiq</b></a><br><sub>Sidekiq integration for Capistrano</sub></td>
 <td align="right"><b>561</b></td>
 <td align="right">301</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
-<td align="right"><b>545</b></td>
-<td align="right">116</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 216 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

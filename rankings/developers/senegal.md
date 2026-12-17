@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 198</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -905,8 +905,8 @@
 | 263 | [Daniel André Sogo DIEME](https://github.com/Sogo28) <sub>&#64;Sogo28</sub> | **8** | 52 | <sub>Dakar, Senegal</sub> |
 | 264 | [Moustoifa Ben Kamal Moussa](https://github.com/soszaboss) <sub>&#64;soszaboss</sub> | **8** | 38 | <sub>Dakar, Senegal</sub> |
 | 265 | [Enock Mambou](https://github.com/mcphen) <sub>&#64;mcphen</sub> | **8** | 37 | <sub>Dakar, Senegal</sub> |
-| 266 | [SAER MARI GUEYE](https://github.com/Samagu0) <sub>&#64;Samagu0</sub> | **8** | 34 | <sub>Senegal</sub> |
-| 267 | [Mamadou Yassarou Diallo](https://github.com/Yass-Rext) <sub>&#64;Yass-Rext</sub> | **8** | 34 | <sub>Thies, Senegal</sub> |
+| 266 | [Mamadou Yassarou Diallo](https://github.com/Yass-Rext) <sub>&#64;Yass-Rext</sub> | **8** | 35 | <sub>Thies, Senegal</sub> |
+| 267 | [SAER MARI GUEYE](https://github.com/Samagu0) <sub>&#64;Samagu0</sub> | **8** | 34 | <sub>Senegal</sub> |
 | 268 | [Moussa Sagna](https://github.com/Kalamoulah) <sub>&#64;Kalamoulah</sub> | **8** | 32 | <sub>Dakar, Senegal</sub> |
 | 269 | [Khaly DIENG](https://github.com/Khaly17) <sub>&#64;Khaly17</sub> | **8** | 32 | <sub>Dakar - Senegal</sub> |
 | 270 | [isomael](https://github.com/Isomael10) <sub>&#64;Isomael10</sub> | **8** | 31 | <sub>Senegal</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,15 +158,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/address-book"><b>catchain/address-book</b></a><br><sub>Tonscan.org addresses repository</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">30</td>
+<td align="right"><b>30</b></td>
+<td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/gram-vanity"><b>catchain/gram-vanity</b></a><br><sub>Local vanity address miner for Telegram Wallet</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">12</td>
+<td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 21 | ████████ | 744 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | TypeScript | 13 | █████ | 264 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| JavaScript | 11 | ████▎ | 466 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| JavaScript | 11 | ████▎ | 467 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | Python | 8 | ███ | 59 | #38 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
 | PHP | 7 | ██▋ | 271 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | CSS | 7 | ██▋ | 134 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |

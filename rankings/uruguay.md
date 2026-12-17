@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/DiegoCaraballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoCaraballo/Email-extractor"><b>DiegoCaraballo/Email-extractor</b></a><br><sub>The main functionality is to extract all the emails from one or several URLs - La funcionalidad principal es extraer to…</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">74</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
 <td align="right"><b>197</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/react-bootstrap-icons"><b>ismamz/react-bootstrap-icons</b></a><br><sub>React component for Bootstrap Icons</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/DiegoCaraballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoCaraballo/Email-extractor"><b>DiegoCaraballo/Email-extractor</b></a><br><sub>The main functionality is to extract all the emails from one or several URLs - La funcionalidad principal es extraer to…</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">74</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Lowercases.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lowercases/tcprstat"><b>Lowercases/tcprstat</b></a><br><sub>Passive TCP response time analysis tool</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">67</td>
 <td>C</td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite-plugin-full-reload"><b>ElMassimo/vite-plugin-full-reload</b></a><br><sub>♻️ Automatically reload the page when files are modified</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/EncodingHelper"><b>titoBouzout/EncodingHelper</b></a><br><sub>Guess encoding of files, show in status bar, convert to UTF-8 from a variete of encodings..</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">29</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite-plugin-full-reload"><b>ElMassimo/vite-plugin-full-reload</b></a><br><sub>♻️ Automatically reload the page when files are modified</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -755,7 +755,7 @@
 | Assembly | 1 | ▍ | 192 | #75 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
 | SCSS | 1 | ▍ | 190 | #76 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |
 | Objective-C | 1 | ▍ | 182 | #78 <a href="https://github.com/jeremangnr/JNKeychain">jeremangnr/JNKeychain</a> |
-| C | 1 | ▍ | 180 | #79 <a href="https://github.com/Lowercases/tcprstat">Lowercases/tcprstat</a> |
+| C | 1 | ▍ | 179 | #79 <a href="https://github.com/Lowercases/tcprstat">Lowercases/tcprstat</a> |
 | Go | 1 | ▍ | 179 | #80 <a href="https://github.com/pote/philote">pote/philote</a> |
 | HCL | 1 | ▍ | 154 | #100 <a href="https://github.com/fedekau/terraform-with-circleci-example">fedekau/terraform-with-circleci-example</a> |
 

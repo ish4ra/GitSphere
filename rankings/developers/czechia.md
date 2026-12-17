@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 269</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crauzer"><b>Crauzer</b></a><br><sub>&#64;Crauzer</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/vorner"><img src="https://avatars.githubusercontent.com/u/11783500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vorner"><b>Michal &#39;vorner&#39; Vaner</b></a><br><sub>&#64;vorner</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">73</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -917,10 +917,10 @@
 | 275 | [Adam Horacek](https://github.com/adamhoracek) <sub>&#64;adamhoracek</sub> | **132** | 7 | <sub>Czech Republic</sub> |
 | 276 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **131** | 256 | <sub>Czech republic</sub> |
 | 277 | [Jan Kučera](https://github.com/hclivess) <sub>&#64;hclivess</sub> | **131** | 86 | <sub>Ostrava</sub> |
-| 278 | [Roman Podymov](https://github.com/RomanPodymov) <sub>&#64;RomanPodymov</sub> | **131** | 48 | <sub>Pilsen, Czech republic</sub> |
-| 279 | [Pavel Savara](https://github.com/pavelsavara) <sub>&#64;pavelsavara</sub> | **129** | 82 | <sub>Prague</sub> |
-| 280 | [Zbynek Roubalik](https://github.com/zroubalik) <sub>&#64;zroubalik</sub> | **128** | 95 | <sub>Czech Republic</sub> |
-| 281 | [Jana Moudrá](https://github.com/Janamou) <sub>&#64;Janamou</sub> | **128** | 22 | <sub>Prague</sub> |
+| 278 | [Roman Podymov](https://github.com/RomanPodymov) <sub>&#64;RomanPodymov</sub> | **130** | 48 | <sub>Pilsen, Czech republic</sub> |
+| 279 | [Pavel Savara](https://github.com/pavelsavara) <sub>&#64;pavelsavara</sub> | **129** | 83 | <sub>Prague</sub> |
+| 280 | [Jana Moudrá](https://github.com/Janamou) <sub>&#64;Janamou</sub> | **129** | 22 | <sub>Prague</sub> |
+| 281 | [Zbynek Roubalik](https://github.com/zroubalik) <sub>&#64;zroubalik</sub> | **128** | 95 | <sub>Czech Republic</sub> |
 | 282 | [Alexander Sosedkin](https://github.com/t184256) <sub>&#64;t184256</sub> | **127** | 146 | <sub>Brno, Czech Republic</sub> |
 | 283 | [ashlen](https://github.com/ashleney) <sub>&#64;ashleney</sub> | **127** | 66 | <sub>Prague, Czech Republic</sub> |
 | 284 | [Michal Bubílek](https://github.com/bubilem) <sub>&#64;bubilem</sub> | **127** | 26 | <sub>Varnsdorf</sub> |
@@ -1123,7 +1123,7 @@
 | 481 | [Michal Doubek](https://github.com/coofcookie) <sub>&#64;coofcookie</sub> | **70** | 0 | <sub>Czech Republic</sub> |
 | 482 | [Jan Sedivy](https://github.com/jansedivy) <sub>&#64;jansedivy</sub> | **70** | 0 | <sub>Prague</sub> |
 | 483 | [Yuri Nezdemkovski](https://github.com/nezdemkovski) <sub>&#64;nezdemkovski</sub> | **70** | 0 | <sub>Prague, Czech Republic</sub> |
-| 484 | [Petr Pivoňka](https://github.com/BigBang1112) <sub>&#64;BigBang1112</sub> | **69** | 73 | <sub>Jihočeský kraj, Czech Republic</sub> |
+| 484 | [Petr Pivoňka](https://github.com/BigBang1112) <sub>&#64;BigBang1112</sub> | **69** | 74 | <sub>Jihočeský kraj, Czech Republic</sub> |
 | 485 | [Tomáš Křehlík](https://github.com/tomaskrehlik) <sub>&#64;tomaskrehlik</sub> | **69** | 33 | <sub>Czech Republic</sub> |
 | 486 | [Daniel Bulant](https://github.com/danbulant) <sub>&#64;danbulant</sub> | **69** | 0 | <sub>Czech Republic</sub> |
 | 487 | [Matěj Týč](https://github.com/matejak) <sub>&#64;matejak</sub> | **69** | 0 | <sub>Brno</sub> |

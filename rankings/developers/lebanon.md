@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -849,17 +849,17 @@
 | 215 | [Mohamad Moheb](https://github.com/MohamadMoheb) <sub>&#64;MohamadMoheb</sub> | **20** | 5 | <sub>Rmeileh, Lebanon</sub> |
 | 216 | [Mohamad Kalaaji](https://github.com/technolaaji) <sub>&#64;technolaaji</sub> | **20** | 3 | <sub>Lebanon/Beirut</sub> |
 | 217 | [Dory Khawand](https://github.com/darius-os) <sub>&#64;darius-os</sub> | **20** | 1 | <sub>Beirut, Lebanon</sub> |
-| 218 | [Ahmad Msouti](https://github.com/asa644) <sub>&#64;asa644</sub> | **19** | 36 | <sub>Beirut, Lebanon</sub> |
-| 219 | [Abbas Jaber](https://github.com/abbasjaber) <sub>&#64;abbasjaber</sub> | **19** | 29 | <sub>Lebanon</sub> |
-| 220 | [Jeanpierre Nashef](https://github.com/jeanpierrenashef) <sub>&#64;jeanpierrenashef</sub> | **19** | 25 | <sub>Beirut, Lebanon</sub> |
-| 221 | [Hussein Allaw](https://github.com/allawhussein) <sub>&#64;allawhussein</sub> | **19** | 21 | <sub>Lebanon</sub> |
-| 222 | [Salma Dalaty](https://github.com/salmadalaty) <sub>&#64;salmadalaty</sub> | **19** | 19 | <sub>Beirut, Lebanon</sub> |
-| 223 | [Hadi Hijazi](https://github.com/HadiHz88) <sub>&#64;HadiHz88</sub> | **19** | 18 | <sub>Lebanon</sub> |
-| 224 | [Moustafa Haydar](https://github.com/Moustafa-Haydar) <sub>&#64;Moustafa-Haydar</sub> | **19** | 11 | <sub>Lebanon</sub> |
-| 225 | [Mohammad Fneish](https://github.com/MohammadFneish7) <sub>&#64;MohammadFneish7</sub> | **19** | 10 | <sub>Lebanon</sub> |
-| 226 | [Ali Kalout](https://github.com/Ali-Kalout) <sub>&#64;Ali-Kalout</sub> | **19** | 8 | <sub>Beirut, Lebanon</sub> |
-| 227 | [Jihad Ftouny](https://github.com/jihadftouny) <sub>&#64;jihadftouny</sub> | **19** | 6 | <sub>Lebanon</sub> |
-| 228 | [Tarek Tarabichi](https://github.com/LebToki) <sub>&#64;LebToki</sub> | **19** | 0 | <sub>Beirut</sub> |
+| 218 | [Tarek Tarabichi](https://github.com/LebToki) <sub>&#64;LebToki</sub> | **20** | 0 | <sub>Beirut</sub> |
+| 219 | [Ahmad Msouti](https://github.com/asa644) <sub>&#64;asa644</sub> | **19** | 36 | <sub>Beirut, Lebanon</sub> |
+| 220 | [Abbas Jaber](https://github.com/abbasjaber) <sub>&#64;abbasjaber</sub> | **19** | 29 | <sub>Lebanon</sub> |
+| 221 | [Jeanpierre Nashef](https://github.com/jeanpierrenashef) <sub>&#64;jeanpierrenashef</sub> | **19** | 25 | <sub>Beirut, Lebanon</sub> |
+| 222 | [Hussein Allaw](https://github.com/allawhussein) <sub>&#64;allawhussein</sub> | **19** | 21 | <sub>Lebanon</sub> |
+| 223 | [Salma Dalaty](https://github.com/salmadalaty) <sub>&#64;salmadalaty</sub> | **19** | 19 | <sub>Beirut, Lebanon</sub> |
+| 224 | [Hadi Hijazi](https://github.com/HadiHz88) <sub>&#64;HadiHz88</sub> | **19** | 18 | <sub>Lebanon</sub> |
+| 225 | [Moustafa Haydar](https://github.com/Moustafa-Haydar) <sub>&#64;Moustafa-Haydar</sub> | **19** | 11 | <sub>Lebanon</sub> |
+| 226 | [Mohammad Fneish](https://github.com/MohammadFneish7) <sub>&#64;MohammadFneish7</sub> | **19** | 10 | <sub>Lebanon</sub> |
+| 227 | [Ali Kalout](https://github.com/Ali-Kalout) <sub>&#64;Ali-Kalout</sub> | **19** | 8 | <sub>Beirut, Lebanon</sub> |
+| 228 | [Jihad Ftouny](https://github.com/jihadftouny) <sub>&#64;jihadftouny</sub> | **19** | 6 | <sub>Lebanon</sub> |
 | 229 | [Marwa Al-Shahal](https://github.com/marwa-shahal) <sub>&#64;marwa-shahal</sub> | **18** | 120 | <sub>Tripoli, Lebanon</sub> |
 | 230 | [Antoine Rebeiz](https://github.com/rebeizantoine) <sub>&#64;rebeizantoine</sub> | **18** | 67 | <sub>Lebanon 🇱🇧</sub> |
 | 231 | [Jean-Paul Bassil](https://github.com/JeanPaulBassil) <sub>&#64;JeanPaulBassil</sub> | **18** | 62 | <sub>Lebanon</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,624 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,661 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

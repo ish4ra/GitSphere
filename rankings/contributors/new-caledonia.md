@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 321</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 123</sub> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 321</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 125</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>123</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>125</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–123
+### Ranks 101–125
 
 <details>
-<summary><b>Ranks 101–123</b></summary>
+<summary><b>Ranks 101–125</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -954,9 +954,11 @@
 | 118 | [Anthony Ng pan](https://github.com/xd390) <sub>&#64;xd390</sub> | **1** | 0 | 0 | 0 | 1 |
 | 119 | [Gildas](https://github.com/gildas-declercq) <sub>&#64;gildas-declercq</sub> | **1** | 0 | 0 | 0 | 1 |
 | 120 | [Melvin Deplanque](https://github.com/melvind94) <sub>&#64;melvind94</sub> | **1** | 0 | 0 | 0 | 0 |
-| 121 | [Numa NC](https://github.com/enumanc) <sub>&#64;enumanc</sub> | **1** | 0 | 0 | 0 | 1 |
-| 122 | [FONT Lionel](https://github.com/LionelFONT) <sub>&#64;LionelFONT</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
+| 121 | [Cynthia TAHIATA](https://github.com/5054TAH) <sub>&#64;5054TAH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [AdagioLegacy](https://github.com/adagiolegacy-official) <sub>&#64;adagiolegacy-official</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Numa NC](https://github.com/enumanc) <sub>&#64;enumanc</sub> | **1** | 0 | 0 | 0 | 1 |
+| 124 | [FONT Lionel](https://github.com/LionelFONT) <sub>&#64;LionelFONT</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1020,7 +1022,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 242 of 321 discovered developers (79 awaiting measurement).
+- **Measured:** 249 of 321 discovered developers (72 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 38 of 65 in round 1.

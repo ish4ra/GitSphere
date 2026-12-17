@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">33</td>
-<td>Python</td>
+<td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">9</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
+<td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">8</td>
-<td>—</td>
+<td align="right">32</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">81</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-cocoa"><b>paulgavrikov/xiaomi-miband-cocoa</b></a><br><sub>Access Xiaomi MiBand from OS X via Bluetooth LE.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">41</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/aniskoubaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aniskoubaa/ros_essentials_cpp"><b>aniskoubaa/ros&#95;essentials&#95;cpp</b></a></td>
 <td align="right"><b>163</b></td>
-<td align="right">149</td>
+<td align="right">148</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

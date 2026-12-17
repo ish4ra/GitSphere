@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | <a href="./contributors/gibraltar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 76</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | <a href="./contributors/gibraltar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 77</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/aliens-vs-predator"><b>miohtama/aliens-vs-predator</b></a><br><sub>Aliens vs. Predator Gold source code</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td>C</td>
 </tr>
 <tr>

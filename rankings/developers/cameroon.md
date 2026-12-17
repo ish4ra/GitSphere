@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 241</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 248</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7</sub></td>
-<td align="right"><b>1,262</b></td>
+<td align="right"><b>1,264</b></td>
 <td align="right">280</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">41</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">171</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">91</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">39</td>
 <td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">83</td>
 <td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">41</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">171</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1137,8 +1137,8 @@
 | 495 | [Martin Luther ETOUMAN NDAMBWE](https://github.com/Martin-Luther) <sub>&#64;Martin-Luther</sub> | **11** | 12 | <sub>Douala / Cameroon</sub> |
 | 496 | [BRICE SIMO](https://github.com/bristolcity) <sub>&#64;bristolcity</sub> | **11** | 5 | <sub>BAFOUSSAM CAMEROON</sub> |
 | 497 | [Gwagsi](https://github.com/gwagsi) <sub>&#64;gwagsi</sub> | **10** | 106 | <sub>Yaounde, Cameroon</sub> |
-| 498 | [ndemeyvan](https://github.com/ndemeyvan) <sub>&#64;ndemeyvan</sub> | **10** | 81 | <sub>Douala/Cameroon</sub> |
-| 499 | [Mua Wallace](https://github.com/mua-wallace) <sub>&#64;mua-wallace</sub> | **10** | 80 | <sub>Douala/Cameroon</sub> |
+| 498 | [Mua Wallace](https://github.com/mua-wallace) <sub>&#64;mua-wallace</sub> | **10** | 80 | <sub>Douala/Cameroon</sub> |
+| 499 | [ndemeyvan](https://github.com/ndemeyvan) <sub>&#64;ndemeyvan</sub> | **10** | 80 | <sub>Douala/Cameroon</sub> |
 | 500 | [Safari Ousman](https://github.com/safariousman02-byte) <sub>&#64;safariousman02-byte</sub> | **10** | 78 | <sub>Cameroon, Buea</sub> |
 
 </details>

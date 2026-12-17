@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Fluid-Simulation"><b>PavelDoGreat/Fluid-Simulation</b></a><br><sub>This project will be a complete rewrite of my mobile app Fluid Simulation. It will be done in an open-source way and ho…</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">12</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/softwarerero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/softwarerero/meteor-accounts-t9n"><b>softwarerero/meteor-accounts-t9n</b></a><br><sub>Translations for meteor account&#39;s error messages</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">83</td>
 <td>CoffeeScript</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Fluid-Simulation"><b>PavelDoGreat/Fluid-Simulation</b></a><br><sub>This project will be a complete rewrite of my mobile app Fluid Simulation. It will be done in an open-source way and ho…</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">12</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -750,8 +750,8 @@
 | Roff | 1 | ▍ | 1.3k | #4 <a href="https://github.com/matiasinsaurralde/facebook-tunnel">matiasinsaurralde/facebook-tunnel</a> |
 | HLSL | 1 | ▍ | 1.1k | #5 <a href="https://github.com/PavelDoGreat/Super-Blur">PavelDoGreat/Super-Blur</a> |
 | Dart | 1 | ▍ | 283 | #12 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
-| CoffeeScript | 1 | ▍ | 84 | #34 <a href="https://github.com/softwarerero/meteor-accounts-t9n">softwarerero/meteor-accounts-t9n</a> |
-| Zig | 1 | ▍ | 84 | #35 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |
+| Zig | 1 | ▍ | 85 | #34 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |
+| CoffeeScript | 1 | ▍ | 84 | #35 <a href="https://github.com/softwarerero/meteor-accounts-t9n">softwarerero/meteor-accounts-t9n</a> |
 | No language detected | 1 | ▍ | 77 | #40 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
 | HCL | 1 | ▍ | 62 | #50 <a href="https://github.com/NodesBlocks/testnet-examples">NodesBlocks/testnet-examples</a> |
 | CSS | 1 | ▍ | 44 | #62 <a href="https://github.com/wcs/tepid">wcs/tepid</a> |

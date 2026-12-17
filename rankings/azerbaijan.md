@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/skills"><b>kamranbekirovyz/skills</b></a><br><sub>🤖 Agentic skills for building beautiful Flutter apps</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/raven"><b>martian56/raven</b></a><br><sub>Raven is a new systems and application programming language designed to combine the performance and control of C++, the…</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">31</td>
+<td align="right"><b>117</b></td>
+<td align="right">32</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -416,38 +416,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/tessery"><b>martian56/tessery</b></a><br><sub>Self-hosted platform to design software systems visually, generate their code and deploy them from development to produ…</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">22</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/venx"><b>martian56/venx</b></a><br><sub>Wifi cracking, pentesting tool. Pre-connection and Post-connection attacks. Capturing handshakes and cracking existing…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/production-ready-DDD-EDA-Azure"><b>TuralSuleymani/production-ready-DDD-EDA-Azure</b></a><br><sub>Ultimate Domain-Driven Design on Azure: production-grade .NET service demonstrating CQRS, transactional outbox, Cosmos…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Portfolio-website"><b>MuradIsazade777/Portfolio-website</b></a><br><sub>Hello everyone My name is Murad. I have edited my first portfolio site here. I have added HTML CSS JS here. You can loo…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/6p30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/6p30/mriya"><b>6p30/mriya</b></a><br><sub>a scrolling x11 window manager.</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">1</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/tessery"><b>martian56/tessery</b></a><br><sub>Self-hosted platform to design software systems visually, generate their code and deploy them from development to produ…</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">22</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -735,7 +735,7 @@
 | Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | TypeScript | 10 | ███▎ | 7.1k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | JavaScript | 9 | ██▉ | 455 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| No language detected | 8 | ██▌ | 870 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| No language detected | 8 | ██▌ | 871 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | C# | 8 | ██▌ | 845 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Dart | 8 | ██▌ | 813 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | Swift | 6 | █▉ | 552 | #28 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
@@ -744,11 +744,11 @@
 | Astro | 3 | █ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Java | 3 | █ | 319 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | C | 3 | █ | 223 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
-| Rust | 2 | ▋ | 687 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| Rust | 2 | ▋ | 688 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | PHP | 1 | ▍ | 387 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | QML | 1 | ▍ | 165 | #23 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
-| CSS | 1 | ▍ | 63 | #59 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
+| CSS | 1 | ▍ | 63 | #60 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 56 | #70 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #79 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | <a href="./contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟡 120</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 368</sub></a> | <a href="./contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟡 122</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PrivacySafeDocs"><b>kaku2015/PrivacySafeDocs</b></a><br><sub>The documents of Sgallery.</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">232</td>
+<td align="right">233</td>
 <td>HTML</td>
 </tr>
 <tr>

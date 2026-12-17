@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/pdfparser"><b>PrinsFrank/pdfparser</b></a><br><sub>PHP library to read and extract text, markdown, metadata &amp; images from PDFs - Fast &amp; Low memory - Built from scratch</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">22</td>
+<td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>

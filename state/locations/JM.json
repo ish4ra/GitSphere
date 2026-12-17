@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T03:03:01.015Z",
 "terms": {"count":70,"fingerprint":"70:c127a291"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Jamaica","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:30Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:01.015Z","stats":{"splits":28,"leaves":28,"pages":62}},
+"specIndex": 1,
+"active": {"term":"Jamaica","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T23:42:36.019Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":62,"accounts":1891},
-"updatedAt": "2026-11-23T03:03:01.015Z"
+"stats": {"requests":96,"pages":68,"accounts":2151},
+"updatedAt": "2026-12-16T23:42:36.019Z"
 }

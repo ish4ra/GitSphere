@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130 · 0 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/revolta12"><img src="https://avatars.githubusercontent.com/u/203135390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revolta12"><b>NizioDevT</b></a><br><sub>&#64;revolta12 · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/25086luciomalik"><img src="https://avatars.githubusercontent.com/u/342847022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25086luciomalik"><b>Lucio Amaral</b></a><br><sub>&#64;25086luciomalik · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/ninokoba91"><img src="https://avatars.githubusercontent.com/u/128244097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninokoba91"><b>Eugenio Baptista Miguel</b></a><br><sub>&#64;ninokoba91 · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/itadseis-alt"><img src="https://avatars.githubusercontent.com/u/239285203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itadseis-alt"><b>Lybra Mendes</b></a><br><sub>&#64;itadseis-alt · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/springprotectionataurosite"><img src="https://avatars.githubusercontent.com/u/366911760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/springprotectionataurosite"><b>Perlindungan Pegas Aaurosit</b></a><br><sub>&#64;springprotectionataurosite · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/welcaaman"><img src="https://avatars.githubusercontent.com/u/292289197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/welcaaman"><b>Welca Aman</b></a><br><sub>&#64;welcaaman · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/dbootrego-star"><img src="https://avatars.githubusercontent.com/u/248585189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbootrego-star"><b>Julio Amaral do Rego</b></a><br><sub>&#64;dbootrego-star · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/FlavioCristinoBubu"><img src="https://avatars.githubusercontent.com/u/153350612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlavioCristinoBubu"><b>Flavio11</b></a><br><sub>&#64;FlavioCristinoBubu · 7 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/agonzagasarmento-creator"><img src="https://avatars.githubusercontent.com/u/301567984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agonzagasarmento-creator"><b>Augusto Mario Gonzaga Sarmento</b></a><br><sub>&#64;agonzagasarmento-creator · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Dhax0311"><img src="https://avatars.githubusercontent.com/u/153279642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dhax0311"><b>Guevara Viana</b></a><br><sub>&#64;Dhax0311 · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -403,17 +412,8 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996 · 0 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130 · 0 followers</sub></td>
+<td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996 · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -765,7 +765,7 @@
 | 6 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **3** | #13 |
 | 7 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **2** | #47 |
 | 8 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **1** | #2 |
-| 9 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #42 |
+| 9 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #43 |
 | 10 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **1** | #70 |
 
 </details>

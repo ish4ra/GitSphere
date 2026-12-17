@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/m-adawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-adawi/swarm-cd"><b>m-adawi/swarm-cd</b></a><br><sub>SwarmCD: Declarative GitOps and Continuous Deployment tool for Docker Swarm.</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">28</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/WebApiHMACAuthentication"><b>tjoudeh/WebApiHMACAuthentication</b></a><br><sub>Project shows how to implement HMAC Authentication is ASP.NET Web API 2</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">109</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/m-adawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-adawi/swarm-cd"><b>m-adawi/swarm-cd</b></a><br><sub>SwarmCD: Declarative GitOps and Continuous Deployment tool for Docker Swarm.</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">28</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database"><b>DefinetlyNotAI/Full&#95;Flipper&#95;Database</b></a> <sub>archived</sub><br><sub>The one and only flipper zero Database for all your pen-testing needs, includes everything.</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">8</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/rknastenka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rknastenka/obsidian-mini-notes"><b>rknastenka/obsidian-mini-notes</b></a><br><sub>Your quick thoughts, beautifully displayed, with a Google Keep-style colorful card-based view.</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database"><b>DefinetlyNotAI/Full&#95;Flipper&#95;Database</b></a> <sub>archived</sub><br><sub>The one and only flipper zero Database for all your pen-testing needs, includes everything.</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">8</td>
-<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -740,14 +740,14 @@
 | Java | 7 | ███▎ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | No language detected | 6 | ██▉ | 917 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | █▉ | 295 | #59 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
-| Go | 3 | █▍ | 453 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
+| Go | 3 | █▍ | 455 | #29 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | PHP | 2 | █ | 309 | #21 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | C++ | 2 | █ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #41 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 198 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #67 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #17 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
-| PowerShell | 1 | ▌ | 125 | #48 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
+| PowerShell | 1 | ▌ | 126 | #47 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #58 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
 | VHDL | 1 | ▌ | 93 | #61 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
 | Shell | 1 | ▌ | 87 | #66 <a href="https://github.com/mohatb/kubectl-exec">mohatb/kubectl-exec</a> |

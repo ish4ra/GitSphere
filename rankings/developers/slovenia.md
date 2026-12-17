@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,7 +752,7 @@
 | 118 | [Ziga Zajc](https://github.com/zigazajc007) <sub>&#64;zigazajc007</sub> | **60** | 43 | <sub>Slovenia</sub> |
 | 119 | [Alja Isakovic](https://github.com/ialja) <sub>&#64;ialja</sub> | **60** | 23 | <sub>Ljubljana, Slovenia</sub> |
 | 120 | [Bojan Jurca](https://github.com/BojanJurca) <sub>&#64;BojanJurca</sub> | **60** | 18 | <sub>Slovenia</sub> |
-| 121 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **59** | 199 | <sub>Slovenia</sub> |
+| 121 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **58** | 199 | <sub>Slovenia</sub> |
 | 122 | [Miha Markič](https://github.com/MihaMarkic) <sub>&#64;MihaMarkic</sub> | **58** | 69 | <sub>Nova Gorica, Slovenia</sub> |
 | 123 | [Rok Češnovar](https://github.com/rok-cesnovar) <sub>&#64;rok-cesnovar</sub> | **58** | 18 | <sub>Cerknica, Slovenia</sub> |
 | 124 | [Peter Us](https://github.com/ptrus) <sub>&#64;ptrus</sub> | **57** | 44 | <sub>Slovenia</sub> |
@@ -765,7 +765,7 @@
 | 131 | [Anze Mur](https://github.com/anzemur) <sub>&#64;anzemur</sub> | **54** | 42 | <sub>Slovenia</sub> |
 | 132 | [Taj Tkalec](https://github.com/tfourj) <sub>&#64;tfourj</sub> | **54** | 38 | <sub>Slovenia</sub> |
 | 133 | [Luka Zakrajšek](https://github.com/bancek) <sub>&#64;bancek</sub> | **53** | 158 | <sub>Ljubljana, Slovenia</sub> |
-| 134 | [Martin Domajnko](https://github.com/martines3000) <sub>&#64;martines3000</sub> | **53** | 67 | <sub>Slovenia Maribor</sub> |
+| 134 | [Martin Domajnko](https://github.com/martines3000) <sub>&#64;martines3000</sub> | **52** | 67 | <sub>Slovenia Maribor</sub> |
 | 135 | [Marko Pavlin](https://github.com/s54mtb) <sub>&#64;s54mtb</sub> | **52** | 32 | <sub>Slovenia</sub> |
 | 136 | [Alenka Frim](https://github.com/AlenkaF) <sub>&#64;AlenkaF</sub> | **52** | 29 | <sub>Slovenia</sub> |
 | 137 | [Simon Šuster](https://github.com/SimonSuster) <sub>&#64;SimonSuster</sub> | **51** | 42 | <sub>Slovenia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/fastapi-beyond-crud-docs"><b>jod35/fastapi-beyond-crud-docs</b></a><br><sub>This is the course website for FastAPI Beyond CRUD</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 10 | ██▎ | 341 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | PHP | 9 | ██ | 888 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | No language detected | 5 | █▏ | 196 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
-| HTML | 4 | ▉ | 259 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
+| HTML | 4 | ▉ | 258 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | Go | 3 | ▋ | 324 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C | 3 | ▋ | 272 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | Shell | 3 | ▋ | 210 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |

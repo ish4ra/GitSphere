@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>116</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/shyrz"><img src="https://avatars.githubusercontent.com/u/5728981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyrz"><b>Shyrz</b></a><br><sub>&#64;shyrz · 128 followers</sub></td>
+<td><a href="https://github.com/shyrz"><img src="https://avatars.githubusercontent.com/u/5728981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyrz"><b>Shyrz</b></a><br><sub>&#64;shyrz · 127 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">41</td>
 <td align="right">1</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–116
+### Ranks 101–117
 
 <details>
-<summary><b>Ranks 101–116</b></summary>
+<summary><b>Ranks 101–117</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -938,18 +938,19 @@
 | 102 | [Mikhail Siparau](https://github.com/mikhailsiparau) <sub>&#64;mikhailsiparau</sub> | **2** | 0 | 0 | 0 | 0 |
 | 103 | [Andy Heggs](https://github.com/andyheggs) <sub>&#64;andyheggs</sub> | **2** | 0 | 0 | 0 | 0 |
 | 104 | [John](https://github.com/ReayrtNyGit) <sub>&#64;ReayrtNyGit</sub> | **2** | 0 | 0 | 0 | 0 |
-| 105 | [Basem Abdeldayem](https://github.com/Basem-Vibes) <sub>&#64;Basem-Vibes</sub> | **2** | 0 | 0 | 0 | 0 |
-| 106 | [Uzair S.](https://github.com/iuzairsaeed) <sub>&#64;iuzairsaeed</sub> | **1** | 1 | 0 | 0 | 0 |
-| 107 | [Tobias Morris](https://github.com/tobiasmorrisyb) <sub>&#64;tobiasmorrisyb</sub> | **1** | 1 | 0 | 0 | 0 |
-| 108 | [leewillis](https://github.com/leewillis) <sub>&#64;leewillis</sub> | **1** | 1 | 0 | 0 | 0 |
-| 109 | [Matt Ward](https://github.com/dannmat) <sub>&#64;dannmat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [Ash Leece](https://github.com/AshLeece) <sub>&#64;AshLeece</sub> | **1** | 0 | 0 | 0 | 1 |
-| 111 | [Jon Douglas-Beveridge](https://github.com/JBevvy) <sub>&#64;JBevvy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 112 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 113 | [Ctrl&#95;Alt&#95;Ed](https://github.com/CtrlAltEd) <sub>&#64;CtrlAltEd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 114 | [Optimus Fabius](https://github.com/fabiusoptimus) <sub>&#64;fabiusoptimus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 115 | [Matthew Sayle Danucore](https://github.com/MSayleDanucore) <sub>&#64;MSayleDanucore</sub> | **1** | 0 | 0 | 0 | 0 |
-| 116 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
+| 105 | [Steven A Moule](https://github.com/66656c6c6f7574) <sub>&#64;66656c6c6f7574</sub> | **2** | 0 | 0 | 0 | 2 |
+| 106 | [Basem Abdeldayem](https://github.com/Basem-Vibes) <sub>&#64;Basem-Vibes</sub> | **2** | 0 | 0 | 0 | 0 |
+| 107 | [Uzair S.](https://github.com/iuzairsaeed) <sub>&#64;iuzairsaeed</sub> | **1** | 1 | 0 | 0 | 0 |
+| 108 | [Tobias Morris](https://github.com/tobiasmorrisyb) <sub>&#64;tobiasmorrisyb</sub> | **1** | 1 | 0 | 0 | 0 |
+| 109 | [leewillis](https://github.com/leewillis) <sub>&#64;leewillis</sub> | **1** | 1 | 0 | 0 | 0 |
+| 110 | [Matt Ward](https://github.com/dannmat) <sub>&#64;dannmat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [Ash Leece](https://github.com/AshLeece) <sub>&#64;AshLeece</sub> | **1** | 0 | 0 | 0 | 1 |
+| 112 | [Jon Douglas-Beveridge](https://github.com/JBevvy) <sub>&#64;JBevvy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 114 | [Ctrl&#95;Alt&#95;Ed](https://github.com/CtrlAltEd) <sub>&#64;CtrlAltEd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 115 | [Optimus Fabius](https://github.com/fabiusoptimus) <sub>&#64;fabiusoptimus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 116 | [Matthew Sayle Danucore](https://github.com/MSayleDanucore) <sub>&#64;MSayleDanucore</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1013,10 +1014,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 255 of 364 discovered developers (109 awaiting measurement).
+- **Measured:** 262 of 364 discovered developers (102 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 36 of 39 in round 1.
+- **Location discovery:** term 39 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

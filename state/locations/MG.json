@@ -6,9 +6,9 @@
 "terms": {"count":174,"fingerprint":"174:f8851c46"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Madagascar","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-02T08:11:58Z","2026-11-23T12:47:56Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2022-02-09T03:35:58Z","2024-07-02T08:11:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:23:59Z","2022-02-09T03:35:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:23:58Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:47:56.065Z","stats":{"splits":30,"leaves":27,"pages":60}},
+"active": {"term":"Madagascar","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-02T08:11:58Z","2026-11-23T12:47:56Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2022-02-09T03:35:58Z","2024-07-02T08:11:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:23:59Z","2022-02-09T03:35:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:23:58Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:47:56.065Z","stats":{"splits":30,"leaves":27,"pages":66}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":60,"accounts":1899},
+"stats": {"requests":96,"pages":66,"accounts":2199},
 "updatedAt": "2026-11-23T12:47:56.065Z"
 }

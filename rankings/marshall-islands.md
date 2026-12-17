@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Naville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naville/Elysium"><b>Naville/Elysium</b></a><br><sub>Random Code Generated From /dev/urandom</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -757,7 +757,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 31 multi-repository owners are queued for expansion.
-- **Location discovery:** term 45 of 62 in round 1.
+- **Location discovery:** term 48 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

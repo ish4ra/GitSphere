@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 201</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,45 +556,45 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/qwen-image-local"><b>Mats2208/qwen-image-local</b></a><br><sub>Type a prompt or drop up to 10 photos: Qwen-Image-2.1 renders it on your 12 GB GPU in ~35 s. Desktop app + CLI, honest…</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">19</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/borispacex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borispacex/273"><b>borispacex/273</b></a><br><sub>Material para la materia de INF/LAB273</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/luifermoron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luifermoron/ocrFireflyMobile"><b>luifermoron/ocrFireflyMobile</b></a><br><sub>Automate your Firefly transactions⚡</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/mauforonda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauforonda/emacs"><b>mauforonda/emacs</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/thinmanj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinmanj/logseq-python-library"><b>thinmanj/logseq-python-library</b></a><br><sub>🐍 Comprehensive Python library for Logseq knowledge graph interaction. Read, query, and modify Logseq data programmati…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/owen2345.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owen2345/camaleon-ecommerce"><b>owen2345/camaleon-ecommerce</b></a><br><sub>This is an ecommerce plugin for CAMALEON CMS</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">21</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/qwen-image-local"><b>Mats2208/qwen-image-local</b></a><br><sub>Type a prompt or drop up to 10 photos: Qwen-Image-2.1 renders it on your 12 GB GPU in ~35 s. Desktop app + CLI, honest…</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">18</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
 | No language detected | 10 | ███▍ | 869 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
-| Rust | 8 | ██▋ | 464 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| Rust | 8 | ██▋ | 465 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Dart | 5 | █▋ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
 | Lua | 5 | █▋ | 308 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
@@ -757,7 +757,7 @@
 | Nix | 1 | ▍ | 37 | #53 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
 | TSQL | 1 | ▍ | 33 | #61 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
 | Component Pascal | 1 | ▍ | 30 | #65 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
-| Kotlin | 1 | ▍ | 23 | #78 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
+| Kotlin | 1 | ▍ | 23 | #79 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
 | Java | 1 | ▍ | 22 | #88 <a href="https://github.com/Raxorg/Alejandria">Raxorg/Alejandria</a> |
 
 </details>

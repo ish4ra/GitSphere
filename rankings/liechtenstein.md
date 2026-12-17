@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/ocore"><b>byteball/ocore</b></a><br><sub>Core library for Obyte https://obyte.org</sub></td>
 <td align="right"><b>150</b></td>
-<td align="right">120</td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -388,52 +388,52 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-localization-challenge-2027"><b>Hilti-Research/hilti-trimble-localization-challenge-2027</b></a><br><sub>Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/superhero-ui"><b>aeternity/superhero-ui</b></a><br><sub>Superhero UI</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/AlpsBTE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlpsBTE/Plot-System"><b>AlpsBTE/Plot-System</b></a><br><sub>An easy to use building system for the BuildTheEarth project.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/PhilippHGerber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilippHGerber/ui_components"><b>PhilippHGerber/ui&#95;components</b></a><br><sub>Jaspr UI Components</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/obyte-hub"><b>byteball/obyte-hub</b></a><br><sub>Hub for Obyte network</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/niteoweb.fabfile"><b>teamniteo/niteoweb.fabfile</b></a> <sub>archived</sub><br><sub>A bunch of Fabric commands that we use all the time.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/mnesia_leveled"><b>aeternity/mnesia&#95;leveled</b></a><br><sub>Mnesia backend plugin using Leveled (https://github.com/martinsumner/leveled)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">6</td>
 <td>Erlang</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-localization-challenge-2027"><b>Hilti-Research/hilti-trimble-localization-challenge-2027</b></a><br><sub>Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>

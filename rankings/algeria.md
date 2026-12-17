@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 232</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/personal-ai-assistant"><b>kaymen99/personal-ai-assistant</b></a><br><sub>Your personal AI assistant powered by multiple AI agents. Connects to WhatsApp, Slack, or Telegram to manage your email…</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -458,36 +458,36 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet another root checker and Play Integrity app for Android.</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/Younes-Charfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younes-Charfaoui/Daily-Coding-Problem"><b>Younes-Charfaoui/Daily-Coding-Problem</b></a><br><sub>Series of the problem 💯 and solution ✅ asked by Daily Coding problem👨🎓 website.</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/setbox"><b>YasserNull/setbox</b></a> <sub>archived</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet Another Root Checker and Play Integrity API Application.</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">6</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/aave-flashloan-arbitrage"><b>kaymen99/aave-flashloan-arbitrage</b></a><br><sub>This a smart contract for performing arbitrage with AAVE flashloan between Uniswap &amp; Sushiswap</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">48</td>
 <td>Solidity</td>
 </tr>
@@ -754,7 +754,7 @@
 | Rust | 1 | ▎ | 287 | #42 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C# | 1 | ▎ | 246 | #45 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
 | C++ | 1 | ▎ | 196 | #56 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
-| Solidity | 1 | ▎ | 168 | #67 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
+| Solidity | 1 | ▎ | 167 | #67 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #77 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |
 | Ruby | 1 | ▎ | 139 | #81 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |
 

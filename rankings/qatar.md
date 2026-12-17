@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/codebadger"><b>qcri/codebadger</b></a><br><sub>🦡 codebadger is a containerized Model Context Protocol (MCP) server that gives AI agents and LLMs deep, queryable acce…</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">25</td>
-<td>Python</td>
+<td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/DefenseEvasionTechniques"><b>Offensive-Panda/DefenseEvasionTechniques</b></a><br><sub>This comprehensive and central repository is designed for cybersecurity enthusiasts, researchers, and professionals see…</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">37</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/DefenseEvasionTechniques"><b>Offensive-Panda/DefenseEvasionTechniques</b></a><br><sub>This comprehensive and central repository is designed for cybersecurity enthusiasts, researchers, and professionals see…</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">31</td>
-<td>C++</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/codebadger"><b>qcri/codebadger</b></a><br><sub>🦡 codebadger is a containerized Model Context Protocol (MCP) server that gives AI agents and LLMs deep, queryable acce…</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">25</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/LOTTunnels.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LOTTunnels/LOTTunnels.github.io"><b>LOTTunnels/LOTTunnels.github.io</b></a></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">14</td>
 <td>HTML</td>
 </tr>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 2.2k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
-| Python | 11 | ███▋ | 896 | #12 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
-| C++ | 9 | ███ | 1.9k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
+| Python | 11 | ███▋ | 897 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
+| C++ | 9 | ███ | 2.0k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
 | Jupyter Notebook | 9 | ███ | 787 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
 | JavaScript | 6 | ██ | 617 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
-| HTML | 6 | ██ | 536 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
+| HTML | 6 | ██ | 535 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
 | No language detected | 6 | ██ | 351 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
 | R | 5 | █▋ | 398 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
 | Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |

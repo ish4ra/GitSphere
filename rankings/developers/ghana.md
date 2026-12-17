@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Williano"><img src="https://avatars.githubusercontent.com/u/19711677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Williano"><b>William Kpabitey Kwabla</b></a><br><sub>&#64;Williano</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">85</td>
 <td><sub>Kumasi, Ghana</sub></td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Qharny"><img src="https://avatars.githubusercontent.com/u/107959408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qharny"><b>Manasseh Kabutey</b></a><br><sub>&#64;Qharny</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">207</td>
-<td><sub>Tema - Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/niiad"><img src="https://avatars.githubusercontent.com/u/61387678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niiad"><b>niiad</b></a><br><sub>&#64;niiad</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">10</td>
 <td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/danieladeabah"><img src="https://avatars.githubusercontent.com/u/124435531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieladeabah"><b>Daniel Adeabah</b></a><br><sub>&#64;danieladeabah</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">2</td>
+<td><sub>Takoradi, Western Region, Ghana.</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,15 +732,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Daniel Adeabah](https://github.com/danieladeabah) <sub>&#64;danieladeabah</sub> | **131** | 2 | <sub>Takoradi, Western Region, Ghana.</sub> |
+| 101 | [Manasseh Kabutey](https://github.com/Qharny) <sub>&#64;Qharny</sub> | **130** | 207 | <sub>Tema - Ghana</sub> |
 | 102 | [Gideon&#95;Opoku](https://github.com/RealHope1) <sub>&#64;RealHope1</sub> | **130** | 20 | <sub>GHANA</sub> |
 | 103 | [Kelvin Sowah](https://github.com/ksowah) <sub>&#64;ksowah</sub> | **129** | 94 | <sub>Ghana</sub> |
 | 104 | [Darkwa](https://github.com/codewithdarkwa) <sub>&#64;codewithdarkwa</sub> | **129** | 90 | <sub>Ghana</sub> |
-| 105 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **129** | 52 | <sub>Accra,Ghana</sub> |
-| 106 | [Blessman Newton](https://github.com/Blessman-Newton) <sub>&#64;Blessman-Newton</sub> | **128** | 82 | <sub>Ghana</sub> |
+| 105 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **128** | 52 | <sub>Accra,Ghana</sub> |
+| 106 | [Blessman Newton](https://github.com/Blessman-Newton) <sub>&#64;Blessman-Newton</sub> | **127** | 82 | <sub>Ghana</sub> |
 | 107 | [kekeli](https://github.com/db-keli) <sub>&#64;db-keli</sub> | **125** | 39 | <sub>Ghana</sub> |
-| 108 | [Godfred Awusi](https://github.com/cosbyDeveloper) <sub>&#64;cosbyDeveloper</sub> | **124** | 10 | <sub>Accra-Ghana</sub> |
-| 109 | [Julius](https://github.com/juliusmarkwei) <sub>&#64;juliusmarkwei</sub> | **123** | 91 | <sub>Accra, Ghana</sub> |
+| 108 | [Julius](https://github.com/juliusmarkwei) <sub>&#64;juliusmarkwei</sub> | **123** | 91 | <sub>Accra, Ghana</sub> |
+| 109 | [Godfred Awusi](https://github.com/cosbyDeveloper) <sub>&#64;cosbyDeveloper</sub> | **123** | 10 | <sub>Accra-Ghana</sub> |
 | 110 | [Adabogo Emmanuel](https://github.com/Adabs-hub) <sub>&#64;Adabs-hub</sub> | **122** | 37 | <sub>Accra, Ghana</sub> |
 | 111 | [ASUBONTENG VINCENT](https://github.com/SirRoll93) <sub>&#64;SirRoll93</sub> | **121** | 14 | <sub>GHANA</sub> |
 | 112 | [ABRAHAM](https://github.com/abrahamdw882) <sub>&#64;abrahamdw882</sub> | **120** | 192 | <sub>GHANA</sub> |
@@ -1670,12 +1670,12 @@
 | Accra Ghana | 37 | ▉ | #1 <a href="https://github.com/ortonb110">&#64;ortonb110</a> |
 | Kumasi | 27 | ▋ | #9 <a href="https://github.com/Williano">&#64;Williano</a> |
 | Accra - Ghana | 22 | ▌ | #2 <a href="https://github.com/Netcode-Hub">&#64;Netcode-Hub</a> |
-| Accra-Ghana | 22 | ▌ | #108 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
+| Accra-Ghana | 22 | ▌ | #109 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
 | Tema | 14 | ▍ | #46 <a href="https://github.com/duhowise">&#64;duhowise</a> |
 | Tamale | 8 | ▏ | #196 <a href="https://github.com/blackdante101">&#64;blackdante101</a> |
 | Ghana Accra | 5 | ▏ | #141 <a href="https://github.com/jevisexcell024">&#64;jevisexcell024</a> |
 | Kumasi-Ghana | 5 | ▏ | #198 <a href="https://github.com/codingbagh">&#64;codingbagh</a> |
-| Takoradi | 4 | ▏ | #101 <a href="https://github.com/danieladeabah">&#64;danieladeabah</a> |
+| Takoradi | 4 | ▏ | #100 <a href="https://github.com/danieladeabah">&#64;danieladeabah</a> |
 | Sunyani | 4 | ▏ | #215 <a href="https://github.com/aberba">&#64;aberba</a> |
 | Cape Coast | 4 | ▏ | #305 <a href="https://github.com/georgeankumensah">&#64;georgeankumensah</a> |
 | Ghana-Accra | 4 | ▏ | #373 <a href="https://github.com/samcuxx">&#64;samcuxx</a> |

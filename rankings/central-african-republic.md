@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/workavera"><b>xusenlin/workavera</b></a><br><sub>🌻Workavera is a self-hosted AI team workspace that connects conversations, knowledge, relationships, projects, tasks,…</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">7</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><img src="https://github.com/Oefenweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oefenweb/ansible-ufw"><b>Oefenweb/ansible-ufw</b></a><br><sub>Ansible role to set up ufw in Debian-like systems</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">25</td>
 <td>Jinja</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/workavera"><b>xusenlin/workavera</b></a><br><sub>🌻Workavera is a self-hosted AI team workspace that connects conversations, knowledge, relationships, projects, tasks,…</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 38 | ████████ | 1 | #21 <a href="https://github.com/josuehdasse/Rdata_analysis">josuehdasse/Rdata&#95;analysis</a> |
 | PHP | 29 | ██████▏ | 37 | #11 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
-| TypeScript | 10 | ██▏ | 341 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
+| TypeScript | 10 | ██▏ | 339 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
 | JavaScript | 8 | █▋ | 116 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
 | Vue | 3 | ▋ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
 | Jinja | 3 | ▋ | 369 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |

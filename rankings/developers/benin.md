@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/JideGuru"><img src="https://avatars.githubusercontent.com/u/24323581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JideGuru"><b>Festus Olusegun</b></a><br><sub>&#64;JideGuru</sub></td>
-<td align="right"><b>2,197</b></td>
+<td align="right"><b>2,195</b></td>
 <td align="right">106</td>
 <td><sub>Cotonou, Benin.</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/florentak"><img src="https://avatars.githubusercontent.com/u/139459025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florentak"><b>Florent Ayidedji</b></a><br><sub>&#64;florentak</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">0</td>
 <td><sub>Cotonou, Littoral, Benin</sub></td>
 </tr>
@@ -654,45 +654,45 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/Mariusbia1"><img src="https://avatars.githubusercontent.com/u/141332456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariusbia1"><b>Marius B.</b></a><br><sub>&#64;Mariusbia1</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">38</td>
+<td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/julesadonsi"><img src="https://avatars.githubusercontent.com/u/47925442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julesadonsi"><b>Jules ADONSI</b></a><br><sub>&#64;julesadonsi</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">33</td>
 <td><sub>Benin, Cotonou</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/emma-dasilva-dev"><img src="https://avatars.githubusercontent.com/u/232840488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emma-dasilva-dev"><b>Emma DA SILVA</b></a><br><sub>&#64;emma-dasilva-dev</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td><sub>cotonou, benin.</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/ruffinh22"><img src="https://avatars.githubusercontent.com/u/110920067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruffinh22"><b>ruffinh22</b></a><br><sub>&#64;ruffinh22</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">83</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/nazifbara"><img src="https://avatars.githubusercontent.com/u/57366738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazifbara"><b>Nazif Barassounon</b></a><br><sub>&#64;nazifbara</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">51</td>
 <td><sub>Benin, Abomey-Calavi</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Goldy98"><img src="https://avatars.githubusercontent.com/u/54216013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goldy98"><b>SAGBO Aimé</b></a><br><sub>&#64;Goldy98</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">46</td>
 <td><sub>Abomey-calavi, Benin</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/Mariusbia1"><img src="https://avatars.githubusercontent.com/u/141332456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariusbia1"><b>Marius B.</b></a><br><sub>&#64;Mariusbia1</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">37</td>
-<td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

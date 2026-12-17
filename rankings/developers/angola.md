@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Margarida-Andre"><img src="https://avatars.githubusercontent.com/u/49066735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Margarida-Andre"><b>Margarida André</b></a><br><sub>&#64;Margarida-Andre</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">33</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -806,7 +806,7 @@
 | 172 | [Anderson Mário Neto](https://github.com/andersonmarioneto) <sub>&#64;andersonmarioneto</sub> | **34** | 15 | <sub>Talatona, Luanda - Angola</sub> |
 | 173 | [Slandio Soares](https://github.com/Lizandro12) <sub>&#64;Lizandro12</sub> | **34** | 7 | <sub>Angola - Luanda</sub> |
 | 174 | [Vilfredo](https://github.com/vilfredo92) <sub>&#64;vilfredo92</sub> | **34** | 2 | <sub>Angola-Luanda</sub> |
-| 175 | [António Sebastião Pedro](https://github.com/AntonioSebastiaoPedro) <sub>&#64;AntonioSebastiaoPedro</sub> | **33** | 56 | <sub>Morro Bento, Luanda, Angola</sub> |
+| 175 | [António Sebastião Pedro](https://github.com/AntonioSebastiaoPedro) <sub>&#64;AntonioSebastiaoPedro</sub> | **33** | 55 | <sub>Morro Bento, Luanda, Angola</sub> |
 | 176 | [Epifânio Francisco](https://github.com/epifaniofrancisco) <sub>&#64;epifaniofrancisco</sub> | **33** | 51 | <sub>Angola</sub> |
 | 177 | [Mardoche Futu Mpaka Pembele](https://github.com/mardoqueudickson1) <sub>&#64;mardoqueudickson1</sub> | **33** | 32 | <sub>Africa - Angola</sub> |
 | 178 | [Jessé Inglês](https://github.com/JesseIngles) <sub>&#64;JesseIngles</sub> | **33** | 25 | <sub>Angola</sub> |

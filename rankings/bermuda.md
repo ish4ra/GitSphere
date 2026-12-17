@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 275</sub></a> | <a href="./contributors/bermuda.md">🔥<br><sub>Contributors</sub><br><sub>🟢 87</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 275</sub></a> | <a href="./contributors/bermuda.md">🔥<br><sub>Contributors</sub><br><sub>🟢 86</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/ika"><b>DesktopECHO/ika</b></a><br><sub>Android 16 Desktop/TV with GPU acceleration for x86-64 and Apple Silicon. Ika-build creates a LineageOS VM from source…</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
@@ -109,9 +109,9 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/trixie.apk"><b>DesktopECHO/trixie.apk</b></a><br><sub>Debian 13 (Trixie) Server/Desktop container for rooted Android 5.0+ devices</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">6</td>
-<td>C</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -737,12 +737,12 @@
 | No language detected | 11 | ██████▊ | 840 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 7 | ████▎ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 286 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
+| Java | 6 | ███▊ | 558 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
-| C | 5 | ███▏ | 615 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
-| Java | 5 | ███▏ | 449 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
-| C++ | 5 | ███▏ | 309 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
+| C++ | 5 | ███▏ | 312 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
 | HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
+| C | 4 | ██▌ | 507 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
 | JavaScript | 4 | ██▌ | 115 | #25 <a href="https://github.com/colinbate/redux-form-submit-saga">colinbate/redux-form-submit-saga</a> |
 | Rust | 2 | █▎ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
 | Svelte | 2 | █▎ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |

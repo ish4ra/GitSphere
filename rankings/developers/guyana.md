@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 280</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 98</sub></a> |
+| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 280</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 101</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">1</td>
 <td><sub>⭑ sth - tadc - crk areas , &#91;sometimes on the is…</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">1</td>
 <td><sub>anywhere or w/ friends</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/JoshuaKissoon"><img src="https://avatars.githubusercontent.com/u/1193750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaKissoon"><b>Joshua Kissoon</b></a><br><sub>&#64;JoshuaKissoon</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">32</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
@@ -803,85 +803,85 @@
 | 169 | [Northrockmedia](https://github.com/Northrock592) <sub>&#64;Northrock592</sub> | **0** | 2 | <sub>Georgetown Guyana</sub> |
 | 170 | [Lashauna Porter](https://github.com/porterlashauna-dot) <sub>&#64;porterlashauna-dot</sub> | **0** | 2 | <sub>Guyana</sub> |
 | 171 | [Josh](https://github.com/PsyGenix) <sub>&#64;PsyGenix</sub> | **0** | 2 | <sub>Georgetown, Guyana</sub> |
-| 172 | [Sando George](https://github.com/qubeman) <sub>&#64;qubeman</sub> | **0** | 2 | <sub>Guyana</sub> |
-| 173 | [Rokaylia](https://github.com/RokayliaThomas) <sub>&#64;RokayliaThomas</sub> | **0** | 2 | <sub>Guyana</sub> |
-| 174 | [rowneker](https://github.com/rowneker) <sub>&#64;rowneker</sub> | **0** | 2 | <sub>Guyana</sub> |
-| 175 | [Stephen Peters](https://github.com/Stephenson007) <sub>&#64;Stephenson007</sub> | **0** | 2 | <sub>Georgetown, Guyana</sub> |
-| 176 | [Library Automation](https://github.com/UoG-Digitization) <sub>&#64;UoG-Digitization</sub> | **0** | 2 | <sub>Guyana</sub> |
-| 177 | [Joshua Edwards](https://github.com/Aether686) <sub>&#64;Aether686</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 178 | [Alexthomaß](https://github.com/Alexthomas2) <sub>&#64;Alexthomas2</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 179 | [Alisha Prasad](https://github.com/Alisha45) <sub>&#64;Alisha45</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 180 | [Candaice Williams](https://github.com/Candaice) <sub>&#64;Candaice</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 181 | [Candace Nelson](https://github.com/candident-cmyk) <sub>&#64;candident-cmyk</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 182 | [City Boy Nick](https://github.com/citboynick97) <sub>&#64;citboynick97</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 183 | [Jamal Inniss](https://github.com/codedinnovations) <sub>&#64;codedinnovations</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 184 | [Ryan Cummings](https://github.com/cummingsryan) <sub>&#64;cummingsryan</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 185 | [Darian Yaw](https://github.com/DarianYaw) <sub>&#64;DarianYaw</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 186 | [Dark Nugget](https://github.com/DarkNuggget) <sub>&#64;DarkNuggget</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 187 | [Dave Singh](https://github.com/Dave-Singh) <sub>&#64;Dave-Singh</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 188 | [DevinNaraine](https://github.com/DevinNaraine) <sub>&#64;DevinNaraine</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 189 | [DrShiva](https://github.com/DrShiva) <sub>&#64;DrShiva</sub> | **0** | 1 | <sub>French Guyana</sub> |
-| 190 | [EICCIO Advisors](https://github.com/EICCIO-Advisors) <sub>&#64;EICCIO-Advisors</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 191 | [Lacresha Patterson](https://github.com/El-P93) <sub>&#64;El-P93</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 192 | [Jacquel Osafo Skeete](https://github.com/Elijahcodes1998) <sub>&#64;Elijahcodes1998</sub> | **0** | 1 | <sub>Georgetown,Guyana</sub> |
-| 193 | [Jada402](https://github.com/jada402) <sub>&#64;jada402</sub> | **0** | 1 | <sub>Georgetown Guyana</sub> |
-| 194 | [Jha’asryel-Akquil Bishop](https://github.com/jhaasryelakquil) <sub>&#64;jhaasryelakquil</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 195 | [Kenneth Scrubb](https://github.com/KenScrubb) <sub>&#64;KenScrubb</sub> | **0** | 1 | <sub>Guyana SA</sub> |
-| 196 | [Keyron Mcbean](https://github.com/keyronmcbean) <sub>&#64;keyronmcbean</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 197 | [Ryan Smith](https://github.com/KingofHearts805) <sub>&#64;KingofHearts805</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 198 | [Keon Klien](https://github.com/kpluskk) <sub>&#64;kpluskk</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 199 | [Leonardo Lang](https://github.com/LeonardoLangLang) <sub>&#64;LeonardoLangLang</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 200 | [Letitia1234](https://github.com/Letitia1234) <sub>&#64;Letitia1234</sub> | **0** | 1 | <sub>guyana</sub> |
-| 201 | [Meltingman-melting3d](https://github.com/Meltingman-melting3d) <sub>&#64;Meltingman-melting3d</sub> | **0** | 1 | <sub>French Guyana</sub> |
-| 202 | [Puri and Sour](https://github.com/puriandsour) <sub>&#64;puriandsour</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 203 | [Ronda Floris](https://github.com/rfloris) <sub>&#64;rfloris</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 204 | [Rosmarie Liliah](https://github.com/Rosmarie-26) <sub>&#64;Rosmarie-26</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 205 | [VantaRock Studios](https://github.com/satrogan) <sub>&#64;satrogan</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 206 | [Esham](https://github.com/Sham-4-Sham) <sub>&#64;Sham-4-Sham</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 207 | [Shemar Moore](https://github.com/Shemar22) <sub>&#64;Shemar22</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 208 | [DEYE ATENI](https://github.com/Skm-black) <sub>&#64;Skm-black</sub> | **0** | 1 | <sub>guyane</sub> |
-| 209 | [Switch Investments](https://github.com/switchinvestmentsgy-cloud) <sub>&#64;switchinvestmentsgy-cloud</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 210 | [Triston Carter](https://github.com/tcarterglsc) <sub>&#64;tcarterglsc</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 211 | [Travis Spellin](https://github.com/Travis741) <sub>&#64;Travis741</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 212 | [Uma](https://github.com/Uma-techlify) <sub>&#64;Uma-techlify</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 213 | [Valentina July](https://github.com/valentina6514) <sub>&#64;valentina6514</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
-| 214 | [Web Designing &amp; Digital Marketing Agenc…](https://github.com/VedaDigi) <sub>&#64;VedaDigi</sub> | **0** | 1 | <sub>Georgetown, guyana</sub> |
-| 215 | [Sampson Elton](https://github.com/Youngsamo) <sub>&#64;Youngsamo</sub> | **0** | 1 | <sub>Guyana</sub> |
-| 216 | [Mahin Sugrim](https://github.com/592coder) <sub>&#64;592coder</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 217 | [Adrian Hansraj](https://github.com/Ahan34) <sub>&#64;Ahan34</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 218 | [AndrewChung-psiDeveloper](https://github.com/AndrewChung-psiDeveloper) <sub>&#64;AndrewChung-psiDeveloper</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 219 | [Andrew Chung](https://github.com/andrewvchung) <sub>&#64;andrewvchung</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 220 | [Azalea](https://github.com/Azzy765) <sub>&#64;Azzy765</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 221 | [backhomedevelopment](https://github.com/backhomedevelopment) <sub>&#64;backhomedevelopment</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 222 | [Borel](https://github.com/BorelP) <sub>&#64;BorelP</sub> | **0** | 0 | <sub>French Guyana</sub> |
-| 223 | [Cerulean Management](https://github.com/ceruleanmanagementseo-sudo) <sub>&#64;ceruleanmanagementseo-sudo</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 224 | [Coraly3](https://github.com/Coraly3) <sub>&#64;Coraly3</sub> | **0** | 0 | <sub>Guyane</sub> |
-| 225 | [Devi](https://github.com/devi1000jd) <sub>&#64;devi1000jd</sub> | **0** | 0 | <sub>Georgetown,Guyana</sub> |
-| 226 | [Devin](https://github.com/Devin223) <sub>&#64;Devin223</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 227 | [Davendra Naraine](https://github.com/devinnived) <sub>&#64;devinnived</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
-| 228 | [Devon Douglas](https://github.com/devondouglas) <sub>&#64;devondouglas</sub> | **0** | 0 | <sub>Georgetown Guyana</sub> |
-| 229 | [DocDark](https://github.com/docdark007) <sub>&#64;docdark007</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 230 | [S&#96;Rplayz](https://github.com/drakUndead666) <sub>&#64;drakUndead666</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 231 | [EPA-Doc.-C](https://github.com/EPA-DocC) <sub>&#64;EPA-DocC</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 232 | [Eugenea](https://github.com/Eugeneabenn) <sub>&#64;Eugeneabenn</sub> | **0** | 0 | <sub>Georgetown guyana</sub> |
-| 233 | [Flat-Engineer](https://github.com/Flat-Engineer) <sub>&#64;Flat-Engineer</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 234 | [Floyd Kissoon](https://github.com/FloydKissoon) <sub>&#64;FloydKissoon</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 235 | [Ranveer Rickford](https://github.com/fuzehost) <sub>&#64;fuzehost</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 236 | [GetWebb](https://github.com/getwebb-ca) <sub>&#64;getwebb-ca</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 237 | [GUYA Cadeau](https://github.com/GUYACADEAU) <sub>&#64;GUYACADEAU</sub> | **0** | 0 | <sub>guyane</sub> |
-| 238 | [hllhrmptg](https://github.com/hllhrmptg) <sub>&#64;hllhrmptg</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 239 | [Ryan Ragoobeer](https://github.com/hyp3rtek) <sub>&#64;hyp3rtek</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
-| 240 | [ichristianbrandon](https://github.com/ichristianbrandon) <sub>&#64;ichristianbrandon</sub> | **0** | 0 | <sub>Guyana, Georgtown</sub> |
-| 241 | [Akash singh](https://github.com/Imm4ever) <sub>&#64;Imm4ever</sub> | **0** | 0 | <sub>GUYANA S/A</sub> |
-| 242 | [corwaynesteaman](https://github.com/innotechgy) <sub>&#64;innotechgy</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
-| 243 | [Jeffrey Holloway](https://github.com/jhtruth65) <sub>&#64;jhtruth65</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 244 | [Jason](https://github.com/JMJBenn) <sub>&#64;JMJBenn</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 245 | [Joshua Greene](https://github.com/joshuahrtm) <sub>&#64;joshuahrtm</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 246 | [KouKroute](https://github.com/KouKroute) <sub>&#64;KouKroute</sub> | **0** | 0 | <sub>Guyane</sub> |
-| 247 | [Latitudeinfotech](https://github.com/Latitudeinfotech) <sub>&#64;Latitudeinfotech</sub> | **0** | 0 | <sub>195 Schoonord West Bank Demerar…</sub> |
-| 248 | [Nicholas Ivan](https://github.com/LegendNick) <sub>&#64;LegendNick</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 249 | [Nusaibah Hussain](https://github.com/lessaint) <sub>&#64;lessaint</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
-| 250 | [mariah-sookram](https://github.com/mariah-sookram) <sub>&#64;mariah-sookram</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 172 | [Quamina](https://github.com/quamina-gladstone) <sub>&#64;quamina-gladstone</sub> | **0** | 2 | <sub>Guyana</sub> |
+| 173 | [Sando George](https://github.com/qubeman) <sub>&#64;qubeman</sub> | **0** | 2 | <sub>Guyana</sub> |
+| 174 | [Rokaylia](https://github.com/RokayliaThomas) <sub>&#64;RokayliaThomas</sub> | **0** | 2 | <sub>Guyana</sub> |
+| 175 | [rowneker](https://github.com/rowneker) <sub>&#64;rowneker</sub> | **0** | 2 | <sub>Guyana</sub> |
+| 176 | [Stephen Peters](https://github.com/Stephenson007) <sub>&#64;Stephenson007</sub> | **0** | 2 | <sub>Georgetown, Guyana</sub> |
+| 177 | [Library Automation](https://github.com/UoG-Digitization) <sub>&#64;UoG-Digitization</sub> | **0** | 2 | <sub>Guyana</sub> |
+| 178 | [Joshua Edwards](https://github.com/Aether686) <sub>&#64;Aether686</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 179 | [Alexthomaß](https://github.com/Alexthomas2) <sub>&#64;Alexthomas2</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 180 | [Alisha Prasad](https://github.com/Alisha45) <sub>&#64;Alisha45</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 181 | [Candaice Williams](https://github.com/Candaice) <sub>&#64;Candaice</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 182 | [Candace Nelson](https://github.com/candident-cmyk) <sub>&#64;candident-cmyk</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 183 | [City Boy Nick](https://github.com/citboynick97) <sub>&#64;citboynick97</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 184 | [Jamal Inniss](https://github.com/codedinnovations) <sub>&#64;codedinnovations</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 185 | [Ryan Cummings](https://github.com/cummingsryan) <sub>&#64;cummingsryan</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 186 | [Darian Yaw](https://github.com/DarianYaw) <sub>&#64;DarianYaw</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 187 | [Dark Nugget](https://github.com/DarkNuggget) <sub>&#64;DarkNuggget</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 188 | [Dave Singh](https://github.com/Dave-Singh) <sub>&#64;Dave-Singh</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 189 | [DevinNaraine](https://github.com/DevinNaraine) <sub>&#64;DevinNaraine</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 190 | [DrShiva](https://github.com/DrShiva) <sub>&#64;DrShiva</sub> | **0** | 1 | <sub>French Guyana</sub> |
+| 191 | [EICCIO Advisors](https://github.com/EICCIO-Advisors) <sub>&#64;EICCIO-Advisors</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 192 | [Lacresha Patterson](https://github.com/El-P93) <sub>&#64;El-P93</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 193 | [Jacquel Osafo Skeete](https://github.com/Elijahcodes1998) <sub>&#64;Elijahcodes1998</sub> | **0** | 1 | <sub>Georgetown,Guyana</sub> |
+| 194 | [Jada402](https://github.com/jada402) <sub>&#64;jada402</sub> | **0** | 1 | <sub>Georgetown Guyana</sub> |
+| 195 | [Jha’asryel-Akquil Bishop](https://github.com/jhaasryelakquil) <sub>&#64;jhaasryelakquil</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 196 | [Kenneth Scrubb](https://github.com/KenScrubb) <sub>&#64;KenScrubb</sub> | **0** | 1 | <sub>Guyana SA</sub> |
+| 197 | [Keyron Mcbean](https://github.com/keyronmcbean) <sub>&#64;keyronmcbean</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 198 | [Ryan Smith](https://github.com/KingofHearts805) <sub>&#64;KingofHearts805</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 199 | [Keon Klien](https://github.com/kpluskk) <sub>&#64;kpluskk</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 200 | [Leonardo Lang](https://github.com/LeonardoLangLang) <sub>&#64;LeonardoLangLang</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 201 | [Letitia1234](https://github.com/Letitia1234) <sub>&#64;Letitia1234</sub> | **0** | 1 | <sub>guyana</sub> |
+| 202 | [Meltingman-melting3d](https://github.com/Meltingman-melting3d) <sub>&#64;Meltingman-melting3d</sub> | **0** | 1 | <sub>French Guyana</sub> |
+| 203 | [Puri and Sour](https://github.com/puriandsour) <sub>&#64;puriandsour</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 204 | [Ronda Floris](https://github.com/rfloris) <sub>&#64;rfloris</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 205 | [Rosmarie Liliah](https://github.com/Rosmarie-26) <sub>&#64;Rosmarie-26</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 206 | [VantaRock Studios](https://github.com/satrogan) <sub>&#64;satrogan</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 207 | [Esham](https://github.com/Sham-4-Sham) <sub>&#64;Sham-4-Sham</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 208 | [Shemar Moore](https://github.com/Shemar22) <sub>&#64;Shemar22</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 209 | [DEYE ATENI](https://github.com/Skm-black) <sub>&#64;Skm-black</sub> | **0** | 1 | <sub>guyane</sub> |
+| 210 | [Switch Investments](https://github.com/switchinvestmentsgy-cloud) <sub>&#64;switchinvestmentsgy-cloud</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 211 | [Triston Carter](https://github.com/tcarterglsc) <sub>&#64;tcarterglsc</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 212 | [Travis Spellin](https://github.com/Travis741) <sub>&#64;Travis741</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 213 | [Uma](https://github.com/Uma-techlify) <sub>&#64;Uma-techlify</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 214 | [Valentina July](https://github.com/valentina6514) <sub>&#64;valentina6514</sub> | **0** | 1 | <sub>Georgetown, Guyana</sub> |
+| 215 | [Web Designing &amp; Digital Marketing Agenc…](https://github.com/VedaDigi) <sub>&#64;VedaDigi</sub> | **0** | 1 | <sub>Georgetown, guyana</sub> |
+| 216 | [Sampson Elton](https://github.com/Youngsamo) <sub>&#64;Youngsamo</sub> | **0** | 1 | <sub>Guyana</sub> |
+| 217 | [Mahin Sugrim](https://github.com/592coder) <sub>&#64;592coder</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 218 | [Adrian Hansraj](https://github.com/Ahan34) <sub>&#64;Ahan34</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 219 | [AndrewChung-psiDeveloper](https://github.com/AndrewChung-psiDeveloper) <sub>&#64;AndrewChung-psiDeveloper</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 220 | [Andrew Chung](https://github.com/andrewvchung) <sub>&#64;andrewvchung</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 221 | [Azalea](https://github.com/Azzy765) <sub>&#64;Azzy765</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 222 | [backhomedevelopment](https://github.com/backhomedevelopment) <sub>&#64;backhomedevelopment</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 223 | [Borel](https://github.com/BorelP) <sub>&#64;BorelP</sub> | **0** | 0 | <sub>French Guyana</sub> |
+| 224 | [Cerulean Management](https://github.com/ceruleanmanagementseo-sudo) <sub>&#64;ceruleanmanagementseo-sudo</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 225 | [Coraly3](https://github.com/Coraly3) <sub>&#64;Coraly3</sub> | **0** | 0 | <sub>Guyane</sub> |
+| 226 | [Devi](https://github.com/devi1000jd) <sub>&#64;devi1000jd</sub> | **0** | 0 | <sub>Georgetown,Guyana</sub> |
+| 227 | [Devin](https://github.com/Devin223) <sub>&#64;Devin223</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 228 | [Davendra Naraine](https://github.com/devinnived) <sub>&#64;devinnived</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
+| 229 | [Devon Douglas](https://github.com/devondouglas) <sub>&#64;devondouglas</sub> | **0** | 0 | <sub>Georgetown Guyana</sub> |
+| 230 | [DocDark](https://github.com/docdark007) <sub>&#64;docdark007</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 231 | [S&#96;Rplayz](https://github.com/drakUndead666) <sub>&#64;drakUndead666</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 232 | [EPA-Doc.-C](https://github.com/EPA-DocC) <sub>&#64;EPA-DocC</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 233 | [Eugenea](https://github.com/Eugeneabenn) <sub>&#64;Eugeneabenn</sub> | **0** | 0 | <sub>Georgetown guyana</sub> |
+| 234 | [Flat-Engineer](https://github.com/Flat-Engineer) <sub>&#64;Flat-Engineer</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 235 | [Floyd Kissoon](https://github.com/FloydKissoon) <sub>&#64;FloydKissoon</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 236 | [Ranveer Rickford](https://github.com/fuzehost) <sub>&#64;fuzehost</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 237 | [GetWebb](https://github.com/getwebb-ca) <sub>&#64;getwebb-ca</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 238 | [GUYA Cadeau](https://github.com/GUYACADEAU) <sub>&#64;GUYACADEAU</sub> | **0** | 0 | <sub>guyane</sub> |
+| 239 | [hllhrmptg](https://github.com/hllhrmptg) <sub>&#64;hllhrmptg</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 240 | [Ryan Ragoobeer](https://github.com/hyp3rtek) <sub>&#64;hyp3rtek</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
+| 241 | [ichristianbrandon](https://github.com/ichristianbrandon) <sub>&#64;ichristianbrandon</sub> | **0** | 0 | <sub>Guyana, Georgtown</sub> |
+| 242 | [Akash singh](https://github.com/Imm4ever) <sub>&#64;Imm4ever</sub> | **0** | 0 | <sub>GUYANA S/A</sub> |
+| 243 | [corwaynesteaman](https://github.com/innotechgy) <sub>&#64;innotechgy</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
+| 244 | [Jeffrey Holloway](https://github.com/jhtruth65) <sub>&#64;jhtruth65</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 245 | [Jason](https://github.com/JMJBenn) <sub>&#64;JMJBenn</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 246 | [Joshua Greene](https://github.com/joshuahrtm) <sub>&#64;joshuahrtm</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 247 | [KouKroute](https://github.com/KouKroute) <sub>&#64;KouKroute</sub> | **0** | 0 | <sub>Guyane</sub> |
+| 248 | [Latitudeinfotech](https://github.com/Latitudeinfotech) <sub>&#64;Latitudeinfotech</sub> | **0** | 0 | <sub>195 Schoonord West Bank Demerar…</sub> |
+| 249 | [Nicholas Ivan](https://github.com/LegendNick) <sub>&#64;LegendNick</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 250 | [Nusaibah Hussain](https://github.com/lessaint) <sub>&#64;lessaint</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
 
 </details>
 
@@ -890,15 +890,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Alpha Core](https://github.com/Masto8888) <sub>&#64;Masto8888</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 252 | [Mathis Aymonin](https://github.com/maymonin-leila) <sub>&#64;maymonin-leila</sub> | **0** | 0 | <sub>French Guyana</sub> |
-| 253 | [Michael](https://github.com/Michaelanderson11) <sub>&#64;Michaelanderson11</sub> | **0** | 0 | <sub>guyana</sub> |
-| 254 | [Ria (NFI-Guyana)](https://github.com/nfi-guyana) <sub>&#64;nfi-guyana</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
-| 255 | [nkt](https://github.com/nkt8x) <sub>&#64;nkt8x</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 256 | [Jamal Gittens](https://github.com/nvanetwork101) <sub>&#64;nvanetwork101</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 257 | [Orin Edghilll](https://github.com/OrinEdghill) <sub>&#64;OrinEdghill</sub> | **0** | 0 | <sub>Gerogetown-Guyana</sub> |
-| 258 | [pristineridgehome](https://github.com/pristineridgehome) <sub>&#64;pristineridgehome</sub> | **0** | 0 | <sub>Guyana</sub> |
-| 259 | [Quamina](https://github.com/quamina-gladstone) <sub>&#64;quamina-gladstone</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 251 | [mariah-sookram](https://github.com/mariah-sookram) <sub>&#64;mariah-sookram</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 252 | [Alpha Core](https://github.com/Masto8888) <sub>&#64;Masto8888</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 253 | [Mathis Aymonin](https://github.com/maymonin-leila) <sub>&#64;maymonin-leila</sub> | **0** | 0 | <sub>French Guyana</sub> |
+| 254 | [Michael](https://github.com/Michaelanderson11) <sub>&#64;Michaelanderson11</sub> | **0** | 0 | <sub>guyana</sub> |
+| 255 | [Ria (NFI-Guyana)](https://github.com/nfi-guyana) <sub>&#64;nfi-guyana</sub> | **0** | 0 | <sub>Georgetown, Guyana</sub> |
+| 256 | [nkt](https://github.com/nkt8x) <sub>&#64;nkt8x</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 257 | [Jamal Gittens](https://github.com/nvanetwork101) <sub>&#64;nvanetwork101</sub> | **0** | 0 | <sub>Guyana</sub> |
+| 258 | [Orin Edghilll](https://github.com/OrinEdghill) <sub>&#64;OrinEdghill</sub> | **0** | 0 | <sub>Gerogetown-Guyana</sub> |
+| 259 | [pristineridgehome](https://github.com/pristineridgehome) <sub>&#64;pristineridgehome</sub> | **0** | 0 | <sub>Guyana</sub> |
 | 260 | [Raymond Shaw](https://github.com/raybug2006) <sub>&#64;raybug2006</sub> | **0** | 0 | <sub>Georgetown,Guyana</sub> |
 | 261 | [Richard Chang Yuen](https://github.com/rchangyuen) <sub>&#64;rchangyuen</sub> | **0** | 0 | <sub>Guyana</sub> |
 | 262 | [Renz](https://github.com/RenzNilez1) <sub>&#64;RenzNilez1</sub> | **0** | 0 | <sub>Guyana</sub> |

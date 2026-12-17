@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 182</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,101 +556,101 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">24</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/mal1k-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mal1k-me/bunny-cdn-drm-video-dl"><b>mal1k-me/bunny-cdn-drm-video-dl</b></a> <sub>archived</sub><br><sub>A Python tool to download Bunny CDN&#39;s &quot;DRM&quot; videos using yt-dlp</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/blaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaiti/Wallety"><b>blaiti/Wallety</b></a><br><sub>Wallety is a budget tracker for personal finance and budget planning.</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/mohamedHassanKa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedHassanKa/ProductAppCourse"><b>mohamedHassanKa/ProductAppCourse</b></a><br><sub>Flutter — Firebase FireStore CRUD Operations Using Provider</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">22</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">39</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">34</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
 <td align="right"><b>141</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/koukicons_flutter"><b>Ademking/koukicons&#95;flutter</b></a><br><sub>🍪 Colorful Icons for your Flutter App</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">27</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/next-dashboards"><b>salvia-kit/next-dashboards</b></a><br><sub>Salvia-kit Next.js dashboards templates</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">23</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/MakerLabTunisia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakerLabTunisia/CARVER_X5"><b>MakerLabTunisia/CARVER&#95;X5</b></a><br><sub>CARVER X5 is an OpenSourceHarware 5 Axis CNC Carving Machine - by MakerLabTunisia</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/svdwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svdwi/OSWE-Labs-Poc"><b>svdwi/OSWE-Labs-Poc</b></a><br><sub>Dockerized labs For Web Expert (OSWE) certification. Preparation for coming AWAE Training ...</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/FirasLatrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FirasLatrech/reqlog"><b>FirasLatrech/reqlog</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Goodnight77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goodnight77/Just-RAG"><b>Goodnight77/Just-RAG</b></a><br><sub>A collection of some RAG tutorials where i share what i learned in my own way.</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">34</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">91</td>

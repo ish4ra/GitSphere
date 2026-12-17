@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 571</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 769</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>571</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>769</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–571
+### Ranks 101–769
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -841,47 +841,47 @@
 | 207 | [Florin Florică](https://github.com/FlorinMD) <sub>&#64;FlorinMD</sub> | **15** | 2 | <sub>Moldova</sub> |
 | 208 | [Aleksandr Slugin](https://github.com/Skandar) <sub>&#64;Skandar</sub> | **15** | 2 | <sub>Chisinau, Moldova</sub> |
 | 209 | [Nikita Surcov](https://github.com/geletsky) <sub>&#64;geletsky</sub> | **15** | 1 | <sub>Republic of Moldova</sub> |
-| 210 | [Corneliu](https://github.com/muffindud) <sub>&#64;muffindud</sub> | **14** | 51 | <sub>Moldova, Chisinau</sub> |
-| 211 | [Dmitriy](https://github.com/mirrerror) <sub>&#64;mirrerror</sub> | **14** | 34 | <sub>Moldova, Chișinău</sub> |
-| 212 | [Iuliana Turcanu](https://github.com/iulianaturcan) <sub>&#64;iulianaturcan</sub> | **14** | 15 | <sub>Chisinau, Moldova</sub> |
-| 213 | [Iurie Nistor](https://github.com/iurienistor) <sub>&#64;iurienistor</sub> | **14** | 0 | <sub>Chisinau, Moldova</sub> |
-| 214 | [Oleg Artene](https://github.com/01e9) <sub>&#64;01e9</sub> | **13** | 0 | <sub>Moldova</sub> |
-| 215 | [Andrew Tomash](https://github.com/blainepwnz) <sub>&#64;blainepwnz</sub> | **13** | 0 | <sub>Chisinau, Moldova</sub> |
-| 216 | [Gîra Dumitru](https://github.com/dimmg) <sub>&#64;dimmg</sub> | **11** | 0 | <sub>Chișinău, Moldova</sub> |
-| 217 | [Rudolf Barbu](https://github.com/Rudolf-Barbu) <sub>&#64;Rudolf-Barbu</sub> | **10** | 3 | <sub>Chișinău, Moldova</sub> |
-| 218 | [Alexei Kireev](https://github.com/Durobot) <sub>&#64;Durobot</sub> | **10** | 0 | <sub>Chisinau, Republic of Moldova</sub> |
-| 219 | [Nicolae Rotaru](https://github.com/nyku) <sub>&#64;nyku</sub> | **10** | 0 | <sub>Chisinau, Moldova</sub> |
-| 220 | [Dan](https://github.com/Dany0443) <sub>&#64;Dany0443</sub> | **9** | 0 | <sub>Moldova</sub> |
-| 221 | [Vladimir](https://github.com/AntoscencoVladimir) <sub>&#64;AntoscencoVladimir</sub> | **7** | 0 | <sub>Chisinau, Moldova</sub> |
-| 222 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **6** | 17 | <sub>Chisinau, Moldova</sub> |
-| 223 | [Grigore Odajiu](https://github.com/Graidenix) <sub>&#64;Graidenix</sub> | **6** | 0 | <sub>Chisinau, Moldova</sub> |
-| 224 | [Albot Ciprian](https://github.com/AlbotCiprian) <sub>&#64;AlbotCiprian</sub> | **5** | 14 | <sub>Moldova, Chisinau</sub> |
-| 225 | [Kris033](https://github.com/Kris033) <sub>&#64;Kris033</sub> | **5** | 14 | <sub>Moldova</sub> |
-| 226 | [Radu Dumbrăveanu](https://github.com/radudumbraveanu) <sub>&#64;radudumbraveanu</sub> | **4** | 44 | <sub>Bălți, Moldova</sub> |
-| 227 | [Max](https://github.com/maxmasner) <sub>&#64;maxmasner</sub> | **4** | 37 | <sub>Chisinau, Moldova</sub> |
-| 228 | [Lucian](https://github.com/Lucian2403) <sub>&#64;Lucian2403</sub> | **4** | 29 | <sub>Moldova</sub> |
-| 229 | [Razvan-Ionut Cebotari](https://github.com/CebRazvan) <sub>&#64;CebRazvan</sub> | **4** | 23 | <sub>Moldova, Cahul</sub> |
-| 230 | [Boomerang](https://github.com/booomerang) <sub>&#64;booomerang</sub> | **4** | 22 | <sub>Moldova</sub> |
-| 231 | [Vladimir Avdeev](https://github.com/Av007) <sub>&#64;Av007</sub> | **4** | 21 | <sub>Moldova</sub> |
-| 232 | [pascarel](https://github.com/pascarel) <sub>&#64;pascarel</sub> | **4** | 20 | <sub>Moldova</sub> |
-| 233 | [Sergey](https://github.com/disbeliefff) <sub>&#64;disbeliefff</sub> | **4** | 19 | <sub>Chișinău, Moldova</sub> |
-| 234 | [Georgiy Gaidarenko](https://github.com/gaidarenko) <sub>&#64;gaidarenko</sub> | **4** | 19 | <sub>Chisinau, Moldova</sub> |
-| 235 | [Dinu Mihnea](https://github.com/dinumihnea) <sub>&#64;dinumihnea</sub> | **4** | 18 | <sub>Chisinau Moldova</sub> |
-| 236 | [R4di3ntGh0ul](https://github.com/K4T4L1N) <sub>&#64;K4T4L1N</sub> | **4** | 18 | <sub>Moldova</sub> |
-| 237 | [Andrew Kornev](https://github.com/Really-true-dude) <sub>&#64;Really-true-dude</sub> | **4** | 18 | <sub>Moldova Republic of, Chisinau</sub> |
-| 238 | [Gheorghi](https://github.com/SweetBubalehj) <sub>&#64;SweetBubalehj</sub> | **4** | 17 | <sub>Chisinau, Moldova</sub> |
-| 239 | [Dmitrii Semeniuc](https://github.com/dmitriisemeniuc) <sub>&#64;dmitriisemeniuc</sub> | **4** | 15 | <sub>Moldova, Chisinau</sub> |
-| 240 | [Sadwick](https://github.com/sdwck) <sub>&#64;sdwck</sub> | **4** | 15 | <sub>Chisinau, Moldova</sub> |
-| 241 | [Artiom Cozlovici](https://github.com/Art1xFX) <sub>&#64;Art1xFX</sub> | **4** | 13 | <sub>Republic of Moldova</sub> |
-| 242 | [Mihai](https://github.com/CataragaMihai) <sub>&#64;CataragaMihai</sub> | **4** | 13 | <sub>Republic of Moldova</sub> |
-| 243 | [Egor Smetansky](https://github.com/goryny4) <sub>&#64;goryny4</sub> | **4** | 13 | <sub>Chisinau, Moldova</sub> |
-| 244 | [Yannis Mamaevsky](https://github.com/AdolfFosfor) <sub>&#64;AdolfFosfor</sub> | **4** | 12 | <sub>Moldova, Chisinau</sub> |
-| 245 | [Dmitri](https://github.com/Bullit-s) <sub>&#64;Bullit-s</sub> | **4** | 12 | <sub>Moldova</sub> |
-| 246 | [Vadim Rihlea](https://github.com/waaadim) <sub>&#64;waaadim</sub> | **4** | 12 | <sub>Chisinau, Moldova</sub> |
-| 247 | [Andrei Ciudacov](https://github.com/aciudacov) <sub>&#64;aciudacov</sub> | **4** | 11 | <sub>Moldova</sub> |
-| 248 | [Codru](https://github.com/Codru1) <sub>&#64;Codru1</sub> | **4** | 11 | <sub>Moldova, Chisinau</sub> |
-| 249 | [Vladimir Gula](https://github.com/igm209) <sub>&#64;igm209</sub> | **4** | 11 | <sub>Moldova, Balti</sub> |
-| 250 | [Maria Turuta](https://github.com/maritur) <sub>&#64;maritur</sub> | **4** | 11 | <sub>Chisinau, Moldova</sub> |
+| 210 | [Iuly](https://github.com/iulyus) <sub>&#64;iulyus</sub> | **14** | 469 | <sub>Chișinău, Moldova</sub> |
+| 211 | [Corneliu](https://github.com/muffindud) <sub>&#64;muffindud</sub> | **14** | 51 | <sub>Moldova, Chisinau</sub> |
+| 212 | [Cristian Brinza](https://github.com/CristianBrinza) <sub>&#64;CristianBrinza</sub> | **14** | 36 | <sub>Chisinau, Moldova Republic of</sub> |
+| 213 | [Liviu Cernei](https://github.com/LCernei) <sub>&#64;LCernei</sub> | **14** | 35 | <sub>Moldova, Chisinau</sub> |
+| 214 | [Dmitriy](https://github.com/mirrerror) <sub>&#64;mirrerror</sub> | **14** | 34 | <sub>Moldova, Chișinău</sub> |
+| 215 | [Aleksandr Malina](https://github.com/ef1rspb) <sub>&#64;ef1rspb</sub> | **14** | 33 | <sub>Chisinau, Moldova</sub> |
+| 216 | [Dinu](https://github.com/Grena30) <sub>&#64;Grena30</sub> | **14** | 30 | <sub>Chisinau, Moldova</sub> |
+| 217 | [Iuliana Turcanu](https://github.com/iulianaturcan) <sub>&#64;iulianaturcan</sub> | **14** | 15 | <sub>Chisinau, Moldova</sub> |
+| 218 | [Ilya Pokidov](https://github.com/microRozetka) <sub>&#64;microRozetka</sub> | **14** | 14 | <sub>Moldova, Tiraspol</sub> |
+| 219 | [Vladislav Dobrea](https://github.com/dobrea-v) <sub>&#64;dobrea-v</sub> | **14** | 13 | <sub>Chisinau, Moldova</sub> |
+| 220 | [Dmitrii Cadea](https://github.com/dcadea) <sub>&#64;dcadea</sub> | **14** | 4 | <sub>Chisinau, Republic of Moldova</sub> |
+| 221 | [Nicolai Slovineanu](https://github.com/rockalife) <sub>&#64;rockalife</sub> | **14** | 3 | <sub>Chisinau, Republic of Moldova</sub> |
+| 222 | [Iurie Nistor](https://github.com/iurienistor) <sub>&#64;iurienistor</sub> | **14** | 0 | <sub>Chisinau, Moldova</sub> |
+| 223 | [Uzun Demir](https://github.com/UzunDemir) <sub>&#64;UzunDemir</sub> | **13** | 151 | <sub>Chisinau, Moldova</sub> |
+| 224 | [Constantin Stamate](https://github.com/Constantin-Stamate) <sub>&#64;Constantin-Stamate</sub> | **13** | 44 | <sub>Chișinău, Republica Moldova</sub> |
+| 225 | [Anatolie Lupacescu](https://github.com/anatollupacescu) <sub>&#64;anatollupacescu</sub> | **13** | 42 | <sub>Chisinau, Moldova</sub> |
+| 226 | [veet](https://github.com/g0ddest) <sub>&#64;g0ddest</sub> | **13** | 40 | <sub>Bendery, Moldova</sub> |
+| 227 | [Stas Beccev](https://github.com/markneh) <sub>&#64;markneh</sub> | **13** | 36 | <sub>Chishinau, Moldova</sub> |
+| 228 | [Vuzzy](https://github.com/VuzzyM) <sub>&#64;VuzzyM</sub> | **13** | 31 | <sub>Moldova</sub> |
+| 229 | [Pavel Bugaian](https://github.com/PavelBugaian) <sub>&#64;PavelBugaian</sub> | **13** | 28 | <sub>Chisinau, Moldova</sub> |
+| 230 | [Alexander](https://github.com/Mollivex) <sub>&#64;Mollivex</sub> | **13** | 27 | <sub>Republic of Moldova, Chisinau</sub> |
+| 231 | [Anton Zhuchkov](https://github.com/fireton) <sub>&#64;fireton</sub> | **13** | 25 | <sub>Chișinau, MOLDOVA</sub> |
+| 232 | [Nico](https://github.com/NikSays) <sub>&#64;NikSays</sub> | **13** | 20 | <sub>Moldova</sub> |
+| 233 | [Iulian Crudu](https://github.com/IulianCrudu) <sub>&#64;IulianCrudu</sub> | **13** | 16 | <sub>Moldova</sub> |
+| 234 | [Ecaterina Sevciuc](https://github.com/kate8382) <sub>&#64;kate8382</sub> | **13** | 16 | <sub>Moldova</sub> |
+| 235 | [Mazzay123](https://github.com/Mazzay123) <sub>&#64;Mazzay123</sub> | **13** | 15 | <sub>Moldova</sub> |
+| 236 | [Artem Frolov](https://github.com/dikiyforester) <sub>&#64;dikiyforester</sub> | **13** | 13 | <sub>Chisinau, Moldova</sub> |
+| 237 | [Dmitri Besleaga](https://github.com/nobiart) <sub>&#64;nobiart</sub> | **13** | 13 | <sub>Tiraspol, Moldova</sub> |
+| 238 | [Andrew Tomash](https://github.com/blainepwnz) <sub>&#64;blainepwnz</sub> | **13** | 12 | <sub>Chisinau, Moldova</sub> |
+| 239 | [Grigore Pisarenco](https://github.com/pisarenco92) <sub>&#64;pisarenco92</sub> | **13** | 11 | <sub>Moldova</sub> |
+| 240 | [Oleg Artene](https://github.com/01e9) <sub>&#64;01e9</sub> | **13** | 9 | <sub>Moldova</sub> |
+| 241 | [Dmitri Dimitrioglo](https://github.com/ddimitrioglo) <sub>&#64;ddimitrioglo</sub> | **13** | 8 | <sub>Republic of Moldova</sub> |
+| 242 | [Trincanu Oleg](https://github.com/trincanu) <sub>&#64;trincanu</sub> | **13** | 8 | <sub>Moldova</sub> |
+| 243 | [Mihaela Catan](https://github.com/MihaelaCatan04) <sub>&#64;MihaelaCatan04</sub> | **12** | 48 | <sub>Moldova</sub> |
+| 244 | [Bunescu Mihai](https://github.com/bunescumihai) <sub>&#64;bunescumihai</sub> | **12** | 40 | <sub>Chișinău, Republica Moldova</sub> |
+| 245 | [Sorin Iațco](https://github.com/Syn4z) <sub>&#64;Syn4z</sub> | **12** | 37 | <sub>Chisinau, Republic of Moldova</sub> |
+| 246 | [grigoreme](https://github.com/grigoreme) <sub>&#64;grigoreme</sub> | **12** | 35 | <sub>Moldova</sub> |
+| 247 | [Valeriu Balan](https://github.com/aodpi) <sub>&#64;aodpi</sub> | **12** | 34 | <sub>Moldova</sub> |
+| 248 | [Stanislav Norochevskyi](https://github.com/snorochevskiy) <sub>&#64;snorochevskiy</sub> | **12** | 34 | <sub>Moldova, Chisinau</sub> |
+| 249 | [Vladislav Amza](https://github.com/vladas9) <sub>&#64;vladas9</sub> | **12** | 32 | <sub>Moldova, Chisinau</sub> |
+| 250 | [Marin Bumbac Victor](https://github.com/Marinfff) <sub>&#64;Marinfff</sub> | **12** | 29 | <sub>Moldova</sub> |
 
 </details>
 
@@ -890,352 +890,559 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Scripnic Alexandru](https://github.com/AScripnic) <sub>&#64;AScripnic</sub> | **4** | 10 | <sub>Moldova</sub> |
-| 252 | [dimunyx](https://github.com/dimunyx) <sub>&#64;dimunyx</sub> | **4** | 10 | <sub>Moldova</sub> |
-| 253 | [Alexander Ivanov](https://github.com/infuse89) <sub>&#64;infuse89</sub> | **4** | 10 | <sub>Moldova</sub> |
-| 254 | [Veaceslav](https://github.com/vCaisim) <sub>&#64;vCaisim</sub> | **4** | 10 | <sub>Chisinau, Moldova</sub> |
-| 255 | [Igor Mancos](https://github.com/igormancos) <sub>&#64;igormancos</sub> | **4** | 9 | <sub>Chisinau, Moldova</sub> |
-| 256 | [Nova](https://github.com/novathepurplecord) <sub>&#64;novathepurplecord</sub> | **4** | 9 | <sub>Moldova</sub> |
-| 257 | [StKiller](https://github.com/stkiller) <sub>&#64;stkiller</sub> | **4** | 9 | <sub>Moldova</sub> |
-| 258 | [Vladimir Farafonov](https://github.com/vfarafonov) <sub>&#64;vfarafonov</sub> | **4** | 9 | <sub>Moldova</sub> |
-| 259 | [Eugene Samotija](https://github.com/selic) <sub>&#64;selic</sub> | **4** | 8 | <sub>Moldova</sub> |
-| 260 | [Alxn](https://github.com/The4erepaha) <sub>&#64;The4erepaha</sub> | **4** | 8 | <sub>Moldova</sub> |
-| 261 | [Victor Bitca](https://github.com/VictorBitca) <sub>&#64;VictorBitca</sub> | **4** | 8 | <sub>Moldova</sub> |
-| 262 | [wrallin](https://github.com/wrallin) <sub>&#64;wrallin</sub> | **4** | 7 | <sub>🇲🇩 Republic of Moldova</sub> |
-| 263 | [Cristea Igor](https://github.com/KristyaIgor) <sub>&#64;KristyaIgor</sub> | **4** | 6 | <sub>Chisinau , Republica Moldova</sub> |
-| 264 | [Vasile Chelban](https://github.com/vchelban) <sub>&#64;vchelban</sub> | **4** | 6 | <sub>Moldova, Chișinău</sub> |
-| 265 | [Vladimir Reaboconi](https://github.com/BaymanVova) <sub>&#64;BaymanVova</sub> | **4** | 5 | <sub>Moldova, Tiraspol</sub> |
-| 266 | [Vladimir Borutsky](https://github.com/Borutsky) <sub>&#64;Borutsky</sub> | **4** | 5 | <sub>Chisinau, Moldova</sub> |
-| 267 | [Damian Dan](https://github.com/KawaiFunk) <sub>&#64;KawaiFunk</sub> | **4** | 5 | <sub>Moldova, Chisinau</sub> |
-| 268 | [mujiciok](https://github.com/mujiciok) <sub>&#64;mujiciok</sub> | **4** | 5 | <sub>Moldova</sub> |
-| 269 | [Victor](https://github.com/vkwireless15) <sub>&#64;vkwireless15</sub> | **4** | 5 | <sub>Moldova</sub> |
-| 270 | [14vrm](https://github.com/14vrm) <sub>&#64;14vrm</sub> | **4** | 4 | <sub>Chisinau, Republic of Moldova</sub> |
-| 271 | [rusu](https://github.com/rusux64-bit) <sub>&#64;rusux64-bit</sub> | **4** | 4 | <sub>Republica Moldova, Hîncești</sub> |
-| 272 | [Veaceslav Gorbuleac](https://github.com/VeaceslavG) <sub>&#64;VeaceslavG</sub> | **4** | 4 | <sub>Chișinău, Moldova</sub> |
-| 273 | [Elena Altuhova](https://github.com/elena-altuhova) <sub>&#64;elena-altuhova</sub> | **4** | 3 | <sub>Moldova</sub> |
-| 274 | [Vadim](https://github.com/mgmoldova) <sub>&#64;mgmoldova</sub> | **3** | 13 | <sub>Moldova</sub> |
-| 275 | [Artiom Guțan](https://github.com/ra1nlox) <sub>&#64;ra1nlox</sub> | **3** | 13 | <sub>Moldova</sub> |
-| 276 | [Dmitrii](https://github.com/Dimass-dev) <sub>&#64;Dimass-dev</sub> | **3** | 10 | <sub>Moldova,Chisinau</sub> |
-| 277 | [Dumitru Mariuta](https://github.com/deep314md) <sub>&#64;deep314md</sub> | **3** | 9 | <sub>Moldova</sub> |
-| 278 | [Aleksei Libman](https://github.com/lexlibman) <sub>&#64;lexlibman</sub> | **3** | 9 | <sub>Moldova</sub> |
-| 279 | [roscandra6](https://github.com/roscandra6) <sub>&#64;roscandra6</sub> | **3** | 9 | <sub>moldova</sub> |
-| 280 | [Igor Grosu](https://github.com/Igor416) <sub>&#64;Igor416</sub> | **3** | 8 | <sub>Moldova, Chisinau</sub> |
-| 281 | [Andrei Gușan](https://github.com/Zen12) <sub>&#64;Zen12</sub> | **3** | 8 | <sub>Moldova, Chisinau</sub> |
-| 282 | [Alex Balan](https://github.com/ammaaim) <sub>&#64;ammaaim</sub> | **3** | 7 | <sub>Moldova, Balti</sub> |
-| 283 | [Zlatovcen Florin-Petru](https://github.com/git-bandit) <sub>&#64;git-bandit</sub> | **3** | 7 | <sub>Moldova</sub> |
-| 284 | [1mpalo](https://github.com/1mpalo) <sub>&#64;1mpalo</sub> | **3** | 6 | <sub>Taraclia, Moldova</sub> |
-| 285 | [Iurie Caraion](https://github.com/caraioniurie47) <sub>&#64;caraioniurie47</sub> | **3** | 6 | <sub>Chisinau, Moldova</sub> |
-| 286 | [Maxim Mirza](https://github.com/mxm-mrz) <sub>&#64;mxm-mrz</sub> | **3** | 6 | <sub>Moldova</sub> |
-| 287 | [Nicolae Lupei](https://github.com/nicolae-lupei) <sub>&#64;nicolae-lupei</sub> | **3** | 6 | <sub>Chisinau, Moldova</sub> |
-| 288 | [Ruslan Macari](https://github.com/ruslanMacari) <sub>&#64;ruslanMacari</sub> | **3** | 6 | <sub>Republic of Moldova, Chisinau</sub> |
-| 289 | [Serghei Topor](https://github.com/serghei-topor) <sub>&#64;serghei-topor</sub> | **3** | 6 | <sub>Chisinau, Moldova</sub> |
-| 290 | [Evghenii Smirnov](https://github.com/Smekalisty) <sub>&#64;Smekalisty</sub> | **3** | 6 | <sub>Republic of Moldova</sub> |
-| 291 | [Alexander Danilov](https://github.com/alexdlov) <sub>&#64;alexdlov</sub> | **3** | 5 | <sub>Moldova</sub> |
-| 292 | [Dmitry Kochetov](https://github.com/kochetovdv) <sub>&#64;kochetovdv</sub> | **3** | 5 | <sub>Repulbic of Moldova, Chisinau</sub> |
-| 293 | [Clainy](https://github.com/Clainy10) <sub>&#64;Clainy10</sub> | **3** | 4 | <sub>Moldova</sub> |
-| 294 | [Dan](https://github.com/danbg12) <sub>&#64;danbg12</sub> | **3** | 4 | <sub>Chisinau, Moldova</sub> |
-| 295 | [The Serjio](https://github.com/TheSerjio) <sub>&#64;TheSerjio</sub> | **3** | 4 | <sub>Moldova</sub> |
-| 296 | [Evgheni Cerneavschi](https://github.com/light4everyone) <sub>&#64;light4everyone</sub> | **3** | 3 | <sub>Moldova, Chișinău</sub> |
-| 297 | [Pavaleanu Adrian](https://github.com/AdrianNextMD) <sub>&#64;AdrianNextMD</sub> | **3** | 2 | <sub>Chisinau/Moldova</sub> |
-| 298 | [Dima Matveev](https://github.com/dmitmatveev) <sub>&#64;dmitmatveev</sub> | **3** | 2 | <sub>Moldova, Kishinev</sub> |
-| 299 | [Sorin P.](https://github.com/SorinJE) <sub>&#64;SorinJE</sub> | **3** | 2 | <sub>Moldova</sub> |
-| 300 | [vflck](https://github.com/vflck) <sub>&#64;vflck</sub> | **3** | 2 | <sub>Chishinau, Moldova</sub> |
-| 301 | [jadenpeek](https://github.com/jadenpeek) <sub>&#64;jadenpeek</sub> | **3** | 1 | <sub>Moldova</sub> |
-| 302 | [Igor Bannicov](https://github.com/nigredo) <sub>&#64;nigredo</sub> | **3** | 1 | <sub>Rep. of Moldova, Chisinau</sub> |
-| 303 | [Alexandru Raileanu](https://github.com/alxf1) <sub>&#64;alxf1</sub> | **3** | 0 | <sub>Chisinau, Republic of Moldova</sub> |
-| 304 | [Andrei Chirtoca](https://github.com/AndrewChirtoca) <sub>&#64;AndrewChirtoca</sub> | **2** | 10 | <sub>Chisinau, Moldova Republic of</sub> |
-| 305 | [Vitalie Svet](https://github.com/0vint0) <sub>&#64;0vint0</sub> | **2** | 9 | <sub>Chisinau, Moldova</sub> |
-| 306 | [Maxim Vasiliev](https://github.com/codru) <sub>&#64;codru</sub> | **2** | 9 | <sub>Moldova</sub> |
-| 307 | [stark](https://github.com/danucebanu1) <sub>&#64;danucebanu1</sub> | **2** | 9 | <sub>Chisinau , Moldova</sub> |
-| 308 | [Denis Vlah](https://github.com/denisvlah) <sub>&#64;denisvlah</sub> | **2** | 9 | <sub>Chisinau (Moldova)</sub> |
-| 309 | [FlimixST](https://github.com/FlimixST) <sub>&#64;FlimixST</sub> | **2** | 9 | <sub>Moldova</sub> |
-| 310 | [Mihail Verejan](https://github.com/future-apocalypse) <sub>&#64;future-apocalypse</sub> | **2** | 9 | <sub>Moldova/Orhei</sub> |
-| 311 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **2** | 9 | <sub>Moldova</sub> |
-| 312 | [Ilie Bonta](https://github.com/IlieBonta) <sub>&#64;IlieBonta</sub> | **2** | 8 | <sub>Chisinau, Republic of Moldova</sub> |
-| 313 | [Alexei Safronov](https://github.com/safronov-md) <sub>&#64;safronov-md</sub> | **2** | 8 | <sub>Moldova</sub> |
-| 314 | [Andrei Balmus](https://github.com/abalmush) <sub>&#64;abalmush</sub> | **2** | 7 | <sub>Moldova</sub> |
-| 315 | [Alexandru Macovetchi](https://github.com/alex-macovetch1) <sub>&#64;alex-macovetch1</sub> | **2** | 7 | <sub>Moldova</sub> |
-| 316 | [Florin Filip](https://github.com/FlorinFil) <sub>&#64;FlorinFil</sub> | **2** | 7 | <sub>Chisinau, Moldova</sub> |
-| 317 | [Alexandr Dascal](https://github.com/Losty) <sub>&#64;Losty</sub> | **2** | 7 | <sub>Chisinau, Republic of Moldova</sub> |
-| 318 | [Serghei Ponomariov](https://github.com/obj-QED) <sub>&#64;obj-QED</sub> | **2** | 7 | <sub>Moldova, Chisinau</sub> |
-| 319 | [Vadim Tabaran](https://github.com/vadim-tabaran) <sub>&#64;vadim-tabaran</sub> | **2** | 7 | <sub>Moldova, Chisinau</sub> |
-| 320 | [Constantin Dirzu](https://github.com/constantindirzu) <sub>&#64;constantindirzu</sub> | **2** | 6 | <sub>Moldova, Chisinau</sub> |
-| 321 | [Alexei Cernogorov](https://github.com/Kloowy) <sub>&#64;Kloowy</sub> | **2** | 6 | <sub>Moldova, Chisinau</sub> |
-| 322 | [-](https://github.com/mierlush) <sub>&#64;mierlush</sub> | **2** | 6 | <sub>Moldova</sub> |
-| 323 | [Codreanu-Ion](https://github.com/Neffer-github) <sub>&#64;Neffer-github</sub> | **2** | 6 | <sub>Moldova,chisinau</sub> |
-| 324 | [Vadim Platon](https://github.com/platonvadim) <sub>&#64;platonvadim</sub> | **2** | 6 | <sub>Moldova</sub> |
-| 325 | [Victor Osadci](https://github.com/vosadci) <sub>&#64;vosadci</sub> | **2** | 6 | <sub>Moldova</sub> |
-| 326 | [Vasili Selencov](https://github.com/VSelencov96) <sub>&#64;VSelencov96</sub> | **2** | 6 | <sub>Chisinau, Moldova</sub> |
-| 327 | [adelinapereteatcu](https://github.com/adelinapereteatcu) <sub>&#64;adelinapereteatcu</sub> | **2** | 5 | <sub>Moldova</sub> |
-| 328 | [Andrei C.](https://github.com/andreintm) <sub>&#64;andreintm</sub> | **2** | 5 | <sub>Chisinau, Moldova</sub> |
-| 329 | [Artiom Preatca](https://github.com/artemkka12) <sub>&#64;artemkka12</sub> | **2** | 5 | <sub>Chisinau, Moldova Republic of</sub> |
-| 330 | [Eugene Gaydarzhi](https://github.com/e-gaydarzhi) <sub>&#64;e-gaydarzhi</sub> | **2** | 5 | <sub>Moldova</sub> |
-| 331 | [Vladimir](https://github.com/IaamRich) <sub>&#64;IaamRich</sub> | **2** | 5 | <sub>Moldova</sub> |
-| 332 | [Iuliana Loghin](https://github.com/iulight) <sub>&#64;iulight</sub> | **2** | 5 | <sub>Moldova</sub> |
-| 333 | [Nicolae](https://github.com/nicolae1992) <sub>&#64;nicolae1992</sub> | **2** | 5 | <sub>Moldova</sub> |
-| 334 | [Roman Stratula](https://github.com/romanstr) <sub>&#64;romanstr</sub> | **2** | 5 | <sub>Moldova, Tiraspol</sub> |
-| 335 | [Cristian Vasiliev](https://github.com/vs-cristian) <sub>&#64;vs-cristian</sub> | **2** | 5 | <sub>Moldova</sub> |
-| 336 | [Maxim](https://github.com/mmax33804) <sub>&#64;mmax33804</sub> | **2** | 4 | <sub>Moldova, Chisinau</sub> |
-| 337 | [Sandu Camerzan](https://github.com/sanducamerzan) <sub>&#64;sanducamerzan</sub> | **2** | 4 | <sub>Chișinău, Moldova</sub> |
-| 338 | [Roman Bejenari](https://github.com/VimeRushers) <sub>&#64;VimeRushers</sub> | **2** | 4 | <sub>Chisinau, Moldova</sub> |
-| 339 | [Daniil Svet](https://github.com/danielshvets) <sub>&#64;danielshvets</sub> | **2** | 3 | <sub>Chisinau. Moldova</sub> |
-| 340 | [Maxim Domnescu](https://github.com/domnescu) <sub>&#64;domnescu</sub> | **2** | 3 | <sub>Chisinau, Moldova</sub> |
-| 341 | [Filip](https://github.com/filip0020) <sub>&#64;filip0020</sub> | **2** | 3 | <sub>Donduseni Moldova</sub> |
-| 342 | [Skipper](https://github.com/PenguinSk1pper) <sub>&#64;PenguinSk1pper</sub> | **2** | 3 | <sub>Chisinau, Moldova</sub> |
-| 343 | [Vladislav](https://github.com/TheMorkovkaBest) <sub>&#64;TheMorkovkaBest</sub> | **2** | 3 | <sub>Moldova , Chishinau</sub> |
-| 344 | [undervolted&#95;rx590](https://github.com/undervoltedRX590) <sub>&#64;undervoltedRX590</sub> | **2** | 3 | <sub>Nisporeni, Republic of Moldova</sub> |
-| 345 | [Transport Public Ungheni](https://github.com/UngheniTransport) <sub>&#64;UngheniTransport</sub> | **2** | 3 | <sub>Ungheni, Moldova</sub> |
-| 346 | [Yuri Guzun](https://github.com/YuriGuzun) <sub>&#64;YuriGuzun</sub> | **2** | 3 | <sub>Moldova</sub> |
-| 347 | [Dan Bumbu](https://github.com/danbumbu) <sub>&#64;danbumbu</sub> | **2** | 1 | <sub>Moldova</sub> |
-| 348 | [lux](https://github.com/Lux05) <sub>&#64;Lux05</sub> | **2** | 1 | <sub>Chisinau, Moldova</sub> |
-| 349 | [Webdirect](https://github.com/webdirect) <sub>&#64;webdirect</sub> | **2** | 0 | <sub>Moldova</sub> |
-| 350 | [Oleg Gridin](https://github.com/gridinwork) <sub>&#64;gridinwork</sub> | **1** | 49 | <sub>Moldova</sub> |
-| 351 | [Ana Nagornii](https://github.com/anagornaia) <sub>&#64;anagornaia</sub> | **1** | 10 | <sub>Moldova, Republic Of</sub> |
-| 352 | [Ivan Kovalev](https://github.com/KillerSanss) <sub>&#64;KillerSanss</sub> | **1** | 9 | <sub>Tiraspol, Moldova</sub> |
-| 353 | [🎱iZ](https://github.com/LarriKarr) <sub>&#64;LarriKarr</sub> | **1** | 9 | <sub>MOLDOVA</sub> |
-| 354 | [Corneliu Duja](https://github.com/md-zamolxis) <sub>&#64;md-zamolxis</sub> | **1** | 9 | <sub>Chisinau, Moldova</sub> |
-| 355 | [OlegT](https://github.com/OlegTontici) <sub>&#64;OlegTontici</sub> | **1** | 9 | <sub>Chișinău,Moldova</sub> |
-| 356 | [Axel](https://github.com/AlexFlexer) <sub>&#64;AlexFlexer</sub> | **1** | 8 | <sub>Tiraspol, Moldova</sub> |
-| 357 | [Artur](https://github.com/artur-curnicov) <sub>&#64;artur-curnicov</sub> | **1** | 8 | <sub>Chisinau, Moldova</sub> |
-| 358 | [Andrew Subbotkin](https://github.com/asubbotkin) <sub>&#64;asubbotkin</sub> | **1** | 8 | <sub>Moldova</sub> |
-| 359 | [Ilie Golban](https://github.com/Ilie24118) <sub>&#64;Ilie24118</sub> | **1** | 7 | <sub>Moldova</sub> |
-| 360 | [Veaceslav Colodeev](https://github.com/kolodxxv) <sub>&#64;kolodxxv</sub> | **1** | 7 | <sub>Chisinau, Moldova</sub> |
-| 361 | [Denis Matiet](https://github.com/matyden) <sub>&#64;matyden</sub> | **1** | 7 | <sub>Moldova</sub> |
-| 362 | [ikisato](https://github.com/nikothepico) <sub>&#64;nikothepico</sub> | **1** | 7 | <sub>Moldova</sub> |
-| 363 | [Aliona Karpinskaia](https://github.com/220Aliona) <sub>&#64;220Aliona</sub> | **1** | 6 | <sub>Moldova</sub> |
-| 364 | [Alexandru Scripcenco](https://github.com/alex-scripa) <sub>&#64;alex-scripa</sub> | **1** | 6 | <sub>Chișinău, Moldova</sub> |
-| 365 | [Tensh1-](https://github.com/Tenshi1) <sub>&#64;Tenshi1</sub> | **1** | 6 | <sub>Moldova</sub> |
-| 366 | [Vasile Burca](https://github.com/vasiliiburca) <sub>&#64;vasiliiburca</sub> | **1** | 6 | <sub>Chisinau, Moldova</sub> |
-| 367 | [vasilileliuh](https://github.com/vasilileliuh) <sub>&#64;vasilileliuh</sub> | **1** | 6 | <sub>Chisinau, Moldova</sub> |
-| 368 | [Sasha](https://github.com/zbzalex) <sub>&#64;zbzalex</sub> | **1** | 6 | <sub>Moldova</sub> |
-| 369 | [Victor Bezunov](https://github.com/1nsanov) <sub>&#64;1nsanov</sub> | **1** | 5 | <sub>Moldova</sub> |
-| 370 | [carbdevelopment](https://github.com/carbdevelopment) <sub>&#64;carbdevelopment</sub> | **1** | 5 | <sub>Moldova</sub> |
-| 371 | [Gray](https://github.com/grayk79) <sub>&#64;grayk79</sub> | **1** | 5 | <sub>Moldova, Chisinau</sub> |
-| 372 | [timur](https://github.com/timur1743) <sub>&#64;timur1743</sub> | **1** | 5 | <sub>Moldova</sub> |
-| 373 | [Veaceslav Codrean](https://github.com/codreanvs) <sub>&#64;codreanvs</sub> | **1** | 4 | <sub>Chisinau, Moldova</sub> |
-| 374 | [Vyacheslav Fiodorov](https://github.com/GoodManVF) <sub>&#64;GoodManVF</sub> | **1** | 4 | <sub>Chisinau, Moldova</sub> |
-| 375 | [Igor Smoleac](https://github.com/igorsmoleac) <sub>&#64;igorsmoleac</sub> | **1** | 4 | <sub>Chisinau, Moldova</sub> |
-| 376 | [Palina](https://github.com/Palina1990) <sub>&#64;Palina1990</sub> | **1** | 4 | <sub>Moldova</sub> |
-| 377 | [Victoria Kichuk](https://github.com/victoriakichuk) <sub>&#64;victoriakichuk</sub> | **1** | 4 | <sub>Cahul, Moldova</sub> |
-| 378 | [Ballistik](https://github.com/whydarcy) <sub>&#64;whydarcy</sub> | **1** | 4 | <sub>Moldova</sub> |
-| 379 | [Bolun Andrei](https://github.com/adbolun) <sub>&#64;adbolun</sub> | **1** | 3 | <sub>Chisinau, Moldova</sub> |
-| 380 | [Leon Antoniuc](https://github.com/antoniucleonwork) <sub>&#64;antoniucleonwork</sub> | **1** | 3 | <sub>Moldova</sub> |
-| 381 | [Veaceslav Canna](https://github.com/cannaveaceslav) <sub>&#64;cannaveaceslav</sub> | **1** | 3 | <sub>Chisinau Moldova</sub> |
-| 382 | [Саша Кащук](https://github.com/casxey) <sub>&#64;casxey</sub> | **1** | 3 | <sub>Moldova, UTM</sub> |
-| 383 | [Codeller Ltd](https://github.com/codeller) <sub>&#64;codeller</sub> | **1** | 3 | <sub>Moldova</sub> |
-| 384 | [Dan Oistric](https://github.com/dotteamdev) <sub>&#64;dotteamdev</sub> | **1** | 3 | <sub>Moldova</sub> |
-| 385 | [emless](https://github.com/eml3ss) <sub>&#64;eml3ss</sub> | **1** | 3 | <sub>Moldova</sub> |
-| 386 | [Elena Rozovel](https://github.com/erozovel) <sub>&#64;erozovel</sub> | **1** | 3 | <sub>Republic of Moldova</sub> |
-| 387 | [Ilia](https://github.com/manabreak11) <sub>&#64;manabreak11</sub> | **1** | 3 | <sub>Moldova, Vatra</sub> |
-| 388 | [Denis Zadorojnii](https://github.com/mymdz) <sub>&#64;mymdz</sub> | **1** | 3 | <sub>Chisinau, Moldova</sub> |
-| 389 | [OveR XBT](https://github.com/Overbafer999) <sub>&#64;Overbafer999</sub> | **1** | 3 | <sub>Moldova</sub> |
-| 390 | [Serghei Rusu](https://github.com/ruserimd) <sub>&#64;ruserimd</sub> | **1** | 3 | <sub>Chisinau, Moldova</sub> |
-| 391 | [Alexei Goncearuc](https://github.com/techreact) <sub>&#64;techreact</sub> | **1** | 3 | <sub>Moldova</sub> |
-| 392 | [Artiom Duca](https://github.com/aehm-dacrea) <sub>&#64;aehm-dacrea</sub> | **1** | 2 | <sub>Moldova, Chisinau</sub> |
-| 393 | [deoleg](https://github.com/deoleg) <sub>&#64;deoleg</sub> | **1** | 2 | <sub>Moldova</sub> |
-| 394 | [Dmitry Goncearuc](https://github.com/dmitrygoncearuk) <sub>&#64;dmitrygoncearuk</sub> | **1** | 2 | <sub>Moldova Chisinau</sub> |
-| 395 | [Maxim YT](https://github.com/hacking12345678) <sub>&#64;hacking12345678</sub> | **1** | 2 | <sub>Moldova</sub> |
-| 396 | [Igor](https://github.com/ipleac) <sub>&#64;ipleac</sub> | **1** | 2 | <sub>Moldova</sub> |
-| 397 | [Vieru Marius](https://github.com/Mars000000) <sub>&#64;Mars000000</sub> | **1** | 2 | <sub>Repiblic of Moldova</sub> |
-| 398 | [Ghennadi Chirilenco](https://github.com/Propellersky) <sub>&#64;Propellersky</sub> | **1** | 2 | <sub>Moldova</sub> |
-| 399 | [Pushkash083](https://github.com/Pushkash083) <sub>&#64;Pushkash083</sub> | **1** | 2 | <sub>RM Moldova</sub> |
-| 400 | [Resume Agenci](https://github.com/regenci) <sub>&#64;regenci</sub> | **1** | 2 | <sub>Republic of Moldova</sub> |
-| 401 | [Constantin Badan](https://github.com/wXrey) <sub>&#64;wXrey</sub> | **1** | 2 | <sub>Moldova, Chisinau</sub> |
-| 402 | [Andrei Donii](https://github.com/adonii) <sub>&#64;adonii</sub> | **1** | 1 | <sub>Moldova, Chisinau</sub> |
-| 403 | [a1pN](https://github.com/AlessioPavlenco) <sub>&#64;AlessioPavlenco</sub> | **1** | 1 | <sub>Moldova, Republic of</sub> |
-| 404 | [Admin AtenSystems](https://github.com/atensystems) <sub>&#64;atensystems</sub> | **1** | 1 | <sub>Moldova, Chisinau</sub> |
-| 405 | [cristian](https://github.com/cristian222) <sub>&#64;cristian222</sub> | **1** | 1 | <sub>moldova</sub> |
-| 406 | [Iulia Nicolaeva](https://github.com/julemonade) <sub>&#64;julemonade</sub> | **1** | 1 | <sub>Moldova, Chișinău</sub> |
-| 407 | [Michael Three](https://github.com/michaelthreekiv) <sub>&#64;michaelthreekiv</sub> | **1** | 1 | <sub>Moldova</sub> |
-| 408 | [Anastasia Coroletchi](https://github.com/napanco-zz) <sub>&#64;napanco-zz</sub> | **1** | 1 | <sub>Moldova</sub> |
-| 409 | [NickStan](https://github.com/Nick313Stan) <sub>&#64;Nick313Stan</sub> | **1** | 1 | <sub>Chisinau, Moldova</sub> |
-| 410 | [Github Jobs Position](https://github.com/Sofia2933) <sub>&#64;Sofia2933</sub> | **1** | 1 | <sub>Moldova</sub> |
-| 411 | [Djenner](https://github.com/AmanDjenner) <sub>&#64;AmanDjenner</sub> | **0** | 176 | <sub>Moldova</sub> |
-| 412 | [Jon](https://github.com/gurulea93) <sub>&#64;gurulea93</sub> | **0** | 128 | <sub>Moldova</sub> |
-| 413 | [Andrei Shapa](https://github.com/AndreiShapa) <sub>&#64;AndreiShapa</sub> | **0** | 126 | <sub>Chisinau, Moldova</sub> |
-| 414 | [Timur](https://github.com/greedilez) <sub>&#64;greedilez</sub> | **0** | 61 | <sub>Moldova</sub> |
-| 415 | [Olga Sandu](https://github.com/Helga-sov) <sub>&#64;Helga-sov</sub> | **0** | 57 | <sub>Chisinau, Moldova</sub> |
-| 416 | [Victor Sirotilo](https://github.com/vVictoRras) <sub>&#64;vVictoRras</sub> | **0** | 45 | <sub>Moldova, Dubossary</sub> |
-| 417 | [Jean](https://github.com/xonar21) <sub>&#64;xonar21</sub> | **0** | 44 | <sub>Balti, Moldova</sub> |
-| 418 | [Gleb Zaveruha](https://github.com/Tachii) <sub>&#64;Tachii</sub> | **0** | 39 | <sub>Chisinev, Moldova</sub> |
-| 419 | [Alexei Macheret Artur](https://github.com/arhiv1973b) <sub>&#64;arhiv1973b</sub> | **0** | 37 | <sub>Moldova R.</sub> |
-| 420 | [Roman Postanciuc](https://github.com/afigegoznaet) <sub>&#64;afigegoznaet</sub> | **0** | 35 | <sub>Moldova</sub> |
-| 421 | [Serghei Becciu](https://github.com/akaindark) <sub>&#64;akaindark</sub> | **0** | 34 | <sub>Moldova</sub> |
-| 422 | [Margineanu Andrei](https://github.com/MargineanuAndrei) <sub>&#64;MargineanuAndrei</sub> | **0** | 30 | <sub>Moldova, Chisinau</sub> |
-| 423 | [Dinu Vidrascu](https://github.com/DinuVidrascu) <sub>&#64;DinuVidrascu</sub> | **0** | 27 | <sub>Moldova</sub> |
-| 424 | [Petrov Dumitru](https://github.com/duemti) <sub>&#64;duemti</sub> | **0** | 27 | <sub>Chisinau, Moldova</sub> |
-| 425 | [Ion](https://github.com/Gavani) <sub>&#64;Gavani</sub> | **0** | 27 | <sub>Moldova</sub> |
-| 426 | [Ruxanda Vovc](https://github.com/vovcruxanda) <sub>&#64;vovcruxanda</sub> | **0** | 27 | <sub>Republic of Moldova</sub> |
-| 427 | [Ruxanda](https://github.com/Ruxxanda) <sub>&#64;Ruxxanda</sub> | **0** | 26 | <sub>Moldova, r. Soroca</sub> |
-| 428 | [Alexander Babak](https://github.com/AlexanderBabak) <sub>&#64;AlexanderBabak</sub> | **0** | 24 | <sub>Moldova, Bender</sub> |
-| 429 | [Vladimir Malits](https://github.com/vmalits) <sub>&#64;vmalits</sub> | **0** | 24 | <sub>Moldova</sub> |
-| 430 | [Alexandr Suhih](https://github.com/SuhihAlex) <sub>&#64;SuhihAlex</sub> | **0** | 23 | <sub>Chișinău, Moldova</sub> |
-| 431 | [Tudor Ticau](https://github.com/tudorticau) <sub>&#64;tudorticau</sub> | **0** | 23 | <sub>Republic of Moldova</sub> |
-| 432 | [Theodore Uzun](https://github.com/LynxCatDev) <sub>&#64;LynxCatDev</sub> | **0** | 22 | <sub>Chisinau, Moldova</sub> |
-| 433 | [Alexandru J](https://github.com/puyaalexxx) <sub>&#64;puyaalexxx</sub> | **0** | 22 | <sub>Moldova</sub> |
-| 434 | [mikeesnipess](https://github.com/mikeesnipess) <sub>&#64;mikeesnipess</sub> | **0** | 21 | <sub>Chisinau, Republic of Moldova</sub> |
-| 435 | [Alexei Harcenco](https://github.com/AleIgoKha) <sub>&#64;AleIgoKha</sub> | **0** | 20 | <sub>Moldova</sub> |
-| 436 | [Denis Ahramenco](https://github.com/mahmudka) <sub>&#64;mahmudka</sub> | **0** | 20 | <sub>Moldova, Chisinau</sub> |
-| 437 | [Victor](https://github.com/BigVito7) <sub>&#64;BigVito7</sub> | **0** | 19 | <sub>Moldova</sub> |
-| 438 | [Bogdan Levin](https://github.com/extenup) <sub>&#64;extenup</sub> | **0** | 19 | <sub>Moldova</sub> |
-| 439 | [Palii Ivan](https://github.com/PaliiIvan) <sub>&#64;PaliiIvan</sub> | **0** | 19 | <sub>Moldova</sub> |
-| 440 | [EduardRodideal](https://github.com/EduardRodideal) <sub>&#64;EduardRodideal</sub> | **0** | 17 | <sub>Moldova</sub> |
-| 441 | [ValikSv](https://github.com/Valik324453) <sub>&#64;Valik324453</sub> | **0** | 17 | <sub>Moldova Chisinau</sub> |
-| 442 | [Oleg](https://github.com/00oleg) <sub>&#64;00oleg</sub> | **0** | 16 | <sub>Moldova</sub> |
-| 443 | [Adrian Morari](https://github.com/AdrianMorari) <sub>&#64;AdrianMorari</sub> | **0** | 16 | <sub>Chisinau, Moldova</sub> |
-| 444 | [Dan Morcov](https://github.com/danmorcov88) <sub>&#64;danmorcov88</sub> | **0** | 16 | <sub>Republic Of Moldova, Chisinau</sub> |
-| 445 | [Maxim Turcan](https://github.com/WebnaMax) <sub>&#64;WebnaMax</sub> | **0** | 16 | <sub>Moldova</sub> |
-| 446 | [Юрий](https://github.com/Djunpy) <sub>&#64;Djunpy</sub> | **0** | 15 | <sub>Moldova</sub> |
-| 447 | [Sergiu Popov](https://github.com/Hvunt) <sub>&#64;Hvunt</sub> | **0** | 15 | <sub>Moldova</sub> |
-| 448 | [Daniel](https://github.com/DanTheDev22) <sub>&#64;DanTheDev22</sub> | **0** | 14 | <sub>Kishinev, Moldova</sub> |
-| 449 | [Sergiu M.](https://github.com/itfintech) <sub>&#64;itfintech</sub> | **0** | 13 | <sub>Moldova</sub> |
-| 450 | [Mititiuc Eduard](https://github.com/kerbecs) <sub>&#64;kerbecs</sub> | **0** | 13 | <sub>Chisinau, Moldova Republic of</sub> |
-| 451 | [Dima](https://github.com/Woolfhead) <sub>&#64;Woolfhead</sub> | **0** | 13 | <sub>Moldova</sub> |
-| 452 | [Adrianasanduta](https://github.com/Adrianasanduta) <sub>&#64;Adrianasanduta</sub> | **0** | 12 | <sub>Chisinau, Moldova</sub> |
-| 453 | [Андрей Граждян](https://github.com/agrajdean) <sub>&#64;agrajdean</sub> | **0** | 12 | <sub>Republic of Moldova</sub> |
-| 454 | [Arthur Michajlenko](https://github.com/ArthurMichajlenko) <sub>&#64;ArthurMichajlenko</sub> | **0** | 12 | <sub>Beltsy, Moldova</sub> |
-| 455 | [Corneliu](https://github.com/cornel-sys) <sub>&#64;cornel-sys</sub> | **0** | 12 | <sub>Republic of Moldova</sub> |
-| 456 | [Radu Alexeev](https://github.com/radualexeev) <sub>&#64;radualexeev</sub> | **0** | 12 | <sub>Chisinau, Moldova</sub> |
-| 457 | [Dmitri Malahov](https://github.com/dmitriimalahov-gif) <sub>&#64;dmitriimalahov-gif</sub> | **0** | 11 | <sub>Moldova</sub> |
-| 458 | [Andrei Elciscev](https://github.com/EXakiToR) <sub>&#64;EXakiToR</sub> | **0** | 11 | <sub>Moldova</sub> |
-| 459 | [Ivan](https://github.com/IvanDBS) <sub>&#64;IvanDBS</sub> | **0** | 11 | <sub>Moldova</sub> |
-| 460 | [Alexandru](https://github.com/AlexandruBaris) <sub>&#64;AlexandruBaris</sub> | **0** | 10 | <sub>Moldova</sub> |
-| 461 | [VALERIU CASAPU](https://github.com/BalaurZmeu) <sub>&#64;BalaurZmeu</sub> | **0** | 10 | <sub>Moldova</sub> |
-| 462 | [Berestean Daniel](https://github.com/dbereste) <sub>&#64;dbereste</sub> | **0** | 10 | <sub>Moldova</sub> |
-| 463 | [dorianborodac](https://github.com/dorianborodac) <sub>&#64;dorianborodac</sub> | **0** | 10 | <sub>Moldova</sub> |
-| 464 | [Irina Nicolaev](https://github.com/IrinaNicolaev) <sub>&#64;IrinaNicolaev</sub> | **0** | 10 | <sub>Orhei, Moldova</sub> |
-| 465 | [Alexandr Karbivnichiy](https://github.com/karbiv) <sub>&#64;karbiv</sub> | **0** | 10 | <sub>Kishinau, Moldova</sub> |
-| 466 | [Alexei](https://github.com/kokyhin) <sub>&#64;kokyhin</sub> | **0** | 10 | <sub>Moldova</sub> |
-| 467 | [Philip Lykov](https://github.com/PhilipLykov) <sub>&#64;PhilipLykov</sub> | **0** | 10 | <sub>Moldova</sub> |
-| 468 | [Aurel Statnik](https://github.com/statnyk) <sub>&#64;statnyk</sub> | **0** | 10 | <sub>Chisinau, Moldova</sub> |
-| 469 | [Pintilie Dumitru](https://github.com/dumitru0194) <sub>&#64;dumitru0194</sub> | **0** | 9 | <sub>Moldova</sub> |
-| 470 | [Artur Vardanean](https://github.com/ErikChapman) <sub>&#64;ErikChapman</sub> | **0** | 9 | <sub>Moldova</sub> |
-| 471 | [Marin Overcenco](https://github.com/movercenco) <sub>&#64;movercenco</sub> | **0** | 9 | <sub>Moldova, Chisinau</sub> |
-| 472 | [Samuleac Vlada](https://github.com/SamuleacVlada) <sub>&#64;SamuleacVlada</sub> | **0** | 9 | <sub>Bălți,Moldova</sub> |
-| 473 | [Alexei](https://github.com/a-simacov) <sub>&#64;a-simacov</sub> | **0** | 8 | <sub>Moldova</sub> |
-| 474 | [Iurie Jurja](https://github.com/ahvagbo) <sub>&#64;ahvagbo</sub> | **0** | 8 | <sub>Moldova</sub> |
-| 475 | [Obruchkov Oleg](https://github.com/Fizalion) <sub>&#64;Fizalion</sub> | **0** | 8 | <sub>Moldova, Tiraspol</sub> |
-| 476 | [Korowin](https://github.com/korovagg) <sub>&#64;korovagg</sub> | **0** | 8 | <sub>Moldova</sub> |
-| 477 | [Sergiu](https://github.com/LuckassSss) <sub>&#64;LuckassSss</sub> | **0** | 8 | <sub>Republic of Moldova</sub> |
-| 478 | [K1ng Invok3r](https://github.com/NemirovskyMax) <sub>&#64;NemirovskyMax</sub> | **0** | 8 | <sub>Moldova</sub> |
-| 479 | [Sleryfink](https://github.com/Sleryfink) <sub>&#64;Sleryfink</sub> | **0** | 8 | <sub>Moldova</sub> |
-| 480 | [Eduard](https://github.com/Xaveron) <sub>&#64;Xaveron</sub> | **0** | 8 | <sub>Republic Of Moldova</sub> |
-| 481 | [Dmitrii](https://github.com/admitrii11) <sub>&#64;admitrii11</sub> | **0** | 7 | <sub>Chisinau, Republic of Moldova</sub> |
-| 482 | [eCxb3](https://github.com/eCxb3) <sub>&#64;eCxb3</sub> | **0** | 7 | <sub>Republic of Moldova</sub> |
-| 483 | [Gheorghe Isac](https://github.com/Isakgicu) <sub>&#64;Isakgicu</sub> | **0** | 7 | <sub>Moldova, Chisinau</sub> |
-| 484 | [Paiu Alexandru](https://github.com/Paiu-Alexandru) <sub>&#64;Paiu-Alexandru</sub> | **0** | 7 | <sub>Moldova</sub> |
-| 485 | [Vitaly](https://github.com/vitalik33-tir) <sub>&#64;vitalik33-tir</sub> | **0** | 7 | <sub>Moldova</sub> |
-| 486 | [Artur Gîscă](https://github.com/Arsitur) <sub>&#64;Arsitur</sub> | **0** | 6 | <sub>Moldova</sub> |
-| 487 | [Ivan Cioban](https://github.com/cioban28) <sub>&#64;cioban28</sub> | **0** | 6 | <sub>Moldova, Chisinau</sub> |
-| 488 | [Igor Coseanic](https://github.com/igorko8f) <sub>&#64;igorko8f</sub> | **0** | 6 | <sub>Chisinau, Moldova</sub> |
-| 489 | [Alexander A.](https://github.com/johnwyer) <sub>&#64;johnwyer</sub> | **0** | 6 | <sub>Moldova</sub> |
-| 490 | [Mr. HotIce](https://github.com/Mr-HotIce) <sub>&#64;Mr-HotIce</sub> | **0** | 6 | <sub>MOLDOVA</sub> |
-| 491 | [Falinschi Serghei](https://github.com/Saghetarius) <sub>&#64;Saghetarius</sub> | **0** | 6 | <sub>Moldova</sub> |
-| 492 | [Vladislav Pyslaru](https://github.com/vladpy8) <sub>&#64;vladpy8</sub> | **0** | 6 | <sub>Chişinău, Moldova</sub> |
-| 493 | [Kate](https://github.com/235Kate) <sub>&#64;235Kate</sub> | **0** | 5 | <sub>Chișinău, Moldova</sub> |
-| 494 | [Max](https://github.com/3h04m1) <sub>&#64;3h04m1</sub> | **0** | 5 | <sub>Moldova</sub> |
-| 495 | [Pavel Stoianov](https://github.com/66apostle) <sub>&#64;66apostle</sub> | **0** | 5 | <sub>Moldova</sub> |
-| 496 | [Romaha Andrew](https://github.com/Dafarko) <sub>&#64;Dafarko</sub> | **0** | 5 | <sub>Moldova, Balti</sub> |
-| 497 | [Edward](https://github.com/EdwardZed) <sub>&#64;EdwardZed</sub> | **0** | 5 | <sub>Moldova</sub> |
-| 498 | [El Comandante](https://github.com/iSp3akTV) <sub>&#64;iSp3akTV</sub> | **0** | 5 | <sub>Republica Moldova</sub> |
-| 499 | [murk1ins](https://github.com/Murk1ins-ka) <sub>&#64;Murk1ins-ka</sub> | **0** | 5 | <sub>Moldova-Balți</sub> |
-| 500 | [Hans Klocko](https://github.com/nehmqs) <sub>&#64;nehmqs</sub> | **0** | 5 | <sub>995 ,Jae Track ,Jackchester ,Ma…</sub> |
+| 251 | [Vlad Lebedev](https://github.com/vlebedeff) <sub>&#64;vlebedeff</sub> | **12** | 29 | <sub>Chisinau, Moldova</sub> |
+| 252 | [fallGamlet](https://github.com/fallGamlet) <sub>&#64;fallGamlet</sub> | **12** | 27 | <sub>Tiraspol, Moldova</sub> |
+| 253 | [Alex Pogodin](https://github.com/drdev) <sub>&#64;drdev</sub> | **12** | 23 | <sub>Moldova</sub> |
+| 254 | [Andrei Jechiu](https://github.com/jeqq) <sub>&#64;jeqq</sub> | **12** | 21 | <sub>Moldova</sub> |
+| 255 | [Daniela Bizgu](https://github.com/mixdanutza) <sub>&#64;mixdanutza</sub> | **12** | 21 | <sub>Chisinau, Moldova</sub> |
+| 256 | [Mihaela Chiaburu](https://github.com/mihaela-chiaburu) <sub>&#64;mihaela-chiaburu</sub> | **12** | 17 | <sub>Chisinau, Republic of Moldova</sub> |
+| 257 | [Sergiu](https://github.com/sergedbs) <sub>&#64;sergedbs</sub> | **12** | 14 | <sub>Moldova</sub> |
+| 258 | [eugencic](https://github.com/eugencic) <sub>&#64;eugencic</sub> | **12** | 12 | <sub>Chișinău, Moldova</sub> |
+| 259 | [Rafael](https://github.com/sci-barite) <sub>&#64;sci-barite</sub> | **12** | 11 | <sub>Moldova</sub> |
+| 260 | [Alexei](https://github.com/swrd1337) <sub>&#64;swrd1337</sub> | **12** | 11 | <sub>Moldova</sub> |
+| 261 | [Dan Odobescu](https://github.com/danteck2) <sub>&#64;danteck2</sub> | **12** | 10 | <sub>Chișinău, Moldova</sub> |
+| 262 | [Maxim](https://github.com/MaximBoev) <sub>&#64;MaximBoev</sub> | **12** | 10 | <sub>Moldova</sub> |
+| 263 | [Ruslan Mironcenco](https://github.com/meego47) <sub>&#64;meego47</sub> | **12** | 9 | <sub>Moldova, Chisinau</sub> |
+| 264 | [Stivusik](https://github.com/Stivusik) <sub>&#64;Stivusik</sub> | **12** | 8 | <sub>Moldova</sub> |
+| 265 | [Cristian Baciu](https://github.com/baciucristian) <sub>&#64;baciucristian</sub> | **12** | 7 | <sub>Chișinău, Moldova</sub> |
+| 266 | [Gunka Artur](https://github.com/GunkaArtur) <sub>&#64;GunkaArtur</sub> | **12** | 7 | <sub>Chisinau, Moldova</sub> |
+| 267 | [Max Tonkoglas](https://github.com/mmx003) <sub>&#64;mmx003</sub> | **12** | 7 | <sub>Tiraspol, Moldova</sub> |
+| 268 | [Dmitri Atamaniuc](https://github.com/atamaniuc) <sub>&#64;atamaniuc</sub> | **12** | 6 | <sub>Chisinau, Republic of Moldova</sub> |
+| 269 | [Fred Morozov](https://github.com/irbisdev) <sub>&#64;irbisdev</sub> | **12** | 5 | <sub>Moldova</sub> |
+| 270 | [Alex](https://github.com/asimionese) <sub>&#64;asimionese</sub> | **12** | 4 | <sub>Moldova, Chisinau</sub> |
+| 271 | [Sergiu Gordienco](https://github.com/sergiu-gordienco) <sub>&#64;sergiu-gordienco</sub> | **11** | 118 | <sub>Moldova Chisinau</sub> |
+| 272 | [RB](https://github.com/parfumix) <sub>&#64;parfumix</sub> | **11** | 62 | <sub>Moldova, Chisinau</sub> |
+| 273 | [Serghei](https://github.com/xyrolle) <sub>&#64;xyrolle</sub> | **11** | 47 | <sub>Moldova</sub> |
+| 274 | [Chirica Gheorghe](https://github.com/botzill) <sub>&#64;botzill</sub> | **11** | 46 | <sub>Moldova, Chisinau</sub> |
+| 275 | [Vladimir Railean](https://github.com/Raileanv) <sub>&#64;Raileanv</sub> | **11** | 29 | <sub>Chisinau, Moldova</sub> |
+| 276 | [Michael](https://github.com/MihaiCulbida) <sub>&#64;MihaiCulbida</sub> | **11** | 28 | <sub>Moldova</sub> |
+| 277 | [radu-arama4](https://github.com/radu-arama4) <sub>&#64;radu-arama4</sub> | **11** | 27 | <sub>Moldova, Chișinău</sub> |
+| 278 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **11** | 26 | <sub>Chisinau, Moldova</sub> |
+| 279 | [lwvemike](https://github.com/LwveMike) <sub>&#64;LwveMike</sub> | **11** | 26 | <sub>Republic of Moldova</sub> |
+| 280 | [NOXX - Commiter](https://github.com/artickc) <sub>&#64;artickc</sub> | **11** | 25 | <sub>Moldova, Chisinau</sub> |
+| 281 | [Corneliu Nastas](https://github.com/binaryarchivist) <sub>&#64;binaryarchivist</sub> | **11** | 23 | <sub>Moldova, Chisinau</sub> |
+| 282 | [Daniel](https://github.com/D4N1ELL) <sub>&#64;D4N1ELL</sub> | **11** | 21 | <sub>Moldova</sub> |
+| 283 | [Golovco Ion](https://github.com/ion-golovco) <sub>&#64;ion-golovco</sub> | **11** | 21 | <sub>Moldova</sub> |
+| 284 | [Winq](https://github.com/winqdev) <sub>&#64;winqdev</sub> | **11** | 21 | <sub>Moldova, Chișinău</sub> |
+| 285 | [Driga Nicolai](https://github.com/DrigaNicolai) <sub>&#64;DrigaNicolai</sub> | **11** | 20 | <sub>Moldova</sub> |
+| 286 | [Cebotarenco Dan](https://github.com/dcebotarenco) <sub>&#64;dcebotarenco</sub> | **11** | 18 | <sub>Moldova</sub> |
+| 287 | [Alexandr Pavlov](https://github.com/alexoverseer) <sub>&#64;alexoverseer</sub> | **11** | 14 | <sub>Chisinau, Moldova</sub> |
+| 288 | [Dumitru Moraru](https://github.com/adrenalin-42) <sub>&#64;adrenalin-42</sub> | **11** | 11 | <sub>Chișinău, Republic of Moldova</sub> |
+| 289 | [Cernei Irina](https://github.com/cerneiirina) <sub>&#64;cerneiirina</sub> | **11** | 11 | <sub>Republic of Moldova</sub> |
+| 290 | [Svetlana Pulucciu](https://github.com/SvetlanaAQA) <sub>&#64;SvetlanaAQA</sub> | **11** | 11 | <sub>Moldova Chisinau</sub> |
+| 291 | [Alex Cornea](https://github.com/axcornea) <sub>&#64;axcornea</sub> | **11** | 9 | <sub>Chisinau, Moldova</sub> |
+| 292 | [Zaritsky Pavel](https://github.com/zrtsky) <sub>&#64;zrtsky</sub> | **11** | 9 | <sub>Moldova</sub> |
+| 293 | [sw9t](https://github.com/sw9t) <sub>&#64;sw9t</sub> | **11** | 8 | <sub>Moldova</sub> |
+| 294 | [Elena Panfil](https://github.com/TestAutomationPanfilElena) <sub>&#64;TestAutomationPanfilElena</sub> | **11** | 8 | <sub>Moldova</sub> |
+| 295 | [Gîra Dumitru](https://github.com/dimmg) <sub>&#64;dimmg</sub> | **11** | 7 | <sub>Chișinău, Moldova</sub> |
+| 296 | [Sergey Fedorchukov](https://github.com/fedorchukov) <sub>&#64;fedorchukov</sub> | **11** | 2 | <sub>Moldova</sub> |
+| 297 | [Vladislav Alexandrovich](https://github.com/gisterecis) <sub>&#64;gisterecis</sub> | **11** | 1 | <sub>Moldova</sub> |
+| 298 | [Adrian](https://github.com/drakulaboy) <sub>&#64;drakulaboy</sub> | **10** | 67 | <sub>Moldova</sub> |
+| 299 | [Eduard](https://github.com/solomonRei) <sub>&#64;solomonRei</sub> | **10** | 63 | <sub>Chisinau, Moldova</sub> |
+| 300 | [Sebastian Darie](https://github.com/SebastianDarie) <sub>&#64;SebastianDarie</sub> | **10** | 45 | <sub>Moldova</sub> |
+| 301 | [Viacheslav](https://github.com/ChernoSlava) <sub>&#64;ChernoSlava</sub> | **10** | 41 | <sub>Republic of Moldova, Chisinau</sub> |
+| 302 | [Mihailenco Eugene](https://github.com/randomize) <sub>&#64;randomize</sub> | **10** | 40 | <sub>Moldova</sub> |
+| 303 | [Buga Grigore](https://github.com/virusaki97) <sub>&#64;virusaki97</sub> | **10** | 34 | <sub>Moldova Chisinau</sub> |
+| 304 | [Denis Tabac](https://github.com/tabacdenis) <sub>&#64;tabacdenis</sub> | **10** | 32 | <sub>Moldova</sub> |
+| 305 | [Alexandr Panteleev](https://github.com/flymans) <sub>&#64;flymans</sub> | **10** | 30 | <sub>Chisinau, Republic of Moldova</sub> |
+| 306 | [Mihai Valentin](https://github.com/mihai-valentin) <sub>&#64;mihai-valentin</sub> | **10** | 29 | <sub>Moldova</sub> |
+| 307 | [Vladislav Titerez](https://github.com/vvtttvv) <sub>&#64;vvtttvv</sub> | **10** | 25 | <sub>Chisinau, Moldova</sub> |
+| 308 | [V](https://github.com/vasica38) <sub>&#64;vasica38</sub> | **10** | 24 | <sub>Moldova</sub> |
+| 309 | [Dionisie Covaliuc](https://github.com/PowerSlime) <sub>&#64;PowerSlime</sub> | **10** | 23 | <sub>Moldova</sub> |
+| 310 | [Sireaev Vladislav](https://github.com/sireaev) <sub>&#64;sireaev</sub> | **10** | 23 | <sub>Chișinău, Moldova</sub> |
+| 311 | [Alexei Kireev](https://github.com/Durobot) <sub>&#64;Durobot</sub> | **10** | 19 | <sub>Chisinau, Republic of Moldova</sub> |
+| 312 | [Genadii Ganebnyi](https://github.com/gganebnyi) <sub>&#64;gganebnyi</sub> | **10** | 17 | <sub>Moldova</sub> |
+| 313 | [Andrey Luchianic](https://github.com/aluchianic) <sub>&#64;aluchianic</sub> | **10** | 16 | <sub>Moldova, Republic of</sub> |
+| 314 | [Egor](https://github.com/thatwhichisdev) <sub>&#64;thatwhichisdev</sub> | **10** | 15 | <sub>Moldova, Chisinau</sub> |
+| 315 | [Tonaryy](https://github.com/tonary26) <sub>&#64;tonary26</sub> | **10** | 15 | <sub>Moldova</sub> |
+| 316 | [Manea Alexandra-Paula](https://github.com/Alexandra-Paula) <sub>&#64;Alexandra-Paula</sub> | **10** | 14 | <sub>Chisinau, Republic of Moldova</sub> |
+| 317 | [n0de](https://github.com/dgtrv95) <sub>&#64;dgtrv95</sub> | **10** | 14 | <sub>Moldova (MD)</sub> |
+| 318 | [Veaceslav Dimitrioglo](https://github.com/Dimitrioglo) <sub>&#64;Dimitrioglo</sub> | **10** | 13 | <sub>Moldova, Chisinau</sub> |
+| 319 | [Gheorghe](https://github.com/GheorgheP) <sub>&#64;GheorgheP</sub> | **10** | 12 | <sub>Moldova</sub> |
+| 320 | [Gutuleac40](https://github.com/Gutuleac40) <sub>&#64;Gutuleac40</sub> | **10** | 12 | <sub>Hincesti, Moldova</sub> |
+| 321 | [Onța Nicolae](https://github.com/chadnicu) <sub>&#64;chadnicu</sub> | **10** | 10 | <sub>Republic of Moldova</sub> |
+| 322 | [Ursu Anatolie](https://github.com/anatolieursu) <sub>&#64;anatolieursu</sub> | **10** | 9 | <sub>Moldova</sub> |
+| 323 | [ReWAFFlution](https://github.com/ReWAFFlution) <sub>&#64;ReWAFFlution</sub> | **10** | 9 | <sub>Moldova</sub> |
+| 324 | [Adrian Luca](https://github.com/eidriahn) <sub>&#64;eidriahn</sub> | **10** | 8 | <sub>Chisinau, Moldova</sub> |
+| 325 | [Nicolae Rotaru](https://github.com/nyku) <sub>&#64;nyku</sub> | **10** | 7 | <sub>Chisinau, Moldova</sub> |
+| 326 | [Constantin Bargan](https://github.com/utopiaeh) <sub>&#64;utopiaeh</sub> | **10** | 7 | <sub>Republic of Moldova</sub> |
+| 327 | [Artur Frimu](https://github.com/arturfrimu) <sub>&#64;arturfrimu</sub> | **10** | 6 | <sub>Moldova, Chisinau</sub> |
+| 328 | [mv92](https://github.com/mv92) <sub>&#64;mv92</sub> | **10** | 6 | <sub>Republic of Moldova</sub> |
+| 329 | [Vasilii Cuhar](https://github.com/vasiliicuhar) <sub>&#64;vasiliicuhar</sub> | **10** | 6 | <sub>Moldova, Chisinau</sub> |
+| 330 | [Radu Aftinescu](https://github.com/zullkas) <sub>&#64;zullkas</sub> | **10** | 6 | <sub>Moldova</sub> |
+| 331 | [Rudolf Barbu](https://github.com/Rudolf-Barbu) <sub>&#64;Rudolf-Barbu</sub> | **10** | 3 | <sub>Chișinău, Moldova</sub> |
+| 332 | [Ion Balan](https://github.com/ion) <sub>&#64;ion</sub> | **10** | 2 | <sub>Chisinau, Moldova</sub> |
+| 333 | [Mikhail Mironov](https://github.com/lintery) <sub>&#64;lintery</sub> | **10** | 2 | <sub>Moldova, Chisinau</sub> |
+| 334 | [Mihai Dodi](https://github.com/mickey02s) <sub>&#64;mickey02s</sub> | **10** | 1 | <sub>Location: Chișinău, Moldova</sub> |
+| 335 | [Michael Ozarinschi](https://github.com/mihailozarinschi) <sub>&#64;mihailozarinschi</sub> | **10** | 1 | <sub>Chisinau, Moldova</sub> |
+| 336 | [Vladislav Iscenco](https://github.com/vladislav-iscenco) <sub>&#64;vladislav-iscenco</sub> | **10** | 1 | <sub>Moldova. Chisinau</sub> |
+| 337 | [Chris Pinzaru](https://github.com/chrispinzaru) <sub>&#64;chrispinzaru</sub> | **9** | 98 | <sub>Republic Of Moldova</sub> |
+| 338 | [Ayaz Aybek](https://github.com/frostaybek) <sub>&#64;frostaybek</sub> | **9** | 94 | <sub>Moldova</sub> |
+| 339 | [Dodi Cristian-Dumitru](https://github.com/maximums) <sub>&#64;maximums</sub> | **9** | 39 | <sub>Moldova</sub> |
+| 340 | [Suruceanu Valentin](https://github.com/emptyshell) <sub>&#64;emptyshell</sub> | **9** | 38 | <sub>Moldova</sub> |
+| 341 | [Dragomir Țurcanu](https://github.com/dragomirt) <sub>&#64;dragomirt</sub> | **9** | 34 | <sub>Chisinau, Moldova</sub> |
+| 342 | [Tudor Victor](https://github.com/tudorvictor) <sub>&#64;tudorvictor</sub> | **9** | 33 | <sub>Moldova</sub> |
+| 343 | [Vadim Costin](https://github.com/vcostin) <sub>&#64;vcostin</sub> | **9** | 31 | <sub>Chisinau, Moldova</sub> |
+| 344 | [Laurentiu Ciocan](https://github.com/LichcrazeLC) <sub>&#64;LichcrazeLC</sub> | **9** | 26 | <sub>Moldova, Chisinau</sub> |
+| 345 | [Nicolai Bargan](https://github.com/Nikba-Creative-Studio) <sub>&#64;Nikba-Creative-Studio</sub> | **9** | 26 | <sub>Moldova, Chisinau</sub> |
+| 346 | [Sologan Artemios](https://github.com/Kwameldx666) <sub>&#64;Kwameldx666</sub> | **9** | 23 | <sub>Moldova</sub> |
+| 347 | [Alexei Dvorac](https://github.com/lesh1k) <sub>&#64;lesh1k</sub> | **9** | 22 | <sub>Chisinau, Moldova</sub> |
+| 348 | [Roman Andreev](https://github.com/romfold) <sub>&#64;romfold</sub> | **9** | 22 | <sub>Moldova</sub> |
+| 349 | [Artur Bordeniuc](https://github.com/Apmyp) <sub>&#64;Apmyp</sub> | **9** | 21 | <sub>Moldova, Chisinau</sub> |
+| 350 | [Vladislav Shumkin](https://github.com/Spurlos) <sub>&#64;Spurlos</sub> | **9** | 19 | <sub>Moldova, Chisinau</sub> |
+| 351 | [Daniel Dubrovschi](https://github.com/daaaanuuuu) <sub>&#64;daaaanuuuu</sub> | **9** | 18 | <sub>Moldova, Chisinau</sub> |
+| 352 | [Gicu Glavan](https://github.com/gglavan) <sub>&#64;gglavan</sub> | **9** | 18 | <sub>Moldova</sub> |
+| 353 | [Tudor Bostan](https://github.com/tudormd) <sub>&#64;tudormd</sub> | **9** | 16 | <sub>Moldova</sub> |
+| 354 | [Dan](https://github.com/Dany0443) <sub>&#64;Dany0443</sub> | **9** | 15 | <sub>Moldova</sub> |
+| 355 | [Dmitrii Celpan](https://github.com/lexorus) <sub>&#64;lexorus</sub> | **9** | 15 | <sub>Chisinau, Moldova</sub> |
+| 356 | [Eugeniu Torica](https://github.com/eugentorica) <sub>&#64;eugentorica</sub> | **9** | 14 | <sub>Chisinau, R. of Moldova</sub> |
+| 357 | [Patric](https://github.com/patricweb) <sub>&#64;patricweb</sub> | **9** | 14 | <sub>Moldova, Chisinau</sub> |
+| 358 | [Betisor Sorin](https://github.com/SorinBetisor) <sub>&#64;SorinBetisor</sub> | **9** | 13 | <sub>Balti, Moldova</sub> |
+| 359 | [Victor Stanchevici](https://github.com/vstanchevici) <sub>&#64;vstanchevici</sub> | **9** | 13 | <sub>Moldova</sub> |
+| 360 | [Bostanica Ion](https://github.com/ion-bostanica) <sub>&#64;ion-bostanica</sub> | **9** | 12 | <sub>Moldova, Chisinau</sub> |
+| 361 | [Pînzari Alexandru](https://github.com/Linkinex1) <sub>&#64;Linkinex1</sub> | **9** | 11 | <sub>Bălți,Moldova</sub> |
+| 362 | [Artur Pugacescu](https://github.com/apugacescu) <sub>&#64;apugacescu</sub> | **9** | 10 | <sub>Chișinău, Moldova</sub> |
+| 363 | [Johnpier](https://github.com/Johnypier) <sub>&#64;Johnypier</sub> | **9** | 10 | <sub>Moldova</sub> |
+| 364 | [Alexander Lysenko](https://github.com/alexander-lysenko) <sub>&#64;alexander-lysenko</sub> | **9** | 9 | <sub>Tiraspol, Moldova</sub> |
+| 365 | [Ömer Karaçay](https://github.com/bykuin) <sub>&#64;bykuin</sub> | **9** | 9 | <sub>Moldova</sub> |
+| 366 | [Andrei Scripcaru](https://github.com/asmeeee) <sub>&#64;asmeeee</sub> | **9** | 7 | <sub>Moldova</sub> |
+| 367 | [Valeriu Shulghin](https://github.com/valera-shulghin) <sub>&#64;valera-shulghin</sub> | **9** | 7 | <sub>Moldova</sub> |
+| 368 | [Cristian Budeanu](https://github.com/CristianBudeanu) <sub>&#64;CristianBudeanu</sub> | **9** | 5 | <sub>Moldova</sub> |
+| 369 | [Victor Lazarenco](https://github.com/lazer) <sub>&#64;lazer</sub> | **9** | 5 | <sub>Moldova</sub> |
+| 370 | [Nichita Leah](https://github.com/NichitaFerelin) <sub>&#64;NichitaFerelin</sub> | **9** | 5 | <sub>Moldova</sub> |
+| 371 | [Alexei Lupan](https://github.com/testitquickly) <sub>&#64;testitquickly</sub> | **9** | 4 | <sub>Moldova</sub> |
+| 372 | [Vadim Solovenko](https://github.com/solovenko-v) <sub>&#64;solovenko-v</sub> | **9** | 3 | <sub>Moldova</sub> |
+| 373 | [Alexandr Silonosov](https://github.com/AlexShilon) <sub>&#64;AlexShilon</sub> | **9** | 1 | <sub>Moldova</sub> |
+| 374 | [Radu Ene](https://github.com/radxene) <sub>&#64;radxene</sub> | **9** | 1 | <sub>Moldova, Chisinau</sub> |
+| 375 | [Olga Darii](https://github.com/olgadarii) <sub>&#64;olgadarii</sub> | **8** | 117 | <sub>Moldova, Chisinau</sub> |
+| 376 | [Mihail Golban](https://github.com/mihailgolban) <sub>&#64;mihailgolban</sub> | **8** | 95 | <sub>Chisinau, Moldova</sub> |
+| 377 | [Serghei Mirosnicenco](https://github.com/sergheim) <sub>&#64;sergheim</sub> | **8** | 71 | <sub>Chisinau, Moldova</sub> |
+| 378 | [Bogdanov Andrey](https://github.com/bogdanovandreycode) <sub>&#64;bogdanovandreycode</sub> | **8** | 67 | <sub>Moldova</sub> |
+| 379 | [Iulian Terentii](https://github.com/yuliitezarygml) <sub>&#64;yuliitezarygml</sub> | **8** | 64 | <sub>Bălți, Moldova</sub> |
+| 380 | [Marius Trelea](https://github.com/trelea) <sub>&#64;trelea</sub> | **8** | 58 | <sub>Chisinau, Moldova</sub> |
+| 381 | [Maxim Ciornii](https://github.com/maximblack) <sub>&#64;maximblack</sub> | **8** | 48 | <sub>Moldova, Chisinau</sub> |
+| 382 | [Dan](https://github.com/DanRotaru) <sub>&#64;DanRotaru</sub> | **8** | 34 | <sub>Chisinau, Moldova</sub> |
+| 383 | [Cozlov Alexei](https://github.com/vepuna) <sub>&#64;vepuna</sub> | **8** | 27 | <sub>Moldova</sub> |
+| 384 | [Vitaliy Danilov](https://github.com/DanilovSoft) <sub>&#64;DanilovSoft</sub> | **8** | 26 | <sub>Moldova</sub> |
+| 385 | [Calancea Daniel](https://github.com/D4no0) <sub>&#64;D4no0</sub> | **8** | 24 | <sub>Moldova</sub> |
+| 386 | [Abgar Simonean](https://github.com/AbgarSim) <sub>&#64;AbgarSim</sub> | **8** | 23 | <sub>Moldova</sub> |
+| 387 | [Juliya-Boiko](https://github.com/Juliya-Boiko) <sub>&#64;Juliya-Boiko</sub> | **8** | 23 | <sub>Chisinau, Moldova</sub> |
+| 388 | [Alexandr Balas](https://github.com/lxMBIT) <sub>&#64;lxMBIT</sub> | **8** | 23 | <sub>Chisinau, Moldova / EU</sub> |
+| 389 | [Тварковский Николай Вячеславович](https://github.com/Crimson569) <sub>&#64;Crimson569</sub> | **8** | 22 | <sub>Moldova, Tiraspol</sub> |
+| 390 | [Mihail Ivanov](https://github.com/Ivanov-Mihail) <sub>&#64;Ivanov-Mihail</sub> | **8** | 21 | <sub>Moldova</sub> |
+| 391 | [Egor Cravcenco](https://github.com/cregordudes) <sub>&#64;cregordudes</sub> | **8** | 18 | <sub>Moldova</sub> |
+| 392 | [Felicia Novac](https://github.com/felycianovac) <sub>&#64;felycianovac</sub> | **8** | 17 | <sub>Chisinau, Republic of Moldova</sub> |
+| 393 | [Sergey Snegur](https://github.com/kubrey) <sub>&#64;kubrey</sub> | **8** | 17 | <sub>Moldova, Tiraspol</sub> |
+| 394 | [Alexandr Curtov](https://github.com/kyptov) <sub>&#64;kyptov</sub> | **8** | 17 | <sub>Moldova</sub> |
+| 395 | [Zaharia Andrei](https://github.com/andyzaharia) <sub>&#64;andyzaharia</sub> | **8** | 16 | <sub>Chisinau, Moldova</sub> |
+| 396 | [ConstantinKV](https://github.com/ConstantinKV) <sub>&#64;ConstantinKV</sub> | **8** | 16 | <sub>Moldova, Republic of</sub> |
+| 397 | [Ștefan](https://github.com/stefandev15) <sub>&#64;stefandev15</sub> | **8** | 16 | <sub>Republic of Moldova, Chisinau</sub> |
+| 398 | [Alexander B](https://github.com/Aziyck) <sub>&#64;Aziyck</sub> | **8** | 14 | <sub>Moldova</sub> |
+| 399 | [Dimasprog](https://github.com/Dimasprog) <sub>&#64;Dimasprog</sub> | **8** | 14 | <sub>Moldova</sub> |
+| 400 | [Anton Gadimba](https://github.com/26Exp) <sub>&#64;26Exp</sub> | **8** | 13 | <sub>Chisinau, Republic of Moldova</sub> |
+| 401 | [XXN](https://github.com/XXN) <sub>&#64;XXN</sub> | **8** | 11 | <sub>Moldova</sub> |
+| 402 | [Armando](https://github.com/armando3069) <sub>&#64;armando3069</sub> | **8** | 10 | <sub>Moldova Chișinău</sub> |
+| 403 | [Vadim Ceban](https://github.com/cebanauskes) <sub>&#64;cebanauskes</sub> | **8** | 10 | <sub>Chisinau, Republic of Moldova</sub> |
+| 404 | [Anatolie Marinescu](https://github.com/tolean) <sub>&#64;tolean</sub> | **8** | 10 | <sub>Moldova, Chisinau</sub> |
+| 405 | [Alexandr Varenic](https://github.com/ychetka) <sub>&#64;ychetka</sub> | **8** | 9 | <sub>Moldova</sub> |
+| 406 | [Anatoly Garchik](https://github.com/qKyoto) <sub>&#64;qKyoto</sub> | **8** | 8 | <sub>Moldova, Chisinau</sub> |
+| 407 | [Maxim Paladi](https://github.com/realtek2) <sub>&#64;realtek2</sub> | **8** | 8 | <sub>Chisinau, Republic of Moldova</sub> |
+| 408 | [Dumitru Condrea](https://github.com/dumitru) <sub>&#64;dumitru</sub> | **8** | 6 | <sub>Chisinau, Moldova</sub> |
+| 409 | [Artiom Colesnicov](https://github.com/I-am-told) <sub>&#64;I-am-told</sub> | **8** | 5 | <sub>Moldova</sub> |
+| 410 | [Владислав Попов](https://github.com/AkameSalo) <sub>&#64;AkameSalo</sub> | **8** | 4 | <sub>Transnistria, Moldova</sub> |
+| 411 | [Alexandr Pitropov](https://github.com/alexunderpitropov) <sub>&#64;alexunderpitropov</sub> | **8** | 3 | <sub>Chișinău, Moldova</sub> |
+| 412 | [Denis](https://github.com/denismacalici) <sub>&#64;denismacalici</sub> | **8** | 3 | <sub>Moldova</sub> |
+| 413 | [Sergiu](https://github.com/cociugsergiu) <sub>&#64;cociugsergiu</sub> | **8** | 2 | <sub>Chisinau, Moldova</sub> |
+| 414 | [Bondar](https://github.com/Bondardd) <sub>&#64;Bondardd</sub> | **8** | 1 | <sub>Moldova</sub> |
+| 415 | [Duca David](https://github.com/DucaDavid) <sub>&#64;DucaDavid</sub> | **8** | 1 | <sub>Moldova</sub> |
+| 416 | [Alexander](https://github.com/alexanderrud) <sub>&#64;alexanderrud</sub> | **8** | 0 | <sub>Moldova</sub> |
+| 417 | [Vladimir](https://github.com/DistoRRRtion) <sub>&#64;DistoRRRtion</sub> | **8** | 0 | <sub>Moldova, Tiraspol</sub> |
+| 418 | [Sergiu Zagoret](https://github.com/szagoret) <sub>&#64;szagoret</sub> | **8** | 0 | <sub>Chisinau, Moldova</sub> |
+| 419 | [Vladimir](https://github.com/AntoscencoVladimir) <sub>&#64;AntoscencoVladimir</sub> | **7** | 0 | <sub>Chisinau, Moldova</sub> |
+| 420 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **6** | 17 | <sub>Chisinau, Moldova</sub> |
+| 421 | [Grigore Odajiu](https://github.com/Graidenix) <sub>&#64;Graidenix</sub> | **6** | 0 | <sub>Chisinau, Moldova</sub> |
+| 422 | [Albot Ciprian](https://github.com/AlbotCiprian) <sub>&#64;AlbotCiprian</sub> | **5** | 14 | <sub>Moldova, Chisinau</sub> |
+| 423 | [Kris033](https://github.com/Kris033) <sub>&#64;Kris033</sub> | **5** | 14 | <sub>Moldova</sub> |
+| 424 | [Radu Dumbrăveanu](https://github.com/radudumbraveanu) <sub>&#64;radudumbraveanu</sub> | **4** | 44 | <sub>Bălți, Moldova</sub> |
+| 425 | [Max](https://github.com/maxmasner) <sub>&#64;maxmasner</sub> | **4** | 37 | <sub>Chisinau, Moldova</sub> |
+| 426 | [Lucian](https://github.com/Lucian2403) <sub>&#64;Lucian2403</sub> | **4** | 29 | <sub>Moldova</sub> |
+| 427 | [Razvan-Ionut Cebotari](https://github.com/CebRazvan) <sub>&#64;CebRazvan</sub> | **4** | 23 | <sub>Moldova, Cahul</sub> |
+| 428 | [Boomerang](https://github.com/booomerang) <sub>&#64;booomerang</sub> | **4** | 22 | <sub>Moldova</sub> |
+| 429 | [Vladimir Avdeev](https://github.com/Av007) <sub>&#64;Av007</sub> | **4** | 21 | <sub>Moldova</sub> |
+| 430 | [pascarel](https://github.com/pascarel) <sub>&#64;pascarel</sub> | **4** | 20 | <sub>Moldova</sub> |
+| 431 | [Sergey](https://github.com/disbeliefff) <sub>&#64;disbeliefff</sub> | **4** | 19 | <sub>Chișinău, Moldova</sub> |
+| 432 | [Georgiy Gaidarenko](https://github.com/gaidarenko) <sub>&#64;gaidarenko</sub> | **4** | 19 | <sub>Chisinau, Moldova</sub> |
+| 433 | [Dinu Mihnea](https://github.com/dinumihnea) <sub>&#64;dinumihnea</sub> | **4** | 18 | <sub>Chisinau Moldova</sub> |
+| 434 | [R4di3ntGh0ul](https://github.com/K4T4L1N) <sub>&#64;K4T4L1N</sub> | **4** | 18 | <sub>Moldova</sub> |
+| 435 | [Andrew Kornev](https://github.com/Really-true-dude) <sub>&#64;Really-true-dude</sub> | **4** | 18 | <sub>Moldova Republic of, Chisinau</sub> |
+| 436 | [Gheorghi](https://github.com/SweetBubalehj) <sub>&#64;SweetBubalehj</sub> | **4** | 17 | <sub>Chisinau, Moldova</sub> |
+| 437 | [Dmitrii Semeniuc](https://github.com/dmitriisemeniuc) <sub>&#64;dmitriisemeniuc</sub> | **4** | 15 | <sub>Moldova, Chisinau</sub> |
+| 438 | [Sadwick](https://github.com/sdwck) <sub>&#64;sdwck</sub> | **4** | 15 | <sub>Chisinau, Moldova</sub> |
+| 439 | [Artiom Cozlovici](https://github.com/Art1xFX) <sub>&#64;Art1xFX</sub> | **4** | 13 | <sub>Republic of Moldova</sub> |
+| 440 | [Mihai](https://github.com/CataragaMihai) <sub>&#64;CataragaMihai</sub> | **4** | 13 | <sub>Republic of Moldova</sub> |
+| 441 | [Egor Smetansky](https://github.com/goryny4) <sub>&#64;goryny4</sub> | **4** | 13 | <sub>Chisinau, Moldova</sub> |
+| 442 | [Yannis Mamaevsky](https://github.com/AdolfFosfor) <sub>&#64;AdolfFosfor</sub> | **4** | 12 | <sub>Moldova, Chisinau</sub> |
+| 443 | [Dmitri](https://github.com/Bullit-s) <sub>&#64;Bullit-s</sub> | **4** | 12 | <sub>Moldova</sub> |
+| 444 | [Vadim Rihlea](https://github.com/waaadim) <sub>&#64;waaadim</sub> | **4** | 12 | <sub>Chisinau, Moldova</sub> |
+| 445 | [Andrei Ciudacov](https://github.com/aciudacov) <sub>&#64;aciudacov</sub> | **4** | 11 | <sub>Moldova</sub> |
+| 446 | [Codru](https://github.com/Codru1) <sub>&#64;Codru1</sub> | **4** | 11 | <sub>Moldova, Chisinau</sub> |
+| 447 | [Vladimir Gula](https://github.com/igm209) <sub>&#64;igm209</sub> | **4** | 11 | <sub>Moldova, Balti</sub> |
+| 448 | [Maria Turuta](https://github.com/maritur) <sub>&#64;maritur</sub> | **4** | 11 | <sub>Chisinau, Moldova</sub> |
+| 449 | [Scripnic Alexandru](https://github.com/AScripnic) <sub>&#64;AScripnic</sub> | **4** | 10 | <sub>Moldova</sub> |
+| 450 | [dimunyx](https://github.com/dimunyx) <sub>&#64;dimunyx</sub> | **4** | 10 | <sub>Moldova</sub> |
+| 451 | [Alexander Ivanov](https://github.com/infuse89) <sub>&#64;infuse89</sub> | **4** | 10 | <sub>Moldova</sub> |
+| 452 | [Veaceslav](https://github.com/vCaisim) <sub>&#64;vCaisim</sub> | **4** | 10 | <sub>Chisinau, Moldova</sub> |
+| 453 | [Igor Mancos](https://github.com/igormancos) <sub>&#64;igormancos</sub> | **4** | 9 | <sub>Chisinau, Moldova</sub> |
+| 454 | [Nova](https://github.com/novathepurplecord) <sub>&#64;novathepurplecord</sub> | **4** | 9 | <sub>Moldova</sub> |
+| 455 | [StKiller](https://github.com/stkiller) <sub>&#64;stkiller</sub> | **4** | 9 | <sub>Moldova</sub> |
+| 456 | [Vladimir Farafonov](https://github.com/vfarafonov) <sub>&#64;vfarafonov</sub> | **4** | 9 | <sub>Moldova</sub> |
+| 457 | [Eugene Samotija](https://github.com/selic) <sub>&#64;selic</sub> | **4** | 8 | <sub>Moldova</sub> |
+| 458 | [Alxn](https://github.com/The4erepaha) <sub>&#64;The4erepaha</sub> | **4** | 8 | <sub>Moldova</sub> |
+| 459 | [Victor Bitca](https://github.com/VictorBitca) <sub>&#64;VictorBitca</sub> | **4** | 8 | <sub>Moldova</sub> |
+| 460 | [wrallin](https://github.com/wrallin) <sub>&#64;wrallin</sub> | **4** | 7 | <sub>🇲🇩 Republic of Moldova</sub> |
+| 461 | [Cristea Igor](https://github.com/KristyaIgor) <sub>&#64;KristyaIgor</sub> | **4** | 6 | <sub>Chisinau , Republica Moldova</sub> |
+| 462 | [Vasile Chelban](https://github.com/vchelban) <sub>&#64;vchelban</sub> | **4** | 6 | <sub>Moldova, Chișinău</sub> |
+| 463 | [Vladimir Reaboconi](https://github.com/BaymanVova) <sub>&#64;BaymanVova</sub> | **4** | 5 | <sub>Moldova, Tiraspol</sub> |
+| 464 | [Vladimir Borutsky](https://github.com/Borutsky) <sub>&#64;Borutsky</sub> | **4** | 5 | <sub>Chisinau, Moldova</sub> |
+| 465 | [Damian Dan](https://github.com/KawaiFunk) <sub>&#64;KawaiFunk</sub> | **4** | 5 | <sub>Moldova, Chisinau</sub> |
+| 466 | [mujiciok](https://github.com/mujiciok) <sub>&#64;mujiciok</sub> | **4** | 5 | <sub>Moldova</sub> |
+| 467 | [Victor](https://github.com/vkwireless15) <sub>&#64;vkwireless15</sub> | **4** | 5 | <sub>Moldova</sub> |
+| 468 | [14vrm](https://github.com/14vrm) <sub>&#64;14vrm</sub> | **4** | 4 | <sub>Chisinau, Republic of Moldova</sub> |
+| 469 | [rusu](https://github.com/rusux64-bit) <sub>&#64;rusux64-bit</sub> | **4** | 4 | <sub>Republica Moldova, Hîncești</sub> |
+| 470 | [Veaceslav Gorbuleac](https://github.com/VeaceslavG) <sub>&#64;VeaceslavG</sub> | **4** | 4 | <sub>Chișinău, Moldova</sub> |
+| 471 | [Elena Altuhova](https://github.com/elena-altuhova) <sub>&#64;elena-altuhova</sub> | **4** | 3 | <sub>Moldova</sub> |
+| 472 | [Vadim](https://github.com/mgmoldova) <sub>&#64;mgmoldova</sub> | **3** | 13 | <sub>Moldova</sub> |
+| 473 | [Artiom Guțan](https://github.com/ra1nlox) <sub>&#64;ra1nlox</sub> | **3** | 13 | <sub>Moldova</sub> |
+| 474 | [Dmitrii](https://github.com/Dimass-dev) <sub>&#64;Dimass-dev</sub> | **3** | 10 | <sub>Moldova,Chisinau</sub> |
+| 475 | [Dumitru Mariuta](https://github.com/deep314md) <sub>&#64;deep314md</sub> | **3** | 9 | <sub>Moldova</sub> |
+| 476 | [Aleksei Libman](https://github.com/lexlibman) <sub>&#64;lexlibman</sub> | **3** | 9 | <sub>Moldova</sub> |
+| 477 | [roscandra6](https://github.com/roscandra6) <sub>&#64;roscandra6</sub> | **3** | 9 | <sub>moldova</sub> |
+| 478 | [Igor Grosu](https://github.com/Igor416) <sub>&#64;Igor416</sub> | **3** | 8 | <sub>Moldova, Chisinau</sub> |
+| 479 | [Andrei Gușan](https://github.com/Zen12) <sub>&#64;Zen12</sub> | **3** | 8 | <sub>Moldova, Chisinau</sub> |
+| 480 | [Alex Balan](https://github.com/ammaaim) <sub>&#64;ammaaim</sub> | **3** | 7 | <sub>Moldova, Balti</sub> |
+| 481 | [Zlatovcen Florin-Petru](https://github.com/git-bandit) <sub>&#64;git-bandit</sub> | **3** | 7 | <sub>Moldova</sub> |
+| 482 | [1mpalo](https://github.com/1mpalo) <sub>&#64;1mpalo</sub> | **3** | 6 | <sub>Taraclia, Moldova</sub> |
+| 483 | [Iurie Caraion](https://github.com/caraioniurie47) <sub>&#64;caraioniurie47</sub> | **3** | 6 | <sub>Chisinau, Moldova</sub> |
+| 484 | [Maxim Mirza](https://github.com/mxm-mrz) <sub>&#64;mxm-mrz</sub> | **3** | 6 | <sub>Moldova</sub> |
+| 485 | [Nicolae Lupei](https://github.com/nicolae-lupei) <sub>&#64;nicolae-lupei</sub> | **3** | 6 | <sub>Chisinau, Moldova</sub> |
+| 486 | [Ruslan Macari](https://github.com/ruslanMacari) <sub>&#64;ruslanMacari</sub> | **3** | 6 | <sub>Republic of Moldova, Chisinau</sub> |
+| 487 | [Serghei Topor](https://github.com/serghei-topor) <sub>&#64;serghei-topor</sub> | **3** | 6 | <sub>Chisinau, Moldova</sub> |
+| 488 | [Evghenii Smirnov](https://github.com/Smekalisty) <sub>&#64;Smekalisty</sub> | **3** | 6 | <sub>Republic of Moldova</sub> |
+| 489 | [Alexander Danilov](https://github.com/alexdlov) <sub>&#64;alexdlov</sub> | **3** | 5 | <sub>Moldova</sub> |
+| 490 | [Dmitry Kochetov](https://github.com/kochetovdv) <sub>&#64;kochetovdv</sub> | **3** | 5 | <sub>Repulbic of Moldova, Chisinau</sub> |
+| 491 | [Clainy](https://github.com/Clainy10) <sub>&#64;Clainy10</sub> | **3** | 4 | <sub>Moldova</sub> |
+| 492 | [Dan](https://github.com/danbg12) <sub>&#64;danbg12</sub> | **3** | 4 | <sub>Chisinau, Moldova</sub> |
+| 493 | [The Serjio](https://github.com/TheSerjio) <sub>&#64;TheSerjio</sub> | **3** | 4 | <sub>Moldova</sub> |
+| 494 | [Evgheni Cerneavschi](https://github.com/light4everyone) <sub>&#64;light4everyone</sub> | **3** | 3 | <sub>Moldova, Chișinău</sub> |
+| 495 | [Pavaleanu Adrian](https://github.com/AdrianNextMD) <sub>&#64;AdrianNextMD</sub> | **3** | 2 | <sub>Chisinau/Moldova</sub> |
+| 496 | [Dima Matveev](https://github.com/dmitmatveev) <sub>&#64;dmitmatveev</sub> | **3** | 2 | <sub>Moldova, Kishinev</sub> |
+| 497 | [Sorin P.](https://github.com/SorinJE) <sub>&#64;SorinJE</sub> | **3** | 2 | <sub>Moldova</sub> |
+| 498 | [vflck](https://github.com/vflck) <sub>&#64;vflck</sub> | **3** | 2 | <sub>Chishinau, Moldova</sub> |
+| 499 | [jadenpeek](https://github.com/jadenpeek) <sub>&#64;jadenpeek</sub> | **3** | 1 | <sub>Moldova</sub> |
+| 500 | [Igor Bannicov](https://github.com/nigredo) <sub>&#64;nigredo</sub> | **3** | 1 | <sub>Rep. of Moldova, Chisinau</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–571</b></summary>
+<summary><b>Ranks 501–750</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Alexandr](https://github.com/pak01king) <sub>&#64;pak01king</sub> | **0** | 5 | <sub>Moldova District</sub> |
-| 502 | [Marin Mucuta](https://github.com/pilot01j) <sub>&#64;pilot01j</sub> | **0** | 5 | <sub>Chisinau, Moldova</sub> |
-| 503 | [Iurie](https://github.com/redjo828) <sub>&#64;redjo828</sub> | **0** | 5 | <sub>Moldova, Chisinau</sub> |
-| 504 | [Vidis Alexandr](https://github.com/shokerkill) <sub>&#64;shokerkill</sub> | **0** | 5 | <sub>Moldova</sub> |
-| 505 | [Victor](https://github.com/Urf1st) <sub>&#64;Urf1st</sub> | **0** | 5 | <sub>Chisinau, Moldova</sub> |
-| 506 | [Zadnipro Ion](https://github.com/ZadniproIon) <sub>&#64;ZadniproIon</sub> | **0** | 5 | <sub>Republic of Moldova</sub> |
-| 507 | [Andrian Boldisor](https://github.com/aboldisor) <sub>&#64;aboldisor</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 508 | [Oleg Lucasevici](https://github.com/AciCrow) <sub>&#64;AciCrow</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 509 | [Coleadici Alexandr](https://github.com/coalexandr) <sub>&#64;coalexandr</sub> | **0** | 4 | <sub>Chisinau, Moldova</sub> |
-| 510 | [Vladimir C](https://github.com/CupidonDon) <sub>&#64;CupidonDon</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 511 | [Sergey Chernetskiy](https://github.com/digitskiy) <sub>&#64;digitskiy</sub> | **0** | 4 | <sub>Republic of Moldova</sub> |
-| 512 | [Kostas Garcia](https://github.com/Filosoff12) <sub>&#64;Filosoff12</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 513 | [Dan B](https://github.com/hatchori) <sub>&#64;hatchori</sub> | **0** | 4 | <sub>Chișinau, Moldova</sub> |
-| 514 | [Yevhenii](https://github.com/luinov9bb) <sub>&#64;luinov9bb</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 515 | [Nelea](https://github.com/Onilanelly) <sub>&#64;Onilanelly</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 516 | [Viorel Moldovanu](https://github.com/viorel85) <sub>&#64;viorel85</sub> | **0** | 4 | <sub>Moldova Singerei</sub> |
-| 517 | [Nichita](https://github.com/vlncory) <sub>&#64;vlncory</sub> | **0** | 4 | <sub>Moldova</sub> |
-| 518 | [Adrian Punga](https://github.com/AdPunga) <sub>&#64;AdPunga</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 519 | [adriannicsan](https://github.com/adriannicsan) <sub>&#64;adriannicsan</sub> | **0** | 3 | <sub>Chișinău, Moldova</sub> |
-| 520 | [CreatorTF](https://github.com/CreatorTF) <sub>&#64;CreatorTF</sub> | **0** | 3 | <sub>Chișinău, Moldova</sub> |
-| 521 | [Alexandr Smirnov](https://github.com/DarthSmirnov) <sub>&#64;DarthSmirnov</sub> | **0** | 3 | <sub>Moldova, Tiraspol</sub> |
-| 522 | [CataliN](https://github.com/dCataliNN) <sub>&#64;dCataliNN</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 523 | [Irina Frolov](https://github.com/irinasoledy) <sub>&#64;irinasoledy</sub> | **0** | 3 | <sub>Chisinau, Moldova</sub> |
-| 524 | [Khaled](https://github.com/Khaledaldalati) <sub>&#64;Khaledaldalati</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 525 | [Vasea](https://github.com/m-y-s-t-i-c-1) <sub>&#64;m-y-s-t-i-c-1</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 526 | [MrAditzu](https://github.com/MrAditzu) <sub>&#64;MrAditzu</sub> | **0** | 3 | <sub>Republic of Moldova</sub> |
-| 527 | [SlaYeR](https://github.com/munteanuser) <sub>&#64;munteanuser</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 528 | [Petru Cristea](https://github.com/pcristea) <sub>&#64;pcristea</sub> | **0** | 3 | <sub>Republic of Moldova</sub> |
-| 529 | [Aleksey](https://github.com/redpic) <sub>&#64;redpic</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 530 | [Alice](https://github.com/sayo-what) <sub>&#64;sayo-what</sub> | **0** | 3 | <sub>Moldova</sub> |
-| 531 | [Betco Alex](https://github.com/string2hub) <sub>&#64;string2hub</sub> | **0** | 3 | <sub>Chisinău, Republic of Moldova</sub> |
-| 532 | [Ad00nS](https://github.com/aD00nS) <sub>&#64;aD00nS</sub> | **0** | 2 | <sub>Moldova, Chișinău</sub> |
-| 533 | [Astria](https://github.com/AstriaTehnology) <sub>&#64;AstriaTehnology</sub> | **0** | 2 | <sub>Chisinau, Moldova</sub> |
-| 534 | [CATWILLgh](https://github.com/CATWILLgh) <sub>&#64;CATWILLgh</sub> | **0** | 2 | <sub>Moldova Republic, Soroca</sub> |
-| 535 | [NickNIck](https://github.com/chemplooo) <sub>&#64;chemplooo</sub> | **0** | 2 | <sub>Moldova</sub> |
-| 536 | [Andrew](https://github.com/chzks) <sub>&#64;chzks</sub> | **0** | 2 | <sub>moldova</sub> |
-| 537 | [Pasha](https://github.com/cva-pasha) <sub>&#64;cva-pasha</sub> | **0** | 2 | <sub>Moldova</sub> |
-| 538 | [Danielle26CG](https://github.com/danielbatrincea051986) <sub>&#64;danielbatrincea051986</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
-| 539 | [Mihail Zamurca](https://github.com/embedmind) <sub>&#64;embedmind</sub> | **0** | 2 | <sub>Chisinau, republic of Moldova</sub> |
-| 540 | [Fediska](https://github.com/manastyrlyfedor1-dev) <sub>&#64;manastyrlyfedor1-dev</sub> | **0** | 2 | <sub>Moldova, Chișinău</sub> |
-| 541 | [Mihail](https://github.com/MikeEmbedded) <sub>&#64;MikeEmbedded</sub> | **0** | 2 | <sub>Moldova</sub> |
-| 542 | [Rinkiretii](https://github.com/Rinkiretii) <sub>&#64;Rinkiretii</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
-| 543 | [Sergiu Buștiuc](https://github.com/SERBUSSS) <sub>&#64;SERBUSSS</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
-| 544 | [Stela Munteanu](https://github.com/stelamunteanu) <sub>&#64;stelamunteanu</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
-| 545 | [WhiteDreamDev](https://github.com/WhiteDreamDev) <sub>&#64;WhiteDreamDev</sub> | **0** | 2 | <sub>Chisinau, Moldova</sub> |
-| 546 | [Victor](https://github.com/0xler0) <sub>&#64;0xler0</sub> | **0** | 1 | <sub>Moldova/Chisinau</sub> |
-| 547 | [POTORAC RADU](https://github.com/6Maru6) <sub>&#64;6Maru6</sub> | **0** | 1 | <sub>Moldova, Chișinău</sub> |
-| 548 | [above u](https://github.com/8-out-of-10-elbows) <sub>&#64;8-out-of-10-elbows</sub> | **0** | 1 | <sub>moldova</sub> |
-| 549 | [abasarab](https://github.com/abasarab) <sub>&#64;abasarab</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 550 | [Adevify](https://github.com/adevify) <sub>&#64;adevify</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
-| 551 | [Adr1an](https://github.com/AdrianCurca) <sub>&#64;AdrianCurca</sub> | **0** | 1 | <sub>Straseni ,Moldova</sub> |
-| 552 | [ALaiFF](https://github.com/ALaiFF) <sub>&#64;ALaiFF</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 553 | [Sergiu](https://github.com/AlbuSergiu) <sub>&#64;AlbuSergiu</sub> | **0** | 1 | <sub>Chisinau. Moldova</sub> |
-| 554 | [Hîncotă Sandu](https://github.com/Alejando19) <sub>&#64;Alejando19</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 555 | [Александр Мальцев](https://github.com/alex79-79) <sub>&#64;alex79-79</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 556 | [artem](https://github.com/artemkozokaru584-glitch) <sub>&#64;artemkozokaru584-glitch</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 557 | [Roman](https://github.com/baCistDev) <sub>&#64;baCistDev</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 558 | [heywhite-bogdan](https://github.com/heywhite-bogdan) <sub>&#64;heywhite-bogdan</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
-| 559 | [Sergiu](https://github.com/iceser1) <sub>&#64;iceser1</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
-| 560 | [Ivan Rucsineanu](https://github.com/ivanruks) <sub>&#64;ivanruks</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 561 | [KAPPA-SOCIAL](https://github.com/kappa-social) <sub>&#64;kappa-social</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
-| 562 | [Dumitru Samoil](https://github.com/kasmarik1) <sub>&#64;kasmarik1</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 563 | [Roman Popovici](https://github.com/lambidu) <sub>&#64;lambidu</sub> | **0** | 1 | <sub>Moldova, Chișinău</sub> |
-| 564 | [Mia](https://github.com/miatop) <sub>&#64;miatop</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 565 | [MrJin](https://github.com/MrJinNFT) <sub>&#64;MrJinNFT</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 566 | [Natalia Rotari](https://github.com/nataliarotari829-bot) <sub>&#64;nataliarotari829-bot</sub> | **0** | 1 | <sub>Moldova</sub> |
-| 567 | [Vladislav Nyukalov](https://github.com/Nykaloff) <sub>&#64;Nykaloff</sub> | **0** | 1 | <sub>Republica Moldova</sub> |
-| 568 | [Steven Lai](https://github.com/PaulyBrackett) <sub>&#64;PaulyBrackett</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
-| 569 | [Galusca Vitalie](https://github.com/Skeeeetch) <sub>&#64;Skeeeetch</sub> | **0** | 1 | <sub>Moldova, Chisinau</sub> |
-| 570 | [Taica](https://github.com/TanicaBocicova) <sub>&#64;TanicaBocicova</sub> | **0** | 1 | <sub>moldova</sub> |
-| 571 | [Maxim Culicov](https://github.com/xammpi) <sub>&#64;xammpi</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 501 | [Alexandru Raileanu](https://github.com/alxf1) <sub>&#64;alxf1</sub> | **3** | 0 | <sub>Chisinau, Republic of Moldova</sub> |
+| 502 | [Andrei Chirtoca](https://github.com/AndrewChirtoca) <sub>&#64;AndrewChirtoca</sub> | **2** | 10 | <sub>Chisinau, Moldova Republic of</sub> |
+| 503 | [Vitalie Svet](https://github.com/0vint0) <sub>&#64;0vint0</sub> | **2** | 9 | <sub>Chisinau, Moldova</sub> |
+| 504 | [Maxim Vasiliev](https://github.com/codru) <sub>&#64;codru</sub> | **2** | 9 | <sub>Moldova</sub> |
+| 505 | [stark](https://github.com/danucebanu1) <sub>&#64;danucebanu1</sub> | **2** | 9 | <sub>Chisinau , Moldova</sub> |
+| 506 | [Denis Vlah](https://github.com/denisvlah) <sub>&#64;denisvlah</sub> | **2** | 9 | <sub>Chisinau (Moldova)</sub> |
+| 507 | [FlimixST](https://github.com/FlimixST) <sub>&#64;FlimixST</sub> | **2** | 9 | <sub>Moldova</sub> |
+| 508 | [Mihail Verejan](https://github.com/future-apocalypse) <sub>&#64;future-apocalypse</sub> | **2** | 9 | <sub>Moldova/Orhei</sub> |
+| 509 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **2** | 9 | <sub>Moldova</sub> |
+| 510 | [Ilie Bonta](https://github.com/IlieBonta) <sub>&#64;IlieBonta</sub> | **2** | 8 | <sub>Chisinau, Republic of Moldova</sub> |
+| 511 | [Alexei Safronov](https://github.com/safronov-md) <sub>&#64;safronov-md</sub> | **2** | 8 | <sub>Moldova</sub> |
+| 512 | [Andrei Balmus](https://github.com/abalmush) <sub>&#64;abalmush</sub> | **2** | 7 | <sub>Moldova</sub> |
+| 513 | [Alexandru Macovetchi](https://github.com/alex-macovetch1) <sub>&#64;alex-macovetch1</sub> | **2** | 7 | <sub>Moldova</sub> |
+| 514 | [Florin Filip](https://github.com/FlorinFil) <sub>&#64;FlorinFil</sub> | **2** | 7 | <sub>Chisinau, Moldova</sub> |
+| 515 | [Alexandr Dascal](https://github.com/Losty) <sub>&#64;Losty</sub> | **2** | 7 | <sub>Chisinau, Republic of Moldova</sub> |
+| 516 | [Serghei Ponomariov](https://github.com/obj-QED) <sub>&#64;obj-QED</sub> | **2** | 7 | <sub>Moldova, Chisinau</sub> |
+| 517 | [Vadim Tabaran](https://github.com/vadim-tabaran) <sub>&#64;vadim-tabaran</sub> | **2** | 7 | <sub>Moldova, Chisinau</sub> |
+| 518 | [Constantin Dirzu](https://github.com/constantindirzu) <sub>&#64;constantindirzu</sub> | **2** | 6 | <sub>Moldova, Chisinau</sub> |
+| 519 | [Alexei Cernogorov](https://github.com/Kloowy) <sub>&#64;Kloowy</sub> | **2** | 6 | <sub>Moldova, Chisinau</sub> |
+| 520 | [-](https://github.com/mierlush) <sub>&#64;mierlush</sub> | **2** | 6 | <sub>Moldova</sub> |
+| 521 | [Codreanu-Ion](https://github.com/Neffer-github) <sub>&#64;Neffer-github</sub> | **2** | 6 | <sub>Moldova,chisinau</sub> |
+| 522 | [Vadim Platon](https://github.com/platonvadim) <sub>&#64;platonvadim</sub> | **2** | 6 | <sub>Moldova</sub> |
+| 523 | [Victor Osadci](https://github.com/vosadci) <sub>&#64;vosadci</sub> | **2** | 6 | <sub>Moldova</sub> |
+| 524 | [Vasili Selencov](https://github.com/VSelencov96) <sub>&#64;VSelencov96</sub> | **2** | 6 | <sub>Chisinau, Moldova</sub> |
+| 525 | [adelinapereteatcu](https://github.com/adelinapereteatcu) <sub>&#64;adelinapereteatcu</sub> | **2** | 5 | <sub>Moldova</sub> |
+| 526 | [Andrei C.](https://github.com/andreintm) <sub>&#64;andreintm</sub> | **2** | 5 | <sub>Chisinau, Moldova</sub> |
+| 527 | [Artiom Preatca](https://github.com/artemkka12) <sub>&#64;artemkka12</sub> | **2** | 5 | <sub>Chisinau, Moldova Republic of</sub> |
+| 528 | [Eugene Gaydarzhi](https://github.com/e-gaydarzhi) <sub>&#64;e-gaydarzhi</sub> | **2** | 5 | <sub>Moldova</sub> |
+| 529 | [Vladimir](https://github.com/IaamRich) <sub>&#64;IaamRich</sub> | **2** | 5 | <sub>Moldova</sub> |
+| 530 | [Iuliana Loghin](https://github.com/iulight) <sub>&#64;iulight</sub> | **2** | 5 | <sub>Moldova</sub> |
+| 531 | [Nicolae](https://github.com/nicolae1992) <sub>&#64;nicolae1992</sub> | **2** | 5 | <sub>Moldova</sub> |
+| 532 | [Roman Stratula](https://github.com/romanstr) <sub>&#64;romanstr</sub> | **2** | 5 | <sub>Moldova, Tiraspol</sub> |
+| 533 | [Cristian Vasiliev](https://github.com/vs-cristian) <sub>&#64;vs-cristian</sub> | **2** | 5 | <sub>Moldova</sub> |
+| 534 | [Maxim](https://github.com/mmax33804) <sub>&#64;mmax33804</sub> | **2** | 4 | <sub>Moldova, Chisinau</sub> |
+| 535 | [Sandu Camerzan](https://github.com/sanducamerzan) <sub>&#64;sanducamerzan</sub> | **2** | 4 | <sub>Chișinău, Moldova</sub> |
+| 536 | [Roman Bejenari](https://github.com/VimeRushers) <sub>&#64;VimeRushers</sub> | **2** | 4 | <sub>Chisinau, Moldova</sub> |
+| 537 | [Daniil Svet](https://github.com/danielshvets) <sub>&#64;danielshvets</sub> | **2** | 3 | <sub>Chisinau. Moldova</sub> |
+| 538 | [Maxim Domnescu](https://github.com/domnescu) <sub>&#64;domnescu</sub> | **2** | 3 | <sub>Chisinau, Moldova</sub> |
+| 539 | [Filip](https://github.com/filip0020) <sub>&#64;filip0020</sub> | **2** | 3 | <sub>Donduseni Moldova</sub> |
+| 540 | [Skipper](https://github.com/PenguinSk1pper) <sub>&#64;PenguinSk1pper</sub> | **2** | 3 | <sub>Chisinau, Moldova</sub> |
+| 541 | [Vladislav](https://github.com/TheMorkovkaBest) <sub>&#64;TheMorkovkaBest</sub> | **2** | 3 | <sub>Moldova , Chishinau</sub> |
+| 542 | [undervolted&#95;rx590](https://github.com/undervoltedRX590) <sub>&#64;undervoltedRX590</sub> | **2** | 3 | <sub>Nisporeni, Republic of Moldova</sub> |
+| 543 | [Transport Public Ungheni](https://github.com/UngheniTransport) <sub>&#64;UngheniTransport</sub> | **2** | 3 | <sub>Ungheni, Moldova</sub> |
+| 544 | [Yuri Guzun](https://github.com/YuriGuzun) <sub>&#64;YuriGuzun</sub> | **2** | 3 | <sub>Moldova</sub> |
+| 545 | [Dan Bumbu](https://github.com/danbumbu) <sub>&#64;danbumbu</sub> | **2** | 1 | <sub>Moldova</sub> |
+| 546 | [lux](https://github.com/Lux05) <sub>&#64;Lux05</sub> | **2** | 1 | <sub>Chisinau, Moldova</sub> |
+| 547 | [Webdirect](https://github.com/webdirect) <sub>&#64;webdirect</sub> | **2** | 0 | <sub>Moldova</sub> |
+| 548 | [Oleg Gridin](https://github.com/gridinwork) <sub>&#64;gridinwork</sub> | **1** | 49 | <sub>Moldova</sub> |
+| 549 | [Ana Nagornii](https://github.com/anagornaia) <sub>&#64;anagornaia</sub> | **1** | 10 | <sub>Moldova, Republic Of</sub> |
+| 550 | [Ivan Kovalev](https://github.com/KillerSanss) <sub>&#64;KillerSanss</sub> | **1** | 9 | <sub>Tiraspol, Moldova</sub> |
+| 551 | [🎱iZ](https://github.com/LarriKarr) <sub>&#64;LarriKarr</sub> | **1** | 9 | <sub>MOLDOVA</sub> |
+| 552 | [Corneliu Duja](https://github.com/md-zamolxis) <sub>&#64;md-zamolxis</sub> | **1** | 9 | <sub>Chisinau, Moldova</sub> |
+| 553 | [OlegT](https://github.com/OlegTontici) <sub>&#64;OlegTontici</sub> | **1** | 9 | <sub>Chișinău,Moldova</sub> |
+| 554 | [Axel](https://github.com/AlexFlexer) <sub>&#64;AlexFlexer</sub> | **1** | 8 | <sub>Tiraspol, Moldova</sub> |
+| 555 | [Artur](https://github.com/artur-curnicov) <sub>&#64;artur-curnicov</sub> | **1** | 8 | <sub>Chisinau, Moldova</sub> |
+| 556 | [Andrew Subbotkin](https://github.com/asubbotkin) <sub>&#64;asubbotkin</sub> | **1** | 8 | <sub>Moldova</sub> |
+| 557 | [Ilie Golban](https://github.com/Ilie24118) <sub>&#64;Ilie24118</sub> | **1** | 7 | <sub>Moldova</sub> |
+| 558 | [Veaceslav Colodeev](https://github.com/kolodxxv) <sub>&#64;kolodxxv</sub> | **1** | 7 | <sub>Chisinau, Moldova</sub> |
+| 559 | [Denis Matiet](https://github.com/matyden) <sub>&#64;matyden</sub> | **1** | 7 | <sub>Moldova</sub> |
+| 560 | [ikisato](https://github.com/nikothepico) <sub>&#64;nikothepico</sub> | **1** | 7 | <sub>Moldova</sub> |
+| 561 | [Aliona Karpinskaia](https://github.com/220Aliona) <sub>&#64;220Aliona</sub> | **1** | 6 | <sub>Moldova</sub> |
+| 562 | [Alexandru Scripcenco](https://github.com/alex-scripa) <sub>&#64;alex-scripa</sub> | **1** | 6 | <sub>Chișinău, Moldova</sub> |
+| 563 | [Tensh1-](https://github.com/Tenshi1) <sub>&#64;Tenshi1</sub> | **1** | 6 | <sub>Moldova</sub> |
+| 564 | [Vasile Burca](https://github.com/vasiliiburca) <sub>&#64;vasiliiburca</sub> | **1** | 6 | <sub>Chisinau, Moldova</sub> |
+| 565 | [vasilileliuh](https://github.com/vasilileliuh) <sub>&#64;vasilileliuh</sub> | **1** | 6 | <sub>Chisinau, Moldova</sub> |
+| 566 | [Sasha](https://github.com/zbzalex) <sub>&#64;zbzalex</sub> | **1** | 6 | <sub>Moldova</sub> |
+| 567 | [Victor Bezunov](https://github.com/1nsanov) <sub>&#64;1nsanov</sub> | **1** | 5 | <sub>Moldova</sub> |
+| 568 | [carbdevelopment](https://github.com/carbdevelopment) <sub>&#64;carbdevelopment</sub> | **1** | 5 | <sub>Moldova</sub> |
+| 569 | [Gray](https://github.com/grayk79) <sub>&#64;grayk79</sub> | **1** | 5 | <sub>Moldova, Chisinau</sub> |
+| 570 | [timur](https://github.com/timur1743) <sub>&#64;timur1743</sub> | **1** | 5 | <sub>Moldova</sub> |
+| 571 | [Veaceslav Codrean](https://github.com/codreanvs) <sub>&#64;codreanvs</sub> | **1** | 4 | <sub>Chisinau, Moldova</sub> |
+| 572 | [Vyacheslav Fiodorov](https://github.com/GoodManVF) <sub>&#64;GoodManVF</sub> | **1** | 4 | <sub>Chisinau, Moldova</sub> |
+| 573 | [Igor Smoleac](https://github.com/igorsmoleac) <sub>&#64;igorsmoleac</sub> | **1** | 4 | <sub>Chisinau, Moldova</sub> |
+| 574 | [Palina](https://github.com/Palina1990) <sub>&#64;Palina1990</sub> | **1** | 4 | <sub>Moldova</sub> |
+| 575 | [Victoria Kichuk](https://github.com/victoriakichuk) <sub>&#64;victoriakichuk</sub> | **1** | 4 | <sub>Cahul, Moldova</sub> |
+| 576 | [Ballistik](https://github.com/whydarcy) <sub>&#64;whydarcy</sub> | **1** | 4 | <sub>Moldova</sub> |
+| 577 | [Bolun Andrei](https://github.com/adbolun) <sub>&#64;adbolun</sub> | **1** | 3 | <sub>Chisinau, Moldova</sub> |
+| 578 | [Leon Antoniuc](https://github.com/antoniucleonwork) <sub>&#64;antoniucleonwork</sub> | **1** | 3 | <sub>Moldova</sub> |
+| 579 | [Veaceslav Canna](https://github.com/cannaveaceslav) <sub>&#64;cannaveaceslav</sub> | **1** | 3 | <sub>Chisinau Moldova</sub> |
+| 580 | [Саша Кащук](https://github.com/casxey) <sub>&#64;casxey</sub> | **1** | 3 | <sub>Moldova, UTM</sub> |
+| 581 | [Codeller Ltd](https://github.com/codeller) <sub>&#64;codeller</sub> | **1** | 3 | <sub>Moldova</sub> |
+| 582 | [Dan Oistric](https://github.com/dotteamdev) <sub>&#64;dotteamdev</sub> | **1** | 3 | <sub>Moldova</sub> |
+| 583 | [emless](https://github.com/eml3ss) <sub>&#64;eml3ss</sub> | **1** | 3 | <sub>Moldova</sub> |
+| 584 | [Elena Rozovel](https://github.com/erozovel) <sub>&#64;erozovel</sub> | **1** | 3 | <sub>Republic of Moldova</sub> |
+| 585 | [Ilia](https://github.com/manabreak11) <sub>&#64;manabreak11</sub> | **1** | 3 | <sub>Moldova, Vatra</sub> |
+| 586 | [Denis Zadorojnii](https://github.com/mymdz) <sub>&#64;mymdz</sub> | **1** | 3 | <sub>Chisinau, Moldova</sub> |
+| 587 | [OveR XBT](https://github.com/Overbafer999) <sub>&#64;Overbafer999</sub> | **1** | 3 | <sub>Moldova</sub> |
+| 588 | [Serghei Rusu](https://github.com/ruserimd) <sub>&#64;ruserimd</sub> | **1** | 3 | <sub>Chisinau, Moldova</sub> |
+| 589 | [Alexei Goncearuc](https://github.com/techreact) <sub>&#64;techreact</sub> | **1** | 3 | <sub>Moldova</sub> |
+| 590 | [Artiom Duca](https://github.com/aehm-dacrea) <sub>&#64;aehm-dacrea</sub> | **1** | 2 | <sub>Moldova, Chisinau</sub> |
+| 591 | [deoleg](https://github.com/deoleg) <sub>&#64;deoleg</sub> | **1** | 2 | <sub>Moldova</sub> |
+| 592 | [Dmitry Goncearuc](https://github.com/dmitrygoncearuk) <sub>&#64;dmitrygoncearuk</sub> | **1** | 2 | <sub>Moldova Chisinau</sub> |
+| 593 | [Maxim YT](https://github.com/hacking12345678) <sub>&#64;hacking12345678</sub> | **1** | 2 | <sub>Moldova</sub> |
+| 594 | [Igor](https://github.com/ipleac) <sub>&#64;ipleac</sub> | **1** | 2 | <sub>Moldova</sub> |
+| 595 | [Vieru Marius](https://github.com/Mars000000) <sub>&#64;Mars000000</sub> | **1** | 2 | <sub>Repiblic of Moldova</sub> |
+| 596 | [Ghennadi Chirilenco](https://github.com/Propellersky) <sub>&#64;Propellersky</sub> | **1** | 2 | <sub>Moldova</sub> |
+| 597 | [Pushkash083](https://github.com/Pushkash083) <sub>&#64;Pushkash083</sub> | **1** | 2 | <sub>RM Moldova</sub> |
+| 598 | [Resume Agenci](https://github.com/regenci) <sub>&#64;regenci</sub> | **1** | 2 | <sub>Republic of Moldova</sub> |
+| 599 | [Constantin Badan](https://github.com/wXrey) <sub>&#64;wXrey</sub> | **1** | 2 | <sub>Moldova, Chisinau</sub> |
+| 600 | [Andrei Donii](https://github.com/adonii) <sub>&#64;adonii</sub> | **1** | 1 | <sub>Moldova, Chisinau</sub> |
+| 601 | [a1pN](https://github.com/AlessioPavlenco) <sub>&#64;AlessioPavlenco</sub> | **1** | 1 | <sub>Moldova, Republic of</sub> |
+| 602 | [Admin AtenSystems](https://github.com/atensystems) <sub>&#64;atensystems</sub> | **1** | 1 | <sub>Moldova, Chisinau</sub> |
+| 603 | [cristian](https://github.com/cristian222) <sub>&#64;cristian222</sub> | **1** | 1 | <sub>moldova</sub> |
+| 604 | [Iulia Nicolaeva](https://github.com/julemonade) <sub>&#64;julemonade</sub> | **1** | 1 | <sub>Moldova, Chișinău</sub> |
+| 605 | [Michael Three](https://github.com/michaelthreekiv) <sub>&#64;michaelthreekiv</sub> | **1** | 1 | <sub>Moldova</sub> |
+| 606 | [Anastasia Coroletchi](https://github.com/napanco-zz) <sub>&#64;napanco-zz</sub> | **1** | 1 | <sub>Moldova</sub> |
+| 607 | [NickStan](https://github.com/Nick313Stan) <sub>&#64;Nick313Stan</sub> | **1** | 1 | <sub>Chisinau, Moldova</sub> |
+| 608 | [Github Jobs Position](https://github.com/Sofia2933) <sub>&#64;Sofia2933</sub> | **1** | 1 | <sub>Moldova</sub> |
+| 609 | [Djenner](https://github.com/AmanDjenner) <sub>&#64;AmanDjenner</sub> | **0** | 176 | <sub>Moldova</sub> |
+| 610 | [Jon](https://github.com/gurulea93) <sub>&#64;gurulea93</sub> | **0** | 128 | <sub>Moldova</sub> |
+| 611 | [Andrei Shapa](https://github.com/AndreiShapa) <sub>&#64;AndreiShapa</sub> | **0** | 126 | <sub>Chisinau, Moldova</sub> |
+| 612 | [Timur](https://github.com/greedilez) <sub>&#64;greedilez</sub> | **0** | 61 | <sub>Moldova</sub> |
+| 613 | [Olga Sandu](https://github.com/Helga-sov) <sub>&#64;Helga-sov</sub> | **0** | 57 | <sub>Chisinau, Moldova</sub> |
+| 614 | [Victor Sirotilo](https://github.com/vVictoRras) <sub>&#64;vVictoRras</sub> | **0** | 45 | <sub>Moldova, Dubossary</sub> |
+| 615 | [Jean](https://github.com/xonar21) <sub>&#64;xonar21</sub> | **0** | 44 | <sub>Balti, Moldova</sub> |
+| 616 | [Gleb Zaveruha](https://github.com/Tachii) <sub>&#64;Tachii</sub> | **0** | 39 | <sub>Chisinev, Moldova</sub> |
+| 617 | [Alexei Macheret Artur](https://github.com/arhiv1973b) <sub>&#64;arhiv1973b</sub> | **0** | 37 | <sub>Moldova R.</sub> |
+| 618 | [Roman Postanciuc](https://github.com/afigegoznaet) <sub>&#64;afigegoznaet</sub> | **0** | 35 | <sub>Moldova</sub> |
+| 619 | [Serghei Becciu](https://github.com/akaindark) <sub>&#64;akaindark</sub> | **0** | 34 | <sub>Moldova</sub> |
+| 620 | [Margineanu Andrei](https://github.com/MargineanuAndrei) <sub>&#64;MargineanuAndrei</sub> | **0** | 30 | <sub>Moldova, Chisinau</sub> |
+| 621 | [Dinu Vidrascu](https://github.com/DinuVidrascu) <sub>&#64;DinuVidrascu</sub> | **0** | 27 | <sub>Moldova</sub> |
+| 622 | [Petrov Dumitru](https://github.com/duemti) <sub>&#64;duemti</sub> | **0** | 27 | <sub>Chisinau, Moldova</sub> |
+| 623 | [Ion](https://github.com/Gavani) <sub>&#64;Gavani</sub> | **0** | 27 | <sub>Moldova</sub> |
+| 624 | [Ruxanda Vovc](https://github.com/vovcruxanda) <sub>&#64;vovcruxanda</sub> | **0** | 27 | <sub>Republic of Moldova</sub> |
+| 625 | [Ruxanda](https://github.com/Ruxxanda) <sub>&#64;Ruxxanda</sub> | **0** | 26 | <sub>Moldova, r. Soroca</sub> |
+| 626 | [Alexander Babak](https://github.com/AlexanderBabak) <sub>&#64;AlexanderBabak</sub> | **0** | 24 | <sub>Moldova, Bender</sub> |
+| 627 | [Vladimir Malits](https://github.com/vmalits) <sub>&#64;vmalits</sub> | **0** | 24 | <sub>Moldova</sub> |
+| 628 | [Alexandr Suhih](https://github.com/SuhihAlex) <sub>&#64;SuhihAlex</sub> | **0** | 23 | <sub>Chișinău, Moldova</sub> |
+| 629 | [Tudor Ticau](https://github.com/tudorticau) <sub>&#64;tudorticau</sub> | **0** | 23 | <sub>Republic of Moldova</sub> |
+| 630 | [Theodore Uzun](https://github.com/LynxCatDev) <sub>&#64;LynxCatDev</sub> | **0** | 22 | <sub>Chisinau, Moldova</sub> |
+| 631 | [Alexandru J](https://github.com/puyaalexxx) <sub>&#64;puyaalexxx</sub> | **0** | 22 | <sub>Moldova</sub> |
+| 632 | [mikeesnipess](https://github.com/mikeesnipess) <sub>&#64;mikeesnipess</sub> | **0** | 21 | <sub>Chisinau, Republic of Moldova</sub> |
+| 633 | [Alexei Harcenco](https://github.com/AleIgoKha) <sub>&#64;AleIgoKha</sub> | **0** | 20 | <sub>Moldova</sub> |
+| 634 | [Denis Ahramenco](https://github.com/mahmudka) <sub>&#64;mahmudka</sub> | **0** | 20 | <sub>Moldova, Chisinau</sub> |
+| 635 | [Victor](https://github.com/BigVito7) <sub>&#64;BigVito7</sub> | **0** | 19 | <sub>Moldova</sub> |
+| 636 | [Bogdan Levin](https://github.com/extenup) <sub>&#64;extenup</sub> | **0** | 19 | <sub>Moldova</sub> |
+| 637 | [Palii Ivan](https://github.com/PaliiIvan) <sub>&#64;PaliiIvan</sub> | **0** | 19 | <sub>Moldova</sub> |
+| 638 | [EduardRodideal](https://github.com/EduardRodideal) <sub>&#64;EduardRodideal</sub> | **0** | 17 | <sub>Moldova</sub> |
+| 639 | [ValikSv](https://github.com/Valik324453) <sub>&#64;Valik324453</sub> | **0** | 17 | <sub>Moldova Chisinau</sub> |
+| 640 | [Oleg](https://github.com/00oleg) <sub>&#64;00oleg</sub> | **0** | 16 | <sub>Moldova</sub> |
+| 641 | [Adrian Morari](https://github.com/AdrianMorari) <sub>&#64;AdrianMorari</sub> | **0** | 16 | <sub>Chisinau, Moldova</sub> |
+| 642 | [Dan Morcov](https://github.com/danmorcov88) <sub>&#64;danmorcov88</sub> | **0** | 16 | <sub>Republic Of Moldova, Chisinau</sub> |
+| 643 | [Maxim Turcan](https://github.com/WebnaMax) <sub>&#64;WebnaMax</sub> | **0** | 16 | <sub>Moldova</sub> |
+| 644 | [Юрий](https://github.com/Djunpy) <sub>&#64;Djunpy</sub> | **0** | 15 | <sub>Moldova</sub> |
+| 645 | [Sergiu Popov](https://github.com/Hvunt) <sub>&#64;Hvunt</sub> | **0** | 15 | <sub>Moldova</sub> |
+| 646 | [Daniel](https://github.com/DanTheDev22) <sub>&#64;DanTheDev22</sub> | **0** | 14 | <sub>Kishinev, Moldova</sub> |
+| 647 | [Sergiu M.](https://github.com/itfintech) <sub>&#64;itfintech</sub> | **0** | 13 | <sub>Moldova</sub> |
+| 648 | [Mititiuc Eduard](https://github.com/kerbecs) <sub>&#64;kerbecs</sub> | **0** | 13 | <sub>Chisinau, Moldova Republic of</sub> |
+| 649 | [Dima](https://github.com/Woolfhead) <sub>&#64;Woolfhead</sub> | **0** | 13 | <sub>Moldova</sub> |
+| 650 | [Adrianasanduta](https://github.com/Adrianasanduta) <sub>&#64;Adrianasanduta</sub> | **0** | 12 | <sub>Chisinau, Moldova</sub> |
+| 651 | [Андрей Граждян](https://github.com/agrajdean) <sub>&#64;agrajdean</sub> | **0** | 12 | <sub>Republic of Moldova</sub> |
+| 652 | [Arthur Michajlenko](https://github.com/ArthurMichajlenko) <sub>&#64;ArthurMichajlenko</sub> | **0** | 12 | <sub>Beltsy, Moldova</sub> |
+| 653 | [Corneliu](https://github.com/cornel-sys) <sub>&#64;cornel-sys</sub> | **0** | 12 | <sub>Republic of Moldova</sub> |
+| 654 | [Radu Alexeev](https://github.com/radualexeev) <sub>&#64;radualexeev</sub> | **0** | 12 | <sub>Chisinau, Moldova</sub> |
+| 655 | [Dmitri Malahov](https://github.com/dmitriimalahov-gif) <sub>&#64;dmitriimalahov-gif</sub> | **0** | 11 | <sub>Moldova</sub> |
+| 656 | [Andrei Elciscev](https://github.com/EXakiToR) <sub>&#64;EXakiToR</sub> | **0** | 11 | <sub>Moldova</sub> |
+| 657 | [Ivan](https://github.com/IvanDBS) <sub>&#64;IvanDBS</sub> | **0** | 11 | <sub>Moldova</sub> |
+| 658 | [Alexandru](https://github.com/AlexandruBaris) <sub>&#64;AlexandruBaris</sub> | **0** | 10 | <sub>Moldova</sub> |
+| 659 | [VALERIU CASAPU](https://github.com/BalaurZmeu) <sub>&#64;BalaurZmeu</sub> | **0** | 10 | <sub>Moldova</sub> |
+| 660 | [Berestean Daniel](https://github.com/dbereste) <sub>&#64;dbereste</sub> | **0** | 10 | <sub>Moldova</sub> |
+| 661 | [dorianborodac](https://github.com/dorianborodac) <sub>&#64;dorianborodac</sub> | **0** | 10 | <sub>Moldova</sub> |
+| 662 | [Irina Nicolaev](https://github.com/IrinaNicolaev) <sub>&#64;IrinaNicolaev</sub> | **0** | 10 | <sub>Orhei, Moldova</sub> |
+| 663 | [Alexandr Karbivnichiy](https://github.com/karbiv) <sub>&#64;karbiv</sub> | **0** | 10 | <sub>Kishinau, Moldova</sub> |
+| 664 | [Alexei](https://github.com/kokyhin) <sub>&#64;kokyhin</sub> | **0** | 10 | <sub>Moldova</sub> |
+| 665 | [Philip Lykov](https://github.com/PhilipLykov) <sub>&#64;PhilipLykov</sub> | **0** | 10 | <sub>Moldova</sub> |
+| 666 | [Aurel Statnik](https://github.com/statnyk) <sub>&#64;statnyk</sub> | **0** | 10 | <sub>Chisinau, Moldova</sub> |
+| 667 | [Pintilie Dumitru](https://github.com/dumitru0194) <sub>&#64;dumitru0194</sub> | **0** | 9 | <sub>Moldova</sub> |
+| 668 | [Artur Vardanean](https://github.com/ErikChapman) <sub>&#64;ErikChapman</sub> | **0** | 9 | <sub>Moldova</sub> |
+| 669 | [Marin Overcenco](https://github.com/movercenco) <sub>&#64;movercenco</sub> | **0** | 9 | <sub>Moldova, Chisinau</sub> |
+| 670 | [Samuleac Vlada](https://github.com/SamuleacVlada) <sub>&#64;SamuleacVlada</sub> | **0** | 9 | <sub>Bălți,Moldova</sub> |
+| 671 | [Alexei](https://github.com/a-simacov) <sub>&#64;a-simacov</sub> | **0** | 8 | <sub>Moldova</sub> |
+| 672 | [Iurie Jurja](https://github.com/ahvagbo) <sub>&#64;ahvagbo</sub> | **0** | 8 | <sub>Moldova</sub> |
+| 673 | [Obruchkov Oleg](https://github.com/Fizalion) <sub>&#64;Fizalion</sub> | **0** | 8 | <sub>Moldova, Tiraspol</sub> |
+| 674 | [Korowin](https://github.com/korovagg) <sub>&#64;korovagg</sub> | **0** | 8 | <sub>Moldova</sub> |
+| 675 | [Sergiu](https://github.com/LuckassSss) <sub>&#64;LuckassSss</sub> | **0** | 8 | <sub>Republic of Moldova</sub> |
+| 676 | [K1ng Invok3r](https://github.com/NemirovskyMax) <sub>&#64;NemirovskyMax</sub> | **0** | 8 | <sub>Moldova</sub> |
+| 677 | [Sleryfink](https://github.com/Sleryfink) <sub>&#64;Sleryfink</sub> | **0** | 8 | <sub>Moldova</sub> |
+| 678 | [Eduard](https://github.com/Xaveron) <sub>&#64;Xaveron</sub> | **0** | 8 | <sub>Republic Of Moldova</sub> |
+| 679 | [Dmitrii](https://github.com/admitrii11) <sub>&#64;admitrii11</sub> | **0** | 7 | <sub>Chisinau, Republic of Moldova</sub> |
+| 680 | [eCxb3](https://github.com/eCxb3) <sub>&#64;eCxb3</sub> | **0** | 7 | <sub>Republic of Moldova</sub> |
+| 681 | [Gheorghe Isac](https://github.com/Isakgicu) <sub>&#64;Isakgicu</sub> | **0** | 7 | <sub>Moldova, Chisinau</sub> |
+| 682 | [Paiu Alexandru](https://github.com/Paiu-Alexandru) <sub>&#64;Paiu-Alexandru</sub> | **0** | 7 | <sub>Moldova</sub> |
+| 683 | [Vitaly](https://github.com/vitalik33-tir) <sub>&#64;vitalik33-tir</sub> | **0** | 7 | <sub>Moldova</sub> |
+| 684 | [Artur Gîscă](https://github.com/Arsitur) <sub>&#64;Arsitur</sub> | **0** | 6 | <sub>Moldova</sub> |
+| 685 | [Ivan Cioban](https://github.com/cioban28) <sub>&#64;cioban28</sub> | **0** | 6 | <sub>Moldova, Chisinau</sub> |
+| 686 | [Igor Coseanic](https://github.com/igorko8f) <sub>&#64;igorko8f</sub> | **0** | 6 | <sub>Chisinau, Moldova</sub> |
+| 687 | [Alexander A.](https://github.com/johnwyer) <sub>&#64;johnwyer</sub> | **0** | 6 | <sub>Moldova</sub> |
+| 688 | [Mr. HotIce](https://github.com/Mr-HotIce) <sub>&#64;Mr-HotIce</sub> | **0** | 6 | <sub>MOLDOVA</sub> |
+| 689 | [Falinschi Serghei](https://github.com/Saghetarius) <sub>&#64;Saghetarius</sub> | **0** | 6 | <sub>Moldova</sub> |
+| 690 | [Vladislav Pyslaru](https://github.com/vladpy8) <sub>&#64;vladpy8</sub> | **0** | 6 | <sub>Chişinău, Moldova</sub> |
+| 691 | [Kate](https://github.com/235Kate) <sub>&#64;235Kate</sub> | **0** | 5 | <sub>Chișinău, Moldova</sub> |
+| 692 | [Max](https://github.com/3h04m1) <sub>&#64;3h04m1</sub> | **0** | 5 | <sub>Moldova</sub> |
+| 693 | [Pavel Stoianov](https://github.com/66apostle) <sub>&#64;66apostle</sub> | **0** | 5 | <sub>Moldova</sub> |
+| 694 | [Romaha Andrew](https://github.com/Dafarko) <sub>&#64;Dafarko</sub> | **0** | 5 | <sub>Moldova, Balti</sub> |
+| 695 | [Edward](https://github.com/EdwardZed) <sub>&#64;EdwardZed</sub> | **0** | 5 | <sub>Moldova</sub> |
+| 696 | [El Comandante](https://github.com/iSp3akTV) <sub>&#64;iSp3akTV</sub> | **0** | 5 | <sub>Republica Moldova</sub> |
+| 697 | [murk1ins](https://github.com/Murk1ins-ka) <sub>&#64;Murk1ins-ka</sub> | **0** | 5 | <sub>Moldova-Balți</sub> |
+| 698 | [Hans Klocko](https://github.com/nehmqs) <sub>&#64;nehmqs</sub> | **0** | 5 | <sub>995 ,Jae Track ,Jackchester ,Ma…</sub> |
+| 699 | [Alexandr](https://github.com/pak01king) <sub>&#64;pak01king</sub> | **0** | 5 | <sub>Moldova District</sub> |
+| 700 | [Marin Mucuta](https://github.com/pilot01j) <sub>&#64;pilot01j</sub> | **0** | 5 | <sub>Chisinau, Moldova</sub> |
+| 701 | [Iurie](https://github.com/redjo828) <sub>&#64;redjo828</sub> | **0** | 5 | <sub>Moldova, Chisinau</sub> |
+| 702 | [Vidis Alexandr](https://github.com/shokerkill) <sub>&#64;shokerkill</sub> | **0** | 5 | <sub>Moldova</sub> |
+| 703 | [Victor](https://github.com/Urf1st) <sub>&#64;Urf1st</sub> | **0** | 5 | <sub>Chisinau, Moldova</sub> |
+| 704 | [Zadnipro Ion](https://github.com/ZadniproIon) <sub>&#64;ZadniproIon</sub> | **0** | 5 | <sub>Republic of Moldova</sub> |
+| 705 | [Andrian Boldisor](https://github.com/aboldisor) <sub>&#64;aboldisor</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 706 | [Oleg Lucasevici](https://github.com/AciCrow) <sub>&#64;AciCrow</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 707 | [Coleadici Alexandr](https://github.com/coalexandr) <sub>&#64;coalexandr</sub> | **0** | 4 | <sub>Chisinau, Moldova</sub> |
+| 708 | [Vladimir C](https://github.com/CupidonDon) <sub>&#64;CupidonDon</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 709 | [Sergey Chernetskiy](https://github.com/digitskiy) <sub>&#64;digitskiy</sub> | **0** | 4 | <sub>Republic of Moldova</sub> |
+| 710 | [Kostas Garcia](https://github.com/Filosoff12) <sub>&#64;Filosoff12</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 711 | [Dan B](https://github.com/hatchori) <sub>&#64;hatchori</sub> | **0** | 4 | <sub>Chișinau, Moldova</sub> |
+| 712 | [Yevhenii](https://github.com/luinov9bb) <sub>&#64;luinov9bb</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 713 | [Nelea](https://github.com/Onilanelly) <sub>&#64;Onilanelly</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 714 | [Viorel Moldovanu](https://github.com/viorel85) <sub>&#64;viorel85</sub> | **0** | 4 | <sub>Moldova Singerei</sub> |
+| 715 | [Nichita](https://github.com/vlncory) <sub>&#64;vlncory</sub> | **0** | 4 | <sub>Moldova</sub> |
+| 716 | [Adrian Punga](https://github.com/AdPunga) <sub>&#64;AdPunga</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 717 | [adriannicsan](https://github.com/adriannicsan) <sub>&#64;adriannicsan</sub> | **0** | 3 | <sub>Chișinău, Moldova</sub> |
+| 718 | [CreatorTF](https://github.com/CreatorTF) <sub>&#64;CreatorTF</sub> | **0** | 3 | <sub>Chișinău, Moldova</sub> |
+| 719 | [Alexandr Smirnov](https://github.com/DarthSmirnov) <sub>&#64;DarthSmirnov</sub> | **0** | 3 | <sub>Moldova, Tiraspol</sub> |
+| 720 | [CataliN](https://github.com/dCataliNN) <sub>&#64;dCataliNN</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 721 | [Irina Frolov](https://github.com/irinasoledy) <sub>&#64;irinasoledy</sub> | **0** | 3 | <sub>Chisinau, Moldova</sub> |
+| 722 | [Khaled](https://github.com/Khaledaldalati) <sub>&#64;Khaledaldalati</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 723 | [Vasea](https://github.com/m-y-s-t-i-c-1) <sub>&#64;m-y-s-t-i-c-1</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 724 | [MrAditzu](https://github.com/MrAditzu) <sub>&#64;MrAditzu</sub> | **0** | 3 | <sub>Republic of Moldova</sub> |
+| 725 | [SlaYeR](https://github.com/munteanuser) <sub>&#64;munteanuser</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 726 | [Petru Cristea](https://github.com/pcristea) <sub>&#64;pcristea</sub> | **0** | 3 | <sub>Republic of Moldova</sub> |
+| 727 | [Aleksey](https://github.com/redpic) <sub>&#64;redpic</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 728 | [Alice](https://github.com/sayo-what) <sub>&#64;sayo-what</sub> | **0** | 3 | <sub>Moldova</sub> |
+| 729 | [Betco Alex](https://github.com/string2hub) <sub>&#64;string2hub</sub> | **0** | 3 | <sub>Chisinău, Republic of Moldova</sub> |
+| 730 | [Ad00nS](https://github.com/aD00nS) <sub>&#64;aD00nS</sub> | **0** | 2 | <sub>Moldova, Chișinău</sub> |
+| 731 | [Astria](https://github.com/AstriaTehnology) <sub>&#64;AstriaTehnology</sub> | **0** | 2 | <sub>Chisinau, Moldova</sub> |
+| 732 | [CATWILLgh](https://github.com/CATWILLgh) <sub>&#64;CATWILLgh</sub> | **0** | 2 | <sub>Moldova Republic, Soroca</sub> |
+| 733 | [NickNIck](https://github.com/chemplooo) <sub>&#64;chemplooo</sub> | **0** | 2 | <sub>Moldova</sub> |
+| 734 | [Andrew](https://github.com/chzks) <sub>&#64;chzks</sub> | **0** | 2 | <sub>moldova</sub> |
+| 735 | [Pasha](https://github.com/cva-pasha) <sub>&#64;cva-pasha</sub> | **0** | 2 | <sub>Moldova</sub> |
+| 736 | [Danielle26CG](https://github.com/danielbatrincea051986) <sub>&#64;danielbatrincea051986</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
+| 737 | [Mihail Zamurca](https://github.com/embedmind) <sub>&#64;embedmind</sub> | **0** | 2 | <sub>Chisinau, republic of Moldova</sub> |
+| 738 | [Fediska](https://github.com/manastyrlyfedor1-dev) <sub>&#64;manastyrlyfedor1-dev</sub> | **0** | 2 | <sub>Moldova, Chișinău</sub> |
+| 739 | [Mihail](https://github.com/MikeEmbedded) <sub>&#64;MikeEmbedded</sub> | **0** | 2 | <sub>Moldova</sub> |
+| 740 | [Rinkiretii](https://github.com/Rinkiretii) <sub>&#64;Rinkiretii</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
+| 741 | [Sergiu Buștiuc](https://github.com/SERBUSSS) <sub>&#64;SERBUSSS</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
+| 742 | [Stela Munteanu](https://github.com/stelamunteanu) <sub>&#64;stelamunteanu</sub> | **0** | 2 | <sub>Chișinău, Moldova</sub> |
+| 743 | [WhiteDreamDev](https://github.com/WhiteDreamDev) <sub>&#64;WhiteDreamDev</sub> | **0** | 2 | <sub>Chisinau, Moldova</sub> |
+| 744 | [Victor](https://github.com/0xler0) <sub>&#64;0xler0</sub> | **0** | 1 | <sub>Moldova/Chisinau</sub> |
+| 745 | [POTORAC RADU](https://github.com/6Maru6) <sub>&#64;6Maru6</sub> | **0** | 1 | <sub>Moldova, Chișinău</sub> |
+| 746 | [above u](https://github.com/8-out-of-10-elbows) <sub>&#64;8-out-of-10-elbows</sub> | **0** | 1 | <sub>moldova</sub> |
+| 747 | [abasarab](https://github.com/abasarab) <sub>&#64;abasarab</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 748 | [Adevify](https://github.com/adevify) <sub>&#64;adevify</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
+| 749 | [Adr1an](https://github.com/AdrianCurca) <sub>&#64;AdrianCurca</sub> | **0** | 1 | <sub>Straseni ,Moldova</sub> |
+| 750 | [ALaiFF](https://github.com/ALaiFF) <sub>&#64;ALaiFF</sub> | **0** | 1 | <sub>Moldova</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 751–769</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 751 | [Sergiu](https://github.com/AlbuSergiu) <sub>&#64;AlbuSergiu</sub> | **0** | 1 | <sub>Chisinau. Moldova</sub> |
+| 752 | [Hîncotă Sandu](https://github.com/Alejando19) <sub>&#64;Alejando19</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 753 | [Александр Мальцев](https://github.com/alex79-79) <sub>&#64;alex79-79</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 754 | [artem](https://github.com/artemkozokaru584-glitch) <sub>&#64;artemkozokaru584-glitch</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 755 | [Roman](https://github.com/baCistDev) <sub>&#64;baCistDev</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 756 | [heywhite-bogdan](https://github.com/heywhite-bogdan) <sub>&#64;heywhite-bogdan</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
+| 757 | [Sergiu](https://github.com/iceser1) <sub>&#64;iceser1</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
+| 758 | [Ivan Rucsineanu](https://github.com/ivanruks) <sub>&#64;ivanruks</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 759 | [KAPPA-SOCIAL](https://github.com/kappa-social) <sub>&#64;kappa-social</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
+| 760 | [Dumitru Samoil](https://github.com/kasmarik1) <sub>&#64;kasmarik1</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 761 | [Roman Popovici](https://github.com/lambidu) <sub>&#64;lambidu</sub> | **0** | 1 | <sub>Moldova, Chișinău</sub> |
+| 762 | [Mia](https://github.com/miatop) <sub>&#64;miatop</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 763 | [MrJin](https://github.com/MrJinNFT) <sub>&#64;MrJinNFT</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 764 | [Natalia Rotari](https://github.com/nataliarotari829-bot) <sub>&#64;nataliarotari829-bot</sub> | **0** | 1 | <sub>Moldova</sub> |
+| 765 | [Vladislav Nyukalov](https://github.com/Nykaloff) <sub>&#64;Nykaloff</sub> | **0** | 1 | <sub>Republica Moldova</sub> |
+| 766 | [Steven Lai](https://github.com/PaulyBrackett) <sub>&#64;PaulyBrackett</sub> | **0** | 1 | <sub>Chisinau, Moldova</sub> |
+| 767 | [Galusca Vitalie](https://github.com/Skeeeetch) <sub>&#64;Skeeeetch</sub> | **0** | 1 | <sub>Moldova, Chisinau</sub> |
+| 768 | [Taica](https://github.com/TanicaBocicova) <sub>&#64;TanicaBocicova</sub> | **0** | 1 | <sub>moldova</sub> |
+| 769 | [Maxim Culicov](https://github.com/xammpi) <sub>&#64;xammpi</sub> | **0** | 1 | <sub>Moldova</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 9 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 10 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Chisinau | 131 | ████████ | #5 <a href="https://github.com/nickmessing">&#64;nickmessing</a> |
-| Chișinău | 31 | █▉ | #14 <a href="https://github.com/vova07">&#64;vova07</a> |
-| Tiraspol | 5 | ▎ | #9 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
-| Republica Moldova | 4 | ▎ | #7 <a href="https://github.com/mgutu">&#64;mgutu</a> |
-| Chisinau Moldova | 4 | ▎ | #22 <a href="https://github.com/Ernest96">&#64;Ernest96</a> |
-| Balti | 4 | ▎ | #100 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
-| Moldova Chisinau | 3 | ▏ | #13 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
+| Chisinau | 177 | ████████ | #5 <a href="https://github.com/nickmessing">&#64;nickmessing</a> |
+| Chișinău | 41 | █▉ | #14 <a href="https://github.com/vova07">&#64;vova07</a> |
+| Tiraspol | 9 | ▍ | #9 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
+| Moldova Chisinau | 6 | ▎ | #13 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
+| Balti | 5 | ▎ | #100 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
+| Republica Moldova | 4 | ▏ | #7 <a href="https://github.com/mgutu">&#64;mgutu</a> |
+| Chisinau Moldova | 4 | ▏ | #22 <a href="https://github.com/Ernest96">&#64;Ernest96</a> |
+| Bălți | 4 | ▏ | #361 <a href="https://github.com/Linkinex1">&#64;Linkinex1</a> |
 | Kishinev | 3 | ▏ | #28 <a href="https://github.com/chorny">&#64;chorny</a> |
 | Chişinău | 3 | ▏ | #143 <a href="https://github.com/MrCrowley21">&#64;MrCrowley21</a> |
 
@@ -1248,7 +1455,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 571 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 769 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

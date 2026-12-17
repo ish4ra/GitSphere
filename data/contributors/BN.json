@@ -5,7 +5,7 @@
 "country": {"code":"BN","name":"Brunei","slug":"brunei"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":350,"measuredAccounts":279,"measurementBacklog":71,"window":{"from":"2025-12-13T07:00:00Z","to":"2026-12-13T07:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":44,"terms":47,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":350,"measuredAccounts":287,"measurementBacklog":63,"window":{"from":"2025-12-13T07:00:00Z","to":"2026-12-13T07:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":44,"terms":47,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOD4wOhA","login":"chriswalker-afk","name":"Christopher Stephen Walker","url":"https://github.com/chriswalker-afk","avatarUrl":"https://avatars.githubusercontent.com/u/260836996?s=80&v=4","followers":0,"publicRepos":35,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":6710,"commits":5682,"pullRequests":989,"reviews":0,"issues":3,"repositories":35,"windowFrom":"2025-12-13T07:00:00Z","windowTo":"2026-12-13T07:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOBoVcSQ","login":"aresople","name":"Aresa Naif","url":"https://github.com/aresople","avatarUrl":"https://avatars.githubusercontent.com/u/109403209?s=80&v=4","followers":1,"publicRepos":3,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":4733,"commits":4733,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-06T10:00:00Z","windowTo":"2026-12-06T10:00:00Z","measuredOn":"2026-12-06"}},
@@ -107,8 +107,8 @@
   {"rank":98,"id":"U_kgDODTm9Xw","login":"hamizahz","name":"NoorhamizahZulkeflee","url":"https://github.com/hamizahz","avatarUrl":"https://avatars.githubusercontent.com/u/221887839?s=80&v=4","followers":0,"publicRepos":7,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-16T06:00:00Z","windowTo":"2026-12-16T06:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":99,"id":"U_kgDOBYLL9Q","login":"rahiminabdulamin","name":"Rahimin Amin","url":"https://github.com/rahiminabdulamin","avatarUrl":"https://avatars.githubusercontent.com/u/92457973?s=80&v=4","followers":0,"publicRepos":1,"location":"Brunei Darussalam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-16T07:00:00Z","windowTo":"2026-12-16T07:00:00Z","measuredOn":"2026-12-16"}}
 ],
-"contentHash": "4c09515c70a9fcff",
-"updatedAt": "2026-12-16T18:37:54.035Z",
+"contentHash": "533203387fafc466",
+"updatedAt": "2026-12-17T00:05:59.591Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-16T18:37:54.035Z"
+"generatedAt": "2026-12-17T00:05:59.591Z"
 }
