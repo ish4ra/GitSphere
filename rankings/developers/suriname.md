@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 267</sub> | <a href="../contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟡 92</sub></a> |
+| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 267</sub> | <a href="../contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟢 92</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh1vZ"><b>Shivam</b></a><br><sub>&#64;Sh1vZ</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">5</td>
-<td><sub>Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">77</td>
 <td><sub>Paramaribo, Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/Sh1vZ"><img src="https://avatars.githubusercontent.com/u/38445188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sh1vZ"><b>Shivam</b></a><br><sub>&#64;Sh1vZ</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">5</td>
+<td><sub>Suriname</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 236</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 243</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -849,7 +849,7 @@
 | 215 | [Paulo Tintaya](https://github.com/tintayadev) <sub>&#64;tintayadev</sub> | **17** | 133 | <sub>La Paz, Bolivia</sub> |
 | 216 | [Noemi Nahomy](https://github.com/NoemiNahomy) <sub>&#64;NoemiNahomy</sub> | **17** | 78 | <sub>Bolivia</sub> |
 | 217 | [Jose Chirinos](https://github.com/JoseChirinos) <sub>&#64;JoseChirinos</sub> | **17** | 73 | <sub>Bolivia</sub> |
-| 218 | [Andrés Chirinos](https://github.com/andres-chirinos) <sub>&#64;andres-chirinos</sub> | **17** | 67 | <sub>La Paz, Bolivia</sub> |
+| 218 | [Andrés Chirinos](https://github.com/andres-chirinos) <sub>&#64;andres-chirinos</sub> | **17** | 70 | <sub>La Paz, Bolivia</sub> |
 | 219 | [Evelyn Cusi Lopez](https://github.com/Lin777) <sub>&#64;Lin777</sub> | **17** | 66 | <sub>Cochabamba - Bolivia</sub> |
 | 220 | [Sergio Mercado](https://github.com/draquio) <sub>&#64;draquio</sub> | **17** | 56 | <sub>Bolivia</sub> |
 | 221 | [Toborochi](https://github.com/rp4ri) <sub>&#64;rp4ri</sub> | **17** | 54 | <sub>Bolivia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,677 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,684 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

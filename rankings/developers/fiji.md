@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/eastwardnew"><img src="https://avatars.githubusercontent.com/u/4640327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eastwardnew"><b>Eastward New</b></a><br><sub>&#64;eastwardnew</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">6</td>
-<td><sub>Nadi ,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/anav5704"><img src="https://avatars.githubusercontent.com/u/71007258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anav5704"><b>Anav Chand</b></a><br><sub>&#64;anav5704</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">119</td>
 <td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/eastwardnew"><img src="https://avatars.githubusercontent.com/u/4640327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eastwardnew"><b>Eastward New</b></a><br><sub>&#64;eastwardnew</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">6</td>
+<td><sub>Nadi ,Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1669,7 +1669,7 @@
 | 0588 | 498 | ████████ | #5 <a href="https://github.com/GeekTR">&#64;GeekTR</a> |
 | Suva | 77 | █▎ | #2 <a href="https://github.com/aryann-7">&#64;aryann-7</a> |
 | TianJin0588 | 22 | ▍ | #180 <a href="https://github.com/lemonylm">&#64;lemonylm</a> |
-| Nadi | 10 | ▏ | #3 <a href="https://github.com/eastwardnew">&#64;eastwardnew</a> |
+| Nadi | 10 | ▏ | #4 <a href="https://github.com/eastwardnew">&#64;eastwardnew</a> |
 | 0589 | 8 | ▏ | #109 <a href="https://github.com/MHao008">&#64;MHao008</a> |
 | Emelia Rest | 7 | ▏ | #54 <a href="https://github.com/luis1232005">&#64;luis1232005</a> |
 | Fiji Islands | 7 | ▏ | #63 <a href="https://github.com/zamceaser">&#64;zamceaser</a> |

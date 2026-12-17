@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavertMik"><b>Michael Bodnarchuk</b></a><br><sub>&#64;DavertMik</sub></td>
-<td align="right"><b>589</b></td>
-<td align="right">161</td>
-<td><sub>Kyiv, Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/serhiy-storchaka"><img src="https://avatars.githubusercontent.com/u/3659035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhiy-storchaka"><b>Serhiy Storchaka</b></a><br><sub>&#64;serhiy-storchaka</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">25</td>
 <td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavertMik"><b>Michael Bodnarchuk</b></a><br><sub>&#64;DavertMik</sub></td>
+<td align="right"><b>588</b></td>
+<td align="right">161</td>
+<td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/denji"><img src="https://avatars.githubusercontent.com/u/3759759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denji"><b>Denys Denysov</b></a><br><sub>&#64;denji</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">541</td>
 <td><sub>Kyiv, UA</sub></td>
 </tr>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
+<td align="right"><b>512</b></td>
+<td align="right">133</td>
+<td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/idvoretskyi"><img src="https://avatars.githubusercontent.com/u/118459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idvoretskyi"><b>Ihor Dvoretskyi</b></a><br><sub>&#64;idvoretskyi</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">209</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/frol"><img src="https://avatars.githubusercontent.com/u/304265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frol"><b>Vlad Frolov</b></a><br><sub>&#64;frol</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">302</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
-<td align="right"><b>509</b></td>
-<td align="right">133</td>
-<td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -535,16 +535,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web-padawan"><b>Serhii Kulykov</b></a><br><sub>&#64;web-padawan</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">108</td>
+<td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
+<td align="right"><b>496</b></td>
+<td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web-padawan"><b>Serhii Kulykov</b></a><br><sub>&#64;web-padawan</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">108</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>

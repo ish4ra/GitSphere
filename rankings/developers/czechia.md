@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,21 +242,21 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/dqbd"><img src="https://avatars.githubusercontent.com/u/1443449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dqbd"><b>David Duong</b></a><br><sub>&#64;dqbd</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>656</b></td>
 <td align="right">117</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/midorikocak"><img src="https://avatars.githubusercontent.com/u/545472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/midorikocak"><b>Midori Kocak</b></a><br><sub>&#64;midorikocak</sub></td>
-<td align="right"><b>644</b></td>
+<td align="right"><b>643</b></td>
 <td align="right">264</td>
 <td><sub>Prague</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Marvisak"><img src="https://avatars.githubusercontent.com/u/60314886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marvisak"><b>Marvis</b></a><br><sub>&#64;Marvisak</sub></td>
-<td align="right"><b>639</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">32</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/icebeam7"><img src="https://avatars.githubusercontent.com/u/6038239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icebeam7"><b>Luis Beltran</b></a><br><sub>&#64;icebeam7</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">553</td>
+<td align="right"><b>608</b></td>
+<td align="right">556</td>
 <td><sub>Zlin, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/frdel"><img src="https://avatars.githubusercontent.com/u/38891707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frdel"><b>Jan Tomášek</b></a><br><sub>&#64;frdel</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>583</b></td>
 <td align="right">2</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/dwelle"><img src="https://avatars.githubusercontent.com/u/5153846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwelle"><b>David Luzar</b></a><br><sub>&#64;dwelle</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">79</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/filiptronicek"><img src="https://avatars.githubusercontent.com/u/29888641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filiptronicek"><b>Filip Troníček</b></a><br><sub>&#64;filiptronicek</sub></td>
-<td align="right"><b>493</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">204</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/minexew"><img src="https://avatars.githubusercontent.com/u/1880105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minexew"><b>Minexew</b></a><br><sub>&#64;minexew</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">64</td>
-<td><sub>Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/dvorka"><img src="https://avatars.githubusercontent.com/u/2090143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvorka"><b>Martin Dvorak</b></a><br><sub>&#64;dvorka</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">62</td>
 <td><sub>Prague, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/minexew"><img src="https://avatars.githubusercontent.com/u/1880105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minexew"><b>Minexew</b></a><br><sub>&#64;minexew</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">64</td>
+<td><sub>Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

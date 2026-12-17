@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 306</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 90</sub></a> |
+| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 306</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 88</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/CalCloudSolutions"><img src="https://avatars.githubusercontent.com/u/77448142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CalCloudSolutions"><b>Cal</b></a><br><sub>&#64;CalCloudSolutions</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">10</td>
+<td><sub>Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/saikiran-gajjala"><img src="https://avatars.githubusercontent.com/u/42810716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saikiran-gajjala"><b>Sai Kiran Gajjala</b></a><br><sub>&#64;saikiran-gajjala</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Shonari"><img src="https://avatars.githubusercontent.com/u/8069528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shonari"><b>Shonari</b></a><br><sub>&#64;Shonari</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/tiagovaccari"><img src="https://avatars.githubusercontent.com/u/16966616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagovaccari"><b>Tiago Vaccari</b></a><br><sub>&#64;tiagovaccari</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>West Bay, Cayman Islands</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Fidel Aziberi](https://github.com/faziberi) <sub>&#64;faziberi</sub> | **1** | 7 | <sub>Cayman Islands</sub> |
-| 102 | [Jaycee Welcome](https://github.com/jayceeariw) <sub>&#64;jayceeariw</sub> | **1** | 7 | <sub>Cayman Islands</sub> |
-| 103 | [Wade Jackson](https://github.com/SynSlayer) <sub>&#64;SynSlayer</sub> | **1** | 7 | <sub>Cayman Islands</sub> |
-| 104 | [Cal](https://github.com/CalCloudSolutions) <sub>&#64;CalCloudSolutions</sub> | **1** | 6 | <sub>Cayman Islands</sub> |
+| 101 | [Tiago Vaccari](https://github.com/tiagovaccari) <sub>&#64;tiagovaccari</sub> | **1** | 8 | <sub>West Bay, Cayman Islands</sub> |
+| 102 | [Fidel Aziberi](https://github.com/faziberi) <sub>&#64;faziberi</sub> | **1** | 7 | <sub>Cayman Islands</sub> |
+| 103 | [Jaycee Welcome](https://github.com/jayceeariw) <sub>&#64;jayceeariw</sub> | **1** | 7 | <sub>Cayman Islands</sub> |
+| 104 | [Wade Jackson](https://github.com/SynSlayer) <sub>&#64;SynSlayer</sub> | **1** | 7 | <sub>Cayman Islands</sub> |
 | 105 | [Jerome Bailey](https://github.com/jeromebailey) <sub>&#64;jeromebailey</sub> | **1** | 6 | <sub>Cayman Islands</sub> |
 | 106 | [Randall Coston](https://github.com/rcoston) <sub>&#64;rcoston</sub> | **1** | 5 | <sub>Cayman Islands</sub> |
 | 107 | [wangce](https://github.com/wangce123) <sub>&#64;wangce123</sub> | **1** | 3 | <sub>8260 ,Onie Rue ,South Norbert ,…</sub> |

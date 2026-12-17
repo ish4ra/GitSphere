@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 815</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 815</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,7 +754,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
-- **Location discovery:** term 2 of 46 in round 1.
+- **Location discovery:** term 4 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

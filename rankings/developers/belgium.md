@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/MartijnCuppens"><img src="https://avatars.githubusercontent.com/u/11559216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartijnCuppens"><b>Martijn Cuppens</b></a><br><sub>&#64;MartijnCuppens</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>576</b></td>
 <td align="right">65</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/lynn"><img src="https://avatars.githubusercontent.com/u/16232127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynn"><b>Lynn</b></a><br><sub>&#64;lynn</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">188</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/AlexVanderbist"><img src="https://avatars.githubusercontent.com/u/6287961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexVanderbist"><b>Alex Vanderbist</b></a><br><sub>&#64;AlexVanderbist</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">83</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/probberechts"><img src="https://avatars.githubusercontent.com/u/2175271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/probberechts"><b>Pieter Robberechts</b></a><br><sub>&#64;probberechts</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">17</td>
 <td><sub>Leuven, Belgium</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/nomisRev"><img src="https://avatars.githubusercontent.com/u/12424668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomisRev"><b>Simon Vergauwen</b></a><br><sub>&#64;nomisRev</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">133</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,781 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 1,813 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

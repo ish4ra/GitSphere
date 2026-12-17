@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa</sub></td>
-<td align="right"><b>634</b></td>
-<td align="right">368</td>
+<td align="right"><b>633</b></td>
+<td align="right">369</td>
 <td><sub>California, US</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/WindySha"><img src="https://avatars.githubusercontent.com/u/5637479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindySha"><b>Windy</b></a><br><sub>&#64;WindySha</sub></td>
 <td align="right"><b>599</b></td>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><sub>US，San Jose</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/calio"><img src="https://avatars.githubusercontent.com/u/233995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calio"><b>Jiale Zhi</b></a><br><sub>&#64;calio</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">76</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>

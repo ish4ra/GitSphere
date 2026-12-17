@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/exentrich"><img src="https://avatars.githubusercontent.com/u/1203812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exentrich"><b>Rustem Mussabekov</b></a><br><sub>&#64;exentrich</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">21</td>
 <td><sub>Astana</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/andreikhromushin"><img src="https://avatars.githubusercontent.com/u/101836717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreikhromushin"><b>Andrei Khromushin</b></a><br><sub>&#64;andreikhromushin</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">4</td>
 <td><sub>Kazakhstan, Astana</sub></td>
 </tr>

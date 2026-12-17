@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sghr-sdqi"><img src="https://avatars.githubusercontent.com/u/345816476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sghr-sdqi"><b>Saghar Sadeqi</b></a><br><sub>&#64;sghr-sdqi</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">4</td>
 <td><sub>Afghanistan-Herat</sub></td>
 </tr>
@@ -1321,7 +1321,7 @@
 | 671 | [Abdulahmad](https://github.com/Abdulahmad-Matin) <sub>&#64;Abdulahmad-Matin</sub> | **5** | 36 | <sub>herat/afghanistan</sub> |
 | 672 | [Khalid Rahman Hanify](https://github.com/khalidrahmanhanify) <sub>&#64;khalidrahmanhanify</sub> | **5** | 36 | <sub>Afghanistan</sub> |
 | 673 | [Murtaza](https://github.com/MurtazaHoshmand) <sub>&#64;MurtazaHoshmand</sub> | **5** | 36 | <sub>Afghanistan</sub> |
-| 674 | [Samir Danial Bayat](https://github.com/SamirDanial) <sub>&#64;SamirDanial</sub> | **5** | 36 | <sub>Afghanistan</sub> |
+| 674 | [Samir Danial Bayat](https://github.com/SamirDanial) <sub>&#64;SamirDanial</sub> | **5** | 35 | <sub>Afghanistan</sub> |
 | 675 | [Sayed Mustafa](https://github.com/sayed-mustafa-hussaini) <sub>&#64;sayed-mustafa-hussaini</sub> | **5** | 35 | <sub>Kabul, Afghanistan</sub> |
 | 676 | [Noorullah Qayoumi](https://github.com/nooriallah) <sub>&#64;nooriallah</sub> | **5** | 34 | <sub>Kabul, Afghanistan</sub> |
 | 677 | [Sohrab Malikzada](https://github.com/Sohrab-Malikzada) <sub>&#64;Sohrab-Malikzada</sub> | **5** | 34 | <sub>Kabul , Afghanistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,526 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,551 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 275</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tyiannak"><img src="https://avatars.githubusercontent.com/u/7922864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyiannak"><b>Theodoros Giannakopoulos</b></a><br><sub>&#64;tyiannak</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">35</td>
+<td align="right"><b>628</b></td>
+<td align="right">36</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/dkapt"><img src="https://avatars.githubusercontent.com/u/126360859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkapt"><b>Dimitrios Kapetanios</b></a><br><sub>&#64;dkapt</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">10</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -228,30 +228,30 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">217</td>
 <td><sub>Kalymnos, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandarini"><b>Katerina Skroumpelou</b></a><br><sub>&#64;mandarini</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">410</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/7uture"><img src="https://avatars.githubusercontent.com/u/187107836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7uture"><b>seven</b></a><br><sub>&#64;7uture</sub></td>
-<td align="right"><b>546</b></td>
-<td align="right">1</td>
-<td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/edisleka"><img src="https://avatars.githubusercontent.com/u/88153881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edisleka"><b>Edis Leka</b></a><br><sub>&#64;edisleka</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">42</td>
 <td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/7uture"><img src="https://avatars.githubusercontent.com/u/187107836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7uture"><b>seven</b></a><br><sub>&#64;7uture</sub></td>
+<td align="right"><b>542</b></td>
+<td align="right">1</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/dimikara"><img src="https://avatars.githubusercontent.com/u/8607482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimikara"><b>Dimitra Karamperi</b></a><br><sub>&#64;dimikara</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">156</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/GeorgeGkolfis"><img src="https://avatars.githubusercontent.com/u/169752219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeorgeGkolfis"><b>George Gkolfis</b></a><br><sub>&#64;GeorgeGkolfis</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">5</td>
 <td><sub>Patras, GR</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/iridakos"><img src="https://avatars.githubusercontent.com/u/9477868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iridakos"><b>Lazarus Lazaridis</b></a><br><sub>&#64;iridakos</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">31</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 135</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/aenerv7"><img src="https://avatars.githubusercontent.com/u/4949197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aenerv7"><b>AENERV7</b></a><br><sub>&#64;aenerv7</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Granada, Moon</sub></td>
 </tr>
 <tr>
@@ -771,17 +771,17 @@
 | 137 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **17** | 9 | <sub>Granada</sub> |
 | 138 | [Sergio Fernández](https://github.com/sergioffdez) <sub>&#64;sergioffdez</sub> | **17** | 8 | <sub>Granada</sub> |
 | 139 | [Javier Cantón](https://github.com/javicanton) <sub>&#64;javicanton</sub> | **16** | 66 | <sub>Granada</sub> |
-| 140 | [Victor Ramón](https://github.com/victormrch) <sub>&#64;victormrch</sub> | **16** | 28 | <sub>Granada</sub> |
-| 141 | [Ángel Oreste](https://github.com/alpargatagazer) <sub>&#64;alpargatagazer</sub> | **16** | 16 | <sub>Granada</sub> |
-| 142 | [Javier Bueno López](https://github.com/JaviBL8) <sub>&#64;JaviBL8</sub> | **16** | 16 | <sub>Granada</sub> |
-| 143 | [Pablo Torres](https://github.com/pablotr9) <sub>&#64;pablotr9</sub> | **16** | 16 | <sub>Granada</sub> |
-| 144 | [Daniel Barranquero](https://github.com/danibarranqueroo) <sub>&#64;danibarranqueroo</sub> | **16** | 13 | <sub>Granada</sub> |
-| 145 | [Luis Suárez](https://github.com/LuisSuall) <sub>&#64;LuisSuall</sub> | **16** | 13 | <sub>Granada</sub> |
-| 146 | [Luis Alvarez Lopez](https://github.com/luis30n) <sub>&#64;luis30n</sub> | **16** | 10 | <sub>Granada</sub> |
-| 147 | [Javier Rodriguez Martin](https://github.com/javierrodriguezmartin) <sub>&#64;javierrodriguezmartin</sub> | **16** | 6 | <sub>Granada</sub> |
-| 148 | [Antonio Revelles](https://github.com/antoniorev) <sub>&#64;antoniorev</sub> | **16** | 5 | <sub>Granada</sub> |
-| 149 | [Gabriel Jiménez Perera](https://github.com/GabriJP) <sub>&#64;GabriJP</sub> | **15** | 66 | <sub>Granada</sub> |
-| 150 | [Carlos Morales Aguilera](https://github.com/Carlosma7) <sub>&#64;Carlosma7</sub> | **15** | 38 | <sub>Granada</sub> |
+| 140 | [Ángel Oreste](https://github.com/alpargatagazer) <sub>&#64;alpargatagazer</sub> | **16** | 16 | <sub>Granada</sub> |
+| 141 | [Javier Bueno López](https://github.com/JaviBL8) <sub>&#64;JaviBL8</sub> | **16** | 16 | <sub>Granada</sub> |
+| 142 | [Pablo Torres](https://github.com/pablotr9) <sub>&#64;pablotr9</sub> | **16** | 16 | <sub>Granada</sub> |
+| 143 | [Daniel Barranquero](https://github.com/danibarranqueroo) <sub>&#64;danibarranqueroo</sub> | **16** | 13 | <sub>Granada</sub> |
+| 144 | [Luis Suárez](https://github.com/LuisSuall) <sub>&#64;LuisSuall</sub> | **16** | 13 | <sub>Granada</sub> |
+| 145 | [Luis Alvarez Lopez](https://github.com/luis30n) <sub>&#64;luis30n</sub> | **16** | 10 | <sub>Granada</sub> |
+| 146 | [Javier Rodriguez Martin](https://github.com/javierrodriguezmartin) <sub>&#64;javierrodriguezmartin</sub> | **16** | 6 | <sub>Granada</sub> |
+| 147 | [Antonio Revelles](https://github.com/antoniorev) <sub>&#64;antoniorev</sub> | **16** | 5 | <sub>Granada</sub> |
+| 148 | [Gabriel Jiménez Perera](https://github.com/GabriJP) <sub>&#64;GabriJP</sub> | **15** | 66 | <sub>Granada</sub> |
+| 149 | [Carlos Morales Aguilera](https://github.com/Carlosma7) <sub>&#64;Carlosma7</sub> | **15** | 38 | <sub>Granada</sub> |
+| 150 | [Victor Ramón](https://github.com/victormrch) <sub>&#64;victormrch</sub> | **15** | 28 | <sub>Granada</sub> |
 | 151 | [Kudry](https://github.com/KudryX2) <sub>&#64;KudryX2</sub> | **15** | 17 | <sub>Granada</sub> |
 | 152 | [Raúl Sánchez](https://github.com/raulsf6) <sub>&#64;raulsf6</sub> | **15** | 17 | <sub>Granada</sub> |
 | 153 | [Alejandro de la Plata Ramos](https://github.com/Superkorlas) <sub>&#64;Superkorlas</sub> | **15** | 15 | <sub>Granada</sub> |

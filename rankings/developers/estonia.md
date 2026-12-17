@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 261</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">50</td>
 <td><sub>tallinn</sub></td>
 </tr>
@@ -856,12 +856,12 @@
 | 222 | [Eugene Mirotin](https://github.com/emirotin) <sub>&#64;emirotin</sub> | **52** | 147 | <sub>Tallinn</sub> |
 | 223 | [fouche](https://github.com/tetrapharmakon) <sub>&#64;tetrapharmakon</sub> | **52** | 102 | <sub>Tallinn, Estonia</sub> |
 | 224 | [markuskont](https://github.com/markuskont) <sub>&#64;markuskont</sub> | **52** | 83 | <sub>Estonia</sub> |
-| 225 | [Tarmo](https://github.com/tarmo888) <sub>&#64;tarmo888</sub> | **52** | 72 | <sub>Tallinn, Estonia</sub> |
-| 226 | [Roman Ismagilov](https://github.com/Pomis) <sub>&#64;Pomis</sub> | **52** | 68 | <sub>Tallinn, Estonia</sub> |
-| 227 | [anthony lio](https://github.com/antlio) <sub>&#64;antlio</sub> | **52** | 51 | <sub>tallinn, estonia</sub> |
-| 228 | [Wolfgang Jeltsch](https://github.com/jeltsch) <sub>&#64;jeltsch</sub> | **52** | 33 | <sub>Tallinn, Estonia</sub> |
-| 229 | [Hans Pokmann](https://github.com/hbokmann) <sub>&#64;hbokmann</sub> | **52** | 9 | <sub>Tallinn, Estonia</sub> |
-| 230 | [maksimdrachov](https://github.com/maksimdrachov) <sub>&#64;maksimdrachov</sub> | **51** | 90 | <sub>Estonia</sub> |
+| 225 | [Roman Ismagilov](https://github.com/Pomis) <sub>&#64;Pomis</sub> | **52** | 68 | <sub>Tallinn, Estonia</sub> |
+| 226 | [anthony lio](https://github.com/antlio) <sub>&#64;antlio</sub> | **52** | 51 | <sub>tallinn, estonia</sub> |
+| 227 | [Wolfgang Jeltsch](https://github.com/jeltsch) <sub>&#64;jeltsch</sub> | **52** | 33 | <sub>Tallinn, Estonia</sub> |
+| 228 | [Hans Pokmann](https://github.com/hbokmann) <sub>&#64;hbokmann</sub> | **52** | 9 | <sub>Tallinn, Estonia</sub> |
+| 229 | [maksimdrachov](https://github.com/maksimdrachov) <sub>&#64;maksimdrachov</sub> | **51** | 90 | <sub>Estonia</sub> |
+| 230 | [Tarmo](https://github.com/tarmo888) <sub>&#64;tarmo888</sub> | **51** | 72 | <sub>Tallinn, Estonia</sub> |
 | 231 | [BatteredBunny](https://github.com/BatteredBunny) <sub>&#64;BatteredBunny</sub> | **51** | 62 | <sub>Tallinn, Estonia</sub> |
 | 232 | [Mihhail Maslakov](https://github.com/ionoy) <sub>&#64;ionoy</sub> | **51** | 25 | <sub>Estonia</sub> |
 | 233 | [Kewei Shang](https://github.com/keweishang) <sub>&#64;keweishang</sub> | **51** | 25 | <sub>Tallinn, Estonia</sub> |
@@ -1081,7 +1081,7 @@
 | 439 | [Swain](https://github.com/iamswain25) <sub>&#64;iamswain25</sub> | **28** | 0 | <sub>tallinn</sub> |
 | 440 | [Mikhail S.](https://github.com/MikSDigital) <sub>&#64;MikSDigital</sub> | **27** | 323 | <sub>Tallinn, Estonia</sub> |
 | 441 | [Tonis](https://github.com/tonis2) <sub>&#64;tonis2</sub> | **27** | 83 | <sub>Estonia</sub> |
-| 442 | [Fikri Sundayana](https://github.com/harkce) <sub>&#64;harkce</sub> | **27** | 74 | <sub>Estonia</sub> |
+| 442 | [Fikri Sundayana](https://github.com/harkce) <sub>&#64;harkce</sub> | **27** | 75 | <sub>Estonia</sub> |
 | 443 | [Gustavo Magnago](https://github.com/gusmagnago) <sub>&#64;gusmagnago</sub> | **27** | 61 | <sub>Tallinn, Harjumaa, Estonia</sub> |
 | 444 | [Jevgeni Kiski](https://github.com/yozik04) <sub>&#64;yozik04</sub> | **27** | 61 | <sub>Tallinn, Estonia</sub> |
 | 445 | [Olena Stoliarova](https://github.com/olena-stoliarova) <sub>&#64;olena-stoliarova</sub> | **27** | 59 | <sub>Tallinn, Estonia</sub> |

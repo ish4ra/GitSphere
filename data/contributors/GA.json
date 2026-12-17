@@ -5,7 +5,7 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":361,"measuredAccounts":301,"measurementBacklog":60,"window":{"from":"2025-12-13T21:00:00Z","to":"2026-12-13T21:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":45,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":361,"measuredAccounts":309,"measurementBacklog":52,"window":{"from":"2025-12-13T21:00:00Z","to":"2026-12-13T21:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":45,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCqK5kw","login":"Ggboykxz","name":"Mr. ROBOT","url":"https://github.com/Ggboykxz","avatarUrl":"https://avatars.githubusercontent.com/u/178436499?s=80&v=4","followers":30,"publicRepos":62,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14","contributions":{"public":4643,"commits":2926,"pullRequests":1470,"reviews":23,"issues":54,"repositories":60,"windowFrom":"2025-12-13T21:00:00Z","windowTo":"2026-12-13T21:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOCTdYhA","login":"Kezayi","name":"Michel NGWA AYI","url":"https://github.com/Kezayi","avatarUrl":"https://avatars.githubusercontent.com/u/154622084?s=80&v=4","followers":2,"publicRepos":3,"location":"Akanda - Libreville - Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12","contributions":{"public":1139,"commits":1135,"pullRequests":0,"reviews":0,"issues":1,"repositories":3,"windowFrom":"2025-12-10T03:00:00Z","windowTo":"2026-12-10T03:00:00Z","measuredOn":"2026-12-10"}},
@@ -161,8 +161,8 @@
   {"rank":152,"id":"MDQ6VXNlcjYwNTY4MTAz","login":"makecrepin","name":"Masongo keka crepin","url":"https://github.com/makecrepin","avatarUrl":"https://avatars.githubusercontent.com/u/60568103?s=80&v=4","followers":0,"publicRepos":1,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T00:00:00Z","windowTo":"2026-12-17T00:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":153,"id":"U_kgDODDs1tA","login":"Sevan1110","name":"Sevan Kedesh IKISSA PENDY","url":"https://github.com/Sevan1110","avatarUrl":"https://avatars.githubusercontent.com/u/205206964?s=80&v=4","followers":0,"publicRepos":3,"location":"Libreville, GABON","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-12T18:00:00Z","windowTo":"2026-12-12T18:00:00Z","measuredOn":"2026-12-12"}}
 ],
-"contentHash": "edb75cb1d37822f8",
-"updatedAt": "2026-12-17T08:31:17.594Z",
+"contentHash": "b0589e9115eebda6",
+"updatedAt": "2026-12-17T09:10:53.337Z",
 "verifiedOn": "2026-12-03",
-"generatedAt": "2026-12-17T08:31:17.594Z"
+"generatedAt": "2026-12-17T09:10:53.337Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -900,7 +900,7 @@
 | 258 | [Andrej Grlica](https://github.com/grlicaa) <sub>&#64;grlicaa</sub> | **30** | 7 | <sub>Slovenia</sub> |
 | 259 | [bborja](https://github.com/bborja) <sub>&#64;bborja</sub> | **30** | 5 | <sub>Ljubljana, Slovenia</sub> |
 | 260 | [Janoš Vidali](https://github.com/jaanos) <sub>&#64;jaanos</sub> | **29** | 126 | <sub>Ljubljana, Slovenia</sub> |
-| 261 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **29** | 59 | <sub>Slovenia</sub> |
+| 261 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **29** | 60 | <sub>Slovenia</sub> |
 | 262 | [Matija Šuklje](https://github.com/silverhook) <sub>&#64;silverhook</sub> | **29** | 47 | <sub>Ljubljana, Slovenia, EU</sub> |
 | 263 | [Luka Napotnik](https://github.com/napsy) <sub>&#64;napsy</sub> | **29** | 46 | <sub>Ljubljana, Slovenia</sub> |
 | 264 | [Samo Prelog](https://github.com/m0sa) <sub>&#64;m0sa</sub> | **29** | 39 | <sub>Maribor, Slovenia</sub> |

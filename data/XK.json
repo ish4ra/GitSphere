@@ -5,7 +5,7 @@
 "country": {"code":"XK","name":"Kosovo","slug":"kosovo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":13,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":54,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":13,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":54,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODMwODY3OTY=","name":"awesome-list-rpc-nodes-providers","nameWithOwner":"arddluma/awesome-list-rpc-nodes-providers","url":"https://github.com/arddluma/awesome-list-rpc-nodes-providers","description":"A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche, KuCoin, Fuse, Harmony, Tezos, IoTeX, Arb…","stars":918,"forks":248,"primaryLanguage":null,"license":null,"createdAt":"2021-07-05T09:33:49Z","pushedAt":"2025-08-28T14:42:04Z","archived":false,"owner":{"login":"arddluma","name":"AArdian","type":"User","url":"https://github.com/arddluma","location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDQwNjk2NzU=","name":"kit","nameWithOwner":"kujtimiihoxha/kit","url":"https://github.com/kujtimiihoxha/kit","description":"GoKit CLI","stars":724,"forks":155,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2017-09-19T12:04:52Z","pushedAt":"2025-12-05T02:29:56Z","archived":false,"owner":{"login":"kujtimiihoxha","name":"Kujtim Hoxha","type":"User","url":"https://github.com/kujtimiihoxha","location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOM8aJdQ","name":"bad_apple","nameWithOwner":"EmirXK/bad_apple","url":"https://github.com/EmirXK/bad_apple","description":"Bad Apple but it's rendered in ASCII","stars":13,"forks":2,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2024-10-06T23:03:03Z","pushedAt":"2024-10-08T14:54:40Z","archived":false,"owner":{"login":"EmirXK","name":"Emir Binçe","type":"User","url":"https://github.com/EmirXK","location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNjU2MTgxMTg=","name":"SOLID-Wash-Tunnel","nameWithOwner":"ledjon-behluli/SOLID-Wash-Tunnel","url":"https://github.com/ledjon-behluli/SOLID-Wash-Tunnel","description":"Educational programming series on how to model an automatic wash tunnel with SOLID principles & various design patterns.","stars":13,"forks":0,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2021-05-08T21:54:51Z","pushedAt":"2023-01-29T14:42:28Z","archived":false,"owner":{"login":"ledjon-behluli","name":"Ledjon Behluli","type":"User","url":"https://github.com/ledjon-behluli","location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "b70d843e626a73a6",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "18e638d624f7950a",
+"updatedAt": "2026-12-17T09:10:53.337Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T09:10:53.337Z"
 }

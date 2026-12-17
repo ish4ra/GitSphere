@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 204</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 211</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/laimonas2g"><img src="https://avatars.githubusercontent.com/u/210674735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laimonas2g"><b>Laimonas</b></a><br><sub>&#64;laimonas2g</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">8</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
@@ -1286,7 +1286,7 @@
 | 636 | [Simonas](https://github.com/stsimonas) <sub>&#64;stsimonas</sub> | **14** | 1 | <sub>Lithuania</sub> |
 | 637 | [Ana Višnevskaja](https://github.com/anavisnia) <sub>&#64;anavisnia</sub> | **13** | 84 | <sub>Vilnius, Lithuania</sub> |
 | 638 | [Rytis Grincevičius](https://github.com/grinry) <sub>&#64;grinry</sub> | **13** | 66 | <sub>Vilnius, Lithuania</sub> |
-| 639 | [Kyryl Lebedenko](https://github.com/Swanchick) <sub>&#64;Swanchick</sub> | **13** | 60 | <sub>Vilnius, Lithuania</sub> |
+| 639 | [Kyryl Lebedenko](https://github.com/Swanchick) <sub>&#64;Swanchick</sub> | **13** | 61 | <sub>Vilnius, Lithuania</sub> |
 | 640 | [Matas Mažeika](https://github.com/matasmazeikaa) <sub>&#64;matasmazeikaa</sub> | **13** | 58 | <sub>Lithuania</sub> |
 | 641 | [Aurelijus Banelis](https://github.com/aurelijusb) <sub>&#64;aurelijusb</sub> | **13** | 51 | <sub>Lithuania</sub> |
 | 642 | [Audrius Karabanovas](https://github.com/shivas) <sub>&#64;shivas</sub> | **13** | 51 | <sub>Vilnius, Lithuania</sub> |

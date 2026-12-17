@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 123</sub> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 125</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>123</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>125</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–123
+### Ranks 101–125
 
 <details>
-<summary><b>Ranks 101–123</b></summary>
+<summary><b>Ranks 101–125</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -956,7 +956,9 @@
 | 120 | [CDAL-GC](https://github.com/CDAL-GC) <sub>&#64;CDAL-GC</sub> | **1** | 0 | 0 | 0 | 0 |
 | 121 | [Jack Christian](https://github.com/chrisjac1) <sub>&#64;chrisjac1</sub> | **1** | 0 | 0 | 0 | 0 |
 | 122 | [Bryan&#64;Danucore](https://github.com/DanucoreBryan) <sub>&#64;DanucoreBryan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
+| 123 | [Dr. Ram Aesthetic](https://github.com/drramaesthetics) <sub>&#64;drramaesthetics</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Leonardo Garcia](https://github.com/garcileo-flutterint) <sub>&#64;garcileo-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1020,7 +1022,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 290 of 364 discovered developers (74 awaiting measurement).
+- **Measured:** 298 of 364 discovered developers (66 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

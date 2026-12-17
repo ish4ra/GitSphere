@@ -5,7 +5,7 @@
 "country": {"code":"BF","name":"Burkina Faso","slug":"burkina-faso"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":42,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":45,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MTU3ODI2","name":"Jumper","nameWithOwner":"Yonaba/Jumper","url":"https://github.com/Yonaba/Jumper","description":"Fast, lightweight and easy-to-use pathfinding library for grid-based games","stars":655,"forks":129,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-10-10T13:34:13Z","pushedAt":"2022-10-21T09:02:33Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1MTYzMTgw","name":"Moses","nameWithOwner":"Yonaba/Moses","url":"https://github.com/Yonaba/Moses","description":"Utility library for functional programming in Lua","stars":653,"forks":103,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2012-07-24T08:42:19Z","pushedAt":"2019-12-18T02:39:18Z","archived":false,"owner":{"login":"Yonaba","name":"Roland","type":"User","url":"https://github.com/Yonaba","location":"Ouagadougou (Burkina Faso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLw0FXA","name":"intellia","nameWithOwner":"faso-dev/intellia","url":"https://github.com/faso-dev/intellia","description":"This is small project of AI CHAT bot that uses Mistral AI under the hood to help users to improve theirs skills in Angular","stars":3,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-04-20T11:46:19Z","pushedAt":"2024-04-20T13:19:32Z","archived":false,"owner":{"login":"faso-dev","name":"Clovis S.J Onadja","type":"User","url":"https://github.com/faso-dev","location":"Burkina-Faso,Ouagadougou","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNzQ4NjU5Njc=","name":"IT2-Librairies-PHP","nameWithOwner":"faso-dev/IT2-Librairies-PHP","url":"https://github.com/faso-dev/IT2-Librairies-PHP","description":"Une petite librairie en PHP pour vous aider à mettre en place un site web qui nécessite une mise en place de session, de validation de formulaire, de redirecti…","stars":3,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2019-03-10T18:46:49Z","pushedAt":"2019-03-10T19:38:10Z","archived":false,"owner":{"login":"faso-dev","name":"Clovis S.J Onadja","type":"User","url":"https://github.com/faso-dev","location":"Burkina-Faso,Ouagadougou","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "c9fb5f27755011de",
-"updatedAt": "2026-12-17T07:10:43.160Z",
+"contentHash": "bbf8fddfe9a4f960",
+"updatedAt": "2026-12-17T09:10:53.337Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-17T07:10:43.160Z"
+"generatedAt": "2026-12-17T09:10:53.337Z"
 }

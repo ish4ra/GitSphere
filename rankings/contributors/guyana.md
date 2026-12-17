@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314 · 116 followers</sub></td>
+<td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314 · 115 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/zer0bytz"><img src="https://avatars.githubusercontent.com/u/37600794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zer0bytz"><b>Nash Ragoobeer</b></a><br><sub>&#64;zer0bytz · 2 followers</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/Aether686"><img src="https://avatars.githubusercontent.com/u/171593821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aether686"><b>Joshua Edwards</b></a><br><sub>&#64;Aether686 · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/racMart00"><img src="https://avatars.githubusercontent.com/u/106419521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/racMart00"><b>Rafael A. Castillo Martínez</b></a><br><sub>&#64;racMart00 · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -502,22 +511,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Meltingman-melting3d"><img src="https://avatars.githubusercontent.com/u/279543544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meltingman-melting3d"><b>Meltingman-melting3d</b></a><br><sub>&#64;Meltingman-melting3d · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/zer0bytz"><img src="https://avatars.githubusercontent.com/u/37600794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zer0bytz"><b>Nash Ragoobeer</b></a><br><sub>&#64;zer0bytz · 2 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -530,6 +530,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog · 137 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Teknetic"><img src="https://avatars.githubusercontent.com/u/135681189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teknetic"><b>Rawle Felix</b></a><br><sub>&#64;Teknetic · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/KeenanV-0"><img src="https://avatars.githubusercontent.com/u/319991380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeenanV-0"><b>Keenan Veerasammy</b></a><br><sub>&#64;KeenanV-0 · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
@@ -547,19 +556,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/tcarterglsc"><img src="https://avatars.githubusercontent.com/u/175877063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcarterglsc"><b>Triston Carter</b></a><br><sub>&#64;tcarterglsc · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog · 136 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -983,7 +983,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ken Andrew Taylor](https://github.com/ktappdev) <sub>&#64;ktappdev</sub> | **15** | #1 |
-| 🥈 | [Nash Ragoobeer](https://github.com/zer0bytz) <sub>&#64;zer0bytz</sub> | **9** | #55 |
+| 🥈 | [Nash Ragoobeer](https://github.com/zer0bytz) <sub>&#64;zer0bytz</sub> | **10** | #52 |
 | 🥉 | [AkAttack](https://github.com/AkAttack) <sub>&#64;AkAttack</sub> | **5** | #72 |
 | 4 | [LUCKY](https://github.com/LUCKYS1NGHH) <sub>&#64;LUCKYS1NGHH</sub> | **4** | #3 |
 | 5 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **4** | #9 |

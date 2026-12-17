@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:49:42.887Z",
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Bosnia & Herzegovina","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T06:00:41.758Z","stats":{"pages":5}},
+"termIndex": 1,
+"specIndex": 0,
+"active": {"term":"Bosnia","kind":"users","queue":[{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T08:51:35.300Z","stats":{"splits":1,"leaves":1,"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":74,"accounts":2501},
-"updatedAt": "2026-12-17T06:00:41.758Z"
+"stats": {"requests":108,"pages":79,"accounts":2685},
+"updatedAt": "2026-12-17T08:51:35.300Z"
 }

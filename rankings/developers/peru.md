@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">24</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/goandreus"><img src="https://avatars.githubusercontent.com/u/24356603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goandreus"><b>Andres Chavez</b></a><br><sub>&#64;goandreus</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">157</td>
 <td><sub>Lima - Peru</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
-<td align="right"><b>501</b></td>
-<td align="right">14</td>
-<td><sub>Apurímac, Perú</sub></td>
+<td><a href="https://github.com/MagnoEfren"><img src="https://avatars.githubusercontent.com/u/58579707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagnoEfren"><b>Magno Efren</b></a><br><sub>&#64;MagnoEfren</sub></td>
+<td align="right"><b>499</b></td>
+<td align="right">41</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/MagnoEfren"><img src="https://avatars.githubusercontent.com/u/58579707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagnoEfren"><b>Magno Efren</b></a><br><sub>&#64;MagnoEfren</sub></td>
-<td align="right"><b>500</b></td>
-<td align="right">41</td>
-<td><sub>Perú</sub></td>
+<td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
+<td align="right"><b>498</b></td>
+<td align="right">14</td>
+<td><sub>Apurímac, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 268</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 276</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/RexanWONG"><img src="https://avatars.githubusercontent.com/u/96183717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RexanWONG"><b>Rexan Wong</b></a><br><sub>&#64;RexanWONG</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">49</td>
 <td><sub>San Francisco &amp; Hong Kong</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/DarkLight1337"><img src="https://avatars.githubusercontent.com/u/44970335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkLight1337"><b>Cyrus Leung</b></a><br><sub>&#64;DarkLight1337</sub></td>
-<td align="right"><b>561</b></td>
+<td align="right"><b>562</b></td>
 <td align="right">13</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -424,15 +424,15 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/warren618"><img src="https://avatars.githubusercontent.com/u/127300695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/warren618"><b>Haozhe Wu</b></a><br><sub>&#64;warren618</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>502</b></td>
 <td align="right">27</td>
 <td><sub>HONG KONG</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/ssghost"><img src="https://avatars.githubusercontent.com/u/6882971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssghost"><b>Stardustclub</b></a><br><sub>&#64;ssghost</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">2,380</td>
+<td align="right"><b>497</b></td>
+<td align="right">2,381</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -1022,10 +1022,10 @@
 | 380 | [Cao Yuhang](https://github.com/yhcao6) <sub>&#64;yhcao6</sub> | **115** | 10 | <sub>Hong Kong</sub> |
 | 381 | [Unihedron](https://github.com/Unihedro) <sub>&#64;Unihedro</sub> | **114** | 74 | <sub>Hong Kong</sub> |
 | 382 | [KaKa](https://github.com/climba03003) <sub>&#64;climba03003</sub> | **114** | 38 | <sub>Hong Kong</sub> |
-| 383 | [Bin Liang (梁 斌)](https://github.com/BinLiang-NLP) <sub>&#64;BinLiang-NLP</sub> | **113** | 192 | <sub>Hong Kong</sub> |
-| 384 | [cYd1αtεr](https://github.com/Cydiater) <sub>&#64;Cydiater</sub> | **113** | 39 | <sub>Hong Kong</sub> |
-| 385 | [Wei Huang](https://github.com/Aaronhuang-778) <sub>&#64;Aaronhuang-778</sub> | **113** | 28 | <sub>Hong Kong</sub> |
-| 386 | [Xuyang Liu](https://github.com/xuyang-liu16) <sub>&#64;xuyang-liu16</sub> | **113** | 19 | <sub>Hong Kong</sub> |
+| 383 | [Xuyang Liu](https://github.com/xuyang-liu16) <sub>&#64;xuyang-liu16</sub> | **114** | 19 | <sub>Hong Kong</sub> |
+| 384 | [Bin Liang (梁 斌)](https://github.com/BinLiang-NLP) <sub>&#64;BinLiang-NLP</sub> | **113** | 192 | <sub>Hong Kong</sub> |
+| 385 | [cYd1αtεr](https://github.com/Cydiater) <sub>&#64;Cydiater</sub> | **113** | 39 | <sub>Hong Kong</sub> |
+| 386 | [Wei Huang](https://github.com/Aaronhuang-778) <sub>&#64;Aaronhuang-778</sub> | **113** | 28 | <sub>Hong Kong</sub> |
 | 387 | [Philip Paeps](https://github.com/ppaeps) <sub>&#64;ppaeps</sub> | **113** | 13 | <sub>Hong Kong</sub> |
 | 388 | [Yazhou Xing](https://github.com/yzxing87) <sub>&#64;yzxing87</sub> | **113** | 10 | <sub>Hong Kong</sub> |
 | 389 | [Zac Wellmer](https://github.com/zacwellmer) <sub>&#64;zacwellmer</sub> | **113** | 8 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,789 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,790 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

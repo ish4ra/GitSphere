@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,157 +570,157 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/PlayGreg6Web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlayGreg6Web/playGreg6web"><b>PlayGreg6Web/playGreg6web</b></a></td>
+<td align="right"><b>137</b></td>
+<td align="right">27</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AvaloniaHex"><b>Washi1337/AvaloniaHex</b></a><br><sub>A hex editor control for Avalonia.</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/easier-docker"><b>touero/easier-docker</b></a><br><sub>A library that facilitates easier usage of Docker in Python.</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/ctenopharyngodon-idella"><b>touero/ctenopharyngodon-idella</b></a><br><sub>Use the MapReduce&#39;s Java interface to distributed crawle the data of Chinese universities and learn basic knowledge of…</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/finpilot"><b>projectbluefin/finpilot</b></a><br><sub>Build your own custom Bluefin</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">31</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/0x92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x92/G.A.T.E-Research"><b>0x92/G.A.T.E-Research</b></a><br><sub>a research study dedicated about the G.A.T.E program and its occult connections</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/stop-using-this"><b>SevenworksDev/stop-using-this</b></a><br><sub>🚀 tProxy &#124; Working unblocker for schools worldwide.</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">859</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/walletsrecovery.org"><b>nvk/walletsrecovery.org</b></a><br><sub>Information about wallet defaults for external recovery</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">97</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/opsariichthys-bidens"><b>touero/opsariichthys-bidens</b></a><br><sub>Building a Basic Information API for Chinese National Universities in the Handheld College Entrance Examination Based o…</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/stdpack.c"><b>r-lyeh/stdpack.c</b></a><br><sub>Collection of small public domain de/compressors in plain C.</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Cement-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cement-Labs/MelodicStampPrototype"><b>Cement-Labs/MelodicStampPrototype</b></a> <sub>archived</sub><br><sub>A beautiful, simple and elegant music player for macOS with metadata editing function.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">19</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/proxy-list"><b>SevenworksDev/proxy-list</b></a><br><sub>🚀 &#91;UPDATES EVERY 15 MINUTES&#93; The best collection of HTTP(s), SOCKS4, SOCKS5 on GitHub!</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-core"><b>pancakeswap/infinity-core</b></a></td>
 <td align="right"><b>115</b></td>
 <td align="right">121</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/frostyard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frostyard/nsl"><b>frostyard/nsl</b></a><br><sub>NSpawn Subsystem for Linux: development environments for atomic hosts and people who want to keep the host clean</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">89</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin-lts"><b>ublue-os/bluefin-lts</b></a><br><sub>Bluefin LTS, built on CentOS with bootc</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">40</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/homebrew-tap"><b>ublue-os/homebrew-tap</b></a></td>
 <td align="right"><b>111</b></td>
 <td align="right">32</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/RedCarlos26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedCarlos26/HIGTools"><b>RedCarlos26/HIGTools</b></a><br><sub>Highway Tools for Meteor Client.</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">19</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">200</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cayo"><b>ublue-os/cayo</b></a> <sub>archived</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">4</td>
 <td>Just</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/emre1393.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emre1393/xtreamui_mirror"><b>emre1393/xtreamui&#95;mirror</b></a><br><sub>This is an installation mirror for xtream ui software.</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">153</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-universal-router"><b>pancakeswap/infinity-universal-router</b></a></td>
-<td align="right"><b>106</b></td>
-<td align="right">53</td>
-<td>Solidity</td>
 </tr>
 </tbody>
 </table>
@@ -737,23 +737,23 @@
 | Go | 9 | █████▌ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
 | TypeScript | 8 | ████▉ | 16k | #5 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
 | C# | 8 | ████▉ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
+| JavaScript | 8 | ████▉ | 2.1k | #22 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern">TerraFirmaGreg-Team/Modpack-Modern</a> |
 | No language detected | 7 | ████▎ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |
-| JavaScript | 7 | ████▎ | 1.9k | #22 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern">TerraFirmaGreg-Team/Modpack-Modern</a> |
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
 | Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Dockerfile | 4 | ██▌ | 972 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Rust | 3 | █▉ | 6.4k | #4 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
-| Solidity | 3 | █▉ | 461 | #48 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
+| Solidity | 2 | █▎ | 355 | #48 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | HTML | 2 | █▎ | 295 | #66 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
 | Vim Snippet | 1 | ▋ | 167 | #65 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
-| CSS | 1 | ▋ | 126 | #85 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
-| Swift | 1 | ▋ | 121 | #89 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
+| CSS | 1 | ▋ | 126 | #86 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
+| Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 106 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

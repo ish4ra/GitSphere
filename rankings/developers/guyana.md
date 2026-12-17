@@ -32,9 +32,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">0</td>
-<td><sub>Safe: Cafe/ Tree ✛ 18+: W/ friends!</sub></td>
+<td><sub>Safe: Move around atm ✛ 18+: W/ friends!</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/zeekyboogydoog"><img src="https://avatars.githubusercontent.com/u/219071742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeekyboogydoog"><b>andy</b></a><br><sub>&#64;zeekyboogydoog</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">1</td>
 <td><sub>safe server ; afk anywhere w/ friends</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">1</td>
 <td><sub>1. Phighting area, 2. If I’m upset or bored osc…</sub></td>
 </tr>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/zer0bytz"><img src="https://avatars.githubusercontent.com/u/37600794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zer0bytz"><b>Nash Ragoobeer</b></a><br><sub>&#64;zer0bytz</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">3</td>
+<td><sub>Anna Regina, Essequibo, Region #2, Guyana, SA</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/mrLinks"><img src="https://avatars.githubusercontent.com/u/47941734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrLinks"><b>Mr.Links</b></a><br><sub>&#64;mrLinks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guyana</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/zer0bytz"><img src="https://avatars.githubusercontent.com/u/37600794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zer0bytz"><b>Nash Ragoobeer</b></a><br><sub>&#64;zer0bytz</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Anna Regina, Essequibo, Region #2, Guyana, SA</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>

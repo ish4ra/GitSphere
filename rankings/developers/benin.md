@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/fabricelifaa"><img src="https://avatars.githubusercontent.com/u/50746043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabricelifaa"><b>Fabrice Oliver FABIYI</b></a><br><sub>&#64;fabricelifaa</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">29</td>
+<td><sub>BENIN, Cotonou</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/MarcSmg"><img src="https://avatars.githubusercontent.com/u/179648280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcSmg"><b>DOSSA Sèdjro Marc Gaby</b></a><br><sub>&#64;MarcSmg</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">29</td>
 <td><sub>Cotonou - Benin</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/techprophet229"><img src="https://avatars.githubusercontent.com/u/74780422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techprophet229"><b>Epiphane Semassa De Xaag Sèjlo</b></a><br><sub>&#64;techprophet229</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">24</td>
 <td><sub>Benin, Porto-Novo / Abomey-Calavi</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/CorneilleZahiri"><img src="https://avatars.githubusercontent.com/u/114823099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorneilleZahiri"><b>Corneille GBEAGA</b></a><br><sub>&#64;CorneilleZahiri</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">23</td>
 <td><sub>COTONOU BENIN</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Miss-Ayo"><img src="https://avatars.githubusercontent.com/u/98879157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miss-Ayo"><b>Laurencia BEHANZIN</b></a><br><sub>&#64;Miss-Ayo</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">19</td>
-<td><sub>Cotonou, BENIN</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Yemissi B. Kifouly](https://github.com/yemikifouly) <sub>&#64;yemikifouly</sub> | **15** | 19 | <sub>Cotonou, Benin</sub> |
-| 102 | [Pancras Anicet](https://github.com/Pancrasanicet) <sub>&#64;Pancrasanicet</sub> | **15** | 1 | <sub>Benin</sub> |
-| 103 | [AGNOUN Obafèmi Euloge](https://github.com/ObafemiEuloge) <sub>&#64;ObafemiEuloge</sub> | **14** | 33 | <sub>Cotonou, Benin</sub> |
-| 104 | [Fabrice Oliver FABIYI](https://github.com/fabricelifaa) <sub>&#64;fabricelifaa</sub> | **14** | 29 | <sub>BENIN, Cotonou</sub> |
+| 101 | [Laurencia BEHANZIN](https://github.com/Miss-Ayo) <sub>&#64;Miss-Ayo</sub> | **15** | 19 | <sub>Cotonou, BENIN</sub> |
+| 102 | [Yemissi B. Kifouly](https://github.com/yemikifouly) <sub>&#64;yemikifouly</sub> | **15** | 19 | <sub>Cotonou, Benin</sub> |
+| 103 | [Pancras Anicet](https://github.com/Pancrasanicet) <sub>&#64;Pancrasanicet</sub> | **15** | 1 | <sub>Benin</sub> |
+| 104 | [AGNOUN Obafèmi Euloge](https://github.com/ObafemiEuloge) <sub>&#64;ObafemiEuloge</sub> | **14** | 33 | <sub>Cotonou, Benin</sub> |
 | 105 | [Confort A. M. ZODEHOUGAN](https://github.com/manonfiZ) <sub>&#64;manonfiZ</sub> | **14** | 24 | <sub>Cotonou, Benin</sub> |
 | 106 | [Rahamane ₿ODA](https://github.com/Block67) <sub>&#64;Block67</sub> | **13** | 112 | <sub>Benin, Cotonou</sub> |
 | 107 | [Fatai Kayode Afolabi](https://github.com/afkgit) <sub>&#64;afkgit</sub> | **13** | 79 | <sub>Cotonou Benin</sub> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,066 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 5 of 86 in round 1.
+- **Location discovery:** term 8 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rhoopr"><img src="https://avatars.githubusercontent.com/u/239364548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhoopr"><b>Rob Hooper</b></a><br><sub>&#64;rhoopr · 3 followers</sub></td>
-<td align="right"><b>1,770</b></td>
-<td align="right">564</td>
-<td align="right">741</td>
+<td align="right"><b>1,842</b></td>
+<td align="right">581</td>
+<td align="right">787</td>
 <td align="right">96</td>
-<td align="right">349</td>
+<td align="right">358</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 769 followers</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">692</td>
+<td align="right"><b>712</b></td>
+<td align="right">698</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/elhajahmadj"><img src="https://avatars.githubusercontent.com/u/279557787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhajahmadj"><b>ILikeChicken</b></a><br><sub>&#64;elhajahmadj · 2 followers</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">146</td>
+<td align="right">58</td>
+<td align="right">68</td>
+<td align="right">42</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/wajidmanzoor"><img src="https://avatars.githubusercontent.com/u/59826773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wajidmanzoor"><b>wajid manzoor</b></a><br><sub>&#64;wajidmanzoor · 6 followers</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">259</td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/elhajahmadj"><img src="https://avatars.githubusercontent.com/u/279557787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhajahmadj"><b>ILikeChicken</b></a><br><sub>&#64;elhajahmadj · 2 followers</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">131</td>
-<td align="right">58</td>
-<td align="right">66</td>
-<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/TafadzwaD"><img src="https://avatars.githubusercontent.com/u/28431370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TafadzwaD"><b>Tafadzwa Demba</b></a><br><sub>&#64;TafadzwaD · 29 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">25</td>
+<td align="right"><b>30</b></td>
+<td align="right">24</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -881,7 +881,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,312** | #1 |
-| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **741** | #2 |
+| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **787** | #2 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **397** | #3 |
 | 4 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **213** | #7 |
 | 5 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **206** | #8 |
@@ -900,7 +900,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **186** | #6 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **96** | #2 |
-| 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **66** | #12 |
+| 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **68** | #11 |
 | 4 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **39** | #1 |
 | 5 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #4 |
 | 6 | [Michael Butler](https://github.com/michaelbutler1998) <sub>&#64;michaelbutler1998</sub> | **7** | #10 |
@@ -917,10 +917,10 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,098** | #1 |
-| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **349** | #2 |
+| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **358** | #2 |
 | 🥉 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **65** | #14 |
 | 4 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **64** | #6 |
-| 5 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #12 |
+| 5 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #11 |
 | 6 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **32** | #9 |
 | 7 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **29** | #13 |
 | 8 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **27** | #4 |
@@ -933,7 +933,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 191 of 193 discovered developers (2 awaiting measurement).
+- **Measured:** 193 of 193 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

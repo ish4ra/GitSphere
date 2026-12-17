@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/cola-addict"><img src="https://avatars.githubusercontent.com/u/231642402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cola-addict"><b>‧₊˚ ᕼᗩᑎᗩKO-Kᑌᑎ ˚₊‧ ౨ৎ ˚₊‧꒰ა❤︎໒꒱ ‧₊˚ ౨ৎ</b></a><br><sub>&#64;cola-addict</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">1</td>
 <td><sub>➟ Im mostly on my island, though every now and…</sub></td>
 </tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/starrylumi"><img src="https://avatars.githubusercontent.com/u/171023859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starrylumi"><b>࿔𝜗𝜚‧₊&#96;Lumi‹𝟹༉‧₊˚.</b></a><br><sub>&#64;starrylumi</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>546</b></td>
 <td align="right">3</td>
 <td><sub>mostly at gi area, sometimes at docks/island, u…</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jalcine"><img src="https://avatars.githubusercontent.com/u/452100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalcine"><b>jalciné</b></a><br><sub>&#64;jalcine</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">143</td>
 <td><sub>Occupied Lands of Turtle Island</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 158</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -66,24 +66,24 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev</sub></td>
+<td align="right"><b>481</b></td>
+<td align="right">12</td>
+<td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">140</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">52</td>
 <td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev</sub></td>
-<td align="right"><b>480</b></td>
-<td align="right">12</td>
-<td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm</sub></td>
+<td align="right"><b>418</b></td>
+<td align="right">18</td>
+<td><sub>Iustine Abuladze st. N15, Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giorgi"><b>Giorgi Dalakishvili</b></a><br><sub>&#64;Giorgi</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">74</td>
 <td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm</sub></td>
-<td align="right"><b>415</b></td>
-<td align="right">18</td>
-<td><sub>Iustine Abuladze st. N15, Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

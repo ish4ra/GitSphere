@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Axel-07"><img src="https://avatars.githubusercontent.com/u/69872620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axel-07"><b>Axel Riveros</b></a><br><sub>&#64;Axel-07</sub></td>
-<td align="right"><b>641</b></td>
+<td align="right"><b>642</b></td>
 <td align="right">32</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/asterite"><img src="https://avatars.githubusercontent.com/u/209371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asterite"><b>Ary Borenszweig</b></a><br><sub>&#64;asterite</sub></td>
-<td align="right"><b>635</b></td>
+<td align="right"><b>633</b></td>
 <td align="right">117</td>
 <td><sub>Córdoba, Argentina</sub></td>
 </tr>
@@ -318,22 +318,22 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/62Javi"><img src="https://avatars.githubusercontent.com/u/115485014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/62Javi"><b>Castro Cope Sixto Javier</b></a><br><sub>&#64;62Javi</sub></td>
+<td align="right"><b>604</b></td>
+<td align="right">3</td>
+<td><sub>Buenos Aires</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/ianaya89"><img src="https://avatars.githubusercontent.com/u/3258966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianaya89"><b>Nacho Anaya</b></a><br><sub>&#64;ianaya89</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">34</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/62Javi"><img src="https://avatars.githubusercontent.com/u/115485014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/62Javi"><b>Castro Cope Sixto Javier</b></a><br><sub>&#64;62Javi</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">3</td>
-<td><sub>Buenos Aires</sub></td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Fifixex"><img src="https://avatars.githubusercontent.com/u/122852085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fifixex"><b>Bjs</b></a><br><sub>&#64;Fifixex</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">26</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/gauss314"><img src="https://avatars.githubusercontent.com/u/31267971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gauss314"><b>Juanpy</b></a><br><sub>&#64;gauss314</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">20</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateolafalce"><b>Mateo Lafalce</b></a><br><sub>&#64;mateolafalce</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">82</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/unbalancedparentheses"><img src="https://avatars.githubusercontent.com/u/569014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbalancedparentheses"><b>Federico Carrone</b></a><br><sub>&#64;unbalancedparentheses</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">56</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/lucperkins"><img src="https://avatars.githubusercontent.com/u/1523104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucperkins"><b>Luc Perkins</b></a><br><sub>&#64;lucperkins</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">70</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/evaferreira"><img src="https://avatars.githubusercontent.com/u/5454742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evaferreira"><b>María Evangelina Ferreira</b></a><br><sub>&#64;evaferreira</sub></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">53</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -1166,25 +1166,25 @@
 | 516 | [Sebastián Mestre](https://github.com/SebastianMestre) <sub>&#64;SebastianMestre</sub> | **94** | 65 | <sub>Rosario, Argentina</sub> |
 | 517 | [Mateo Silguero](https://github.com/mateosilguero) <sub>&#64;mateosilguero</sub> | **94** | 61 | <sub>Buenos Aires, Argentina</sub> |
 | 518 | [Samuel Carmona](https://github.com/SamuelCarmona83) <sub>&#64;SamuelCarmona83</sub> | **94** | 42 | <sub>Buenos Aires, Argentina</sub> |
-| 519 | [Facu de la Cruz](https://github.com/fmdlc) <sub>&#64;fmdlc</sub> | **94** | 33 | <sub>Buenos Aires, Argentina</sub> |
-| 520 | [Adel Fetner](https://github.com/AdelFetner) <sub>&#64;AdelFetner</sub> | **94** | 27 | <sub>Argentina</sub> |
-| 521 | [Mónica Guantay](https://github.com/MoniMcI) <sub>&#64;MoniMcI</sub> | **94** | 26 | <sub>Salta Argentina</sub> |
-| 522 | [Iván Todorovich](https://github.com/ivantodorovich) <sub>&#64;ivantodorovich</sub> | **94** | 19 | <sub>Argentina</sub> |
-| 523 | [Juan Vuletich](https://github.com/jvuletich) <sub>&#64;jvuletich</sub> | **94** | 8 | <sub>Buenos Aires, Argentina</sub> |
-| 524 | [Alan Martín Cabot](https://github.com/alanmartinc) <sub>&#64;alanmartinc</sub> | **93** | 362 | <sub>Buenos Aires - Argentina</sub> |
-| 525 | [Germán José](https://github.com/adore1968) <sub>&#64;adore1968</sub> | **93** | 94 | <sub>Argentina, Provincia de Buenos…</sub> |
-| 526 | [lmpizarro](https://github.com/lmpizarro) <sub>&#64;lmpizarro</sub> | **93** | 72 | <sub>Buenos Aires, Argentina</sub> |
-| 527 | [JuanSaravia](https://github.com/SaraviaMartin) <sub>&#64;SaraviaMartin</sub> | **93** | 35 | <sub>Argentina</sub> |
-| 528 | [Maria Emilia](https://github.com/memocayar) <sub>&#64;memocayar</sub> | **93** | 30 | <sub>Córdoba, Argentina</sub> |
-| 529 | [Dylan Tintenfich](https://github.com/dylannalex) <sub>&#64;dylannalex</sub> | **93** | 24 | <sub>Mendoza, Argentina</sub> |
-| 530 | [Silvestre Herrera](https://github.com/silvestreh) <sub>&#64;silvestreh</sub> | **93** | 15 | <sub>El Bolsón, Argentina</sub> |
-| 531 | [marianovizzo](https://github.com/MarianoVizzo) <sub>&#64;MarianoVizzo</sub> | **93** | 6 | <sub>Capital Federal, Buenos Aires,…</sub> |
-| 532 | [guillotina](https://github.com/LAngeOublie) <sub>&#64;LAngeOublie</sub> | **93** | 2 | <sub>Argentina</sub> |
-| 533 | [Leandro D&#39;Onofrio](https://github.com/leandono) <sub>&#64;leandono</sub> | **93** | 1 | <sub>Buenos Aires, Argentina</sub> |
-| 534 | [BrianAlCl](https://github.com/brianalcl) <sub>&#64;brianalcl</sub> | **93** | 0 | <sub>Argentina</sub> |
-| 535 | [Gurupratap Matharu](https://github.com/gurupratap-matharu) <sub>&#64;gurupratap-matharu</sub> | **92** | 218 | <sub>Buenos Aires, Argentina</sub> |
-| 536 | [Ariel Aizemberg](https://github.com/aaizemberg) <sub>&#64;aaizemberg</sub> | **92** | 135 | <sub>Argentina</sub> |
-| 537 | [Fede Liquin](https://github.com/broko-de) <sub>&#64;broko-de</sub> | **92** | 44 | <sub>Argentina</sub> |
+| 519 | [Adel Fetner](https://github.com/AdelFetner) <sub>&#64;AdelFetner</sub> | **94** | 27 | <sub>Argentina</sub> |
+| 520 | [Mónica Guantay](https://github.com/MoniMcI) <sub>&#64;MoniMcI</sub> | **94** | 26 | <sub>Salta Argentina</sub> |
+| 521 | [Iván Todorovich](https://github.com/ivantodorovich) <sub>&#64;ivantodorovich</sub> | **94** | 19 | <sub>Argentina</sub> |
+| 522 | [Juan Vuletich](https://github.com/jvuletich) <sub>&#64;jvuletich</sub> | **94** | 8 | <sub>Buenos Aires, Argentina</sub> |
+| 523 | [Alan Martín Cabot](https://github.com/alanmartinc) <sub>&#64;alanmartinc</sub> | **93** | 362 | <sub>Buenos Aires - Argentina</sub> |
+| 524 | [Germán José](https://github.com/adore1968) <sub>&#64;adore1968</sub> | **93** | 94 | <sub>Argentina, Provincia de Buenos…</sub> |
+| 525 | [lmpizarro](https://github.com/lmpizarro) <sub>&#64;lmpizarro</sub> | **93** | 72 | <sub>Buenos Aires, Argentina</sub> |
+| 526 | [JuanSaravia](https://github.com/SaraviaMartin) <sub>&#64;SaraviaMartin</sub> | **93** | 35 | <sub>Argentina</sub> |
+| 527 | [Maria Emilia](https://github.com/memocayar) <sub>&#64;memocayar</sub> | **93** | 30 | <sub>Córdoba, Argentina</sub> |
+| 528 | [Dylan Tintenfich](https://github.com/dylannalex) <sub>&#64;dylannalex</sub> | **93** | 24 | <sub>Mendoza, Argentina</sub> |
+| 529 | [Silvestre Herrera](https://github.com/silvestreh) <sub>&#64;silvestreh</sub> | **93** | 15 | <sub>El Bolsón, Argentina</sub> |
+| 530 | [marianovizzo](https://github.com/MarianoVizzo) <sub>&#64;MarianoVizzo</sub> | **93** | 6 | <sub>Capital Federal, Buenos Aires,…</sub> |
+| 531 | [guillotina](https://github.com/LAngeOublie) <sub>&#64;LAngeOublie</sub> | **93** | 2 | <sub>Argentina</sub> |
+| 532 | [Leandro D&#39;Onofrio](https://github.com/leandono) <sub>&#64;leandono</sub> | **93** | 1 | <sub>Buenos Aires, Argentina</sub> |
+| 533 | [BrianAlCl](https://github.com/brianalcl) <sub>&#64;brianalcl</sub> | **93** | 0 | <sub>Argentina</sub> |
+| 534 | [Gurupratap Matharu](https://github.com/gurupratap-matharu) <sub>&#64;gurupratap-matharu</sub> | **92** | 218 | <sub>Buenos Aires, Argentina</sub> |
+| 535 | [Ariel Aizemberg](https://github.com/aaizemberg) <sub>&#64;aaizemberg</sub> | **92** | 135 | <sub>Argentina</sub> |
+| 536 | [Fede Liquin](https://github.com/broko-de) <sub>&#64;broko-de</sub> | **92** | 44 | <sub>Argentina</sub> |
+| 537 | [Facu de la Cruz](https://github.com/fmdlc) <sub>&#64;fmdlc</sub> | **92** | 33 | <sub>Buenos Aires, Argentina</sub> |
 | 538 | [Facundo Padilla](https://github.com/facundopadilla) <sub>&#64;facundopadilla</sub> | **92** | 29 | <sub>Argentina</sub> |
 | 539 | [Sofia Avila](https://github.com/ssofiaavila) <sub>&#64;ssofiaavila</sub> | **92** | 26 | <sub>Buenos Aires, Argentina</sub> |
 | 540 | [Martina Pauer](https://github.com/martina-pauer) <sub>&#64;martina-pauer</sub> | **92** | 22 | <sub>Bahia Blanca, Buenos Aires, Arg…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,865 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 1,900 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

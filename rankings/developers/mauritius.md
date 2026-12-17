@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/marclamberti"><img src="https://avatars.githubusercontent.com/u/6460539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marclamberti"><b>Marc Lamberti</b></a><br><sub>&#64;marclamberti</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>630</b></td>
 <td align="right">49</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -865,9 +865,9 @@
 | 231 | [Sahil Roy](https://github.com/sahilroy) <sub>&#64;sahilroy</sub> | **8** | 1 | <sub>Mauritius</sub> |
 | 232 | [Joomun Noor](https://github.com/joomun) <sub>&#64;joomun</sub> | **7** | 31 | <sub>Mauritius</sub> |
 | 233 | [Abuhuraira Abubakar](https://github.com/Abuhurairaa) <sub>&#64;Abuhurairaa</sub> | **7** | 22 | <sub>Mauritius</sub> |
-| 234 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
-| 235 | [Andras Hejj](https://github.com/andrashejj) <sub>&#64;andrashejj</sub> | **7** | 18 | <sub>Mauritius</sub> |
-| 236 | [Arbaaz Mowlabucus](https://github.com/arbxz) <sub>&#64;arbxz</sub> | **7** | 18 | <sub>Mauritius</sub> |
+| 234 | [Arbaaz Mowlabucus](https://github.com/arbxz) <sub>&#64;arbxz</sub> | **7** | 20 | <sub>Mauritius</sub> |
+| 235 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
+| 236 | [Andras Hejj](https://github.com/andrashejj) <sub>&#64;andrashejj</sub> | **7** | 18 | <sub>Mauritius</sub> |
 | 237 | [Righen Peroumal Sawmynaden](https://github.com/righen) <sub>&#64;righen</sub> | **7** | 18 | <sub>Mauritius</sub> |
 | 238 | [Singaraj B](https://github.com/LK-maker-007) <sub>&#64;LK-maker-007</sub> | **7** | 16 | <sub>Rivière du Rempart, Mauritius</sub> |
 | 239 | [Vince Erkadoo](https://github.com/vincedotcode) <sub>&#64;vincedotcode</sub> | **7** | 15 | <sub>Mauritius</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 242</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/bypassHiddenApiRestriction"><b>WindySha/bypassHiddenApiRestriction</b></a><br><sub>This is a library that can bypass the hidden api restriction on Android 9-12.</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">32</td>
 <td>C++</td>
 </tr>
@@ -755,7 +755,7 @@
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |
 | Dart | 1 | ▋ | 211 | #62 <a href="https://github.com/liangxianzhe/creator">liangxianzhe/creator</a> |
 | Assembly | 1 | ▋ | 201 | #65 <a href="https://github.com/jmwilson/oshw-active-probe">jmwilson/oshw-active-probe</a> |
-| C++ | 1 | ▋ | 138 | #89 <a href="https://github.com/WindySha/bypassHiddenApiRestriction">WindySha/bypassHiddenApiRestriction</a> |
+| C++ | 1 | ▋ | 137 | #89 <a href="https://github.com/WindySha/bypassHiddenApiRestriction">WindySha/bypassHiddenApiRestriction</a> |
 | Perl | 1 | ▋ | 119 | #100 <a href="https://github.com/calio/form-input-nginx-module">calio/form-input-nginx-module</a> |
 
 </details>

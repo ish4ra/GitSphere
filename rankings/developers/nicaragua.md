@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 234</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -899,7 +899,7 @@
 | 257 | [Jeronimo Martinez Sanchez](https://github.com/jms) <sub>&#64;jms</sub> | **11** | 60 | <sub>Managua, Nicaragua</sub> |
 | 258 | [CARLOS ANDRES PEREZ UBEDA](https://github.com/profcswni) <sub>&#64;profcswni</sub> | **11** | 54 | <sub>Nicaragua</sub> |
 | 259 | [Moises Trigueros](https://github.com/MoisesTR) <sub>&#64;MoisesTR</sub> | **11** | 51 | <sub>Nicaragua</sub> |
-| 260 | [Allan Silva](https://github.com/Xeppyz) <sub>&#64;Xeppyz</sub> | **11** | 46 | <sub>Nicaragua</sub> |
+| 260 | [Allan Silva](https://github.com/Xeppyz) <sub>&#64;Xeppyz</sub> | **11** | 48 | <sub>Nicaragua</sub> |
 | 261 | [Luigi Vismara](https://github.com/luigivis) <sub>&#64;luigivis</sub> | **11** | 45 | <sub>Nicaragua</sub> |
 | 262 | [William Torrez](https://github.com/Villelmo) <sub>&#64;Villelmo</sub> | **11** | 43 | <sub>Nicaragua</sub> |
 | 263 | [Martin Majewsky Zelaya](https://github.com/mmajewsky133) <sub>&#64;mmajewsky133</sub> | **11** | 41 | <sub>Nicaragua</sub> |

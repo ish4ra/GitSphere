@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -787,10 +787,10 @@
 | 153 | [Yahya Abu Khalil](https://github.com/AbuKhalil95) <sub>&#64;AbuKhalil95</sub> | **46** | 22 | <sub>Amman, Jordan</sub> |
 | 154 | [Issa Mahasneh](https://github.com/mahasneh) <sub>&#64;mahasneh</sub> | **46** | 4 | <sub>Amman, Jordan</sub> |
 | 155 | [Wael K Al Qawasmi](https://github.com/WaelAlQawasmi) <sub>&#64;WaelAlQawasmi</sub> | **45** | 94 | <sub>jordan</sub> |
-| 156 | [Abdelrahman Shahrour](https://github.com/AbdelrahmanShahrour) <sub>&#64;AbdelrahmanShahrour</sub> | **45** | 69 | <sub>Jordan-amman</sub> |
-| 157 | [Mahmoud Al-Omoush](https://github.com/ammash97) <sub>&#64;ammash97</sub> | **45** | 10 | <sub>Jordan</sub> |
-| 158 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **44** | 231 | <sub>Amman, Jordan</sub> |
-| 159 | [Ismail Al amir](https://github.com/IsmailAlamir) <sub>&#64;IsmailAlamir</sub> | **44** | 82 | <sub>Jordan</sub> |
+| 156 | [Mahmoud Al-Omoush](https://github.com/ammash97) <sub>&#64;ammash97</sub> | **45** | 10 | <sub>Jordan</sub> |
+| 157 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **44** | 231 | <sub>Amman, Jordan</sub> |
+| 158 | [Ismail Al amir](https://github.com/IsmailAlamir) <sub>&#64;IsmailAlamir</sub> | **44** | 82 | <sub>Jordan</sub> |
+| 159 | [Abdelrahman Shahrour](https://github.com/AbdelrahmanShahrour) <sub>&#64;AbdelrahmanShahrour</sub> | **44** | 69 | <sub>Jordan-amman</sub> |
 | 160 | [Ayat Khrisat](https://github.com/AyatKhraisat) <sub>&#64;AyatKhraisat</sub> | **44** | 32 | <sub>Jordan</sub> |
 | 161 | [Ala&#39;a Mezian](https://github.com/AlaaMezian) <sub>&#64;AlaaMezian</sub> | **44** | 12 | <sub>Amman, Jordan</sub> |
 | 162 | [Ali Baker Sartawi](https://github.com/AliBakerSartawi) <sub>&#64;AliBakerSartawi</sub> | **44** | 5 | <sub>Amman, Jordan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine-examples"><b>has2k1/plotnine-examples</b></a><br><sub>Jupyter Notebooks that are part of the plotnine documentation</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">34</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -742,7 +742,7 @@
 | C | 3 | ▋ | 273 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | Shell | 3 | ▋ | 210 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
-| Jupyter Notebook | 2 | ▌ | 189 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
+| Jupyter Notebook | 2 | ▌ | 190 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Java | 2 | ▌ | 127 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
 | Dart | 2 | ▌ | 53 | #62 <a href="https://github.com/jjmutumi/tus_client">jjmutumi/tus&#95;client</a> |
 | Kotlin | 2 | ▌ | 44 | #83 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 745</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 745</sub> | <a href="../contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat</sub></td>
 <td align="right"><b>651</b></td>
-<td align="right">11,523</td>
+<td align="right">11,525</td>
 <td><sub>ilol</sub></td>
 </tr>
 <tr>
@@ -831,43 +831,43 @@
 | 197 | [Tonny Ijape](https://github.com/gorahspringinfo25-blip) <sub>&#64;gorahspringinfo25-blip</sub> | **1** | 2 | <sub>Papua new Guinea</sub> |
 | 198 | [James Bayang](https://github.com/jamesbayang) <sub>&#64;jamesbayang</sub> | **1** | 2 | <sub>Port Moresby, Papua New Guinea</sub> |
 | 199 | [John Malisa](https://github.com/jsmalisa) <sub>&#64;jsmalisa</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
-| 200 | [Kennioth SAUSEWAGEN](https://github.com/kenny-swagen) <sub>&#64;kenny-swagen</sub> | **1** | 2 | <sub>Lae, Papua New Guinea</sub> |
-| 201 | [Taro programmer](https://github.com/kulaxbot) <sub>&#64;kulaxbot</sub> | **1** | 2 | <sub>Lae, Morobe province PNG</sub> |
-| 202 | [Lancer Fofora](https://github.com/Lanc512) <sub>&#64;Lanc512</sub> | **1** | 2 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 203 | [Michael Mota](https://github.com/mmotapng) <sub>&#64;mmotapng</sub> | **1** | 2 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 204 | [Nigel Kajoka](https://github.com/nkajoka) <sub>&#64;nkajoka</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
-| 205 | [Raymond Nugent](https://github.com/raynmon) <sub>&#64;raynmon</sub> | **1** | 2 | <sub>Port Moresby, NCD, Papua New Gu…</sub> |
-| 206 | [Sergio Lecegui](https://github.com/slecegui) <sub>&#64;slecegui</sub> | **1** | 2 | <sub>Papúa Nueva Guinea</sub> |
-| 207 | [soxx](https://github.com/soxx1365) <sub>&#64;soxx1365</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
-| 208 | [Katrina Tess Ignatius](https://github.com/tessygyal) <sub>&#64;tessygyal</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
-| 209 | [Charlie Vulum](https://github.com/Vulum) <sub>&#64;Vulum</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
-| 210 | [Peniel Ipo](https://github.com/11300639PEIP) <sub>&#64;11300639PEIP</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 211 | [Aries♈3000](https://github.com/Aries3000) <sub>&#64;Aries3000</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 212 | [Atoraea](https://github.com/Atoraea) <sub>&#64;Atoraea</sub> | **1** | 1 | <sub>Port Moresby, NCD, Papua New Gu…</sub> |
-| 213 | [Odeela](https://github.com/AuAeamu) <sub>&#64;AuAeamu</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 214 | [Bajiko](https://github.com/Bajiko) <sub>&#64;Bajiko</sub> | **1** | 1 | <sub>Madang, Papua New Guinea</sub> |
-| 215 | [t0nStark](https://github.com/bellybird28) <sub>&#64;bellybird28</sub> | **1** | 1 | <sub>Port Moresby, PNG</sub> |
-| 216 | [Billy Tony](https://github.com/billwhite16) <sub>&#64;billwhite16</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 217 | [Blasius Sine](https://github.com/BSJohn01) <sub>&#64;BSJohn01</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 218 | [CCDA-ICT (Dev Team)](https://github.com/CCDA-ICT) <sub>&#64;CCDA-ICT</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 219 | [MacLachlan Los](https://github.com/Core101) <sub>&#64;Core101</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 220 | [Cain Siwick](https://github.com/csiwick) <sub>&#64;csiwick</sub> | **1** | 1 | <sub>Lae, Papua New Guinea</sub> |
-| 221 | [Derrick Laka](https://github.com/derricklaka24) <sub>&#64;derricklaka24</sub> | **1** | 1 | <sub>Port Moresby, NCD</sub> |
-| 222 | [Damien](https://github.com/dkup2000) <sub>&#64;dkup2000</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 223 | [Casper N&#39;drih](https://github.com/DreamIncorporation) <sub>&#64;DreamIncorporation</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 224 | [Dzagoo](https://github.com/Dzagoo) <sub>&#64;Dzagoo</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 225 | [David Francis](https://github.com/fdavid777) <sub>&#64;fdavid777</sub> | **1** | 1 | <sub>Southern Highlands Province</sub> |
-| 226 | [FrancisMokoi](https://github.com/FrancisMokoi) <sub>&#64;FrancisMokoi</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 227 | [Gebi Brian](https://github.com/Gebi-Brian) <sub>&#64;Gebi-Brian</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 228 | [Geoffrey Jones](https://github.com/geoffreyjones) <sub>&#64;geoffreyjones</sub> | **1** | 1 | <sub>Lae, Papua New Guinea</sub> |
-| 229 | [Nash Junnie](https://github.com/hannah037spy) <sub>&#64;hannah037spy</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 230 | [Hasadee](https://github.com/Hasadee) <sub>&#64;Hasadee</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 231 | [Jack Hulama](https://github.com/Haveva) <sub>&#64;Haveva</sub> | **1** | 1 | <sub>Lae - Papua New Guinea</sub> |
-| 232 | [IsmaelDaera](https://github.com/IsmaelDaera) <sub>&#64;IsmaelDaera</sub> | **1** | 1 | <sub>Papua new Guinea</sub> |
-| 233 | [Jerry Talkava](https://github.com/JezzaMahn) <sub>&#64;JezzaMahn</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 234 | [Nickson Yakasen](https://github.com/Jnrpalus) <sub>&#64;Jnrpalus</sub> | **1** | 1 | <sub>Port Moresby</sub> |
-| 235 | [Joshua Salawia](https://github.com/Jojo438) <sub>&#64;Jojo438</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
-| 236 | [Jonathan Patel](https://github.com/jonapatel) <sub>&#64;jonapatel</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 200 | [Taro programmer](https://github.com/kulaxbot) <sub>&#64;kulaxbot</sub> | **1** | 2 | <sub>Lae, Morobe province PNG</sub> |
+| 201 | [Lancer Fofora](https://github.com/Lanc512) <sub>&#64;Lanc512</sub> | **1** | 2 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 202 | [Michael Mota](https://github.com/mmotapng) <sub>&#64;mmotapng</sub> | **1** | 2 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 203 | [Nigel Kajoka](https://github.com/nkajoka) <sub>&#64;nkajoka</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
+| 204 | [Raymond Nugent](https://github.com/raynmon) <sub>&#64;raynmon</sub> | **1** | 2 | <sub>Port Moresby, NCD, Papua New Gu…</sub> |
+| 205 | [Sergio Lecegui](https://github.com/slecegui) <sub>&#64;slecegui</sub> | **1** | 2 | <sub>Papúa Nueva Guinea</sub> |
+| 206 | [soxx](https://github.com/soxx1365) <sub>&#64;soxx1365</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
+| 207 | [Katrina Tess Ignatius](https://github.com/tessygyal) <sub>&#64;tessygyal</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
+| 208 | [Charlie Vulum](https://github.com/Vulum) <sub>&#64;Vulum</sub> | **1** | 2 | <sub>Papua New Guinea</sub> |
+| 209 | [Peniel Ipo](https://github.com/11300639PEIP) <sub>&#64;11300639PEIP</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 210 | [Aries♈3000](https://github.com/Aries3000) <sub>&#64;Aries3000</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 211 | [Atoraea](https://github.com/Atoraea) <sub>&#64;Atoraea</sub> | **1** | 1 | <sub>Port Moresby, NCD, Papua New Gu…</sub> |
+| 212 | [Odeela](https://github.com/AuAeamu) <sub>&#64;AuAeamu</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 213 | [Bajiko](https://github.com/Bajiko) <sub>&#64;Bajiko</sub> | **1** | 1 | <sub>Madang, Papua New Guinea</sub> |
+| 214 | [t0nStark](https://github.com/bellybird28) <sub>&#64;bellybird28</sub> | **1** | 1 | <sub>Port Moresby, PNG</sub> |
+| 215 | [Billy Tony](https://github.com/billwhite16) <sub>&#64;billwhite16</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 216 | [Blasius Sine](https://github.com/BSJohn01) <sub>&#64;BSJohn01</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 217 | [CCDA-ICT (Dev Team)](https://github.com/CCDA-ICT) <sub>&#64;CCDA-ICT</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 218 | [MacLachlan Los](https://github.com/Core101) <sub>&#64;Core101</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 219 | [Cain Siwick](https://github.com/csiwick) <sub>&#64;csiwick</sub> | **1** | 1 | <sub>Lae, Papua New Guinea</sub> |
+| 220 | [Derrick Laka](https://github.com/derricklaka24) <sub>&#64;derricklaka24</sub> | **1** | 1 | <sub>Port Moresby, NCD</sub> |
+| 221 | [Damien](https://github.com/dkup2000) <sub>&#64;dkup2000</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 222 | [Casper N&#39;drih](https://github.com/DreamIncorporation) <sub>&#64;DreamIncorporation</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 223 | [Dzagoo](https://github.com/Dzagoo) <sub>&#64;Dzagoo</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 224 | [David Francis](https://github.com/fdavid777) <sub>&#64;fdavid777</sub> | **1** | 1 | <sub>Southern Highlands Province</sub> |
+| 225 | [FrancisMokoi](https://github.com/FrancisMokoi) <sub>&#64;FrancisMokoi</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 226 | [Gebi Brian](https://github.com/Gebi-Brian) <sub>&#64;Gebi-Brian</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 227 | [Geoffrey Jones](https://github.com/geoffreyjones) <sub>&#64;geoffreyjones</sub> | **1** | 1 | <sub>Lae, Papua New Guinea</sub> |
+| 228 | [Nash Junnie](https://github.com/hannah037spy) <sub>&#64;hannah037spy</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 229 | [Hasadee](https://github.com/Hasadee) <sub>&#64;Hasadee</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 230 | [Jack Hulama](https://github.com/Haveva) <sub>&#64;Haveva</sub> | **1** | 1 | <sub>Lae - Papua New Guinea</sub> |
+| 231 | [IsmaelDaera](https://github.com/IsmaelDaera) <sub>&#64;IsmaelDaera</sub> | **1** | 1 | <sub>Papua new Guinea</sub> |
+| 232 | [Jerry Talkava](https://github.com/JezzaMahn) <sub>&#64;JezzaMahn</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 233 | [Nickson Yakasen](https://github.com/Jnrpalus) <sub>&#64;Jnrpalus</sub> | **1** | 1 | <sub>Port Moresby</sub> |
+| 234 | [Joshua Salawia](https://github.com/Jojo438) <sub>&#64;Jojo438</sub> | **1** | 1 | <sub>Papua New Guinea</sub> |
+| 235 | [Jonathan Patel](https://github.com/jonapatel) <sub>&#64;jonapatel</sub> | **1** | 1 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 236 | [Kennioth SAUSEWAGEN](https://github.com/kenny-swagen) <sub>&#64;kenny-swagen</sub> | **1** | 1 | <sub>Lae, Papua New Guinea</sub> |
 | 237 | [Martin S. Bart](https://github.com/Koboniie13) <sub>&#64;Koboniie13</sub> | **1** | 1 | <sub>Madang, Papua New Guinea</sub> |
 | 238 | [Nims](https://github.com/NimsonK) <sub>&#64;NimsonK</sub> | **1** | 1 | <sub>Lae, Papua New Guinea</sub> |
 | 239 | [Orlando N. Mercado](https://github.com/nq-nahftl1) <sub>&#64;nq-nahftl1</sub> | **1** | 1 | <sub>Port Moresby</sub> |

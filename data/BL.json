@@ -5,7 +5,7 @@
 "country": {"code":"BL","name":"St. Barthélemy","slug":"st-barthelemy"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":24,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":14,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":24,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":14,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQkukzw","name":"redteam-ai-benchmark","nameWithOwner":"Hackteam-Red/redteam-ai-benchmark","url":"https://github.com/Hackteam-Red/redteam-ai-benchmark","description":null,"stars":4,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-12-08T11:16:40Z","pushedAt":"2025-12-08T11:17:17Z","archived":false,"owner":{"login":"Hackteam-Red","name":"Hackteam.Red","type":"Organization","url":"https://github.com/Hackteam-Red","location":"Saint Barthélemy","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMDM5NzE3NzY=","name":"vizrt","nameWithOwner":"cadiou/vizrt","url":"https://github.com/cadiou/vizrt","description":null,"stars":3,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2019-08-23T09:52:24Z","pushedAt":"2026-11-24T07:03:13Z","archived":false,"owner":{"login":"cadiou","name":"Baptiste Cadiou","type":"User","url":"https://github.com/cadiou","location":"Saint-Barthélemy","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"},
@@ -32,8 +32,8 @@
   {"rank":23,"id":"R_kgDOMxnS0g","name":"sandstormundead","nameWithOwner":"sandstormundead/sandstormundead","url":"https://github.com/sandstormundead/sandstormundead","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-14T11:18:24Z","pushedAt":"2024-09-14T11:18:34Z","archived":false,"owner":{"login":"sandstormundead","name":null,"type":"User","url":"https://github.com/sandstormundead","location":"St. Barthélemy (BL)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-16"},
   {"rank":24,"id":"R_kgDOS2fNGA","name":"booking_script","nameWithOwner":"tonyshuzhi666/booking_script","url":"https://github.com/tonyshuzhi666/booking_script","description":null,"stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2026-06-10T13:08:58Z","pushedAt":"2026-06-11T01:36:27Z","archived":false,"owner":{"login":"tonyshuzhi666","name":"温志诚","type":"User","url":"https://github.com/tonyshuzhi666","location":"圣巴泰勒米","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "1ef13f594c8565f8",
-"updatedAt": "2026-12-17T06:29:00.847Z",
+"contentHash": "7762e22ebdcad6df",
+"updatedAt": "2026-12-17T09:10:53.337Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-17T06:29:00.847Z"
+"generatedAt": "2026-12-17T09:10:53.337Z"
 }

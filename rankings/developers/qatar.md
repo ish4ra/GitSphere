@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/rasulkhanbayov"><img src="https://avatars.githubusercontent.com/u/67190693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasulkhanbayov"><b>Rasul Khanbayov</b></a><br><sub>&#64;rasulkhanbayov</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -896,10 +896,10 @@
 | 254 | [Akinwunmi Lateef](https://github.com/latakin) <sub>&#64;latakin</sub> | **7** | 36 | <sub>Doha, Qatar</sub> |
 | 255 | [OurangZeb Khan](https://github.com/ourangzeb) <sub>&#64;ourangzeb</sub> | **7** | 36 | <sub>Qatar</sub> |
 | 256 | [hamzaqtr-313](https://github.com/Hamzaqtr-313) <sub>&#64;Hamzaqtr-313</sub> | **7** | 33 | <sub>Doha, Qatar</sub> |
-| 257 | [Mohamed Abubaker](https://github.com/moabubakerr) <sub>&#64;moabubakerr</sub> | **7** | 33 | <sub>Doha, Qatar</sub> |
-| 258 | [Tareq Abu Saleh](https://github.com/Tareq-Ghassan) <sub>&#64;Tareq-Ghassan</sub> | **7** | 32 | <sub>Qatar</sub> |
-| 259 | [Asemerald](https://github.com/Asemerald) <sub>&#64;Asemerald</sub> | **7** | 29 | <sub>Doha, Qatar</sub> |
-| 260 | [YASSlNE](https://github.com/YASSlNE) <sub>&#64;YASSlNE</sub> | **7** | 29 | <sub>Lusail, Qatar</sub> |
+| 257 | [Tareq Abu Saleh](https://github.com/Tareq-Ghassan) <sub>&#64;Tareq-Ghassan</sub> | **7** | 32 | <sub>Qatar</sub> |
+| 258 | [Asemerald](https://github.com/Asemerald) <sub>&#64;Asemerald</sub> | **7** | 29 | <sub>Doha, Qatar</sub> |
+| 259 | [YASSlNE](https://github.com/YASSlNE) <sub>&#64;YASSlNE</sub> | **7** | 29 | <sub>Lusail, Qatar</sub> |
+| 260 | [Mohamed Abubaker](https://github.com/moabubakerr) <sub>&#64;moabubakerr</sub> | **7** | 28 | <sub>Doha, Qatar</sub> |
 | 261 | [Peter Sotomango](https://github.com/PeterTheMango) <sub>&#64;PeterTheMango</sub> | **7** | 27 | <sub>Qatar</sub> |
 | 262 | [Muhammad Umair Ansar](https://github.com/umairansar) <sub>&#64;umairansar</sub> | **7** | 26 | <sub>Doha, Qatar</sub> |
 | 263 | [Steve Shema](https://github.com/Steve0012345) <sub>&#64;Steve0012345</sub> | **7** | 21 | <sub>Doha, Qatar</sub> |
@@ -1672,7 +1672,7 @@
 | Qatar-Doha | 4 | ▏ | #160 <a href="https://github.com/Jasemalsadi">&#64;Jasemalsadi</a> |
 | Al Khor | 4 | ▏ | #171 <a href="https://github.com/evanferns">&#64;evanferns</a> |
 | Doha-Qatar | 4 | ▏ | #362 <a href="https://github.com/Lenashajahan555">&#64;Lenashajahan555</a> |
-| Lusail | 3 | ▏ | #260 <a href="https://github.com/YASSlNE">&#64;YASSlNE</a> |
+| Lusail | 3 | ▏ | #259 <a href="https://github.com/YASSlNE">&#64;YASSlNE</a> |
 | Qatar - Doha | 3 | ▏ | #394 <a href="https://github.com/ibrncfe">&#64;ibrncfe</a> |
 | Qatar Doha | 3 | ▏ | #764 <a href="https://github.com/bittukumarrk">&#64;bittukumarrk</a> |
 

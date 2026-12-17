@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 321</sub> | <a href="../contributors/new-caledonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 129</sub></a> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 320</sub> | <a href="../contributors/new-caledonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>320</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NC.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–321
+### Ranks 101–320
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -852,115 +852,114 @@
 | 218 | [Chen Liu](https://github.com/hollis-reed580ib) <sub>&#64;hollis-reed580ib</sub> | **0** | 1 | <sub>Nouméa, New Caledonia</sub> |
 | 219 | [ounine](https://github.com/horyaounine99-eng) <sub>&#64;horyaounine99-eng</sub> | **0** | 1 | <sub>Nouvelle-Calédonie</sub> |
 | 220 | [Kevin Trochon](https://github.com/Hukros) <sub>&#64;Hukros</sub> | **0** | 1 | <sub>New Caledonia</sub> |
-| 221 | [Kristell](https://github.com/kristellCipac) <sub>&#64;kristellCipac</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 222 | [landrygvvv](https://github.com/landrygvvv) <sub>&#64;landrygvvv</sub> | **0** | 1 | <sub>Nouméa, New Caledonia</sub> |
-| 223 | [ludNdev&#95;98](https://github.com/ludovicn-dev) <sub>&#64;ludovicn-dev</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 224 | [franck](https://github.com/lvt001) <sub>&#64;lvt001</sub> | **0** | 1 | <sub>New Caledonia</sub> |
-| 225 | [Mathis Neuhauser](https://github.com/mathisneuhauser-design) <sub>&#64;mathisneuhauser-design</sub> | **0** | 1 | <sub>New Caledonia</sub> |
-| 226 | [Matthieu MAOUDJ](https://github.com/MatthieuMAOUDJ) <sub>&#64;MatthieuMAOUDJ</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 227 | [Despinoy](https://github.com/MDPY988) <sub>&#64;MDPY988</sub> | **0** | 1 | <sub>New-Caledonia</sub> |
-| 228 | [MONIMEAU Luc](https://github.com/MONIMEAU) <sub>&#64;MONIMEAU</sub> | **0** | 1 | <sub>Noumea - New Caledonia</sub> |
-| 229 | [NakNak](https://github.com/NakNak97) <sub>&#64;NakNak97</sub> | **0** | 1 | <sub>New Caledonia</sub> |
-| 230 | [NC IT](https://github.com/ncitnea) <sub>&#64;ncitnea</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 231 | [Philippe Feracci](https://github.com/PhilippeFeracci) <sub>&#64;PhilippeFeracci</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 232 | [Selmi Thouraya](https://github.com/playade) <sub>&#64;playade</sub> | **0** | 1 | <sub>Nouvelle Calédonie</sub> |
-| 233 | [anthony attia](https://github.com/playanth95) <sub>&#64;playanth95</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 234 | [Matthieu Pot](https://github.com/Pot-M) <sub>&#64;Pot-M</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 235 | [Sébastien Delots](https://github.com/SebDelots) <sub>&#64;SebDelots</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 236 | [Trist1](https://github.com/tristan-redstone) <sub>&#64;tristan-redstone</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 237 | [vinsioux](https://github.com/vinsioux) <sub>&#64;vinsioux</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 238 | [Teva P.](https://github.com/vTa47) <sub>&#64;vTa47</sub> | **0** | 1 | <sub>Nouméa, NC</sub> |
-| 239 | [Xavier TIEDREZ](https://github.com/Xavier-Tiedrez) <sub>&#64;Xavier-Tiedrez</sub> | **0** | 1 | <sub>New Caledonia</sub> |
-| 240 | [Xavier Clavien](https://github.com/xavierclavien) <sub>&#64;xavierclavien</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 241 | [Xavier Petit](https://github.com/XavPe) <sub>&#64;XavPe</sub> | **0** | 1 | <sub>Nouméa</sub> |
-| 242 | [Yannick Pinson](https://github.com/yannickpinson) <sub>&#64;yannickpinson</sub> | **0** | 1 | <sub>Nouvelle Calédonie</sub> |
-| 243 | [Ounine horya](https://github.com/yaya148) <sub>&#64;yaya148</sub> | **0** | 1 | <sub>nouvelle calédonie</sub> |
-| 244 | [Kenny BARBIER](https://github.com/2396BAR) <sub>&#64;2396BAR</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 245 | [Cynthia TAHIATA](https://github.com/5054TAH) <sub>&#64;5054TAH</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 246 | [AdagioLegacy](https://github.com/adagiolegacy-official) <sub>&#64;adagiolegacy-official</sub> | **0** | 0 | <sub>Nouvelle calédonie</sub> |
-| 247 | [Adam McWilliams](https://github.com/Adam-SPC) <sub>&#64;Adam-SPC</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 248 | [Adrien](https://github.com/adepoortere) <sub>&#64;adepoortere</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 249 | [Alain&#64;multipass](https://github.com/alain-multipass) <sub>&#64;alain-multipass</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 250 | [Alicia Diacoma](https://github.com/aliciadkma29) <sub>&#64;aliciadkma29</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 221 | [Jérôme Beguinot](https://github.com/jbeguinot) <sub>&#64;jbeguinot</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 222 | [Kristell](https://github.com/kristellCipac) <sub>&#64;kristellCipac</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 223 | [landrygvvv](https://github.com/landrygvvv) <sub>&#64;landrygvvv</sub> | **0** | 1 | <sub>Nouméa, New Caledonia</sub> |
+| 224 | [ludNdev&#95;98](https://github.com/ludovicn-dev) <sub>&#64;ludovicn-dev</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 225 | [franck](https://github.com/lvt001) <sub>&#64;lvt001</sub> | **0** | 1 | <sub>New Caledonia</sub> |
+| 226 | [Mathis Neuhauser](https://github.com/mathisneuhauser-design) <sub>&#64;mathisneuhauser-design</sub> | **0** | 1 | <sub>New Caledonia</sub> |
+| 227 | [Matthieu MAOUDJ](https://github.com/MatthieuMAOUDJ) <sub>&#64;MatthieuMAOUDJ</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 228 | [Despinoy](https://github.com/MDPY988) <sub>&#64;MDPY988</sub> | **0** | 1 | <sub>New-Caledonia</sub> |
+| 229 | [MONIMEAU Luc](https://github.com/MONIMEAU) <sub>&#64;MONIMEAU</sub> | **0** | 1 | <sub>Noumea - New Caledonia</sub> |
+| 230 | [NakNak](https://github.com/NakNak97) <sub>&#64;NakNak97</sub> | **0** | 1 | <sub>New Caledonia</sub> |
+| 231 | [NC IT](https://github.com/ncitnea) <sub>&#64;ncitnea</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 232 | [Philippe Feracci](https://github.com/PhilippeFeracci) <sub>&#64;PhilippeFeracci</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 233 | [Selmi Thouraya](https://github.com/playade) <sub>&#64;playade</sub> | **0** | 1 | <sub>Nouvelle Calédonie</sub> |
+| 234 | [anthony attia](https://github.com/playanth95) <sub>&#64;playanth95</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 235 | [Matthieu Pot](https://github.com/Pot-M) <sub>&#64;Pot-M</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 236 | [Sébastien Delots](https://github.com/SebDelots) <sub>&#64;SebDelots</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 237 | [Trist1](https://github.com/tristan-redstone) <sub>&#64;tristan-redstone</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 238 | [vinsioux](https://github.com/vinsioux) <sub>&#64;vinsioux</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 239 | [Teva P.](https://github.com/vTa47) <sub>&#64;vTa47</sub> | **0** | 1 | <sub>Nouméa, NC</sub> |
+| 240 | [Xavier TIEDREZ](https://github.com/Xavier-Tiedrez) <sub>&#64;Xavier-Tiedrez</sub> | **0** | 1 | <sub>New Caledonia</sub> |
+| 241 | [Xavier Clavien](https://github.com/xavierclavien) <sub>&#64;xavierclavien</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 242 | [Xavier Petit](https://github.com/XavPe) <sub>&#64;XavPe</sub> | **0** | 1 | <sub>Nouméa</sub> |
+| 243 | [Yannick Pinson](https://github.com/yannickpinson) <sub>&#64;yannickpinson</sub> | **0** | 1 | <sub>Nouvelle Calédonie</sub> |
+| 244 | [Ounine horya](https://github.com/yaya148) <sub>&#64;yaya148</sub> | **0** | 1 | <sub>nouvelle calédonie</sub> |
+| 245 | [Kenny BARBIER](https://github.com/2396BAR) <sub>&#64;2396BAR</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 246 | [Cynthia TAHIATA](https://github.com/5054TAH) <sub>&#64;5054TAH</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 247 | [AdagioLegacy](https://github.com/adagiolegacy-official) <sub>&#64;adagiolegacy-official</sub> | **0** | 0 | <sub>Nouvelle calédonie</sub> |
+| 248 | [Adam McWilliams](https://github.com/Adam-SPC) <sub>&#64;Adam-SPC</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 249 | [Adrien](https://github.com/adepoortere) <sub>&#64;adepoortere</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 250 | [Alain&#64;multipass](https://github.com/alain-multipass) <sub>&#64;alain-multipass</sub> | **0** | 0 | <sub>New Caledonia</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–321</b></summary>
+<summary><b>Ranks 251–320</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Allan](https://github.com/AllanPSUD) <sub>&#64;AllanPSUD</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 252 | [Alex Gdn](https://github.com/alxgdn) <sub>&#64;alxgdn</sub> | **0** | 0 | <sub>Nouméa, Nouvelle-Calédonie</sub> |
-| 253 | [Aurélien PANIZZA](https://github.com/apanizza) <sub>&#64;apanizza</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 254 | [Apete](https://github.com/Apete-D) <sub>&#64;Apete-D</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 255 | [Louis.T](https://github.com/Arcancien) <sub>&#64;Arcancien</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 256 | [Arthur Jorari](https://github.com/Arthur2015) <sub>&#64;Arthur2015</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 257 | [Auxence](https://github.com/AuxenceNC) <sub>&#64;AuxenceNC</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 258 | [Bryan Scott](https://github.com/bryanscott) <sub>&#64;bryanscott</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 259 | [Cassandra LAMATAKI](https://github.com/cassandra07) <sub>&#64;cassandra07</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
-| 260 | [KaoriDEV](https://github.com/ccouillaud) <sub>&#64;ccouillaud</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 261 | [Clementina Pedrosa](https://github.com/Clementinais) <sub>&#64;Clementinais</sub> | **0** | 0 | <sub>new caledonia</sub> |
-| 262 | [Camille LEPORI](https://github.com/clepori) <sub>&#64;clepori</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
-| 263 | [Damien](https://github.com/DamienOpsNc) <sub>&#64;DamienOpsNc</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 264 | [David BROUSTE](https://github.com/DavidBrouste) <sub>&#64;DavidBrouste</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 265 | [Dico](https://github.com/dico-hubnc) <sub>&#64;dico-hubnc</sub> | **0** | 0 | <sub>New-Caledonia</sub> |
-| 266 | [SEELEN Dimitri](https://github.com/Dimi3ST) <sub>&#64;Dimi3ST</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
-| 267 | [Numea](https://github.com/EdwinBOEUF) <sub>&#64;EdwinBOEUF</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 268 | [Ewen](https://github.com/Ewen-gnc) <sub>&#64;Ewen-gnc</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 269 | [fateh.gouasmi](https://github.com/fatehgouasmi) <sub>&#64;fatehgouasmi</sub> | **0** | 0 | <sub>NEW CALEDONIA</sub> |
-| 270 | [François Pinault](https://github.com/fpinault988) <sub>&#64;fpinault988</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 271 | [Frederic-Coulon](https://github.com/Frederic-Coulon) <sub>&#64;Frederic-Coulon</sub> | **0** | 0 | <sub>Nouméa Nouvelle Calédonie</sub> |
-| 272 | [Gael COST](https://github.com/gaelcost) <sub>&#64;gaelcost</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 273 | [Laurent](https://github.com/gassl98800) <sub>&#64;gassl98800</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 274 | [hooligan899](https://github.com/hooligan899) <sub>&#64;hooligan899</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 275 | [houysy](https://github.com/houysy) <sub>&#64;houysy</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 276 | [isi-dev](https://github.com/isi-developper) <sub>&#64;isi-developper</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 277 | [Ivan](https://github.com/ivandelafabrik) <sub>&#64;ivandelafabrik</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
-| 278 | [Jérôme Beguinot](https://github.com/jbeguinot) <sub>&#64;jbeguinot</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 251 | [Alicia Diacoma](https://github.com/aliciadkma29) <sub>&#64;aliciadkma29</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 252 | [Allan](https://github.com/AllanPSUD) <sub>&#64;AllanPSUD</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 253 | [Alex Gdn](https://github.com/alxgdn) <sub>&#64;alxgdn</sub> | **0** | 0 | <sub>Nouméa, Nouvelle-Calédonie</sub> |
+| 254 | [Aurélien PANIZZA](https://github.com/apanizza) <sub>&#64;apanizza</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 255 | [Apete](https://github.com/Apete-D) <sub>&#64;Apete-D</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 256 | [Louis.T](https://github.com/Arcancien) <sub>&#64;Arcancien</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 257 | [Arthur Jorari](https://github.com/Arthur2015) <sub>&#64;Arthur2015</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 258 | [Auxence](https://github.com/AuxenceNC) <sub>&#64;AuxenceNC</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 259 | [Bryan Scott](https://github.com/bryanscott) <sub>&#64;bryanscott</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 260 | [Cassandra LAMATAKI](https://github.com/cassandra07) <sub>&#64;cassandra07</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
+| 261 | [KaoriDEV](https://github.com/ccouillaud) <sub>&#64;ccouillaud</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 262 | [Clementina Pedrosa](https://github.com/Clementinais) <sub>&#64;Clementinais</sub> | **0** | 0 | <sub>new caledonia</sub> |
+| 263 | [Camille LEPORI](https://github.com/clepori) <sub>&#64;clepori</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
+| 264 | [Damien](https://github.com/DamienOpsNc) <sub>&#64;DamienOpsNc</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 265 | [David BROUSTE](https://github.com/DavidBrouste) <sub>&#64;DavidBrouste</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 266 | [Dico](https://github.com/dico-hubnc) <sub>&#64;dico-hubnc</sub> | **0** | 0 | <sub>New-Caledonia</sub> |
+| 267 | [SEELEN Dimitri](https://github.com/Dimi3ST) <sub>&#64;Dimi3ST</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
+| 268 | [Numea](https://github.com/EdwinBOEUF) <sub>&#64;EdwinBOEUF</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 269 | [Ewen](https://github.com/Ewen-gnc) <sub>&#64;Ewen-gnc</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 270 | [fateh.gouasmi](https://github.com/fatehgouasmi) <sub>&#64;fatehgouasmi</sub> | **0** | 0 | <sub>NEW CALEDONIA</sub> |
+| 271 | [François Pinault](https://github.com/fpinault988) <sub>&#64;fpinault988</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 272 | [Frederic-Coulon](https://github.com/Frederic-Coulon) <sub>&#64;Frederic-Coulon</sub> | **0** | 0 | <sub>Nouméa Nouvelle Calédonie</sub> |
+| 273 | [Gael COST](https://github.com/gaelcost) <sub>&#64;gaelcost</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 274 | [Laurent](https://github.com/gassl98800) <sub>&#64;gassl98800</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 275 | [hooligan899](https://github.com/hooligan899) <sub>&#64;hooligan899</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 276 | [houysy](https://github.com/houysy) <sub>&#64;houysy</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 277 | [isi-dev](https://github.com/isi-developper) <sub>&#64;isi-developper</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 278 | [Ivan](https://github.com/ivandelafabrik) <sub>&#64;ivandelafabrik</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
 | 279 | [Jean-Simon CHAUDIER](https://github.com/Jean-SimonNC) <sub>&#64;Jean-SimonNC</sub> | **0** | 0 | <sub>Nouméa</sub> |
 | 280 | [Pedoia](https://github.com/JPedoia) <sub>&#64;JPedoia</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 281 | [Jean Peurfri](https://github.com/jumperfree) <sub>&#64;jumperfree</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 282 | [Laurent SAI](https://github.com/laurent-cloud) <sub>&#64;laurent-cloud</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
-| 283 | [Laure Rodrigues](https://github.com/LaureTiki) <sub>&#64;LaureTiki</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 284 | [ludNdev](https://github.com/ludNdev98) <sub>&#64;ludNdev98</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 285 | [Mathieu Barret](https://github.com/mathieu-barret-gouv-nc) <sub>&#64;mathieu-barret-gouv-nc</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 286 | [mathieufab](https://github.com/mathieufab) <sub>&#64;mathieufab</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 287 | [Mathilde Ménil](https://github.com/MathildeMl) <sub>&#64;MathildeMl</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 288 | [Léo HUERTA](https://github.com/melchisedech) <sub>&#64;melchisedech</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
-| 289 | [Marc GUEPY](https://github.com/MGU-687) <sub>&#64;MGU-687</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 290 | [Brayan Spencer](https://github.com/mu-chter) <sub>&#64;mu-chter</sub> | **0** | 0 | <sub>Oceanside, New Caledonia</sub> |
-| 291 | [mynetnc](https://github.com/mynetnc) <sub>&#64;mynetnc</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
-| 292 | [Nadia Dubois](https://github.com/nolan830p) <sub>&#64;nolan830p</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
-| 293 | [Numerobis98](https://github.com/Numerobis98) <sub>&#64;Numerobis98</sub> | **0** | 0 | <sub>New caledonia</sub> |
-| 294 | [OmixAnalytics](https://github.com/omixanalytics) <sub>&#64;omixanalytics</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
-| 295 | [opvanc](https://github.com/opvanc) <sub>&#64;opvanc</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 296 | [Zakhy Ounine](https://github.com/ounine3-png) <sub>&#64;ounine3-png</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
-| 297 | [Pauline Wisp](https://github.com/Paulinewisp) <sub>&#64;Paulinewisp</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 298 | [Pierre-Emmanuel DEGRYSE](https://github.com/pierromanu) <sub>&#64;pierromanu</sub> | **0** | 0 | <sub>New-Caledonia</sub> |
-| 299 | [Pierre Weisse](https://github.com/pweisse) <sub>&#64;pweisse</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 300 | [Rodger HAMMER](https://github.com/rodgerhammer) <sub>&#64;rodgerhammer</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 301 | [ricky cuasay](https://github.com/roseky) <sub>&#64;roseky</sub> | **0** | 0 | <sub>new caledonia</sub> |
-| 302 | [Rebecca Wallace](https://github.com/rwallace59) <sub>&#64;rwallace59</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 303 | [Samuel Genty](https://github.com/samgty) <sub>&#64;samgty</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 304 | [Simba](https://github.com/simbabbht) <sub>&#64;simbabbht</sub> | **0** | 0 | <sub>Bordeaux, Paris, Nouvelle-Caléd…</sub> |
-| 305 | [Sylvain](https://github.com/sixrandanes) <sub>&#64;sixrandanes</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 306 | [Sébastien Leriche](https://github.com/sleriche) <sub>&#64;sleriche</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 307 | [Romain](https://github.com/smknc) <sub>&#64;smknc</sub> | **0** | 0 | <sub>nouméa</sub> |
-| 308 | [Larry Muchamad](https://github.com/SoMush) <sub>&#64;SoMush</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
-| 309 | [sseppro](https://github.com/SSEPPRO) <sub>&#64;SSEPPRO</sub> | **0** | 0 | <sub>New caledonia</sub> |
-| 310 | [Tom ROBERT](https://github.com/St4rZz) <sub>&#64;St4rZz</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
-| 311 | [Patrick](https://github.com/strzempek) <sub>&#64;strzempek</sub> | **0** | 0 | <sub>New Caledonia</sub> |
-| 312 | [Sud Tourisme](https://github.com/Sud-Tourisme) <sub>&#64;Sud-Tourisme</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 313 | [Tag NC](https://github.com/tagNC) <sub>&#64;tagNC</sub> | **0** | 0 | <sub>Nouméa</sub> |
-| 314 | [Tamfraicheur](https://github.com/tamfraicheur-emilie) <sub>&#64;tamfraicheur-emilie</sub> | **0** | 0 | <sub>nouvelle calédonie</sub> |
-| 315 | [Laurent TELINGE](https://github.com/TELINGE) <sub>&#64;TELINGE</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
-| 316 | [Clarence W](https://github.com/TheALaMenthe) <sub>&#64;TheALaMenthe</sub> | **0** | 0 | <sub>Nouméa, Nouvelle Calédonie</sub> |
-| 317 | [William](https://github.com/VilliX3S) <sub>&#64;VilliX3S</sub> | **0** | 0 | <sub>New-Caledonia</sub> |
-| 318 | [Vincent](https://github.com/vincenttrouillat) <sub>&#64;vincenttrouillat</sub> | **0** | 0 | <sub>New caledonia</sub> |
-| 319 | [Hennerick ROY](https://github.com/Workload-HR) <sub>&#64;Workload-HR</sub> | **0** | 0 | <sub>New caledonia</sub> |
-| 320 | [Yoann Nouveau](https://github.com/Y-anon) <sub>&#64;Y-anon</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
-| 321 | [Yoan-VDN.nc](https://github.com/Yoan-VDNnc) <sub>&#64;Yoan-VDNnc</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 281 | [Laurent SAI](https://github.com/laurent-cloud) <sub>&#64;laurent-cloud</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
+| 282 | [Laure Rodrigues](https://github.com/LaureTiki) <sub>&#64;LaureTiki</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 283 | [ludNdev](https://github.com/ludNdev98) <sub>&#64;ludNdev98</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 284 | [Mathieu Barret](https://github.com/mathieu-barret-gouv-nc) <sub>&#64;mathieu-barret-gouv-nc</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 285 | [mathieufab](https://github.com/mathieufab) <sub>&#64;mathieufab</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 286 | [Mathilde Ménil](https://github.com/MathildeMl) <sub>&#64;MathildeMl</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 287 | [Léo HUERTA](https://github.com/melchisedech) <sub>&#64;melchisedech</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
+| 288 | [Marc GUEPY](https://github.com/MGU-687) <sub>&#64;MGU-687</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 289 | [Brayan Spencer](https://github.com/mu-chter) <sub>&#64;mu-chter</sub> | **0** | 0 | <sub>Oceanside, New Caledonia</sub> |
+| 290 | [mynetnc](https://github.com/mynetnc) <sub>&#64;mynetnc</sub> | **0** | 0 | <sub>Noumea, New Caledonia</sub> |
+| 291 | [Nadia Dubois](https://github.com/nolan830p) <sub>&#64;nolan830p</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
+| 292 | [Numerobis98](https://github.com/Numerobis98) <sub>&#64;Numerobis98</sub> | **0** | 0 | <sub>New caledonia</sub> |
+| 293 | [OmixAnalytics](https://github.com/omixanalytics) <sub>&#64;omixanalytics</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
+| 294 | [opvanc](https://github.com/opvanc) <sub>&#64;opvanc</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 295 | [Zakhy Ounine](https://github.com/ounine3-png) <sub>&#64;ounine3-png</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
+| 296 | [Pauline Wisp](https://github.com/Paulinewisp) <sub>&#64;Paulinewisp</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 297 | [Pierre-Emmanuel DEGRYSE](https://github.com/pierromanu) <sub>&#64;pierromanu</sub> | **0** | 0 | <sub>New-Caledonia</sub> |
+| 298 | [Pierre Weisse](https://github.com/pweisse) <sub>&#64;pweisse</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 299 | [Rodger HAMMER](https://github.com/rodgerhammer) <sub>&#64;rodgerhammer</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 300 | [ricky cuasay](https://github.com/roseky) <sub>&#64;roseky</sub> | **0** | 0 | <sub>new caledonia</sub> |
+| 301 | [Rebecca Wallace](https://github.com/rwallace59) <sub>&#64;rwallace59</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 302 | [Samuel Genty](https://github.com/samgty) <sub>&#64;samgty</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 303 | [Simba](https://github.com/simbabbht) <sub>&#64;simbabbht</sub> | **0** | 0 | <sub>Bordeaux, Paris, Nouvelle-Caléd…</sub> |
+| 304 | [Sylvain](https://github.com/sixrandanes) <sub>&#64;sixrandanes</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 305 | [Sébastien Leriche](https://github.com/sleriche) <sub>&#64;sleriche</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 306 | [Romain](https://github.com/smknc) <sub>&#64;smknc</sub> | **0** | 0 | <sub>nouméa</sub> |
+| 307 | [Larry Muchamad](https://github.com/SoMush) <sub>&#64;SoMush</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
+| 308 | [sseppro](https://github.com/SSEPPRO) <sub>&#64;SSEPPRO</sub> | **0** | 0 | <sub>New caledonia</sub> |
+| 309 | [Tom ROBERT](https://github.com/St4rZz) <sub>&#64;St4rZz</sub> | **0** | 0 | <sub>Nouvelle-Calédonie</sub> |
+| 310 | [Patrick](https://github.com/strzempek) <sub>&#64;strzempek</sub> | **0** | 0 | <sub>New Caledonia</sub> |
+| 311 | [Sud Tourisme](https://github.com/Sud-Tourisme) <sub>&#64;Sud-Tourisme</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 312 | [Tag NC](https://github.com/tagNC) <sub>&#64;tagNC</sub> | **0** | 0 | <sub>Nouméa</sub> |
+| 313 | [Tamfraicheur](https://github.com/tamfraicheur-emilie) <sub>&#64;tamfraicheur-emilie</sub> | **0** | 0 | <sub>nouvelle calédonie</sub> |
+| 314 | [Laurent TELINGE](https://github.com/TELINGE) <sub>&#64;TELINGE</sub> | **0** | 0 | <sub>Nouvelle Calédonie</sub> |
+| 315 | [Clarence W](https://github.com/TheALaMenthe) <sub>&#64;TheALaMenthe</sub> | **0** | 0 | <sub>Nouméa, Nouvelle Calédonie</sub> |
+| 316 | [William](https://github.com/VilliX3S) <sub>&#64;VilliX3S</sub> | **0** | 0 | <sub>New-Caledonia</sub> |
+| 317 | [Vincent](https://github.com/vincenttrouillat) <sub>&#64;vincenttrouillat</sub> | **0** | 0 | <sub>New caledonia</sub> |
+| 318 | [Hennerick ROY](https://github.com/Workload-HR) <sub>&#64;Workload-HR</sub> | **0** | 0 | <sub>New caledonia</sub> |
+| 319 | [Yoann Nouveau](https://github.com/Y-anon) <sub>&#64;Y-anon</sub> | **0** | 0 | <sub>Nouméa, New Caledonia</sub> |
+| 320 | [Yoan-VDN.nc](https://github.com/Yoan-VDNnc) <sub>&#64;Yoan-VDNnc</sub> | **0** | 0 | <sub>New Caledonia</sub> |
 
 </details>
 
@@ -971,10 +970,10 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Nouméa | 110 | ████████ | #2 <a href="https://github.com/ellisp">&#64;ellisp</a> |
+| Nouméa | 109 | ████████ | #2 <a href="https://github.com/ellisp">&#64;ellisp</a> |
 | Noumea | 27 | ██ | #1 <a href="https://github.com/AkiraLaine">&#64;AkiraLaine</a> |
 | Nouvelle-Calédonie | 21 | █▌ | #3 <a href="https://github.com/a-thomas">&#64;a-thomas</a> |
-| New-Caledonia | 18 | █▎ | #14 <a href="https://github.com/andymalo43">&#64;andymalo43</a> |
+| New-Caledonia | 18 | █▍ | #14 <a href="https://github.com/andymalo43">&#64;andymalo43</a> |
 | Nouvelle Calédonie | 15 | █▏ | #32 <a href="https://github.com/olivejp">&#64;olivejp</a> |
 | New Caledonia (NC) | 4 | ▎ | #157 <a href="https://github.com/kirkadezlife">&#64;kirkadezlife</a> |
 | Nieuw-Caledonië (NC) | 3 | ▎ | #161 <a href="https://github.com/chickendicaprio">&#64;chickendicaprio</a> |
@@ -988,7 +987,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 321 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 320 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 44 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

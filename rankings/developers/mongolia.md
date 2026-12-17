@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,45 +430,45 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/otsenguun"><img src="https://avatars.githubusercontent.com/u/17645182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otsenguun"><b>Tsenguun</b></a><br><sub>&#64;otsenguun</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">23</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/dambiikhorol"><img src="https://avatars.githubusercontent.com/u/12840181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dambiikhorol"><b>DaMBi</b></a><br><sub>&#64;dambiikhorol</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">10</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/enkhee"><img src="https://avatars.githubusercontent.com/u/1201860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enkhee"><b>Enkhbayar Wiki</b></a><br><sub>&#64;enkhee</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/BilguunBttgs"><img src="https://avatars.githubusercontent.com/u/145326133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BilguunBttgs"><b>Battugs Bilguun</b></a><br><sub>&#64;BilguunBttgs</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">33</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/nasaa0528"><img src="https://avatars.githubusercontent.com/u/13975300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasaa0528"><b>Nasantogtokh Amarsaikhan</b></a><br><sub>&#64;nasaa0528</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">33</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/billyboar"><img src="https://avatars.githubusercontent.com/u/5547044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billyboar"><b>Bilegt Battumur</b></a><br><sub>&#64;billyboar</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">28</td>
 <td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/otsenguun"><img src="https://avatars.githubusercontent.com/u/17645182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otsenguun"><b>Tsenguun</b></a><br><sub>&#64;otsenguun</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">23</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

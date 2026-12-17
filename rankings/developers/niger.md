@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 527</sub> | <a href="../contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -959,7 +959,7 @@
 | 317 | [Issoufa](https://github.com/issoufaao) <sub>&#64;issoufaao</sub> | **0** | 2 | <sub>Niger</sub> |
 | 318 | [Kollo](https://github.com/Kollo3) <sub>&#64;Kollo3</sub> | **0** | 2 | <sub>Niger</sub> |
 | 319 | [lfionkor](https://github.com/lfionkor) <sub>&#64;lfionkor</sub> | **0** | 2 | <sub>Niamey</sub> |
-| 320 | [Marc Ngoupeyi](https://github.com/Marc875-ui) <sub>&#64;Marc875-ui</sub> | **0** | 2 | <sub>Niamey</sub> |
+| 320 | [Marc Rolland Ngoupeyi](https://github.com/Marc875-ui) <sub>&#64;Marc875-ui</sub> | **0** | 2 | <sub>Niamey</sub> |
 | 321 | [Maximkaminajj](https://github.com/Master-Leaks) <sub>&#64;Master-Leaks</sub> | **0** | 2 | <sub>Niger</sub> |
 | 322 | [Ousseini Malik](https://github.com/MasterNara) <sub>&#64;MasterNara</sub> | **0** | 2 | <sub>Niger</sub> |
 | 323 | [Moïse Lompo](https://github.com/moiselompo227-crypto) <sub>&#64;moiselompo227-crypto</sub> | **0** | 2 | <sub>Niger</sub> |

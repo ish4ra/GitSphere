@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 213</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -761,11 +761,11 @@
 | 127 | [Stojce Slavkovski](https://github.com/stojce) <sub>&#64;stojce</sub> | **24** | 64 | <sub>Skopje, Macedonia</sub> |
 | 128 | [Goran Nushkov](https://github.com/nushkovg) <sub>&#64;nushkovg</sub> | **24** | 54 | <sub>Skopje, North Macedonia</sub> |
 | 129 | [Stefan Ivanovski](https://github.com/limepixl) <sub>&#64;limepixl</sub> | **24** | 37 | <sub>Skopje, North Macedonia</sub> |
-| 130 | [Aleksandar Kex Trpeski](https://github.com/kexoth) <sub>&#64;kexoth</sub> | **24** | 32 | <sub>Skopje, Macedonia</sub> |
-| 131 | [Borjan Kalinoski](https://github.com/BorjanKalinoski) <sub>&#64;BorjanKalinoski</sub> | **24** | 24 | <sub>Skopje, Macedonia</sub> |
-| 132 | [Dimitar Trajanov](https://github.com/trajanov) <sub>&#64;trajanov</sub> | **24** | 12 | <sub>Skopje, Macedonia</sub> |
-| 133 | [Damjan Velickovski](https://github.com/dumyan) <sub>&#64;dumyan</sub> | **24** | 3 | <sub>Skopje, Macedonia</sub> |
-| 134 | [bosko](https://github.com/zosko) <sub>&#64;zosko</sub> | **23** | 61 | <sub>Macedonia</sub> |
+| 130 | [Borjan Kalinoski](https://github.com/BorjanKalinoski) <sub>&#64;BorjanKalinoski</sub> | **24** | 24 | <sub>Skopje, Macedonia</sub> |
+| 131 | [Dimitar Trajanov](https://github.com/trajanov) <sub>&#64;trajanov</sub> | **24** | 12 | <sub>Skopje, Macedonia</sub> |
+| 132 | [Damjan Velickovski](https://github.com/dumyan) <sub>&#64;dumyan</sub> | **24** | 3 | <sub>Skopje, Macedonia</sub> |
+| 133 | [bosko](https://github.com/zosko) <sub>&#64;zosko</sub> | **23** | 61 | <sub>Macedonia</sub> |
+| 134 | [Aleksandar Kex Trpeski](https://github.com/kexoth) <sub>&#64;kexoth</sub> | **23** | 32 | <sub>Skopje, Macedonia</sub> |
 | 135 | [Stefan Angelovski](https://github.com/StefanAngelovski) <sub>&#64;StefanAngelovski</sub> | **23** | 23 | <sub>Skopje, Macedonia</sub> |
 | 136 | [Ilche Bedelovski](https://github.com/ilchebedelovski) <sub>&#64;ilchebedelovski</sub> | **23** | 22 | <sub>Bitola, North Macedonia</sub> |
 | 137 | [Bojan Veljanovski](https://github.com/bojanv91) <sub>&#64;bojanv91</sub> | **23** | 11 | <sub>Skopje, Macedonia</sub> |

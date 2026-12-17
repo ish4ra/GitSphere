@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 246</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 254</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/k111ra"><img src="https://avatars.githubusercontent.com/u/31136559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k111ra"><b>sidik slims</b></a><br><sub>&#64;k111ra</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">17</td>
-<td><sub>Abidjan, Côte D&#39;ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/lordkkjmix"><img src="https://avatars.githubusercontent.com/u/13110088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordkkjmix"><b>Koffi Josué Kouakou</b></a><br><sub>&#64;lordkkjmix</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">40</td>
 <td><sub>abidjan, côte d&#39;ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/k111ra"><img src="https://avatars.githubusercontent.com/u/31136559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k111ra"><b>sidik slims</b></a><br><sub>&#64;k111ra</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">18</td>
+<td><sub>Abidjan, Côte D&#39;ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 151 in round 1.
+- **Location discovery:** term 9 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

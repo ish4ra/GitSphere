@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:394b6fb3"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Albania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T01:08:02.479Z","stats":{"pages":1}},
+"active": {"term":"Albania","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T01:08:02.479Z","stats":{"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":73,"accounts":2415},
+"stats": {"requests":108,"pages":79,"accounts":2715},
 "updatedAt": "2026-12-17T01:08:02.479Z"
 }
