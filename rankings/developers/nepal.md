@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1319,7 +1319,7 @@
 | 669 | [Bashir Tahsini](https://github.com/Tahsini11) <sub>&#64;Tahsini11</sub> | **42** | 1 | <sub>Nepal</sub> |
 | 670 | [Sujan Shrestha](https://github.com/nepkoder) <sub>&#64;nepkoder</sub> | **41** | 144 | <sub>Kathmandu, Nepal</sub> |
 | 671 | [Suresh Dahal](https://github.com/coderSuresh) <sub>&#64;coderSuresh</sub> | **41** | 109 | <sub>Jhapa, Nepal</sub> |
-| 672 | [Sanket Shrestha](https://github.com/stha-sanket) <sub>&#64;stha-sanket</sub> | **41** | 108 | <sub>nepal</sub> |
+| 672 | [Sanket Shrestha](https://github.com/stha-sanket) <sub>&#64;stha-sanket</sub> | **41** | 109 | <sub>nepal</sub> |
 | 673 | [Anup Shrestha](https://github.com/AnupShrestha28) <sub>&#64;AnupShrestha28</sub> | **41** | 101 | <sub>Kathmandu, Nepal</sub> |
 | 674 | [Sujan Gainju](https://github.com/imsujan276) <sub>&#64;imsujan276</sub> | **41** | 93 | <sub>Nepal</sub> |
 | 675 | [Manoj](https://github.com/mkmpvtltd1) <sub>&#64;mkmpvtltd1</sub> | **41** | 82 | <sub>Katmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,636 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 1,694 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

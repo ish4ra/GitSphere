@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">15</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/Muller9596.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muller9596/foxigrow"><b>Muller9596/foxigrow</b></a><br><sub>http://github.com/pacifio/atlas</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">14</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/Chapa-Et.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chapa-Et/ethiopianlogos"><b>Chapa-Et/ethiopianlogos</b></a><br><sub>This is an open-source project for downloading free, high-quality vector logos of Ethiopian companies.</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>SCSS</td>
 </tr>
 <tr>

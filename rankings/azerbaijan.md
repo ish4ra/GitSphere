@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">112</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><img src="https://github.com/RasulOs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RasulOs/deki"><b>RasulOs/deki</b></a><br><sub>ML model (or several models) to describe the contents of the UI screen</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">12</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">111</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -640,38 +640,38 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/ReadAble"><b>nazarli-shabnam/ReadAble</b></a><br><sub>Mobile assistive reading app that uses on-device OCR, summarization, and TTS to make printed text easier to read for pe…</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">24</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/nextjs-discord-auth"><b>nihaddev/nextjs-discord-auth</b></a><br><sub>Next.js and Tailwindcss Discord Oauth2 Example</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/git-explain"><b>nazarli-shabnam/git-explain</b></a><br><sub>Commit smarter, not harder. Suggests git add and git commit from your changes-local heuristics or optional AI. Fast, pr…</sub></td>
+<td align="right">90</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/ReadAble"><b>nazarli-shabnam/ReadAble</b></a><br><sub>Mobile assistive reading app that uses on-device OCR, summarization, and TTS to make printed text easier to read for pe…</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">30</td>
-<td>Python</td>
+<td align="right">23</td>
+<td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Memory-Game"><b>MuradIsazade777/Memory-Game</b></a><br><sub>I have got many JS games. This one is perfect game.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Task-Tracker-API"><b>MuradIsazade777/Task-Tracker-API</b></a><br><sub>Task Tracker API — A lightweight and container-based task management system built with Go (Gin), PostgreSQL, and Docker…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/git-explain"><b>nazarli-shabnam/git-explain</b></a><br><sub>Commit smarter, not harder. Suggests git add and git commit from your changes-local heuristics or optional AI. Fast, pr…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">29</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -689,24 +689,24 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/devkit"><b>nazarli-shabnam/devkit</b></a><br><sub>CLI to set up local dev environments from a single config: dependencies, DB migrations, seed, and docker-compose genera…</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">27</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax-CMP"><b>AfigAliyev/Cinemax-CMP</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android and iOS, built with Compose Multiplatform.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Task-Tracker"><b>MuradIsazade777/Task-Tracker</b></a><br><sub>hello everyone! I used libraries and modules in C#. I like coding.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">1</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/devkit"><b>nazarli-shabnam/devkit</b></a><br><sub>CLI to set up local dev environments from a single config: dependencies, DB migrations, seed, and docker-compose genera…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">26</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -732,9 +732,9 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
+| Python | 25 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | TypeScript | 10 | ███▎ | 7.1k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| JavaScript | 9 | ██▉ | 455 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| JavaScript | 9 | ██▉ | 454 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
 | No language detected | 8 | ██▌ | 871 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | C# | 8 | ██▌ | 845 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Dart | 8 | ██▌ | 813 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |

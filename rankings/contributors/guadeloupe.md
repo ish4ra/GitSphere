@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 82</sub> |
+| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 83</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
+<td align="right"><b>612</b></td>
+<td align="right">601</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune · 15 followers</sub></td>
 <td align="right"><b>607</b></td>
 <td align="right">358</td>
 <td align="right">241</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
-<td align="right"><b>534</b></td>
-<td align="right">524</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/TearsOfCloud"><img src="https://avatars.githubusercontent.com/u/126831276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TearsOfCloud"><b>Nobody</b></a><br><sub>&#64;TearsOfCloud · 0 followers</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">57</td>
-<td align="right">81</td>
+<td align="right">110</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -762,6 +762,15 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/tbelhaj"><img src="https://avatars.githubusercontent.com/u/32959111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbelhaj"><b>tbelhaj</b></a><br><sub>&#64;tbelhaj · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
 </tbody>
 </table>
 
@@ -774,10 +783,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,927** | #1 |
 | 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **493** | #2 |
-| 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #5 |
+| 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #6 |
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
 | 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **112** | #7 |
-| 6 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **81** | #11 |
+| 6 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **110** | #11 |
 | 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **24** | #21 |
 | 8 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **21** | #3 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
@@ -813,15 +822,15 @@
 | 7 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
 | 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #22 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **1** | #4 |
-| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #6 |
+| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #5 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 268 of 272 discovered developers (4 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 272 of 272 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

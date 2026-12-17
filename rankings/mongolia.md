@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/Common-CTF-Challenges"><b>ByamB4/Common-CTF-Challenges</b></a><br><sub>Common CTF Challenges is a collection of tools and resources to help individuals improve their Capture the Flag (CTF) s…</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | JavaScript | 11 | █████▏ | 474 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
 | Java | 9 | ████▎ | 674 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
 | PHP | 8 | ███▊ | 196 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
-| Python | 7 | ███▎ | 255 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
+| Python | 7 | ███▎ | 256 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
 | No language detected | 6 | ██▉ | 53 | #64 <a href="https://github.com/Flew2k/Flew2k">Flew2k/Flew2k</a> |
 | Kotlin | 4 | █▉ | 71 | #34 <a href="https://github.com/tortuvshin/slight">tortuvshin/slight</a> |
 | Shell | 4 | █▉ | 59 | #43 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |

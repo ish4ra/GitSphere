@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 223</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu</sub></td>
-<td align="right"><b>4,411</b></td>
+<td align="right"><b>4,414</b></td>
 <td align="right">217</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Jeon Suyeol</b></a><br><sub>&#64;devxoul</sub></td>
-<td align="right"><b>4,041</b></td>
+<td align="right"><b>4,042</b></td>
 <td align="right">242</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ZeroCho"><img src="https://avatars.githubusercontent.com/u/10962668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeroCho"><b>Hyunyoung Cho</b></a><br><sub>&#64;ZeroCho</sub></td>
-<td align="right"><b>2,820</b></td>
+<td align="right"><b>2,819</b></td>
 <td align="right">94</td>
 <td><sub>Korea</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revfactory"><b>Minho Hwang</b></a><br><sub>&#64;revfactory</sub></td>
-<td align="right"><b>1,106</b></td>
+<td align="right"><b>1,108</b></td>
 <td align="right">343</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [HyunWoo Lee (Nunu Lee)](https://github.com/l2hyunwoo) <sub>&#64;l2hyunwoo</sub> | **636** | 259 | <sub>Seoul</sub> |
+| 101 | [HyunWoo Lee (Nunu Lee)](https://github.com/l2hyunwoo) <sub>&#64;l2hyunwoo</sub> | **635** | 259 | <sub>Seoul</sub> |
 | 102 | [Minjoon Seo](https://github.com/seominjoon) <sub>&#64;seominjoon</sub> | **632** | 30 | <sub>Seoul, Republic of Korea</sub> |
 | 103 | [Sung Jeon](https://github.com/BasixKOR) <sub>&#64;BasixKOR</sub> | **622** | 311 | <sub>Seoul, Republic of Korea</sub> |
 | 104 | [Woohyeon](https://github.com/rohjs) <sub>&#64;rohjs</sub> | **622** | 55 | <sub>Seoul, Korea</sub> |
@@ -860,8 +860,8 @@
 | 226 | [Kang Seonghoon](https://github.com/lifthrasiir) <sub>&#64;lifthrasiir</sub> | **378** | 115 | <sub>Republic of Korea</sub> |
 | 227 | [1ilsang](https://github.com/1ilsang) <sub>&#64;1ilsang</sub> | **378** | 101 | <sub>Seoul, Republic of Korea</sub> |
 | 228 | [hyesung oh](https://github.com/hyesungoh) <sub>&#64;hyesungoh</sub> | **376** | 113 | <sub>Seoul, Korea</sub> |
-| 229 | [Chanwoo Cho](https://github.com/GREENOVER) <sub>&#64;GREENOVER</sub> | **375** | 62 | <sub>Korea</sub> |
-| 230 | [Ahn JungMin](https://github.com/minsOne) <sub>&#64;minsOne</sub> | **374** | 134 | <sub>Seoul</sub> |
+| 229 | [Ahn JungMin](https://github.com/minsOne) <sub>&#64;minsOne</sub> | **375** | 134 | <sub>Seoul</sub> |
+| 230 | [Chanwoo Cho](https://github.com/GREENOVER) <sub>&#64;GREENOVER</sub> | **375** | 62 | <sub>Korea</sub> |
 | 231 | [우빈](https://github.com/Ubinquitous) <sub>&#64;Ubinquitous</sub> | **373** | 83 | <sub>Seoul, Korea</sub> |
 | 232 | [Kim Seohyun](https://github.com/kshjessica) <sub>&#64;kshjessica</sub> | **371** | 23 | <sub>South Korea</sub> |
 | 233 | [Alisher Togayev](https://github.com/Alisherka7) <sub>&#64;Alisherka7</sub> | **370** | 40 | <sub>Korea, Seoul</sub> |

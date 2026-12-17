@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 186</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/gentritabazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gentritabazi/laravel-api-starter"><b>gentritabazi/laravel-api-starter</b></a><br><sub>⭐️ Build APIs You Won&#39;t Hate In Laravel.</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/gentritabazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gentritabazi/vuejs-adminkit-starter"><b>gentritabazi/vuejs-adminkit-starter</b></a><br><sub>Admin Kit Dashboard Starter In Vue Js.</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">6</td>
+<td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>

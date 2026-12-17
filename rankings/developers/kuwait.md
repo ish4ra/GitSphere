@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NYAN-x-CAT"><img src="https://avatars.githubusercontent.com/u/32758426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYAN-x-CAT"><b>NYAN CAT</b></a><br><sub>&#64;NYAN-x-CAT</sub></td>
-<td align="right"><b>3,187</b></td>
+<td align="right"><b>3,186</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">15</td>
+<td><sub>Kuwait City, Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/omsi96"><img src="https://avatars.githubusercontent.com/u/8784343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omsi96"><b>Omar</b></a><br><sub>&#64;omsi96</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">101</td>
 <td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">15</td>
-<td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Kuwait City | 47 | ████████ | #12 <a href="https://github.com/ayeshakhanh">&#64;ayeshakhanh</a> |
+| Kuwait City | 47 | ████████ | #11 <a href="https://github.com/ayeshakhanh">&#64;ayeshakhanh</a> |
 | Salmiya | 8 | █▍ | #74 <a href="https://github.com/okhayat">&#64;okhayat</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

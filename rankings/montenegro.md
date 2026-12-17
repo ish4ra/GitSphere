@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,31 +206,31 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">26</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/vovkasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vovkasm/input-source-switcher"><b>vovkasm/input-source-switcher</b></a><br><sub>Command line input source switcher for Mac.</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">11</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/SimdIntroArticle"><b>Const-me/SimdIntroArticle</b></a></td>
 <td align="right"><b>147</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/vovkasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vovkasm/react-native-web-image"><b>vovkasm/react-native-web-image</b></a><br><sub>An image component for react-native with persistent disk and memory caching.</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">27</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">23</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ArthurGareginyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArthurGareginyan/privacy-policy-template"><b>ArthurGareginyan/privacy-policy-template</b></a><br><sub>Privacy Policy Template for website or app</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">604</td>
+<td align="right"><b>133</b></td>
+<td align="right">605</td>
 <td>—</td>
 </tr>
 <tr>
@@ -748,8 +748,8 @@
 | Haskell | 2 | ▊ | 86 | #82 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
-| Swift | 1 | ▍ | 144 | #30 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
-| No language detected | 1 | ▍ | 132 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
+| Swift | 1 | ▍ | 149 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| No language detected | 1 | ▍ | 133 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▍ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Objective-C | 1 | ▍ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
 | Rebol | 1 | ▍ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |

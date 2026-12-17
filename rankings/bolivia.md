@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 208</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Pericena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pericena/Droidjack"><b>Pericena/Droidjack</b></a><br><sub>Educational Android RAT - Authorized use only in controlled environments.</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">56</td>
 <td>Smali</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/Simplemoji"><b>SergioRibera/Simplemoji</b></a><br><sub>Fast Application for look your amazing emojis write in Rust</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme"><b>SergioRibera/s4rchiso-plymouth-theme</b></a><br><sub>Simple and elegants plymouth themes</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">8</td>
+<td>Nix</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/carliros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser"><b>carliros/Simple-San-Simon-Functional-Web-Browser</b></a><br><sub>A Web Browser written with Haskell</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">3</td>
 <td>Haskell</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme"><b>SergioRibera/s4rchiso-plymouth-theme</b></a><br><sub>Simple and elegants plymouth themes</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">8</td>
-<td>Nix</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
 | No language detected | 10 | ███▍ | 869 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
-| Rust | 8 | ██▋ | 465 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| Rust | 8 | ██▋ | 464 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Dart | 5 | █▋ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
 | Lua | 5 | █▋ | 308 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
@@ -750,11 +750,11 @@
 | Shell | 2 | ▋ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▋ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
 | HTML | 2 | ▋ | 63 | #46 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
-| Smali | 1 | ▍ | 156 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
+| Smali | 1 | ▍ | 155 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
 | Typst | 1 | ▍ | 54 | #33 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
 | TeX | 1 | ▍ | 41 | #45 <a href="https://github.com/cr0wg4n/plantilla-latex-tesis-proyecto-de-grado">cr0wg4n/plantilla-latex-tesis-proyecto-…</a> |
-| Haskell | 1 | ▍ | 38 | #52 <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser">carliros/Simple-San-Simon-Functional-We…</a> |
-| Nix | 1 | ▍ | 37 | #53 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
+| Haskell | 1 | ▍ | 38 | #53 <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser">carliros/Simple-San-Simon-Functional-We…</a> |
+| Nix | 1 | ▍ | 38 | #52 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
 | TSQL | 1 | ▍ | 33 | #61 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
 | Component Pascal | 1 | ▍ | 30 | #65 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
 | Kotlin | 1 | ▍ | 23 | #79 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |

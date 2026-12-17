@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/aqsharef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqsharef/flutter_grocery_app"><b>aqsharef/flutter&#95;grocery&#95;app</b></a><br><sub>A Grocery App made with Flutter.</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">43</td>
 <td>Dart</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 12 | ██████▉ | 959 | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | TypeScript | 11 | ██████▎ | 1.6k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
 | No language detected | 8 | ████▋ | 390 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
-| Dart | 7 | ████ | 473 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
+| Dart | 7 | ████ | 475 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | PHP | 7 | ████ | 333 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Kotlin | 7 | ████ | 198 | #28 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Java | 7 | ████ | 168 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |

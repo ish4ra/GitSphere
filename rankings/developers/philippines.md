@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -893,13 +893,13 @@
 | 251 | [Rodney Lei Estrada](https://github.com/hirajya) <sub>&#64;hirajya</sub> | **122** | 84 | <sub>Philippines</sub> |
 | 252 | [Mavericks Balitaan](https://github.com/mavericksbalitaan) <sub>&#64;mavericksbalitaan</sub> | **122** | 64 | <sub>Philippines</sub> |
 | 253 | [Zaw Zaw](https://github.com/thezawzaw) <sub>&#64;thezawzaw</sub> | **122** | 32 | <sub>Iloilo City, Western Visayas, PH</sub> |
-| 254 | [John Michael Go](https://github.com/JMXPSX) <sub>&#64;JMXPSX</sub> | **121** | 273 | <sub>Philippines</sub> |
-| 255 | [John Paul Ada](https://github.com/johnpaulada) <sub>&#64;johnpaulada</sub> | **121** | 149 | <sub>Makati City, Philippines</sub> |
-| 256 | [Darren Liu](https://github.com/darrenliuwei) <sub>&#64;darrenliuwei</sub> | **121** | 7 | <sub>Cebu</sub> |
+| 254 | [John Paul Ada](https://github.com/johnpaulada) <sub>&#64;johnpaulada</sub> | **121** | 149 | <sub>Makati City, Philippines</sub> |
+| 255 | [Darren Liu](https://github.com/darrenliuwei) <sub>&#64;darrenliuwei</sub> | **121** | 7 | <sub>Cebu</sub> |
+| 256 | [John Michael Go](https://github.com/JMXPSX) <sub>&#64;JMXPSX</sub> | **120** | 273 | <sub>Philippines</sub> |
 | 257 | [Exequiel Ceasar Navarrete](https://github.com/exequiel09) <sub>&#64;exequiel09</sub> | **120** | 66 | <sub>Philippines</sub> |
 | 258 | [JLBardinas](https://github.com/johnLitoBardinas) <sub>&#64;johnLitoBardinas</sub> | **120** | 12 | <sub>Bicol, Philippines</sub> |
-| 259 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **120** | 4 | <sub>Philippines</sub> |
-| 260 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **119** | 65 | <sub>Philippines</sub> |
+| 259 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **119** | 65 | <sub>Philippines</sub> |
+| 260 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **119** | 4 | <sub>Philippines</sub> |
 | 261 | [Yaoispit](https://github.com/KillienYSerman) <sub>&#64;KillienYSerman</sub> | **119** | 2 | <sub>Philippines</sub> |
 | 262 | [Stephen Sagarino Jr.](https://github.com/ReidoBoss) <sub>&#64;ReidoBoss</sub> | **118** | 35 | <sub>Cebu, Philippines</sub> |
 | 263 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **117** | 72 | <sub>Manila, Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,677 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 1,715 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

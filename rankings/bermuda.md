@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Pear1y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pear1y/CVE-2022-0540-RCE"><b>Pear1y/CVE-2022-0540-RCE</b></a><br><sub>Atlassian Jira Seraph Authentication Bypass RCE（CVE-2022-0540）</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Ruby | 13 | ████████ | 700 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
 | C# | 13 | ████████ | 340 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
-| No language detected | 11 | ██████▊ | 840 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| No language detected | 11 | ██████▊ | 839 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 7 | ████▎ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 286 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 558 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |

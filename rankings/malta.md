@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 192</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,16 +416,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">16</td>
+<td><img src="https://github.com/BatuhanYilmaz26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BatuhanYilmaz26/Auto-Subtitled-Video-Generator"><b>BatuhanYilmaz26/Auto-Subtitled-Video-Generator</b></a><br><sub>Input a YouTube video link or upload a video file and get a video with subtitles.</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/BatuhanYilmaz26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BatuhanYilmaz26/Auto-Subtitled-Video-Generator"><b>BatuhanYilmaz26/Auto-Subtitled-Video-Generator</b></a><br><sub>Input a YouTube video link or upload a video file and get a video with subtitles.</sub></td>
+<td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
 <td align="right"><b>137</b></td>
-<td align="right">29</td>
+<td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/schembriaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schembriaiden/helium-browser-nix-flake"><b>schembriaiden/helium-browser-nix-flake</b></a><br><sub>Nix Flake for Helium Browser</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">13</td>
 <td>Nix</td>
 </tr>
@@ -753,7 +753,7 @@
 | Haskell | 1 | ▌ | 170 | #47 <a href="https://github.com/mbj/stratosphere">mbj/stratosphere</a> |
 | AutoHotkey | 1 | ▌ | 156 | #51 <a href="https://github.com/Stefan-Z-Camilleri-zz/Windows-Cursor-Hider">Stefan-Z-Camilleri-zz/Windows-Cursor-Hi…</a> |
 | Scala | 1 | ▌ | 146 | #53 <a href="https://github.com/cloudmark/cats-actors">cloudmark/cats-actors</a> |
-| Nix | 1 | ▌ | 130 | #61 <a href="https://github.com/schembriaiden/helium-browser-nix-flake">schembriaiden/helium-browser-nix-flake</a> |
+| Nix | 1 | ▌ | 129 | #61 <a href="https://github.com/schembriaiden/helium-browser-nix-flake">schembriaiden/helium-browser-nix-flake</a> |
 | HCL | 1 | ▌ | 69 | #99 <a href="https://github.com/dfroberg/cluster">dfroberg/cluster</a> |
 
 </details>

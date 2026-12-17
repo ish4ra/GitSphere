@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,14 +577,14 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/JacksonTai2007"><img src="https://avatars.githubusercontent.com/u/117316518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksonTai2007"><b>Jackson Tai</b></a><br><sub>&#64;JacksonTai2007</sub></td>
+<td><a href="https://github.com/TabGuigui"><img src="https://avatars.githubusercontent.com/u/49506575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TabGuigui"><b>Gui Xingtai</b></a><br><sub>&#64;TabGuigui</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/TabGuigui"><img src="https://avatars.githubusercontent.com/u/49506575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TabGuigui"><b>Gui Xingtai</b></a><br><sub>&#64;TabGuigui</sub></td>
+<td><a href="https://github.com/JacksonTai2007"><img src="https://avatars.githubusercontent.com/u/117316518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksonTai2007"><b>Jackson Tai</b></a><br><sub>&#64;JacksonTai2007</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
 <td><sub>Macau</sub></td>
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,091 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 7 of 16 in round 1.
+- **Location discovery:** term 10 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

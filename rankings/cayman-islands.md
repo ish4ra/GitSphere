@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 88</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/PolymeshAssociation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PolymeshAssociation/Polymesh"><b>PolymeshAssociation/Polymesh</b></a><br><sub>Node for Polymesh Blockchain</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/smart-contracts"><b>etherfi-protocol/smart-contracts</b></a><br><sub>ether.fi protocol smart contracts</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">67</td>
 <td>Solidity</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 17 | ██████▊ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
 | TypeScript | 17 | ██████▊ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
-| Solidity | 7 | ██▊ | 599 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
+| Solidity | 7 | ██▊ | 598 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
 | Python | 6 | ██▍ | 680 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |

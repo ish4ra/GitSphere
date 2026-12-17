@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 235</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/AkkalDhami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkkalDhami/servercn"><b>AkkalDhami/servercn</b></a><br><sub>Servercn , the backend component registry for Node.js inspired by shadcn/ui. The shadcn philosophy for Node.js backend.</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -605,45 +605,45 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/Flutter-App-Design"><b>Nabinji/Flutter-App-Design</b></a><br><sub>Flutter ui design tutorial source code.</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">75</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">165</td>
+<td align="right">164</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/nodebeats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodebeats/nodebeats"><b>nodebeats/nodebeats</b></a><br><sub>An Open Source Content Management System built using MEAN Framework</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/exendahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exendahal/ecommerce_maui"><b>exendahal/ecommerce&#95;maui</b></a><br><sub>e-commerce design using .NET MAUI (.NET 11)</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">56</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -750,7 +750,7 @@
 | Svelte | 1 | ▌ | 434 | #30 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▌ | 218 | #70 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
 | Zig | 1 | ▌ | 207 | #73 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
-| C# | 1 | ▌ | 172 | #88 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
+| C# | 1 | ▌ | 172 | #89 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

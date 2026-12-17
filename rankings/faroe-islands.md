@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 135</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 66</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 135</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 67</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

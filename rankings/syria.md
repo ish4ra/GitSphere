@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 194</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/Hotel-Management-System"><b>Syrian-Open-Source/Hotel-Management-System</b></a><br><sub>Our online Hotel Management System is a web application. This system was developed to automate day to day activity of a…</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>

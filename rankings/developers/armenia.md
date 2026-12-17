@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/DavMovsesyan2002"><img src="https://avatars.githubusercontent.com/u/51234151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavMovsesyan2002"><b>DavMovsesyan2002</b></a><br><sub>&#64;DavMovsesyan2002</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">23</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
@@ -911,7 +911,7 @@
 | 269 | [Sergey Pimenov](https://github.com/pimenov) <sub>&#64;pimenov</sub> | **29** | 13 | <sub>Yerevan, Armenia</sub> |
 | 270 | [Sargis Hovsepyan](https://github.com/Sargis-Hovsepyan) <sub>&#64;Sargis-Hovsepyan</sub> | **29** | 7 | <sub>Yerevan, Armenia</sub> |
 | 271 | [ali honarmand](https://github.com/honarmanly) <sub>&#64;honarmanly</sub> | **29** | 5 | <sub>Armenia, Yerevan</sub> |
-| 272 | [Ashkan Yaghoobi](https://github.com/ashkanjaycob) <sub>&#64;ashkanjaycob</sub> | **28** | 57 | <sub>Yerevan , Armenia</sub> |
+| 272 | [Ashkan Yaghoobi](https://github.com/ashkanyaghoobi) <sub>&#64;ashkanyaghoobi</sub> | **28** | 57 | <sub>Yerevan , Armenia</sub> |
 | 273 | [Max Andreev](https://github.com/Maksandre) <sub>&#64;Maksandre</sub> | **28** | 54 | <sub>Armenia</sub> |
 | 274 | [Ren • rf0x3d](https://github.com/rfoxxxy) <sub>&#64;rfoxxxy</sub> | **28** | 49 | <sub>Yerevan, Armenia</sub> |
 | 275 | [Sergei Chudov](https://github.com/WindowGenerator) <sub>&#64;WindowGenerator</sub> | **28** | 45 | <sub>Armenia</sub> |

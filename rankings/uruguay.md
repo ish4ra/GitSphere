@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ngonzalvez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngonzalvez/rest-facade"><b>ngonzalvez/rest-facade</b></a><br><sub>Node.js module that abstracts the process of consuming a REST endpoint.</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/santimattius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santimattius/structured-coroutines"><b>santimattius/structured-coroutines</b></a><br><sub>The definitive toolkit for enforcing safety, predictability, and efficiency in Kotlin Coroutines.</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">4</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/oj_serializers"><b>ElMassimo/oj&#95;serializers</b></a><br><sub>⚡️ Faster JSON serialization for Ruby on Rails. Easily migrate away from Active Model Serializers.</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">9</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/santimattius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santimattius/structured-coroutines"><b>santimattius/structured-coroutines</b></a><br><sub>The definitive toolkit for enforcing safety, predictability, and efficiency in Kotlin Coroutines.</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">4</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/gerfagerfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerfagerfa/car_rental"><b>gerfagerfa/car&#95;rental</b></a><br><sub>Car Rental App in Flutter</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">65</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -742,7 +742,7 @@
 | No language detected | 3 | █▏ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▏ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
 | Rust | 3 | █▏ | 1.1k | #25 <a href="https://github.com/pythonlover02/volt-gui">pythonlover02/volt-gui</a> |
-| Kotlin | 3 | █▏ | 562 | #61 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
+| Kotlin | 3 | █▏ | 563 | #61 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | Dart | 2 | ▊ | 1.6k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | C++ | 2 | ▊ | 859 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |

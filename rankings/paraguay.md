@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">88</td>
+<td align="right"><b>187</b></td>
+<td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -129,23 +129,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">43</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/nemesiscodex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemesiscodex/actix-todo"><b>nemesiscodex/actix-todo</b></a><br><sub>Todo list API made in rust + actix-web + tokio-postgres</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">20</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Gameeky"><b>tchx84/Gameeky</b></a><br><sub>Play, create and learn</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">12</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">38</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | HTML | 4 | █▋ | 242 | #26 <a href="https://github.com/betofleitass/django_point_of_sale">betofleitass/django&#95;point&#95;of&#95;sale</a> |
 | C++ | 3 | █▎ | 569 | #8 <a href="https://github.com/matiasinsaurralde/go-dotnet">matiasinsaurralde/go-dotnet</a> |
 | Java | 3 | █▎ | 442 | #13 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
-| Rust | 3 | █▎ | 264 | #16 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
+| Rust | 3 | █▎ | 264 | #17 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 3 | █▎ | 230 | #24 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |
 | Kotlin | 3 | █▎ | 208 | #32 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |
 | Swift | 2 | ▉ | 159 | #23 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |

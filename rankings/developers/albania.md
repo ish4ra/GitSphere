@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 216</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 220</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kukalajet"><b>Jeton Kukalaj</b></a><br><sub>&#64;kukalajet</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">23</td>
-<td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/kocaqi"><img src="https://avatars.githubusercontent.com/u/93770175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kocaqi"><b>Kleo Kocaqi</b></a><br><sub>&#64;kocaqi</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">9</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/alifaraji64"><img src="https://avatars.githubusercontent.com/u/59441233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alifaraji64"><b>alifaraji64</b></a><br><sub>&#64;alifaraji64</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">88</td>
 <td><sub>albania</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/kukalajet"><img src="https://avatars.githubusercontent.com/u/20740821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kukalajet"><b>Jeton Kukalaj</b></a><br><sub>&#64;kukalajet</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">23</td>
+<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

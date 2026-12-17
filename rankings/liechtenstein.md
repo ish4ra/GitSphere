@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | <a href="./contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 99</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 288</sub></a> | <a href="./contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟡 101</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/api"><b>vodtv/api</b></a><br><sub>MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">52</td>
+<td align="right"><b>175</b></td>
+<td align="right">53</td>
 <td>JavaScript</td>
 </tr>
 <tr>

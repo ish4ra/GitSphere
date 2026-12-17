@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 210</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">67</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/hherzl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise"><b>hherzl/EntityFrameworkCoreForTheEnterprise</b></a><br><sub>Entity Framework Core 2 for the Enterprise</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">89</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">66</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>

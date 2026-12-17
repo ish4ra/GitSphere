@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 180</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,290 +437,290 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/VodacomMZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VodacomMZ/godantic"><b>VodacomMZ/godantic</b></a><br><sub>godantic is a Go package that provides functionality for decoding JSON data and validating it against a given object st…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/iniohd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iniohd/otslider"><b>iniohd/otslider</b></a><br><sub>otSlider (OneTime Slider) is a powerful and intuitive slider built from plain/vanilla Javascript, which is suitable for…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/RaggioAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaggioAI/Dondza"><b>RaggioAI/Dondza</b></a><br><sub>Dondza – Inteligência Artificial para Línguas Tradicionais</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Evgueni-Nenane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Evgueni-Nenane/Evgueni-Nenane"><b>Evgueni-Nenane/Evgueni-Nenane</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/joseseie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joseseie/js-script-ubuntu"><b>joseseie/js-script-ubuntu</b></a><br><sub>Script com configurações completa do servidor web linux ubuntu, desde a instalação do nginx , SSL até ao deploy automat…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/henck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henck/imagefs"><b>henck/imagefs</b></a><br><sub>imagefs allows you to create a file on your hard disk (or any other drive) and treat it as if it were a floppy disk. im…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/codeonweekends.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeonweekends/mpesa-php-sdk"><b>codeonweekends/mpesa-php-sdk</b></a><br><sub>(Unofficial) PHP SDK for the MPesa payment gateway by Vodacom Mozambique</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/JefferMarcelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefferMarcelino/sml-playground"><b>JefferMarcelino/sml-playground</b></a><br><sub>The backend for the online playground for SamoraLang</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Samuel-Bie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuel-Bie/mpesa-laravel-sdk"><b>Samuel-Bie/mpesa-laravel-sdk</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/AghastyGD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AghastyGD/gunda"><b>AghastyGD/gunda</b></a><br><sub>download manager for the stubborn</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/ataidechilaule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataidechilaule/Exemplo_Binding"><b>ataidechilaule/Exemplo&#95;Binding</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/KainNhantumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KainNhantumbo/maron-themes"><b>KainNhantumbo/maron-themes</b></a><br><sub>Custom Visual Studio Code Theme Extension Pack</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/PauloPhagula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PauloPhagula/persp-project"><b>PauloPhagula/persp-project</b></a> <sub>archived</sub><br><sub>&#91;ABANDONED&#93; project.el integration with perspective.el for Emacs</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ReneMuala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ReneMuala/zen"><b>ReneMuala/zen</b></a><br><sub>The zen programming language</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/arnaldo-tomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnaldo-tomo/laravel-rotabonita"><b>arnaldo-tomo/laravel-rotabonita</b></a><br><sub>Zero-configuration Laravel package that replaces numeric route IDs with YouTube-style public tokens. No traits, no mode…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/edilson258.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edilson258/bug"><b>edilson258/bug</b></a><br><sub>A stack-based programming language that compiles to Bug Virtual Machine</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Uanela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uanela/tsx-strict"><b>Uanela/tsx-strict</b></a><br><sub>The TSX with automatic Type-Checking</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Explicador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Explicador/e2Payments-php-sdk"><b>Explicador/e2Payments-php-sdk</b></a><br><sub>This package seeks to help php developers implement the e2Payments APIs without much hustle. It is based on the REST AP…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/doilio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doilio/WhatsApp"><b>doilio/WhatsApp</b></a><br><sub>This is an app that simulates chat between users just like Whatsapp</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/enoquetembe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enoquetembe/notifications-service"><b>enoquetembe/notifications-service</b></a><br><sub>A microservice to send notifications</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ataidechilaule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataidechilaule/SQLiteDemo"><b>ataidechilaule/SQLiteDemo</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><img src="https://github.com/MJrFusion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJrFusion/Docxion"><b>MJrFusion/Docxion</b></a><br><sub>Open-source Android Jetpack Compose library for viewing Microsoft Office documents, including DOC, DOCX, XLS, XLSX, PPT…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/paymentsds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paymentsds/mpesa-csharp-sdk"><b>paymentsds/mpesa-csharp-sdk</b></a><br><sub>MPesa C# SDK</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/AghastyGD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AghastyGD/alerta-edm"><b>AghastyGD/alerta-edm</b></a><br><sub>Just a simple API for getting data about upcoming power outage in Mozambique.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ataidechilaule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataidechilaule/eventListiner"><b>ataidechilaule/eventListiner</b></a><br><sub>Click Listener Event Handle</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ataidechilaule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataidechilaule/Fragmento"><b>ataidechilaule/Fragmento</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ataidechilaule.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ataidechilaule/RecyclerViewPr"><b>ataidechilaule/RecyclerViewPr</b></a><br><sub>RecyclerView-Study</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/deniodev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniodev/WEB-DEV-COURSE-EVENT"><b>deniodev/WEB-DEV-COURSE-EVENT</b></a><br><sub>Web Development Course event webpage built with HTML, CSS, and JavaScript.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/enoquetembe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enoquetembe/MyNotes"><b>enoquetembe/MyNotes</b></a><br><sub>An application to manage notes and utils links</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/SimansoftMZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimansoftMZ/SAF-T"><b>SimansoftMZ/SAF-T</b></a><br><sub>É uma biblioteca .NET para geração de ficheiros SAF-T (Standard Audit File for Tax), focada em extensibilidade multi-pa…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mozdevz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mozdevz/Mozambique-Developer-Survey"><b>mozdevz/Mozambique-Developer-Survey</b></a><br><sub>Mozambique Developer Survey is a comprehensive survey organized by MOZDEVZ to uncover the world of developers in Mozamb…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/NelsonChad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NelsonChad/Robot-IQOption"><b>NelsonChad/Robot-IQOption</b></a><br><sub>Robot trader to automate OB signals in IQOption</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/calvinchiulele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinchiulele/mpesa-mz"><b>calvinchiulele/mpesa-mz</b></a><br><sub>Unofficial Laravel package for Vodacom Mozambique M-Pesa</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/marinoricardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marinoricardo/divisoes-administrativas-api"><b>marinoricardo/divisoes-administrativas-api</b></a><br><sub>API de Divisão Administrativa de Moçambique! Esta API fornece informações sobre as províncias, distritos e bairros de M…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Calleb-Miquissene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calleb-Miquissene/Wit-Android-Challenge"><b>Calleb-Miquissene/Wit-Android-Challenge</b></a><br><sub>Weather App built using Android Achitecture Components, MVVM, Coroutines Jetpack, Retrofit and Dagger Hilt.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/gmahota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmahota/mahota-hub"><b>gmahota/mahota-hub</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/PauloPhagula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PauloPhagula/awesome-programmer-humor"><b>PauloPhagula/awesome-programmer-humor</b></a><br><sub>🤣 A curated list of jokes, koans, comics, texts, and everything related to programmer humor</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/UJC-CodeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UJC-CodeHub/denuncias_assedio_client"><b>UJC-CodeHub/denuncias&#95;assedio&#95;client</b></a><br><sub>Código-fonte e recursos para um sistema de denúncias de assédio sexual em universidades, promovendo um ambiente seguro…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/7adans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7adans/clean_tdd_mobx_modular"><b>7adans/clean&#95;tdd&#95;mobx&#95;modular</b></a><br><sub>Flutter Clean Architecture built test-first: 11 test suites across data, domain and presentation. Either-based error ha…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/gmahota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmahota/strapi-sales-app"><b>gmahota/strapi-sales-app</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/HercoZauZau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HercoZauZau/Data4School"><b>HercoZauZau/Data4School</b></a><br><sub>Mozambican Schools Data Analysis</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/JefferMarcelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefferMarcelino/whatsapp-daily-updates-bot"><b>JefferMarcelino/whatsapp-daily-updates-bot</b></a><br><sub>WhatsApp Daily Updates Bot is a simple bot that sends daily weather information and advice.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/joseseie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joseseie/e2payments-v1"><b>joseseie/e2payments-v1</b></a><br><sub>Pacote de integração de pagamentos Mpesa, Visa, Mastercard e outros no Javascript.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -735,22 +735,22 @@
 | Java | 13 | ████████ | 176 | #21 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |
 | PHP | 11 | ██████▊ | 269 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
 | No language detected | 11 | ██████▊ | 193 | #18 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
-| JavaScript | 11 | ██████▊ | 155 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
 | TypeScript | 10 | ██████▏ | 265 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
+| JavaScript | 9 | █████▌ | 141 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
 | Python | 8 | ████▉ | 672 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | Rust | 5 | ███▏ | 475 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
 | C# | 5 | ███▏ | 208 | #5 <a href="https://github.com/kezerocom/Netly">kezerocom/Netly</a> |
 | HTML | 5 | ███▏ | 134 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
-| Kotlin | 4 | ██▌ | 74 | #22 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
+| Kotlin | 5 | ███▏ | 82 | #22 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
 | Dart | 4 | ██▌ | 55 | #37 <a href="https://github.com/realrgt/mpesa_sdk_dart">realrgt/mpesa&#95;sdk&#95;dart</a> |
 | Jupyter Notebook | 4 | ██▌ | 45 | #38 <a href="https://github.com/HercoZauZau/GitHub_Insights--Mozambique">HercoZauZau/GitHub&#95;Insights--Mozambique</a> |
+| Go | 2 | █▎ | 84 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
 | C++ | 2 | █▎ | 59 | #14 <a href="https://github.com/edilsonmatola/habitual-ecommerce-app-getx">edilsonmatola/habitual-ecommerce-app-ge…</a> |
-| Shell | 2 | █▎ | 18 | #63 <a href="https://github.com/joseseie/js-script-ubuntu">joseseie/js-script-ubuntu</a> |
+| Shell | 2 | █▎ | 18 | #64 <a href="https://github.com/joseseie/js-script-ubuntu">joseseie/js-script-ubuntu</a> |
 | Adblock Filter List | 1 | ▋ | 2.3k | #1 <a href="https://github.com/DandelionSprout/adfilt">DandelionSprout/adfilt</a> |
-| Go | 1 | ▋ | 74 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
 | Vue | 1 | ▋ | 74 | #9 <a href="https://github.com/isneezy/vue-selectize">isneezy/vue-selectize</a> |
 | Vala | 1 | ▋ | 18 | #36 <a href="https://github.com/isneezy/wingpanel-indicator-dropbox">isneezy/wingpanel-indicator-dropbox</a> |
-| Emacs Lisp | 1 | ▋ | 9 | #71 <a href="https://github.com/PauloPhagula/persp-project">PauloPhagula/persp-project</a> |
+| Emacs Lisp | 1 | ▋ | 9 | #72 <a href="https://github.com/PauloPhagula/persp-project">PauloPhagula/persp-project</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 92 in round 1.
+- **Location discovery:** term 1 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

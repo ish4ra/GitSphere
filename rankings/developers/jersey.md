@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 184</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 84</sub></a> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 184</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 85</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,31 +381,31 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/carterroger"><img src="https://avatars.githubusercontent.com/u/105136729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carterroger"><b>Carter Roger</b></a><br><sub>&#64;carterroger</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td><sub>Jersey, NJ</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/martinblampied"><img src="https://avatars.githubusercontent.com/u/3713820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinblampied"><b>Martin Blampied</b></a><br><sub>&#64;martinblampied</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td><sub>Jersey &#124; Shanghai</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/dmbania"><img src="https://avatars.githubusercontent.com/u/15656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmbania"><b>david bania</b></a><br><sub>&#64;dmbania</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td><sub>Central Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/NickAponte"><img src="https://avatars.githubusercontent.com/u/42632220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickAponte"><b>NickAponte</b></a><br><sub>&#64;NickAponte</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td><sub>Bergen Country New Jersey</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/carterroger"><img src="https://avatars.githubusercontent.com/u/105136729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carterroger"><b>Carter Roger</b></a><br><sub>&#64;carterroger</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td><sub>Jersey, NJ</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

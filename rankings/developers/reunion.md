@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,108 +444,108 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/joshhoa"><img src="https://avatars.githubusercontent.com/u/108173176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshhoa"><b>Joshua Hoareau</b></a><br><sub>&#64;joshhoa</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td><sub>Réunion</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/rodeofly"><img src="https://avatars.githubusercontent.com/u/575999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodeofly"><b>Florian Tobé</b></a><br><sub>&#64;rodeofly</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">76</td>
 <td><sub>Ile de la réunion</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/torea-patissier"><img src="https://avatars.githubusercontent.com/u/71872783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torea-patissier"><b>Torea</b></a><br><sub>&#64;torea-patissier</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">64</td>
 <td><sub>Le Tampon</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/PaulMouchel"><img src="https://avatars.githubusercontent.com/u/52449717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulMouchel"><b>Paul Mouchel</b></a><br><sub>&#64;PaulMouchel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">42</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/engee974"><img src="https://avatars.githubusercontent.com/u/5074983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engee974"><b>Nicolas Grondin</b></a><br><sub>&#64;engee974</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">31</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Icezenberg"><img src="https://avatars.githubusercontent.com/u/39053639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Icezenberg"><b>Adama Diallo</b></a><br><sub>&#64;Icezenberg</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">31</td>
 <td><sub>Ile de la Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/N3ur0sis"><img src="https://avatars.githubusercontent.com/u/144489762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N3ur0sis"><b>Aymeric Robert</b></a><br><sub>&#64;N3ur0sis</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">26</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/arno974"><img src="https://avatars.githubusercontent.com/u/425243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arno974"><b>Vandecasteele</b></a><br><sub>&#64;arno974</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">16</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/fabricenativel"><img src="https://avatars.githubusercontent.com/u/72376844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabricenativel"><b>Fabrice Nativel</b></a><br><sub>&#64;fabricenativel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>Ile de la Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/ThePerenoel"><img src="https://avatars.githubusercontent.com/u/2986514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThePerenoel"><b>Loic NOEL</b></a><br><sub>&#64;ThePerenoel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Say-Goodbi"><img src="https://avatars.githubusercontent.com/u/182765904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Say-Goodbi"><b>Lucien Rivière</b></a><br><sub>&#64;Say-Goodbi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">9</td>
 <td><sub>Île de La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/BrandonCkf"><img src="https://avatars.githubusercontent.com/u/60539536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrandonCkf"><b>BrandonCKF</b></a><br><sub>&#64;BrandonCkf</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/alexandreBoy"><img src="https://avatars.githubusercontent.com/u/58479722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandreBoy"><b>Alexandre Boyer</b></a><br><sub>&#64;alexandreBoy</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/cassydjye"><img src="https://avatars.githubusercontent.com/u/182767770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cassydjye"><b>Seedjye</b></a><br><sub>&#64;cassydjye</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Laudial"><img src="https://avatars.githubusercontent.com/u/82817088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laudial"><b>Laudial</b></a><br><sub>&#64;Laudial</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td><sub>La Réunion</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/joshhoa"><img src="https://avatars.githubusercontent.com/u/108173176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshhoa"><b>Joshua Hoareau</b></a><br><sub>&#64;joshhoa</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td><sub>Réunion</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1091,7 +1091,7 @@
 | Saint-Denis | 15 | ▋ | #11 <a href="https://github.com/theo-futol">&#64;theo-futol</a> |
 | Île de la Réunion | 13 | ▌ | #16 <a href="https://github.com/cedric-famibelle-pronzola">&#64;cedric-famibelle-pronzola</a> |
 | Saint-Pierre | 8 | ▍ | #17 <a href="https://github.com/lianafinaritra">&#64;lianafinaritra</a> |
-| Le Tampon | 6 | ▎ | #62 <a href="https://github.com/torea-patissier">&#64;torea-patissier</a> |
+| Le Tampon | 6 | ▎ | #63 <a href="https://github.com/torea-patissier">&#64;torea-patissier</a> |
 | Saint Denis | 5 | ▎ | #15 <a href="https://github.com/bilbaoba">&#64;bilbaoba</a> |
 | Réunion (RE) | 4 | ▏ | #238 <a href="https://github.com/dancingninjagoat">&#64;dancingninjagoat</a> |
 | Saint Pierre | 3 | ▏ | #39 <a href="https://github.com/aurelien-baudet">&#64;aurelien-baudet</a> |

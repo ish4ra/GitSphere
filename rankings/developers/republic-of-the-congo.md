@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 184</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 815</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 188</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1027,12 +1027,12 @@
 | 385 | [M&#64;rkus](https://github.com/Marliti) <sub>&#64;Marliti</sub> | **0** | 13 | <sub>Congo</sub> |
 | 386 | [Ŧįm ŤǞŢĬ βѦϯϾӁӀ](https://github.com/Ghost-15) <sub>&#64;Ghost-15</sub> | **0** | 12 | <sub>Congo</sub> |
 | 387 | [Johann MOULEO](https://github.com/Johannmbo) <sub>&#64;Johannmbo</sub> | **0** | 12 | <sub>Congo Brazzaville</sub> |
-| 388 | [Kazadi Athanase Muamba](https://github.com/atherbeauta) <sub>&#64;atherbeauta</sub> | **0** | 11 | <sub>LUBUMBASHI DR CONGO</sub> |
-| 389 | [Benji Kabeya](https://github.com/Benji-010) <sub>&#64;Benji-010</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
-| 390 | [Luc Moyika](https://github.com/Lucmoyika) <sub>&#64;Lucmoyika</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
-| 391 | [milandouceleste](https://github.com/milandouTFOW) <sub>&#64;milandouTFOW</sub> | **0** | 11 | <sub>congo</sub> |
-| 392 | [Dr ONDIMA MOUABORE FEROL ESPOIR](https://github.com/ODF24) <sub>&#64;ODF24</sub> | **0** | 11 | <sub>Brazzaville, République du Congo</sub> |
-| 393 | [Samuel](https://github.com/samuelBA2) <sub>&#64;samuelBA2</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
+| 388 | [Samuel](https://github.com/samuelBA2) <sub>&#64;samuelBA2</sub> | **0** | 12 | <sub>Congo (République démocratique…</sub> |
+| 389 | [Kazadi Athanase Muamba](https://github.com/atherbeauta) <sub>&#64;atherbeauta</sub> | **0** | 11 | <sub>LUBUMBASHI DR CONGO</sub> |
+| 390 | [Benji Kabeya](https://github.com/Benji-010) <sub>&#64;Benji-010</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
+| 391 | [Luc Moyika](https://github.com/Lucmoyika) <sub>&#64;Lucmoyika</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
+| 392 | [milandouceleste](https://github.com/milandouTFOW) <sub>&#64;milandouTFOW</sub> | **0** | 11 | <sub>congo</sub> |
+| 393 | [Dr ONDIMA MOUABORE FEROL ESPOIR](https://github.com/ODF24) <sub>&#64;ODF24</sub> | **0** | 11 | <sub>Brazzaville, République du Congo</sub> |
 | 394 | [Sethios Académie](https://github.com/SethiosAcademie) <sub>&#64;SethiosAcademie</sub> | **0** | 11 | <sub>Goma - Dem. Rep. of Congo</sub> |
 | 395 | [Arsene Maloba](https://github.com/Setpars) <sub>&#64;Setpars</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
 | 396 | [Mboyo marcel grolain](https://github.com/Marcel-grolain) <sub>&#64;Marcel-grolain</sub> | **0** | 10 | <sub>République du Congo, Brazzaville</sub> |

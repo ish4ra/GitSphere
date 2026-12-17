@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 209</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,31 +157,31 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/EthanChan050430.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EthanChan050430/Saki-Panel"><b>EthanChan050430/Saki-Panel</b></a><br><sub>Next-gen AI-native server ops panel with an in-workspace SRE agent. Crash self-healing, safe rollbacks, Docker/game ser…</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><img src="https://github.com/walkdoer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walkdoer/Life-Time-Tracker"><b>walkdoer/Life-Time-Tracker</b></a> <sub>archived</sub><br><sub>个人时间跟踪，可视化个人活动数据，管理个人生活，利用过去来指导未来，基于柳比歇夫的统计方法</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/JacksonTai2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacksonTai2007/cc-unlock"><b>JacksonTai2007/cc-unlock</b></a></td>
-<td align="right"><b>178</b></td>
-<td align="right">24</td>
+<td align="right"><b>179</b></td>
+<td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><img src="https://github.com/dainachiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dainachiba/RiichiBooks"><b>dainachiba/RiichiBooks</b></a><br><sub>A book on riichi mahjong strategies</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">18</td>
 <td>TeX</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/EthanChan050430.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EthanChan050430/Saki-Panel"><b>EthanChan050430/Saki-Panel</b></a><br><sub>Next-gen AI-native server ops panel with an in-workspace SRE agent. Crash self-healing, safe rollbacks, Docker/game ser…</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM"><b>yczhou001/Awesome-Diffusion-LLM</b></a><br><sub>paper list, tutorial, and nano code snippet for Diffusion Large Language Models.</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/lyz05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lyz05/danmaku"><b>lyz05/danmaku</b></a><br><sub>在线视频网站弹幕解析工具，支持 B站， 芒果TV， 腾讯视频， 优酷， 爱奇艺， 巴哈姆特動畫瘋</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -241,23 +241,23 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/henryRDlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryRDlab/ElectricityTheftDetection"><b>henryRDlab/ElectricityTheftDetection</b></a><br><sub>Electricity-Theft Detection in Smart Grids</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">36</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/TroveKit"><b>1595901624/TroveKit</b></a><br><sub>An open-source, lightweight, fully offline, cross-platform toolbox.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Image-Forgery-Datasets-List"><b>greatzh/Image-Forgery-Datasets-List</b></a><br><sub>Available datasets for training and testing the method about Image Forgery Detection and Localization</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">8</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/henryRDlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henryRDlab/ElectricityTheftDetection"><b>henryRDlab/ElectricityTheftDetection</b></a><br><sub>Electricity-Theft Detection in Smart Grids</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">36</td>
 <td>—</td>
 </tr>
 <tr>
@@ -737,12 +737,12 @@
 | JavaScript | 13 | ████▏ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
 | Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
 | C++ | 8 | ██▌ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| Jupyter Notebook | 4 | █▎ | 330 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| Jupyter Notebook | 4 | █▎ | 329 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | HTML | 3 | █ | 1.7k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
-| TypeScript | 3 | █ | 348 | #20 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| TypeScript | 3 | █ | 337 | #23 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | C# | 3 | █ | 162 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
-| TeX | 1 | ▍ | 175 | #23 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
+| TeX | 1 | ▍ | 175 | #22 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
 | MATLAB | 1 | ▍ | 83 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
 | Go | 1 | ▍ | 79 | #52 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
 | Java | 1 | ▍ | 75 | #54 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
 - 101 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 16 in round 1.
+- **Location discovery:** term 10 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

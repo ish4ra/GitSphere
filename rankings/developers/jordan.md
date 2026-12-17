@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AliOsm"><img src="https://avatars.githubusercontent.com/u/7662492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliOsm"><b>Ali Hamdi Ali Fadel</b></a><br><sub>&#64;AliOsm</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">85</td>
 <td><sub>Amman - Jordan</sub></td>
 </tr>
@@ -241,22 +241,22 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/z3by"><img src="https://avatars.githubusercontent.com/u/36268825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z3by"><b>Ahmad Mostafa</b></a><br><sub>&#64;z3by</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">13</td>
-<td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/BoshraJaber"><img src="https://avatars.githubusercontent.com/u/75849120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoshraJaber"><b>Boshra Jaber</b></a><br><sub>&#64;BoshraJaber</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">138</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
+<td align="right">33</td>
+<td><a href="https://github.com/z3by"><img src="https://avatars.githubusercontent.com/u/36268825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z3by"><b>Ahmad Mostafa</b></a><br><sub>&#64;z3by</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">13</td>
+<td><sub>Jordan</sub></td>
+</tr>
+<tr>
 <td align="right">34</td>
 <td><a href="https://github.com/MohammadShehadeh"><img src="https://avatars.githubusercontent.com/u/60213956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadShehadeh"><b>Mohammad Shehadeh</b></a><br><sub>&#64;MohammadShehadeh</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">49</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -736,11 +736,11 @@
 | 102 | [Yahia Qous](https://github.com/yahiaqous) <sub>&#64;yahiaqous</sub> | **60** | 51 | <sub>Amman - Jordan</sub> |
 | 103 | [Abdulhakim Zatar](https://github.com/AbdulhakimZatar) <sub>&#64;AbdulhakimZatar</sub> | **60** | 48 | <sub>Jordan</sub> |
 | 104 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **60** | 23 | <sub>Amman, Jordan</sub> |
-| 105 | [Mohammad ALi Emran](https://github.com/maemran) <sub>&#64;maemran</sub> | **60** | 16 | <sub>Jordan</sub> |
-| 106 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **59** | 159 | <sub>Amman, Jordan</sub> |
-| 107 | [nesreensada](https://github.com/nesreensada) <sub>&#64;nesreensada</sub> | **59** | 67 | <sub>Jordan</sub> |
-| 108 | [Mohammad Alsallal](https://github.com/mohasallal) <sub>&#64;mohasallal</sub> | **59** | 44 | <sub>Jordan , Amman</sub> |
-| 109 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **59** | 21 | <sub>Amman, Jordan</sub> |
+| 105 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **60** | 21 | <sub>Amman, Jordan</sub> |
+| 106 | [Mohammad ALi Emran](https://github.com/maemran) <sub>&#64;maemran</sub> | **60** | 16 | <sub>Jordan</sub> |
+| 107 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **59** | 159 | <sub>Amman, Jordan</sub> |
+| 108 | [nesreensada](https://github.com/nesreensada) <sub>&#64;nesreensada</sub> | **59** | 67 | <sub>Jordan</sub> |
+| 109 | [Mohammad Alsallal](https://github.com/mohasallal) <sub>&#64;mohasallal</sub> | **59** | 44 | <sub>Jordan , Amman</sub> |
 | 110 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **58** | 97 | <sub>Amman-Jordan</sub> |
 | 111 | [Nihad Zeidan](https://github.com/NihadZeidan) <sub>&#64;NihadZeidan</sub> | **58** | 59 | <sub>Jordan</sub> |
 | 112 | [Jasser Khaled Alshaer](https://github.com/JasserAlshaer) <sub>&#64;JasserAlshaer</sub> | **58** | 6 | <sub>Amman - Jordan</sub> |

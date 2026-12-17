@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;810 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;810 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/XileHUD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XileHUD/poe_overlay"><b>XileHUD/poe&#95;overlay</b></a><br><sub>XileHUD is an advanced Path of Exile overlay with instant access to modifiers, bases, uniques, crafting currencies, gem…</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>

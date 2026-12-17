@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 224</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -762,9 +762,9 @@
 | 128 | [Zabihullah NOORI](https://github.com/ZabihullahNooriWardak) <sub>&#64;ZabihullahNooriWardak</sub> | **37** | 41 | <sub>kabul , Afghanistan</sub> |
 | 129 | [Marouf Ebrahimi](https://github.com/MaroufEbrahimi) <sub>&#64;MaroufEbrahimi</sub> | **37** | 30 | <sub>Herat Afghanistan</sub> |
 | 130 | [hadisa](https://github.com/hadisa) <sub>&#64;hadisa</sub> | **36** | 50 | <sub>Afghanistan</sub> |
-| 131 | [Hamidullah hamidi](https://github.com/hamidullah-hamidi) <sub>&#64;hamidullah-hamidi</sub> | **36** | 39 | <sub>Herat Afghanistan</sub> |
-| 132 | [Jafar Madadi](https://github.com/madadi-dev) <sub>&#64;madadi-dev</sub> | **35** | 4 | <sub>Kabul Afghanistan</sub> |
-| 133 | [Kazim Kayhan](https://github.com/kazimkayhan) <sub>&#64;kazimkayhan</sub> | **34** | 48 | <sub>Kabul, Afghanistan</sub> |
+| 131 | [Jafar Madadi](https://github.com/madadi-dev) <sub>&#64;madadi-dev</sub> | **35** | 4 | <sub>Kabul Afghanistan</sub> |
+| 132 | [Kazim Kayhan](https://github.com/kazimkayhan) <sub>&#64;kazimkayhan</sub> | **34** | 48 | <sub>Kabul, Afghanistan</sub> |
+| 133 | [Hamidullah hamidi](https://github.com/hamidullah-hamidi) <sub>&#64;hamidullah-hamidi</sub> | **34** | 39 | <sub>Herat Afghanistan</sub> |
 | 134 | [Walid Mashal](https://github.com/walid-mashal) <sub>&#64;walid-mashal</sub> | **34** | 19 | <sub>Nangarhar, Afghanistan</sub> |
 | 135 | [Basir Elham](https://github.com/Elhambasir) <sub>&#64;Elhambasir</sub> | **33** | 66 | <sub>Kabul Afghanistan</sub> |
 | 136 | [Fahim Khan](https://github.com/Fahim-Khan-P) <sub>&#64;Fahim-Khan-P</sub> | **33** | 62 | <sub>Kabul, Afghanistan</sub> |

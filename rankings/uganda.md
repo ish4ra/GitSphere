@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 177</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/error27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/error27/smatch"><b>error27/smatch</b></a><br><sub>Static Analyser for C</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">29</td>
 <td>C</td>
 </tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/grit"><b>MUKE-coder/grit</b></a><br><sub>The Laravel + Filament experience for Go and React. One command scaffolds a production-ready monorepo (API, web, admin,…</sub></td>
 <td align="right"><b>171</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | No language detected | 5 | █▏ | 196 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | HTML | 4 | ▉ | 258 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | Go | 3 | ▋ | 324 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
-| C | 3 | ▋ | 272 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
+| C | 3 | ▋ | 273 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | Shell | 3 | ▋ | 210 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Jupyter Notebook | 2 | ▌ | 189 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |

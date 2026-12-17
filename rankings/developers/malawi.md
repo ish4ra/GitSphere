@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 219</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/amusukwa"><img src="https://avatars.githubusercontent.com/u/30260269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusukwa"><b>Alice</b></a><br><sub>&#64;amusukwa</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">49</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/g1ftmkyelu"><img src="https://avatars.githubusercontent.com/u/62421300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g1ftmkyelu"><b>codemaestro🚀</b></a><br><sub>&#64;g1ftmkyelu</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">4</td>
 <td><sub>🇲🇼 Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/chikondikamwendo"><img src="https://avatars.githubusercontent.com/u/68282071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chikondikamwendo"><b>Chikondi Kamwendo</b></a><br><sub>&#64;chikondikamwendo</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">6</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -1538,124 +1538,124 @@
 | 880 | [William C. Lubaini](https://github.com/WilliamCodeWriter) <sub>&#64;WilliamCodeWriter</sub> | **1** | 0 | <sub>Africa, Malawi</sub> |
 | 881 | [Hope Kanyika](https://github.com/zapaniahope-programmer) <sub>&#64;zapaniahope-programmer</sub> | **1** | 0 | <sub>Blantyre, Malawi</sub> |
 | 882 | [Blessings Chizala Ngwira](https://github.com/chizala) <sub>&#64;chizala</sub> | **0** | 63 | <sub>Malawi</sub> |
-| 883 | [Andrew kanyinji](https://github.com/Risetech4drew) <sub>&#64;Risetech4drew</sub> | **0** | 36 | <sub>Malawi, Northern region, Mzuzu</sub> |
-| 884 | [Tony Milanzi](https://github.com/tonymphomilanzi) <sub>&#64;tonymphomilanzi</sub> | **0** | 35 | <sub>Blantyre,Malawi</sub> |
-| 885 | [Gideon Phiri](https://github.com/Gideon-Phiri) <sub>&#64;Gideon-Phiri</sub> | **0** | 29 | <sub>Malawi</sub> |
-| 886 | [Troy Kunsauka](https://github.com/priam1247) <sub>&#64;priam1247</sub> | **0** | 29 | <sub>Malawi</sub> |
-| 887 | [Simeon Jana](https://github.com/SimeonJanaRadixLtd) <sub>&#64;SimeonJanaRadixLtd</sub> | **0** | 29 | <sub>Malawi</sub> |
-| 888 | [COOLEO1](https://github.com/COOLEO1) <sub>&#64;COOLEO1</sub> | **0** | 28 | <sub>Zomb,, Malawi 🇲🇼</sub> |
-| 889 | [Desire Mapira](https://github.com/dizzar-mw) <sub>&#64;dizzar-mw</sub> | **0** | 27 | <sub>Malawi</sub> |
-| 890 | [Gift Mtambo](https://github.com/GiftMtambo22) <sub>&#64;GiftMtambo22</sub> | **0** | 27 | <sub>UNICEF Malawi &#124; Lilongwe</sub> |
-| 891 | [kelvin Mulera](https://github.com/Unanimous07) <sub>&#64;Unanimous07</sub> | **0** | 26 | <sub>Blantyre, Malawi</sub> |
-| 892 | [jimmy nyasulu](https://github.com/jimmynyasulu98) <sub>&#64;jimmynyasulu98</sub> | **0** | 25 | <sub>Malawi</sub> |
-| 893 | [Moses Aaron Makunganya](https://github.com/Mozjr1303) <sub>&#64;Mozjr1303</sub> | **0** | 24 | <sub>MALAWI</sub> |
-| 894 | [SPARK WILSON SPINK](https://github.com/Stark-Expo-Tech-Exchange) <sub>&#64;Stark-Expo-Tech-Exchange</sub> | **0** | 24 | <sub>LILONGWE, MALAWI AFRICA</sub> |
-| 895 | [Joel Chirwa](https://github.com/JoelChirwa) <sub>&#64;JoelChirwa</sub> | **0** | 22 | <sub>Malawi</sub> |
-| 896 | [Sato](https://github.com/Sato1531) <sub>&#64;Sato1531</sub> | **0** | 22 | <sub>Blantyre - Malawi</sub> |
-| 897 | [bsc-44-21](https://github.com/bsc-44-21) <sub>&#64;bsc-44-21</sub> | **0** | 21 | <sub>University Of Malawi</sub> |
-| 898 | [Fraser Msusa](https://github.com/zafreyVirus) <sub>&#64;zafreyVirus</sub> | **0** | 21 | <sub>Malawi, Blantyre</sub> |
-| 899 | [Dumisani Marcus Tukula](https://github.com/drmarcus-dm) <sub>&#64;drmarcus-dm</sub> | **0** | 20 | <sub>Malawi</sub> |
-| 900 | [Alexmwalec](https://github.com/alexmwalec) <sub>&#64;alexmwalec</sub> | **0** | 19 | <sub>Malawi</sub> |
-| 901 | [Paul Harawa](https://github.com/Paul-Harawa) <sub>&#64;Paul-Harawa</sub> | **0** | 19 | <sub>Lilongwe, Malawi.</sub> |
-| 902 | [AaronAmasi265](https://github.com/BinaryAaron265) <sub>&#64;BinaryAaron265</sub> | **0** | 18 | <sub>Malawi,Blantyre</sub> |
-| 903 | [TUPE](https://github.com/lord-tupe) <sub>&#64;lord-tupe</sub> | **0** | 18 | <sub>Malawi</sub> |
-| 904 | [Wadi Mkweza](https://github.com/mzati-dev) <sub>&#64;mzati-dev</sub> | **0** | 18 | <sub>Nkhatabay, Malawi</sub> |
-| 905 | [Finias Kayira](https://github.com/fkayira) <sub>&#64;fkayira</sub> | **0** | 17 | <sub>Malawi</sub> |
-| 906 | [Chiku Thomas](https://github.com/chikuthomas) <sub>&#64;chikuthomas</sub> | **0** | 16 | <sub>Malawi</sub> |
-| 907 | [Gabriel Kadiwa](https://github.com/Gabriel265) <sub>&#64;Gabriel265</sub> | **0** | 16 | <sub>Malawi</sub> |
-| 908 | [Chrispine standford cheyo](https://github.com/acentiano) <sub>&#64;acentiano</sub> | **0** | 15 | <sub>Lilongwe malawi</sub> |
-| 909 | [Ernest Chidakwa](https://github.com/E40sr) <sub>&#64;E40sr</sub> | **0** | 15 | <sub>Lilongwe, Malawi</sub> |
-| 910 | [Mayanga Djafari Francis](https://github.com/francis1492) <sub>&#64;francis1492</sub> | **0** | 15 | <sub>Malawi</sub> |
-| 911 | [Kevin Kaipa](https://github.com/KevinKaipa) <sub>&#64;KevinKaipa</sub> | **0** | 15 | <sub>Lilongwe, Malawi</sub> |
-| 912 | [patrick matemba](https://github.com/nematrix) <sub>&#64;nematrix</sub> | **0** | 15 | <sub>Malawi</sub> |
-| 913 | [ComfortK](https://github.com/comfortkbandah) <sub>&#64;comfortkbandah</sub> | **0** | 14 | <sub>Malawi</sub> |
-| 914 | [Elvin Gadama](https://github.com/Elvin-IT) <sub>&#64;Elvin-IT</sub> | **0** | 14 | <sub>Africa, Malawi</sub> |
-| 915 | [Doug the engineer](https://github.com/EngineerDoug-tech) <sub>&#64;EngineerDoug-tech</sub> | **0** | 14 | <sub>Malawi</sub> |
-| 916 | [Precious Msongole](https://github.com/Preshizal) <sub>&#64;Preshizal</sub> | **0** | 14 | <sub>Malawi</sub> |
-| 917 | [Everisto Fungo](https://github.com/Everisto-Fungo) <sub>&#64;Everisto-Fungo</sub> | **0** | 13 | <sub>Malawi</sub> |
-| 918 | [Keith Paul Nkwanda](https://github.com/Keithpaul98) <sub>&#64;Keithpaul98</sub> | **0** | 13 | <sub>Blantyre, Malawi</sub> |
-| 919 | [Muwemi Ndovie](https://github.com/muwemindovie23-creator) <sub>&#64;muwemindovie23-creator</sub> | **0** | 13 | <sub>Lilongwe, Malawi</sub> |
-| 920 | [Paul Wilson](https://github.com/Paulwilsontutorials) <sub>&#64;Paulwilsontutorials</sub> | **0** | 13 | <sub>Malawi</sub> |
-| 921 | [Dingiswayo Chapomba](https://github.com/dingiswayochapomba) <sub>&#64;dingiswayochapomba</sub> | **0** | 12 | <sub>Zomba Malawi</sub> |
-| 922 | [granite-masters](https://github.com/mkangokizito-prog) <sub>&#64;mkangokizito-prog</sub> | **0** | 12 | <sub>Malawi</sub> |
-| 923 | [Nsabwe chris](https://github.com/Nsabwe) <sub>&#64;Nsabwe</sub> | **0** | 12 | <sub>Malawi,Lilongwe</sub> |
-| 924 | [Rabson Kashamba](https://github.com/rabkashamba) <sub>&#64;rabkashamba</sub> | **0** | 12 | <sub>Malawi</sub> |
-| 925 | [Kelvin Kajombo](https://github.com/TheboyJazzy) <sub>&#64;TheboyJazzy</sub> | **0** | 12 | <sub>Malawi, Lilongwe</sub> |
-| 926 | [Alex Maseko](https://github.com/alex166-cmd) <sub>&#64;alex166-cmd</sub> | **0** | 11 | <sub>Blantyre, Malawi</sub> |
-| 927 | [Ben Chapuma](https://github.com/BenChapuma) <sub>&#64;BenChapuma</sub> | **0** | 11 | <sub>Blantyre, Malawi</sub> |
-| 928 | [SPARK WILSON SPINK](https://github.com/BSC-COM-NE-21-20) <sub>&#64;BSC-COM-NE-21-20</sub> | **0** | 11 | <sub>LILONGWE MALAWI</sub> |
-| 929 | [Khumbo Mindiera](https://github.com/khumbomindiera-blip) <sub>&#64;khumbomindiera-blip</sub> | **0** | 11 | <sub>Malawi, Africa</sub> |
-| 930 | [chifundosaonda](https://github.com/luisvolvo1992) <sub>&#64;luisvolvo1992</sub> | **0** | 11 | <sub>malawi</sub> |
-| 931 | [Madalitso Saulos](https://github.com/Madalitso-Saulos) <sub>&#64;Madalitso-Saulos</sub> | **0** | 11 | <sub>Malawi</sub> |
-| 932 | [Owen Tembo](https://github.com/Troymex) <sub>&#64;Troymex</sub> | **0** | 11 | <sub>Malawi, Lilongwe, Bunda College</sub> |
-| 933 | [Dyson Muyila](https://github.com/bobafett0027) <sub>&#64;bobafett0027</sub> | **0** | 10 | <sub>Blantyre, Malawi</sub> |
-| 934 | [MPHATSO NGULUBE](https://github.com/Cole1366) <sub>&#64;Cole1366</sub> | **0** | 10 | <sub>Mzimba Malawi</sub> |
-| 935 | [Wakisa ✨](https://github.com/faithwithanafro-alt) <sub>&#64;faithwithanafro-alt</sub> | **0** | 10 | <sub>Malawi 📍</sub> |
-| 936 | [Grace Gausi](https://github.com/Gi1esi) <sub>&#64;Gi1esi</sub> | **0** | 10 | <sub>Malawi</sub> |
-| 937 | [Kelvin Chikwati](https://github.com/kelvin265) <sub>&#64;kelvin265</sub> | **0** | 10 | <sub>Malawi</sub> |
-| 938 | [Khama Mandala](https://github.com/KHAMAMANDALA) <sub>&#64;KHAMAMANDALA</sub> | **0** | 10 | <sub>Blantyre Malawi</sub> |
-| 939 | [Nuswe kamwela](https://github.com/Nuswe265) <sub>&#64;Nuswe265</sub> | **0** | 10 | <sub>Blantyre, Malawi</sub> |
-| 940 | [JOSHUA PADZUWA](https://github.com/Padzuwa) <sub>&#64;Padzuwa</sub> | **0** | 10 | <sub>Lilongwe, Malawi</sub> |
-| 941 | [Patrick Magule](https://github.com/patrickmagule) <sub>&#64;patrickmagule</sub> | **0** | 10 | <sub>Blantyre Malawi</sub> |
-| 942 | [Tawina Chaposa](https://github.com/Tawinnie) <sub>&#64;Tawinnie</sub> | **0** | 10 | <sub>Malawi</sub> |
-| 943 | [Amos Tizora](https://github.com/Tizora) <sub>&#64;Tizora</sub> | **0** | 10 | <sub>Malawi</sub> |
-| 944 | [KAKUNGA MIKE](https://github.com/voidsgnl) <sub>&#64;voidsgnl</sub> | **0** | 10 | <sub>Malawi</sub> |
-| 945 | [BeatriceMbamba](https://github.com/BeatriceMbamba) <sub>&#64;BeatriceMbamba</sub> | **0** | 9 | <sub>Mzuzu, Malawi</sub> |
-| 946 | [Christopher Francis](https://github.com/christophertrays) <sub>&#64;christophertrays</sub> | **0** | 9 | <sub>Blantyre Malawi</sub> |
-| 947 | [corestack](https://github.com/corestacksolutions-repo) <sub>&#64;corestacksolutions-repo</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
-| 948 | [Daniel Micah](https://github.com/Danielmicah14) <sub>&#64;Danielmicah14</sub> | **0** | 9 | <sub>Blantyre Malawi</sub> |
-| 949 | [Henry Tembani](https://github.com/htembani) <sub>&#64;htembani</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
-| 950 | [Victor Mbewe](https://github.com/IamTalah) <sub>&#64;IamTalah</sub> | **0** | 9 | <sub>Malawi</sub> |
-| 951 | [Alinafe Kaliwo](https://github.com/Kaliwo) <sub>&#64;Kaliwo</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
-| 952 | [Moses Gwaza](https://github.com/M-Gwaza) <sub>&#64;M-Gwaza</sub> | **0** | 9 | <sub>Malawi</sub> |
-| 953 | [Prisca Chanza](https://github.com/Priscachanza) <sub>&#64;Priscachanza</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
-| 954 | [Edmond Mandalasi](https://github.com/Edypain) <sub>&#64;Edypain</sub> | **0** | 8 | <sub>Malawi</sub> |
-| 955 | [Enrique Titus Hannock](https://github.com/EnriqueHannock) <sub>&#64;EnriqueHannock</sub> | **0** | 8 | <sub>Malawi</sub> |
-| 956 | [Jason Mloza](https://github.com/jasonmloza) <sub>&#64;jasonmloza</sub> | **0** | 8 | <sub>Malawi</sub> |
-| 957 | [Kevin M Binali](https://github.com/Kevinmosesbinali) <sub>&#64;Kevinmosesbinali</sub> | **0** | 8 | <sub>Blantyre, Malawi.</sub> |
-| 958 | [preciousChoiceThom](https://github.com/preciousthomchinyama) <sub>&#64;preciousthomchinyama</sub> | **0** | 8 | <sub>Blantyre, Malawi</sub> |
-| 959 | [Fatuma Sydney Nyirenda](https://github.com/Spliffbybie) <sub>&#64;Spliffbybie</sub> | **0** | 8 | <sub>Malawi</sub> |
-| 960 | [Steven Telfer](https://github.com/steventelfer) <sub>&#64;steventelfer</sub> | **0** | 8 | <sub>Lilongwe, Malawi</sub> |
-| 961 | [Chisomo Kanzengo](https://github.com/Xomo-rgb) <sub>&#64;Xomo-rgb</sub> | **0** | 8 | <sub>Malawi</sub> |
-| 962 | [Blessings Kanthonga](https://github.com/BlessingsKanthonga) <sub>&#64;BlessingsKanthonga</sub> | **0** | 7 | <sub>Mzuzu, Malawi</sub> |
-| 963 | [Chiku](https://github.com/codeGuyMalawi) <sub>&#64;codeGuyMalawi</sub> | **0** | 7 | <sub>Blantyre,Malawi</sub> |
-| 964 | [Daniel Micah](https://github.com/Danielmicah1411) <sub>&#64;Danielmicah1411</sub> | **0** | 7 | <sub>Lilongwe, Malawi</sub> |
-| 965 | [Eleazar Toto](https://github.com/EleazarFx) <sub>&#64;EleazarFx</sub> | **0** | 7 | <sub>Malawi</sub> |
-| 966 | [Emmanuel](https://github.com/Emmanuel-Mbewe) <sub>&#64;Emmanuel-Mbewe</sub> | **0** | 7 | <sub>Malawi</sub> |
-| 967 | [GiftedWasili](https://github.com/GiftWA) <sub>&#64;GiftWA</sub> | **0** | 7 | <sub>Zomba, Malawi.</sub> |
-| 968 | [Mathews Mhango](https://github.com/MathewsMhango) <sub>&#64;MathewsMhango</sub> | **0** | 7 | <sub>Lilongwe, Malawi</sub> |
-| 969 | [Steve Kusimbwe](https://github.com/StevieKusimbwe) <sub>&#64;StevieKusimbwe</sub> | **0** | 7 | <sub>Malawi</sub> |
-| 970 | [Target-Mulera](https://github.com/Target-Mulera) <sub>&#64;Target-Mulera</sub> | **0** | 7 | <sub>Blantyre, Malawi</sub> |
-| 971 | [Mittawa Victor](https://github.com/Victor-Mittawa) <sub>&#64;Victor-Mittawa</sub> | **0** | 7 | <sub>Malawi</sub> |
-| 972 | [www.Visionarywebsite.com](https://github.com/AbrahamMsofi01) <sub>&#64;AbrahamMsofi01</sub> | **0** | 6 | <sub>Malawi, Mzuzu</sub> |
-| 973 | [Brian Mpaso](https://github.com/BRIANMPASO) <sub>&#64;BRIANMPASO</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 974 | [Brian Simpokolwe](https://github.com/briansimpo) <sub>&#64;briansimpo</sub> | **0** | 6 | <sub>Lilongwe Malawi</sub> |
-| 975 | [Bright Msiska](https://github.com/Bright0147) <sub>&#64;Bright0147</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 976 | [Maurice Juma](https://github.com/builtbymort) <sub>&#64;builtbymort</sub> | **0** | 6 | <sub>Lilongwe, Malawi</sub> |
-| 977 | [Alinafe Nthondowa](https://github.com/code-zero) <sub>&#64;code-zero</sub> | **0** | 6 | <sub>Blantyre, Malawi</sub> |
-| 978 | [Hope F. Scott](https://github.com/introvertscotti) <sub>&#64;introvertscotti</sub> | **0** | 6 | <sub>Lilongwe, Malawi</sub> |
-| 979 | [Ian Carter Kulani](https://github.com/itIankulani) <sub>&#64;itIankulani</sub> | **0** | 6 | <sub>Mzimba, Malawi</sub> |
-| 980 | [Joseph Foster](https://github.com/Josephfoster99) <sub>&#64;Josephfoster99</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 981 | [Lio traprnb](https://github.com/lincolnlio538-cpu) <sub>&#64;lincolnlio538-cpu</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 982 | [Wonderful Kingstone](https://github.com/malemiaw-jpg) <sub>&#64;malemiaw-jpg</sub> | **0** | 6 | <sub>Blantyre , Malawi</sub> |
-| 983 | [MOSES MUDADI](https://github.com/moses-mudadi) <sub>&#64;moses-mudadi</sub> | **0** | 6 | <sub>MALAWI</sub> |
-| 984 | [Nicholas Mwangomba](https://github.com/mwangombanicholas) <sub>&#64;mwangombanicholas</sub> | **0** | 6 | <sub>Mzuzu, Malawi</sub> |
-| 985 | [Alinuswe Kayuni](https://github.com/Nuswe) <sub>&#64;Nuswe</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 986 | [PASCAL CHITETE](https://github.com/PascalChitete) <sub>&#64;PascalChitete</sub> | **0** | 6 | <sub>UNIVERSITY OF MALAWI</sub> |
-| 987 | [John Phiri](https://github.com/Phiri19007) <sub>&#64;Phiri19007</sub> | **0** | 6 | <sub>Mzuzu, Malawi</sub> |
-| 988 | [Kazuru](https://github.com/skazuru) <sub>&#64;skazuru</sub> | **0** | 6 | <sub>Lilongwe, Malawi</sub> |
-| 989 | [Me](https://github.com/Tech-guy-1) <sub>&#64;Tech-guy-1</sub> | **0** | 6 | <sub>Blantyre, Malawi, Africa</sub> |
-| 990 | [Lonje Bande](https://github.com/Tikugu) <sub>&#64;Tikugu</sub> | **0** | 6 | <sub>zomba, Malawi</sub> |
-| 991 | [Vitumbiko Kambwera](https://github.com/vitu-2ky) <sub>&#64;vitu-2ky</sub> | **0** | 6 | <sub>Lilongwe, Malawi</sub> |
-| 992 | [vitumbiko&#95;msowoya](https://github.com/vitumsowoya) <sub>&#64;vitumsowoya</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 993 | [Wells Sohaya Mzati](https://github.com/wellsmzati-create) <sub>&#64;wellsmzati-create</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 994 | [Wyson Maleta](https://github.com/Wisely3) <sub>&#64;Wisely3</sub> | **0** | 6 | <sub>Lilongwe, Malawi</sub> |
-| 995 | [Yamikani Williams](https://github.com/YamikaniWilliams) <sub>&#64;YamikaniWilliams</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 996 | [Hussein Mubarrack Yussuf](https://github.com/yousufhuss) <sub>&#64;yousufhuss</sub> | **0** | 6 | <sub>Blantyre, Malawi</sub> |
-| 997 | [ZONENA BAULENI CHIMAIMBA](https://github.com/Zonena-chimaimba) <sub>&#64;Zonena-chimaimba</sub> | **0** | 6 | <sub>Malawi</sub> |
-| 998 | [Alexmwalec](https://github.com/alexmwale) <sub>&#64;alexmwale</sub> | **0** | 5 | <sub>Malawi</sub> |
-| 999 | [Alpha Leave](https://github.com/Alphanthali) <sub>&#64;Alphanthali</sub> | **0** | 5 | <sub>Malawi</sub> |
-| 1000 | [Alick Mwalwanda](https://github.com/amwalwanda) <sub>&#64;amwalwanda</sub> | **0** | 5 | <sub>Malawi</sub> |
+| 883 | [Emmanuel Mwinama](https://github.com/emmmwinama) <sub>&#64;emmmwinama</sub> | **0** | 44 | <sub>Malawi</sub> |
+| 884 | [Andrew kanyinji](https://github.com/Risetech4drew) <sub>&#64;Risetech4drew</sub> | **0** | 36 | <sub>Malawi, Northern region, Mzuzu</sub> |
+| 885 | [Tony Milanzi](https://github.com/tonymphomilanzi) <sub>&#64;tonymphomilanzi</sub> | **0** | 35 | <sub>Blantyre,Malawi</sub> |
+| 886 | [Gideon Phiri](https://github.com/Gideon-Phiri) <sub>&#64;Gideon-Phiri</sub> | **0** | 29 | <sub>Malawi</sub> |
+| 887 | [Mac.](https://github.com/MacNkhata) <sub>&#64;MacNkhata</sub> | **0** | 29 | <sub>Blantyre, Malawi</sub> |
+| 888 | [Troy Kunsauka](https://github.com/priam1247) <sub>&#64;priam1247</sub> | **0** | 29 | <sub>Malawi</sub> |
+| 889 | [Simeon Jana](https://github.com/SimeonJanaRadixLtd) <sub>&#64;SimeonJanaRadixLtd</sub> | **0** | 29 | <sub>Malawi</sub> |
+| 890 | [COOLEO1](https://github.com/COOLEO1) <sub>&#64;COOLEO1</sub> | **0** | 28 | <sub>Zomb,, Malawi 🇲🇼</sub> |
+| 891 | [Desire Mapira](https://github.com/dizzar-mw) <sub>&#64;dizzar-mw</sub> | **0** | 27 | <sub>Malawi</sub> |
+| 892 | [Gift Mtambo](https://github.com/GiftMtambo22) <sub>&#64;GiftMtambo22</sub> | **0** | 27 | <sub>UNICEF Malawi &#124; Lilongwe</sub> |
+| 893 | [ken bazale](https://github.com/kenbazale) <sub>&#64;kenbazale</sub> | **0** | 27 | <sub>malawi</sub> |
+| 894 | [kelvin Mulera](https://github.com/Unanimous07) <sub>&#64;Unanimous07</sub> | **0** | 26 | <sub>Blantyre, Malawi</sub> |
+| 895 | [jimmy nyasulu](https://github.com/jimmynyasulu98) <sub>&#64;jimmynyasulu98</sub> | **0** | 25 | <sub>Malawi</sub> |
+| 896 | [Moses Aaron Makunganya](https://github.com/Mozjr1303) <sub>&#64;Mozjr1303</sub> | **0** | 24 | <sub>MALAWI</sub> |
+| 897 | [SPARK WILSON SPINK](https://github.com/Stark-Expo-Tech-Exchange) <sub>&#64;Stark-Expo-Tech-Exchange</sub> | **0** | 24 | <sub>LILONGWE, MALAWI AFRICA</sub> |
+| 898 | [Joel Chirwa](https://github.com/JoelChirwa) <sub>&#64;JoelChirwa</sub> | **0** | 22 | <sub>Malawi</sub> |
+| 899 | [Sato](https://github.com/Sato1531) <sub>&#64;Sato1531</sub> | **0** | 22 | <sub>Blantyre - Malawi</sub> |
+| 900 | [bsc-44-21](https://github.com/bsc-44-21) <sub>&#64;bsc-44-21</sub> | **0** | 21 | <sub>University Of Malawi</sub> |
+| 901 | [Fraser Msusa](https://github.com/zafreyVirus) <sub>&#64;zafreyVirus</sub> | **0** | 21 | <sub>Malawi, Blantyre</sub> |
+| 902 | [Dumisani Marcus Tukula](https://github.com/drmarcus-dm) <sub>&#64;drmarcus-dm</sub> | **0** | 20 | <sub>Malawi</sub> |
+| 903 | [Alexmwalec](https://github.com/alexmwalec) <sub>&#64;alexmwalec</sub> | **0** | 19 | <sub>Malawi</sub> |
+| 904 | [Paul Harawa](https://github.com/Paul-Harawa) <sub>&#64;Paul-Harawa</sub> | **0** | 19 | <sub>Lilongwe, Malawi.</sub> |
+| 905 | [AaronAmasi265](https://github.com/BinaryAaron265) <sub>&#64;BinaryAaron265</sub> | **0** | 18 | <sub>Malawi,Blantyre</sub> |
+| 906 | [TUPE](https://github.com/lord-tupe) <sub>&#64;lord-tupe</sub> | **0** | 18 | <sub>Malawi</sub> |
+| 907 | [Wadi Mkweza](https://github.com/mzati-dev) <sub>&#64;mzati-dev</sub> | **0** | 18 | <sub>Nkhatabay, Malawi</sub> |
+| 908 | [Finias Kayira](https://github.com/fkayira) <sub>&#64;fkayira</sub> | **0** | 17 | <sub>Malawi</sub> |
+| 909 | [Chiku Thomas](https://github.com/chikuthomas) <sub>&#64;chikuthomas</sub> | **0** | 16 | <sub>Malawi</sub> |
+| 910 | [Gabriel Kadiwa](https://github.com/Gabriel265) <sub>&#64;Gabriel265</sub> | **0** | 16 | <sub>Malawi</sub> |
+| 911 | [Chrispine standford cheyo](https://github.com/acentiano) <sub>&#64;acentiano</sub> | **0** | 15 | <sub>Lilongwe malawi</sub> |
+| 912 | [Ernest Chidakwa](https://github.com/E40sr) <sub>&#64;E40sr</sub> | **0** | 15 | <sub>Lilongwe, Malawi</sub> |
+| 913 | [Mayanga Djafari Francis](https://github.com/francis1492) <sub>&#64;francis1492</sub> | **0** | 15 | <sub>Malawi</sub> |
+| 914 | [Kelvin Kayamba](https://github.com/KelvinKayamba) <sub>&#64;KelvinKayamba</sub> | **0** | 15 | <sub>Lilongwe , Malawi</sub> |
+| 915 | [Kevin Kaipa](https://github.com/KevinKaipa) <sub>&#64;KevinKaipa</sub> | **0** | 15 | <sub>Lilongwe, Malawi</sub> |
+| 916 | [patrick matemba](https://github.com/nematrix) <sub>&#64;nematrix</sub> | **0** | 15 | <sub>Malawi</sub> |
+| 917 | [ComfortK](https://github.com/comfortkbandah) <sub>&#64;comfortkbandah</sub> | **0** | 14 | <sub>Malawi</sub> |
+| 918 | [Elvin Gadama](https://github.com/Elvin-IT) <sub>&#64;Elvin-IT</sub> | **0** | 14 | <sub>Africa, Malawi</sub> |
+| 919 | [Doug the engineer](https://github.com/EngineerDoug-tech) <sub>&#64;EngineerDoug-tech</sub> | **0** | 14 | <sub>Malawi</sub> |
+| 920 | [Precious Msongole](https://github.com/Preshizal) <sub>&#64;Preshizal</sub> | **0** | 14 | <sub>Malawi</sub> |
+| 921 | [Taya&#95;Chimatiro](https://github.com/TayamikaChimatiro) <sub>&#64;TayamikaChimatiro</sub> | **0** | 14 | <sub>Lilongwe, Malawi</sub> |
+| 922 | [Everisto Fungo](https://github.com/Everisto-Fungo) <sub>&#64;Everisto-Fungo</sub> | **0** | 13 | <sub>Malawi</sub> |
+| 923 | [Keith Paul Nkwanda](https://github.com/Keithpaul98) <sub>&#64;Keithpaul98</sub> | **0** | 13 | <sub>Blantyre, Malawi</sub> |
+| 924 | [Muwemi Ndovie](https://github.com/muwemindovie23-creator) <sub>&#64;muwemindovie23-creator</sub> | **0** | 13 | <sub>Lilongwe, Malawi</sub> |
+| 925 | [Paul Wilson](https://github.com/Paulwilsontutorials) <sub>&#64;Paulwilsontutorials</sub> | **0** | 13 | <sub>Malawi</sub> |
+| 926 | [Dingiswayo Chapomba](https://github.com/dingiswayochapomba) <sub>&#64;dingiswayochapomba</sub> | **0** | 12 | <sub>Zomba Malawi</sub> |
+| 927 | [Kon Lipenga](https://github.com/konli90) <sub>&#64;konli90</sub> | **0** | 12 | <sub>Lilongwe, Malawi</sub> |
+| 928 | [granite-masters](https://github.com/mkangokizito-prog) <sub>&#64;mkangokizito-prog</sub> | **0** | 12 | <sub>Malawi</sub> |
+| 929 | [mphatso](https://github.com/mphatso) <sub>&#64;mphatso</sub> | **0** | 12 | <sub>Malawi</sub> |
+| 930 | [Nsabwe chris](https://github.com/Nsabwe) <sub>&#64;Nsabwe</sub> | **0** | 12 | <sub>Malawi,Lilongwe</sub> |
+| 931 | [Penstone](https://github.com/puvalor) <sub>&#64;puvalor</sub> | **0** | 12 | <sub>Malawi</sub> |
+| 932 | [Rabson Kashamba](https://github.com/rabkashamba) <sub>&#64;rabkashamba</sub> | **0** | 12 | <sub>Malawi</sub> |
+| 933 | [Kelvin Kajombo](https://github.com/TheboyJazzy) <sub>&#64;TheboyJazzy</sub> | **0** | 12 | <sub>Malawi, Lilongwe</sub> |
+| 934 | [Alex Maseko](https://github.com/alex166-cmd) <sub>&#64;alex166-cmd</sub> | **0** | 11 | <sub>Blantyre, Malawi</sub> |
+| 935 | [Ben Chapuma](https://github.com/BenChapuma) <sub>&#64;BenChapuma</sub> | **0** | 11 | <sub>Blantyre, Malawi</sub> |
+| 936 | [SPARK WILSON SPINK](https://github.com/BSC-COM-NE-21-20) <sub>&#64;BSC-COM-NE-21-20</sub> | **0** | 11 | <sub>LILONGWE MALAWI</sub> |
+| 937 | [Daniel Mapala](https://github.com/daniel-mapala-dev) <sub>&#64;daniel-mapala-dev</sub> | **0** | 11 | <sub>MALAWI</sub> |
+| 938 | [jchirombo](https://github.com/jchirombo) <sub>&#64;jchirombo</sub> | **0** | 11 | <sub>Blantyre, Malawi</sub> |
+| 939 | [Khumbo Mindiera](https://github.com/khumbomindiera-blip) <sub>&#64;khumbomindiera-blip</sub> | **0** | 11 | <sub>Malawi, Africa</sub> |
+| 940 | [chifundosaonda](https://github.com/luisvolvo1992) <sub>&#64;luisvolvo1992</sub> | **0** | 11 | <sub>malawi</sub> |
+| 941 | [Madalitso Saulos](https://github.com/Madalitso-Saulos) <sub>&#64;Madalitso-Saulos</sub> | **0** | 11 | <sub>Malawi</sub> |
+| 942 | [Owen Tembo](https://github.com/Troymex) <sub>&#64;Troymex</sub> | **0** | 11 | <sub>Malawi, Lilongwe, Bunda College</sub> |
+| 943 | [Dyson Muyila](https://github.com/bobafett0027) <sub>&#64;bobafett0027</sub> | **0** | 10 | <sub>Blantyre, Malawi</sub> |
+| 944 | [MPHATSO NGULUBE](https://github.com/Cole1366) <sub>&#64;Cole1366</sub> | **0** | 10 | <sub>Mzimba Malawi</sub> |
+| 945 | [Wakisa ✨](https://github.com/faithwithanafro-alt) <sub>&#64;faithwithanafro-alt</sub> | **0** | 10 | <sub>Malawi 📍</sub> |
+| 946 | [Grace Gausi](https://github.com/Gi1esi) <sub>&#64;Gi1esi</sub> | **0** | 10 | <sub>Malawi</sub> |
+| 947 | [Kelvin Chikwati](https://github.com/kelvin265) <sub>&#64;kelvin265</sub> | **0** | 10 | <sub>Malawi</sub> |
+| 948 | [Khama Mandala](https://github.com/KHAMAMANDALA) <sub>&#64;KHAMAMANDALA</sub> | **0** | 10 | <sub>Blantyre Malawi</sub> |
+| 949 | [Nuswe kamwela](https://github.com/Nuswe265) <sub>&#64;Nuswe265</sub> | **0** | 10 | <sub>Blantyre, Malawi</sub> |
+| 950 | [JOSHUA PADZUWA](https://github.com/Padzuwa) <sub>&#64;Padzuwa</sub> | **0** | 10 | <sub>Lilongwe, Malawi</sub> |
+| 951 | [Patrick Magule](https://github.com/patrickmagule) <sub>&#64;patrickmagule</sub> | **0** | 10 | <sub>Blantyre Malawi</sub> |
+| 952 | [Tawina Chaposa](https://github.com/Tawinnie) <sub>&#64;Tawinnie</sub> | **0** | 10 | <sub>Malawi</sub> |
+| 953 | [Amos Tizora](https://github.com/Tizora) <sub>&#64;Tizora</sub> | **0** | 10 | <sub>Malawi</sub> |
+| 954 | [KAKUNGA MIKE](https://github.com/voidsgnl) <sub>&#64;voidsgnl</sub> | **0** | 10 | <sub>Malawi</sub> |
+| 955 | [Andrew Bauleni](https://github.com/AndyBauleni) <sub>&#64;AndyBauleni</sub> | **0** | 9 | <sub>Malawi</sub> |
+| 956 | [BeatriceMbamba](https://github.com/BeatriceMbamba) <sub>&#64;BeatriceMbamba</sub> | **0** | 9 | <sub>Mzuzu, Malawi</sub> |
+| 957 | [Christopher Francis](https://github.com/christophertrays) <sub>&#64;christophertrays</sub> | **0** | 9 | <sub>Blantyre Malawi</sub> |
+| 958 | [corestack](https://github.com/corestacksolutions-repo) <sub>&#64;corestacksolutions-repo</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
+| 959 | [Daniel Micah](https://github.com/Danielmicah14) <sub>&#64;Danielmicah14</sub> | **0** | 9 | <sub>Blantyre Malawi</sub> |
+| 960 | [Henry Tembani](https://github.com/htembani) <sub>&#64;htembani</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
+| 961 | [Victor Mbewe](https://github.com/IamTalah) <sub>&#64;IamTalah</sub> | **0** | 9 | <sub>Malawi</sub> |
+| 962 | [Alinafe Kaliwo](https://github.com/Kaliwo) <sub>&#64;Kaliwo</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
+| 963 | [Moses Gwaza](https://github.com/M-Gwaza) <sub>&#64;M-Gwaza</sub> | **0** | 9 | <sub>Malawi</sub> |
+| 964 | [Emmanuel Mwanza](https://github.com/manzyem) <sub>&#64;manzyem</sub> | **0** | 9 | <sub>Lilongwe, Malawi</sub> |
+| 965 | [Jeremiah Peter Kafakoma](https://github.com/maya33) <sub>&#64;maya33</sub> | **0** | 9 | <sub>Malawi</sub> |
+| 966 | [Prisca Chanza](https://github.com/Priscachanza) <sub>&#64;Priscachanza</sub> | **0** | 9 | <sub>Blantyre, Malawi</sub> |
+| 967 | [Yollam Chilenje](https://github.com/yolly265) <sub>&#64;yolly265</sub> | **0** | 9 | <sub>Malawi</sub> |
+| 968 | [Chaupi Amari Ghambi](https://github.com/Amari1007) <sub>&#64;Amari1007</sub> | **0** | 8 | <sub>Lilongwe, Malawi</sub> |
+| 969 | [Evaristar Kudowa](https://github.com/Bitikameza) <sub>&#64;Bitikameza</sub> | **0** | 8 | <sub>Blantyre Malawi</sub> |
+| 970 | [Edmond Mandalasi](https://github.com/Edypain) <sub>&#64;Edypain</sub> | **0** | 8 | <sub>Malawi</sub> |
+| 971 | [Enrique Titus Hannock](https://github.com/EnriqueHannock) <sub>&#64;EnriqueHannock</sub> | **0** | 8 | <sub>Malawi</sub> |
+| 972 | [Kondwani Phanga](https://github.com/Imjuskho) <sub>&#64;Imjuskho</sub> | **0** | 8 | <sub>Lilongwe, Malawi.</sub> |
+| 973 | [Jason Mloza](https://github.com/jasonmloza) <sub>&#64;jasonmloza</sub> | **0** | 8 | <sub>Malawi</sub> |
+| 974 | [Kevin M Binali](https://github.com/Kevinmosesbinali) <sub>&#64;Kevinmosesbinali</sub> | **0** | 8 | <sub>Blantyre, Malawi.</sub> |
+| 975 | [preciousChoiceThom](https://github.com/preciousthomchinyama) <sub>&#64;preciousthomchinyama</sub> | **0** | 8 | <sub>Blantyre, Malawi</sub> |
+| 976 | [Fatuma Sydney Nyirenda](https://github.com/Spliffbybie) <sub>&#64;Spliffbybie</sub> | **0** | 8 | <sub>Malawi</sub> |
+| 977 | [steven354](https://github.com/steven354) <sub>&#64;steven354</sub> | **0** | 8 | <sub>Malawi</sub> |
+| 978 | [Steven Telfer](https://github.com/steventelfer) <sub>&#64;steventelfer</sub> | **0** | 8 | <sub>Lilongwe, Malawi</sub> |
+| 979 | [Chisomo Kanzengo](https://github.com/Xomo-rgb) <sub>&#64;Xomo-rgb</sub> | **0** | 8 | <sub>Malawi</sub> |
+| 980 | [AndreMposa](https://github.com/AndreMposa) <sub>&#64;AndreMposa</sub> | **0** | 7 | <sub>Blantyre-Malawi</sub> |
+| 981 | [Blessings Kanthonga](https://github.com/BlessingsKanthonga) <sub>&#64;BlessingsKanthonga</sub> | **0** | 7 | <sub>Mzuzu, Malawi</sub> |
+| 982 | [Chiku](https://github.com/codeGuyMalawi) <sub>&#64;codeGuyMalawi</sub> | **0** | 7 | <sub>Blantyre,Malawi</sub> |
+| 983 | [Daniel D Liwonde](https://github.com/daniel-liwonde) <sub>&#64;daniel-liwonde</sub> | **0** | 7 | <sub>Blantyre, Malawi</sub> |
+| 984 | [Daniel Micah](https://github.com/Danielmicah1411) <sub>&#64;Danielmicah1411</sub> | **0** | 7 | <sub>Lilongwe, Malawi</sub> |
+| 985 | [Eleazar Toto](https://github.com/EleazarFx) <sub>&#64;EleazarFx</sub> | **0** | 7 | <sub>Malawi</sub> |
+| 986 | [Emmanuel](https://github.com/Emmanuel-Mbewe) <sub>&#64;Emmanuel-Mbewe</sub> | **0** | 7 | <sub>Malawi</sub> |
+| 987 | [Van Maclloyd Fayah](https://github.com/fayahmac) <sub>&#64;fayahmac</sub> | **0** | 7 | <sub>Blantyre, Malawi</sub> |
+| 988 | [GiftedWasili](https://github.com/GiftWA) <sub>&#64;GiftWA</sub> | **0** | 7 | <sub>Zomba, Malawi.</sub> |
+| 989 | [Mathews Mhango](https://github.com/MathewsMhango) <sub>&#64;MathewsMhango</sub> | **0** | 7 | <sub>Lilongwe, Malawi</sub> |
+| 990 | [Sam Manthalu](https://github.com/samanthalu) <sub>&#64;samanthalu</sub> | **0** | 7 | <sub>Zomba, Malawi</sub> |
+| 991 | [Sandford Ngalamila](https://github.com/Sandford95) <sub>&#64;Sandford95</sub> | **0** | 7 | <sub>Lilongwe, malawi</sub> |
+| 992 | [Steve Kusimbwe](https://github.com/StevieKusimbwe) <sub>&#64;StevieKusimbwe</sub> | **0** | 7 | <sub>Malawi</sub> |
+| 993 | [Target-Mulera](https://github.com/Target-Mulera) <sub>&#64;Target-Mulera</sub> | **0** | 7 | <sub>Blantyre, Malawi</sub> |
+| 994 | [Mittawa Victor](https://github.com/Victor-Mittawa) <sub>&#64;Victor-Mittawa</sub> | **0** | 7 | <sub>Malawi</sub> |
+| 995 | [www.Visionarywebsite.com](https://github.com/AbrahamMsofi01) <sub>&#64;AbrahamMsofi01</sub> | **0** | 6 | <sub>Malawi, Mzuzu</sub> |
+| 996 | [Blessings ngalande](https://github.com/BeardedB) <sub>&#64;BeardedB</sub> | **0** | 6 | <sub>Malawi</sub> |
+| 997 | [Brian Mpaso](https://github.com/BRIANMPASO) <sub>&#64;BRIANMPASO</sub> | **0** | 6 | <sub>Malawi</sub> |
+| 998 | [Brian Simpokolwe](https://github.com/briansimpo) <sub>&#64;briansimpo</sub> | **0** | 6 | <sub>Lilongwe Malawi</sub> |
+| 999 | [Bright Msiska](https://github.com/Bright0147) <sub>&#64;Bright0147</sub> | **0** | 6 | <sub>Malawi</sub> |
+| 1000 | [Maurice Juma](https://github.com/builtbymort) <sub>&#64;builtbymort</sub> | **0** | 6 | <sub>Lilongwe, Malawi</sub> |
 
 </details>
 
@@ -1666,18 +1666,18 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lilongwe | 190 | ████████ | #5 <a href="https://github.com/zikani03">&#64;zikani03</a> |
-| Blantyre | 175 | ███████▍ | #3 <a href="https://github.com/ACT91">&#64;ACT91</a> |
+| Lilongwe | 193 | ████████ | #5 <a href="https://github.com/zikani03">&#64;zikani03</a> |
+| Blantyre | 175 | ███████▎ | #3 <a href="https://github.com/ACT91">&#64;ACT91</a> |
 | Zomba | 29 | █▎ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 25 | █ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
-| Mzuzu | 20 | ▉ | #13 <a href="https://github.com/i-christian">&#64;i-christian</a> |
-| Blantyre Malawi | 16 | ▋ | #76 <a href="https://github.com/Takondwa-tebac">&#64;Takondwa-tebac</a> |
+| Mzuzu | 18 | ▊ | #13 <a href="https://github.com/i-christian">&#64;i-christian</a> |
+| Blantyre Malawi | 17 | ▊ | #76 <a href="https://github.com/Takondwa-tebac">&#64;Takondwa-tebac</a> |
 | Mzuzu Malawi | 5 | ▎ | #29 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
-| University of Malawi | 5 | ▎ | #215 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
+| University of Malawi | 4 | ▏ | #215 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
+| Blantyre-Malawi | 4 | ▏ | #499 <a href="https://github.com/Vitumbiko-Kamanga">&#64;Vitumbiko-Kamanga</a> |
 | Zomba malawi | 4 | ▏ | #613 <a href="https://github.com/kingnjotcha">&#64;kingnjotcha</a> |
 | Rumphi | 3 | ▏ | #232 <a href="https://github.com/panjie116">&#64;panjie116</a> |
 | Africa | 3 | ▏ | #316 <a href="https://github.com/Astonie">&#64;Astonie</a> |
-| Blantyre-Malawi | 3 | ▏ | #499 <a href="https://github.com/Vitumbiko-Kamanga">&#64;Vitumbiko-Kamanga</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,309 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

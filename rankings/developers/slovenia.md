@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 199</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">45</td>
+<td><sub>Ljubljana</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/inejc"><img src="https://avatars.githubusercontent.com/u/3806837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inejc"><b>Nejc Ilenic</b></a><br><sub>&#64;inejc</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">42</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">8</td>
 <td><sub>Piran, Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">45</td>
-<td><sub>Ljubljana</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/tomazzaman"><img src="https://avatars.githubusercontent.com/u/10770386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomazzaman"><b>Tomaž Zaman</b></a><br><sub>&#64;tomazzaman</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">2</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -943,7 +943,7 @@
 | 301 | [Mickey Pearce](https://github.com/mickeypearce) <sub>&#64;mickeypearce</sub> | **26** | 10 | <sub>Ljubljana, Slovenia</sub> |
 | 302 | [Jure V.](https://github.com/jurev) <sub>&#64;jurev</sub> | **26** | 2 | <sub>Ljubljana, Slovenia</sub> |
 | 303 | [Wei Yang](https://github.com/wolfboyyang) <sub>&#64;wolfboyyang</sub> | **25** | 114 | <sub>Velenje, Slovenia</sub> |
-| 304 | [Nace Logar](https://github.com/TheCodeDestroyer) <sub>&#64;TheCodeDestroyer</sub> | **25** | 64 | <sub>Slovenia</sub> |
+| 304 | [Nace Logar](https://github.com/TheCodeDestroyer) <sub>&#64;TheCodeDestroyer</sub> | **25** | 65 | <sub>Slovenia</sub> |
 | 305 | [vizo](https://github.com/vizo) <sub>&#64;vizo</sub> | **25** | 63 | <sub>Slovenia</sub> |
 | 306 | [Kamarul Adha](https://github.com/KamarulAdha) <sub>&#64;KamarulAdha</sub> | **25** | 56 | <sub>Ljubljana, Slovenia</sub> |
 | 307 | [Dejan Strancar](https://github.com/dejanstrancar) <sub>&#64;dejanstrancar</sub> | **25** | 49 | <sub>Slovenia</sub> |

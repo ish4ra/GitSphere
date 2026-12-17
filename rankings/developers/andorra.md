@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 499</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 170</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 499</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 175</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,16 +122,16 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/XaviTorello"><img src="https://avatars.githubusercontent.com/u/8709244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviTorello"><b>Xavi Torelló</b></a><br><sub>&#64;XaviTorello</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">83</td>
+<td><a href="https://github.com/l3wi"><img src="https://avatars.githubusercontent.com/u/1716917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3wi"><b>Lewis Freiberg</b></a><br><sub>&#64;l3wi</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">108</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/l3wi"><img src="https://avatars.githubusercontent.com/u/1716917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3wi"><b>Lewis Freiberg</b></a><br><sub>&#64;l3wi</sub></td>
+<td><a href="https://github.com/XaviTorello"><img src="https://avatars.githubusercontent.com/u/8709244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviTorello"><b>Xavi Torelló</b></a><br><sub>&#64;XaviTorello</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">108</td>
+<td align="right">83</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

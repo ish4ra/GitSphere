@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GD.json">JSON</a>
 
 </div>
 
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/SalmeronDevZone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SalmeronDevZone/azure-lab"><b>SalmeronDevZone/azure-lab</b></a><br><sub>Simulador de Azure para aprender DevOps sin cuenta ni costes: portal, Cloud Shell, Azure DevOps y una academia de 13 ni…</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">45</td>
+<td align="right"><b>148</b></td>
+<td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Jupyter Notebook | 9 | ███▍ | 5.6k | #2 <a href="https://github.com/bukosabino/ta">bukosabino/ta</a> |
 | C++ | 8 | ███ | 135 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |
 | JavaScript | 6 | ██▎ | 183 | #20 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |
-| TypeScript | 5 | █▉ | 207 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
+| TypeScript | 5 | █▉ | 209 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
 | No language detected | 4 | █▌ | 483 | #6 <a href="https://github.com/voghDev/git-pushdemont">voghDev/git-pushdemont</a> |
 | Swift | 4 | █▌ | 145 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
 | PHP | 4 | █▌ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |

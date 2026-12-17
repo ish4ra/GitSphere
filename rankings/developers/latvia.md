@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 205</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -925,18 +925,18 @@
 | 283 | [Arturs Vonda](https://github.com/artursvonda) <sub>&#64;artursvonda</sub> | **22** | 79 | <sub>Latvia</sub> |
 | 284 | [Dimitrijs Fedotovs](https://github.com/dima-fedotovs) <sub>&#64;dima-fedotovs</sub> | **22** | 67 | <sub>Riga, Latvia</sub> |
 | 285 | [Uldis Nelsons](https://github.com/uldisn) <sub>&#64;uldisn</sub> | **22** | 67 | <sub>Latvia</sub> |
-| 286 | [Valdis Zobēla](https://github.com/valdisz) <sub>&#64;valdisz</sub> | **22** | 59 | <sub>Riga, Latvia</sub> |
-| 287 | [Natein](https://github.com/natein) <sub>&#64;natein</sub> | **22** | 38 | <sub>Latvia, Riga</sub> |
-| 288 | [Nikolay Zinov](https://github.com/nzinov) <sub>&#64;nzinov</sub> | **22** | 34 | <sub>Riga, Latvia</sub> |
-| 289 | [Daniels](https://github.com/deimoss123) <sub>&#64;deimoss123</sub> | **22** | 29 | <sub>Rīga, Latvia</sub> |
-| 290 | [Dmytro Polizhai](https://github.com/dmytropolizhai) <sub>&#64;dmytropolizhai</sub> | **22** | 26 | <sub>Latvia, Riga</sub> |
-| 291 | [Toms Grants](https://github.com/tgrants) <sub>&#64;tgrants</sub> | **22** | 21 | <sub>Latvia</sub> |
-| 292 | [Emīls Pļavenieks](https://github.com/emplv) <sub>&#64;emplv</sub> | **22** | 15 | <sub>Latvia</sub> |
-| 293 | [David](https://github.com/FlopCoat) <sub>&#64;FlopCoat</sub> | **22** | 0 | <sub>Latvia</sub> |
-| 294 | [Can](https://github.com/cnhsn) <sub>&#64;cnhsn</sub> | **21** | 97 | <sub>Latvia</sub> |
-| 295 | [Imants Horsts](https://github.com/DarkSide666) <sub>&#64;DarkSide666</sub> | **21** | 92 | <sub>Riga, Latvia</sub> |
-| 296 | [CodedSakura](https://github.com/CodedSakura) <sub>&#64;CodedSakura</sub> | **21** | 66 | <sub>Latvia</sub> |
-| 297 | [Oleg Kertanov](https://github.com/okertanov) <sub>&#64;okertanov</sub> | **21** | 64 | <sub>Riga, Latvia</sub> |
+| 286 | [Natein](https://github.com/natein) <sub>&#64;natein</sub> | **22** | 38 | <sub>Latvia, Riga</sub> |
+| 287 | [Nikolay Zinov](https://github.com/nzinov) <sub>&#64;nzinov</sub> | **22** | 34 | <sub>Riga, Latvia</sub> |
+| 288 | [Daniels](https://github.com/deimoss123) <sub>&#64;deimoss123</sub> | **22** | 29 | <sub>Rīga, Latvia</sub> |
+| 289 | [Dmytro Polizhai](https://github.com/dmytropolizhai) <sub>&#64;dmytropolizhai</sub> | **22** | 26 | <sub>Latvia, Riga</sub> |
+| 290 | [Toms Grants](https://github.com/tgrants) <sub>&#64;tgrants</sub> | **22** | 21 | <sub>Latvia</sub> |
+| 291 | [Emīls Pļavenieks](https://github.com/emplv) <sub>&#64;emplv</sub> | **22** | 15 | <sub>Latvia</sub> |
+| 292 | [David](https://github.com/FlopCoat) <sub>&#64;FlopCoat</sub> | **22** | 0 | <sub>Latvia</sub> |
+| 293 | [Can](https://github.com/cnhsn) <sub>&#64;cnhsn</sub> | **21** | 97 | <sub>Latvia</sub> |
+| 294 | [Imants Horsts](https://github.com/DarkSide666) <sub>&#64;DarkSide666</sub> | **21** | 92 | <sub>Riga, Latvia</sub> |
+| 295 | [CodedSakura](https://github.com/CodedSakura) <sub>&#64;CodedSakura</sub> | **21** | 66 | <sub>Latvia</sub> |
+| 296 | [Oleg Kertanov](https://github.com/okertanov) <sub>&#64;okertanov</sub> | **21** | 64 | <sub>Riga, Latvia</sub> |
+| 297 | [Valdis Zobēla](https://github.com/valdisz) <sub>&#64;valdisz</sub> | **21** | 59 | <sub>Riga, Latvia</sub> |
 | 298 | [Nazavtra](https://github.com/nzrsky) <sub>&#64;nzrsky</sub> | **21** | 56 | <sub>Latvia, Riga</sub> |
 | 299 | [Denis Glotov](https://github.com/denisglotov) <sub>&#64;denisglotov</sub> | **21** | 46 | <sub>Riga, Latvia</sub> |
 | 300 | [Aleksejs Jurenoks](https://github.com/ajurenoks) <sub>&#64;ajurenoks</sub> | **21** | 45 | <sub>Riga, Latvia</sub> |

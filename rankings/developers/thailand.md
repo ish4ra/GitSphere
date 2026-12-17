@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom</sub></td>
-<td align="right"><b>4,195</b></td>
+<td align="right"><b>4,194</b></td>
 <td align="right">329</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth</sub></td>
-<td align="right"><b>2,162</b></td>
+<td align="right"><b>2,161</b></td>
 <td align="right">914</td>
 <td><sub>Krungthepmahanakhonamonrattanakosinmahintharayu…</sub></td>
 </tr>
@@ -868,20 +868,20 @@
 | 234 | [Lawrence Murray](https://github.com/lawmurray) <sub>&#64;lawmurray</sub> | **121** | 36 | <sub>Bangkok, Thailand</sub> |
 | 235 | [Karn Wong](https://github.com/kahnwong) <sub>&#64;kahnwong</sub> | **120** | 101 | <sub>Bangkok, TH</sub> |
 | 236 | [Visarut Phusua](https://github.com/aofdev) <sub>&#64;aofdev</sub> | **120** | 80 | <sub>Bangkok, Thailand</sub> |
-| 237 | [Pieter Bos](https://github.com/senlin) <sub>&#64;senlin</sub> | **119** | 42 | <sub>currently working from Thailand…</sub> |
-| 238 | [Denis Shablyko](https://github.com/violanes) <sub>&#64;violanes</sub> | **119** | 3 | <sub>Bangkok</sub> |
-| 239 | [Jean Jordaan](https://github.com/jean) <sub>&#64;jean</sub> | **118** | 1,483 | <sub>Bangkok</sub> |
-| 240 | [Mirko Kiefer](https://github.com/mirkokiefer) <sub>&#64;mirkokiefer</sub> | **118** | 167 | <sub>Bangkok</sub> |
-| 241 | [Ty Chermsirivatana](https://github.com/WarpWing) <sub>&#64;WarpWing</sub> | **118** | 143 | <sub>US &#124; Thailand</sub> |
-| 242 | [Akkarapon Phikulsri](https://github.com/akkaraponph) <sub>&#64;akkaraponph</sub> | **118** | 139 | <sub>localhost - Thailand</sub> |
-| 243 | [Surachai Junphet](https://github.com/tuaPuan83) <sub>&#64;tuaPuan83</sub> | **118** | 2 | <sub>Bangkok Thailand</sub> |
+| 237 | [Ty Chermsirivatana](https://github.com/WarpWing) <sub>&#64;WarpWing</sub> | **119** | 143 | <sub>US &#124; Thailand</sub> |
+| 238 | [Pieter Bos](https://github.com/senlin) <sub>&#64;senlin</sub> | **119** | 42 | <sub>currently working from Thailand…</sub> |
+| 239 | [Denis Shablyko](https://github.com/violanes) <sub>&#64;violanes</sub> | **119** | 3 | <sub>Bangkok</sub> |
+| 240 | [Jean Jordaan](https://github.com/jean) <sub>&#64;jean</sub> | **118** | 1,483 | <sub>Bangkok</sub> |
+| 241 | [Mirko Kiefer](https://github.com/mirkokiefer) <sub>&#64;mirkokiefer</sub> | **118** | 167 | <sub>Bangkok</sub> |
+| 242 | [Surachai Junphet](https://github.com/tuaPuan83) <sub>&#64;tuaPuan83</sub> | **118** | 2 | <sub>Bangkok Thailand</sub> |
+| 243 | [Akkarapon Phikulsri](https://github.com/akkaraponph) <sub>&#64;akkaraponph</sub> | **117** | 139 | <sub>localhost - Thailand</sub> |
 | 244 | [thee](https://github.com/betich) <sub>&#64;betich</sub> | **117** | 81 | <sub>bangkok, thailand</sub> |
 | 245 | [Nonthawit Doungsodsri](https://github.com/nontravis) <sub>&#64;nontravis</sub> | **117** | 57 | <sub>Bangkok, Thailand</sub> |
 | 246 | [Dylan Jay](https://github.com/djay) <sub>&#64;djay</sub> | **117** | 46 | <sub>Bangkok, Thailand</sub> |
 | 247 | [Raweeroj Thongdee](https://github.com/redzenova) <sub>&#64;redzenova</sub> | **117** | 32 | <sub>Bangkok, Thailand</sub> |
-| 248 | [Attapol Thamrongrattanarit](https://github.com/attapol) <sub>&#64;attapol</sub> | **116** | 42 | <sub>Bangkok, Thailand</sub> |
-| 249 | [Hein Thant Maung Maung](https://github.com/heinthanth) <sub>&#64;heinthanth</sub> | **116** | 36 | <sub>Thailand</sub> |
-| 250 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **116** | 3 | <sub>bangkok</sub> |
+| 248 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **117** | 4 | <sub>bangkok</sub> |
+| 249 | [Attapol Thamrongrattanarit](https://github.com/attapol) <sub>&#64;attapol</sub> | **116** | 42 | <sub>Bangkok, Thailand</sub> |
+| 250 | [Hein Thant Maung Maung](https://github.com/heinthanth) <sub>&#64;heinthanth</sub> | **116** | 36 | <sub>Thailand</sub> |
 
 </details>
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 215</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">4</td>
-<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">89</td>
 <td><sub>Nykz Island</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">4</td>
+<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -598,38 +598,38 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/oversleptt"><img src="https://avatars.githubusercontent.com/u/220172959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oversleptt"><b>slept / grox . . ^w°</b></a><br><sub>&#64;oversleptt</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">1</td>
+<td><sub>&#42; . island, docks, dw, mcyt, sikayd area, club</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/crucifixkill"><img src="https://avatars.githubusercontent.com/u/155371653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crucifixkill"><b>.ᐟ nova - moonberryyuri. on discord</b></a><br><sub>&#64;crucifixkill</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">0</td>
 <td><sub>𐔌 dw , mouthwashing , or party island ♡</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><a href="https://github.com/oversleptt"><img src="https://avatars.githubusercontent.com/u/220172959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oversleptt"><b>slept / grox . . ^w°</b></a><br><sub>&#64;oversleptt</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">1</td>
-<td><sub>&#42; . island, docks, dw, mcyt, sikayd area, club</sub></td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><a href="https://github.com/ttempestinateacup"><img src="https://avatars.githubusercontent.com/u/154295982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttempestinateacup"><b>VINNIE / MAL ⦻</b></a><br><sub>&#64;ttempestinateacup</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">1</td>
 <td><sub>mostly with friends at docks / in rp / at islan…</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/HermannBjorgvin"><img src="https://avatars.githubusercontent.com/u/5817854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HermannBjorgvin"><b>Hermann Björgvin</b></a><br><sub>&#64;HermannBjorgvin</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">33</td>
+<td><sub>Reykjavík, Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/arnihermann"><img src="https://avatars.githubusercontent.com/u/35656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnihermann"><b>Árni Hermann Reynisson</b></a><br><sub>&#64;arnihermann</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">56</td>
 <td><sub>Reykjavik, Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/HermannBjorgvin"><img src="https://avatars.githubusercontent.com/u/5817854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HermannBjorgvin"><b>Hermann Björgvin</b></a><br><sub>&#64;HermannBjorgvin</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">32</td>
-<td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -810,7 +810,7 @@
 | 176 | [SHsuperCM](https://github.com/SHsuperCM) <sub>&#64;SHsuperCM</sub> | **40** | 0 | <sub>Corkus Island</sub> |
 | 177 | [Kristjan Broder Lund](https://github.com/MiniGod) <sub>&#64;MiniGod</sub> | **39** | 94 | <sub>Iceland</sub> |
 | 178 | [Tryggvi Larusson](https://github.com/tryggvil) <sub>&#64;tryggvil</sub> | **39** | 62 | <sub>Reykjavik, Iceland</sub> |
-| 179 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **39** | 37 | <sub>Iceland</sub> |
+| 179 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **38** | 37 | <sub>Iceland</sub> |
 | 180 | [forecoggf](https://github.com/forecoggf) <sub>&#64;forecoggf</sub> | **38** | 18 | <sub>Iceland</sub> |
 | 181 | [Arni Fannar](https://github.com/arnif) <sub>&#64;arnif</sub> | **37** | 67 | <sub>Iceland</sub> |
 | 182 | [Davíð Bachmann](https://github.com/DavidBachmann) <sub>&#64;DavidBachmann</sub> | **37** | 52 | <sub>Iceland</sub> |

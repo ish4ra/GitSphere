@@ -6,9 +6,9 @@
 "terms": {"count":113,"fingerprint":"113:9144086"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Paraguay","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:53.474Z","stats":{"splits":27,"leaves":26,"pages":63}},
+"active": {"term":"Paraguay","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T00:33:57Z","2026-11-24T01:07:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:53.474Z","stats":{"splits":28,"leaves":27,"pages":68}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":90,"pages":63,"accounts":2008},
+"stats": {"requests":96,"pages":68,"accounts":2235},
 "updatedAt": "2026-11-24T01:07:53.474Z"
 }

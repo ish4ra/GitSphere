@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

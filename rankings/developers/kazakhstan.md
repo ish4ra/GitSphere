@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 988</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 988</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,24 +388,24 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">72</td>
+<td><sub>Kostanay</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/Zulbukharov"><img src="https://avatars.githubusercontent.com/u/25000090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zulbukharov"><b>Abylaikhan Zulbukharov</b></a><br><sub>&#64;Zulbukharov</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">63</td>
 <td><sub>Astana</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ScriptedSnark"><img src="https://avatars.githubusercontent.com/u/51358194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptedSnark"><b>Bogdan Shevchenko</b></a><br><sub>&#64;ScriptedSnark</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">49</td>
 <td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">72</td>
-<td><sub>Kostanay</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

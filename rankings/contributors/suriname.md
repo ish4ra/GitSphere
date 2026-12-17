@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragnarok22"><b>Reinier Hernández</b></a><br><sub>&#64;ragnarok22 · 120 followers</sub></td>
+<td><a href="https://github.com/ragnarok22"><img src="https://avatars.githubusercontent.com/u/8838803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ragnarok22"><b>Reinier Hernández</b></a><br><sub>&#64;ragnarok22 · 119 followers</sub></td>
 <td align="right"><b>3,020</b></td>
 <td align="right">2,738</td>
 <td align="right">122</td>
@@ -867,7 +867,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 238 of 267 discovered developers (29 awaiting measurement).
+- **Measured:** 245 of 267 discovered developers (22 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 15 Dec 2026.

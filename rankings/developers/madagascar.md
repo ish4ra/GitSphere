@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -746,11 +746,11 @@
 | 112 | [Tokiniaina](https://github.com/Toukoms) <sub>&#64;Toukoms</sub> | **37** | 37 | <sub>Madagascar</sub> |
 | 113 | [tsanta22Kyle](https://github.com/tsanta22Kyle) <sub>&#64;tsanta22Kyle</sub> | **36** | 41 | <sub>Madagascar</sub> |
 | 114 | [Marolahy](https://github.com/marolAI) <sub>&#64;marolAI</sub> | **36** | 15 | <sub>Madagascar</sub> |
-| 115 | [As Manjaka Josvah](https://github.com/as-rakot) <sub>&#64;as-rakot</sub> | **35** | 54 | <sub>Madagascar</sub> |
-| 116 | [Anaïa Ran](https://github.com/AnaiaRn) <sub>&#64;AnaiaRn</sub> | **35** | 10 | <sub>Madagascar</sub> |
-| 117 | [Faniloniaina RAMILISON](https://github.com/Faanilo) <sub>&#64;Faanilo</sub> | **35** | 8 | <sub>Madagascar</sub> |
-| 118 | [Emmanuel Rafidinjanahary](https://github.com/Moucchi) <sub>&#64;Moucchi</sub> | **35** | 6 | <sub>Madagascar</sub> |
-| 119 | [Menjanahary](https://github.com/menjaraz) <sub>&#64;menjaraz</sub> | **34** | 67 | <sub>Antananarivo, Madagascar</sub> |
+| 115 | [Anaïa Ran](https://github.com/AnaiaRn) <sub>&#64;AnaiaRn</sub> | **35** | 10 | <sub>Madagascar</sub> |
+| 116 | [Faniloniaina RAMILISON](https://github.com/Faanilo) <sub>&#64;Faanilo</sub> | **35** | 8 | <sub>Madagascar</sub> |
+| 117 | [Emmanuel Rafidinjanahary](https://github.com/Moucchi) <sub>&#64;Moucchi</sub> | **35** | 6 | <sub>Madagascar</sub> |
+| 118 | [Menjanahary](https://github.com/menjaraz) <sub>&#64;menjaraz</sub> | **34** | 67 | <sub>Antananarivo, Madagascar</sub> |
+| 119 | [As Manjaka Josvah](https://github.com/as-rakot) <sub>&#64;as-rakot</sub> | **34** | 54 | <sub>Madagascar</sub> |
 | 120 | [FARALAHY Julio](https://github.com/Julio23F) <sub>&#64;Julio23F</sub> | **34** | 47 | <sub>Madagascar, Tananarive</sub> |
 | 121 | [Mandrantosoa (Tosoa) Ndrianiaina](https://github.com/elsifaka) <sub>&#64;elsifaka</sub> | **34** | 28 | <sub>Antananarivo - Madagascar</sub> |
 | 122 | [Mr&#95;Kr4bs](https://github.com/MrKr4bs) <sub>&#64;MrKr4bs</sub> | **34** | 1 | <sub>Madagascar</sub> |

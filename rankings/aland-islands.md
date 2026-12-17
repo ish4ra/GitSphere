@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Sequoia-Theme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sequoia-Theme/vs-code"><b>Sequoia-Theme/vs-code</b></a><br><sub>Modern, elegant and different theme.</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 594 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
-| Python | 11 | ████▉ | 335 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
+| Python | 11 | ████▉ | 336 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
 | Java | 10 | ████▌ | 719 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
 | HCL | 9 | ████ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
 | HTML | 6 | ██▋ | 30 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |

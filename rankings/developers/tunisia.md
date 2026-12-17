@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mn-youssef"><img src="https://avatars.githubusercontent.com/u/30174428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mn-youssef"><b>mansouri youssef</b></a><br><sub>&#64;mn-youssef</sub></td>
-<td align="right"><b>640</b></td>
+<td align="right"><b>641</b></td>
 <td align="right">91</td>
 <td><sub>tunisia</sub></td>
 </tr>
@@ -1020,15 +1020,15 @@
 | 378 | [Mohamed Boukthir](https://github.com/MohamedBoukthir) <sub>&#64;MohamedBoukthir</sub> | **39** | 41 | <sub>Tunisia</sub> |
 | 379 | [Haythem JAIDANE](https://github.com/Haythem-Jaidane) <sub>&#64;Haythem-Jaidane</sub> | **39** | 37 | <sub>Tunisia</sub> |
 | 380 | [Ghassen Saaf](https://github.com/ghassensaaf) <sub>&#64;ghassensaaf</sub> | **39** | 23 | <sub>hammamet, Tunisia</sub> |
-| 381 | [Tarek BOCHKATI](https://github.com/tarek-bochkati) <sub>&#64;tarek-bochkati</sub> | **39** | 20 | <sub>Tunisia</sub> |
-| 382 | [Montassar Souli](https://github.com/montassar-souli) <sub>&#64;montassar-souli</sub> | **39** | 16 | <sub>Tunisia</sub> |
-| 383 | [Youssef Harrabi](https://github.com/YoussefHarrabi) <sub>&#64;YoussefHarrabi</sub> | **39** | 15 | <sub>Tunis, Tunisia</sub> |
-| 384 | [Laith Mahdi](https://github.com/LaithMahdi) <sub>&#64;LaithMahdi</sub> | **38** | 78 | <sub>Korba , Nabeul , Tunisia</sub> |
-| 385 | [Oussama Ben Hadj Dahman](https://github.com/cybereagle2001) <sub>&#64;cybereagle2001</sub> | **38** | 77 | <sub>Tunisia</sub> |
-| 386 | [Nawfel Sekrafi](https://github.com/nawfelsekrafi) <sub>&#64;nawfelsekrafi</sub> | **38** | 72 | <sub>Tunisia</sub> |
-| 387 | [Fazaa Majdeddine](https://github.com/fazaamajdeddine) <sub>&#64;fazaamajdeddine</sub> | **38** | 44 | <sub>monastir,tunisia</sub> |
-| 388 | [Mahmuud](https://github.com/gaandurian) <sub>&#64;gaandurian</sub> | **38** | 34 | <sub>Tunisia</sub> |
-| 389 | [Ali Ammari](https://github.com/aliammari1) <sub>&#64;aliammari1</sub> | **38** | 22 | <sub>Tunisia</sub> |
+| 381 | [Ali Ammari](https://github.com/aliammari1) <sub>&#64;aliammari1</sub> | **39** | 22 | <sub>Tunisia</sub> |
+| 382 | [Tarek BOCHKATI](https://github.com/tarek-bochkati) <sub>&#64;tarek-bochkati</sub> | **39** | 20 | <sub>Tunisia</sub> |
+| 383 | [Montassar Souli](https://github.com/montassar-souli) <sub>&#64;montassar-souli</sub> | **39** | 16 | <sub>Tunisia</sub> |
+| 384 | [Youssef Harrabi](https://github.com/YoussefHarrabi) <sub>&#64;YoussefHarrabi</sub> | **39** | 15 | <sub>Tunis, Tunisia</sub> |
+| 385 | [Laith Mahdi](https://github.com/LaithMahdi) <sub>&#64;LaithMahdi</sub> | **38** | 78 | <sub>Korba , Nabeul , Tunisia</sub> |
+| 386 | [Oussama Ben Hadj Dahman](https://github.com/cybereagle2001) <sub>&#64;cybereagle2001</sub> | **38** | 77 | <sub>Tunisia</sub> |
+| 387 | [Nawfel Sekrafi](https://github.com/nawfelsekrafi) <sub>&#64;nawfelsekrafi</sub> | **38** | 72 | <sub>Tunisia</sub> |
+| 388 | [Fazaa Majdeddine](https://github.com/fazaamajdeddine) <sub>&#64;fazaamajdeddine</sub> | **38** | 44 | <sub>monastir,tunisia</sub> |
+| 389 | [Mahmuud](https://github.com/gaandurian) <sub>&#64;gaandurian</sub> | **38** | 34 | <sub>Tunisia</sub> |
 | 390 | [Amanullah Menjli](https://github.com/amanullahmenjli) <sub>&#64;amanullahmenjli</sub> | **38** | 22 | <sub>Rades, Tunisia</sub> |
 | 391 | [hamza-mahjoub](https://github.com/hamza-mahjoub) <sub>&#64;hamza-mahjoub</sub> | **38** | 22 | <sub>Tunisia</sub> |
 | 392 | [apporthevo](https://github.com/apporthevo) <sub>&#64;apporthevo</sub> | **38** | 17 | <sub>Tunisia</sub> |

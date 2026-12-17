@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,115 +584,115 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/sitsofecode"><img src="https://avatars.githubusercontent.com/u/85491828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitsofecode"><b>sitsofecode</b></a><br><sub>&#64;sitsofecode</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">35</td>
-<td><sub>Cotonou , Littoral , Benin</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/StephaneBah"><img src="https://avatars.githubusercontent.com/u/131364317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephaneBah"><b>Stéphane AHOLOU-BAH</b></a><br><sub>&#64;StephaneBah</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">27</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Pavlovich4"><img src="https://avatars.githubusercontent.com/u/10787308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pavlovich4"><b>Pavlove BIOKOU</b></a><br><sub>&#64;Pavlovich4</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">20</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Eudoo"><img src="https://avatars.githubusercontent.com/u/169620075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eudoo"><b>Jean-Eudes CODO</b></a><br><sub>&#64;Eudoo</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
 <td><sub>Abomey-Calavi, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/XSpectrum"><img src="https://avatars.githubusercontent.com/u/124070479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XSpectrum"><b>Fadel DAFIA</b></a><br><sub>&#64;XSpectrum</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Abomey-Calavi, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/davidnoutehoue"><img src="https://avatars.githubusercontent.com/u/101105717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidnoutehoue"><b>NOUTEHOUE David</b></a><br><sub>&#64;davidnoutehoue</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
 <td><sub>COTONOU, BENIN</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Dxryan01"><img src="https://avatars.githubusercontent.com/u/290366903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dxryan01"><b>Dxryan</b></a><br><sub>&#64;Dxryan01</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td><sub>Abomey-Calavi, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Valeryio"><img src="https://avatars.githubusercontent.com/u/98061134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valeryio"><b>Linson DMT</b></a><br><sub>&#64;Valeryio</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">73</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/6fried"><img src="https://avatars.githubusercontent.com/u/56310541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6fried"><b>Kelly HANTAN</b></a><br><sub>&#64;6fried</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">57</td>
 <td><sub>Akassato, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/inromualdo"><img src="https://avatars.githubusercontent.com/u/12269482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inromualdo"><b>Romuald DANSOU</b></a><br><sub>&#64;inromualdo</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">55</td>
 <td><sub>Cotonou BENIN</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Mariusbia1"><img src="https://avatars.githubusercontent.com/u/141332456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mariusbia1"><b>Marius B.</b></a><br><sub>&#64;Mariusbia1</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">38</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/julesadonsi"><img src="https://avatars.githubusercontent.com/u/47925442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julesadonsi"><b>Jules ADONSI</b></a><br><sub>&#64;julesadonsi</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">33</td>
 <td><sub>Benin, Cotonou</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/emma-dasilva-dev"><img src="https://avatars.githubusercontent.com/u/232840488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emma-dasilva-dev"><b>Emma DA SILVA</b></a><br><sub>&#64;emma-dasilva-dev</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td><sub>cotonou, benin.</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/ruffinh22"><img src="https://avatars.githubusercontent.com/u/110920067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruffinh22"><b>ruffinh22</b></a><br><sub>&#64;ruffinh22</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">83</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/nazifbara"><img src="https://avatars.githubusercontent.com/u/57366738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazifbara"><b>Nazif Barassounon</b></a><br><sub>&#64;nazifbara</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">51</td>
 <td><sub>Benin, Abomey-Calavi</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Goldy98"><img src="https://avatars.githubusercontent.com/u/54216013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goldy98"><b>SAGBO Aimé</b></a><br><sub>&#64;Goldy98</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">46</td>
 <td><sub>Abomey-calavi, Benin</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/sitsofecode"><img src="https://avatars.githubusercontent.com/u/85491828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitsofecode"><b>sitsofecode</b></a><br><sub>&#64;sitsofecode</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">35</td>
+<td><sub>Cotonou , Littoral , Benin</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

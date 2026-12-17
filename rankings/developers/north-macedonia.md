@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 190</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/henryruhs"><img src="https://avatars.githubusercontent.com/u/1835397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryruhs"><b>Henry Ruhs</b></a><br><sub>&#64;henryruhs</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">11</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
@@ -832,7 +832,7 @@
 | 198 | [Dushko Bogdanovski](https://github.com/duskobogdanovski) <sub>&#64;duskobogdanovski</sub> | **17** | 3 | <sub>Macedonia, Bitola</sub> |
 | 199 | [Damjan Dimitrioski](https://github.com/gnud) <sub>&#64;gnud</sub> | **16** | 92 | <sub>Prilep/Macedonia</sub> |
 | 200 | [Abdulah Hamzic](https://github.com/hamzicabdulah) <sub>&#64;hamzicabdulah</sub> | **16** | 48 | <sub>Skopje, Macedonia</sub> |
-| 201 | [asanaliov](https://github.com/asanaliov) <sub>&#64;asanaliov</sub> | **16** | 38 | <sub>North Macedonia</sub> |
+| 201 | [asanaliov](https://github.com/asanaliov) <sub>&#64;asanaliov</sub> | **16** | 39 | <sub>North Macedonia</sub> |
 | 202 | [AgonIdrizi](https://github.com/AgonIdrizi) <sub>&#64;AgonIdrizi</sub> | **16** | 31 | <sub>Tetovo/Macedonia</sub> |
 | 203 | [Halim Azizi](https://github.com/halim-azizi) <sub>&#64;halim-azizi</sub> | **16** | 31 | <sub>North Macedonia</sub> |
 | 204 | [Maja Vuevska](https://github.com/vuevska) <sub>&#64;vuevska</sub> | **16** | 31 | <sub>Skopje, North Macedonia</sub> |

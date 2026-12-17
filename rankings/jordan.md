@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 164</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/saleh2001k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleh2001k/react-native-nitro-theme-transition"><b>saleh2001k/react-native-nitro-theme-transition</b></a><br><sub>Native theme transitions for React Native with Nitro Modules</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/ahmada3mar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmada3mar/BYD"><b>ahmada3mar/BYD</b></a><br><sub>this repo will contain all Tips and tricks of BYD</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/phlex-icons"><b>AliOsm/phlex-icons</b></a><br><sub>General icons extension for Phlex. Includes more than 🎨 19,250 icons.</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">8</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/baselhusam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baselhusam/daily-hub"><b>baselhusam/daily-hub</b></a><br><sub>A personal command center for projects, tasks, and daily habits. Self-hosted, single-user, Next.js + SQLite.</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/phlex-icons"><b>AliOsm/phlex-icons</b></a><br><sub>General icons extension for Phlex. Includes more than 🎨 19,250 icons.</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">8</td>
-<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -738,13 +738,13 @@
 | JavaScript | 11 | █████▏ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 9 | ████▎ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 7 | ███▎ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
-| No language detected | 6 | ██▉ | 917 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| No language detected | 6 | ██▉ | 916 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | █▉ | 295 | #59 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▍ | 455 | #29 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | PHP | 2 | █ | 309 | #21 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | C++ | 2 | █ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #41 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
-| Ruby | 2 | █ | 198 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
+| Ruby | 2 | █ | 199 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #67 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #17 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PowerShell | 1 | ▌ | 126 | #47 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |

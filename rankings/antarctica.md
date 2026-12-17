@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 222</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/toolboxes"><b>ublue-os/toolboxes</b></a><br><sub>Centralized repository of containers designed for Toolbox/Distrobox</sub></td>
 <td align="right"><b>182</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td>—</td>
 </tr>
 <tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/enriquephl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enriquephl/QuantumultX_config"><b>enriquephl/QuantumultX&#95;config</b></a><br><sub>Personal use. Just serve my purpose.</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">9</td>
+<td>Vim Snippet</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/curveresearch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curveresearch/curvesim"><b>curveresearch/curvesim</b></a><br><sub>Simulates Curve Finance pools</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kromgo"><b>home-operations/kromgo</b></a><br><sub>Build badges and graphs from PromQL and share them in your READMEs</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">8</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/enriquephl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enriquephl/QuantumultX_config"><b>enriquephl/QuantumultX&#95;config</b></a><br><sub>Personal use. Just serve my purpose.</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">9</td>
-<td>Vim Snippet</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -521,24 +521,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/Zena-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zena-Linux/Zena"><b>Zena-Linux/Zena</b></a><br><sub>Zena is a bootc-based, immutable Linux desktop focused on performance and modern Wayland workflows. It ships with the C…</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">10</td>
-<td>Shell</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">203</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/bootcrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bootcrew/mono"><b>bootcrew/mono</b></a><br><sub>Mono repository for all bootcrew images</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">23</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">198</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/Zena-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zena-Linux/Zena"><b>Zena-Linux/Zena</b></a><br><sub>Zena is a bootc-based, immutable Linux desktop focused on performance and modern Wayland workflows. It ships with the C…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">10</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/stop-using-this"><b>SevenworksDev/stop-using-this</b></a><br><sub>🚀 tProxy &#124; Working unblocker for schools worldwide.</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">859</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/walletsrecovery.org"><b>nvk/walletsrecovery.org</b></a><br><sub>Information about wallet defaults for external recovery</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">97</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/stop-using-this"><b>SevenworksDev/stop-using-this</b></a><br><sub>🚀 tProxy &#124; Working unblocker for schools worldwide.</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">857</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -641,8 +641,8 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Cement-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cement-Labs/MelodicStampPrototype"><b>Cement-Labs/MelodicStampPrototype</b></a> <sub>archived</sub><br><sub>A beautiful, simple and elegant music player for macOS with metadata editing function.</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">20</td>
+<td align="right"><b>121</b></td>
+<td align="right">19</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">200</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/cayo"><b>ublue-os/cayo</b></a> <sub>archived</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">4</td>
 <td>Just</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">194</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -742,18 +742,18 @@
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
 | Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
-| Dockerfile | 4 | ██▌ | 971 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Dockerfile | 4 | ██▌ | 972 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Rust | 3 | █▉ | 6.4k | #4 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | Solidity | 3 | █▉ | 461 | #48 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
-| HTML | 2 | █▎ | 295 | #65 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| HTML | 2 | █▎ | 295 | #66 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
-| Vim Snippet | 1 | ▋ | 165 | #67 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
-| CSS | 1 | ▋ | 126 | #84 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
-| Swift | 1 | ▋ | 122 | #89 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
+| Vim Snippet | 1 | ▋ | 167 | #65 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
+| CSS | 1 | ▋ | 126 | #85 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
+| Swift | 1 | ▋ | 121 | #89 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
 
 </details>
 

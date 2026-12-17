@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 769</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 179</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 769</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/gherbetto"><img src="https://avatars.githubusercontent.com/u/20890643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gherbetto"><b>Dmitrii Gherastovschi</b></a><br><sub>&#64;gherbetto</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">63</td>
-<td><sub>Chișinău, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/evgeniycheban"><img src="https://avatars.githubusercontent.com/u/14071106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniycheban"><b>Evgeniy Cheban</b></a><br><sub>&#64;evgeniycheban</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">44</td>
 <td><sub>Balti, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/scebotari66"><img src="https://avatars.githubusercontent.com/u/329976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scebotari66"><b>Serghei Cebotari</b></a><br><sub>&#64;scebotari66</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">15</td>
+<td><sub>Chisinau, Moldova</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Serghei Cebotari](https://github.com/scebotari66) <sub>&#64;scebotari66</sub> | **27** | 15 | <sub>Chisinau, Moldova</sub> |
-| 102 | [critical](https://github.com/ccritical) <sub>&#64;ccritical</sub> | **27** | 8 | <sub>Kishinev, Republic of Moldova</sub> |
-| 103 | [Sergey Matyash](https://github.com/matiaspub) <sub>&#64;matiaspub</sub> | **27** | 0 | <sub>Tiraspol</sub> |
+| 101 | [critical](https://github.com/ccritical) <sub>&#64;ccritical</sub> | **27** | 8 | <sub>Kishinev, Republic of Moldova</sub> |
+| 102 | [Sergey Matyash](https://github.com/matiaspub) <sub>&#64;matiaspub</sub> | **27** | 0 | <sub>Tiraspol</sub> |
+| 103 | [Dmitrii Gherastovschi](https://github.com/gherbetto) <sub>&#64;gherbetto</sub> | **26** | 63 | <sub>Chișinău, Moldova</sub> |
 | 104 | [Emil Terman](https://github.com/TermanEmil) <sub>&#64;TermanEmil</sub> | **26** | 37 | <sub>Chisinau, Moldova</sub> |
 | 105 | [Trebis Victoria](https://github.com/sharishi) <sub>&#64;sharishi</sub> | **26** | 16 | <sub>Chisinau, Republic of Moldova</sub> |
 | 106 | [Vladimir Barbarosh](https://github.com/vbarbarosh) <sub>&#64;vbarbarosh</sub> | **25** | 67 | <sub>Moldova</sub> |
@@ -1439,7 +1439,7 @@
 | Chișinău | 41 | █▉ | #14 <a href="https://github.com/vova07">&#64;vova07</a> |
 | Tiraspol | 9 | ▍ | #9 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
 | Moldova Chisinau | 6 | ▎ | #13 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
-| Balti | 5 | ▎ | #100 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
+| Balti | 5 | ▎ | #99 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
 | Republica Moldova | 4 | ▏ | #7 <a href="https://github.com/mgutu">&#64;mgutu</a> |
 | Chisinau Moldova | 4 | ▏ | #22 <a href="https://github.com/Ernest96">&#64;Ernest96</a> |
 | Bălți | 4 | ▏ | #361 <a href="https://github.com/Linkinex1">&#64;Linkinex1</a> |

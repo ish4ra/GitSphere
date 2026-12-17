@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">26</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -736,10 +736,10 @@
 | 102 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **40** | 37 | <sub>Africa,Zambia</sub> |
 | 103 | [Tamani Phiri](https://github.com/TamaniPhiri) <sub>&#64;TamaniPhiri</sub> | **39** | 98 | <sub>lusaka Zambia</sub> |
 | 104 | [Dalitso Kasonde](https://github.com/DalitsoKasonde) <sub>&#64;DalitsoKasonde</sub> | **39** | 22 | <sub>Lusaka, Zambia</sub> |
-| 105 | [Ifunga Ndana](https://github.com/SubiyaCryolite) <sub>&#64;SubiyaCryolite</sub> | **38** | 6 | <sub>Lusaka, Zambia</sub> |
-| 106 | [Berian](https://github.com/chaiwa-berian) <sub>&#64;chaiwa-berian</sub> | **37** | 108 | <sub>Chipata-Zambia</sub> |
-| 107 | [Claytone Sikasote](https://github.com/csikasote) <sub>&#64;csikasote</sub> | **37** | 70 | <sub>Lusaka, Zambia</sub> |
-| 108 | [Suwilanji Trey Chellah](https://github.com/SuwilanjiTrey) <sub>&#64;SuwilanjiTrey</sub> | **37** | 54 | <sub>Zambia</sub> |
+| 105 | [Suwilanji Trey Chellah](https://github.com/SuwilanjiTrey) <sub>&#64;SuwilanjiTrey</sub> | **38** | 54 | <sub>Zambia</sub> |
+| 106 | [Ifunga Ndana](https://github.com/SubiyaCryolite) <sub>&#64;SubiyaCryolite</sub> | **38** | 6 | <sub>Lusaka, Zambia</sub> |
+| 107 | [Berian](https://github.com/chaiwa-berian) <sub>&#64;chaiwa-berian</sub> | **37** | 108 | <sub>Chipata-Zambia</sub> |
+| 108 | [Claytone Sikasote](https://github.com/csikasote) <sub>&#64;csikasote</sub> | **37** | 70 | <sub>Lusaka, Zambia</sub> |
 | 109 | [Freddy Maliq Muhammad Mukwezalamba](https://github.com/Freddie-codes369) <sub>&#64;Freddie-codes369</sub> | **37** | 0 | <sub>Lusaka, Zambia</sub> |
 | 110 | [masumba](https://github.com/masumba) <sub>&#64;masumba</sub> | **36** | 119 | <sub>Lusaka, Zambia</sub> |
 | 111 | [Sunga Thawethe](https://github.com/sunga12) <sub>&#64;sunga12</sub> | **36** | 72 | <sub>Zambia</sub> |

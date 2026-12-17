@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TD.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-book-es"><b>RustLangES/rust-book-es</b></a><br><sub>Libro oficial de Rust en traducido al Español por la comunidad!</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">50</td>
 <td>Rust</td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/intuition-ts"><b>0xIntuition/intuition-ts</b></a><br><sub>Intuition Typescript monorepo.</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 452 | #2 <a href="https://github.com/0xIntuition/chrome-extension">0xIntuition/chrome-extension</a> |
-| Rust | 17 | █████▋ | 320 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
+| Rust | 17 | █████▋ | 322 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
 | No language detected | 13 | ████▍ | 121 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
 | JavaScript | 9 | ███ | 120 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
 | Python | 6 | ██ | 130 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |

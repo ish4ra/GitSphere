@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 238</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 244</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/cybdom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybdom/hotel_booking_ui"><b>cybdom/hotel&#95;booking&#95;ui</b></a><br><sub>Flutter Hotel Booking UI</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">61</td>
+<td align="right">60</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/AbderrahmeneDZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbderrahmeneDZ/Wilaya-Of-Algeria"><b>AbderrahmeneDZ/Wilaya-Of-Algeria</b></a><br><sub>a json array of all wilayas of Algeria, each object contains the code, latin name, arabic name, and position on the map</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">41</td>
 <td>—</td>
 </tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/NouNouDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NouNouDz/Discord-Bot-Web-Template"><b>NouNouDz/Discord-Bot-Web-Template</b></a><br><sub>Modern website design UI / UX without any frameworks HTML, CSS, JS Supports all language</sub></td>
 <td align="right"><b>123</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>HTML</td>
 </tr>
 <tr>

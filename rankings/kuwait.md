@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">12</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/selmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs"><b>selmux/Alhasawi-ICS-OT-Security-projetcs</b></a><br><sub>ICS security resources</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">31</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">11</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -735,7 +735,7 @@
 | C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
 | Python | 11 | ███▍ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
 | Java | 7 | ██▏ | 1.3k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
-| Swift | 7 | ██▏ | 411 | #31 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
+| Swift | 7 | ██▏ | 424 | #30 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 679 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 296 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
@@ -744,7 +744,7 @@
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
 | Kotlin | 3 | ▉ | 647 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |
 | PHP | 2 | ▋ | 1.7k | #4 <a href="https://github.com/arabcoders/watchstate">arabcoders/watchstate</a> |
-| Lua | 2 | ▋ | 238 | #30 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
+| Lua | 2 | ▋ | 238 | #31 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
 | C++ | 2 | ▋ | 173 | #32 <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program">hassanyousufx/Simple-Server-and-Chat-Pr…</a> |
 | Shell | 2 | ▋ | 118 | #50 <a href="https://github.com/kutometa/carnet">kutometa/carnet</a> |
 | Elixir | 1 | ▎ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |

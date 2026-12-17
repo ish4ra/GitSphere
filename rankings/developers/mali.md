@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 776</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 185</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 776</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 189</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkantem"><b>Kante Mahamadou</b></a><br><sub>&#64;mkantem</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">51</td>
 <td><sub>Mali</sub></td>
 </tr>
@@ -1060,16 +1060,16 @@
 | 418 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
 | 419 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 8 | <sub>Bamako</sub> |
 | 420 | [ASIKA](https://github.com/Ibrahimakeita517) <sub>&#64;Ibrahimakeita517</sub> | **0** | 8 | <sub>Bamako</sub> |
-| 421 | [Aminata Touré](https://github.com/AminataToure) <sub>&#64;AminataToure</sub> | **0** | 7 | <sub>Bamako,Mali</sub> |
-| 422 | [Dramane Doumbia](https://github.com/drasdoumbia) <sub>&#64;drasdoumbia</sub> | **0** | 7 | <sub>Bamako, Mali</sub> |
-| 423 | [Ibrahim Diabate](https://github.com/ibrahimdibate7070-create) <sub>&#64;ibrahimdibate7070-create</sub> | **0** | 7 | <sub>Mali</sub> |
-| 424 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **0** | 7 | <sub>MALI / BAMAKO</sub> |
-| 425 | [Diakaridia](https://github.com/kantediakaridia) <sub>&#64;kantediakaridia</sub> | **0** | 7 | <sub>Bamako</sub> |
-| 426 | [konare-dougoukolo](https://github.com/konare-dougoukolo) <sub>&#64;konare-dougoukolo</sub> | **0** | 7 | <sub>MALI</sub> |
-| 427 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
-| 428 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
-| 429 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
-| 430 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 6 | <sub>Bamako Mali</sub> |
+| 421 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
+| 422 | [Aminata Touré](https://github.com/AminataToure) <sub>&#64;AminataToure</sub> | **0** | 7 | <sub>Bamako,Mali</sub> |
+| 423 | [Dramane Doumbia](https://github.com/drasdoumbia) <sub>&#64;drasdoumbia</sub> | **0** | 7 | <sub>Bamako, Mali</sub> |
+| 424 | [Ibrahim Diabate](https://github.com/ibrahimdibate7070-create) <sub>&#64;ibrahimdibate7070-create</sub> | **0** | 7 | <sub>Mali</sub> |
+| 425 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **0** | 7 | <sub>MALI / BAMAKO</sub> |
+| 426 | [Diakaridia](https://github.com/kantediakaridia) <sub>&#64;kantediakaridia</sub> | **0** | 7 | <sub>Bamako</sub> |
+| 427 | [konare-dougoukolo](https://github.com/konare-dougoukolo) <sub>&#64;konare-dougoukolo</sub> | **0** | 7 | <sub>MALI</sub> |
+| 428 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
+| 429 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
+| 430 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
 | 431 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **0** | 6 | <sub>Mali</sub> |
 | 432 | [CAMARA Mahamadou dit Modibo](https://github.com/MahamadouDMC) <sub>&#64;MahamadouDMC</sub> | **0** | 6 | <sub>Bamako, Mali</sub> |
 | 433 | [IBRAHIM TRAORE](https://github.com/marakaoude) <sub>&#64;marakaoude</sub> | **0** | 6 | <sub>Mali Bamako</sub> |
@@ -1464,7 +1464,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 776 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 33 of 80 in round 1.
+- **Location discovery:** term 36 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

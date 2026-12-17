@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 196</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 202</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">81</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-cocoa"><b>paulgavrikov/xiaomi-miband-cocoa</b></a><br><sub>Access Xiaomi MiBand from OS X via Bluetooth LE.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">81</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -668,38 +668,38 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">74</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/control-panel"><b>HossamGouda/control-panel</b></a></td>
 <td align="right"><b>164</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/ecommerce"><b>HossamGouda/ecommerce</b></a><br><sub>ecommerce</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/Movies-Api"><b>HossamGouda/Movies-Api</b></a></td>
 <td align="right"><b>164</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aniskoubaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aniskoubaa/ros_essentials_cpp"><b>aniskoubaa/ros&#95;essentials&#95;cpp</b></a></td>
 <td align="right"><b>163</b></td>
 <td align="right">148</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">74</td>
-<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -755,8 +755,8 @@
 | Fortran | 1 | ▌ | 224 | #64 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #81 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
 | C# | 1 | ▌ | 167 | #88 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
+| SCSS | 1 | ▌ | 164 | #93 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
 | Lua | 1 | ▌ | 163 | #98 <a href="https://github.com/Almo7aya/openingh.nvim">Almo7aya/openingh.nvim</a> |
-| SCSS | 1 | ▌ | 163 | #97 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
 
 </details>
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 257</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/JuanDMeGon"><img src="https://avatars.githubusercontent.com/u/5510960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanDMeGon"><b>JuanDMeGon</b></a><br><sub>&#64;JuanDMeGon</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">44</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>
@@ -848,35 +848,35 @@
 | 214 | [Arley Garzon](https://github.com/xrl3y) <sub>&#64;xrl3y</sub> | **126** | 18 | <sub>Bogota D.C.</sub> |
 | 215 | [Miguel Ángel Cáceres Ríos](https://github.com/miguelacaceresrios) <sub>&#64;miguelacaceresrios</sub> | **124** | 79 | <sub>colombia</sub> |
 | 216 | [Vera](https://github.com/cansadadeserfeliz) <sub>&#64;cansadadeserfeliz</sub> | **124** | 38 | <sub>Bogotá</sub> |
-| 217 | [Oscar Muñoz](https://github.com/oscarmmi) <sub>&#64;oscarmmi</sub> | **123** | 179 | <sub>Colombia</sub> |
-| 218 | [Fabian Gutierrez](https://github.com/fega) <sub>&#64;fega</sub> | **123** | 81 | <sub>Colombia</sub> |
-| 219 | [Alejandro Quintero Mejía](https://github.com/HX-AQuintero) <sub>&#64;HX-AQuintero</sub> | **123** | 78 | <sub>Medellín, Colombia</sub> |
-| 220 | [Esteban David](https://github.com/Esteban1891) <sub>&#64;Esteban1891</sub> | **123** | 74 | <sub>Medellín</sub> |
-| 221 | [Luis Miguel Mejía Suárez](https://github.com/BalmungSan) <sub>&#64;BalmungSan</sub> | **123** | 47 | <sub>Medellin, Colombia</sub> |
+| 217 | [Fabian Gutierrez](https://github.com/fega) <sub>&#64;fega</sub> | **123** | 81 | <sub>Colombia</sub> |
+| 218 | [Alejandro Quintero Mejía](https://github.com/HX-AQuintero) <sub>&#64;HX-AQuintero</sub> | **123** | 78 | <sub>Medellín, Colombia</sub> |
+| 219 | [Esteban David](https://github.com/Esteban1891) <sub>&#64;Esteban1891</sub> | **123** | 74 | <sub>Medellín</sub> |
+| 220 | [Luis Miguel Mejía Suárez](https://github.com/BalmungSan) <sub>&#64;BalmungSan</sub> | **123** | 47 | <sub>Medellin, Colombia</sub> |
+| 221 | [Oscar Muñoz](https://github.com/oscarmmi) <sub>&#64;oscarmmi</sub> | **122** | 179 | <sub>Colombia</sub> |
 | 222 | [Da](https://github.com/winos) <sub>&#64;winos</sub> | **122** | 169 | <sub>Colombia</sub> |
 | 223 | [Carlos Andrés Álvarez Restrepo](https://github.com/charlielito) <sub>&#64;charlielito</sub> | **122** | 112 | <sub>Medellin</sub> |
 | 224 | [Jesus Estrada](https://github.com/jestrade) <sub>&#64;jestrade</sub> | **122** | 78 | <sub>Barranquilla, Colombia</sub> |
-| 225 | [Yan Carlos Guerra](https://github.com/YANCARLOSOFICIAL) <sub>&#64;YANCARLOSOFICIAL</sub> | **122** | 24 | <sub>Colombia</sub> |
-| 226 | [Shara García Betancur](https://github.com/SharaGB) <sub>&#64;SharaGB</sub> | **121** | 40 | <sub>Medellín, Colombia</sub> |
-| 227 | [FrederickSalazar](https://github.com/fredericksalazar) <sub>&#64;fredericksalazar</sub> | **121** | 28 | <sub>Colombia</sub> |
+| 225 | [Shara García Betancur](https://github.com/SharaGB) <sub>&#64;SharaGB</sub> | **121** | 40 | <sub>Medellín, Colombia</sub> |
+| 226 | [FrederickSalazar](https://github.com/fredericksalazar) <sub>&#64;fredericksalazar</sub> | **121** | 28 | <sub>Colombia</sub> |
+| 227 | [Yan Carlos Guerra](https://github.com/YANCARLOSOFICIAL) <sub>&#64;YANCARLOSOFICIAL</sub> | **121** | 24 | <sub>Colombia</sub> |
 | 228 | [Elba Sanchez Marquez](https://github.com/epsanchezma) <sub>&#64;epsanchezma</sub> | **121** | 23 | <sub>Barranquilla - Colombia</sub> |
 | 229 | [Alejandro Estrada](https://github.com/estrada9166) <sub>&#64;estrada9166</sub> | **120** | 56 | <sub>Medellin, Colombia</sub> |
 | 230 | [Zhengping Zhou](https://github.com/zhengpingzhou) <sub>&#64;zhengpingzhou</sub> | **120** | 32 | <sub>Meta</sub> |
 | 231 | [Geovanny Alzate Sandoval](https://github.com/vany0114) <sub>&#64;vany0114</sub> | **120** | 31 | <sub>Colombia, Medellín</sub> |
-| 232 | [Jes015](https://github.com/Jes015) <sub>&#64;Jes015</sub> | **119** | 31 | <sub>Colombia</sub> |
-| 233 | [Sebasvelace](https://github.com/sebastianvelace) <sub>&#64;sebastianvelace</sub> | **119** | 16 | <sub>Bogota colombia</sub> |
+| 232 | [Mauricio González](https://github.com/mauricio-hub) <sub>&#64;mauricio-hub</sub> | **119** | 139 | <sub>Colombia</sub> |
+| 233 | [Jes015](https://github.com/Jes015) <sub>&#64;Jes015</sub> | **119** | 31 | <sub>Colombia</sub> |
 | 234 | [Alejandro Ramírez](https://github.com/soyalejoramirez) <sub>&#64;soyalejoramirez</sub> | **119** | 14 | <sub>Medellín, Colombia</sub> |
-| 235 | [Mauricio González](https://github.com/mauricio-hub) <sub>&#64;mauricio-hub</sub> | **118** | 139 | <sub>Colombia</sub> |
-| 236 | [Felipe Gonzalez Roldan](https://github.com/fegonzalez7) <sub>&#64;fegonzalez7</sub> | **118** | 60 | <sub>Bogota, Colombia</sub> |
+| 235 | [Felipe Gonzalez Roldan](https://github.com/fegonzalez7) <sub>&#64;fegonzalez7</sub> | **118** | 60 | <sub>Bogota, Colombia</sub> |
+| 236 | [Sebasvelace](https://github.com/sebastianvelace) <sub>&#64;sebastianvelace</sub> | **118** | 16 | <sub>Bogota colombia</sub> |
 | 237 | [Andrés Luján](https://github.com/andres-root) <sub>&#64;andres-root</sub> | **117** | 320 | <sub>Medellin, Colombia.</sub> |
-| 238 | [David Latorre](https://github.com/latorrents) <sub>&#64;latorrents</sub> | **117** | 251 | <sub>Bogotá, Colombia</sub> |
-| 239 | [Henry Miguel Guzmán Escorcia](https://github.com/hguzman) <sub>&#64;hguzman</sub> | **117** | 141 | <sub>Calle 35 # 27 - 145 Barranquill…</sub> |
-| 240 | [Carlos Andres Delgado](https://github.com/cardel) <sub>&#64;cardel</sub> | **117** | 79 | <sub>Colombia</sub> |
-| 241 | [Jhon Valencia](https://github.com/JhonControl) <sub>&#64;JhonControl</sub> | **117** | 49 | <sub>Colombia</sub> |
-| 242 | [Carlos Alberto Álvarez Henao](https://github.com/carlosalvarezh) <sub>&#64;carlosalvarezh</sub> | **117** | 33 | <sub>Medellin</sub> |
-| 243 | [Edgar Ortega](https://github.com/EdgarOrtegaRamirez) <sub>&#64;EdgarOrtegaRamirez</sub> | **116** | 171 | <sub>Barranquilla, Colombia</sub> |
-| 244 | [Jorge Chaux](https://github.com/jorgechauxjr) <sub>&#64;jorgechauxjr</sub> | **116** | 72 | <sub>Colombia</sub> |
-| 245 | [Heidi](https://github.com/heidir27) <sub>&#64;heidir27</sub> | **116** | 4 | <sub>Bogotá</sub> |
+| 238 | [Henry Miguel Guzmán Escorcia](https://github.com/hguzman) <sub>&#64;hguzman</sub> | **117** | 141 | <sub>Calle 35 # 27 - 145 Barranquill…</sub> |
+| 239 | [Carlos Andres Delgado](https://github.com/cardel) <sub>&#64;cardel</sub> | **117** | 79 | <sub>Colombia</sub> |
+| 240 | [Jhon Valencia](https://github.com/JhonControl) <sub>&#64;JhonControl</sub> | **117** | 49 | <sub>Colombia</sub> |
+| 241 | [Carlos Alberto Álvarez Henao](https://github.com/carlosalvarezh) <sub>&#64;carlosalvarezh</sub> | **117** | 33 | <sub>Medellin</sub> |
+| 242 | [Heidi](https://github.com/heidir27) <sub>&#64;heidir27</sub> | **117** | 4 | <sub>Bogotá</sub> |
+| 243 | [David Latorre](https://github.com/latorrents) <sub>&#64;latorrents</sub> | **116** | 252 | <sub>Bogotá, Colombia</sub> |
+| 244 | [Edgar Ortega](https://github.com/EdgarOrtegaRamirez) <sub>&#64;EdgarOrtegaRamirez</sub> | **116** | 171 | <sub>Barranquilla, Colombia</sub> |
+| 245 | [Jorge Chaux](https://github.com/jorgechauxjr) <sub>&#64;jorgechauxjr</sub> | **116** | 72 | <sub>Colombia</sub> |
 | 246 | [Luis Toscano](https://github.com/talcual) <sub>&#64;talcual</sub> | **115** | 109 | <sub>Barranquilla, Colombia</sub> |
 | 247 | [Alejandro E. Rendon](https://github.com/arendondiosa) <sub>&#64;arendondiosa</sub> | **115** | 84 | <sub>Colombia</sub> |
 | 248 | [David Rivera A](https://github.com/davidriveraarbelaez) <sub>&#64;davidriveraarbelaez</sub> | **115** | 42 | <sub>Colombia</sub> |
@@ -1319,23 +1319,23 @@
 | 669 | [Juan David Triana Turmeque](https://github.com/JuanDavidTriana) <sub>&#64;JuanDavidTriana</sub> | **53** | 13 | <sub>Colombia</sub> |
 | 670 | [Yeison Cardona](https://github.com/YeisonCardona) <sub>&#64;YeisonCardona</sub> | **53** | 12 | <sub>Manizales - Colombia</sub> |
 | 671 | [Jose Gomez](https://github.com/jdgg777) <sub>&#64;jdgg777</sub> | **53** | 7 | <sub>Colombia</sub> |
-| 672 | [Diego Camacho](https://github.com/hackvan) <sub>&#64;hackvan</sub> | **52** | 131 | <sub>Barranquilla, Colombia</sub> |
-| 673 | [Juan Benitez](https://github.com/juanbeniteza) <sub>&#64;juanbeniteza</sub> | **52** | 73 | <sub>Cartagena, Colombia</sub> |
-| 674 | [Breyner Ocampo Cárdenas](https://github.com/BROC95) <sub>&#64;BROC95</sub> | **52** | 70 | <sub>Colombia</sub> |
-| 675 | [Daniel Cardona Rojas](https://github.com/DanielCardonaRojas) <sub>&#64;DanielCardonaRojas</sub> | **52** | 68 | <sub>Medellin, Antioquia, Colombia</sub> |
-| 676 | [Carlos Fernando Arboleda](https://github.com/carboleda) <sub>&#64;carboleda</sub> | **52** | 59 | <sub>Cali - Colombia</sub> |
-| 677 | [Nicolás Álvarez Tobón](https://github.com/nicolastobon09) <sub>&#64;nicolastobon09</sub> | **52** | 57 | <sub>cali - colombia</sub> |
-| 678 | [Alejandro Sánchez](https://github.com/Asperjasp) <sub>&#64;Asperjasp</sub> | **52** | 53 | <sub>🎻 Music &#124; 🧑🔬 AI Research &#124; ⌨…</sub> |
-| 679 | [Acha](https://github.com/Achalogy) <sub>&#64;Achalogy</sub> | **52** | 44 | <sub>Colombia</sub> |
-| 680 | [Felipe Villamizar](https://github.com/felipevcc) <sub>&#64;felipevcc</sub> | **52** | 38 | <sub>Cali, Colombia</sub> |
-| 681 | [José D](https://github.com/Josedn) <sub>&#64;Josedn</sub> | **52** | 36 | <sub>Bogotá, DC</sub> |
-| 682 | [Stiven Jimenez](https://github.com/stivenjimenez) <sub>&#64;stivenjimenez</sub> | **52** | 33 | <sub>Colombia</sub> |
-| 683 | [Manuel Gil](https://github.com/manuelgilm) <sub>&#64;manuelgilm</sub> | **52** | 31 | <sub>Zipaquirá, Colombia</sub> |
-| 684 | [Elizabeth León Guzmán](https://github.com/elizleon) <sub>&#64;elizleon</sub> | **52** | 10 | <sub>Bogotá - Colombia</sub> |
-| 685 | [Jorge Ossa](https://github.com/georgehossa) <sub>&#64;georgehossa</sub> | **52** | 9 | <sub>Colombia</sub> |
-| 686 | [Camilo Arce](https://github.com/camiloarce) <sub>&#64;camiloarce</sub> | **52** | 3 | <sub>Santiago de Cali, Colombia</sub> |
-| 687 | [Abdul Laiseca](https://github.com/abdullaiseca) <sub>&#64;abdullaiseca</sub> | **52** | 2 | <sub>Cúcuta - Colombia</sub> |
-| 688 | [Andrés Santana](https://github.com/ruloCode) <sub>&#64;ruloCode</sub> | **51** | 135 | <sub>Bogotá, colombia</sub> |
+| 672 | [Juan Benitez](https://github.com/juanbeniteza) <sub>&#64;juanbeniteza</sub> | **52** | 73 | <sub>Cartagena, Colombia</sub> |
+| 673 | [Breyner Ocampo Cárdenas](https://github.com/BROC95) <sub>&#64;BROC95</sub> | **52** | 70 | <sub>Colombia</sub> |
+| 674 | [Daniel Cardona Rojas](https://github.com/DanielCardonaRojas) <sub>&#64;DanielCardonaRojas</sub> | **52** | 68 | <sub>Medellin, Antioquia, Colombia</sub> |
+| 675 | [Carlos Fernando Arboleda](https://github.com/carboleda) <sub>&#64;carboleda</sub> | **52** | 59 | <sub>Cali - Colombia</sub> |
+| 676 | [Nicolás Álvarez Tobón](https://github.com/nicolastobon09) <sub>&#64;nicolastobon09</sub> | **52** | 57 | <sub>cali - colombia</sub> |
+| 677 | [Alejandro Sánchez](https://github.com/Asperjasp) <sub>&#64;Asperjasp</sub> | **52** | 53 | <sub>🎻 Music &#124; 🧑🔬 AI Research &#124; ⌨…</sub> |
+| 678 | [Acha](https://github.com/Achalogy) <sub>&#64;Achalogy</sub> | **52** | 44 | <sub>Colombia</sub> |
+| 679 | [Felipe Villamizar](https://github.com/felipevcc) <sub>&#64;felipevcc</sub> | **52** | 38 | <sub>Cali, Colombia</sub> |
+| 680 | [José D](https://github.com/Josedn) <sub>&#64;Josedn</sub> | **52** | 36 | <sub>Bogotá, DC</sub> |
+| 681 | [Stiven Jimenez](https://github.com/stivenjimenez) <sub>&#64;stivenjimenez</sub> | **52** | 33 | <sub>Colombia</sub> |
+| 682 | [Manuel Gil](https://github.com/manuelgilm) <sub>&#64;manuelgilm</sub> | **52** | 31 | <sub>Zipaquirá, Colombia</sub> |
+| 683 | [Elizabeth León Guzmán](https://github.com/elizleon) <sub>&#64;elizleon</sub> | **52** | 10 | <sub>Bogotá - Colombia</sub> |
+| 684 | [Jorge Ossa](https://github.com/georgehossa) <sub>&#64;georgehossa</sub> | **52** | 9 | <sub>Colombia</sub> |
+| 685 | [Camilo Arce](https://github.com/camiloarce) <sub>&#64;camiloarce</sub> | **52** | 3 | <sub>Santiago de Cali, Colombia</sub> |
+| 686 | [Abdul Laiseca](https://github.com/abdullaiseca) <sub>&#64;abdullaiseca</sub> | **52** | 2 | <sub>Cúcuta - Colombia</sub> |
+| 687 | [Andrés Santana](https://github.com/ruloCode) <sub>&#64;ruloCode</sub> | **51** | 135 | <sub>Bogotá, colombia</sub> |
+| 688 | [Diego Camacho](https://github.com/hackvan) <sub>&#64;hackvan</sub> | **51** | 131 | <sub>Barranquilla, Colombia</sub> |
 | 689 | [David Sierra Porta](https://github.com/sierraporta) <sub>&#64;sierraporta</sub> | **51** | 92 | <sub>Colombia</sub> |
 | 690 | [Andrés M. Prieto](https://github.com/AndresMpa) <sub>&#64;AndresMpa</sub> | **51** | 80 | <sub>Colombia</sub> |
 | 691 | [Kevin Patiño](https://github.com/PatoProgramador) <sub>&#64;PatoProgramador</sub> | **51** | 58 | <sub>Bogotá, Colombia.</sub> |

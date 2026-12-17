@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 203</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,30 +171,30 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">60</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/sibylassana95"><img src="https://avatars.githubusercontent.com/u/103085452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sibylassana95"><b>Lassana siby</b></a><br><sub>&#64;sibylassana95</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">284</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
+<td align="right">23</td>
+<td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">60</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
+<td><a href="https://github.com/modouaicha023"><img src="https://avatars.githubusercontent.com/u/86145486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modouaicha023"><b>Modou Aicha Diop</b></a><br><sub>&#64;modouaicha023</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">27</td>
+<td align="right">16</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/modouaicha023"><img src="https://avatars.githubusercontent.com/u/86145486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modouaicha023"><b>Modou Aicha Diop</b></a><br><sub>&#64;modouaicha023</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">27</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 191</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/enmanuelmag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enmanuelmag/agent-harness-kit"><b>enmanuelmag/agent-harness-kit</b></a><br><sub>A provider-agnostic scaffolding kit for running structured multi-agent workflows in your codebase.</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">10</td>
+<td align="right"><b>187</b></td>
+<td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/Yomalex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yomalex/MuEmu"><b>Yomalex/MuEmu</b></a><br><sub>C# MuOnline Server Implementation for support multiple client version now aims to Season 16 Kor</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyairbnb"><b>johnbalvin/pyairbnb</b></a><br><sub>Airbnb scraper made in Python</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">48</td>
+<td align="right"><b>152</b></td>
+<td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -494,37 +494,37 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyzill"><b>johnbalvin/pyzill</b></a><br><sub>Zillow scraper made in Python</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">91</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/br-programmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/br-programmer/flutter-samples"><b>br-programmer/flutter-samples</b></a><br><sub>Flutter Samples</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">44</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">77</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">91</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">73</td>

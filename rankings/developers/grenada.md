@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1029,7 +1029,7 @@
 | 387 | [Emilio Chica Jimenéz](https://github.com/nen155) <sub>&#64;nen155</sub> | **6** | 43 | <sub>Granada</sub> |
 | 388 | [José Manuel Fernández Ruiz](https://github.com/Jferrui0803) <sub>&#64;Jferrui0803</sub> | **6** | 40 | <sub>Granada</sub> |
 | 389 | [Lorenzo Manuel Rosas Rodríguez](https://github.com/lorenmanu) <sub>&#64;lorenmanu</sub> | **6** | 36 | <sub>Granada</sub> |
-| 390 | [David Barrera Morales](https://github.com/Davidbmor) <sub>&#64;Davidbmor</sub> | **6** | 32 | <sub>Granada</sub> |
+| 390 | [David Barrera Morales](https://github.com/Davidbmor) <sub>&#64;Davidbmor</sub> | **6** | 33 | <sub>Granada</sub> |
 | 391 | [David Santiago](https://github.com/dscdac) <sub>&#64;dscdac</sub> | **6** | 32 | <sub>Granada</sub> |
 | 392 | [Daniel Muñoz Gonzalez](https://github.com/DaniMG95) <sub>&#64;DaniMG95</sub> | **6** | 31 | <sub>Granada</sub> |
 | 393 | [Juan Carlos Ramirez Guerrero](https://github.com/JayCrg) <sub>&#64;JayCrg</sub> | **6** | 30 | <sub>Granada</sub> |

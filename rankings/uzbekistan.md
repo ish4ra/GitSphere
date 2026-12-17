@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 193</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 197</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,22 +297,22 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/abdurakhmonoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdurakhmonoff/data-structures-and-algorithms-kotlin"><b>abdurakhmonoff/data-structures-and-algorithms-kotlin</b></a><br><sub>Implementation and explanation of Data Structures and Algorithms (DSA) in Kotlin programming language</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">65</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">40</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/Kitsune-App"><b>professorDeveloper/Kitsune-App</b></a><br><sub>An Android Anilist &amp; MAL client. Working With Apollo</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>
@@ -346,29 +346,29 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/yunusga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunusga/postcss-sort-media-queries"><b>yunusga/postcss-sort-media-queries</b></a><br><sub>PostCSS plugin to sort and combine media queries (mobile-first / desktop-first) with support for CSS Level 4 range synt…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><img src="https://github.com/kozalosev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozalosev/DickGrowerBot"><b>kozalosev/DickGrowerBot</b></a><br><sub>Who has the biggest dick ever? A game bot for Telegram</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">53</td>
+<td align="right"><b>146</b></td>
+<td align="right">54</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">29</td>
 <td>MDX</td>
 </tr>
@@ -430,38 +430,38 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/MIMAXUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MIMAXUZ/uzbekistan-regions-data"><b>MIMAXUZ/uzbekistan-regions-data</b></a><br><sub>Full Database of regions Uzbekistan available in JSON, SQL &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, C…</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">70</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/gbtb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbtb/nix-stable-diffusion"><b>gbtb/nix-stable-diffusion</b></a><br><sub>Flake for running SD on NixOS</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">25</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">8</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Shamsiddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shamsiddin/SHMultipleSelect"><b>Shamsiddin/SHMultipleSelect</b></a><br><sub>Multiple selection view for iOS 7.0+.</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">29</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django and SQLAlchemy (Alembic) — VS Code, CLI an…</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">75</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/MIMAXUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MIMAXUZ/uzbekistan-regions-data"><b>MIMAXUZ/uzbekistan-regions-data</b></a><br><sub>Full Database of regions Uzbekistan available in JSON, SQL &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, C…</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">71</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -735,7 +735,7 @@
 | Python | 29 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
 | HTML | 9 | ██▌ | 697 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | No language detected | 6 | █▋ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
-| Kotlin | 6 | █▋ | 989 | #26 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
+| Kotlin | 6 | █▋ | 988 | #26 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | JavaScript | 5 | █▍ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | TypeScript | 5 | █▍ | 2.5k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Java | 5 | █▍ | 2.5k | #4 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
@@ -748,15 +748,15 @@
 | Vue | 2 | ▌ | 529 | #16 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | FreeBASIC | 2 | ▌ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▌ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| Rust | 2 | ▌ | 235 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
+| Rust | 2 | ▌ | 236 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
 | Dart | 2 | ▌ | 212 | #55 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▌ | 155 | #87 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #24 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #37 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
-| MDX | 1 | ▎ | 144 | #50 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
+| MDX | 1 | ▎ | 143 | #50 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
 | Erlang | 1 | ▎ | 130 | #57 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
-| Swift | 1 | ▎ | 119 | #60 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
-| Objective-C | 1 | ▎ | 118 | #61 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
+| Swift | 1 | ▎ | 119 | #61 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Objective-C | 1 | ▎ | 118 | #62 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
 | C | 1 | ▎ | 86 | #77 <a href="https://github.com/Andrey0189/dwm-gruvbox">Andrey0189/dwm-gruvbox</a> |
 
 </details>

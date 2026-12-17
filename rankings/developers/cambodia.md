@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 830</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 218</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 830</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">67</td>
-<td><sub>Phnom Penh</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/it-chhaya"><img src="https://avatars.githubusercontent.com/u/52463584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/it-chhaya"><b>Chan Chhaya</b></a><br><sub>&#64;it-chhaya</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">148</td>
 <td><sub>Toul Kork, Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">67</td>
+<td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
