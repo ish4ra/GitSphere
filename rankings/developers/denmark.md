@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/crisbeto"><img src="https://avatars.githubusercontent.com/u/4450522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crisbeto"><b>Kristiyan Kostadinov</b></a><br><sub>&#64;crisbeto</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">49</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/paldepind"><img src="https://avatars.githubusercontent.com/u/521604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paldepind"><b>Simon Friis Vindum</b></a><br><sub>&#64;paldepind</sub></td>
 <td align="right"><b>723</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>

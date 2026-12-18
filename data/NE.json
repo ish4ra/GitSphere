@@ -5,7 +5,7 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":53,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":118,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":56,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOnQ8Wg","name":"d4rt","nameWithOwner":"kodjodevf/d4rt","url":"https://github.com/kodjodevf/d4rt","description":"An interpreter and runtime for the Dart language","stars":77,"forks":10,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2025-05-09T14:56:50Z","pushedAt":"2026-10-21T12:35:37Z","archived":false,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOOQL1zw","name":"aiomax","nameWithOwner":"dpnspn/aiomax","url":"https://github.com/dpnspn/aiomax","description":"Asynchronous framework for Max Bot API","stars":41,"forks":20,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-03-28T10:54:11Z","pushedAt":"2026-07-14T21:49:11Z","archived":true,"owner":{"login":"dpnspn","name":"OAA DPNSPN","type":"Organization","url":"https://github.com/dpnspn","location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJ9U8ng","name":"Morse_code","nameWithOwner":"Mahamadou-Nouridine/Morse_code","url":"https://github.com/Mahamadou-Nouridine/Morse_code","description":null,"stars":3,"forks":0,"primaryLanguage":"Ruby","license":{"spdxId":"MIT"},"createdAt":"2023-07-19T12:58:51Z","pushedAt":"2023-07-19T12:55:24Z","archived":false,"owner":{"login":"Mahamadou-Nouridine","name":"Mahamadou Nouridine","type":"User","url":"https://github.com/Mahamadou-Nouridine","location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOJu2Ogw","name":"redux-warmup","nameWithOwner":"Mahamadou-Nouridine/redux-warmup","url":"https://github.com/Mahamadou-Nouridine/redux-warmup","description":null,"stars":3,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-06-13T12:10:20Z","pushedAt":"2023-06-13T12:27:52Z","archived":false,"owner":{"login":"Mahamadou-Nouridine","name":"Mahamadou Nouridine","type":"User","url":"https://github.com/Mahamadou-Nouridine","location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "da82420c33b9237b",
-"updatedAt": "2026-12-17T22:28:04.955Z",
+"contentHash": "80d63408e49c70f5",
+"updatedAt": "2026-12-18T04:15:21.895Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-17T22:28:04.955Z"
+"generatedAt": "2026-12-18T04:15:21.895Z"
 }

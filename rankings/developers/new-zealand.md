@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/patevs"><img src="https://avatars.githubusercontent.com/u/19348533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patevs"><b>Pat</b></a><br><sub>&#64;patevs</sub></td>
-<td align="right"><b>908</b></td>
+<td align="right"><b>909</b></td>
 <td align="right">192</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/JBris"><img src="https://avatars.githubusercontent.com/u/16170973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBris"><b>James Bristow</b></a><br><sub>&#64;JBris</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">247</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,861 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 1,886 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

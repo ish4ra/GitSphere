@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/Prism.Plugin.Logging"><b>dansiegel/Prism.Plugin.Logging</b></a><br><sub>Enables remote logging services for Prism Applications</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">20</td>
 <td>C#</td>
 </tr>

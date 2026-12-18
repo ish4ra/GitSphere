@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 298</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -921,7 +921,7 @@
 | 279 | [Fructueux HOLLO](https://github.com/FructueuxHollo) <sub>&#64;FructueuxHollo</sub> | **3** | 16 | <sub>Cotonou, Benin</sub> |
 | 280 | [Sidikh Harold TCHEGNON](https://github.com/Sidikh12) <sub>&#64;Sidikh12</sub> | **3** | 16 | <sub>Benin</sub> |
 | 281 | [AGONGBONON Tobi](https://github.com/AGONGBONONTobi) <sub>&#64;AGONGBONONTobi</sub> | **3** | 15 | <sub>Benin/Cotonou</sub> |
-| 282 | [DINGNANNOU Jude Pavel](https://github.com/judepavel) <sub>&#64;judepavel</sub> | **3** | 14 | <sub>Cotonou, Benin</sub> |
+| 282 | [DINGNANNOU Jude Pavel](https://github.com/judepavel) <sub>&#64;judepavel</sub> | **3** | 15 | <sub>Cotonou, Benin</sub> |
 | 283 | [Auguste AKPAMOLI](https://github.com/Bull1016) <sub>&#64;Bull1016</sub> | **3** | 13 | <sub>Cotonou, Benin</sub> |
 | 284 | [Solomon AGOUNMALO](https://github.com/asGeek01) <sub>&#64;asGeek01</sub> | **3** | 11 | <sub>Cotonou, Benin</sub> |
 | 285 | [Farold Adoukonou](https://github.com/cybfar) <sub>&#64;cybfar</sub> | **3** | 11 | <sub>Cotonou, Benin</sub> |
@@ -965,7 +965,7 @@
 | 323 | [Benny HOUNSOU](https://github.com/hounsoubenny-cyber) <sub>&#64;hounsoubenny-cyber</sub> | **2** | 17 | <sub>Benin, Abomey-Calavi</sub> |
 | 324 | [Jean-Claude MITCHOZOUNOU](https://github.com/JCPY6235) <sub>&#64;JCPY6235</sub> | **2** | 17 | <sub>Benin(Porto-Novo)</sub> |
 | 325 | [Marie Hidjo](https://github.com/mariehidjo) <sub>&#64;mariehidjo</sub> | **2** | 17 | <sub>Benin</sub> |
-| 326 | [Amanda Safoura](https://github.com/Amanda-Safoura) <sub>&#64;Amanda-Safoura</sub> | **2** | 14 | <sub>Cotonou, Benin</sub> |
+| 326 | [Amanda Safoura](https://github.com/Amanda-Safoura) <sub>&#64;Amanda-Safoura</sub> | **2** | 15 | <sub>Cotonou, Benin</sub> |
 | 327 | [Emmanuel Okechukwu](https://github.com/Omai4x) <sub>&#64;Omai4x</sub> | **2** | 13 | <sub>Cotonou, Benin</sub> |
 | 328 | [Stephen Ezin](https://github.com/roy-stephen) <sub>&#64;roy-stephen</sub> | **2** | 13 | <sub>Cotonou, Benin</sub> |
 | 329 | [Cédrick OGOUBIYI](https://github.com/Cedrickogb) <sub>&#64;Cedrickogb</sub> | **2** | 11 | <sub>Benin</sub> |
@@ -1208,11 +1208,11 @@
 | 558 | [Maurel OUSSOU](https://github.com/sthanial2002) <sub>&#64;sthanial2002</sub> | **0** | 16 | <sub>Cotonou - Benin</sub> |
 | 559 | [Stanley Honkpehedji](https://github.com/Honkpehedji-Stanley) <sub>&#64;Honkpehedji-Stanley</sub> | **0** | 15 | <sub>Cotonou, Benin</sub> |
 | 560 | [Maelguedou](https://github.com/Maelguedou) <sub>&#64;Maelguedou</sub> | **0** | 15 | <sub>Cotonou,Benin</sub> |
-| 561 | [Radjibou IBRAHIM](https://github.com/radjibou-ibrahim) <sub>&#64;radjibou-ibrahim</sub> | **0** | 15 | <sub>Benin &#124; Open to Remote Opportun…</sub> |
-| 562 | [Sulpice Sodoloufo](https://github.com/ssodoloufo) <sub>&#64;ssodoloufo</sub> | **0** | 15 | <sub>Cotonou, Benin</sub> |
-| 563 | [Calebbytes](https://github.com/Calebdami) <sub>&#64;Calebdami</sub> | **0** | 14 | <sub>Benin/Ganhi</sub> |
-| 564 | [Biaou Samadori Honoré](https://github.com/hbiaou) <sub>&#64;hbiaou</sub> | **0** | 14 | <sub>Parakou, Benin</sub> |
-| 565 | [Ronald Oladé Dossou-Kohi](https://github.com/Oladk) <sub>&#64;Oladk</sub> | **0** | 14 | <sub>Cotonou, Benin</sub> |
+| 561 | [Ronald Oladé Dossou-Kohi](https://github.com/Oladk) <sub>&#64;Oladk</sub> | **0** | 15 | <sub>Cotonou, Benin</sub> |
+| 562 | [Radjibou IBRAHIM](https://github.com/radjibou-ibrahim) <sub>&#64;radjibou-ibrahim</sub> | **0** | 15 | <sub>Benin &#124; Open to Remote Opportun…</sub> |
+| 563 | [Sulpice Sodoloufo](https://github.com/ssodoloufo) <sub>&#64;ssodoloufo</sub> | **0** | 15 | <sub>Cotonou, Benin</sub> |
+| 564 | [Calebbytes](https://github.com/Calebdami) <sub>&#64;Calebdami</sub> | **0** | 14 | <sub>Benin/Ganhi</sub> |
+| 565 | [Biaou Samadori Honoré](https://github.com/hbiaou) <sub>&#64;hbiaou</sub> | **0** | 14 | <sub>Parakou, Benin</sub> |
 | 566 | [Akinbola Samuel](https://github.com/samstudiobj) <sub>&#64;samstudiobj</sub> | **0** | 14 | <sub>Benin</sub> |
 | 567 | [sico229](https://github.com/sico229) <sub>&#64;sico229</sub> | **0** | 14 | <sub>Hêvié - BENIN</sub> |
 | 568 | [Vladimir Arsène](https://github.com/spleenvie) <sub>&#64;spleenvie</sub> | **0** | 14 | <sub>Cotonou, Benin</sub> |

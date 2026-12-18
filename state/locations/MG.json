@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:47:56.065Z",
 "terms": {"count":174,"fingerprint":"174:f8851c46"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Madagascar","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T22:05:52.042Z","stats":{"pages":2}},
+"termIndex": 1,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":96,"accounts":3631},
-"updatedAt": "2026-12-17T22:05:52.042Z"
+"stats": {"requests":132,"pages":102,"accounts":3884},
+"updatedAt": "2026-12-18T03:53:53.895Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 271</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 277</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
@@ -743,7 +743,7 @@
 | Dart | 3 | █ | 122 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
 | Swift | 3 | █ | 73 | #55 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
 | Kotlin | 2 | ▋ | 95 | #25 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
-| TypeScript | 2 | ▋ | 87 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
+| TypeScript | 2 | ▋ | 88 | #26 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | Vim Script | 1 | ▍ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
 | Rust | 1 | ▍ | 361 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
 | Pug | 1 | ▍ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |

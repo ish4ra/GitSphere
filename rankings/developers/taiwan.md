@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,22 +277,22 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/r97221004"><img src="https://avatars.githubusercontent.com/u/79312588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r97221004"><b>Matt Chang</b></a><br><sub>&#64;r97221004</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>923</b></td>
 <td align="right">11</td>
 <td><sub>Taipei, Taichung</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">9,348</td>
+<td align="right"><b>918</b></td>
+<td align="right">9,350</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yenlung"><img src="https://avatars.githubusercontent.com/u/7669784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yenlung"><b>Yen-lung Tsai</b></a><br><sub>&#64;yenlung</sub></td>
 <td align="right"><b>889</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/wellyshen"><img src="https://avatars.githubusercontent.com/u/21308003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wellyshen"><b>Welly Shen</b></a><br><sub>&#64;wellyshen</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">14</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuaanlin"><b>Yuanlin Lin</b></a><br><sub>&#64;yuaanlin</sub></td>
-<td align="right"><b>809</b></td>
+<td align="right"><b>810</b></td>
 <td align="right">89</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/roberthsu2003"><img src="https://avatars.githubusercontent.com/u/1614274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberthsu2003"><b>徐國堂</b></a><br><sub>&#64;roberthsu2003</sub></td>
 <td align="right"><b>752</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Taipei/Taiwan</sub></td>
 </tr>
 <tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x200706"><b>Axcellen</b></a><br><sub>&#64;x200706</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">72</td>
-<td><sub>Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/tomchentw"><img src="https://avatars.githubusercontent.com/u/922234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomchentw"><b>Tom Chen</b></a><br><sub>&#64;tomchentw</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">32</td>
 <td><sub>Kaohsiung, Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x200706"><b>Axcellen</b></a><br><sub>&#64;x200706</sub></td>
+<td align="right"><b>666</b></td>
+<td align="right">72</td>
+<td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narumiruna"><b>なるみ</b></a><br><sub>&#64;narumiruna</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">367</td>
+<td align="right"><b>603</b></td>
+<td align="right">368</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>

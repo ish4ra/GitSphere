@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 315</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -814,7 +814,7 @@
 | 180 | [Naing Htet Linn](https://github.com/nainghtetlinn) <sub>&#64;nainghtetlinn</sub> | **30** | 67 | <sub>Taunggyi, Shan State, Myanmar</sub> |
 | 181 | [Thura Lin Htut](https://github.com/empiretylh) <sub>&#64;empiretylh</sub> | **30** | 53 | <sub>Yangon, Myanmar</sub> |
 | 182 | [Aung Naing Oo](https://github.com/aungaung99) <sub>&#64;aungaung99</sub> | **30** | 50 | <sub>Yangon, Myanmar</sub> |
-| 183 | [Kyaw Hlaing Soe](https://github.com/kyaw-hlaing-soe-dev) <sub>&#64;kyaw-hlaing-soe-dev</sub> | **30** | 42 | <sub>Yangon, Myanmar</sub> |
+| 183 | [Kyaw Hlaing Soe](https://github.com/kyaw-hlaing-soe-dev) <sub>&#64;kyaw-hlaing-soe-dev</sub> | **30** | 44 | <sub>Yangon, Myanmar</sub> |
 | 184 | [NAXKX](https://github.com/NAXKX11) <sub>&#64;NAXKX11</sub> | **30** | 42 | <sub>Yangon, Myanmar</sub> |
 | 185 | [Than Toe Aung](https://github.com/thantoeaungat) <sub>&#64;thantoeaungat</sub> | **30** | 7 | <sub>Mandalay, Myanmar</sub> |
 | 186 | [Soe Moe Htet](https://github.com/htetsoemoe) <sub>&#64;htetsoemoe</sub> | **29** | 141 | <sub>Mandalay, Myanmar.</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,645 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,673 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 5 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

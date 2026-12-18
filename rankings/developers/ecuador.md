@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -750,12 +750,12 @@
 | 116 | [Richard Palacios G.](https://github.com/rpalaciosg) <sub>&#64;rpalaciosg</sub> | **49** | 120 | <sub>Cuenca, Ecuador</sub> |
 | 117 | [Melanie Cascante](https://github.com/Maedea9) <sub>&#64;Maedea9</sub> | **48** | 29 | <sub>Ecuador</sub> |
 | 118 | [Ing. Marco Antonio Toscano Freire. Msc](https://github.com/martosfre) <sub>&#64;martosfre</sub> | **47** | 26 | <sub>Quito - Ecuador</sub> |
-| 119 | [Renato Johao Balcázar Loaiza](https://github.com/renatojobal) <sub>&#64;renatojobal</sub> | **46** | 125 | <sub>Ecuador - Loja - Loja</sub> |
-| 120 | [Alejandro Moya](https://github.com/Afkerian) <sub>&#64;Afkerian</sub> | **46** | 67 | <sub>Quito - Ecuador</sub> |
-| 121 | [Bruno Esparza](https://github.com/baesparza) <sub>&#64;baesparza</sub> | **46** | 61 | <sub>Ecuador</sub> |
-| 122 | [Ivan A Sanchez V](https://github.com/ivansanchezvera) <sub>&#64;ivansanchezvera</sub> | **46** | 50 | <sub>Salinas, Ecuador</sub> |
-| 123 | [vmoraleso](https://github.com/vmoprojs) <sub>&#64;vmoprojs</sub> | **46** | 27 | <sub>Pelileo, Ecuador</sub> |
-| 124 | [Jose Ignacio Naranjo](https://github.com/123-code) <sub>&#64;123-code</sub> | **46** | 0 | <sub>Quito</sub> |
+| 119 | [Jose Ignacio Naranjo](https://github.com/123-code) <sub>&#64;123-code</sub> | **47** | 0 | <sub>Quito</sub> |
+| 120 | [Renato Johao Balcázar Loaiza](https://github.com/renatojobal) <sub>&#64;renatojobal</sub> | **46** | 125 | <sub>Ecuador - Loja - Loja</sub> |
+| 121 | [Alejandro Moya](https://github.com/Afkerian) <sub>&#64;Afkerian</sub> | **46** | 67 | <sub>Quito - Ecuador</sub> |
+| 122 | [Bruno Esparza](https://github.com/baesparza) <sub>&#64;baesparza</sub> | **46** | 61 | <sub>Ecuador</sub> |
+| 123 | [Ivan A Sanchez V](https://github.com/ivansanchezvera) <sub>&#64;ivansanchezvera</sub> | **46** | 50 | <sub>Salinas, Ecuador</sub> |
+| 124 | [vmoraleso](https://github.com/vmoprojs) <sub>&#64;vmoprojs</sub> | **46** | 27 | <sub>Pelileo, Ecuador</sub> |
 | 125 | [Vladimir Rodríguez](https://github.com/fizzvr) <sub>&#64;fizzvr</sub> | **45** | 109 | <sub>Ecuador</sub> |
 | 126 | [Franz Silva](https://github.com/franzsilva) <sub>&#64;franzsilva</sub> | **45** | 54 | <sub>Cuenca, Ecuador</sub> |
 | 127 | [Daniela Landeta](https://github.com/danielandeta) <sub>&#64;danielandeta</sub> | **45** | 20 | <sub>Guayaquil-Ecuador</sub> |
@@ -1268,7 +1268,7 @@
 | 618 | [Cristian Ronda](https://github.com/CrisRonda) <sub>&#64;CrisRonda</sub> | **12** | 90 | <sub>Quito - Ecuador</sub> |
 | 619 | [Daniel Unapanta](https://github.com/dunapanta) <sub>&#64;dunapanta</sub> | **12** | 78 | <sub>Quito, Ecuador</sub> |
 | 620 | [gilberto9312](https://github.com/gilberto9312) <sub>&#64;gilberto9312</sub> | **12** | 65 | <sub>Ecuador-Quito</sub> |
-| 621 | [Alejandro Anchundia](https://github.com/anchundiatech) <sub>&#64;anchundiatech</sub> | **12** | 63 | <sub>Ecuador</sub> |
+| 621 | [Alejandro Anchundia](https://github.com/anchundiatech) <sub>&#64;anchundiatech</sub> | **12** | 64 | <sub>Ecuador</sub> |
 | 622 | [Erick Arias](https://github.com/erickariasec) <sub>&#64;erickariasec</sub> | **12** | 56 | <sub>Quito - Ecuador</sub> |
 | 623 | [Joel Veloz](https://github.com/JoelVeloz) <sub>&#64;JoelVeloz</sub> | **12** | 55 | <sub>Ecuador,Guayaquil</sub> |
 | 624 | [Luis Andrés Bajaña F.](https://github.com/Neoterux) <sub>&#64;Neoterux</sub> | **12** | 51 | <sub>Guayaquil, Ecuador</sub> |

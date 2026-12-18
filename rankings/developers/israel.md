@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1299,14 +1299,14 @@
 | 649 | [Scorpiones Labs](https://github.com/ScorpionesLabs) <sub>&#64;ScorpionesLabs</sub> | **44** | 3 | <sub>Israel</sub> |
 | 650 | [simonk9](https://github.com/simonk9) <sub>&#64;simonk9</sub> | **44** | 3 | <sub>Israel</sub> |
 | 651 | [chkp-rdecker](https://github.com/chkp-rdecker) <sub>&#64;chkp-rdecker</sub> | **44** | 0 | <sub>Israel</sub> |
-| 652 | [Gil Shapira](https://github.com/shilgapira) <sub>&#64;shilgapira</sub> | **44** | 0 | <sub>Tel-Aviv</sub> |
-| 653 | [Nadav Tasher](https://github.com/NadavTasher) <sub>&#64;NadavTasher</sub> | **43** | 70 | <sub>Tel Aviv, Israel</sub> |
-| 654 | [krypto5863](https://github.com/krypto5863) <sub>&#64;krypto5863</sub> | **43** | 65 | <sub>Israel</sub> |
-| 655 | [Amir Grozki](https://github.com/GeReV) <sub>&#64;GeReV</sub> | **43** | 52 | <sub>Tel Aviv, Israel</sub> |
-| 656 | [jonah honeyman](https://github.com/jonuts) <sub>&#64;jonuts</sub> | **43** | 43 | <sub>Israel</sub> |
-| 657 | [Yakov Rakhamimov](https://github.com/yakovify) <sub>&#64;yakovify</sub> | **43** | 21 | <sub>Haifa, Israel</sub> |
-| 658 | [Dmitry Komanov](https://github.com/dkomanov) <sub>&#64;dkomanov</sub> | **43** | 18 | <sub>Givatayim, Israel</sub> |
-| 659 | [Viral Security Group](https://github.com/ViralSecurityGroup) <sub>&#64;ViralSecurityGroup</sub> | **43** | 2 | <sub>Tel Aviv, Israel</sub> |
+| 652 | [Nadav Tasher](https://github.com/NadavTasher) <sub>&#64;NadavTasher</sub> | **43** | 70 | <sub>Tel Aviv, Israel</sub> |
+| 653 | [krypto5863](https://github.com/krypto5863) <sub>&#64;krypto5863</sub> | **43** | 65 | <sub>Israel</sub> |
+| 654 | [Amir Grozki](https://github.com/GeReV) <sub>&#64;GeReV</sub> | **43** | 52 | <sub>Tel Aviv, Israel</sub> |
+| 655 | [jonah honeyman](https://github.com/jonuts) <sub>&#64;jonuts</sub> | **43** | 43 | <sub>Israel</sub> |
+| 656 | [Yakov Rakhamimov](https://github.com/yakovify) <sub>&#64;yakovify</sub> | **43** | 21 | <sub>Haifa, Israel</sub> |
+| 657 | [Dmitry Komanov](https://github.com/dkomanov) <sub>&#64;dkomanov</sub> | **43** | 18 | <sub>Givatayim, Israel</sub> |
+| 658 | [Viral Security Group](https://github.com/ViralSecurityGroup) <sub>&#64;ViralSecurityGroup</sub> | **43** | 2 | <sub>Tel Aviv, Israel</sub> |
+| 659 | [Gil Shapira](https://github.com/shilgapira) <sub>&#64;shilgapira</sub> | **43** | 0 | <sub>Tel-Aviv</sub> |
 | 660 | [Alonisser](https://github.com/alonisser) <sub>&#64;alonisser</sub> | **42** | 191 | <sub>TLV, Israel</sub> |
 | 661 | [Naor Tedgi (Abu Emma)](https://github.com/ntedgi) <sub>&#64;ntedgi</sub> | **42** | 111 | <sub>Israel</sub> |
 | 662 | [Oz Tamir](https://github.com/OzTamir) <sub>&#64;OzTamir</sub> | **42** | 73 | <sub>Israel</sub> |

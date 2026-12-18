@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1100,7 +1100,7 @@
 | 458 | [Manuel René Pauls Toews](https://github.com/QuisVenator) <sub>&#64;QuisVenator</sub> | **13** | 47 | <sub>Asuncion, Paraguay</sub> |
 | 459 | [Domenico Delvalle](https://github.com/domedfd) <sub>&#64;domedfd</sub> | **13** | 36 | <sub>Ciudad del Este, Paraguay</sub> |
 | 460 | [Elias Lezcano](https://github.com/lezcano001) <sub>&#64;lezcano001</sub> | **13** | 34 | <sub>Paraguay</sub> |
-| 461 | [Juan Ardissone](https://github.com/micayael) <sub>&#64;micayael</sub> | **13** | 32 | <sub>Paraguay</sub> |
+| 461 | [Juan Ardissone](https://github.com/micayael) <sub>&#64;micayael</sub> | **13** | 34 | <sub>Paraguay</sub> |
 | 462 | [Daniel Martinez Sarta](https://github.com/danielmartinezsarta) <sub>&#64;danielmartinezsarta</sub> | **13** | 27 | <sub>Asuncion, Paraguay</sub> |
 | 463 | [Miry K.](https://github.com/miryk) <sub>&#64;miryk</sub> | **13** | 26 | <sub>Paraguay</sub> |
 | 464 | [gamaliel saracho](https://github.com/gamalielsaracho) <sub>&#64;gamalielsaracho</sub> | **13** | 25 | <sub>Encarnación, Paraguay</sub> |
@@ -1317,7 +1317,7 @@
 | 667 | [Angel David Trinidad Delgado](https://github.com/AngelTrinidad) <sub>&#64;AngelTrinidad</sub> | **8** | 39 | <sub>Asunción, Paraguay</sub> |
 | 668 | [Cayo Legal](https://github.com/cayolegal1) <sub>&#64;cayolegal1</sub> | **8** | 38 | <sub>Paraguay</sub> |
 | 669 | [Ariel Ignacio Curtido García](https://github.com/acurtido) <sub>&#64;acurtido</sub> | **8** | 34 | <sub>Paraguay</sub> |
-| 670 | [Dante Rivarola Dinatale](https://github.com/Dantelo04) <sub>&#64;Dantelo04</sub> | **8** | 32 | <sub>Paraguay</sub> |
+| 670 | [Dante Rivarola Dinatale](https://github.com/Dantelo04) <sub>&#64;Dantelo04</sub> | **8** | 34 | <sub>Paraguay</sub> |
 | 671 | [Angel Oliver](https://github.com/netoya) <sub>&#64;netoya</sub> | **8** | 32 | <sub>Paraguay</sub> |
 | 672 | [Veronica Dominguez](https://github.com/veronicanicoll97) <sub>&#64;veronicanicoll97</sub> | **8** | 32 | <sub>San Lorenzo, Paraguay</sub> |
 | 673 | [José A. Argüello](https://github.com/josecienty) <sub>&#64;josecienty</sub> | **8** | 31 | <sub>Paraguay</sub> |

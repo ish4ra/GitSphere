@@ -5,7 +5,7 @@
 "country": {"code":"ME","name":"Montenegro","slug":"montenegro"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":30,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":44,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":30,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":44,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIvJjwA","name":"Whisper","nameWithOwner":"Const-me/Whisper","url":"https://github.com/Const-me/Whisper","description":"High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model","stars":10721,"forks":983,"primaryLanguage":"C++","license":{"spdxId":"MPL-2.0"},"createdAt":"2023-01-07T17:25:57Z","pushedAt":"2026-09-22T15:47:38Z","archived":false,"owner":{"login":"Const-me","name":"Konstantin","type":"User","url":"https://github.com/Const-me","location":"Tivat, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjY0OTc4","name":"captcha","nameWithOwner":"dchest/captcha","url":"https://github.com/dchest/captcha","description":"Go package captcha implements generation and verification of image and audio CAPTCHAs.","stars":2067,"forks":306,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2011-04-26T12:58:19Z","pushedAt":"2024-12-11T08:07:11Z","archived":false,"owner":{"login":"dchest","name":"Dmitry Chestnykh","type":"User","url":"https://github.com/dchest","location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk2NDI5MTYx","name":"mocha-istanbul","nameWithOwner":"arikon/mocha-istanbul","url":"https://github.com/arikon/mocha-istanbul","description":null,"stars":30,"forks":39,"primaryLanguage":"JavaScript","license":null,"createdAt":"2012-10-28T16:03:11Z","pushedAt":"2021-12-20T22:22:53Z","archived":true,"owner":{"login":"arikon","name":"Sergey Belov","type":"User","url":"https://github.com/arikon","location":"Tivat, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2NTYxODc2NA==","name":"elm-ace","nameWithOwner":"therustmonk/elm-ace","url":"https://github.com/therustmonk/elm-ace","description":"Ace Editor component for Elm","stars":30,"forks":8,"primaryLanguage":"JavaScript","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2016-08-13T13:33:02Z","pushedAt":"2018-02-22T12:59:33Z","archived":false,"owner":{"login":"therustmonk","name":"Denis Kolodin","type":"User","url":"https://github.com/therustmonk","location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "4673dd80e74a369b",
-"updatedAt": "2026-12-17T22:28:04.955Z",
+"contentHash": "b39bb35fb24a6008",
+"updatedAt": "2026-12-18T04:15:21.895Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-17T22:28:04.955Z"
+"generatedAt": "2026-12-18T04:15:21.895Z"
 }

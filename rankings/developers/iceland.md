@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/cola-addict"><img src="https://avatars.githubusercontent.com/u/231642402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cola-addict"><b>‧₊˚ ᕼᗩᑎᗩKO-Kᑌᑎ ˚₊‧ ౨ৎ ˚₊‧꒰ა❤︎໒꒱ ‧₊˚ ౨ৎ</b></a><br><sub>&#64;cola-addict</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">1</td>
 <td><sub>➟ Im mostly on my island, though every now and…</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Printerbattle"><img src="https://avatars.githubusercontent.com/u/165456425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Printerbattle"><b>Confetti / Apple</b></a><br><sub>&#64;Printerbattle</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">2</td>
 <td><sub>Near docks, party island (usually at Fashion Ro…</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/skippadonn"><img src="https://avatars.githubusercontent.com/u/214052626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skippadonn"><b>🦔 ოυֹׅn ݁⏔</b></a><br><sub>&#64;skippadonn</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>606</b></td>
 <td align="right">10</td>
 <td><sub>bakery , sonic area , island , docs</sub></td>
 </tr>

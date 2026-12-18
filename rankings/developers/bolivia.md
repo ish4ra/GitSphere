@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 360</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Snifer"><img src="https://avatars.githubusercontent.com/u/1558379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snifer"><b>Snifer</b></a><br><sub>&#64;Snifer</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">75</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -1279,7 +1279,7 @@
 | 629 | [Abdiel Orellana](https://github.com/Abdiel49) <sub>&#64;Abdiel49</sub> | **6** | 53 | <sub>Bolivia</sub> |
 | 630 | [Cristhian Lucio Quispe Nina](https://github.com/CrisisTecno) <sub>&#64;CrisisTecno</sub> | **6** | 52 | <sub>Cochbamba, Bolivia</sub> |
 | 631 | [Franz Emil Eulate Chacolla](https://github.com/franzemil) <sub>&#64;franzemil</sub> | **6** | 51 | <sub>La Paz, Bolivia</sub> |
-| 632 | [Adhemar Duran](https://github.com/adhes14) <sub>&#64;adhes14</sub> | **6** | 49 | <sub>Santa Cruz, Bolivia</sub> |
+| 632 | [Adhemar Duran](https://github.com/adhes14) <sub>&#64;adhes14</sub> | **6** | 50 | <sub>Santa Cruz, Bolivia</sub> |
 | 633 | [Cidar de Alencar](https://github.com/CidardeAlencar) <sub>&#64;CidardeAlencar</sub> | **6** | 44 | <sub>Bolivia</sub> |
 | 634 | [Fernando Cuenca Vargas](https://github.com/fernandoCV19) <sub>&#64;fernandoCV19</sub> | **6** | 42 | <sub>Cochabamba, Bolivia</sub> |
 | 635 | [Kevin Nicolas Duran Rocha](https://github.com/kevinduranr) <sub>&#64;kevinduranr</sub> | **6** | 42 | <sub>Santa Cruz, Bolivia</sub> |

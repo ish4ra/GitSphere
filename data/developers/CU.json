@@ -32,7 +32,7 @@
   {"rank":23,"id":"MDQ6VXNlcjQzNzA1MzMy","login":"blacknoize404","name":"Barnés","url":"https://github.com/blacknoize404","avatarUrl":"https://avatars.githubusercontent.com/u/43705332?s=80&v=4","followers":70,"publicRepos":24,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":24,"id":"U_kgDOBzyMfQ","login":"leoGlez01","name":"Leandro González","url":"https://github.com/leoGlez01","avatarUrl":"https://avatars.githubusercontent.com/u/121408637?s=80&v=4","followers":69,"publicRepos":27,"location":"La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":25,"id":"U_kgDOBlLNXw","login":"markospy","name":"Marcos Avila","url":"https://github.com/markospy","avatarUrl":"https://avatars.githubusercontent.com/u/106089823?s=80&v=4","followers":68,"publicRepos":37,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
-  {"rank":26,"id":"MDQ6VXNlcjU0NzI2ODcy","login":"kurokykun","name":"Miguel Angel Nápoles Molina","url":"https://github.com/kurokykun","avatarUrl":"https://avatars.githubusercontent.com/u/54726872?s=80&v=4","followers":65,"publicRepos":14,"location":"Habana,Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":26,"id":"MDQ6VXNlcjU0NzI2ODcy","login":"kurokykun","name":"Miguel Angel Nápoles Molina","url":"https://github.com/kurokykun","avatarUrl":"https://avatars.githubusercontent.com/u/54726872?s=80&v=4","followers":66,"publicRepos":14,"location":"Habana,Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":27,"id":"U_kgDOBbpccg","login":"VIRUSGAMING64","name":"Roger Peña Pérez","url":"https://github.com/VIRUSGAMING64","avatarUrl":"https://avatars.githubusercontent.com/u/96099442?s=80&v=4","followers":64,"publicRepos":15,"location":"Havana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":28,"id":"U_kgDOCWXKbw","login":"RoldanIsaac","name":"Orlando Llamos Isaac","url":"https://github.com/RoldanIsaac","avatarUrl":"https://avatars.githubusercontent.com/u/157665903?s=80&v=4","followers":58,"publicRepos":43,"location":"Santiago de Cuba","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"},
   {"rank":29,"id":"U_kgDOBZWCdQ","login":"Tnoob-dev","name":"Cristian Manuel de León Monzón","url":"https://github.com/Tnoob-dev","avatarUrl":"https://avatars.githubusercontent.com/u/93684341?s=80&v=4","followers":58,"publicRepos":21,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBsRfXw","login":"legaress","name":"Lesnier García Estrada","url":"https://github.com/legaress","avatarUrl":"https://avatars.githubusercontent.com/u/113532767?s=80&v=4","followers":1,"publicRepos":24,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":1000,"id":"MDQ6VXNlcjU5NDIxNjA1","login":"lenier522","name":"Lenier","url":"https://github.com/lenier522","avatarUrl":"https://avatars.githubusercontent.com/u/59421605?s=80&v=4","followers":1,"publicRepos":24,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "04b32c9e2458309e",
-"updatedAt": "2026-12-18T03:37:05.906Z",
+"contentHash": "7edce9925e954130",
+"updatedAt": "2026-12-18T04:15:21.895Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T03:37:05.906Z"
+"generatedAt": "2026-12-18T04:15:21.895Z"
 }

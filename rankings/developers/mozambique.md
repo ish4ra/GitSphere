@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -872,16 +872,16 @@
 | 238 | [Grácio Macuácua](https://github.com/GracioMacuacua) <sub>&#64;GracioMacuacua</sub> | **12** | 18 | <sub>Maputo, Moçambique</sub> |
 | 239 | [Francisco Rafael Tamele](https://github.com/FranciscoTamele) <sub>&#64;FranciscoTamele</sub> | **12** | 17 | <sub>Moçambique Maputo</sub> |
 | 240 | [André Morientes](https://github.com/andremorientes) <sub>&#64;andremorientes</sub> | **12** | 16 | <sub>Mozambique</sub> |
-| 241 | [Marcos Higildo](https://github.com/MarcosHigildo-hub) <sub>&#64;MarcosHigildo-hub</sub> | **12** | 16 | <sub>Mozambique</sub> |
-| 242 | [K-Programmer](https://github.com/K-Programmer) <sub>&#64;K-Programmer</sub> | **12** | 12 | <sub>Mozambique</sub> |
-| 243 | [IP](https://github.com/IsmenioPaulo) <sub>&#64;IsmenioPaulo</sub> | **12** | 5 | <sub>Beira, Moçambique</sub> |
-| 244 | [Egonha Miguel](https://github.com/Egonha) <sub>&#64;Egonha</sub> | **12** | 1 | <sub>Mozambique</sub> |
-| 245 | [Gildo Chauze](https://github.com/gildoch) <sub>&#64;gildoch</sub> | **11** | 64 | <sub>Mozambique</sub> |
-| 246 | [Mapie Victorino Mamunhe](https://github.com/MapieMamunhe) <sub>&#64;MapieMamunhe</sub> | **11** | 46 | <sub>Maputo, Mozambique</sub> |
-| 247 | [Yassin](https://github.com/ynurmahomed) <sub>&#64;ynurmahomed</sub> | **11** | 32 | <sub>Mozambique</sub> |
-| 248 | [Gildo Ernesto Paruque](https://github.com/GildoParuque) <sub>&#64;GildoParuque</sub> | **11** | 28 | <sub>Mozambique</sub> |
-| 249 | [Roberto Júnior](https://github.com/robertojuniorn) <sub>&#64;robertojuniorn</sub> | **11** | 24 | <sub>Mozambique, Maputo city</sub> |
-| 250 | [Salvador Anselmo de Oliveira Rombe](https://github.com/rostovsaor) <sub>&#64;rostovsaor</sub> | **11** | 22 | <sub>Maputo, Mozambique</sub> |
+| 241 | [K-Programmer](https://github.com/K-Programmer) <sub>&#64;K-Programmer</sub> | **12** | 12 | <sub>Mozambique</sub> |
+| 242 | [IP](https://github.com/IsmenioPaulo) <sub>&#64;IsmenioPaulo</sub> | **12** | 5 | <sub>Beira, Moçambique</sub> |
+| 243 | [Egonha Miguel](https://github.com/Egonha) <sub>&#64;Egonha</sub> | **12** | 1 | <sub>Mozambique</sub> |
+| 244 | [Gildo Chauze](https://github.com/gildoch) <sub>&#64;gildoch</sub> | **11** | 64 | <sub>Mozambique</sub> |
+| 245 | [Mapie Victorino Mamunhe](https://github.com/MapieMamunhe) <sub>&#64;MapieMamunhe</sub> | **11** | 46 | <sub>Maputo, Mozambique</sub> |
+| 246 | [Yassin](https://github.com/ynurmahomed) <sub>&#64;ynurmahomed</sub> | **11** | 32 | <sub>Mozambique</sub> |
+| 247 | [Gildo Ernesto Paruque](https://github.com/GildoParuque) <sub>&#64;GildoParuque</sub> | **11** | 28 | <sub>Mozambique</sub> |
+| 248 | [Roberto Júnior](https://github.com/robertojuniorn) <sub>&#64;robertojuniorn</sub> | **11** | 24 | <sub>Mozambique, Maputo city</sub> |
+| 249 | [Salvador Anselmo de Oliveira Rombe](https://github.com/rostovsaor) <sub>&#64;rostovsaor</sub> | **11** | 22 | <sub>Maputo, Mozambique</sub> |
+| 250 | [Edmilson Nhabinde](https://github.com/Eddy-Nhabinde) <sub>&#64;Eddy-Nhabinde</sub> | **11** | 21 | <sub>Maputo, Mozambique</sub> |
 
 </details>
 
@@ -890,9 +890,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Edmilson Nhabinde](https://github.com/Eddy-Nhabinde) <sub>&#64;Eddy-Nhabinde</sub> | **11** | 21 | <sub>Maputo, Mozambique</sub> |
-| 252 | [Naum Tinga](https://github.com/NaumTinga) <sub>&#64;NaumTinga</sub> | **11** | 20 | <sub>Mozambique</sub> |
-| 253 | [Isa Neide Sitoe](https://github.com/isaneyde) <sub>&#64;isaneyde</sub> | **11** | 17 | <sub>Mozambique</sub> |
+| 251 | [Naum Tinga](https://github.com/NaumTinga) <sub>&#64;NaumTinga</sub> | **11** | 20 | <sub>Mozambique</sub> |
+| 252 | [Isa Neide Sitoe](https://github.com/isaneyde) <sub>&#64;isaneyde</sub> | **11** | 17 | <sub>Mozambique</sub> |
+| 253 | [Marcos Higildo](https://github.com/MarcosHigildo-hub) <sub>&#64;MarcosHigildo-hub</sub> | **11** | 16 | <sub>Mozambique</sub> |
 | 254 | [José L. Wate](https://github.com/josewate) <sub>&#64;josewate</sub> | **11** | 12 | <sub>Matola, Moçambique</sub> |
 | 255 | [António João Cossa](https://github.com/antoniojcossa) <sub>&#64;antoniojcossa</sub> | **11** | 10 | <sub>Moçambique</sub> |
 | 256 | [Lourenço Machai](https://github.com/lourencomachai) <sub>&#64;lourencomachai</sub> | **11** | 10 | <sub>Maputo, Mozambique</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,494 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 11 of 92 in round 1.
+- Organizations are excluded. 1,498 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 14 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,31 +339,31 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/bilclever"><img src="https://avatars.githubusercontent.com/u/153348076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilclever"><b>sanoussi bilale</b></a><br><sub>&#64;bilclever</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">16</td>
-<td><sub>Togo</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/kpotia"><img src="https://avatars.githubusercontent.com/u/24486253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpotia"><b>Kpoti Ametepe</b></a><br><sub>&#64;kpotia</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">58</td>
 <td><sub>Lome-TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/PALOUKI"><img src="https://avatars.githubusercontent.com/u/161507086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PALOUKI"><b>PALOUKI SOBO Eham Godbless</b></a><br><sub>&#64;PALOUKI</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">54</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/JosephESSEY"><img src="https://avatars.githubusercontent.com/u/147409350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosephESSEY"><b>Joseph ESSEY</b></a><br><sub>&#64;JosephESSEY</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">48</td>
 <td><sub>Lomé, Togo</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/bilclever"><img src="https://avatars.githubusercontent.com/u/153348076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilclever"><b>sanoussi bilale</b></a><br><sub>&#64;bilclever</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">16</td>
+<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

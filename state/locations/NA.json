@@ -6,9 +6,9 @@
 "terms": {"count":91,"fingerprint":"91:751d3550"},
 "termIndex": 24,
 "specIndex": 0,
-"active": {"term":"Windhoek","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:23:56.458Z","stats":{"pages":7}},
+"active": {"term":"Windhoek","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:23:56.458Z","stats":{"pages":13}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":102,"accounts":1622},
+"stats": {"requests":132,"pages":108,"accounts":1922},
 "updatedAt": "2026-12-17T19:23:56.458Z"
 }

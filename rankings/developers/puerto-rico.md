@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 250</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/DannyDesert"><img src="https://avatars.githubusercontent.com/u/6620224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DannyDesert"><b>Troy Murray</b></a><br><sub>&#64;DannyDesert</sub></td>
+<td><a href="https://github.com/DnQjte"><img src="https://avatars.githubusercontent.com/u/159935561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DnQjte"><b>Carlos Villalobos</b></a><br><sub>&#64;DnQjte</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">20</td>
+<td align="right">3</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/DnQjte"><img src="https://avatars.githubusercontent.com/u/159935561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DnQjte"><b>Carlos Villalobos</b></a><br><sub>&#64;DnQjte</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">3</td>
+<td><a href="https://github.com/azabelmena"><img src="https://avatars.githubusercontent.com/u/61663870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azabelmena"><b>Alec Zabel-Mena</b></a><br><sub>&#64;azabelmena</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">32</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 </tbody>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Alec Zabel-Mena](https://github.com/azabelmena) <sub>&#64;azabelmena</sub> | **23** | 32 | <sub>Puerto Rico</sub> |
-| 102 | [Gabriela Martinez](https://github.com/GabsMermaid) <sub>&#64;GabsMermaid</sub> | **23** | 24 | <sub>Puerto Rico</sub> |
+| 101 | [Gabriela Martinez](https://github.com/GabsMermaid) <sub>&#64;GabsMermaid</sub> | **23** | 24 | <sub>Puerto Rico</sub> |
+| 102 | [Troy Murray](https://github.com/DannyDesert) <sub>&#64;DannyDesert</sub> | **23** | 20 | <sub>Puerto Rico</sub> |
 | 103 | [Guillermo](https://github.com/GuillermoCasanova) <sub>&#64;GuillermoCasanova</sub> | **23** | 20 | <sub>Puerto Rico</sub> |
 | 104 | [Víctor Ramírez](https://github.com/vramirez122000) <sub>&#64;vramirez122000</sub> | **23** | 19 | <sub>San Juan, Puerto Rico</sub> |
 | 105 | [Coleman Maher](https://github.com/coleman415) <sub>&#64;coleman415</sub> | **23** | 16 | <sub>San Juan, Puerto Rico</sub> |

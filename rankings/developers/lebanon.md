@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 311</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/alaa-shouman"><img src="https://avatars.githubusercontent.com/u/90095510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaa-shouman"><b>Alaa Shouman</b></a><br><sub>&#64;alaa-shouman</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">31</td>
-<td><sub>Beirut - Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/Ghantoos7"><img src="https://avatars.githubusercontent.com/u/94653514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghantoos7"><b>Georgio Ghnatios</b></a><br><sub>&#64;Ghantoos7</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">22</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/sarahaboudalal"><img src="https://avatars.githubusercontent.com/u/109027707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahaboudalal"><b>Sarah Abou Dalal</b></a><br><sub>&#64;sarahaboudalal</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">122</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/EbrahimKaram"><img src="https://avatars.githubusercontent.com/u/10140799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbrahimKaram"><b>Ebrahim Karam</b></a><br><sub>&#64;EbrahimKaram</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">43</td>
 <td><sub>Beirut, Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/18jad"><img src="https://avatars.githubusercontent.com/u/74220144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/18jad"><b>Jad Yahya</b></a><br><sub>&#64;18jad</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">33</td>
+<td><sub>Lebanon</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Jad Yahya](https://github.com/18jad) <sub>&#64;18jad</sub> | **33** | 33 | <sub>Lebanon</sub> |
-| 102 | [Mohammad Ali Ibrahim](https://github.com/Mohamadaliibrahim) <sub>&#64;Mohamadaliibrahim</sub> | **33** | 21 | <sub>Lebanon/Beirut</sub> |
-| 103 | [Othman Al-Moussawel](https://github.com/osman-developer) <sub>&#64;osman-developer</sub> | **32** | 44 | <sub>Lebanon</sub> |
-| 104 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **32** | 38 | <sub>Lebanon</sub> |
+| 101 | [Mohammad Ali Ibrahim](https://github.com/Mohamadaliibrahim) <sub>&#64;Mohamadaliibrahim</sub> | **33** | 21 | <sub>Lebanon/Beirut</sub> |
+| 102 | [Othman Al-Moussawel](https://github.com/osman-developer) <sub>&#64;osman-developer</sub> | **32** | 44 | <sub>Lebanon</sub> |
+| 103 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **32** | 38 | <sub>Lebanon</sub> |
+| 104 | [Alaa Shouman](https://github.com/alaa-shouman) <sub>&#64;alaa-shouman</sub> | **32** | 31 | <sub>Beirut - Lebanon</sub> |
 | 105 | [AL](https://github.com/AAVision) <sub>&#64;AAVision</sub> | **31** | 49 | <sub>Lebanon</sub> |
 | 106 | [Miled issa](https://github.com/M677871) <sub>&#64;M677871</sub> | **31** | 22 | <sub>Lebanon</sub> |
 | 107 | [Nour Mshawrab](https://github.com/nour-msh) <sub>&#64;nour-msh</sub> | **31** | 17 | <sub>Lebanon,Beirut</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,772 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,795 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

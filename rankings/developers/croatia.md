@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/matiadev"><img src="https://avatars.githubusercontent.com/u/38083522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiadev"><b>Matia</b></a><br><sub>&#64;matiadev</sub></td>
-<td align="right"><b>844</b></td>
+<td align="right"><b>843</b></td>
 <td align="right">125</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/josip0920-zz"><img src="https://avatars.githubusercontent.com/u/90056738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josip0920-zz"><b>Josip Neretljak</b></a><br><sub>&#64;josip0920-zz</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">31</td>
 <td><sub>Rijeka, Croatia</sub></td>
 </tr>
@@ -859,14 +859,14 @@
 | 225 | [Lovro](https://github.com/Lovrom8) <sub>&#64;Lovrom8</sub> | **44** | 10 | <sub>Croatia</sub> |
 | 226 | [Matija Kovaček](https://github.com/mkovacek) <sub>&#64;mkovacek</sub> | **43** | 121 | <sub>Varaždin, Croatia</sub> |
 | 227 | [Josip Krnjic](https://github.com/itsJoKr) <sub>&#64;itsJoKr</sub> | **43** | 56 | <sub>Croatia</sub> |
-| 228 | [Viktor Pocedulić](https://github.com/okvik) <sub>&#64;okvik</sub> | **43** | 37 | <sub>Croatia</sub> |
-| 229 | [Ivo Ugrina](https://github.com/iugrina) <sub>&#64;iugrina</sub> | **43** | 25 | <sub>Croatia</sub> |
-| 230 | [DenisPav](https://github.com/DenisPav) <sub>&#64;DenisPav</sub> | **43** | 18 | <sub>Zagreb, Croatia</sub> |
-| 231 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **43** | 16 | <sub>Croatia</sub> |
-| 232 | [fj](https://github.com/0xf1a) <sub>&#64;0xf1a</sub> | **43** | 9 | <sub>Zagreb, Croatia</sub> |
-| 233 | [Dominik Tomicevic](https://github.com/dtomicevic) <sub>&#64;dtomicevic</sub> | **43** | 9 | <sub>Zagreb, Croatia</sub> |
-| 234 | [Nikola Begedin](https://github.com/begedin) <sub>&#64;begedin</sub> | **42** | 71 | <sub>Croatia</sub> |
-| 235 | [Aleksandar Toplek](https://github.com/AleksandarDev) <sub>&#64;AleksandarDev</sub> | **42** | 65 | <sub>Zagreb, Croatia</sub> |
+| 228 | [Ivo Ugrina](https://github.com/iugrina) <sub>&#64;iugrina</sub> | **43** | 25 | <sub>Croatia</sub> |
+| 229 | [DenisPav](https://github.com/DenisPav) <sub>&#64;DenisPav</sub> | **43** | 18 | <sub>Zagreb, Croatia</sub> |
+| 230 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **43** | 16 | <sub>Croatia</sub> |
+| 231 | [fj](https://github.com/0xf1a) <sub>&#64;0xf1a</sub> | **43** | 9 | <sub>Zagreb, Croatia</sub> |
+| 232 | [Dominik Tomicevic](https://github.com/dtomicevic) <sub>&#64;dtomicevic</sub> | **43** | 9 | <sub>Zagreb, Croatia</sub> |
+| 233 | [Nikola Begedin](https://github.com/begedin) <sub>&#64;begedin</sub> | **42** | 71 | <sub>Croatia</sub> |
+| 234 | [Aleksandar Toplek](https://github.com/AleksandarDev) <sub>&#64;AleksandarDev</sub> | **42** | 65 | <sub>Zagreb, Croatia</sub> |
+| 235 | [Viktor Pocedulić](https://github.com/okvik) <sub>&#64;okvik</sub> | **42** | 37 | <sub>Croatia</sub> |
 | 236 | [David Takač](https://github.com/davidtakac) <sub>&#64;davidtakac</sub> | **42** | 17 | <sub>Osijek, Croatia</sub> |
 | 237 | [Ivan Mrvelj](https://github.com/perpaer) <sub>&#64;perpaer</sub> | **42** | 11 | <sub>Zagreb, Croatia</sub> |
 | 238 | [Miroslav](https://github.com/schlos) <sub>&#64;schlos</sub> | **41** | 418 | <sub>Zagreb, Croatia</sub> |

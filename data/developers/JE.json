@@ -7,8 +7,8 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":261,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjQ1MjgwOTI=","login":"digitalbuddha","name":"Mike Nakhimovich","url":"https://github.com/digitalbuddha","avatarUrl":"https://avatars.githubusercontent.com/u/4528092?s=80&v=4","followers":791,"publicRepos":85,"location":"The dirty (jersey)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":2,"id":"MDQ6VXNlcjEwMDk4NzQ=","login":"simonbrowndotje","name":"Simon Brown","url":"https://github.com/simonbrowndotje","avatarUrl":"https://avatars.githubusercontent.com/u/1009874?s=80&v=4","followers":769,"publicRepos":5,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":1,"id":"MDQ6VXNlcjQ1MjgwOTI=","login":"digitalbuddha","name":"Mike Nakhimovich","url":"https://github.com/digitalbuddha","avatarUrl":"https://avatars.githubusercontent.com/u/4528092?s=80&v=4","followers":791,"publicRepos":85,"location":"The dirty (jersey)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":2,"id":"MDQ6VXNlcjEwMDk4NzQ=","login":"simonbrowndotje","name":"Simon Brown","url":"https://github.com/simonbrowndotje","avatarUrl":"https://avatars.githubusercontent.com/u/1009874?s=80&v=4","followers":769,"publicRepos":5,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":3,"id":"MDQ6VXNlcjEyNTYzODI=","login":"acjay","name":"Alan Johnson","url":"https://github.com/acjay","avatarUrl":"https://avatars.githubusercontent.com/u/1256382?s=80&v=4","followers":69,"publicRepos":77,"location":"Central Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":4,"id":"MDQ6VXNlcjQwMDA5Mg==","login":"PhilETaylor","name":"Phil E. Taylor","url":"https://github.com/PhilETaylor","avatarUrl":"https://avatars.githubusercontent.com/u/400092?s=80&v=4","followers":68,"publicRepos":96,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":5,"id":"MDQ6VXNlcjMzNzYxNTk=","login":"waynethewizard","name":"W.","url":"https://github.com/waynethewizard","avatarUrl":"https://avatars.githubusercontent.com/u/3376159?s=80&v=4","followers":66,"publicRepos":44,"location":"Central Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
@@ -269,8 +269,8 @@
   {"rank":260,"id":"MDQ6VXNlcjI2MjYwNjQw","login":"smkerstein","name":"Steven Kerstein","url":"https://github.com/smkerstein","avatarUrl":"https://avatars.githubusercontent.com/u/26260640?s=80&v=4","followers":0,"publicRepos":1,"location":"Northern New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":261,"id":"MDQ6VXNlcjI1NDU0MDEx","login":"sropert","name":"Simon Ropert","url":"https://github.com/sropert","avatarUrl":"https://avatars.githubusercontent.com/u/25454011?s=80&v=4","followers":0,"publicRepos":1,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "d5945c4a19ad4c0e",
-"updatedAt": "2026-12-18T03:37:05.906Z",
+"contentHash": "af3006e4f29d3279",
+"updatedAt": "2026-12-18T04:15:21.895Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T03:37:05.906Z"
+"generatedAt": "2026-12-18T04:15:21.895Z"
 }

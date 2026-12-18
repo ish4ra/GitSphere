@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1238,23 +1238,23 @@
 | 588 | [AL ASAR](https://github.com/alasarjadeed) <sub>&#64;alasarjadeed</sub> | **1** | 9 | <sub>BAHRAIN</sub> |
 | 589 | [Bhavana Jain](https://github.com/BhavanaJain02) <sub>&#64;BhavanaJain02</sub> | **1** | 9 | <sub>Bahrain</sub> |
 | 590 | [Mohsin Afzal](https://github.com/mafzal88) <sub>&#64;mafzal88</sub> | **1** | 9 | <sub>Bahrain</sub> |
-| 591 | [Mooncake](https://github.com/Mr-Mooncake) <sub>&#64;Mr-Mooncake</sub> | **1** | 9 | <sub>Bahrain</sub> |
-| 592 | [Ahmed Naser](https://github.com/a7mdo) <sub>&#64;a7mdo</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 593 | [abdulhai](https://github.com/ahmedXdeveloper) <sub>&#64;ahmedXdeveloper</sub> | **1** | 8 | <sub>bahrain</sub> |
-| 594 | [MJ ALKHALAF](https://github.com/AndomiXD) <sub>&#64;AndomiXD</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 595 | [Fatema Abdulla](https://github.com/fatemabdulla) <sub>&#64;fatemabdulla</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 596 | [Hemotips](https://github.com/hemo200) <sub>&#64;hemo200</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 597 | [ildergard-onueden](https://github.com/ildergard-onueden) <sub>&#64;ildergard-onueden</sub> | **1** | 8 | <sub>Madīnat Ḩamad, Bahrain</sub> |
-| 598 | [MZ](https://github.com/kingmz816) <sub>&#64;kingmz816</sub> | **1** | 8 | <sub>Manama, Bahrain</sub> |
-| 599 | [Nikhil Kumar](https://github.com/nikhil8288) <sub>&#64;nikhil8288</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 600 | [Rishad](https://github.com/rishad2m8) <sub>&#64;rishad2m8</sub> | **1** | 8 | <sub>Manama, Bahrain</sub> |
-| 601 | [Saifuddin Zulfiqar](https://github.com/SaifuddinZulfiqar) <sub>&#64;SaifuddinZulfiqar</sub> | **1** | 8 | <sub>Manama, Bahrain</sub> |
-| 602 | [Tech&#95;with&#95;chizim](https://github.com/Tech-with-chizim) <sub>&#64;Tech-with-chizim</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 603 | [wafa abdulalem ali alsoufi](https://github.com/wafa-22) <sub>&#64;wafa-22</sub> | **1** | 8 | <sub>bahrain</sub> |
-| 604 | [Yazan Dar Ammar](https://github.com/YazanDarAmmar1) <sub>&#64;YazanDarAmmar1</sub> | **1** | 8 | <sub>Bahrain</sub> |
-| 605 | [Mahad Ahmad](https://github.com/mahmad831) <sub>&#64;mahmad831</sub> | **1** | 7 | <sub>Manama , Bahrain</sub> |
-| 606 | [Milena Mello](https://github.com/milena-Mello) <sub>&#64;milena-Mello</sub> | **1** | 7 | <sub>Bahrain</sub> |
-| 607 | [Mohd Mahfoodh](https://github.com/mohd096) <sub>&#64;mohd096</sub> | **1** | 7 | <sub>Bahrain</sub> |
+| 591 | [Ahmed Naser](https://github.com/a7mdo) <sub>&#64;a7mdo</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 592 | [abdulhai](https://github.com/ahmedXdeveloper) <sub>&#64;ahmedXdeveloper</sub> | **1** | 8 | <sub>bahrain</sub> |
+| 593 | [MJ ALKHALAF](https://github.com/AndomiXD) <sub>&#64;AndomiXD</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 594 | [Fatema Abdulla](https://github.com/fatemabdulla) <sub>&#64;fatemabdulla</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 595 | [Hemotips](https://github.com/hemo200) <sub>&#64;hemo200</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 596 | [ildergard-onueden](https://github.com/ildergard-onueden) <sub>&#64;ildergard-onueden</sub> | **1** | 8 | <sub>Madīnat Ḩamad, Bahrain</sub> |
+| 597 | [MZ](https://github.com/kingmz816) <sub>&#64;kingmz816</sub> | **1** | 8 | <sub>Manama, Bahrain</sub> |
+| 598 | [Nikhil Kumar](https://github.com/nikhil8288) <sub>&#64;nikhil8288</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 599 | [Rishad](https://github.com/rishad2m8) <sub>&#64;rishad2m8</sub> | **1** | 8 | <sub>Manama, Bahrain</sub> |
+| 600 | [Saifuddin Zulfiqar](https://github.com/SaifuddinZulfiqar) <sub>&#64;SaifuddinZulfiqar</sub> | **1** | 8 | <sub>Manama, Bahrain</sub> |
+| 601 | [Tech&#95;with&#95;chizim](https://github.com/Tech-with-chizim) <sub>&#64;Tech-with-chizim</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 602 | [wafa abdulalem ali alsoufi](https://github.com/wafa-22) <sub>&#64;wafa-22</sub> | **1** | 8 | <sub>bahrain</sub> |
+| 603 | [Yazan Dar Ammar](https://github.com/YazanDarAmmar1) <sub>&#64;YazanDarAmmar1</sub> | **1** | 8 | <sub>Bahrain</sub> |
+| 604 | [Mahad Ahmad](https://github.com/mahmad831) <sub>&#64;mahmad831</sub> | **1** | 7 | <sub>Manama , Bahrain</sub> |
+| 605 | [Milena Mello](https://github.com/milena-Mello) <sub>&#64;milena-Mello</sub> | **1** | 7 | <sub>Bahrain</sub> |
+| 606 | [Mohd Mahfoodh](https://github.com/mohd096) <sub>&#64;mohd096</sub> | **1** | 7 | <sub>Bahrain</sub> |
+| 607 | [Mooncake](https://github.com/Mr-Mooncake) <sub>&#64;Mr-Mooncake</sub> | **1** | 7 | <sub>Bahrain</sub> |
 | 608 | [Yusuf Husain](https://github.com/Redamcy) <sub>&#64;Redamcy</sub> | **1** | 7 | <sub>Bahrain</sub> |
 | 609 | [Vincent Pluchet](https://github.com/vpluchet) <sub>&#64;vpluchet</sub> | **1** | 7 | <sub>Bahrain</sub> |
 | 610 | [Abdulrahman Alhomaidi](https://github.com/Alhomaidi3) <sub>&#64;Alhomaidi3</sub> | **1** | 6 | <sub>Bahrain</sub> |
