@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/zied-snoussi"><img src="https://avatars.githubusercontent.com/u/74665047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zied-snoussi"><b>Zied Snoussi</b></a><br><sub>&#64;zied-snoussi</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">37</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/iheblaswd"><img src="https://avatars.githubusercontent.com/u/154887523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iheblaswd"><b>iheb lassoued</b></a><br><sub>&#64;iheblaswd</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">11</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -1151,7 +1151,7 @@
 | 501 | [mohamed ali](https://github.com/mohamed-ali-sablaoui) <sub>&#64;mohamed-ali-sablaoui</sub> | **31** | 5 | <sub>tunisia</sub> |
 | 502 | [ahmed GHOUL](https://github.com/ghoul007) <sub>&#64;ghoul007</sub> | **30** | 192 | <sub>tunisie</sub> |
 | 503 | [abdou sfayhi](https://github.com/abdou6666) <sub>&#64;abdou6666</sub> | **30** | 75 | <sub>Tunisia</sub> |
-| 504 | [Ghayth Ben Abid](https://github.com/GhaythBenAbid) <sub>&#64;GhaythBenAbid</sub> | **30** | 52 | <sub>Tunis , Tunisia</sub> |
+| 504 | [Ghayth Ben Abid](https://github.com/GhaythBenAbid) <sub>&#64;GhaythBenAbid</sub> | **30** | 53 | <sub>Tunis , Tunisia</sub> |
 | 505 | [Kou](https://github.com/itzkou) <sub>&#64;itzkou</sub> | **30** | 41 | <sub>Tunisia</sub> |
 | 506 | [Chadi Ayari](https://github.com/chadiayari) <sub>&#64;chadiayari</sub> | **30** | 25 | <sub>Tunis, Tunisia</sub> |
 | 507 | [Mouhib Ben nasser](https://github.com/meowhib) <sub>&#64;meowhib</sub> | **30** | 19 | <sub>Tunisia</sub> |

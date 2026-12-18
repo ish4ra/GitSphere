@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/australia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/australia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -676,8 +676,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/durgeshsamariya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/durgeshsamariya/awesome-github-profile-readme-templates"><b>durgeshsamariya/awesome-github-profile-readme-templates</b></a><br><sub>This repository contains best profile readme&#39;s for your reference.</sub></td>
-<td align="right"><b>5,340</b></td>
-<td align="right">7,654</td>
+<td align="right"><b>5,339</b></td>
+<td align="right">7,653</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -690,36 +690,36 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/joho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joho/awesome-code-review"><b>joho/awesome-code-review</b></a><br><sub>An &quot;Awesome&quot; list of code review resources - articles, papers, tools, etc</sub></td>
-<td align="right"><b>5,216</b></td>
-<td align="right">425</td>
+<td align="right"><b>5,218</b></td>
+<td align="right">426</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/hakluke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakluke/hakrawler"><b>hakluke/hakrawler</b></a><br><sub>Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application</sub></td>
-<td align="right"><b>5,179</b></td>
+<td align="right"><b>5,182</b></td>
 <td align="right">544</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/horcrux"><b>jesseduffield/horcrux</b></a><br><sub>Split your file into encrypted fragments so that you don&#39;t need to remember a passcode</sub></td>
-<td align="right"><b>5,117</b></td>
+<td align="right"><b>5,118</b></td>
 <td align="right">141</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/alecthomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alecthomas/chroma"><b>alecthomas/chroma</b></a><br><sub>A general purpose syntax highlighter in pure Go</sub></td>
-<td align="right"><b>5,103</b></td>
-<td align="right">590</td>
+<td align="right"><b>5,104</b></td>
+<td align="right">592</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/harlan-zw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harlan-zw/unlighthouse"><b>harlan-zw/unlighthouse</b></a><br><sub>Run Google Lighthouse on your entire site.</sub></td>
-<td align="right"><b>5,004</b></td>
-<td align="right">194</td>
+<td align="right"><b>5,005</b></td>
+<td align="right">195</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 5,004 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 5,005 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

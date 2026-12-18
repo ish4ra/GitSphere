@@ -6,9 +6,9 @@
 "terms": {"count":220,"fingerprint":"220:7c3454d"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Slovenia","kind":"organizations","queue":[{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T19:49:25.981Z","stats":{"splits":1,"leaves":1,"pages":1}},
+"active": {"term":"Slovenia","kind":"organizations","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T19:49:25.981Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":156,"pages":126,"accounts":5091},
+"stats": {"requests":161,"pages":128,"accounts":5091},
 "updatedAt": "2026-12-18T19:49:25.981Z"
 }

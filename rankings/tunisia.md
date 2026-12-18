@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
-<td align="right"><b>4,044</b></td>
+<td align="right"><b>4,045</b></td>
 <td align="right">160</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
-<td align="right"><b>3,611</b></td>
+<td align="right"><b>3,613</b></td>
 <td align="right">235</td>
 <td>Rust</td>
 </tr>
@@ -740,7 +740,7 @@
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #28 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
-| Rust | 5 | ██▉ | 5.0k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| Rust | 5 | ██▉ | 5.1k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 540 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |

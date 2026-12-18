@@ -985,7 +985,7 @@
   {"rank":976,"id":"MDQ6VXNlcjc5ODAyOTky","login":"banszkyy","name":"Banszky","url":"https://github.com/banszkyy","avatarUrl":"https://avatars.githubusercontent.com/u/79802992?s=80&v=4","followers":17,"publicRepos":61,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":977,"id":"MDQ6VXNlcjI4MjI4NDc=","login":"petersohn","name":"Péter Szabados","url":"https://github.com/petersohn","avatarUrl":"https://avatars.githubusercontent.com/u/2822847?s=80&v=4","followers":17,"publicRepos":60,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":978,"id":"MDQ6VXNlcjc5NzUyMQ==","login":"harisadam","name":"Adam Haris","url":"https://github.com/harisadam","avatarUrl":"https://avatars.githubusercontent.com/u/797521?s=80&v=4","followers":17,"publicRepos":58,"location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":979,"id":"MDQ6VXNlcjI5MjI3Mzg=","login":"peti2001","name":"Peter Karakas","url":"https://github.com/peti2001","avatarUrl":"https://avatars.githubusercontent.com/u/2922738?s=80&v=4","followers":17,"publicRepos":51,"location":"Debrecen, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
+  {"rank":979,"id":"MDQ6VXNlcjI5MjI3Mzg=","login":"peti2001","name":"Peter Karakas","url":"https://github.com/peti2001","avatarUrl":"https://avatars.githubusercontent.com/u/2922738?s=80&v=4","followers":17,"publicRepos":51,"location":"Debrecen, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":980,"id":"MDQ6VXNlcjE2NDI2NDE=","login":"rbalazs","name":"Balázs Richer","url":"https://github.com/rbalazs","avatarUrl":"https://avatars.githubusercontent.com/u/1642641?s=80&v=4","followers":17,"publicRepos":47,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":981,"id":"MDQ6VXNlcjg3NTA5MQ==","login":"ifroz","name":"Laci Szűcs","url":"https://github.com/ifroz","avatarUrl":"https://avatars.githubusercontent.com/u/875091?s=80&v=4","followers":17,"publicRepos":42,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":982,"id":"MDQ6VXNlcjk0OTE4MzY=","login":"Sasszem","name":"László Baráth","url":"https://github.com/Sasszem","avatarUrl":"https://avatars.githubusercontent.com/u/9491836?s=80&v=4","followers":17,"publicRepos":41,"location":"Szolnok, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMyODQwOTM=","login":"tiborsimon","name":"Tibor Simon","url":"https://github.com/tiborsimon","avatarUrl":"https://avatars.githubusercontent.com/u/3284093?s=80&v=4","followers":17,"publicRepos":21,"location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjYwMzEzNDAy","login":"hb3nce04","name":"Bence Hagymási","url":"https://github.com/hb3nce04","avatarUrl":"https://avatars.githubusercontent.com/u/60313402?s=80&v=4","followers":17,"publicRepos":20,"location":"Hungary, Nyíregyháza","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "0192e57ccedf4126",
-"updatedAt": "2026-12-18T21:46:34.039Z",
+"contentHash": "08ff5ca657fc81c4",
+"updatedAt": "2026-12-18T22:24:55.880Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T21:46:34.039Z"
+"generatedAt": "2026-12-18T22:24:55.880Z"
 }

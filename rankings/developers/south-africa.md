@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/qawemlilo"><img src="https://avatars.githubusercontent.com/u/363359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qawemlilo"><b>Qawelesizwe Mlilo</b></a><br><sub>&#64;qawemlilo</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">290</td>
 <td><sub>Cape Town, Durban, Interwebs</sub></td>
 </tr>
@@ -271,13 +271,13 @@
 <td align="right">36</td>
 <td><a href="https://github.com/schalkneethling"><img src="https://avatars.githubusercontent.com/u/10350960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkneethling"><b>Schalk Neethling</b></a><br><sub>&#64;schalkneethling</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">70</td>
 <td><sub>South Africa</sub></td>
 </tr>

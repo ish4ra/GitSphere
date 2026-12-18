@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,51 +186,51 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/ardatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardatan/graphql-tools"><b>ardatan/graphql-tools</b></a><br><sub>:wrench: Utility library for GraphQL to build, stitch and mock GraphQL schemas in the SDL-first approach</sub></td>
-<td align="right"><b>5,439</b></td>
+<td align="right"><b>5,440</b></td>
 <td align="right">833</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/atilaahmettaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atilaahmettaner/tradingmcp"><b>atilaahmettaner/tradingmcp</b></a><br><sub>MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news…</sub></td>
-<td align="right"><b>5,415</b></td>
+<td align="right"><b>5,417</b></td>
 <td align="right">1,045</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/ahmetbersoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing"><b>ahmetbersoz/chatgpt-prompts-for-academic-writing</b></a><br><sub>This list of writing prompts covers a range of topics and tasks, including brainstorming research ideas, improving lang…</sub></td>
-<td align="right"><b>5,112</b></td>
+<td align="right"><b>5,113</b></td>
 <td align="right">402</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/R3nzTheCodeGOD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R3nzTheCodeGOD/R3nzSkin"><b>R3nzTheCodeGOD/R3nzSkin</b></a> <sub>archived</sub><br><sub>Skin changer for League of Legends (LOL)</sub></td>
-<td align="right"><b>4,822</b></td>
+<td align="right"><b>4,821</b></td>
 <td align="right">897</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/frknkrc44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frknkrc44/HMA-OSS"><b>frknkrc44/HMA-OSS</b></a><br><sub>A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of Hide My Applist proj…</sub></td>
-<td align="right"><b>4,689</b></td>
+<td align="right"><b>4,691</b></td>
 <td align="right">291</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/textream"><b>f/textream</b></a><br><sub>Textream is a free macOS and iOS teleprompter app for streamers, interviewers, and presenters. It highlights your scrip…</sub></td>
-<td align="right"><b>4,558</b></td>
-<td align="right">341</td>
-<td>Swift</td>
+<td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/unslop-anything"><b>erkamyaman/unslop-anything</b></a><br><sub>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobi…</sub></td>
+<td align="right"><b>4,564</b></td>
+<td align="right">407</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/unslop-anything"><b>erkamyaman/unslop-anything</b></a><br><sub>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobi…</sub></td>
-<td align="right"><b>4,483</b></td>
-<td align="right">401</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/textream"><b>f/textream</b></a><br><sub>Textream is a free macOS and iOS teleprompter app for streamers, interviewers, and presenters. It highlights your scrip…</sub></td>
+<td align="right"><b>4,561</b></td>
+<td align="right">342</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/peak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peak/s5cmd"><b>peak/s5cmd</b></a><br><sub>Parallel S3 and local filesystem execution tool.</sub></td>
-<td align="right"><b>4,261</b></td>
+<td align="right"><b>4,262</b></td>
 <td align="right">349</td>
 <td>Go</td>
 </tr>
@@ -250,36 +250,36 @@
 <td align="right">33</td>
 <td><img src="https://github.com/bisguzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bisguzar/twitter-scraper"><b>bisguzar/twitter-scraper</b></a> <sub>archived</sub><br><sub>Scrape the Twitter Frontend API without authentication.</sub></td>
 <td align="right"><b>4,007</b></td>
-<td align="right">593</td>
+<td align="right">594</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/fatih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatih/structs"><b>fatih/structs</b></a> <sub>archived</sub><br><sub>Utilities for Go structs</sub></td>
 <td align="right"><b>3,915</b></td>
-<td align="right">689</td>
+<td align="right">688</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTubeCobalt"><b>reisxd/TizenTubeCobalt</b></a><br><sub>Experience TizenTube on other devices that are not Tizen.</sub></td>
-<td align="right"><b>3,815</b></td>
+<td align="right"><b>3,822</b></td>
 <td align="right">233</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/sarpstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpstar/cinecode"><b>sarpstar/cinecode</b></a><br><sub>Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the…</sub></td>
+<td align="right"><b>3,522</b></td>
+<td align="right">573</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/ardatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardatan/graphql-mesh"><b>ardatan/graphql-mesh</b></a><br><sub>🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...</sub></td>
 <td align="right"><b>3,515</b></td>
 <td align="right">362</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/sarpstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpstar/cinecode"><b>sarpstar/cinecode</b></a><br><sub>Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the…</sub></td>
-<td align="right"><b>3,512</b></td>
-<td align="right">573</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/athasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athasdev/athas"><b>athasdev/athas</b></a><br><sub>A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents,…</sub></td>
-<td align="right"><b>3,347</b></td>
-<td align="right">281</td>
+<td align="right"><b>3,352</b></td>
+<td align="right">282</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/KhazP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhazP/vibe-coding-prompt-template"><b>KhazP/vibe-coding-prompt-template</b></a><br><sub>Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs</sub></td>
-<td align="right"><b>3,307</b></td>
-<td align="right">394</td>
+<td align="right"><b>3,309</b></td>
+<td align="right">395</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/aspnetrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aspnetrun/run-aspnetcore-microservices"><b>aspnetrun/run-aspnetcore-microservices</b></a><br><sub>Microservices on .NET platforms used ASP.NET Web API, Docker, RabbitMQ, MassTransit, Grpc, Yarp API Gateway, PostgreSQL…</sub></td>
-<td align="right"><b>3,278</b></td>
+<td align="right"><b>3,280</b></td>
 <td align="right">1,733</td>
 <td>C#</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/pankod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pankod/superplate"><b>pankod/superplate</b></a><br><sub>A well-structured production-ready frontend boilerplate with Typescript, React Testing Library, styled-component, React…</sub></td>
 <td align="right"><b>2,891</b></td>
-<td align="right">157</td>
+<td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTube"><b>reisxd/TizenTube</b></a><br><sub>A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.</sub></td>
-<td align="right"><b>2,680</b></td>
-<td align="right">298</td>
+<td align="right"><b>2,682</b></td>
+<td align="right">300</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/CloudflareBypassForScraping"><b>sarperavci/CloudflareBypassForScraping</b></a><br><sub>A cloudflare verification bypass script for webscraping</sub></td>
-<td align="right"><b>2,677</b></td>
+<td align="right"><b>2,679</b></td>
 <td align="right">387</td>
 <td>Python</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 22 | ████████ | 114k | #3 <a href="https://github.com/saadeghi/daisyui">saadeghi/daisyui</a> |
 | TypeScript | 13 | ████▊ | 98k | #2 <a href="https://github.com/AykutSarac/jsoncrack.com">AykutSarac/jsoncrack.com</a> |
 | Python | 13 | ████▊ | 38k | #23 <a href="https://github.com/obss/sahi">obss/sahi</a> |
-| No language detected | 7 | ██▌ | 54k | #4 <a href="https://github.com/academic/awesome-datascience">academic/awesome-datascience</a> |
+| No language detected | 7 | ██▌ | 55k | #4 <a href="https://github.com/academic/awesome-datascience">academic/awesome-datascience</a> |
 | Go | 7 | ██▌ | 40k | #11 <a href="https://github.com/gokcehan/lf">gokcehan/lf</a> |
 | Rust | 5 | █▉ | 27k | #6 <a href="https://github.com/erkamyaman/rust-anything">erkamyaman/rust-anything</a> |
 | C# | 5 | █▉ | 17k | #19 <a href="https://github.com/sharpemu/sharpemu">sharpemu/sharpemu</a> |
@@ -750,7 +750,7 @@
 | MDX | 1 | ▍ | 180k | #1 <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> |
 | Vue | 1 | ▍ | 14k | #8 <a href="https://github.com/primefaces/primevue">primefaces/primevue</a> |
 | CSS | 1 | ▍ | 8.3k | #14 <a href="https://github.com/primefaces/primereact">primefaces/primereact</a> |
-| Swift | 1 | ▍ | 4.6k | #29 <a href="https://github.com/f/textream">f/textream</a> |
+| Swift | 1 | ▍ | 4.6k | #30 <a href="https://github.com/f/textream">f/textream</a> |
 | Ruby | 1 | ▍ | 4.5k | #31 <a href="https://github.com/seyhunak/twitter-bootstrap-rails">seyhunak/twitter-bootstrap-rails</a> |
 | GLSL | 1 | ▍ | 2.2k | #69 <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> |
 | Dart | 1 | ▍ | 1.8k | #92 <a href="https://github.com/Milad-Akarie/auto_route_library">Milad-Akarie/auto&#95;route&#95;library</a> |

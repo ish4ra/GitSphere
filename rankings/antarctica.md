@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>4,013</b></td>
-<td align="right">4,183</td>
+<td align="right"><b>4,017</b></td>
+<td align="right">4,181</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">631</td>
 <td><sub>Oslo</sub></td>
 </tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/stipsan"><img src="https://avatars.githubusercontent.com/u/81981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stipsan"><b>Cody Olsen</b></a><br><sub>&#64;stipsan</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">118</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/comradekingu"><img src="https://avatars.githubusercontent.com/u/13802408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/comradekingu"><b>Allan Nordhøy</b></a><br><sub>&#64;comradekingu</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">765</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/erlend-sh"><img src="https://avatars.githubusercontent.com/u/583842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erlend-sh"><b>Erlend Sogge Heggen</b></a><br><sub>&#64;erlend-sh</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">127</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/sarahfossheim"><img src="https://avatars.githubusercontent.com/u/10811350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahfossheim"><b>Sarah Fossheim</b></a><br><sub>&#64;sarahfossheim</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">24</td>
 <td><sub>Oslo</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,996 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

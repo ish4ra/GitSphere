@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/leaf"><b>RivoLink/leaf</b></a><br><sub>Terminal Markdown previewer — GUI-like experience.</sub></td>
-<td align="right"><b>2,586</b></td>
-<td align="right">135</td>
+<td align="right"><b>2,594</b></td>
+<td align="right">134</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 174 in round 1.
+- **Location discovery:** term 16 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

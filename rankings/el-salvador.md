@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 452</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 457</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
-<td align="right"><b>3,230</b></td>
+<td align="right"><b>3,229</b></td>
 <td align="right">622</td>
 <td>Shell</td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,907</b></td>
+<td align="right"><b>2,908</b></td>
 <td align="right">269</td>
 <td>C</td>
 </tr>

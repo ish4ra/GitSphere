@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 570</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;393k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;394k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
 
 </div>
 
@@ -222,20 +222,20 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tolgee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgee/tolgee-platform"><b>tolgee/tolgee-platform</b></a><br><sub>Developer &amp; translator friendly web-based localization platform</sub></td>
 <td align="right"><b>4,173</b></td>
-<td align="right">385</td>
+<td align="right">386</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/patriksimek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patriksimek/vm2"><b>patriksimek/vm2</b></a><br><sub>Advanced vm/sandbox for Node.js</sub></td>
-<td align="right"><b>4,119</b></td>
+<td align="right"><b>4,118</b></td>
 <td align="right">334</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/schemathesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemathesis/schemathesis"><b>schemathesis/schemathesis</b></a><br><sub>Catch API bugs before your users do</sub></td>
-<td align="right"><b>3,906</b></td>
+<td align="right"><b>3,910</b></td>
 <td align="right">247</td>
 <td>Python</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ufal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufal/whisper_streaming"><b>ufal/whisper&#95;streaming</b></a><br><sub>Whisper realtime streaming for long speech-to-text transcription and translation</sub></td>
-<td align="right"><b>3,687</b></td>
+<td align="right"><b>3,688</b></td>
 <td align="right">410</td>
 <td>Python</td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/KeenSoftwareHouse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KeenSoftwareHouse/SpaceEngineers"><b>KeenSoftwareHouse/SpaceEngineers</b></a> <sub>archived</sub></td>
 <td align="right"><b>2,974</b></td>
-<td align="right">885</td>
+<td align="right">884</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/wwwsqldesigner"><b>ondras/wwwsqldesigner</b></a><br><sub>WWW SQL Designer, your online SQL diagramming tool</sub></td>
-<td align="right"><b>2,932</b></td>
+<td align="right"><b>2,931</b></td>
 <td align="right">722</td>
 <td>JavaScript</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/rot.js"><b>ondras/rot.js</b></a><br><sub>ROguelike Toolkit in JavaScript. Cool dungeon-related stuff, interactive manual, documentation, tests!</sub></td>
-<td align="right"><b>2,740</b></td>
+<td align="right"><b>2,741</b></td>
 <td align="right">269</td>
 <td>JavaScript</td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
+<td align="right"><b>2,585</b></td>
+<td align="right">271</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/josefadamcik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josefadamcik/SofleKeyboard"><b>josefadamcik/SofleKeyboard</b></a><br><sub>A split keyboard based on Lily58, Crkbd and Helix keyboards</sub></td>
 <td align="right"><b>2,583</b></td>
 <td align="right">350</td>
 <td>G-code</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
-<td align="right"><b>2,550</b></td>
-<td align="right">263</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -748,7 +748,7 @@
 | Objective-C | 1 | ▋ | 5.5k | #21 <a href="https://github.com/fikovnik/ShiftIt">fikovnik/ShiftIt</a> |
 | PowerShell | 1 | ▋ | 4.6k | #26 <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script">Disassembler0/Win10-Initial-Setup-Script</a> |
 | Clojure | 1 | ▋ | 3.5k | #37 <a href="https://github.com/swarmpit/swarmpit">swarmpit/swarmpit</a> |
-| G-code | 1 | ▋ | 2.6k | #52 <a href="https://github.com/josefadamcik/SofleKeyboard">josefadamcik/SofleKeyboard</a> |
+| G-code | 1 | ▋ | 2.6k | #53 <a href="https://github.com/josefadamcik/SofleKeyboard">josefadamcik/SofleKeyboard</a> |
 | HTML | 1 | ▋ | 2.2k | #58 <a href="https://github.com/elendirx/web2web">elendirx/web2web</a> |
 | Kotlin | 1 | ▋ | 2.2k | #60 <a href="https://github.com/lapism/search">lapism/search</a> |
 | MATLAB | 1 | ▋ | 2.1k | #65 <a href="https://github.com/zk00006/OpenTLD">zk00006/OpenTLD</a> |

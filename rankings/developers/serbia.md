@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Stojanovic94"><img src="https://avatars.githubusercontent.com/u/153657652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stojanovic94"><b>Nikola Stojanović</b></a><br><sub>&#64;Stojanovic94</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">64</td>
 <td><sub>Niš, Serbia</sub></td>
 </tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/gen2brain"><img src="https://avatars.githubusercontent.com/u/17418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gen2brain"><b>Milan Nikolic</b></a><br><sub>&#64;gen2brain</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">74</td>
+<td align="right"><b>439</b></td>
+<td align="right">75</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
@@ -959,11 +959,11 @@
 | 317 | [Bojan Duricic](https://github.com/toorshia) <sub>&#64;toorshia</sub> | **56** | 3 | <sub>Belgrade, Serbia</sub> |
 | 318 | [Daniel Savenkov](https://github.com/Danila89) <sub>&#64;Danila89</sub> | **56** | 0 | <sub>Belgrade</sub> |
 | 319 | [Kirill Madorin](https://github.com/kmadorin) <sub>&#64;kmadorin</sub> | **55** | 133 | <sub>Serbia</sub> |
-| 320 | [Valerii Smirnov](https://github.com/XantreDev) <sub>&#64;XantreDev</sub> | **55** | 76 | <sub>Belgrade, Serbia</sub> |
-| 321 | [Nikita Iudenkov](https://github.com/nyudenkov) <sub>&#64;nyudenkov</sub> | **55** | 70 | <sub>Novi Sad, Serbia</sub> |
-| 322 | [Dušan](https://github.com/uvera) <sub>&#64;uvera</sub> | **55** | 65 | <sub>Serbia, Novi Sad</sub> |
-| 323 | [Марко Кажић](https://github.com/marxo) <sub>&#64;marxo</sub> | **55** | 21 | <sub>Kikinda, Serbia</sub> |
-| 324 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **54** | 78 | <sub>Belgrade, Serbia</sub> |
+| 320 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **55** | 78 | <sub>Belgrade, Serbia</sub> |
+| 321 | [Valerii Smirnov](https://github.com/XantreDev) <sub>&#64;XantreDev</sub> | **55** | 76 | <sub>Belgrade, Serbia</sub> |
+| 322 | [Nikita Iudenkov](https://github.com/nyudenkov) <sub>&#64;nyudenkov</sub> | **55** | 70 | <sub>Novi Sad, Serbia</sub> |
+| 323 | [Dušan](https://github.com/uvera) <sub>&#64;uvera</sub> | **55** | 65 | <sub>Serbia, Novi Sad</sub> |
+| 324 | [Марко Кажић](https://github.com/marxo) <sub>&#64;marxo</sub> | **55** | 21 | <sub>Kikinda, Serbia</sub> |
 | 325 | [Andrey Sorokin](https://github.com/andgineer) <sub>&#64;andgineer</sub> | **54** | 58 | <sub>Novi Sad</sub> |
 | 326 | [Aleksandr Kiselev](https://github.com/chandr-andr) <sub>&#64;chandr-andr</sub> | **54** | 23 | <sub>Belgrade, Serbia</sub> |
 | 327 | [David Čampar - Software Engineer](https://github.com/campar) <sub>&#64;campar</sub> | **54** | 20 | <sub>Novi Sad, Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 1,978 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

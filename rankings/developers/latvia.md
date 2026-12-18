@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 440</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">65</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/darjaorlova"><img src="https://avatars.githubusercontent.com/u/31982778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darjaorlova"><b>Darja Orlova</b></a><br><sub>&#64;darjaorlova</sub></td>
 <td align="right"><b>487</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Latvia, Riga</sub></td>
 </tr>
 <tr>
@@ -1255,7 +1255,7 @@
 | 605 | [punund](https://github.com/punund) <sub>&#64;punund</sub> | **10** | 37 | <sub>Rīga, Latvia</sub> |
 | 606 | [Ralfs Garkaklis](https://github.com/CreepPork) <sub>&#64;CreepPork</sub> | **10** | 34 | <sub>Latvia</sub> |
 | 607 | [Seal Sealy](https://github.com/seal331) <sub>&#64;seal331</sub> | **10** | 33 | <sub>Latvia</sub> |
-| 608 | [Retro21](https://github.com/jekabso21) <sub>&#64;jekabso21</sub> | **10** | 30 | <sub>Rīga, Latvia</sub> |
+| 608 | [Retro21](https://github.com/jekabso21) <sub>&#64;jekabso21</sub> | **10** | 29 | <sub>Rīga, Latvia</sub> |
 | 609 | [Oļegs Čapligins](https://github.com/Haran) <sub>&#64;Haran</sub> | **10** | 28 | <sub>Latvia</sub> |
 | 610 | [Alisher Akbarov](https://github.com/alisherakb) <sub>&#64;alisherakb</sub> | **10** | 26 | <sub>Riga, Latvia</sub> |
 | 611 | [AndThis](https://github.com/mnemosx) <sub>&#64;mnemosx</sub> | **10** | 23 | <sub>Latvia</sub> |

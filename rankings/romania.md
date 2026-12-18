@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,36 +130,36 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,720</b></td>
+<td align="right"><b>4,723</b></td>
 <td align="right">188</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/percollate"><b>danburzo/percollate</b></a><br><sub>A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.</sub></td>
-<td align="right"><b>4,705</b></td>
+<td align="right"><b>4,706</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
-<td align="right"><b>4,492</b></td>
-<td align="right">1,111</td>
+<td align="right"><b>4,494</b></td>
+<td align="right">1,116</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/alexandru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandru/scala-best-practices"><b>alexandru/scala-best-practices</b></a><br><sub>A collection of Scala best practices</sub></td>
-<td align="right"><b>4,343</b></td>
+<td align="right"><b>4,342</b></td>
 <td align="right">607</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>4,097</b></td>
-<td align="right">382</td>
+<td align="right"><b>4,105</b></td>
+<td align="right">388</td>
 <td>—</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,236</b></td>
+<td align="right"><b>3,237</b></td>
 <td align="right">945</td>
 <td>Markdown</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/presslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presslabs/gitfs"><b>presslabs/gitfs</b></a><br><sub>Version controlled file system</sub></td>
-<td align="right"><b>2,609</b></td>
+<td align="right"><b>2,608</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 27 | ████████ | 141k | #2 <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> |
+| JavaScript | 27 | ████████ | 142k | #2 <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> |
 | Python | 12 | ███▌ | 21k | #15 <a href="https://github.com/Bogdanp/dramatiq">Bogdanp/dramatiq</a> |
 | TypeScript | 11 | ███▎ | 23k | #11 <a href="https://github.com/DavidHDev/canvas-ui">DavidHDev/canvas-ui</a> |
 | Java | 7 | ██▏ | 48k | #3 <a href="https://github.com/eugenp/tutorials">eugenp/tutorials</a> |

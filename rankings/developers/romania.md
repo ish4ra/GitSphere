@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 497</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/ionelmc"><img src="https://avatars.githubusercontent.com/u/129501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionelmc"><b>Ionel Cristian Mărieș</b></a><br><sub>&#64;ionelmc</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">199</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/bpoplauschi"><img src="https://avatars.githubusercontent.com/u/154913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpoplauschi"><b>Bogdan Poplauschi</b></a><br><sub>&#64;bpoplauschi</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">29</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrutanasie"><b>Alexandru Tanasie</b></a><br><sub>&#64;alexandrutanasie</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">3</td>
-<td><sub>Bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/dlsniper"><img src="https://avatars.githubusercontent.com/u/607868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlsniper"><b>Florin Pățan</b></a><br><sub>&#64;dlsniper</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">305</td>
 <td><sub>România, EU, Earth, Local Interstellar Cloud, L…</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrutanasie"><b>Alexandru Tanasie</b></a><br><sub>&#64;alexandrutanasie</sub></td>
+<td align="right"><b>442</b></td>
+<td align="right">3</td>
+<td><sub>Bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/ionutms"><img src="https://avatars.githubusercontent.com/u/41343543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionutms"><b>Mihai Ionut Suciu</b></a><br><sub>&#64;ionutms</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">52</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,061 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,091 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

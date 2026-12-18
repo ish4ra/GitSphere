@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"><b>wassim249/fastapi-langgraph-agent-production-ready-template</b></a><br><sub>A production-ready FastAPI template for building AI agent applications with LangGraph integration. This template provid…</sub></td>
-<td align="right"><b>2,778</b></td>
-<td align="right">654</td>
+<td align="right"><b>2,779</b></td>
+<td align="right">656</td>
 <td>Python</td>
 </tr>
 <tr>

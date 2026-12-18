@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
 <td align="right"><b>3,809</b></td>
-<td align="right">794</td>
+<td align="right">795</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
 <td align="right"><b>3,585</b></td>
-<td align="right">250</td>
+<td align="right">249</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
-<td align="right"><b>3,302</b></td>
+<td align="right"><b>3,303</b></td>
 <td align="right">250</td>
 <td>C#</td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,104</b></td>
+<td align="right"><b>3,105</b></td>
 <td align="right">136</td>
 <td>Lua</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,15 +256,15 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/may215.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/may215/awesome-termux-hacking"><b>may215/awesome-termux-hacking</b></a><br><sub>⚡️An awesome list of the best Termux hacking tools</sub></td>
-<td align="right"><b>5,011</b></td>
+<td align="right"><b>5,012</b></td>
 <td align="right">385</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ronreiter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronreiter/interactive-tutorials"><b>ronreiter/interactive-tutorials</b></a><br><sub>Interactive Tutorials</sub></td>
-<td align="right"><b>4,872</b></td>
-<td align="right">2,885</td>
+<td align="right"><b>4,871</b></td>
+<td align="right">2,886</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -277,21 +277,21 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodejs-testing-best-practices"><b>goldbergyoni/nodejs-testing-best-practices</b></a><br><sub>Beyond the basics of Node.js testing. Including a super-comprehensive best practices list and an example app (April 202…</sub></td>
-<td align="right"><b>4,418</b></td>
+<td align="right"><b>4,417</b></td>
 <td align="right">303</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/ComfyUI-LTXVideo"><b>Lightricks/ComfyUI-LTXVideo</b></a><br><sub>LTX-Video Support for ComfyUI</sub></td>
-<td align="right"><b>4,335</b></td>
+<td align="right"><b>4,338</b></td>
 <td align="right">533</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/nodejs-cli-apps-best-practices"><b>lirantal/nodejs-cli-apps-best-practices</b></a><br><sub>The largest Node.js CLI Apps best practices list ✨</sub></td>
-<td align="right"><b>4,152</b></td>
+<td align="right"><b>4,155</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Codium-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codium-ai/AlphaCodium"><b>Codium-ai/AlphaCodium</b></a><br><sub>Official implementation for the paper: &quot;Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering&quot;&quot;</sub></td>
-<td align="right"><b>3,968</b></td>
+<td align="right"><b>3,969</b></td>
 <td align="right">296</td>
 <td>Python</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/adamcohenhillel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamcohenhillel/ADeus"><b>adamcohenhillel/ADeus</b></a><br><sub>An open source AI wearable device that captures what you say and hear in the real world and then transcribes and stores…</sub></td>
-<td align="right"><b>3,438</b></td>
+<td align="right"><b>3,437</b></td>
 <td align="right">330</td>
 <td>TypeScript</td>
 </tr>
@@ -333,28 +333,28 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/agent-scan"><b>snyk/agent-scan</b></a><br><sub>Security scanner for AI agents, MCP servers and agent skills.</sub></td>
-<td align="right"><b>3,364</b></td>
-<td align="right">318</td>
+<td align="right"><b>3,367</b></td>
+<td align="right">319</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ronami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronami/minipack"><b>ronami/minipack</b></a><br><sub>📦 A simplified example of a modern module bundler written in JavaScript</sub></td>
 <td align="right"><b>3,300</b></td>
-<td align="right">323</td>
+<td align="right">322</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/shaked6540.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaked6540/YoutubePlaylistDownloader"><b>shaked6540/YoutubePlaylistDownloader</b></a><br><sub>A tool to download whole playlists, channels or single videos from youtube and also optionally convert them to almost a…</sub></td>
-<td align="right"><b>3,225</b></td>
+<td align="right"><b>3,227</b></td>
 <td align="right">503</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/alexei-led.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexei-led/pumba"><b>alexei-led/pumba</b></a><br><sub>Chaos testing, network emulation, and stress testing tool for containers</sub></td>
-<td align="right"><b>3,192</b></td>
+<td align="right"><b>3,193</b></td>
 <td align="right">221</td>
 <td>Go</td>
 </tr>
@@ -362,28 +362,28 @@
 <td align="right">49</td>
 <td><img src="https://github.com/LeoNatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeoNatan/LNPopupController"><b>LeoNatan/LNPopupController</b></a><br><sub>A framework for presenting view controllers as popups of other view controllers, much like the Apple Music and Podcasts…</sub></td>
 <td align="right"><b>3,148</b></td>
-<td align="right">354</td>
+<td align="right">353</td>
 <td>Objective-C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/awesome-nodejs-security"><b>lirantal/awesome-nodejs-security</b></a><br><sub>Awesome Node.js Security resources</sub></td>
-<td align="right"><b>3,066</b></td>
+<td align="right"><b>3,068</b></td>
 <td align="right">342</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/tomerfiliba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomerfiliba/plumbum"><b>tomerfiliba/plumbum</b></a><br><sub>Plumbum: Shell Combinators</sub></td>
-<td align="right"><b>3,063</b></td>
+<td align="right"><b>3,065</b></td>
 <td align="right">221</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/sagiegurari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagiegurari/cargo-make"><b>sagiegurari/cargo-make</b></a><br><sub>Rust task runner and build tool.</sub></td>
-<td align="right"><b>2,967</b></td>
-<td align="right">148</td>
+<td align="right"><b>2,966</b></td>
+<td align="right">149</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -396,28 +396,28 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/react-flight"><b>jondot/react-flight</b></a><br><sub>The best way to build animation compositions for React.</sub></td>
-<td align="right"><b>2,797</b></td>
+<td align="right"><b>2,798</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
-<td align="right"><b>2,753</b></td>
-<td align="right">629</td>
+<td align="right"><b>2,758</b></td>
+<td align="right">631</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/liiight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liiight/notifiers"><b>liiight/notifiers</b></a><br><sub>The easy way to send notifications</sub></td>
 <td align="right"><b>2,737</b></td>
-<td align="right">115</td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kuchin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuchin/awesome-ceo"><b>kuchin/awesome-ceo</b></a><br><sub>A curated and opinionated list of resources for startup founders and leaders of high-growth companies</sub></td>
-<td align="right"><b>2,697</b></td>
+<td align="right"><b>2,700</b></td>
 <td align="right">301</td>
 <td>—</td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/oxsecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxsecurity/megalinter"><b>oxsecurity/megalinter</b></a><br><sub>🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and secur…</sub></td>
 <td align="right"><b>2,677</b></td>
-<td align="right">328</td>
+<td align="right">331</td>
 <td>Python</td>
 </tr>
 <tr>

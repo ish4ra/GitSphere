@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/keenthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keenthemes/reui"><b>keenthemes/reui</b></a><br><sub>Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!</sub></td>
-<td align="right"><b>4,604</b></td>
-<td align="right">192</td>
+<td align="right"><b>4,628</b></td>
+<td align="right">193</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/subbarayudu-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbarayudu-j/TheAlgorithms-Python"><b>subbarayudu-j/TheAlgorithms-Python</b></a><br><sub>TheAlgorithms/Python</sub></td>
-<td align="right"><b>3,630</b></td>
+<td align="right"><b>3,632</b></td>
 <td align="right">653</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,132</b></td>
+<td align="right"><b>3,140</b></td>
 <td align="right">157</td>
 <td>Odin</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,688</b></td>
-<td align="right">430</td>
+<td align="right"><b>2,687</b></td>
+<td align="right">429</td>
 <td>—</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 572</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/MichielDerhaeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichielDerhaeg/build-linux"><b>MichielDerhaeg/build-linux</b></a><br><sub>A short tutorial about building Linux based operating systems.</sub></td>
 <td align="right"><b>5,197</b></td>
-<td align="right">331</td>
+<td align="right">330</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Clooos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clooos/Bubble-Card"><b>Clooos/Bubble-Card</b></a><br><sub>Bubble Card is a minimalist and customizable card collection for Home Assistant, featuring modern pop-ups and an integr…</sub></td>
-<td align="right"><b>4,803</b></td>
+<td align="right"><b>4,806</b></td>
 <td align="right">212</td>
 <td>JavaScript</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-query-builder"><b>spatie/laravel-query-builder</b></a><br><sub>Easily build Eloquent queries from API requests</sub></td>
 <td align="right"><b>4,468</b></td>
-<td align="right">429</td>
+<td align="right">428</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/flash.nvim"><b>folke/flash.nvim</b></a><br><sub>Navigate your code with search labels, enhanced character motions and Treesitter integration</sub></td>
-<td align="right"><b>4,293</b></td>
+<td align="right"><b>4,294</b></td>
 <td align="right">103</td>
 <td>Lua</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/todo-comments.nvim"><b>folke/todo-comments.nvim</b></a><br><sub>✅ Highlight, list and search todo comments in your projects</sub></td>
-<td align="right"><b>4,231</b></td>
+<td align="right"><b>4,232</b></td>
 <td align="right">148</td>
 <td>Lua</td>
 </tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/Martichou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Martichou/rquickshare"><b>Martichou/rquickshare</b></a><br><sub>Rust implementation of NearbyShare/QuickShare from Android for Linux and macOS.</sub></td>
-<td align="right"><b>3,688</b></td>
+<td align="right"><b>3,690</b></td>
 <td align="right">160</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Athou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Athou/commafeed"><b>Athou/commafeed</b></a><br><sub>Google Reader inspired self-hosted personal RSS reader.</sub></td>
-<td align="right"><b>3,660</b></td>
+<td align="right"><b>3,659</b></td>
 <td align="right">418</td>
 <td>Java</td>
 </tr>
@@ -327,27 +327,27 @@
 <td align="right">44</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-analytics"><b>spatie/laravel-analytics</b></a><br><sub>A Laravel package to retrieve pageviews and other data from Google Analytics</sub></td>
 <td align="right"><b>3,250</b></td>
-<td align="right">471</td>
+<td align="right">470</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/nicoverbruggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoverbruggen/phpmon"><b>nicoverbruggen/phpmon</b></a><br><sub>Easily install and configure your development environment with PHP. Serve sites with Laravel Valet, switch PHP versions…</sub></td>
-<td align="right"><b>3,222</b></td>
+<td align="right"><b>3,221</b></td>
 <td align="right">59</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/jobrunr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobrunr/jobrunr"><b>jobrunr/jobrunr</b></a><br><sub>An extremely easy way to perform background processing in Java. Backed by persistent storage. Open and free for commerc…</sub></td>
-<td align="right"><b>3,122</b></td>
+<td align="right"><b>3,123</b></td>
 <td align="right">333</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/automagica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/automagica/automagica"><b>automagica/automagica</b></a><br><sub>AI-powered Smart Robotic Process Automation 🤖</sub></td>
-<td align="right"><b>3,100</b></td>
+<td align="right"><b>3,102</b></td>
 <td align="right">482</td>
 <td>Python</td>
 </tr>
@@ -376,13 +376,13 @@
 <td align="right">51</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/image-optimizer"><b>spatie/image-optimizer</b></a><br><sub>Easily optimize images using PHP</sub></td>
 <td align="right"><b>2,883</b></td>
-<td align="right">223</td>
+<td align="right">224</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
-<td align="right"><b>2,845</b></td>
+<td align="right"><b>2,846</b></td>
 <td align="right">183</td>
 <td>Lua</td>
 </tr>
@@ -410,21 +410,21 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/dotfiles"><b>driesvints/dotfiles</b></a><br><sub>Get started with your own dotfiles.</sub></td>
-<td align="right"><b>2,740</b></td>
+<td align="right"><b>2,742</b></td>
 <td align="right">671</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kikipoulet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kikipoulet/SukiUI"><b>kikipoulet/SukiUI</b></a><br><sub>UI Theme for AvaloniaUI</sub></td>
-<td align="right"><b>2,728</b></td>
+<td align="right"><b>2,731</b></td>
 <td align="right">285</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-sitemap"><b>spatie/laravel-sitemap</b></a><br><sub>Create and generate sitemaps with ease</sub></td>
-<td align="right"><b>2,619</b></td>
+<td align="right"><b>2,618</b></td>
 <td align="right">292</td>
 <td>PHP</td>
 </tr>

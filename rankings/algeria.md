@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/pythoncode-tutorials"><b>x4nth055/pythoncode-tutorials</b></a><br><sub>The Python Code Tutorials</sub></td>
-<td align="right"><b>3,004</b></td>
+<td align="right"><b>3,003</b></td>
 <td align="right">1,970</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Younesfdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younesfdj/gitfut"><b>Younesfdj/gitfut</b></a><br><sub>Your GitHub stats, turned into a World-Cup-style player card</sub></td>
-<td align="right"><b>2,698</b></td>
+<td align="right"><b>2,697</b></td>
 <td align="right">148</td>
 <td>TypeScript</td>
 </tr>

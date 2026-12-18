@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,020</b></td>
+<td align="right"><b>3,021</b></td>
 <td align="right">727</td>
 <td>JavaScript</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/fuzzysearch"><b>bevacqua/fuzzysearch</b></a><br><sub>:crystal&#95;ball: Tiny and blazing-fast fuzzy search in JavaScript</sub></td>
 <td align="right"><b>2,735</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>

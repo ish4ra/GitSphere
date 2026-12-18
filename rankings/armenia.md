@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-react"><b>suren-atoyan/monaco-react</b></a><br><sub>Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parc…</sub></td>
-<td align="right"><b>4,767</b></td>
+<td align="right"><b>4,768</b></td>
 <td align="right">323</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
-<td align="right"><b>4,434</b></td>
-<td align="right">397</td>
+<td align="right"><b>4,435</b></td>
+<td align="right">399</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/modularcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modularcode/modular-admin-html"><b>modularcode/modular-admin-html</b></a><br><sub>ModularAdmin - Free Dashboard Theme Built On Bootstrap 4 &#124; HTML Version</sub></td>
-<td align="right"><b>2,967</b></td>
+<td align="right"><b>2,966</b></td>
 <td align="right">792</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,822</b></td>
+<td align="right"><b>2,823</b></td>
 <td align="right">526</td>
 <td>TypeScript</td>
 </tr>

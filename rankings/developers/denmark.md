@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,671</b></td>
+<td align="right"><b>24,672</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -452,14 +452,14 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/netoptimizer"><img src="https://avatars.githubusercontent.com/u/593231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netoptimizer"><b>Jesper Dangaard Brouer</b></a><br><sub>&#64;netoptimizer</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">33</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/luis-almeida"><img src="https://avatars.githubusercontent.com/u/1159544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luis-almeida"><b>Luis Almeida</b></a><br><sub>&#64;luis-almeida</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">13</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>

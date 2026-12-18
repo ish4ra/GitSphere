@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 577</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/KernelSU-Next.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KernelSU-Next/KernelSU-Next"><b>KernelSU-Next/KernelSU-Next</b></a><br><sub>An advanced Kernel based root solution for Android</sub></td>
-<td align="right"><b>5,226</b></td>
-<td align="right">1,371</td>
+<td align="right"><b>5,252</b></td>
+<td align="right">1,377</td>
 <td>C</td>
 </tr>
 <tr>
@@ -60,30 +60,30 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/13ft"><b>wasi-master/13ft</b></a><br><sub>My own custom 12ft.io replacement</sub></td>
-<td align="right"><b>4,794</b></td>
+<td align="right"><b>4,793</b></td>
 <td align="right">263</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
+<td align="right"><b>4,061</b></td>
+<td align="right">371</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
 <td align="right"><b>4,046</b></td>
 <td align="right">250</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,028</b></td>
+<td align="right"><b>4,033</b></td>
 <td align="right">673</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
-<td align="right"><b>3,869</b></td>
-<td align="right">349</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -102,28 +102,28 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
-<td align="right"><b>3,066</b></td>
+<td align="right"><b>3,067</b></td>
 <td align="right">702</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/changeweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changeweb/Unifiedtransform"><b>changeweb/Unifiedtransform</b></a><br><sub>A school management Software</sub></td>
-<td align="right"><b>3,013</b></td>
-<td align="right">1,290</td>
+<td align="right"><b>3,014</b></td>
+<td align="right">1,291</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robi56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robi56/Deep-Learning-for-Recommendation-Systems"><b>robi56/Deep-Learning-for-Recommendation-Systems</b></a><br><sub>This repository contains Deep Learning based articles , paper and repositories for Recommender Systems</sub></td>
-<td align="right"><b>2,892</b></td>
+<td align="right"><b>2,891</b></td>
 <td align="right">691</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,710</b></td>
+<td align="right"><b>2,713</b></td>
 <td align="right">69</td>
 <td>Kotlin</td>
 </tr>
@@ -738,8 +738,8 @@
 | PHP | 9 | ███▋ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
 | JavaScript | 9 | ███▋ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
-| Kotlin | 7 | ██▊ | 14k | #9 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
-| Shell | 4 | █▋ | 6.8k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
+| Kotlin | 7 | ██▊ | 14k | #7 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
+| Shell | 4 | █▋ | 6.8k | #9 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
 | CSS | 4 | █▋ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |

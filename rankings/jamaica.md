@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/Harden-Windows-Security"><b>HotCakeX/Harden-Windows-Security</b></a><br><sub>Harden Windows Safely, Securely using Official Supported Microsoft methods and proper explanation &#124; Always up-to-date a…</sub></td>
-<td align="right"><b>4,913</b></td>
+<td align="right"><b>4,916</b></td>
 <td align="right">351</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,761</b></td>
+<td align="right"><b>2,764</b></td>
 <td align="right">660</td>
 <td>JavaScript</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sgoudelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgoudelis/ground-station"><b>sgoudelis/ground-station</b></a><br><sub>Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control,…</sub></td>
-<td align="right"><b>4,929</b></td>
+<td align="right"><b>4,928</b></td>
 <td align="right">857</td>
 <td>JavaScript</td>
 </tr>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/catt"><b>skorokithakis/catt</b></a><br><sub>Cast All The Things allows you to send videos from many, many online sources to your Chromecast.</sub></td>
-<td align="right"><b>3,735</b></td>
+<td align="right"><b>3,736</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,613</b></td>
-<td align="right">322</td>
+<td align="right"><b>3,618</b></td>
+<td align="right">324</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,040</b></td>
+<td align="right"><b>3,042</b></td>
 <td align="right">339</td>
 <td>Rust</td>
 </tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,887</b></td>
-<td align="right">1,259</td>
+<td align="right"><b>2,888</b></td>
+<td align="right">1,260</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/chrisk44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisk44/Hijacker"><b>chrisk44/Hijacker</b></a> <sub>archived</sub><br><sub>Aircrack, Airodump, Aireplay, MDK3 and Reaver GUI Application for Android</sub></td>
-<td align="right"><b>2,600</b></td>
+<td align="right"><b>2,599</b></td>
 <td align="right">464</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sfikas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfikas/medical-imaging-datasets"><b>sfikas/medical-imaging-datasets</b></a><br><sub>A list of Medical imaging datasets.</sub></td>
-<td align="right"><b>2,584</b></td>
+<td align="right"><b>2,583</b></td>
 <td align="right">445</td>
 <td>—</td>
 </tr>

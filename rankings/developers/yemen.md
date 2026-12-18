@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1219,8 +1219,8 @@
 | 569 | [Iman Basaif](https://github.com/basaif) <sub>&#64;basaif</sub> | **5** | 20 | <sub>Yemen</sub> |
 | 570 | [Aleah Abdulkaher Alshmairi](https://github.com/aleahalshamiri) <sub>&#64;aleahalshamiri</sub> | **5** | 18 | <sub>Yemen</sub> |
 | 571 | [Ali Al Jabal &#124; علي الجبل](https://github.com/ali-aljabal) <sub>&#64;ali-aljabal</sub> | **5** | 18 | <sub>Sana&#39;a Yemen</sub> |
-| 572 | [Mohammed Al-Bukhaiti](https://github.com/engmohammeda) <sub>&#64;engmohammeda</sub> | **5** | 18 | <sub>ibb/Yemen</sub> |
-| 573 | [adel-qutami](https://github.com/adel-qutami) <sub>&#64;adel-qutami</sub> | **5** | 17 | <sub>Sana&#39;a, Yemen</sub> |
+| 572 | [adel-qutami](https://github.com/adel-qutami) <sub>&#64;adel-qutami</sub> | **5** | 17 | <sub>Sana&#39;a, Yemen</sub> |
+| 573 | [Mohammed Al-Bukhaiti](https://github.com/engmohammeda) <sub>&#64;engmohammeda</sub> | **5** | 17 | <sub>ibb/Yemen</sub> |
 | 574 | [sfwan abdualghni](https://github.com/sfwanabdualghni) <sub>&#64;sfwanabdualghni</sub> | **5** | 17 | <sub>Yemen</sub> |
 | 575 | [Abdul Rahman](https://github.com/AbdulRahmanOmarAlward) <sub>&#64;AbdulRahmanOmarAlward</sub> | **5** | 16 | <sub>Yemen</sub> |
 | 576 | [Abdullah Abdullah](https://github.com/Abdullah2100) <sub>&#64;Abdullah2100</sub> | **5** | 15 | <sub>Yemen</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"SA","name":"Saudi Arabia","slug":"saudi-arabia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":15,"candidates":1992,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":15,"candidates":2009,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjk2Mzk2NzM=","login":"Elbagoury","name":"Elbagoury","url":"https://github.com/Elbagoury","avatarUrl":"https://avatars.githubusercontent.com/u/9639673?s=80&v=4","followers":1513,"publicRepos":24,"location":"Riyadh, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjU1MzE1NDIz","login":"0xfff0800","name":"FaLaH","url":"https://github.com/0xfff0800","avatarUrl":"https://avatars.githubusercontent.com/u/55315423?s=80&v=4","followers":1469,"publicRepos":26,"location":"Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -31,7 +31,7 @@
   {"rank":22,"id":"MDQ6VXNlcjIyMTk1NjI=","login":"davidrpugh","name":"David R. Pugh","url":"https://github.com/davidrpugh","avatarUrl":"https://avatars.githubusercontent.com/u/2219562?s=80&v=4","followers":462,"publicRepos":66,"location":"Thuwal, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":23,"id":"MDQ6VXNlcjI4MjAzMDU5","login":"madahetooo","name":"Eslam Medhat","url":"https://github.com/madahetooo","avatarUrl":"https://avatars.githubusercontent.com/u/28203059?s=80&v=4","followers":459,"publicRepos":124,"location":"Riyadh, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":24,"id":"MDQ6VXNlcjYwNjA4Mjky","login":"vectozavr","name":"Ivan Ilin","url":"https://github.com/vectozavr","avatarUrl":"https://avatars.githubusercontent.com/u/60608292?s=80&v=4","followers":457,"publicRepos":28,"location":"Thuwal, KSA","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":25,"id":"MDQ6VXNlcjE3NTMyNjI=","login":"mo9a7i","name":"Mohannad Faihan Otaibi","url":"https://github.com/mo9a7i","avatarUrl":"https://avatars.githubusercontent.com/u/1753262?s=80&v=4","followers":431,"publicRepos":53,"location":"Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":25,"id":"MDQ6VXNlcjE3NTMyNjI=","login":"mo9a7i","name":"Mohannad Faihan Otaibi","url":"https://github.com/mo9a7i","avatarUrl":"https://avatars.githubusercontent.com/u/1753262?s=80&v=4","followers":430,"publicRepos":53,"location":"Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":26,"id":"MDQ6VXNlcjU3Mzk2MTA1","login":"minafarideleia","name":null,"url":"https://github.com/minafarideleia","avatarUrl":"https://avatars.githubusercontent.com/u/57396105?s=80&v=4","followers":373,"publicRepos":6,"location":"Riyadh, KSA","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":27,"id":"U_kgDOCG5SVw","login":"Safiullahgithub","name":"Safi Ullah Khan","url":"https://github.com/Safiullahgithub","avatarUrl":"https://avatars.githubusercontent.com/u/141447767?s=80&v=4","followers":355,"publicRepos":44,"location":"Riyadh, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":28,"id":"MDQ6VXNlcjY5MjY1NDA2","login":"Filza2","name":"Rayan","url":"https://github.com/Filza2","avatarUrl":"https://avatars.githubusercontent.com/u/69265406?s=80&v=4","followers":331,"publicRepos":78,"location":"Kingdom of Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjExODY3MjQy","login":"MaratBektemirov","name":null,"url":"https://github.com/MaratBektemirov","avatarUrl":"https://avatars.githubusercontent.com/u/11867242?s=80&v=4","followers":15,"location":"Jeddah","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjgxODgyNjQ1","login":"MissHaya","name":"Haya ALShammari","url":"https://github.com/MissHaya","avatarUrl":"https://avatars.githubusercontent.com/u/81882645?s=80&v=4","followers":15,"publicRepos":0,"location":"Saudi Arabia Riyadh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "7989f28d095b47e9",
-"updatedAt": "2026-12-18T20:58:37.139Z",
+"contentHash": "2f69716332d3943b",
+"updatedAt": "2026-12-18T22:24:55.880Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T20:58:37.139Z"
+"generatedAt": "2026-12-18T22:24:55.880Z"
 }

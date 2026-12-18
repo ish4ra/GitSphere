@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NietoDeveloper"><b>Manuel Nieto</b></a><br><sub>&#64;NietoDeveloper</sub></td>
-<td align="right"><b>493</b></td>
+<td align="right"><b>494</b></td>
 <td align="right">41</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/KillerZeus666"><img src="https://avatars.githubusercontent.com/u/142058319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KillerZeus666"><b>Katheryn Guasca</b></a><br><sub>&#64;KillerZeus666</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">56</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/forero"><img src="https://avatars.githubusercontent.com/u/1848618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forero"><b>Jaime Forero-Romero</b></a><br><sub>&#64;forero</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">352</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/alejandronanez"><img src="https://avatars.githubusercontent.com/u/464978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandronanez"><b>Alejandro Ñáñez Ortiz</b></a><br><sub>&#64;alejandronanez</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">238</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -263,8 +263,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/JesusChapman"><img src="https://avatars.githubusercontent.com/u/64093255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JesusChapman"><b>Jesús Chapman</b></a><br><sub>&#64;JesusChapman</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">79</td>
+<td align="right"><b>408</b></td>
+<td align="right">80</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -984,15 +984,15 @@
 | 342 | [Jonatan&#95;Medina](https://github.com/jonatanmedina12) <sub>&#64;jonatanmedina12</sub> | **92** | 57 | <sub>Colombia/Bogotá</sub> |
 | 343 | [Rodrigo Arenas](https://github.com/rodrigo-arenas) <sub>&#64;rodrigo-arenas</sub> | **92** | 39 | <sub>Colombia</sub> |
 | 344 | [Eduardo Álvarez](https://github.com/walis85300) <sub>&#64;walis85300</sub> | **92** | 17 | <sub>Bogotá, Colombia</sub> |
-| 345 | [Erifranck Nuñez](https://github.com/erifranck) <sub>&#64;erifranck</sub> | **91** | 83 | <sub>Bogota Colombia</sub> |
-| 346 | [Fernando Visbal](https://github.com/ferch5003) <sub>&#64;ferch5003</sub> | **91** | 57 | <sub>Barranquilla, Colombia</sub> |
-| 347 | [JhonHCanoB](https://github.com/johnhcano) <sub>&#64;johnhcano</sub> | **91** | 23 | <sub>Colombia</sub> |
-| 348 | [Yextep](https://github.com/Yextep) <sub>&#64;Yextep</sub> | **91** | 0 | <sub>Barrancabermeja/Santander</sub> |
-| 349 | [Cristian Paul Peñaranda Rojas](https://github.com/kristianpaul) <sub>&#64;kristianpaul</sub> | **90** | 120 | <sub>Cali, Colombia</sub> |
-| 350 | [Cesar Valencia Aguilar](https://github.com/cvalencia1991) <sub>&#64;cvalencia1991</sub> | **90** | 80 | <sub>Cali,Colombia</sub> |
-| 351 | [Mawfyy](https://github.com/Mawfyy) <sub>&#64;Mawfyy</sub> | **90** | 31 | <sub>Colombia</sub> |
-| 352 | [Francisco Quintero](https://github.com/cesc1989) <sub>&#64;cesc1989</sub> | **90** | 28 | <sub>Colombia</sub> |
-| 353 | [Andrés Bedoya (SrHart)](https://github.com/Angelfire) <sub>&#64;Angelfire</sub> | **89** | 113 | <sub>Medellín, Colombia</sub> |
+| 345 | [Fernando Visbal](https://github.com/ferch5003) <sub>&#64;ferch5003</sub> | **91** | 57 | <sub>Barranquilla, Colombia</sub> |
+| 346 | [JhonHCanoB](https://github.com/johnhcano) <sub>&#64;johnhcano</sub> | **91** | 23 | <sub>Colombia</sub> |
+| 347 | [Yextep](https://github.com/Yextep) <sub>&#64;Yextep</sub> | **91** | 0 | <sub>Barrancabermeja/Santander</sub> |
+| 348 | [Cristian Paul Peñaranda Rojas](https://github.com/kristianpaul) <sub>&#64;kristianpaul</sub> | **90** | 120 | <sub>Cali, Colombia</sub> |
+| 349 | [Cesar Valencia Aguilar](https://github.com/cvalencia1991) <sub>&#64;cvalencia1991</sub> | **90** | 80 | <sub>Cali,Colombia</sub> |
+| 350 | [Mawfyy](https://github.com/Mawfyy) <sub>&#64;Mawfyy</sub> | **90** | 31 | <sub>Colombia</sub> |
+| 351 | [Francisco Quintero](https://github.com/cesc1989) <sub>&#64;cesc1989</sub> | **90** | 28 | <sub>Colombia</sub> |
+| 352 | [Andrés Bedoya (SrHart)](https://github.com/Angelfire) <sub>&#64;Angelfire</sub> | **89** | 113 | <sub>Medellín, Colombia</sub> |
+| 353 | [Erifranck Nuñez](https://github.com/erifranck) <sub>&#64;erifranck</sub> | **89** | 84 | <sub>Bogota Colombia</sub> |
 | 354 | [Sergio Estrella](https://github.com/Djkde01) <sub>&#64;Djkde01</sub> | **89** | 75 | <sub>Pereira, Colombia</sub> |
 | 355 | [Sebastian Ospina](https://github.com/Ethodeus) <sub>&#64;Ethodeus</sub> | **89** | 14 | <sub>Bogota, Colombia</sub> |
 | 356 | [Unidad de Ciencia de Datos](https://github.com/ucd-dnp) <sub>&#64;ucd-dnp</sub> | **89** | 9 | <sub>Bogotá, Colombia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/vmihailenco"><img src="https://avatars.githubusercontent.com/u/290976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmihailenco"><b>Vladimir Mihailenco</b></a><br><sub>&#64;vmihailenco</sub></td>
-<td align="right"><b>1,375</b></td>
+<td align="right"><b>1,374</b></td>
 <td align="right">74</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -654,51 +654,51 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/georgeciubotaru"><img src="https://avatars.githubusercontent.com/u/8217518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgeciubotaru"><b>George Ciubotaru</b></a><br><sub>&#64;georgeciubotaru</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">24</td>
-<td><sub>Chisinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/senpainikolay"><img src="https://avatars.githubusercontent.com/u/39433010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senpainikolay"><b>Nicolae Gherman</b></a><br><sub>&#64;senpainikolay</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/cristi-lupu"><img src="https://avatars.githubusercontent.com/u/41613812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristi-lupu"><b>Cristian Lupu</b></a><br><sub>&#64;cristi-lupu</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">18</td>
 <td><sub>Chișinău, Republic of Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icaliman"><b>Ion Căliman</b></a><br><sub>&#64;icaliman</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">110</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Marcel-MD"><img src="https://avatars.githubusercontent.com/u/70024859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcel-MD"><b>Marcel Vlasenco</b></a><br><sub>&#64;Marcel-MD</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">30</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/collierrgbsitisfise"><img src="https://avatars.githubusercontent.com/u/13496126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/collierrgbsitisfise"><b>Vadim Nicolaev</b></a><br><sub>&#64;collierrgbsitisfise</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">73</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/preist"><img src="https://avatars.githubusercontent.com/u/14940633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/preist"><b>Igor Putina</b></a><br><sub>&#64;preist</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">27</td>
+<td><sub>Chisinau, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/georgeciubotaru"><img src="https://avatars.githubusercontent.com/u/8217518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgeciubotaru"><b>George Ciubotaru</b></a><br><sub>&#64;georgeciubotaru</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">24</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>

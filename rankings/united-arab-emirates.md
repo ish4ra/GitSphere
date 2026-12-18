@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,29 +95,29 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Manavarya09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manavarya09/design-extract"><b>Manavarya09/design-extract</b></a><br><sub>Extract any website&#39;s complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server fo…</sub></td>
-<td align="right"><b>5,346</b></td>
-<td align="right">439</td>
+<td align="right"><b>5,352</b></td>
+<td align="right">440</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/ai-system-design-guide"><b>ombharatiya/ai-system-design-guide</b></a><br><sub>AI system design guide for engineers building production AI systems and evals.</sub></td>
-<td align="right"><b>5,034</b></td>
-<td align="right">1,003</td>
+<td align="right"><b>5,043</b></td>
+<td align="right">1,004</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Ahmed-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmed-Ali/JSONExport"><b>Ahmed-Ali/JSONExport</b></a><br><sub>JSONExport is a desktop application for Mac OS X which enables you to export JSON objects as model classes with their a…</sub></td>
-<td align="right"><b>4,792</b></td>
+<td align="right"><b>4,791</b></td>
 <td align="right">781</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robinebers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinebers/openusage"><b>robinebers/openusage</b></a><br><sub>Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open…</sub></td>
-<td align="right"><b>4,726</b></td>
-<td align="right">589</td>
+<td align="right"><b>4,728</b></td>
+<td align="right">592</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
-<td align="right"><b>4,010</b></td>
+<td align="right"><b>4,011</b></td>
 <td align="right">659</td>
 <td>Python</td>
 </tr>
@@ -158,15 +158,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/wink"><b>themsaid/wink</b></a><br><sub>A Laravel-based publishing platform</sub></td>
-<td align="right"><b>2,922</b></td>
+<td align="right"><b>2,921</b></td>
 <td align="right">395</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,762</b></td>
-<td align="right">1,071</td>
+<td align="right"><b>2,763</b></td>
+<td align="right">1,073</td>
 <td>TypeScript</td>
 </tr>
 <tr>

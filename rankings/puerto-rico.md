@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
-<td align="right"><b>5,402</b></td>
+<td align="right"><b>5,403</b></td>
 <td align="right">3,165</td>
 <td>C++</td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/josean-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josean-dev/dev-environment-files"><b>josean-dev/dev-environment-files</b></a></td>
 <td align="right"><b>4,154</b></td>
-<td align="right">882</td>
+<td align="right">881</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -765,8 +765,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 49 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
-- **Location discovery:** term 14 of 84 in round 1.
+- 116 multi-repository owners are queued for expansion.
+- **Location discovery:** term 17 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

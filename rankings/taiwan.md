@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 496</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR"><b>miaomiaosoft/PandaOCR</b></a><br><sub>PandaOCR - 多功能OCR图文识别+翻译+朗读+弹窗+公式+表格+图床+搜图+二维码</sub></td>
-<td align="right"><b>5,249</b></td>
-<td align="right">654</td>
+<td align="right"><b>5,248</b></td>
+<td align="right">653</td>
 <td>—</td>
 </tr>
 <tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Nanako0129.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nanako0129/sepia"><b>Nanako0129/sepia</b></a><br><sub>De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code…</sub></td>
-<td align="right"><b>4,106</b></td>
-<td align="right">255</td>
+<td align="right"><b>4,112</b></td>
+<td align="right">256</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -319,15 +319,15 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/kkdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kkdai/youtube"><b>kkdai/youtube</b></a><br><sub>Download Youtube Video in Golang</sub></td>
-<td align="right"><b>3,953</b></td>
-<td align="right">496</td>
+<td align="right"><b>3,955</b></td>
+<td align="right">497</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/runkids.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/runkids/skillshare"><b>runkids/skillshare</b></a><br><sub>📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.</sub></td>
-<td align="right"><b>3,755</b></td>
-<td align="right">308</td>
+<td align="right"><b>3,765</b></td>
+<td align="right">307</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -340,21 +340,21 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/vn7n24fzkq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><b>vn7n24fzkq/github-profile-summary-cards</b></a><br><sub>A tool to generate your GitHub summary card for profile README</sub></td>
-<td align="right"><b>3,719</b></td>
+<td align="right"><b>3,718</b></td>
 <td align="right">527</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/liangjingkanji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangjingkanji/DrakeTyporaTheme"><b>liangjingkanji/DrakeTyporaTheme</b></a><br><sub>十二种主题风格 - Material Google JetBrains Vue Juejin Purple Ayu Dark</sub></td>
-<td align="right"><b>3,578</b></td>
+<td align="right"><b>3,579</b></td>
 <td align="right">282</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/qazbnm456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qazbnm456/awesome-cve-poc"><b>qazbnm456/awesome-cve-poc</b></a><br><sub>✍️ A curated list of CVE PoCs.</sub></td>
-<td align="right"><b>3,550</b></td>
+<td align="right"><b>3,551</b></td>
 <td align="right">717</td>
 <td>—</td>
 </tr>
@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lin-ycv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lin-ycv/EverythingPowerToys"><b>lin-ycv/EverythingPowerToys</b></a><br><sub>Everything search plugin for PowerToys Run</sub></td>
-<td align="right"><b>3,399</b></td>
+<td align="right"><b>3,400</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/kane50613.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kane50613/takumi"><b>kane50613/takumi</b></a><br><sub>Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.</sub></td>
-<td align="right"><b>3,283</b></td>
+<td align="right"><b>3,286</b></td>
 <td align="right">98</td>
 <td>Rust</td>
 </tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/LittleSurvival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LittleSurvival/copymanga-copy20"><b>LittleSurvival/copymanga-copy20</b></a><br><sub>Mihon/Tachiyomi系列 拷貝漫畫等中文資源的書源 相關社群見readme</sub></td>
-<td align="right"><b>3,196</b></td>
+<td align="right"><b>3,201</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/allenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allenk/GeminiWatermarkTool"><b>allenk/GeminiWatermarkTool</b></a><br><sub>Offline Gemini image watermark restoration with reverse alpha blending. Native C++ GUI/CLI, batch processing, and optio…</sub></td>
-<td align="right"><b>3,143</b></td>
+<td align="right"><b>3,144</b></td>
 <td align="right">270</td>
 <td>C++</td>
 </tr>
@@ -411,21 +411,21 @@
 <td align="right">56</td>
 <td><img src="https://github.com/audreyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyt/ethercalc"><b>audreyt/ethercalc</b></a><br><sub>Web spreadsheet — no sign-up, no install.</sub></td>
 <td align="right"><b>3,071</b></td>
-<td align="right">554</td>
+<td align="right">555</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/w181496.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w181496/Web-CTF-Cheatsheet"><b>w181496/Web-CTF-Cheatsheet</b></a><br><sub>Web CTF CheatSheet 🐈</sub></td>
-<td align="right"><b>3,005</b></td>
+<td align="right"><b>3,006</b></td>
 <td align="right">573</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/pionxzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pionxzh/chatgpt-exporter"><b>pionxzh/chatgpt-exporter</b></a><br><sub>Export and Share your ChatGPT conversation history</sub></td>
-<td align="right"><b>2,982</b></td>
-<td align="right">291</td>
+<td align="right"><b>2,987</b></td>
+<td align="right">292</td>
 <td>TypeScript</td>
 </tr>
 <tr>

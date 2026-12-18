@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,62 +131,62 @@
 <td align="right">16</td>
 <td><img src="https://github.com/butlerx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/butlerx/wetty"><b>butlerx/wetty</b></a><br><sub>Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)</sub></td>
 <td align="right"><b>5,499</b></td>
-<td align="right">772</td>
+<td align="right">773</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ministackorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ministackorg/ministack"><b>ministackorg/ministack</b></a><br><sub>Ministack: Free, open-source local AWS emulator - 60+ services, Terraform compatible, real databases. Free forever. MIT…</sub></td>
-<td align="right"><b>5,234</b></td>
-<td align="right">574</td>
+<td align="right"><b>5,244</b></td>
+<td align="right">573</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/cpq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cpq/bare-metal-programming-guide"><b>cpq/bare-metal-programming-guide</b></a><br><sub>A bare metal programming guide (ARM microcontrollers)</sub></td>
-<td align="right"><b>5,116</b></td>
+<td align="right"><b>5,120</b></td>
 <td align="right">469</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microblog"><b>miguelgrinberg/microblog</b></a><br><sub>The microblogging application developed in my Flask Mega-Tutorial series. This version maps to the 2024 Edition of the…</sub></td>
-<td align="right"><b>4,774</b></td>
+<td align="right"><b>4,775</b></td>
 <td align="right">1,755</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/tmoroney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmoroney/auto-subs"><b>tmoroney/auto-subs</b></a><br><sub>On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.</sub></td>
-<td align="right"><b>4,699</b></td>
-<td align="right">341</td>
+<td align="right"><b>4,703</b></td>
+<td align="right">342</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/witnessmenow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display"><b>witnessmenow/ESP32-Cheap-Yellow-Display</b></a><br><sub>Building a community around a cheap ESP32 Display with a touch screen</sub></td>
-<td align="right"><b>4,698</b></td>
+<td align="right"><b>4,702</b></td>
 <td align="right">490</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/python-socketio"><b>miguelgrinberg/python-socketio</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/python-socketio</sub></td>
-<td align="right"><b>4,369</b></td>
+<td align="right"><b>4,368</b></td>
 <td align="right">625</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/HiEventsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HiEventsDev/Hi.Events"><b>HiEventsDev/Hi.Events</b></a><br><sub>Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between…</sub></td>
-<td align="right"><b>4,231</b></td>
+<td align="right"><b>4,232</b></td>
 <td align="right">769</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/XlsxWriter"><b>jmcnamara/XlsxWriter</b></a><br><sub>A Python module for creating Excel XLSX files.</sub></td>
-<td align="right"><b>4,003</b></td>
+<td align="right"><b>4,004</b></td>
 <td align="right">698</td>
 <td>Python</td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/thunderclient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thunderclient/thunder-client-support"><b>thunderclient/thunder-client-support</b></a><br><sub>Thunder Client is a lightweight Rest API Client Extension for VS Code.</sub></td>
 <td align="right"><b>3,715</b></td>
-<td align="right">157</td>
+<td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
@@ -256,28 +256,28 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/joestump.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joestump/python-oauth2"><b>joestump/python-oauth2</b></a><br><sub>A fully tested, abstract interface to creating OAuth clients and servers.</sub></td>
-<td align="right"><b>3,001</b></td>
+<td align="right"><b>3,002</b></td>
 <td align="right">903</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,943</b></td>
+<td align="right"><b>2,942</b></td>
 <td align="right">254</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,836</b></td>
+<td align="right"><b>2,837</b></td>
 <td align="right">262</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/vechain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechain/grant-program"><b>vechain/grant-program</b></a> <sub>archived</sub><br><sub>VeChain Foundation General Grant Program</sub></td>
-<td align="right"><b>2,784</b></td>
+<td align="right"><b>2,783</b></td>
 <td align="right">188</td>
 <td>—</td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,687</b></td>
+<td align="right"><b>2,689</b></td>
 <td align="right">190</td>
 <td>Go</td>
 </tr>

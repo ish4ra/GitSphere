@@ -185,14 +185,14 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 933k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
 | 9 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 100 | 837k | <sub>docling-project/docling · ★ 72k</sub> |
 | 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 691k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
-| 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 684k | <sub>earendil-works/pi · ★ 128k</sub> |
+| 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 685k | <sub>earendil-works/pi · ★ 128k</sub> |
 | 12 | 🇳🇴 [Norway](./norway.md) | 🟢 100 | 606k | <sub>sherlock-project/sherlock · ★ 123k</sub> |
 | 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 600k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 52k</sub> |
 | 14 | 🇮🇪 [Ireland](./ireland.md) | 🟢 100 | 521k | <sub>MunGell/awesome-for-beginners · ★ 93k</sub> |
 | 15 | 🇧🇪 [Belgium](./belgium.md) | 🟢 100 | 514k | <sub>CorentinJ/Real-Time-Voice-Cloning · ★ 60k</sub> |
 | 16 | 🇷🇴 [Romania](./romania.md) | 🟢 100 | 480k | <sub>florinpop17/app-ideas · ★ 99k</sub> |
 | 17 | 🇬🇷 [Greece](./greece.md) | 🟢 100 | 413k | <sub>Chalarangelo/30-seconds-of-code · ★ 130k</sub> |
-| 18 | 🇨🇿 [Czechia](./czechia.md) | 🟢 100 | 393k | <sub>agent0ai/agent-zero · ★ 20k</sub> |
+| 18 | 🇨🇿 [Czechia](./czechia.md) | 🟢 100 | 394k | <sub>agent0ai/agent-zero · ★ 20k</sub> |
 | 19 | 🇩🇰 [Denmark](./denmark.md) | 🟢 100 | 390k | <sub>Unity-Technologies/ml-agents · ★ 20k</sub> |
 | 20 | 🇷🇺 [Russia](./russia.md) | 🟢 100 | 390k | <sub>ValdikSS/GoodbyeDPI · ★ 29k</sub> |
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 310k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
@@ -207,7 +207,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 30 | 🇮🇸 [Iceland](./iceland.md) | 🟢 100 | 161k | <sub>asgeirtj/system&#95;prompts&#95;leaks · ★ 75k</sub> |
 | 31 | 🇧🇾 [Belarus](./belarus.md) | 🟢 100 | 135k | <sub>boykopovar/AnyPS5 · ★ 64k</sub> |
 | 32 | 🇸🇰 [Slovakia](./slovakia.md) | 🟢 100 | 113k | <sub>haad/proxychains · ★ 8.0k</sub> |
-| 33 | 🇱🇹 [Lithuania](./lithuania.md) | 🟢 100 | 106k | <sub>epicmaxco/vuestic-admin · ★ 11k</sub> |
+| 33 | 🇱🇹 [Lithuania](./lithuania.md) | 🟢 100 | 107k | <sub>epicmaxco/vuestic-admin · ★ 11k</sub> |
 | 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟢 100 | 105k | <sub>RunaCapital/awesome-oss-alternatives · ★ 20k</sub> |
 | 35 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟢 100 | 60k | <sub>adnanh/webhook · ★ 12k</sub> |
 | 36 | 🇲🇩 [Moldova](./moldova.md) | 🟢 100 | 40k | <sub>uptrace/bun · ★ 5.0k</sub> |

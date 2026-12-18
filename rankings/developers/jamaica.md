@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -787,27 +787,27 @@
 | 153 | [Chennel Williams](https://github.com/chenw-3) <sub>&#64;chenw-3</sub> | **11** | 19 | <sub>Kingston, Jamaica</sub> |
 | 154 | [Daniel Rook](https://github.com/Dev-Rook) <sub>&#64;Dev-Rook</sub> | **11** | 19 | <sub>Jamaica</sub> |
 | 155 | [SHELDON SMALL](https://github.com/sheldon-small) <sub>&#64;sheldon-small</sub> | **11** | 15 | <sub>Jamaica</sub> |
-| 156 | [Darryl Noakes](https://github.com/darrylnoakes) <sub>&#64;darrylnoakes</sub> | **11** | 8 | <sub>Mandeville, Manchester, Jamaica…</sub> |
-| 157 | [Dayton Outar](https://github.com/dayton-outar) <sub>&#64;dayton-outar</sub> | **11** | 7 | <sub>Jamaica</sub> |
-| 158 | [Angel Pinnock](https://github.com/AngelArtyz) <sub>&#64;AngelArtyz</sub> | **11** | 4 | <sub>Jamaica</sub> |
-| 159 | [Kemoy79](https://github.com/kemoy79) <sub>&#64;kemoy79</sub> | **11** | 4 | <sub>Jamaica</sub> |
-| 160 | [Duxon](https://github.com/Duxon900) <sub>&#64;Duxon900</sub> | **11** | 3 | <sub>Jamaica</sub> |
-| 161 | [Michael Clerk](https://github.com/mclerk) <sub>&#64;mclerk</sub> | **11** | 2 | <sub>Jamaica</sub> |
-| 162 | [learnTechFoundation](https://github.com/bertlandh) <sub>&#64;bertlandh</sub> | **10** | 61 | <sub>Jamaica</sub> |
-| 163 | [Dennis Machel](https://github.com/dennismachel) <sub>&#64;dennismachel</sub> | **10** | 44 | <sub>Jamaica</sub> |
-| 164 | [Ricardo Gaynor](https://github.com/ricardogaynorgaynor) <sub>&#64;ricardogaynorgaynor</sub> | **10** | 44 | <sub>Kingston Jamaica</sub> |
-| 165 | [Denis Bell](https://github.com/denisdbell) <sub>&#64;denisdbell</sub> | **10** | 42 | <sub>Jamaica</sub> |
-| 166 | [VedangKevlani](https://github.com/VedangKevlani) <sub>&#64;VedangKevlani</sub> | **10** | 39 | <sub>Jamaica</sub> |
-| 167 | [Hakeem Clarke](https://github.com/hakeem-jc) <sub>&#64;hakeem-jc</sub> | **10** | 32 | <sub>Kingston, Jamaica</sub> |
-| 168 | [Delano Bailey](https://github.com/delavago) <sub>&#64;delavago</sub> | **10** | 31 | <sub>Jamaica</sub> |
-| 169 | [Kenneth Marshall](https://github.com/kenmarshall) <sub>&#64;kenmarshall</sub> | **10** | 31 | <sub>Kingston, Jamaica</sub> |
-| 170 | [Nathaniel Nation](https://github.com/nnation) <sub>&#64;nnation</sub> | **10** | 27 | <sub>Kingston, Jamaica</sub> |
-| 171 | [Daneil Hyman](https://github.com/Daniija) <sub>&#64;Daniija</sub> | **10** | 26 | <sub>Mandeville Jamaica</sub> |
-| 172 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **10** | 23 | <sub>Kingston, Jamaica</sub> |
-| 173 | [Joel Plummer](https://github.com/joel-plummer) <sub>&#64;joel-plummer</sub> | **10** | 23 | <sub>Kingston, Jamaica</sub> |
-| 174 | [dineahcohen](https://github.com/dineahcohen) <sub>&#64;dineahcohen</sub> | **10** | 15 | <sub>Jamaica</sub> |
-| 175 | [Hakeem Watson](https://github.com/DJanEver) <sub>&#64;DJanEver</sub> | **10** | 14 | <sub>Kingston, Jamaica</sub> |
-| 176 | [Hubert Graham](https://github.com/Kode4Hue) <sub>&#64;Kode4Hue</sub> | **10** | 13 | <sub>Jamaica</sub> |
+| 156 | [Dayton Outar](https://github.com/dayton-outar) <sub>&#64;dayton-outar</sub> | **11** | 7 | <sub>Jamaica</sub> |
+| 157 | [Angel Pinnock](https://github.com/AngelArtyz) <sub>&#64;AngelArtyz</sub> | **11** | 4 | <sub>Jamaica</sub> |
+| 158 | [Kemoy79](https://github.com/kemoy79) <sub>&#64;kemoy79</sub> | **11** | 4 | <sub>Jamaica</sub> |
+| 159 | [Duxon](https://github.com/Duxon900) <sub>&#64;Duxon900</sub> | **11** | 3 | <sub>Jamaica</sub> |
+| 160 | [Michael Clerk](https://github.com/mclerk) <sub>&#64;mclerk</sub> | **11** | 2 | <sub>Jamaica</sub> |
+| 161 | [learnTechFoundation](https://github.com/bertlandh) <sub>&#64;bertlandh</sub> | **10** | 61 | <sub>Jamaica</sub> |
+| 162 | [Dennis Machel](https://github.com/dennismachel) <sub>&#64;dennismachel</sub> | **10** | 44 | <sub>Jamaica</sub> |
+| 163 | [Ricardo Gaynor](https://github.com/ricardogaynorgaynor) <sub>&#64;ricardogaynorgaynor</sub> | **10** | 44 | <sub>Kingston Jamaica</sub> |
+| 164 | [Denis Bell](https://github.com/denisdbell) <sub>&#64;denisdbell</sub> | **10** | 42 | <sub>Jamaica</sub> |
+| 165 | [VedangKevlani](https://github.com/VedangKevlani) <sub>&#64;VedangKevlani</sub> | **10** | 39 | <sub>Jamaica</sub> |
+| 166 | [Hakeem Clarke](https://github.com/hakeem-jc) <sub>&#64;hakeem-jc</sub> | **10** | 32 | <sub>Kingston, Jamaica</sub> |
+| 167 | [Delano Bailey](https://github.com/delavago) <sub>&#64;delavago</sub> | **10** | 31 | <sub>Jamaica</sub> |
+| 168 | [Kenneth Marshall](https://github.com/kenmarshall) <sub>&#64;kenmarshall</sub> | **10** | 31 | <sub>Kingston, Jamaica</sub> |
+| 169 | [Nathaniel Nation](https://github.com/nnation) <sub>&#64;nnation</sub> | **10** | 27 | <sub>Kingston, Jamaica</sub> |
+| 170 | [Daneil Hyman](https://github.com/Daniija) <sub>&#64;Daniija</sub> | **10** | 26 | <sub>Mandeville Jamaica</sub> |
+| 171 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **10** | 23 | <sub>Kingston, Jamaica</sub> |
+| 172 | [Joel Plummer](https://github.com/joel-plummer) <sub>&#64;joel-plummer</sub> | **10** | 23 | <sub>Kingston, Jamaica</sub> |
+| 173 | [dineahcohen](https://github.com/dineahcohen) <sub>&#64;dineahcohen</sub> | **10** | 15 | <sub>Jamaica</sub> |
+| 174 | [Hakeem Watson](https://github.com/DJanEver) <sub>&#64;DJanEver</sub> | **10** | 14 | <sub>Kingston, Jamaica</sub> |
+| 175 | [Hubert Graham](https://github.com/Kode4Hue) <sub>&#64;Kode4Hue</sub> | **10** | 13 | <sub>Jamaica</sub> |
+| 176 | [Darryl Noakes](https://github.com/darrylnoakes) <sub>&#64;darrylnoakes</sub> | **10** | 8 | <sub>Mandeville, Manchester, Jamaica…</sub> |
 | 177 | [Okunsanya Smith](https://github.com/flavatech) <sub>&#64;flavatech</sub> | **10** | 8 | <sub>Jamaica</sub> |
 | 178 | [Llowlyn Smith](https://github.com/samurailos) <sub>&#64;samurailos</sub> | **10** | 8 | <sub>Jamaica</sub> |
 | 179 | [Chips Lab at NCU](https://github.com/chips-lab) <sub>&#64;chips-lab</sub> | **10** | 5 | <sub>Jamaica</sub> |
@@ -1667,15 +1667,15 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Kingston | 232 | ████████ | #17 <a href="https://github.com/chadstewart">&#64;chadstewart</a> |
-| Kingston Jamaica | 20 | ▊ | #164 <a href="https://github.com/ricardogaynorgaynor">&#64;ricardogaynorgaynor</a> |
+| Kingston Jamaica | 20 | ▊ | #163 <a href="https://github.com/ricardogaynorgaynor">&#64;ricardogaynorgaynor</a> |
 | Montego Bay | 13 | ▌ | #28 <a href="https://github.com/rbramwell">&#64;rbramwell</a> |
 | Portmore | 8 | ▎ | #30 <a href="https://github.com/Tajcore">&#64;Tajcore</a> |
-| Mandeville | 5 | ▏ | #156 <a href="https://github.com/darrylnoakes">&#64;darrylnoakes</a> |
+| Mandeville | 5 | ▏ | #176 <a href="https://github.com/darrylnoakes">&#64;darrylnoakes</a> |
 | St. Catherine | 5 | ▏ | #281 <a href="https://github.com/Shane4368">&#64;Shane4368</a> |
 | Alps | 4 | ▏ | #6 <a href="https://github.com/profConradi">&#64;profConradi</a> |
 | Ocho Rios | 3 | ▏ | #105 <a href="https://github.com/Teino1978-Corp">&#64;Teino1978-Corp</a> |
 | Kinston | 3 | ▏ | #150 <a href="https://github.com/akinyele">&#64;akinyele</a> |
-| Mandeville Jamaica | 3 | ▏ | #171 <a href="https://github.com/Daniija">&#64;Daniija</a> |
+| Mandeville Jamaica | 3 | ▏ | #170 <a href="https://github.com/Daniija">&#64;Daniija</a> |
 | Spanish Town | 3 | ▏ | #551 <a href="https://github.com/tytyhensley">&#64;tytyhensley</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

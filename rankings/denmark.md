@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/umbraco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umbraco/Umbraco-CMS"><b>umbraco/Umbraco-CMS</b></a><br><sub>Umbraco is a free and open source .NET content management system helping you deliver delightful digital experiences.</sub></td>
 <td align="right"><b>5,314</b></td>
-<td align="right">2,962</td>
+<td align="right">2,961</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Baekalfen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baekalfen/PyBoy"><b>Baekalfen/PyBoy</b></a><br><sub>Game Boy emulator written in Python</sub></td>
 <td align="right"><b>5,247</b></td>
-<td align="right">547</td>
+<td align="right">545</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Digital-Logic-Sim"><b>SebLague/Digital-Logic-Sim</b></a></td>
-<td align="right"><b>4,767</b></td>
+<td align="right"><b>4,766</b></td>
 <td align="right">590</td>
 <td>C#</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/code-charity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-charity/youtube"><b>code-charity/youtube</b></a><br><sub>YouTube (Video) Browser-Extension. &#91;Top1 FOSS.&#93; Enrich your experience &amp; choice! 🧰Smart features📌set &amp; forget📌100s o…</sub></td>
 <td align="right"><b>4,727</b></td>
-<td align="right">1,064</td>
+<td align="right">1,067</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/cavi-au.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cavi-au/Consent-O-Matic"><b>cavi-au/Consent-O-Matic</b></a><br><sub>Browser extension that automatically fills out cookie popups based on your preferences</sub></td>
-<td align="right"><b>4,370</b></td>
-<td align="right">228</td>
+<td align="right"><b>4,372</b></td>
+<td align="right">230</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/firecow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firecow/gitlab-ci-local"><b>firecow/gitlab-ci-local</b></a><br><sub>Tired of pushing to test your .gitlab-ci.yml?</sub></td>
-<td align="right"><b>4,186</b></td>
-<td align="right">225</td>
+<td align="right"><b>4,189</b></td>
+<td align="right">227</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/electricitymaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/electricitymaps/electricitymaps-contrib"><b>electricitymaps/electricitymaps-contrib</b></a><br><sub>The open source repository for some of the Electricity Maps data parsers</sub></td>
 <td align="right"><b>4,059</b></td>
-<td align="right">1,084</td>
+<td align="right">1,085</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Ruben2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruben2776/PicView"><b>Ruben2776/PicView</b></a><br><sub>Fast, free and customizable picture viewer</sub></td>
-<td align="right"><b>3,939</b></td>
-<td align="right">217</td>
+<td align="right"><b>3,943</b></td>
+<td align="right">218</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ly4k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ly4k/Certipy"><b>ly4k/Certipy</b></a><br><sub>Tool for Active Directory Certificate Services enumeration and abuse</sub></td>
-<td align="right"><b>3,768</b></td>
+<td align="right"><b>3,770</b></td>
 <td align="right">509</td>
 <td>Python</td>
 </tr>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ramokz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokz/phantom-camera"><b>ramokz/phantom-camera</b></a><br><sub>A Camera addon for Godot 4. Inspired by Cinemachine.</sub></td>
-<td align="right"><b>3,720</b></td>
-<td align="right">154</td>
+<td align="right"><b>3,722</b></td>
+<td align="right">155</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Geographical-Adventures"><b>SebLague/Geographical-Adventures</b></a></td>
-<td align="right"><b>3,679</b></td>
+<td align="right"><b>3,680</b></td>
 <td align="right">546</td>
 <td>C#</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mortbopet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mortbopet/Ripes"><b>mortbopet/Ripes</b></a><br><sub>A graphical processor simulator and assembly editor for the RISC-V ISA</sub></td>
-<td align="right"><b>3,549</b></td>
-<td align="right">395</td>
+<td align="right"><b>3,552</b></td>
+<td align="right">396</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/arfoundation-samples"><b>Unity-Technologies/arfoundation-samples</b></a><br><sub>Example content for Unity projects based on AR Foundation</sub></td>
 <td align="right"><b>3,434</b></td>
-<td align="right">1,250</td>
+<td align="right">1,249</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/open-rpa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-rpa/openrpa"><b>open-rpa/openrpa</b></a><br><sub>Free Open Source Enterprise Grade RPA</sub></td>
-<td align="right"><b>3,143</b></td>
+<td align="right"><b>3,145</b></td>
 <td align="right">667</td>
 <td>C#</td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Graphics"><b>Unity-Technologies/Graphics</b></a><br><sub>Unity Graphics - Including Scriptable Render Pipeline</sub></td>
-<td align="right"><b>3,043</b></td>
-<td align="right">883</td>
+<td align="right"><b>3,044</b></td>
+<td align="right">885</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/watson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watson/awesome-computer-history"><b>watson/awesome-computer-history</b></a><br><sub>An Awesome List of computer history videos, documentaries and related folklore</sub></td>
-<td align="right"><b>2,983</b></td>
+<td align="right"><b>2,986</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
@@ -368,8 +368,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/syv-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br><sub>Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s sing…</sub></td>
-<td align="right"><b>2,895</b></td>
-<td align="right">369</td>
+<td align="right"><b>2,897</b></td>
+<td align="right">368</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/BoatAttack"><b>Unity-Technologies/BoatAttack</b></a><br><sub>Demo Project using the Universal RP from Unity3D</sub></td>
-<td align="right"><b>2,812</b></td>
+<td align="right"><b>2,813</b></td>
 <td align="right">1,010</td>
 <td>C#</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/patchwork"><b>thomasp85/patchwork</b></a><br><sub>The Composer of ggplots</sub></td>
-<td align="right"><b>2,623</b></td>
+<td align="right"><b>2,624</b></td>
 <td align="right">169</td>
 <td>R</td>
 </tr>

@@ -5,7 +5,7 @@
 "country": {"code":"NA","name":"Namibia","slug":"namibia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":35,"terms":91,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":38,"terms":91,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1NTczMzgyNg==","name":"ebook","nameWithOwner":"dolotech/ebook","url":"https://github.com/dolotech/ebook","description":"学习资料","stars":2098,"forks":743,"primaryLanguage":"Vim Script","license":null,"createdAt":"2016-04-07T23:03:04Z","pushedAt":"2021-12-02T03:11:16Z","archived":false,"owner":{"login":"dolotech","name":"photo","type":"User","url":"https://github.com/dolotech","location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOL-7ZRg","name":"BossZhiPin_Job_Search","nameWithOwner":"longsizhuo/BossZhiPin_Job_Search","url":"https://github.com/longsizhuo/BossZhiPin_Job_Search","description":"BOSS直聘自动打招呼工具——自动过滤非相关岗位","stars":223,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-05-22T05:39:22Z","pushedAt":"2026-10-31T08:44:02Z","archived":false,"owner":{"login":"longsizhuo","name":"Siz Long","type":"User","url":"https://github.com/longsizhuo","location":"Aus","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-16"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNzMzMTU4Mjc=","name":"weather-app","nameWithOwner":"CaloloCosta/weather-app","url":"https://github.com/CaloloCosta/weather-app","description":"Weather app","stars":5,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-03-01T14:30:02Z","pushedAt":"2019-03-11T11:45:05Z","archived":false,"owner":{"login":"CaloloCosta","name":"Carlos da Costa","type":"User","url":"https://github.com/CaloloCosta","location":"Windhoek","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDONYqD5g","name":"vite-worker-wasm","nameWithOwner":"Eckhardt-D/vite-worker-wasm","url":"https://github.com/Eckhardt-D/vite-worker-wasm","description":"Vite, WebWorkers and Zig WebAssembly example","stars":5,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-12-04T05:08:19Z","pushedAt":"2024-12-04T05:10:11Z","archived":false,"owner":{"login":"Eckhardt-D","name":"Eckhardt Scheffer","type":"User","url":"https://github.com/Eckhardt-D","location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "5e5f9b163ed29258",
-"updatedAt": "2026-12-18T19:33:21.242Z",
+"contentHash": "73e089833e03d531",
+"updatedAt": "2026-12-18T22:24:55.880Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-18T19:33:21.242Z"
+"generatedAt": "2026-12-18T22:24:55.880Z"
 }

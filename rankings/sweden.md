@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sweden.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sweden.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 518</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,14 +494,14 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/marmelroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelroy/PhoneNumberKit"><b>marmelroy/PhoneNumberKit</b></a><br><sub>A Swift framework for parsing, formatting and validating international phone numbers. Inspired by Google&#39;s libphonenumb…</sub></td>
-<td align="right"><b>5,403</b></td>
+<td align="right"><b>5,405</b></td>
 <td align="right">848</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/johnste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnste/finicky"><b>johnste/finicky</b></a><br><sub>A macOS app for customizing which browser to start</sub></td>
-<td align="right"><b>5,376</b></td>
+<td align="right"><b>5,383</b></td>
 <td align="right">233</td>
 <td>TypeScript</td>
 </tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/mimir"><b>grafana/mimir</b></a><br><sub>Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.</sub></td>
-<td align="right"><b>5,316</b></td>
-<td align="right">897</td>
+<td align="right"><b>5,317</b></td>
+<td align="right">899</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/jendrikseipp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jendrikseipp/vulture"><b>jendrikseipp/vulture</b></a><br><sub>Find dead Python code</sub></td>
-<td align="right"><b>5,057</b></td>
+<td align="right"><b>5,059</b></td>
 <td align="right">235</td>
 <td>Python</td>
 </tr>
@@ -550,42 +550,42 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/spotify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spotify/docker-gc"><b>spotify/docker-gc</b></a> <sub>archived</sub><br><sub>INACTIVE: Docker garbage collection of containers and images</sub></td>
-<td align="right"><b>5,005</b></td>
+<td align="right"><b>5,004</b></td>
 <td align="right">428</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/capricorn86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/capricorn86/happy-dom"><b>capricorn86/happy-dom</b></a><br><sub>A JavaScript implementation of a web browser without its graphical user interface</sub></td>
-<td align="right"><b>4,800</b></td>
+<td align="right"><b>4,801</b></td>
 <td align="right">410</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/bjesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bjesus/pipet"><b>bjesus/pipet</b></a><br><sub>Swiss-army tool for scraping and extracting data from online assets, made for hackers</sub></td>
-<td align="right"><b>4,777</b></td>
-<td align="right">223</td>
+<td align="right"><b>4,779</b></td>
+<td align="right">224</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/EmilHernvall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmilHernvall/dnsguide"><b>EmilHernvall/dnsguide</b></a><br><sub>A guide to writing a DNS Server from scratch in Rust</sub></td>
-<td align="right"><b>4,712</b></td>
+<td align="right"><b>4,715</b></td>
 <td align="right">288</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/MultiMC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MultiMC/Launcher"><b>MultiMC/Launcher</b></a><br><sub>A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once</sub></td>
-<td align="right"><b>4,708</b></td>
+<td align="right"><b>4,707</b></td>
 <td align="right">1,050</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SteveLTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SteveLTN/https-portal"><b>SteveLTN/https-portal</b></a><br><sub>A fully automated HTTPS server powered by Nginx, Let&#39;s Encrypt and Docker.</sub></td>
-<td align="right"><b>4,682</b></td>
+<td align="right"><b>4,681</b></td>
 <td align="right">299</td>
 <td>Ruby</td>
 </tr>
@@ -606,14 +606,14 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/css"><b>hakimel/css</b></a><br><sub>Assorted CSS and UI experiments.</sub></td>
-<td align="right"><b>4,543</b></td>
+<td align="right"><b>4,544</b></td>
 <td align="right">989</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/MemProcFS"><b>ufrisk/MemProcFS</b></a><br><sub>MemProcFS is an easy and convenient way of analyzing physical memory via API or by viewing the physical memory as files…</sub></td>
-<td align="right"><b>4,453</b></td>
+<td align="right"><b>4,454</b></td>
 <td align="right">527</td>
 <td>C</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/ivanpaulovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanpaulovich/clean-architecture-manga"><b>ivanpaulovich/clean-architecture-manga</b></a><br><sub>:cyclone: Clean Architecture with .NET6, C#10 and React+Redux. Use cases as central organizing structure, completely te…</sub></td>
 <td align="right"><b>4,386</b></td>
-<td align="right">750</td>
+<td align="right">751</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/emilybache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilybache/GildedRose-Refactoring-Kata"><b>emilybache/GildedRose-Refactoring-Kata</b></a><br><sub>Starting code for the GildedRose Refactoring Kata in many programming languages.</sub></td>
-<td align="right"><b>4,340</b></td>
-<td align="right">6,203</td>
+<td align="right"><b>4,341</b></td>
+<td align="right">6,201</td>
 <td>XSLT</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/raiyanyahya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raiyanyahya/how-to-train-your-gpt"><b>raiyanyahya/how-to-train-your-gpt</b></a><br><sub>Build a modern LLM from scratch. Every line commented. Explained like we are five.</sub></td>
 <td align="right"><b>4,320</b></td>
-<td align="right">520</td>
+<td align="right">522</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -691,29 +691,29 @@
 <td align="right">96</td>
 <td><img src="https://github.com/xacrimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xacrimon/dashmap"><b>xacrimon/dashmap</b></a><br><sub>Blazing fast concurrent HashMap for Rust.</sub></td>
 <td align="right"><b>4,209</b></td>
-<td align="right">199</td>
+<td align="right">200</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/grananqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading"><b>grananqvist/Awesome-Quant-Machine-Learning-Trading</b></a><br><sub>Quant/Algorithm trading resources with an emphasis on Machine Learning</sub></td>
-<td align="right"><b>4,178</b></td>
-<td align="right">710</td>
+<td align="right"><b>4,180</b></td>
+<td align="right">713</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/alex-shpak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alex-shpak/hugo-book"><b>alex-shpak/hugo-book</b></a><br><sub>Hugo documentation theme as simple as plain book</sub></td>
+<td align="right"><b>4,118</b></td>
+<td align="right">1,303</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/happi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/happi/theBeamBook"><b>happi/theBeamBook</b></a><br><sub>A description of the Erlang Runtime System ERTS and the virtual Machine BEAM.</sub></td>
 <td align="right"><b>4,118</b></td>
 <td align="right">266</td>
 <td>Erlang</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/alex-shpak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alex-shpak/hugo-book"><b>alex-shpak/hugo-book</b></a><br><sub>Hugo documentation theme as simple as plain book</sub></td>
-<td align="right"><b>4,116</b></td>
-<td align="right">1,303</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">100</td>

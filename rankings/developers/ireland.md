@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/hmikihth"><img src="https://avatars.githubusercontent.com/u/79752640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmikihth"><b>Miklos Horvath</b></a><br><sub>&#64;hmikihth</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">243</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -438,23 +438,23 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/juarezpaf"><img src="https://avatars.githubusercontent.com/u/21221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juarezpaf"><b>Juarez Filho</b></a><br><sub>&#64;juarezpaf</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">10</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">86</td>
+<td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/jmcnamara"><img src="https://avatars.githubusercontent.com/u/94267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmcnamara"><b>John McNamara</b></a><br><sub>&#64;jmcnamara</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">30</td>
 <td><sub>Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">86</td>
-<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/soub4i"><img src="https://avatars.githubusercontent.com/u/11523791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soub4i"><b>Abderrahim SOUBAI-ELIDRISI</b></a><br><sub>&#64;soub4i</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">124</td>
 <td><sub>Dublin Ireland</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/rougeth"><img src="https://avatars.githubusercontent.com/u/431892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougeth"><b>Marco Rougeth</b></a><br><sub>&#64;rougeth</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">62</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -501,14 +501,14 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/ppamorim"><img src="https://avatars.githubusercontent.com/u/5521682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ppamorim"><b>Pedro Paulo Amorim</b></a><br><sub>&#64;ppamorim</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">366</td>
 <td><sub>Dublin - Ireland</sub></td>
 </tr>

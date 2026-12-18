@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/nguyenphutrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nguyenphutrong/quotio"><b>nguyenphutrong/quotio</b></a><br><sub>Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qw…</sub></td>
-<td align="right"><b>4,933</b></td>
+<td align="right"><b>4,936</b></td>
 <td align="right">336</td>
 <td>Rust</td>
 </tr>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-autopairs"><b>windwp/nvim-autopairs</b></a><br><sub>autopairs for neovim written in lua</sub></td>
-<td align="right"><b>4,116</b></td>
+<td align="right"><b>4,114</b></td>
 <td align="right">148</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/pnnbao97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pnnbao97/VieNeu-TTS"><b>pnnbao97/VieNeu-TTS</b></a><br><sub>Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản…</sub></td>
-<td align="right"><b>3,865</b></td>
-<td align="right">1,147</td>
+<td align="right"><b>3,881</b></td>
+<td align="right">1,151</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/duongductrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duongductrong/Snapzy"><b>duongductrong/Snapzy</b></a><br><sub>An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.</sub></td>
-<td align="right"><b>3,760</b></td>
+<td align="right"><b>3,769</b></td>
 <td align="right">225</td>
 <td>Swift</td>
 </tr>
@@ -180,48 +180,48 @@
 <td align="right">23</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/goclaw"><b>nextlevelbuilder/goclaw</b></a><br><sub>GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Depl…</sub></td>
 <td align="right"><b>3,741</b></td>
-<td align="right">1,113</td>
+<td align="right">1,112</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elaina69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elaina69/Yes-Steve-Model-Repo"><b>Elaina69/Yes-Steve-Model-Repo</b></a><br><sub>YSM models I collected from various sources, free to use. Please join YSM discord server if you have any question:</sub></td>
-<td align="right"><b>3,720</b></td>
+<td align="right"><b>3,726</b></td>
 <td align="right">395</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/tamnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamnd/kage"><b>tamnd/kage</b></a><br><sub>Shadow any website for offline viewing, with the JavaScript stripped out</sub></td>
-<td align="right"><b>3,579</b></td>
+<td align="right"><b>3,580</b></td>
 <td align="right">136</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/vietanhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietanhdev/anylabeling"><b>vietanhdev/anylabeling</b></a><br><sub>Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!!</sub></td>
-<td align="right"><b>3,544</b></td>
+<td align="right"><b>3,545</b></td>
 <td align="right">358</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/kotlin-footguns"><b>maxrave-dev/kotlin-footguns</b></a><br><sub>Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a pro…</sub></td>
-<td align="right"><b>3,438</b></td>
+<td align="right"><b>3,480</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/blockads-android"><b>pass-with-high-score/blockads-android</b></a><br><sub>Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.</sub></td>
-<td align="right"><b>3,072</b></td>
-<td align="right">196</td>
+<td align="right"><b>3,080</b></td>
+<td align="right">197</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/anonystick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anonystick/anonystick"><b>anonystick/anonystick</b></a><br><sub>FullStack</sub></td>
-<td align="right"><b>2,829</b></td>
+<td align="right"><b>2,830</b></td>
 <td align="right">864</td>
 <td>HTML</td>
 </tr>
@@ -744,7 +744,7 @@
 | C | 3 | █▍ | 11k | #12 <a href="https://github.com/hathach/tinyusb">hathach/tinyusb</a> |
 | HTML | 3 | █▍ | 5.7k | #29 <a href="https://github.com/anonystick/anonystick">anonystick/anonystick</a> |
 | PHP | 3 | █▍ | 4.6k | #51 <a href="https://github.com/anhskohbo/no-captcha">anhskohbo/no-captcha</a> |
-| Lua | 2 | ▉ | 6.3k | #20 <a href="https://github.com/windwp/nvim-autopairs">windwp/nvim-autopairs</a> |
+| Lua | 2 | ▉ | 6.2k | #20 <a href="https://github.com/windwp/nvim-autopairs">windwp/nvim-autopairs</a> |
 | Rust | 2 | ▉ | 5.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
 | Swift | 2 | ▉ | 4.8k | #22 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
 | Shell | 2 | ▉ | 2.9k | #49 <a href="https://github.com/tungbq/devops-basics">tungbq/devops-basics</a> |

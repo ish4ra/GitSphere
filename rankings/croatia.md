@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nibzard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibzard/awesome-agentic-patterns"><b>nibzard/awesome-agentic-patterns</b></a><br><sub>A curated catalogue of awesome agentic AI patterns</sub></td>
-<td align="right"><b>5,127</b></td>
-<td align="right">501</td>
+<td align="right"><b>5,129</b></td>
+<td align="right">502</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -61,13 +61,13 @@
 <td align="right">6</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/judge0"><b>judge0/judge0</b></a><br><sub>Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.</sub></td>
 <td align="right"><b>4,540</b></td>
-<td align="right">942</td>
+<td align="right">943</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_web3.0"><b>adrianhajdin/project&#95;web3.0</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Web 3.0 React Sol…</sub></td>
-<td align="right"><b>4,240</b></td>
+<td align="right"><b>4,241</b></td>
 <td align="right">1,173</td>
 <td>JavaScript</td>
 </tr>
@@ -82,20 +82,20 @@
 <td align="right">9</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_gpt3"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;gpt3</b></a><br><sub>Master the creation of Modern UX/UI Websites</sub></td>
 <td align="right"><b>3,844</b></td>
-<td align="right">865</td>
+<td align="right">864</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio"><b>adrianhajdin/portfolio</b></a><br><sub>Modern &amp; Minimal JS Mastery Portfolio</sub></td>
-<td align="right"><b>3,653</b></td>
+<td align="right"><b>3,652</b></td>
 <td align="right">786</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
-<td align="right"><b>3,578</b></td>
+<td align="right"><b>3,585</b></td>
 <td align="right">423</td>
 <td>HTML</td>
 </tr>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/banking"><b>adrianhajdin/banking</b></a><br><sub>Horizon is a modern banking platform for everyone.</sub></td>
-<td align="right"><b>3,245</b></td>
-<td align="right">1,012</td>
+<td align="right"><b>3,244</b></td>
+<td align="right">1,013</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/healthcare"><b>adrianhajdin/healthcare</b></a><br><sub>Build a healthcare platform that streamlines patient registration, appointment scheduling, and medical records, and lea…</sub></td>
-<td align="right"><b>2,710</b></td>
-<td align="right">764</td>
+<td align="right"><b>2,711</b></td>
+<td align="right">766</td>
 <td>TypeScript</td>
 </tr>
 <tr>

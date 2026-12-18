@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -825,7 +825,7 @@
 | 191 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **24** | 233 | <sub>Guatemala</sub> |
 | 192 | [Bayron Carranza](https://github.com/bcarranza) <sub>&#64;bcarranza</sub> | **24** | 103 | <sub>Guatemala</sub> |
 | 193 | [Ardany Jolón](https://github.com/Ardjlon) <sub>&#64;Ardjlon</sub> | **24** | 72 | <sub>Guatemala</sub> |
-| 194 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 50 | <sub>Guatemala</sub> |
+| 194 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 51 | <sub>Guatemala</sub> |
 | 195 | [kevin-Illu](https://github.com/Kevin-Illu) <sub>&#64;Kevin-Illu</sub> | **24** | 42 | <sub>Guatemala</sub> |
 | 196 | [Yasmin Elisa Monterroso](https://github.com/iiiasminx) <sub>&#64;iiiasminx</sub> | **24** | 27 | <sub>Guatemala</sub> |
 | 197 | [Jeferson Argueta](https://github.com/srjefers) <sub>&#64;srjefers</sub> | **24** | 22 | <sub>Guatemala</sub> |

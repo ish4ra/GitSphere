@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/oblac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oblac/jodd"><b>oblac/jodd</b></a><br><sub>Jodd! Lightweight. Java. Zero dependencies. Use what you like.</sub></td>
-<td align="right"><b>4,032</b></td>
+<td align="right"><b>4,031</b></td>
 <td align="right">710</td>
 <td>Java</td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,359</b></td>
+<td align="right"><b>3,360</b></td>
 <td align="right">86</td>
 <td>Rust</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/raylib-go"><b>gen2brain/raylib-go</b></a><br><sub>Go bindings for raylib, a simple and easy-to-use library to enjoy videogames programming.</sub></td>
-<td align="right"><b>2,587</b></td>
+<td align="right"><b>2,588</b></td>
 <td align="right">211</td>
 <td>C</td>
 </tr>

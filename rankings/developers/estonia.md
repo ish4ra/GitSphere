@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 480</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/trevorlasn"><img src="https://avatars.githubusercontent.com/u/11220736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevorlasn"><b>Trevor I. Lasn</b></a><br><sub>&#64;trevorlasn</sub></td>
 <td align="right"><b>440</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><sub>Tartu, Estonia</sub></td>
 </tr>
 <tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/shelajev"><img src="https://avatars.githubusercontent.com/u/426039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shelajev"><b>Oleg Šelajev</b></a><br><sub>&#64;shelajev</sub></td>
 <td align="right"><b>410</b></td>
-<td align="right">222</td>
+<td align="right">225</td>
 <td><sub>Tartu, Estonia</sub></td>
 </tr>
 <tr>
@@ -750,10 +750,10 @@
 | 116 | [Avamander](https://github.com/Avamander) <sub>&#64;Avamander</sub> | **87** | 53 | <sub>Estonia</sub> |
 | 117 | [Vladimir Ivanov](https://github.com/vvsevolodovich) <sub>&#64;vvsevolodovich</sub> | **86** | 47 | <sub>Tallinn, Estonia</sub> |
 | 118 | [Kaarel Moppel](https://github.com/kmoppel) <sub>&#64;kmoppel</sub> | **86** | 44 | <sub>Tallinn, Estonia</sub> |
-| 119 | [Mohammad-Reza Azizi](https://github.com/mrazizi) <sub>&#64;mrazizi</sub> | **84** | 42 | <sub>Estonia</sub> |
-| 120 | [Furkan](https://github.com/furknyavuz) <sub>&#64;furknyavuz</sub> | **84** | 23 | <sub>Tallinn / Estonia</sub> |
-| 121 | [Aleksandr Efremenkov](https://github.com/iamironz) <sub>&#64;iamironz</sub> | **84** | 20 | <sub>Tallinn, Estonia</sub> |
-| 122 | [Siim Raud](https://github.com/2ndalpha) <sub>&#64;2ndalpha</sub> | **83** | 2 | <sub>Tartu, Estonia</sub> |
+| 119 | [Furkan](https://github.com/furknyavuz) <sub>&#64;furknyavuz</sub> | **84** | 23 | <sub>Tallinn / Estonia</sub> |
+| 120 | [Aleksandr Efremenkov](https://github.com/iamironz) <sub>&#64;iamironz</sub> | **84** | 20 | <sub>Tallinn, Estonia</sub> |
+| 121 | [Siim Raud](https://github.com/2ndalpha) <sub>&#64;2ndalpha</sub> | **83** | 2 | <sub>Tartu, Estonia</sub> |
+| 122 | [Mohammad-Reza Azizi](https://github.com/mrazizi) <sub>&#64;mrazizi</sub> | **82** | 42 | <sub>Estonia</sub> |
 | 123 | [zhaoyiming0803](https://github.com/zhaoyiming0803) <sub>&#64;zhaoyiming0803</sub> | **82** | 21 | <sub>Estonia</sub> |
 | 124 | [Pius John](https://github.com/jbrainz) <sub>&#64;jbrainz</sub> | **81** | 68 | <sub>Estonia</sub> |
 | 125 | [YsnSTGL](https://github.com/yasinsutoglu) <sub>&#64;yasinsutoglu</sub> | **81** | 48 | <sub>Estonia</sub> |

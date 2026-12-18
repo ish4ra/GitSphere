@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 567</sub> | <a href="../contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
+| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 567</sub> | <a href="../contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟢 231</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -762,8 +762,8 @@
 | 128 | [letele](https://github.com/letele) <sub>&#64;letele</sub> | **1** | 13 | <sub>HaNelese, Maseru, Lesotho</sub> |
 | 129 | [Bafokeng Ramalitse](https://github.com/RAMALITSE) <sub>&#64;RAMALITSE</sub> | **1** | 13 | <sub>Lesotho Maseru</sub> |
 | 130 | [Refiloe Raselane](https://github.com/raselanerefiloe) <sub>&#64;raselanerefiloe</sub> | **1** | 13 | <sub>Maseru, Lesotho</sub> |
-| 131 | [Elliot](https://github.com/ElliotTweba) <sub>&#64;ElliotTweba</sub> | **1** | 12 | <sub>Lesotho</sub> |
-| 132 | [Thapelo Sekhonyana](https://github.com/AguelDawma) <sub>&#64;AguelDawma</sub> | **1** | 11 | <sub>Upper Thamae Maseru</sub> |
+| 131 | [Thapelo Sekhonyana](https://github.com/AguelDawma) <sub>&#64;AguelDawma</sub> | **1** | 12 | <sub>Upper Thamae Maseru</sub> |
+| 132 | [Elliot](https://github.com/ElliotTweba) <sub>&#64;ElliotTweba</sub> | **1** | 12 | <sub>Lesotho</sub> |
 | 133 | [Neo Limema](https://github.com/Hominox) <sub>&#64;Hominox</sub> | **1** | 11 | <sub>Lesotho</sub> |
 | 134 | [Tumisang Moremi](https://github.com/KenedyMoremi) <sub>&#64;KenedyMoremi</sub> | **1** | 10 | <sub>Maseru</sub> |
 | 135 | [Liteboho Moeketse](https://github.com/Litebo) <sub>&#64;Litebo</sub> | **1** | 10 | <sub>Maseru</sub> |

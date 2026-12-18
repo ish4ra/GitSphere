@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1339,16 +1339,16 @@
 | 689 | [Velithria](https://github.com/Velithria) <sub>&#64;Velithria</sub> | **1** | 10 | <sub>Mongolia</sub> |
 | 690 | [Tsend Altankhuyag](https://github.com/altanom) <sub>&#64;altanom</sub> | **1** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 691 | [UbuntuErka](https://github.com/erdenebold) <sub>&#64;erdenebold</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 692 | [munkhbat1](https://github.com/munkhbat1) <sub>&#64;munkhbat1</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 693 | [Nyam](https://github.com/nyamjantsan) <sub>&#64;nyamjantsan</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 694 | [NexNide](https://github.com/temvvlen1211) <sub>&#64;temvvlen1211</sub> | **1** | 9 | <sub>Mongolia/Ulaanbaator</sub> |
-| 695 | [Toby](https://github.com/tobeyortaku) <sub>&#64;tobeyortaku</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 696 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **1** | 9 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 697 | [Baagii](https://github.com/Baagiich) <sub>&#64;Baagiich</sub> | **1** | 8 | <sub>Ulaanbaatar Mongolia</sub> |
-| 698 | [Babi](https://github.com/BatbilegP) <sub>&#64;BatbilegP</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 699 | [Khatanbold Batzorig](https://github.com/BKhatnaa) <sub>&#64;BKhatnaa</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 700 | [Enkhtuvshin](https://github.com/Enkhtuvshin1) <sub>&#64;Enkhtuvshin1</sub> | **1** | 8 | <sub>Mongolia</sub> |
-| 701 | [GanaTuka](https://github.com/GanaTuka) <sub>&#64;GanaTuka</sub> | **1** | 8 | <sub>Mongolia</sub> |
+| 692 | [GanaTuka](https://github.com/GanaTuka) <sub>&#64;GanaTuka</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 693 | [munkhbat1](https://github.com/munkhbat1) <sub>&#64;munkhbat1</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 694 | [Nyam](https://github.com/nyamjantsan) <sub>&#64;nyamjantsan</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 695 | [NexNide](https://github.com/temvvlen1211) <sub>&#64;temvvlen1211</sub> | **1** | 9 | <sub>Mongolia/Ulaanbaator</sub> |
+| 696 | [Toby](https://github.com/tobeyortaku) <sub>&#64;tobeyortaku</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 697 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **1** | 9 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 698 | [Baagii](https://github.com/Baagiich) <sub>&#64;Baagiich</sub> | **1** | 8 | <sub>Ulaanbaatar Mongolia</sub> |
+| 699 | [Babi](https://github.com/BatbilegP) <sub>&#64;BatbilegP</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 700 | [Khatanbold Batzorig](https://github.com/BKhatnaa) <sub>&#64;BKhatnaa</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 701 | [Enkhtuvshin](https://github.com/Enkhtuvshin1) <sub>&#64;Enkhtuvshin1</sub> | **1** | 8 | <sub>Mongolia</sub> |
 | 702 | [Margad](https://github.com/Margadbt) <sub>&#64;Margadbt</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 703 | [miigaa80112519](https://github.com/miigaa80112519) <sub>&#64;miigaa80112519</sub> | **1** | 8 | <sub>ulaanbaatar mongolia</sub> |
 | 704 | [Namuun Bt](https://github.com/naomi-gitx) <sub>&#64;naomi-gitx</sub> | **1** | 8 | <sub>Mongolia</sub> |
@@ -1684,7 +1684,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,364 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 23 of 152 in round 1.
+- **Location discovery:** term 26 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

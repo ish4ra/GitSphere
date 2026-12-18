@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,9 +755,9 @@
 | 121 | [Taonga Nambela](https://github.com/Taonganambela) <sub>&#64;Taonganambela</sub> | **33** | 5 | <sub>Lusaka, Zambia</sub> |
 | 122 | [Chimwemwe Mkandawire](https://github.com/chimwemwe007) <sub>&#64;chimwemwe007</sub> | **32** | 81 | <sub>Zambia, Lusaka.</sub> |
 | 123 | [Kacha Mukabe](https://github.com/kachaMukabe) <sub>&#64;kachaMukabe</sub> | **32** | 42 | <sub>Lusaka, Zambia</sub> |
-| 124 | [Rabboni Kabongo](https://github.com/Popstizzy03) <sub>&#64;Popstizzy03</sub> | **32** | 16 | <sub>Lusaka - Zambia</sub> |
-| 125 | [Butler Shimaluwani](https://github.com/butlermuwo) <sub>&#64;butlermuwo</sub> | **31** | 82 | <sub>Lusaka, Zambia.</sub> |
-| 126 | [Aaron Mbuzi](https://github.com/AaronMbuzi) <sub>&#64;AaronMbuzi</sub> | **31** | 49 | <sub>Lusaka Zambia</sub> |
+| 124 | [Butler Shimaluwani](https://github.com/butlermuwo) <sub>&#64;butlermuwo</sub> | **31** | 82 | <sub>Lusaka, Zambia.</sub> |
+| 125 | [Aaron Mbuzi](https://github.com/AaronMbuzi) <sub>&#64;AaronMbuzi</sub> | **31** | 49 | <sub>Lusaka Zambia</sub> |
+| 126 | [Rabboni Kabongo](https://github.com/Popstizzy03) <sub>&#64;Popstizzy03</sub> | **31** | 16 | <sub>Lusaka - Zambia</sub> |
 | 127 | [Richard Nsama](https://github.com/kasonde) <sub>&#64;kasonde</sub> | **30** | 57 | <sub>Zambia</sub> |
 | 128 | [Tamara Siansanda](https://github.com/SiansandaTamara) <sub>&#64;SiansandaTamara</sub> | **30** | 34 | <sub>Lusaka , Zambia</sub> |
 | 129 | [Kwaleyela Musilizo Ikafa](https://github.com/Kwaleyela-Ikafa) <sub>&#64;Kwaleyela-Ikafa</sub> | **29** | 63 | <sub>Zambia, Western province, Mongu</sub> |
@@ -1677,7 +1677,7 @@
 | Lusaka-Zambia | 4 | ▏ | #165 <a href="https://github.com/IrakizaDevine">&#64;IrakizaDevine</a> |
 | Kabwe | 4 | ▏ | #229 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
 | Africa | 3 | ▏ | #101 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
-| Lusaka - Zambia | 3 | ▏ | #124 <a href="https://github.com/Popstizzy03">&#64;Popstizzy03</a> |
+| Lusaka - Zambia | 3 | ▏ | #126 <a href="https://github.com/Popstizzy03">&#64;Popstizzy03</a> |
 | Solwezi | 3 | ▏ | #428 <a href="https://github.com/DanielC34">&#64;DanielC34</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

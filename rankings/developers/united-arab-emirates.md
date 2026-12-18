@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/abdulkareemm"><img src="https://avatars.githubusercontent.com/u/44200332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulkareemm"><b>Abdulkareem seefUldeen</b></a><br><sub>&#64;abdulkareemm</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">35</td>
 <td><sub>Mirdif-Dubai,UAE</sub></td>
 </tr>
@@ -361,20 +361,20 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Omranic"><img src="https://avatars.githubusercontent.com/u/406705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omranic"><b>Abdelrahman Omran</b></a><br><sub>&#64;Omranic</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">12</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/morethanwords"><img src="https://avatars.githubusercontent.com/u/25210241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morethanwords"><b>Eduard Kuzmenko</b></a><br><sub>&#64;morethanwords</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">13</td>
 <td><sub>Dubai</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/divyanshub024"><img src="https://avatars.githubusercontent.com/u/16731434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divyanshub024"><b>Divyanshu Bhargava</b></a><br><sub>&#64;divyanshub024</sub></td>
+<td><a href="https://github.com/helloDivy"><img src="https://avatars.githubusercontent.com/u/16731434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helloDivy"><b>Divyanshu Bhargava</b></a><br><sub>&#64;helloDivy</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">49</td>
 <td><sub>Abu Dhabi, UAE</sub></td>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/waterplea"><img src="https://avatars.githubusercontent.com/u/11832552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waterplea"><b>Alex Inkin</b></a><br><sub>&#64;waterplea</sub></td>
 <td align="right"><b>419</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>

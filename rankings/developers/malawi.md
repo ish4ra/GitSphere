@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -856,7 +856,7 @@
 | 222 | [Alinafe Nene Chiwaya](https://github.com/NeneNafe) <sub>&#64;NeneNafe</sub> | **14** | 28 | <sub>Malawi</sub> |
 | 223 | [Benedict Zuze](https://github.com/BenedictZuze) <sub>&#64;BenedictZuze</sub> | **14** | 27 | <sub>Lilongwe, Malawi</sub> |
 | 224 | [M2K Dev](https://github.com/M2KDevelopments) <sub>&#64;M2KDevelopments</sub> | **14** | 26 | <sub>Malawi</sub> |
-| 225 | [LAWRENCE PHUKA CHIKAPA](https://github.com/lawreay) <sub>&#64;lawreay</sub> | **14** | 22 | <sub>Ntcheu Malawi</sub> |
+| 225 | [LAWRENCE PHUKA CHIKAPA](https://github.com/lawreay) <sub>&#64;lawreay</sub> | **14** | 23 | <sub>Ntcheu Malawi</sub> |
 | 226 | [Twareeq Hassan](https://github.com/twareeq) <sub>&#64;twareeq</sub> | **14** | 22 | <sub>Malawi</sub> |
 | 227 | [Gimyk](https://github.com/Gimyk) <sub>&#64;Gimyk</sub> | **14** | 18 | <sub>Malawi</sub> |
 | 228 | [Chikaonda Kondwani](https://github.com/KondwaniChikaonda) <sub>&#64;KondwaniChikaonda</sub> | **14** | 13 | <sub>University of Malawi, PO Box 28…</sub> |
@@ -1202,8 +1202,8 @@
 | 552 | [kondwani chiomba](https://github.com/ginty1) <sub>&#64;ginty1</sub> | **3** | 10 | <sub>Malawi Lilongwe</sub> |
 | 553 | [Mada](https://github.com/MadaGK) <sub>&#64;MadaGK</sub> | **3** | 10 | <sub>Blantyre, Malawi</sub> |
 | 554 | [William Soko](https://github.com/BingoohWilliams) <sub>&#64;BingoohWilliams</sub> | **3** | 9 | <sub>Malawi</sub> |
-| 555 | [Joshndeule](https://github.com/Joshndeule) <sub>&#64;Joshndeule</sub> | **3** | 8 | <sub>Lilongwe</sub> |
-| 556 | [Ace of Spade](https://github.com/N23-17) <sub>&#64;N23-17</sub> | **3** | 8 | <sub>Blantyre, Malawi</sub> |
+| 555 | [Ace of Spade](https://github.com/N23-17) <sub>&#64;N23-17</sub> | **3** | 9 | <sub>Blantyre, Malawi</sub> |
+| 556 | [Joshndeule](https://github.com/Joshndeule) <sub>&#64;Joshndeule</sub> | **3** | 8 | <sub>Lilongwe</sub> |
 | 557 | [Yankho Funsani](https://github.com/yankhofunsani) <sub>&#64;yankhofunsani</sub> | **3** | 8 | <sub>Malawi</sub> |
 | 558 | [Beaton Ndawa](https://github.com/beaton-ndawa) <sub>&#64;beaton-ndawa</sub> | **3** | 7 | <sub>Malawi</sub> |
 | 559 | [Gift Famous Moyo](https://github.com/Gift-Famous-Moyo) <sub>&#64;Gift-Famous-Moyo</sub> | **3** | 6 | <sub>Blantyre-Malawi</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,509 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 20 of 46 in round 1.
+- Organizations are excluded. 1,510 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 23 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

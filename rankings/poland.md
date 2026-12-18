@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -508,14 +508,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/cube2222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cube2222/octosql"><b>cube2222/octosql</b></a><br><sub>OctoSQL is a query tool that allows you to join, analyse and transform data from multiple databases and file formats us…</sub></td>
-<td align="right"><b>5,276</b></td>
+<td align="right"><b>5,275</b></td>
 <td align="right">213</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/niespodd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niespodd/browser-fingerprinting"><b>niespodd/browser-fingerprinting</b></a><br><sub>Analysis of Bot Protection systems with available countermeasures 🚿. How to defeat anti-bot system 👻 and get around b…</sub></td>
-<td align="right"><b>5,183</b></td>
+<td align="right"><b>5,187</b></td>
 <td align="right">275</td>
 <td>JavaScript</td>
 </tr>
@@ -529,21 +529,21 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/PiotrMachowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor"><b>PiotrMachowski/Xiaomi-cloud-tokens-extractor</b></a><br><sub>This tool retrieves tokens for all devices connected to Xiaomi cloud and encryption keys for BLE devices.</sub></td>
-<td align="right"><b>5,077</b></td>
+<td align="right"><b>5,083</b></td>
 <td align="right">465</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/coreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreui/coreui-free-react-admin-template"><b>coreui/coreui-free-react-admin-template</b></a><br><sub>Free React Admin &amp; Dashboard Template Built for AI-Assisted Development</sub></td>
-<td align="right"><b>4,977</b></td>
-<td align="right">2,545</td>
+<td align="right"><b>4,978</b></td>
+<td align="right">2,544</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/JohnSundell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnSundell/Publish"><b>JohnSundell/Publish</b></a><br><sub>A static site generator for Swift developers</sub></td>
-<td align="right"><b>4,968</b></td>
+<td align="right"><b>4,967</b></td>
 <td align="right">352</td>
 <td>Swift</td>
 </tr>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/aradzie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradzie/keybr.com"><b>aradzie/keybr.com</b></a><br><sub>The smartest way to learn touch typing and improve your typing speed.</sub></td>
-<td align="right"><b>4,913</b></td>
-<td align="right">502</td>
+<td align="right"><b>4,917</b></td>
+<td align="right">501</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/kdzwinel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kdzwinel/betwixt"><b>kdzwinel/betwixt</b></a><br><sub>:zap: Web Debugging Proxy based on Chrome DevTools Network panel.</sub></td>
-<td align="right"><b>4,548</b></td>
+<td align="right"><b>4,549</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/owu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owu/wsl-dashboard"><b>owu/wsl-dashboard</b></a><br><sub>A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL insta…</sub></td>
-<td align="right"><b>4,284</b></td>
+<td align="right"><b>4,285</b></td>
 <td align="right">202</td>
 <td>Rust</td>
 </tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/bblimke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bblimke/webmock"><b>bblimke/webmock</b></a><br><sub>Library for stubbing and setting expectations on HTTP requests in Ruby.</sub></td>
 <td align="right"><b>4,045</b></td>
-<td align="right">590</td>
+<td align="right">589</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -599,49 +599,49 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
-<td align="right"><b>3,978</b></td>
+<td align="right"><b>3,981</b></td>
 <td align="right">494</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
+<td align="right"><b>3,933</b></td>
+<td align="right">258</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/wojtekmaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojtekmaj/react-lifecycle-methods-diagram"><b>wojtekmaj/react-lifecycle-methods-diagram</b></a><br><sub>Interactive React Lifecycle Methods diagram.</sub></td>
 <td align="right"><b>3,930</b></td>
 <td align="right">327</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
-<td align="right"><b>3,929</b></td>
-<td align="right">258</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">86</td>
 <td><img src="https://github.com/the-moonwitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-moonwitch/Cozette"><b>the-moonwitch/Cozette</b></a><br><sub>A bitmap programming font optimized for coziness 💜</sub></td>
-<td align="right"><b>3,919</b></td>
+<td align="right"><b>3,921</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/notscuffed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notscuffed/repkg"><b>notscuffed/repkg</b></a><br><sub>Wallpaper engine PKG extractor/TEX to image converter</sub></td>
-<td align="right"><b>3,907</b></td>
+<td align="right"><b>3,909</b></td>
 <td align="right">308</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/fcambus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcambus/nginx-resources"><b>fcambus/nginx-resources</b></a><br><sub>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine</sub></td>
-<td align="right"><b>3,880</b></td>
+<td align="right"><b>3,881</b></td>
 <td align="right">328</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/htrace.sh"><b>trimstray/htrace.sh</b></a><br><sub>My simple Swiss Army knife for http/https troubleshooting and profiling.</sub></td>
-<td align="right"><b>3,866</b></td>
+<td align="right"><b>3,867</b></td>
 <td align="right">246</td>
 <td>Shell</td>
 </tr>
@@ -656,20 +656,20 @@
 <td align="right">91</td>
 <td><img src="https://github.com/kirillzyusko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirillzyusko/react-native-keyboard-controller"><b>kirillzyusko/react-native-keyboard-controller</b></a><br><sub>⌨️ Keyboard manager which works in identical way on both iOS and Android</sub></td>
 <td align="right"><b>3,771</b></td>
-<td align="right">238</td>
+<td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-screens"><b>software-mansion/react-native-screens</b></a><br><sub>Native navigation primitives for your React Native app.</sub></td>
 <td align="right"><b>3,764</b></td>
-<td align="right">834</td>
+<td align="right">836</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/oskardudycz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oskardudycz/EventSourcing.NetCore"><b>oskardudycz/EventSourcing.NetCore</b></a><br><sub>Examples and Tutorials of Event Sourcing in .NET</sub></td>
-<td align="right"><b>3,688</b></td>
+<td align="right"><b>3,689</b></td>
 <td align="right">545</td>
 <td>C#</td>
 </tr>
@@ -683,14 +683,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
-<td align="right"><b>3,675</b></td>
-<td align="right">477</td>
+<td align="right"><b>3,677</b></td>
+<td align="right">478</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/neuronetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neuronetio/gantt-schedule-timeline-calendar"><b>neuronetio/gantt-schedule-timeline-calendar</b></a><br><sub>Gantt Gantt Gantt Timeline Schedule Calendar &#91; javascript gantt, js gantt, projects gantt, timeline, scheduler, gantt t…</sub></td>
-<td align="right"><b>3,641</b></td>
+<td align="right"><b>3,642</b></td>
 <td align="right">385</td>
 <td>TypeScript</td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/veelenga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veelenga/awesome-crystal"><b>veelenga/awesome-crystal</b></a><br><sub>:gem: A collection of awesome Crystal libraries, tools, frameworks and software</sub></td>
+<td align="right"><b>3,578</b></td>
+<td align="right">332</td>
+<td>Crystal</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/wojciech-kulik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojciech-kulik/FlashSpace"><b>wojciech-kulik/FlashSpace</b></a><br><sub>FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡</sub></td>
 <td align="right"><b>3,578</b></td>
 <td align="right">67</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/veelenga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veelenga/awesome-crystal"><b>veelenga/awesome-crystal</b></a><br><sub>:gem: A collection of awesome Crystal libraries, tools, frameworks and software</sub></td>
-<td align="right"><b>3,577</b></td>
-<td align="right">332</td>
-<td>Crystal</td>
 </tr>
 </tbody>
 </table>
@@ -749,7 +749,7 @@
 | Dart | 1 | ▎ | 6.0k | #61 <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper">TheLastGimbus/GooglePhotosTakeoutHelper</a> |
 | Kotlin | 1 | ▎ | 6.0k | #63 <a href="https://github.com/dbacinski/Design-Patterns-In-Kotlin">dbacinski/Design-Patterns-In-Kotlin</a> |
 | Ruby | 1 | ▎ | 4.0k | #81 <a href="https://github.com/bblimke/webmock">bblimke/webmock</a> |
-| Crystal | 1 | ▎ | 3.6k | #100 <a href="https://github.com/veelenga/awesome-crystal">veelenga/awesome-crystal</a> |
+| Crystal | 1 | ▎ | 3.6k | #99 <a href="https://github.com/veelenga/awesome-crystal">veelenga/awesome-crystal</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,577 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,578 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

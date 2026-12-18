@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 531</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 540</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Tribler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tribler/tribler"><b>Tribler/tribler</b></a><br><sub>Privacy enhanced BitTorrent client with P2P content discovery</sub></td>
-<td align="right"><b>5,373</b></td>
+<td align="right"><b>5,375</b></td>
 <td align="right">477</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/NLnetLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NLnetLabs/unbound"><b>NLnetLabs/unbound</b></a><br><sub>Unbound is a validating, recursive, and caching DNS resolver.</sub></td>
-<td align="right"><b>5,168</b></td>
+<td align="right"><b>5,170</b></td>
 <td align="right">479</td>
 <td>C</td>
 </tr>
@@ -627,36 +627,36 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/bitsadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitsadmin/wesng"><b>bitsadmin/wesng</b></a><br><sub>Windows Exploit Suggester - Next Generation</sub></td>
-<td align="right"><b>5,005</b></td>
+<td align="right"><b>5,006</b></td>
 <td align="right">614</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/opnsense.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opnsense/core"><b>opnsense/core</b></a><br><sub>OPNsense GUI, API and systems backend</sub></td>
-<td align="right"><b>4,915</b></td>
+<td align="right"><b>4,920</b></td>
 <td align="right">1,054</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/M66B.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M66B/FairEmail"><b>M66B/FairEmail</b></a><br><sub>Fully featured, open source, privacy friendly email app for Android</sub></td>
-<td align="right"><b>4,891</b></td>
+<td align="right"><b>4,894</b></td>
 <td align="right">719</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/joe-shenouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-shenouda/awesome-cyber-skills"><b>joe-shenouda/awesome-cyber-skills</b></a><br><sub>Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security s…</sub></td>
-<td align="right"><b>4,863</b></td>
-<td align="right">570</td>
+<td align="right"><b>4,868</b></td>
+<td align="right">571</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/lucaslorentz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucaslorentz/caddy-docker-proxy"><b>lucaslorentz/caddy-docker-proxy</b></a><br><sub>Caddy as a reverse proxy for Docker</sub></td>
 <td align="right"><b>4,784</b></td>
-<td align="right">230</td>
+<td align="right">231</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/embedpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/embedpdf/embed-pdf-viewer"><b>embedpdf/embed-pdf-viewer</b></a><br><sub>A PDF viewer that seamlessly integrates with any JavaScript project</sub></td>
-<td align="right"><b>4,729</b></td>
+<td align="right"><b>4,731</b></td>
 <td align="right">349</td>
 <td>TypeScript</td>
 </tr>
@@ -677,20 +677,20 @@
 <td align="right">94</td>
 <td><img src="https://github.com/tomlooman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomlooman/ActionRoguelike"><b>tomlooman/ActionRoguelike</b></a><br><sub>Project Orion - Co-op Action Roguelike in Unreal Engine C++</sub></td>
 <td align="right"><b>4,694</b></td>
-<td align="right">832</td>
+<td align="right">833</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/JetBrains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JetBrains/koog"><b>JetBrains/koog</b></a><br><sub>Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents acros…</sub></td>
-<td align="right"><b>4,689</b></td>
-<td align="right">529</td>
+<td align="right"><b>4,691</b></td>
+<td align="right">531</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/pythonguis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonguis/pythonguis-examples"><b>pythonguis/pythonguis-examples</b></a><br><sub>Build desktop apps built with Python. Examples for PyQt6, PySide6, Flet, DearPyGUI, Kivy, NiceGUI, Streamlit, Tkinter,…</sub></td>
-<td align="right"><b>4,656</b></td>
+<td align="right"><b>4,657</b></td>
 <td align="right">1,124</td>
 <td>Python</td>
 </tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/trifectatechfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trifectatechfoundation/sudo-rs"><b>trifectatechfoundation/sudo-rs</b></a><br><sub>A safety oriented and memory safe implementation of sudo and su</sub></td>
-<td align="right"><b>4,534</b></td>
-<td align="right">198</td>
+<td align="right"><b>4,535</b></td>
+<td align="right">199</td>
 <td>Rust</td>
 </tr>
 <tr>

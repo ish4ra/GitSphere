@@ -741,10 +741,10 @@
 | 107 | [Abdoul-Nasser](https://github.com/abdoulNassr) <sub>&#64;abdoulNassr</sub> | **2** | 13 | <sub>Niamey-Niger</sub> |
 | 108 | [Mahamadou Aminou Abdou Illa](https://github.com/Mahamadou-Aminou) <sub>&#64;Mahamadou-Aminou</sub> | **2** | 13 | <sub>Niamey Niger</sub> |
 | 109 | [Abou Abdou Ismaïl](https://github.com/Ismiabou) <sub>&#64;Ismiabou</sub> | **2** | 12 | <sub>Niamey</sub> |
-| 110 | [Mamane I.](https://github.com/5mamane) <sub>&#64;5mamane</sub> | **2** | 8 | <sub>Niamey</sub> |
-| 111 | [Farida](https://github.com/faridabachir769-code) <sub>&#64;faridabachir769-code</sub> | **2** | 7 | <sub>Niamey/Niger</sub> |
-| 112 | [Mahamadou Ibrahim Chaibou](https://github.com/Mahamadou98) <sub>&#64;Mahamadou98</sub> | **2** | 7 | <sub>Niger</sub> |
-| 113 | [Ibrahim Aoudi Diallo Mahamadou](https://github.com/mohameddiallo-fullstack16) <sub>&#64;mohameddiallo-fullstack16</sub> | **2** | 7 | <sub>Niamey/Niger</sub> |
+| 110 | [Ibrahim Aoudi Diallo Mahamadou](https://github.com/mohameddiallo-fullstack16) <sub>&#64;mohameddiallo-fullstack16</sub> | **2** | 9 | <sub>Niamey/Niger</sub> |
+| 111 | [Mamane I.](https://github.com/5mamane) <sub>&#64;5mamane</sub> | **2** | 8 | <sub>Niamey</sub> |
+| 112 | [Farida](https://github.com/faridabachir769-code) <sub>&#64;faridabachir769-code</sub> | **2** | 7 | <sub>Niamey/Niger</sub> |
+| 113 | [Mahamadou Ibrahim Chaibou](https://github.com/Mahamadou98) <sub>&#64;Mahamadou98</sub> | **2** | 7 | <sub>Niger</sub> |
 | 114 | [saturn is hell.. 🪐](https://github.com/enfp7w6) <sub>&#64;enfp7w6</sub> | **2** | 5 | <sub>Say, Niger</sub> |
 | 115 | [ADM](https://github.com/ADMadamadamou) <sub>&#64;ADMadamadamou</sub> | **2** | 4 | <sub>Niamey</sub> |
 | 116 | [Fosba](https://github.com/Fosba) <sub>&#64;Fosba</sub> | **2** | 4 | <sub>niger</sub> |

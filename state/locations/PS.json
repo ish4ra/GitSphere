@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:07:27.499Z",
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 1,
-"active": {"term":"Palestine","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T19:15:02.113Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":156,"pages":126,"accounts":5099},
-"updatedAt": "2026-12-18T19:15:02.113Z"
+"stats": {"requests":162,"pages":132,"accounts":5330},
+"updatedAt": "2026-12-18T22:05:08.176Z"
 }

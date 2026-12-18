@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
+<td align="right"><b>4,754</b></td>
+<td align="right">768</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/advanced-css-course"><b>jonasschmedtmann/advanced-css-course</b></a><br><sub>Starter files, final projects and FAQ for my Advanced CSS course</sub></td>
 <td align="right"><b>4,728</b></td>
 <td align="right">5,174</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,726</b></td>
-<td align="right">761</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
-<td align="right"><b>4,536</b></td>
+<td align="right"><b>4,537</b></td>
 <td align="right">2,860</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/andrew--r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrew--r/channels"><b>andrew--r/channels</b></a><br><sub>📺 A collection of useful YouTube channels for javascript developers and web designers</sub></td>
-<td align="right"><b>4,480</b></td>
+<td align="right"><b>4,481</b></td>
 <td align="right">420</td>
 <td>—</td>
 </tr>
@@ -150,29 +150,29 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/arainho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arainho/awesome-api-security"><b>arainho/awesome-api-security</b></a> <sub>archived</sub><br><sub>A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefi…</sub></td>
+<td align="right"><b>3,870</b></td>
+<td align="right">664</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/chatgpt-telegram"><b>m1guelpf/chatgpt-telegram</b></a><br><sub>Run your own GPTChat Telegram bot, with a single command!</sub></td>
 <td align="right"><b>3,870</b></td>
 <td align="right">532</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/arainho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arainho/awesome-api-security"><b>arainho/awesome-api-security</b></a> <sub>archived</sub><br><sub>A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefi…</sub></td>
-<td align="right"><b>3,869</b></td>
-<td align="right">663</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ruipgil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruipgil/scraperjs"><b>ruipgil/scraperjs</b></a><br><sub>A complete and versatile web scraper.</sub></td>
-<td align="right"><b>3,711</b></td>
+<td align="right"><b>3,710</b></td>
 <td align="right">183</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/maciejhirsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejhirsz/logos"><b>maciejhirsz/logos</b></a><br><sub>Create ridiculously fast Lexers</sub></td>
-<td align="right"><b>3,608</b></td>
+<td align="right"><b>3,609</b></td>
 <td align="right">168</td>
 <td>Rust</td>
 </tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-node-bootcamp"><b>jonasschmedtmann/complete-node-bootcamp</b></a><br><sub>Starter files, final projects and FAQ for my Complete Node.js Bootcamp</sub></td>
 <td align="right"><b>3,579</b></td>
-<td align="right">3,855</td>
+<td align="right">3,854</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-force-graph"><b>vasturiano/react-force-graph</b></a><br><sub>React component for 2D, 3D, VR and AR force directed graphs</sub></td>
-<td align="right"><b>3,396</b></td>
+<td align="right"><b>3,398</b></td>
 <td align="right">356</td>
 <td>HTML</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/alixaxel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alixaxel/chrome-aws-lambda"><b>alixaxel/chrome-aws-lambda</b></a><br><sub>Chromium Binary for AWS Lambda and Google Cloud Functions</sub></td>
-<td align="right"><b>3,276</b></td>
+<td align="right"><b>3,275</b></td>
 <td align="right">291</td>
 <td>TypeScript</td>
 </tr>
@@ -249,15 +249,15 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/yasnippet"><b>joaotavora/yasnippet</b></a><br><sub>A template system for Emacs</sub></td>
-<td align="right"><b>2,973</b></td>
+<td align="right"><b>2,975</b></td>
 <td align="right">323</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
-<td align="right"><b>2,965</b></td>
-<td align="right">762</td>
+<td align="right"><b>2,967</b></td>
+<td align="right">763</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/repo-badges"><b>dwyl/repo-badges</b></a><br><sub>:star: Use repo badges (build passing, coverage, etc) in your readme/markdown file to signal code quality in a project.</sub></td>
-<td align="right"><b>2,925</b></td>
+<td align="right"><b>2,926</b></td>
 <td align="right">1,186</td>
 <td>HTML</td>
 </tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/gitscrum-core.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitscrum-core/laravel-gitscrum"><b>gitscrum-core/laravel-gitscrum</b></a><br><sub>GitScrum is a Project Management Tool, developed to help entrepreneurs, freelancers, managers, and teams Skyrocket thei…</sub></td>
 <td align="right"><b>2,904</b></td>
-<td align="right">704</td>
+<td align="right">703</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/kevinchappell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinchappell/formBuilder"><b>kevinchappell/formBuilder</b></a><br><sub>A jQuery plugin for drag and drop form creation</sub></td>
 <td align="right"><b>2,708</b></td>
-<td align="right">1,412</td>
+<td align="right">1,411</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -738,13 +738,13 @@
 | Python | 9 | ███▋ | 30k | #3 <a href="https://github.com/dwyl/english-words">dwyl/english-words</a> |
 | HTML | 8 | ███▎ | 27k | #7 <a href="https://github.com/vasturiano/3d-force-graph">vasturiano/3d-force-graph</a> |
 | PHP | 6 | ██▍ | 30k | #2 <a href="https://github.com/filp/whoops">filp/whoops</a> |
-| CSS | 5 | ██ | 12k | #13 <a href="https://github.com/jonasschmedtmann/advanced-css-course">jonasschmedtmann/advanced-css-course</a> |
+| CSS | 5 | ██ | 12k | #14 <a href="https://github.com/jonasschmedtmann/advanced-css-course">jonasschmedtmann/advanced-css-course</a> |
 | Emacs Lisp | 5 | ██ | 12k | #33 <a href="https://github.com/joaotavora/yasnippet">joaotavora/yasnippet</a> |
 | Go | 4 | █▋ | 13k | #8 <a href="https://github.com/filhodanuvem/gitql">filhodanuvem/gitql</a> |
 | Swift | 3 | █▎ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
 | Java | 3 | █▎ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
 | C# | 3 | █▎ | 4.9k | #74 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
-| Shell | 2 | ▊ | 6.7k | #14 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
+| Shell | 2 | ▊ | 6.7k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
 | Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |
 | Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
 | C | 2 | ▊ | 4.6k | #38 <a href="https://github.com/gdbinit/MachOView">gdbinit/MachOView</a> |

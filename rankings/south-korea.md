@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,8 +368,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/hahwul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hahwul/dalfox"><b>hahwul/dalfox</b></a><br><sub>🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.</sub></td>
-<td align="right"><b>5,479</b></td>
-<td align="right">598</td>
+<td align="right"><b>5,481</b></td>
+<td align="right">600</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -390,34 +390,34 @@
 <td align="right">53</td>
 <td><img src="https://github.com/hahwul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hahwul/WebHackersWeapons"><b>hahwul/WebHackersWeapons</b></a><br><sub>⚔️ Web Hacker&#39;s Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting</sub></td>
 <td align="right"><b>5,220</b></td>
-<td align="right">870</td>
+<td align="right">869</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/dsdanielpark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsdanielpark/Bard-API"><b>dsdanielpark/Bard-API</b></a> <sub>archived</sub><br><sub>The unofficial python package that returns response of Google Bard through cookie value.</sub></td>
-<td align="right"><b>5,150</b></td>
-<td align="right">483</td>
+<td align="right"><b>5,151</b></td>
+<td align="right">484</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/xvzc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xvzc/spoofdpi"><b>xvzc/spoofdpi</b></a><br><sub>Simple and fast anti-censorship tool written in Go</sub></td>
-<td align="right"><b>5,089</b></td>
+<td align="right"><b>5,088</b></td>
 <td align="right">332</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/going-doer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/going-doer/Paper2Code"><b>going-doer/Paper2Code</b></a><br><sub>Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning</sub></td>
-<td align="right"><b>5,060</b></td>
+<td align="right"><b>5,063</b></td>
 <td align="right">694</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/WooVictory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WooVictory/Ready-For-Tech-Interview"><b>WooVictory/Ready-For-Tech-Interview</b></a><br><sub>💻 신입 개발자로서 지식을 쌓기 위해 공부하는 공간 👨💻</sub></td>
-<td align="right"><b>4,977</b></td>
+<td align="right"><b>4,976</b></td>
 <td align="right">526</td>
 <td>—</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/aldegad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldegad/sprite-gen"><b>aldegad/sprite-gen</b></a><br><sub>Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extractio…</sub></td>
-<td align="right"><b>4,733</b></td>
+<td align="right"><b>4,743</b></td>
 <td align="right">495</td>
 <td>Python</td>
 </tr>
@@ -487,35 +487,35 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/edwardkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwardkim/rhwp"><b>edwardkim/rhwp</b></a><br><sub>아래한글 hwp viewer and editor by rust and wasm</sub></td>
-<td align="right"><b>4,244</b></td>
-<td align="right">841</td>
+<td align="right"><b>4,246</b></td>
+<td align="right">840</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/matt1398.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matt1398/claude-devtools"><b>matt1398/claude-devtools</b></a><br><sub>The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in…</sub></td>
-<td align="right"><b>4,078</b></td>
-<td align="right">317</td>
+<td align="right"><b>4,089</b></td>
+<td align="right">316</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/jinwchoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinwchoi/awesome-action-recognition"><b>jinwchoi/awesome-action-recognition</b></a><br><sub>A curated list of action recognition and related area resources</sub></td>
-<td align="right"><b>4,051</b></td>
+<td align="right"><b>4,052</b></td>
 <td align="right">720</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/lazycodex"><b>code-yeongyu/lazycodex</b></a><br><sub>The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion insi…</sub></td>
-<td align="right"><b>4,016</b></td>
+<td align="right"><b>4,018</b></td>
 <td align="right">259</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/buriburisuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buriburisuri/speech-to-text-wavenet"><b>buriburisuri/speech-to-text-wavenet</b></a><br><sub>Speech-to-Text-WaveNet : End-to-end sentence level English speech recognition based on DeepMind&#39;s WaveNet and tensorflow</sub></td>
-<td align="right"><b>4,007</b></td>
+<td align="right"><b>4,006</b></td>
 <td align="right">784</td>
 <td>Python</td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/abtop"><b>graykode/abtop</b></a><br><sub>Like htop, but for AI coding agents. Monitor Claude Code &amp; Codex CLI sessions, tokens, context window, rate limits, and…</sub></td>
-<td align="right"><b>3,916</b></td>
+<td align="right"><b>3,917</b></td>
 <td align="right">353</td>
 <td>Rust</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/orioncactus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orioncactus/pretendard"><b>orioncactus/pretendard</b></a><br><sub>어느 플랫폼에서든 사용할 수 있는 system-ui 대체 글꼴 &#124; A system-ui alternative font for all cross-platform</sub></td>
-<td align="right"><b>3,701</b></td>
+<td align="right"><b>3,703</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/ssut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssut/payload-dumper-go"><b>ssut/payload-dumper-go</b></a><br><sub>an android OTA payload dumper written in Go</sub></td>
 <td align="right"><b>3,682</b></td>
-<td align="right">301</td>
+<td align="right">302</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/awesome-devblog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awesome-devblog/awesome-devblog"><b>awesome-devblog/awesome-devblog</b></a><br><sub>어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).</sub></td>
-<td align="right"><b>3,583</b></td>
-<td align="right">739</td>
+<td align="right"><b>3,584</b></td>
+<td align="right">740</td>
 <td>—</td>
 </tr>
 <tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,351</b></td>
-<td align="right">586</td>
+<td align="right"><b>3,357</b></td>
+<td align="right">587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/OvenMediaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OvenMediaLabs/OvenMediaEngine"><b>OvenMediaLabs/OvenMediaEngine</b></a><br><sub>OvenMediaEngine (OME) is a Sub-Second Latency Live Streaming Server with Large-Scale and High-Definition. #WebRTC #LLHLS</sub></td>
-<td align="right"><b>3,319</b></td>
+<td align="right"><b>3,320</b></td>
 <td align="right">1,151</td>
 <td>C++</td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hyochan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyochan/react-native-iap"><b>hyochan/react-native-iap</b></a> <sub>archived</sub><br><sub>Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for Re…</sub></td>
-<td align="right"><b>3,216</b></td>
+<td align="right"><b>3,217</b></td>
 <td align="right">681</td>
 <td>TypeScript</td>
 </tr>
@@ -676,8 +676,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,184</b></td>
-<td align="right">463</td>
+<td align="right"><b>3,187</b></td>
+<td align="right">464</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,169</b></td>
+<td align="right"><b>3,172</b></td>
 <td align="right">235</td>
 <td>Kotlin</td>
 </tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,072</b></td>
+<td align="right"><b>3,073</b></td>
 <td align="right">172</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/qwopqwop200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qwopqwop200/GPTQ-for-LLaMa"><b>qwopqwop200/GPTQ-for-LLaMa</b></a><br><sub>4 bits quantization of LLaMA using GPTQ</sub></td>
-<td align="right"><b>3,069</b></td>
+<td align="right"><b>3,068</b></td>
 <td align="right">445</td>
 <td>Python</td>
 </tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,069 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,068 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
