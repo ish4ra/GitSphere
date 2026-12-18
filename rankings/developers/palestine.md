@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1614,8 +1614,8 @@
 | 956 | [khalid khader](https://github.com/KhalidKhader) <sub>&#64;KhalidKhader</sub> | **7** | 36 | <sub>Palestine - West Bank</sub> |
 | 957 | [Mohammed Alefrangy](https://github.com/mohammedAlefrangy) <sub>&#64;mohammedAlefrangy</sub> | **7** | 35 | <sub>Palestine - Gaza</sub> |
 | 958 | [Mohammad Abo Jazar](https://github.com/mohAnan-CS) <sub>&#64;mohAnan-CS</sub> | **7** | 35 | <sub>Palestine , Ramallah</sub> |
-| 959 | [Aya Abu Mtawea](https://github.com/ayaabumtawea12) <sub>&#64;ayaabumtawea12</sub> | **7** | 34 | <sub>Palestine, Tubas</sub> |
-| 960 | [Tala Safadi](https://github.com/Sfditala) <sub>&#64;Sfditala</sub> | **7** | 34 | <sub>Gaza, Palestine · Working remot…</sub> |
+| 959 | [Tala Safadi](https://github.com/Sfditala) <sub>&#64;Sfditala</sub> | **7** | 35 | <sub>Gaza, Palestine · Working remot…</sub> |
+| 960 | [Aya Abu Mtawea](https://github.com/ayaabumtawea12) <sub>&#64;ayaabumtawea12</sub> | **7** | 34 | <sub>Palestine, Tubas</sub> |
 | 961 | [Nidal Dahabra](https://github.com/nidaldh) <sub>&#64;nidaldh</sub> | **7** | 33 | <sub>Ramallah, Palestine</sub> |
 | 962 | [Fatima Salman](https://github.com/FatimaSalman) <sub>&#64;FatimaSalman</sub> | **7** | 32 | <sub>Palestine - Gaza</sub> |
 | 963 | [Amany MQ](https://github.com/amanymqr) <sub>&#64;amanymqr</sub> | **7** | 31 | <sub>Palestine/Gaza</sub> |

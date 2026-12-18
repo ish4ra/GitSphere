@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 476</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
-<td align="right"><b>1,559</b></td>
+<td align="right"><b>1,558</b></td>
 <td align="right">48</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/bittensorrider"><img src="https://avatars.githubusercontent.com/u/280573057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bittensorrider"><b>William Wei Ming</b></a><br><sub>&#64;bittensorrider</sub></td>
-<td align="right"><b>886</b></td>
-<td align="right">87</td>
+<td align="right"><b>893</b></td>
+<td align="right">88</td>
 <td><sub>Selangor, Malaysia</sub></td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sanikkenway"><img src="https://avatars.githubusercontent.com/u/5909692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanikkenway"><b>Nik Saiful Anuar</b></a><br><sub>&#64;sanikkenway</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>852</b></td>
 <td align="right">19</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -1084,11 +1084,11 @@
 | 442 | [Ivan](https://github.com/Ivanyong07) <sub>&#64;Ivanyong07</sub> | **49** | 18 | <sub>Malaysia</sub> |
 | 443 | [WanHirwanWanTalip](https://github.com/WanHirwanWanTalip) <sub>&#64;WanHirwanWanTalip</sub> | **49** | 6 | <sub>Sabah,malaysia</sub> |
 | 444 | [Hanif Ariffin](https://github.com/hbina) <sub>&#64;hbina</sub> | **48** | 108 | <sub>Malaysia</sub> |
-| 445 | [CHONG YOE YAT](https://github.com/cyysky) <sub>&#64;cyysky</sub> | **48** | 68 | <sub>Molek , Johor Bahru, Johor, Mal…</sub> |
-| 446 | [Hoh Shen Yien](https://github.com/HohShenYien) <sub>&#64;HohShenYien</sub> | **48** | 34 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 447 | [Martin Wilke](https://github.com/MiwiDots) <sub>&#64;MiwiDots</sub> | **48** | 21 | <sub>Malaysia</sub> |
-| 448 | [Hafiz Khairudin](https://github.com/hafizio) <sub>&#64;hafizio</sub> | **47** | 146 | <sub>Malaysia</sub> |
-| 449 | [PaanJoe](https://github.com/paanjoe) <sub>&#64;paanjoe</sub> | **47** | 89 | <sub>Malaysia</sub> |
+| 445 | [Hoh Shen Yien](https://github.com/HohShenYien) <sub>&#64;HohShenYien</sub> | **48** | 34 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 446 | [Martin Wilke](https://github.com/MiwiDots) <sub>&#64;MiwiDots</sub> | **48** | 21 | <sub>Malaysia</sub> |
+| 447 | [Hafiz Khairudin](https://github.com/hafizio) <sub>&#64;hafizio</sub> | **47** | 146 | <sub>Malaysia</sub> |
+| 448 | [PaanJoe](https://github.com/paanjoe) <sub>&#64;paanjoe</sub> | **47** | 89 | <sub>Malaysia</sub> |
+| 449 | [CHONG YOE YAT](https://github.com/cyysky) <sub>&#64;cyysky</sub> | **47** | 68 | <sub>Molek , Johor Bahru, Johor, Mal…</sub> |
 | 450 | [manfye](https://github.com/manfye) <sub>&#64;manfye</sub> | **47** | 44 | <sub>Malaysia</sub> |
 | 451 | [SirCoolMind](https://github.com/SirCoolMind) <sub>&#64;SirCoolMind</sub> | **47** | 40 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 452 | [Mohammad Saiful Islam](https://github.com/msisaifu) <sub>&#64;msisaifu</sub> | **47** | 36 | <sub>Kuala Lumpur, Malaysia</sub> |

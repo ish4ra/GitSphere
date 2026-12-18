@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -861,7 +861,7 @@
 | 227 | [Stas Beccev](https://github.com/markneh) <sub>&#64;markneh</sub> | **13** | 36 | <sub>Chishinau, Moldova</sub> |
 | 228 | [Vuzzy](https://github.com/VuzzyM) <sub>&#64;VuzzyM</sub> | **13** | 31 | <sub>Moldova</sub> |
 | 229 | [Pavel Bugaian](https://github.com/PavelBugaian) <sub>&#64;PavelBugaian</sub> | **13** | 29 | <sub>Chisinau, Moldova</sub> |
-| 230 | [Anton Zhuchkov](https://github.com/fireton) <sub>&#64;fireton</sub> | **13** | 25 | <sub>Chișinau, MOLDOVA</sub> |
+| 230 | [Anton Zhuchkov](https://github.com/fireton) <sub>&#64;fireton</sub> | **13** | 26 | <sub>Chișinau, MOLDOVA</sub> |
 | 231 | [Nico](https://github.com/NikSays) <sub>&#64;NikSays</sub> | **13** | 20 | <sub>Moldova</sub> |
 | 232 | [Iulian Crudu](https://github.com/IulianCrudu) <sub>&#64;IulianCrudu</sub> | **13** | 16 | <sub>Moldova</sub> |
 | 233 | [Ecaterina Sevciuc](https://github.com/kate8382) <sub>&#64;kate8382</sub> | **13** | 16 | <sub>Moldova</sub> |

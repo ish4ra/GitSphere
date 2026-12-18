@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira</sub></td>
-<td align="right"><b>1,257</b></td>
+<td align="right"><b>1,258</b></td>
 <td align="right">118</td>
 <td><sub>Monastir, Tunisia</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/nizar787"><img src="https://avatars.githubusercontent.com/u/94905403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nizar787"><b>Nizar Harb</b></a><br><sub>&#64;nizar787</sub></td>
-<td align="right"><b>1,216</b></td>
+<td align="right"><b>1,215</b></td>
 <td align="right">77</td>
 <td><sub>Tunis,Tunisia</sub></td>
 </tr>

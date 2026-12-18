@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/nWidart"><img src="https://avatars.githubusercontent.com/u/882397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nWidart"><b>Nicolas Widart</b></a><br><sub>&#64;nWidart</sub></td>
-<td align="right"><b>1,157</b></td>
-<td align="right">157</td>
+<td align="right"><b>1,161</b></td>
+<td align="right">158</td>
 <td><sub>Namur, Belgium</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/svlandeg"><img src="https://avatars.githubusercontent.com/u/8796347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svlandeg"><b>Sofie Van Landeghem</b></a><br><sub>&#64;svlandeg</sub></td>
-<td align="right"><b>1,006</b></td>
+<td align="right"><b>1,007</b></td>
 <td align="right">181</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1085,10 +1085,10 @@
 | 443 | [Helen](https://github.com/on-os) <sub>&#64;on-os</sub> | **101** | 4 | <sub>Brussels, Belgium</sub> |
 | 444 | [Hans Ott](https://github.com/hansott) <sub>&#64;hansott</sub> | **100** | 41 | <sub>Belgium</sub> |
 | 445 | [Gregory Boddin](https://github.com/gboddin) <sub>&#64;gboddin</sub> | **99** | 123 | <sub>Belgium</sub> |
-| 446 | [Johan Siebens](https://github.com/jsiebens) <sub>&#64;jsiebens</sub> | **99** | 96 | <sub>Belgium</sub> |
-| 447 | [Pieter Claerhout](https://github.com/pieterclaerhout) <sub>&#64;pieterclaerhout</sub> | **99** | 91 | <sub>Beernem, Belgium</sub> |
-| 448 | [Wouter Hennen](https://github.com/Wouter01) <sub>&#64;Wouter01</sub> | **99** | 39 | <sub>Belgium</sub> |
-| 449 | [Julien Lambé](https://github.com/jlambe) <sub>&#64;jlambe</sub> | **99** | 12 | <sub>Belgium</sub> |
+| 446 | [Pieter Claerhout](https://github.com/pieterclaerhout) <sub>&#64;pieterclaerhout</sub> | **99** | 91 | <sub>Beernem, Belgium</sub> |
+| 447 | [Wouter Hennen](https://github.com/Wouter01) <sub>&#64;Wouter01</sub> | **99** | 39 | <sub>Belgium</sub> |
+| 448 | [Julien Lambé](https://github.com/jlambe) <sub>&#64;jlambe</sub> | **99** | 12 | <sub>Belgium</sub> |
+| 449 | [Johan Siebens](https://github.com/jsiebens) <sub>&#64;jsiebens</sub> | **98** | 96 | <sub>Belgium</sub> |
 | 450 | [Hugo Herter](https://github.com/hoh) <sub>&#64;hoh</sub> | **98** | 90 | <sub>Belgium</sub> |
 | 451 | [Alexander Thomas](https://github.com/DrLex0) <sub>&#64;DrLex0</sub> | **98** | 75 | <sub>Belgium</sub> |
 | 452 | [Galois Field](https://github.com/GaloisField2718) <sub>&#64;GaloisField2718</sub> | **98** | 73 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,042 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,065 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

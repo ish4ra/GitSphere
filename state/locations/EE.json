@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:37791054"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Estonia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T16:32:54Z","2024-07-01T19:18:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:56Z","2022-02-08T16:32:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:55Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:50.050Z","stats":{"splits":31,"leaves":29,"pages":125}},
+"active": {"term":"Estonia","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T16:32:54Z","2024-07-01T19:18:22Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2017-04-27T11:01:56Z","2022-02-08T16:32:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:55Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:50.050Z","stats":{"splits":31,"leaves":29,"pages":131}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":156,"pages":125,"accounts":5149},
+"stats": {"requests":162,"pages":131,"accounts":5449},
 "updatedAt": "2026-11-22T22:03:50.050Z"
 }

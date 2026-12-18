@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1236,7 +1236,7 @@
 | 586 | [⁸Dessery kamate](https://github.com/kamatesh) <sub>&#64;kamatesh</sub> | **0** | 1 | <sub>Bamako</sub> |
 | 587 | [Tiger](https://github.com/KingBahba) <sub>&#64;KingBahba</sub> | **0** | 1 | <sub>Bamako</sub> |
 | 588 | [Mohamed](https://github.com/Koppzer92) <sub>&#64;Koppzer92</sub> | **0** | 1 | <sub>Bamako</sub> |
-| 589 | [lsamate](https://github.com/lsamate) <sub>&#64;lsamate</sub> | **0** | 1 | <sub>Bamako</sub> |
+| 589 | [Lamine SAMATE](https://github.com/lsamate) <sub>&#64;lsamate</sub> | **0** | 1 | <sub>Bamako</sub> |
 | 590 | [MalehaMogazouMaiga](https://github.com/MalehaMogazouMaiga) <sub>&#64;MalehaMogazouMaiga</sub> | **0** | 1 | <sub>BAMAKO MALI</sub> |
 | 591 | [Mali Developpeur](https://github.com/mali-developpeur) <sub>&#64;mali-developpeur</sub> | **0** | 1 | <sub>Bamako</sub> |
 | 592 | [MCW](https://github.com/mcwconsulting) <sub>&#64;mcwconsulting</sub> | **0** | 1 | <sub>Bamako Mali</sub> |

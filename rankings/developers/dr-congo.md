@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1650,12 +1650,12 @@
 | 992 | [Kevin Kena](https://github.com/ZeroK123) <sub>&#64;ZeroK123</sub> | **1** | 0 | <sub>DR Congo</sub> |
 | 993 | [Zigzotech](https://github.com/zigzotech) <sub>&#64;zigzotech</sub> | **1** | 0 | <sub>Drc</sub> |
 | 994 | [Pacifique BISIMWA MUGISHO](https://github.com/bmpacifique) <sub>&#64;bmpacifique</sub> | **0** | 87 | <sub>Democratic Republic of the Congo</sub> |
-| 995 | [Kevin MASSONGO](https://github.com/kevinmassongo) <sub>&#64;kevinmassongo</sub> | **0** | 69 | <sub>Kinshasa DRC</sub> |
-| 996 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
-| 997 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 41 | <sub>Kinshasa DRC</sub> |
-| 998 | [Luc Mwansa](https://github.com/lucdotdev) <sub>&#64;lucdotdev</sub> | **0** | 35 | <sub>lubumbashi, DR CONGO</sub> |
-| 999 | [Patrick kayemba](https://github.com/PATRICKKAYEMB) <sub>&#64;PATRICKKAYEMB</sub> | **0** | 35 | <sub>Lubumbashi, Democratic Republic…</sub> |
-| 1000 | [Roger Mushagalusa Biringanine](https://github.com/rogerTheophile2000) <sub>&#64;rogerTheophile2000</sub> | **0** | 35 | <sub>Goma, DRC</sub> |
+| 995 | [JOHN](https://github.com/weloLLDD) <sub>&#64;weloLLDD</sub> | **0** | 78 | <sub>KINSHASA/RDC</sub> |
+| 996 | [Kevin MASSONGO](https://github.com/kevinmassongo) <sub>&#64;kevinmassongo</sub> | **0** | 69 | <sub>Kinshasa DRC</sub> |
+| 997 | [Jonathan DONDA](https://github.com/Mabinlabs) <sub>&#64;Mabinlabs</sub> | **0** | 48 | <sub>Kinshasa</sub> |
+| 998 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **0** | 41 | <sub>Congo Kinshasa</sub> |
+| 999 | [Maurice Mumbere](https://github.com/MauriceMumbere) <sub>&#64;MauriceMumbere</sub> | **0** | 41 | <sub>Kinshasa DRC</sub> |
+| 1000 | [Luc Mwansa](https://github.com/lucdotdev) <sub>&#64;lucdotdev</sub> | **0** | 35 | <sub>lubumbashi, DR CONGO</sub> |
 
 </details>
 
@@ -1666,9 +1666,9 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Kinshasa | 461 | ████████ | #1 <a href="https://github.com/Mardo-k12">&#64;Mardo-k12</a> |
-| Goma | 53 | ▉ | #33 <a href="https://github.com/GedeonTS">&#64;GedeonTS</a> |
-| Lubumbashi | 51 | ▉ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
+| Kinshasa | 463 | ████████ | #1 <a href="https://github.com/Mardo-k12">&#64;Mardo-k12</a> |
+| Goma | 52 | ▉ | #33 <a href="https://github.com/GedeonTS">&#64;GedeonTS</a> |
+| Lubumbashi | 50 | ▉ | #4 <a href="https://github.com/yveskalume">&#64;yveskalume</a> |
 | Bukavu | 41 | ▊ | #16 <a href="https://github.com/marcellintacite">&#64;marcellintacite</a> |
 | République Démocratique du Congo | 25 | ▍ | #74 <a href="https://github.com/Mahi2">&#64;Mahi2</a> |
 | RD Congo | 22 | ▍ | #22 <a href="https://github.com/valamandar">&#64;valamandar</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,455 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,562 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

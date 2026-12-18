@@ -5,7 +5,7 @@
 "country": {"code":"GE","name":"Georgia","slug":"georgia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":190,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":25,"terms":166,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":190,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":25,"terms":166,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOO2m7cw","name":"databasus","nameWithOwner":"databasus/databasus","url":"https://github.com/databasus/databasus","description":"PostgreSQL backup tool with Point-In-Time-Recovery and restore verification","stars":9454,"forks":633,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-06-05T13:10:03Z","pushedAt":"2026-12-15T21:06:40Z","archived":false,"owner":{"login":"databasus","name":"Databasus","type":"User","url":"https://github.com/databasus","location":"Tbilisi, Georgin","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDIxNDU0MA==","name":"sinopia","nameWithOwner":"rlidwka/sinopia","url":"https://github.com/rlidwka/sinopia","description":"Private npm repository server","stars":5465,"forks":627,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-05-22T07:41:29Z","pushedAt":"2024-02-25T06:23:49Z","archived":false,"owner":{"login":"rlidwka","name":"Alex Kocharin","type":"User","url":"https://github.com/rlidwka","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMTIzNjY0MjU=","name":"yii2-ecommerce-website","nameWithOwner":"thecodeholic/yii2-ecommerce-website","url":"https://github.com/thecodeholic/yii2-ecommerce-website","description":"E-commerce website with admin panel build on Yii2 framework","stars":193,"forks":55,"primaryLanguage":"PHP","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2020-11-12T18:45:51Z","pushedAt":"2021-06-29T02:20:45Z","archived":false,"owner":{"login":"thecodeholic","name":"TheCodeholic","type":"User","url":"https://github.com/thecodeholic","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-16"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk5OTk3MTIzMQ==","name":"Python-Synopsis","nameWithOwner":"entGriff/Python-Synopsis","url":"https://github.com/entGriff/Python-Synopsis","description":"Python Study Guide","stars":190,"forks":13,"primaryLanguage":"HTML","license":null,"createdAt":"2017-08-10T22:59:26Z","pushedAt":"2023-01-16T15:42:51Z","archived":false,"owner":{"login":"entGriff","name":"Goga Patarkatsishvili","type":"User","url":"https://github.com/entGriff","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "dade63b730a3b291",
-"updatedAt": "2026-12-18T18:54:46.858Z",
+"contentHash": "7ca1600f47d997de",
+"updatedAt": "2026-12-18T20:58:37.139Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T18:54:46.858Z"
+"generatedAt": "2026-12-18T20:58:37.139Z"
 }

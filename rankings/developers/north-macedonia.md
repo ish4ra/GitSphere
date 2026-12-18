@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -982,7 +982,7 @@
 | 340 | [Stefan](https://github.com/stefantrajanov) <sub>&#64;stefantrajanov</sub> | **9** | 18 | <sub>Skopje, Macedonia</sub> |
 | 341 | [SwiftM](https://github.com/swiftmg0d) <sub>&#64;swiftmg0d</sub> | **9** | 18 | <sub>Macedonia</sub> |
 | 342 | [Veronika Gjoreva](https://github.com/vgjoreva) <sub>&#64;vgjoreva</sub> | **9** | 17 | <sub>Shtip, Macedonia</sub> |
-| 343 | [Damjan Zimbakov](https://github.com/zimbakovtech) <sub>&#64;zimbakovtech</sub> | **9** | 16 | <sub>Macedonia</sub> |
+| 343 | [Damjan Zimbakov](https://github.com/zimbakovtech) <sub>&#64;zimbakovtech</sub> | **9** | 17 | <sub>Macedonia</sub> |
 | 344 | [MartinStamenkovski](https://github.com/MartinStamenkovski) <sub>&#64;MartinStamenkovski</sub> | **9** | 15 | <sub>Macedonia</sub> |
 | 345 | [Mihail](https://github.com/mihail-trajkovski) <sub>&#64;mihail-trajkovski</sub> | **9** | 13 | <sub>Bitola, North Macedonia</sub> |
 | 346 | [Goran Stojanoski](https://github.com/VercinGor) <sub>&#64;VercinGor</sub> | **9** | 12 | <sub>Skopje, Macedonia</sub> |

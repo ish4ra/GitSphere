@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugovk"><b>Hugo van Kemenade</b></a><br><sub>&#64;hugovk</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,228</b></td>
 <td align="right">1,423</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/unitycoder"><img src="https://avatars.githubusercontent.com/u/5438317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unitycoder"><b>mika</b></a><br><sub>&#64;unitycoder</sub></td>
 <td align="right"><b>1,015</b></td>
-<td align="right">4,889</td>
+<td align="right">4,891</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -220,22 +220,22 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
+<td align="right"><b>995</b></td>
+<td align="right">8</td>
+<td><sub>Finland</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/mavi888"><img src="https://avatars.githubusercontent.com/u/7993283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavi888"><b>Mavi</b></a><br><sub>&#64;mavi888</sub></td>
 <td align="right"><b>994</b></td>
 <td align="right">191</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
-<td align="right"><b>991</b></td>
-<td align="right">8</td>
-<td><sub>Finland</sub></td>
-</tr>
-<tr>
 <td align="right">31</td>
 <td><a href="https://github.com/wesenbergg"><img src="https://avatars.githubusercontent.com/u/42120838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesenbergg"><b>Boriss Jerjomkin</b></a><br><sub>&#64;wesenbergg</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">72</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/berkerpeksag"><img src="https://avatars.githubusercontent.com/u/26338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berkerpeksag"><b>Berker Peksag</b></a><br><sub>&#64;berkerpeksag</sub></td>
 <td align="right"><b>954</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/jeffhammond"><img src="https://avatars.githubusercontent.com/u/406118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffhammond"><b>Jeff Hammond</b></a><br><sub>&#64;jeffhammond</sub></td>
-<td align="right"><b>857</b></td>
+<td align="right"><b>858</b></td>
 <td align="right">165</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,070 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,091 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

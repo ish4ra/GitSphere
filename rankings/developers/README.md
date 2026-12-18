@@ -77,14 +77,14 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 444 | 7.1k | <sub>&#64;Shipow · 899</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 723</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟡 1,000 | 5.7k | <sub>&#64;sealsoro · 436</sub> |
-| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.0k | <sub>&#64;Langageneo · 398</sub> |
+| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.0k | <sub>&#64;Langageneo · 397</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟡 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟡 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 228</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 388 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 824 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
 | 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 681 | 3.3k | <sub>&#64;JovinMtl · 365</sub> |
-| 34 | 🇳🇪 [Niger](./niger.md) | 🟢 527 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
+| 34 | 🇳🇪 [Niger](./niger.md) | 🟢 526 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟡 1,000 | 2.9k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟡 1,000 | 2.7k | <sub>&#64;Fuzzworth · 241</sub> |
 | 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 1,000 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
@@ -130,7 +130,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟡 1,000 | 112k | <sub>&#64;AhmadHassan-BTed · 11k</sub> |
 | 12 | 🇭🇰 [Hong Kong](./hong-kong.md) | 🟡 1,000 | 100k | <sub>&#64;tiann · 10k</sub> |
 | 13 | 🇻🇳 [Vietnam](./vietnam.md) | 🟡 1,000 | 93k | <sub>&#64;trinhminhtriet · 7.5k</sub> |
-| 14 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟡 1,000 | 89k | <sub>&#64;techwithtim · 25k</sub> |
+| 14 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟡 1,000 | 90k | <sub>&#64;techwithtim · 25k</sub> |
 | 15 | 🇳🇵 [Nepal](./nepal.md) | 🟡 1,000 | 88k | <sub>&#64;OracleBrain · 16k</sub> |
 | 16 | 🇮🇱 [Israel](./israel.md) | 🟡 1,000 | 68k | <sub>&#64;goldbergyoni · 4.9k</sub> |
 | 17 | 🇵🇭 [Philippines](./philippines.md) | 🟡 1,000 | 63k | <sub>&#64;zshaian · 5.3k</sub> |
@@ -208,7 +208,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 31 | 🇸🇰 [Slovakia](./slovakia.md) | 🟡 1,000 | 22k | <sub>&#64;tibbi · 1.4k</sub> |
 | 32 | 🇱🇹 [Lithuania](./lithuania.md) | 🟡 1,000 | 21k | <sub>&#64;PovilasKorop · 2.8k</sub> |
 | 33 | 🇦🇱 [Albania](./albania.md) | 🟡 1,000 | 16k | <sub>&#64;vasilirigels · 3.8k</sub> |
-| 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 860</sub> |
+| 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
 | 35 | 🇲🇹 [Malta](./malta.md) | 🟡 1,000 | 15k | <sub>&#64;ripienaar · 4.1k</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟡 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
@@ -216,7 +216,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 9.5k | <sub>&#64;marjanovicbrane · 970</sub> |
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟡 1,000 | 7.6k | <sub>&#64;therustmonk · 797</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 498 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
-| 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 364 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |
+| 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 365 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |
 | 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 296 | 3.4k | <sub>&#64;digitalbuddha · 791</sub> |
 | 44 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 288 | 1.4k | <sub>&#64;mrmotchy · 334</sub> |
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 272 | 1.3k | <sub>&#64;miohtama · 572</sub> |

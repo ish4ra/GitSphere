@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/mriscoc"><img src="https://avatars.githubusercontent.com/u/2745567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mriscoc"><b>Miguel Risco-Castillo</b></a><br><sub>&#64;mriscoc</sub></td>
+<td align="right"><b>1,186</b></td>
+<td align="right">83</td>
+<td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/mabelolivera10"><img src="https://avatars.githubusercontent.com/u/131488004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabelolivera10"><b>MABEL QUISPE OLIVERA</b></a><br><sub>&#64;mabelolivera10</sub></td>
 <td align="right"><b>1,185</b></td>
 <td align="right">88</td>
 <td><sub>LIMA, PERU</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/mriscoc"><img src="https://avatars.githubusercontent.com/u/2745567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mriscoc"><b>Miguel Risco-Castillo</b></a><br><sub>&#64;mriscoc</sub></td>
-<td align="right"><b>1,185</b></td>
-<td align="right">83</td>
-<td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaderytm"><b>Jade</b></a><br><sub>&#64;jaderytm</sub></td>
-<td align="right"><b>1,164</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">62</td>
 <td><sub>Lima</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/escueladigital"><img src="https://avatars.githubusercontent.com/u/10574326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/escueladigital"><b>EDteam</b></a><br><sub>&#64;escueladigital</sub></td>
-<td align="right"><b>1,013</b></td>
+<td align="right"><b>1,014</b></td>
 <td align="right">18</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>

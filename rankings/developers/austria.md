@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1264,12 +1264,12 @@
 | 614 | [fabianschenk](https://github.com/fabianschenk) <sub>&#64;fabianschenk</sub> | **86** | 5 | <sub>Graz</sub> |
 | 615 | [Joachim Leonfellner](https://github.com/nor0x) <sub>&#64;nor0x</sub> | **85** | 111 | <sub>Vienna, Austria, Europe, Planet…</sub> |
 | 616 | [Andreas Monitzer](https://github.com/anlumo) <sub>&#64;anlumo</sub> | **85** | 100 | <sub>Vienna, AT</sub> |
-| 617 | [Thomas Fritz](https://github.com/thomasfr) <sub>&#64;thomasfr</sub> | **85** | 61 | <sub>Austria, Vienna</sub> |
-| 618 | [Matthias Alphart](https://github.com/farmio) <sub>&#64;farmio</sub> | **85** | 34 | <sub>Austria</sub> |
-| 619 | [io:nathan](https://github.com/thalerjonathan) <sub>&#64;thalerjonathan</sub> | **85** | 25 | <sub>Austria, Vorarlberg, Hohenems</sub> |
-| 620 | [llchrisll](https://github.com/llchrisll) <sub>&#64;llchrisll</sub> | **85** | 6 | <sub>Austria</sub> |
-| 621 | [Brigitte Jellinek](https://github.com/bjelline) <sub>&#64;bjelline</sub> | **84** | 113 | <sub>Austria</sub> |
-| 622 | [Manuel Maly](https://github.com/manmal) <sub>&#64;manmal</sub> | **84** | 102 | <sub>Austria</sub> |
+| 617 | [Matthias Alphart](https://github.com/farmio) <sub>&#64;farmio</sub> | **85** | 34 | <sub>Austria</sub> |
+| 618 | [io:nathan](https://github.com/thalerjonathan) <sub>&#64;thalerjonathan</sub> | **85** | 25 | <sub>Austria, Vorarlberg, Hohenems</sub> |
+| 619 | [llchrisll](https://github.com/llchrisll) <sub>&#64;llchrisll</sub> | **85** | 6 | <sub>Austria</sub> |
+| 620 | [Brigitte Jellinek](https://github.com/bjelline) <sub>&#64;bjelline</sub> | **84** | 113 | <sub>Austria</sub> |
+| 621 | [Manuel Maly](https://github.com/manmal) <sub>&#64;manmal</sub> | **84** | 102 | <sub>Austria</sub> |
+| 622 | [Thomas Fritz](https://github.com/thomasfr) <sub>&#64;thomasfr</sub> | **84** | 61 | <sub>Austria, Vienna</sub> |
 | 623 | [Dimitrij Klesev](https://github.com/dklesev) <sub>&#64;dklesev</sub> | **84** | 48 | <sub>Vienna, Austria</sub> |
 | 624 | [Anna Völkl](https://github.com/avoelkl) <sub>&#64;avoelkl</sub> | **84** | 41 | <sub>Austria</sub> |
 | 625 | [Jay Linski](https://github.com/jaylinski) <sub>&#64;jaylinski</sub> | **84** | 35 | <sub>Austria</sub> |

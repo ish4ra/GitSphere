@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1319,10 +1319,10 @@
 | 669 | [tayzarkyaw](https://github.com/tayzarkyaw) <sub>&#64;tayzarkyaw</sub> | **7** | 44 | <sub>Myanmar</sub> |
 | 670 | [Oak Soe Htoo Aung](https://github.com/CryoMilo) <sub>&#64;CryoMilo</sub> | **7** | 42 | <sub>Yangon, Myanmar</sub> |
 | 671 | [Dolores](https://github.com/DoloresAx) <sub>&#64;DoloresAx</sub> | **7** | 35 | <sub>Yangon, Myanmar</sub> |
-| 672 | [Hein Zaw Aung](https://github.com/heinzawaung-hack) <sub>&#64;heinzawaung-hack</sub> | **7** | 34 | <sub>MayMyo,Myanmar(Burma)</sub> |
-| 673 | [Kyaw Zin Htet](https://github.com/kyawe1) <sub>&#64;kyawe1</sub> | **7** | 34 | <sub>Myanmar</sub> |
-| 674 | [Maung Shine](https://github.com/maungshine) <sub>&#64;maungshine</sub> | **7** | 34 | <sub>Myanmar</sub> |
-| 675 | [zawmyohtet215](https://github.com/zawmyohtet215) <sub>&#64;zawmyohtet215</sub> | **7** | 34 | <sub>Myanmar</sub> |
+| 672 | [zawmyohtet215](https://github.com/zawmyohtet215) <sub>&#64;zawmyohtet215</sub> | **7** | 35 | <sub>Myanmar</sub> |
+| 673 | [Hein Zaw Aung](https://github.com/heinzawaung-hack) <sub>&#64;heinzawaung-hack</sub> | **7** | 34 | <sub>MayMyo,Myanmar(Burma)</sub> |
+| 674 | [Kyaw Zin Htet](https://github.com/kyawe1) <sub>&#64;kyawe1</sub> | **7** | 34 | <sub>Myanmar</sub> |
+| 675 | [Maung Shine](https://github.com/maungshine) <sub>&#64;maungshine</sub> | **7** | 34 | <sub>Myanmar</sub> |
 | 676 | [Aung Phone Khant](https://github.com/Morris-Zin) <sub>&#64;Morris-Zin</sub> | **7** | 33 | <sub>Mandalay, Myanmar</sub> |
 | 677 | [Sai.Hein](https://github.com/R-World007) <sub>&#64;R-World007</sub> | **7** | 32 | <sub>Myanmar</sub> |
 | 678 | [NayAungLin910](https://github.com/NayAungLin910) <sub>&#64;NayAungLin910</sub> | **7** | 31 | <sub>Yangon, Myanmar</sub> |

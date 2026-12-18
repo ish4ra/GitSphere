@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/mig1023"><img src="https://avatars.githubusercontent.com/u/45512128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig1023"><b>mig1023</b></a><br><sub>&#64;mig1023</sub></td>
-<td align="right"><b>1,517</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">20</td>
 <td><sub>Moscow</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/PHPTCloud"><img src="https://avatars.githubusercontent.com/u/63997331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PHPTCloud"><b>Yudov Alexei</b></a><br><sub>&#64;PHPTCloud</sub></td>
-<td align="right"><b>1,339</b></td>
-<td align="right">7</td>
-<td><sub>Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/Dmitriy-Vas"><img src="https://avatars.githubusercontent.com/u/48634525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmitriy-Vas"><b>Dmitriy</b></a><br><sub>&#64;Dmitriy-Vas</sub></td>
 <td align="right"><b>1,338</b></td>
 <td align="right">23</td>
 <td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/PHPTCloud"><img src="https://avatars.githubusercontent.com/u/63997331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PHPTCloud"><b>Yudov Alexei</b></a><br><sub>&#64;PHPTCloud</sub></td>
+<td align="right"><b>1,338</b></td>
+<td align="right">7</td>
+<td><sub>Moscow</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sega757"><b>Sega</b></a><br><sub>&#64;Sega757</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,188</b></td>
 <td align="right">31</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/RomanK2311"><img src="https://avatars.githubusercontent.com/u/134511491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanK2311"><b>Roman Kunshin</b></a><br><sub>&#64;RomanK2311</sub></td>
-<td align="right"><b>1,067</b></td>
+<td align="right"><b>1,068</b></td>
 <td align="right">2,994</td>
 <td><sub>Russian Federation, Republic of Udmurtia</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1t1sCooL"><b>Mikhail Alabugin</b></a><br><sub>&#64;1t1sCooL</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">178</td>
 <td><sub>Moscow</sub></td>
 </tr>

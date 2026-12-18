@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tibbi"><img src="https://avatars.githubusercontent.com/u/528931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibbi"><b>Tibor Kaputa</b></a><br><sub>&#64;tibbi</sub></td>
-<td align="right"><b>1,385</b></td>
+<td align="right"><b>1,386</b></td>
 <td align="right">25</td>
 <td><sub>Jasov, Slovakia</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/mauron85"><img src="https://avatars.githubusercontent.com/u/359450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauron85"><b>Marián Hello</b></a><br><sub>&#64;mauron85</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">104</td>
 <td><sub>Slovakia</sub></td>
 </tr>

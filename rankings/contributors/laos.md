@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 252</sub> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 254</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>252</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>254</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–252
+### Ranks 101–254
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1082,18 +1082,20 @@
 | 246 | [Bobo Bouahom](https://github.com/bouahth2018) <sub>&#64;bouahth2018</sub> | **1** | 0 | 0 | 0 | 0 |
 | 247 | [ClashDarZar](https://github.com/ClashDarzar) <sub>&#64;ClashDarzar</sub> | **1** | 0 | 0 | 0 | 0 |
 | 248 | [keo](https://github.com/keo12) <sub>&#64;keo12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 249 | [Xaykham INTHAVONG](https://github.com/xaykham) <sub>&#64;xaykham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 250 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 249 | [MTonz-2](https://github.com/MTonz-2) <sub>&#64;MTonz-2</sub> | **1** | 0 | 0 | 0 | 0 |
+| 250 | [Broken](https://github.com/pheangphxnwili445-code) <sub>&#64;pheangphxnwili445-code</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–252</b></summary>
+<summary><b>Ranks 251–254</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
-| 252 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 251 | [Xaykham INTHAVONG](https://github.com/xaykham) <sub>&#64;xaykham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 252 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 253 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
+| 254 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1157,7 +1159,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 551 of 696 discovered developers (145 awaiting measurement).
+- **Measured:** 559 of 696 discovered developers (137 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 68 of 112 in round 1.

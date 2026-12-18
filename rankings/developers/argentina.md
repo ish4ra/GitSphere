@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jaglux12"><img src="https://avatars.githubusercontent.com/u/83303348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaglux12"><b>Jaglux12</b></a><br><sub>&#64;jaglux12</sub></td>
-<td align="right"><b>1,518</b></td>
+<td align="right"><b>1,519</b></td>
 <td align="right">52</td>
 <td><sub>Tostado, Santa Fe</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/maurosoria"><img src="https://avatars.githubusercontent.com/u/1757675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maurosoria"><b>Mauro Soria</b></a><br><sub>&#64;maurosoria</sub></td>
-<td align="right"><b>1,294</b></td>
+<td align="right"><b>1,293</b></td>
 <td align="right">4</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/111milprogramadores"><img src="https://avatars.githubusercontent.com/u/22508433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/111milprogramadores"><b>111mil Programadores</b></a><br><sub>&#64;111milprogramadores</sub></td>
-<td align="right"><b>1,233</b></td>
+<td align="right"><b>1,234</b></td>
 <td align="right">23</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/valentinawerle"><img src="https://avatars.githubusercontent.com/u/147965244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentinawerle"><b>Valentina Werle</b></a><br><sub>&#64;valentinawerle</sub></td>
-<td align="right"><b>1,026</b></td>
+<td align="right"><b>1,025</b></td>
 <td align="right">7</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -808,8 +808,8 @@
 | 174 | [Tomas Francisco Lingotti](https://github.com/tomiok) <sub>&#64;tomiok</sub> | **232** | 106 | <sub>Rosario, Argentina</sub> |
 | 175 | [Daniel Lopez Monagas](https://github.com/zokeber) <sub>&#64;zokeber</sub> | **232** | 10 | <sub>Buenos Aires, Argentina</sub> |
 | 176 | [Jose-Luis Rivas](https://github.com/ghostbar) <sub>&#64;ghostbar</sub> | **230** | 49 | <sub>Buenos Aires, AR</sub> |
-| 177 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **229** | 166 | <sub>Argentina</sub> |
-| 178 | [臼井さん &#124; Usui-San](https://github.com/DevUsuiSama) <sub>&#64;DevUsuiSama</sub> | **229** | 51 | <sub>Argentina</sub> |
+| 177 | [臼井さん &#124; Usui-San](https://github.com/DevUsuiSama) <sub>&#64;DevUsuiSama</sub> | **229** | 51 | <sub>Argentina</sub> |
+| 178 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **228** | 166 | <sub>Argentina</sub> |
 | 179 | [&#91;FacuFalcone&#93;](https://github.com/caidevOficial) <sub>&#64;caidevOficial</sub> | **228** | 81 | <sub>Berazategui, Buenos Aires</sub> |
 | 180 | [Edgar Espina](https://github.com/jknack) <sub>&#64;jknack</sub> | **226** | 62 | <sub>Buenos Aires</sub> |
 | 181 | [Dante D. Leoncini](https://github.com/Dante-Leoncini) <sub>&#64;Dante-Leoncini</sub> | **226** | 18 | <sub>Buenos Aires, Argentina</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:00:46.505Z",
 "terms": {"count":115,"fingerprint":"115:624078a2"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Cameroon","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T10:30:19.577Z","stats":{"pages":16}},
+"termIndex": 2,
+"specIndex": 0,
+"active": {"term":"Cameroun","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T20:35:51.680Z","stats":{"splits":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":153,"pages":123,"accounts":4949},
-"updatedAt": "2026-12-18T10:30:19.577Z"
+"stats": {"requests":159,"pages":128,"accounts":5087},
+"updatedAt": "2026-12-18T20:35:51.680Z"
 }

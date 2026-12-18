@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1114,13 +1114,13 @@
 | 472 | [Mohammad Alfailakawi](https://github.com/m2kio) <sub>&#64;m2kio</sub> | **2** | 10 | <sub>Kuwait</sub> |
 | 473 | [Abdullah Ajmal](https://github.com/abwho0) <sub>&#64;abwho0</sub> | **2** | 9 | <sub>Kuwait</sub> |
 | 474 | [Areesha Tauqeer](https://github.com/areeshatauqeer) <sub>&#64;areeshatauqeer</sub> | **2** | 9 | <sub>Salmiya, Kuwait</sub> |
-| 475 | [Glenn Liza Varghese](https://github.com/lizavarghese96) <sub>&#64;lizavarghese96</sub> | **2** | 9 | <sub>Kuwait</sub> |
-| 476 | [Ashar Ullah Syed](https://github.com/SyedAshar7) <sub>&#64;SyedAshar7</sub> | **2** | 9 | <sub>Kuwait</sub> |
-| 477 | [Vipul](https://github.com/vipulgis) <sub>&#64;vipulgis</sub> | **2** | 9 | <sub>Kuwait</sub> |
-| 478 | [Abdulwahab Alobaid](https://github.com/Abdulwahab-Alobaid-2191115290) <sub>&#64;Abdulwahab-Alobaid-2191115290</sub> | **2** | 8 | <sub>Kuwait</sub> |
-| 479 | [Adnan Wadia Abdullah](https://github.com/Adnanwadee) <sub>&#64;Adnanwadee</sub> | **2** | 8 | <sub>Kuwait</sub> |
-| 480 | [Abdulrahman Alenezi](https://github.com/alenezi6605) <sub>&#64;alenezi6605</sub> | **2** | 8 | <sub>Kuwait</sub> |
-| 481 | [Faisal Malallah](https://github.com/fibonacci61) <sub>&#64;fibonacci61</sub> | **2** | 8 | <sub>Kuwait</sub> |
+| 475 | [Faisal Malallah](https://github.com/fibonacci61) <sub>&#64;fibonacci61</sub> | **2** | 9 | <sub>Kuwait</sub> |
+| 476 | [Glenn Liza Varghese](https://github.com/lizavarghese96) <sub>&#64;lizavarghese96</sub> | **2** | 9 | <sub>Kuwait</sub> |
+| 477 | [Ashar Ullah Syed](https://github.com/SyedAshar7) <sub>&#64;SyedAshar7</sub> | **2** | 9 | <sub>Kuwait</sub> |
+| 478 | [Vipul](https://github.com/vipulgis) <sub>&#64;vipulgis</sub> | **2** | 9 | <sub>Kuwait</sub> |
+| 479 | [Abdulwahab Alobaid](https://github.com/Abdulwahab-Alobaid-2191115290) <sub>&#64;Abdulwahab-Alobaid-2191115290</sub> | **2** | 8 | <sub>Kuwait</sub> |
+| 480 | [Adnan Wadia Abdullah](https://github.com/Adnanwadee) <sub>&#64;Adnanwadee</sub> | **2** | 8 | <sub>Kuwait</sub> |
+| 481 | [Abdulrahman Alenezi](https://github.com/alenezi6605) <sub>&#64;alenezi6605</sub> | **2** | 8 | <sub>Kuwait</sub> |
 | 482 | [Khaled AlHashem](https://github.com/khaledalhashem) <sub>&#64;khaledalhashem</sub> | **2** | 8 | <sub>Kuwait</sub> |
 | 483 | [Mojtaba Tamimi](https://github.com/mj-tamimi) <sub>&#64;mj-tamimi</sub> | **2** | 8 | <sub>Kuwait City, Kuwait</sub> |
 | 484 | [Shabbir Ismail](https://github.com/shabbir7252) <sub>&#64;shabbir7252</sub> | **2** | 8 | <sub>Kuwait</sub> |

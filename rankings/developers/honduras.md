@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1430,8 +1430,8 @@
 | 772 | [Francis Villalobos](https://github.com/fvillalobos14) <sub>&#64;fvillalobos14</sub> | **2** | 22 | <sub>Honduras</sub> |
 | 773 | [Jury](https://github.com/jury1945) <sub>&#64;jury1945</sub> | **2** | 22 | <sub>Honduras</sub> |
 | 774 | [Luis Lainez](https://github.com/Luigy08) <sub>&#64;Luigy08</sub> | **2** | 22 | <sub>Honduras</sub> |
-| 775 | [Guillermo Hernandez](https://github.com/GJHR-6) <sub>&#64;GJHR-6</sub> | **2** | 21 | <sub>Honduras</sub> |
-| 776 | [Cesar Aaron](https://github.com/cesaraaron) <sub>&#64;cesaraaron</sub> | **2** | 20 | <sub>Honduras</sub> |
+| 775 | [Cesar Aaron](https://github.com/cesaraaron) <sub>&#64;cesaraaron</sub> | **2** | 21 | <sub>Honduras</sub> |
+| 776 | [Guillermo Hernandez](https://github.com/GJHR-6) <sub>&#64;GJHR-6</sub> | **2** | 21 | <sub>Honduras</sub> |
 | 777 | [Gerardo Diaz Urraco](https://github.com/Diazgerard) <sub>&#64;Diazgerard</sub> | **2** | 20 | <sub>Tegucigalpa</sub> |
 | 778 | [Moises Martinez](https://github.com/moisesmartinez) <sub>&#64;moisesmartinez</sub> | **2** | 20 | <sub>Honduras</sub> |
 | 779 | [Alex Leonel Diaz](https://github.com/Al3xDiaz) <sub>&#64;Al3xDiaz</sub> | **2** | 18 | <sub>San Pedro Sula, Honduras</sub> |

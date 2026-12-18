@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 454</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -911,10 +911,10 @@
 | 269 | [Code-Mole](https://github.com/Code-Mole) <sub>&#64;Code-Mole</sub> | **66** | 30 | <sub>SUNYANI,GHANA</sub> |
 | 270 | [Michael Amponsah](https://github.com/michaelamponsah) <sub>&#64;michaelamponsah</sub> | **66** | 6 | <sub>Accra, Ghana</sub> |
 | 271 | [Peter Sowah](https://github.com/petersowah) <sub>&#64;petersowah</sub> | **65** | 233 | <sub>Accra, Ghana</sub> |
-| 272 | [Stephen Adom Addae](https://github.com/Stephen-Adom) <sub>&#64;Stephen-Adom</sub> | **65** | 64 | <sub>Dansoman, Accra Ghana</sub> |
-| 273 | [codester](https://github.com/dollarstir) <sub>&#64;dollarstir</sub> | **64** | 206 | <sub>Accra-Ghana</sub> |
-| 274 | [Amoh Gyebi Ampofo](https://github.com/amoh-godwin) <sub>&#64;amoh-godwin</sub> | **64** | 123 | <sub>Kumasi, Ghana</sub> |
-| 275 | [Kofi Kusi Appau](https://github.com/kofi-kusi) <sub>&#64;kofi-kusi</sub> | **64** | 77 | <sub>Ghana</sub> |
+| 272 | [Kofi Kusi Appau](https://github.com/kofi-kusi) <sub>&#64;kofi-kusi</sub> | **65** | 77 | <sub>Ghana</sub> |
+| 273 | [Stephen Adom Addae](https://github.com/Stephen-Adom) <sub>&#64;Stephen-Adom</sub> | **65** | 64 | <sub>Dansoman, Accra Ghana</sub> |
+| 274 | [codester](https://github.com/dollarstir) <sub>&#64;dollarstir</sub> | **64** | 206 | <sub>Accra-Ghana</sub> |
+| 275 | [Amoh Gyebi Ampofo](https://github.com/amoh-godwin) <sub>&#64;amoh-godwin</sub> | **64** | 123 | <sub>Kumasi, Ghana</sub> |
 | 276 | [Kobby Owen](https://github.com/kobbyowen) <sub>&#64;kobbyowen</sub> | **64** | 26 | <sub>Accra, Ghana</sub> |
 | 277 | [Hayford Afriyie](https://github.com/hayfordafriyie) <sub>&#64;hayfordafriyie</sub> | **64** | 24 | <sub>Accra, Ghana</sub> |
 | 278 | [Afua Peprah](https://github.com/AfuaSPeprah) <sub>&#64;AfuaSPeprah</sub> | **64** | 6 | <sub>Accra, Ghana</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 340</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1646,16 +1646,16 @@
 | 988 | [Alexander Orlov](https://github.com/0xceed) <sub>&#64;0xceed</sub> | **10** | 1 | <sub>Tbilisi</sub> |
 | 989 | [Levani kistauri](https://github.com/levani-k) <sub>&#64;levani-k</sub> | **10** | 1 | <sub>Tbilisi, Georgia</sub> |
 | 990 | [Vadzim Alkhimionak](https://github.com/VadzimAlkhimionak) <sub>&#64;VadzimAlkhimionak</sub> | **10** | 1 | <sub>Tbilisi, Georgia</sub> |
-| 991 | [vitali-kurlovich](https://github.com/vitali-kurlovich) <sub>&#64;vitali-kurlovich</sub> | **9** | 83 | <sub>Tbilisi, Georgia</sub> |
-| 992 | [Eli Rum](https://github.com/explosivebit) <sub>&#64;explosivebit</sub> | **9** | 78 | <sub>Tbilisi</sub> |
-| 993 | [Luka Aladashvili](https://github.com/llukito) <sub>&#64;llukito</sub> | **9** | 78 | <sub>Tbilisi, Georgia</sub> |
-| 994 | [Givi Vakhtangishvili](https://github.com/thothcher) <sub>&#64;thothcher</sub> | **9** | 63 | <sub>Tbilisi</sub> |
-| 995 | [Giorgi Khatiashvili](https://github.com/giorgikh93) <sub>&#64;giorgikh93</sub> | **9** | 53 | <sub>Georgia, Tbilisi</sub> |
-| 996 | [Alexander Tsamalashvili](https://github.com/AlexTsamala) <sub>&#64;AlexTsamala</sub> | **9** | 52 | <sub>Tbilisi</sub> |
-| 997 | [Ahmad Kaddour](https://github.com/WhereDidMyDivGo) <sub>&#64;WhereDidMyDivGo</sub> | **9** | 49 | <sub>Tbilisi, Georgia</sub> |
-| 998 | [nana dumbadze](https://github.com/nana1313) <sub>&#64;nana1313</sub> | **9** | 48 | <sub>tbilisi. Georgia</sub> |
-| 999 | [Nina](https://github.com/ninavardo) <sub>&#64;ninavardo</sub> | **9** | 47 | <sub>Georgia,Tbilisi</sub> |
-| 1000 | [Uladzislau Halko](https://github.com/vvlad5) <sub>&#64;vvlad5</sub> | **9** | 44 | <sub>Tbilisi, Georgia</sub> |
+| 991 | [Giorgi Epitashvili](https://github.com/pavelFaraday) <sub>&#64;pavelFaraday</sub> | **9** | 100 | <sub>Georgia, Tbilisi</sub> |
+| 992 | [vitali-kurlovich](https://github.com/vitali-kurlovich) <sub>&#64;vitali-kurlovich</sub> | **9** | 83 | <sub>Tbilisi, Georgia</sub> |
+| 993 | [Eli Rum](https://github.com/explosivebit) <sub>&#64;explosivebit</sub> | **9** | 78 | <sub>Tbilisi</sub> |
+| 994 | [Luka Aladashvili](https://github.com/llukito) <sub>&#64;llukito</sub> | **9** | 78 | <sub>Tbilisi, Georgia</sub> |
+| 995 | [Anton Mokrushin](https://github.com/amokrushin) <sub>&#64;amokrushin</sub> | **9** | 72 | <sub>Tbilisi, Georgia</sub> |
+| 996 | [Givi Vakhtangishvili](https://github.com/thothcher) <sub>&#64;thothcher</sub> | **9** | 63 | <sub>Tbilisi</sub> |
+| 997 | [Vaxo](https://github.com/vaxojaniashvili) <sub>&#64;vaxojaniashvili</sub> | **9** | 62 | <sub>Georgia/Tbilisi</sub> |
+| 998 | [Sandro Shubitidze](https://github.com/SandroSh) <sub>&#64;SandroSh</sub> | **9** | 61 | <sub>Tbilisi, Georgia</sub> |
+| 999 | [Kirill Tsygankov](https://github.com/Bricks666) <sub>&#64;Bricks666</sub> | **9** | 57 | <sub>Georgia, Tbilisi</sub> |
+| 1000 | [Giorgi Khatiashvili](https://github.com/giorgikh93) <sub>&#64;giorgikh93</sub> | **9** | 53 | <sub>Georgia, Tbilisi</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Tbilisi | 792 | ████████ | #1 <a href="https://github.com/thecodeholic">&#64;thecodeholic</a> |
+| Tbilisi | 791 | ████████ | #1 <a href="https://github.com/thecodeholic">&#64;thecodeholic</a> |
 | Batumi | 21 | ▎ | #27 <a href="https://github.com/python273">&#64;python273</a> |
 | Georgia Tbilisi | 8 | ▏ | #88 <a href="https://github.com/mahmudoffeldeniz">&#64;mahmudoffeldeniz</a> |
 | Tbilisi Georgia | 7 | ▏ | #510 <a href="https://github.com/er77">&#64;er77</a> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,382 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,608 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

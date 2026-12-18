@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amElnagdy"><b>Ahmed Nagdy</b></a><br><sub>&#64;amElnagdy</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,378</b></td>
 <td align="right">31</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/abanoub-asaad"><img src="https://avatars.githubusercontent.com/u/48657780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abanoub-asaad"><b>Abanoub Asaad</b></a><br><sub>&#64;abanoub-asaad</sub></td>
-<td align="right"><b>1,292</b></td>
+<td align="right"><b>1,294</b></td>
 <td align="right">49</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -172,28 +172,28 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/kerolloz"><img src="https://avatars.githubusercontent.com/u/36763164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerolloz"><b>Kerollos Magdy</b></a><br><sub>&#64;kerolloz</sub></td>
-<td align="right"><b>1,101</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">80</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/mohamedtamer0"><img src="https://avatars.githubusercontent.com/u/51374446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedtamer0"><b>Mohamed Tamer</b></a><br><sub>&#64;mohamedtamer0</sub></td>
-<td align="right"><b>1,069</b></td>
+<td align="right"><b>1,070</b></td>
 <td align="right">167</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/mbadry1"><img src="https://avatars.githubusercontent.com/u/16426491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbadry1"><b>Mahmoud Badry</b></a><br><sub>&#64;mbadry1</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">28</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mostafaalagamy"><img src="https://avatars.githubusercontent.com/u/80542861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafaalagamy"><b>MO AGAMY</b></a><br><sub>&#64;mostafaalagamy</sub></td>
-<td align="right"><b>1,034</b></td>
+<td align="right"><b>1,035</b></td>
 <td align="right">8</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -207,21 +207,21 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/khloudcode"><img src="https://avatars.githubusercontent.com/u/189562076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khloudcode"><b>Khloud Ahmed</b></a><br><sub>&#64;khloudcode</sub></td>
-<td align="right"><b>1,019</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">40</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/ahmadalfy"><img src="https://avatars.githubusercontent.com/u/87611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadalfy"><b>Ahmad Alfy</b></a><br><sub>&#64;ahmadalfy</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">59</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/7oSkaaa"><img src="https://avatars.githubusercontent.com/u/63050133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7oSkaaa"><b>Ahmed Hossam</b></a><br><sub>&#64;7oSkaaa</sub></td>
-<td align="right"><b>1,011</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">45</td>
 <td><sub>Port Said, Egypt</sub></td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/Mohamed20384"><img src="https://avatars.githubusercontent.com/u/137315462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed20384"><b>Mohamed Whdan</b></a><br><sub>&#64;Mohamed20384</sub></td>
 <td align="right"><b>1,001</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/mohamed-sayed-elmahdy"><img src="https://avatars.githubusercontent.com/u/117225583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-sayed-elmahdy"><b>Mohamed Sayed Elmahdy</b></a><br><sub>&#64;mohamed-sayed-elmahdy</sub></td>
-<td align="right"><b>919</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">49</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,214 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,244 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

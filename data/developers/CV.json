@@ -5,7 +5,7 @@
 "country": {"code":"CV","name":"Cape Verde","slug":"cape-verde"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":444,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":72,"terms":120,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":444,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":75,"terms":120,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjk3NjE3NQ==","login":"Shipow","name":"Kevin Granger","url":"https://github.com/Shipow","avatarUrl":"https://avatars.githubusercontent.com/u/976175?s=80&v=4","followers":899,"publicRepos":161,"location":"Paris – SF","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOBcBsyA","login":"tinabyte","name":"Tina Chi","url":"https://github.com/tinabyte","avatarUrl":"https://avatars.githubusercontent.com/u/96496840?s=80&v=4","followers":625,"publicRepos":34,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
@@ -452,8 +452,8 @@
   {"rank":443,"id":"U_kgDOBomV4A","login":"yamandoualexander","name":null,"url":"https://github.com/yamandoualexander","avatarUrl":"https://avatars.githubusercontent.com/u/109680096?s=80&v=4","followers":0,"publicRepos":0,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":444,"id":"U_kgDODLoG2A","login":"YoungTAi1975","name":"Young T-Ai","url":"https://github.com/YoungTAi1975","avatarUrl":"https://avatars.githubusercontent.com/u/213518040?s=80&v=4","followers":0,"publicRepos":0,"location":"Praia - Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "0d42aa10c606cb56",
-"updatedAt": "2026-12-18T18:54:46.858Z",
+"contentHash": "d540f82a2592154f",
+"updatedAt": "2026-12-18T20:58:37.139Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T18:54:46.858Z"
+"generatedAt": "2026-12-18T20:58:37.139Z"
 }

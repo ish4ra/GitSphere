@@ -243,7 +243,7 @@
   {"rank":234,"id":"U_kgDOCirVBQ","login":"SAVYMINDS-AI","name":null,"url":"https://github.com/SAVYMINDS-AI","avatarUrl":"https://avatars.githubusercontent.com/u/170579205?s=80&v=4","followers":2,"publicRepos":0,"location":"Princeton New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":235,"id":"MDQ6VXNlcjExNzM3ODQ0","login":"TAGjersey","name":"TAGjersey","url":"https://github.com/TAGjersey","avatarUrl":"https://avatars.githubusercontent.com/u/11737844?s=80&v=4","followers":2,"publicRepos":0,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":236,"id":"U_kgDOBr8ETw","login":"zjawwaad","name":"Zaynah Jawwaad","url":"https://github.com/zjawwaad","avatarUrl":"https://avatars.githubusercontent.com/u/113181775?s=80&v=4","followers":1,"publicRepos":37,"location":"Northern New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":237,"id":"MDQ6VXNlcjIzNjE2NDU=","login":"jack-pallot","name":"Jack Pallot","url":"https://github.com/jack-pallot","avatarUrl":"https://avatars.githubusercontent.com/u/2361645?s=80&v=4","followers":0,"publicRepos":17,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":237,"id":"MDQ6VXNlcjIzNjE2NDU=","login":"jack-pallot","name":"Jack Pallot","url":"https://github.com/jack-pallot","avatarUrl":"https://avatars.githubusercontent.com/u/2361645?s=80&v=4","followers":0,"publicRepos":17,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":238,"id":"MDQ6VXNlcjg0Mzc0MTk=","login":"ColinLubout","name":"Colin Lubout","url":"https://github.com/ColinLubout","avatarUrl":"https://avatars.githubusercontent.com/u/8437419?s=80&v=4","followers":0,"publicRepos":5,"location":"Jersey (Channel Islands)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":239,"id":"MDQ6VXNlcjg5NTE3NTY3","login":"Richard-Sims","name":"Richard Sims","url":"https://github.com/Richard-Sims","avatarUrl":"https://avatars.githubusercontent.com/u/89517567?s=80&v=4","followers":0,"publicRepos":5,"location":"St Martin, Jersey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":240,"id":"MDQ6VXNlcjYxNjAwNzc=","login":"riddhishah1989","name":"Riddhi Shah","url":"https://github.com/riddhishah1989","avatarUrl":"https://avatars.githubusercontent.com/u/6160077?s=80&v=4","followers":0,"publicRepos":5,"location":"Westfield New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -304,8 +304,8 @@
   {"rank":295,"id":"MDQ6VXNlcjI2MjYwNjQw","login":"smkerstein","name":"Steven Kerstein","url":"https://github.com/smkerstein","avatarUrl":"https://avatars.githubusercontent.com/u/26260640?s=80&v=4","followers":0,"publicRepos":1,"location":"Northern New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":296,"id":"MDQ6VXNlcjI1NDU0MDEx","login":"sropert","name":"Simon Ropert","url":"https://github.com/sropert","avatarUrl":"https://avatars.githubusercontent.com/u/25454011?s=80&v=4","followers":0,"publicRepos":1,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "a9f7a0716edee257",
-"updatedAt": "2026-12-18T18:54:46.858Z",
+"contentHash": "c75e47c7cecc70f6",
+"updatedAt": "2026-12-18T20:58:37.139Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T18:54:46.858Z"
+"generatedAt": "2026-12-18T20:58:37.139Z"
 }

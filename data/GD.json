@@ -5,7 +5,7 @@
 "country": {"code":"GD","name":"Grenada","slug":"grenada"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":15,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":15,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTYxMDc5OA==","name":"TelegramBots","nameWithOwner":"rubenlagus/TelegramBots","url":"https://github.com/rubenlagus/TelegramBots","description":"Java library to create bots using Telegram Bots API","stars":5578,"forks":1369,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2016-01-14T00:13:07Z","pushedAt":"2026-12-13T12:16:42Z","archived":false,"owner":{"login":"rubenlagus","name":"Ruben Bermudez","type":"User","url":"https://github.com/rubenlagus","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYwNDMyMDY=","name":"ta","nameWithOwner":"bukosabino/ta","url":"https://github.com/bukosabino/ta","description":"Technical Analysis Library using Pandas and Numpy","stars":5285,"forks":1164,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2018-01-02T18:08:48Z","pushedAt":"2026-03-18T13:04:55Z","archived":false,"owner":{"login":"bukosabino","name":"Darío López Padial","type":"User","url":"https://github.com/bukosabino","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMDY4NzQ2Nw==","name":"strees","nameWithOwner":"aluque/strees","url":"https://github.com/aluque/strees","description":"Simulation of 3D streamer trees","stars":9,"forks":1,"primaryLanguage":"Python","license":null,"createdAt":"2013-06-14T11:20:41Z","pushedAt":"2014-04-08T13:33:58Z","archived":false,"owner":{"login":"aluque","name":"aluque","type":"User","url":"https://github.com/aluque","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1NzA3NzY1Mw==","name":"UniversalShellBuilder","nameWithOwner":"guyikcgg/UniversalShellBuilder","url":"https://github.com/guyikcgg/UniversalShellBuilder","description":"A library for building your own shell on any microcontroller (including Arduino)","stars":9,"forks":1,"primaryLanguage":"C","license":{"spdxId":"MIT"},"createdAt":"2016-04-25T21:29:49Z","pushedAt":"2017-11-03T14:55:38Z","archived":false,"owner":{"login":"guyikcgg","name":"Cristian G Guerrero","type":"User","url":"https://github.com/guyikcgg","location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "15d63f86711adbf6",
-"updatedAt": "2026-12-18T18:54:46.858Z",
+"contentHash": "2ca92ccd03feaa1b",
+"updatedAt": "2026-12-18T20:58:37.139Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T18:54:46.858Z"
+"generatedAt": "2026-12-18T20:58:37.139Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1547,115 +1547,115 @@
 | 889 | [GALI](https://github.com/GALI-ONG) <sub>&#64;GALI-ONG</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
 | 890 | [MAURICE EL GIRIANHO](https://github.com/GIRIANHO) <sub>&#64;GIRIANHO</sub> | **0** | 0 | <sub>Aru, CONGO</sub> |
 | 891 | [GiVrY For - Life](https://github.com/givryforlife11-dev) <sub>&#64;givryforlife11-dev</sub> | **0** | 0 | <sub>Pointe-Noire</sub> |
-| 892 | [gloireelohimndinga-lang](https://github.com/gloireelohimndinga-lang) <sub>&#64;gloireelohimndinga-lang</sub> | **0** | 0 | <sub>brazzaville</sub> |
-| 893 | [MAYOMBO MILONGO Habram Je T&#39;aime](https://github.com/habram06) <sub>&#64;habram06</sub> | **0** | 0 | <sub>Republic of Congo</sub> |
-| 894 | [Dieu-Veille MONKA](https://github.com/HackerMONKA) <sub>&#64;HackerMONKA</sub> | **0** | 0 | <sub>Brazzaville, République du Congo</sub> |
-| 895 | [Henrigloire](https://github.com/Henrigloire) <sub>&#64;Henrigloire</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 896 | [Hance Mazimi](https://github.com/HMaz1) <sub>&#64;HMaz1</sub> | **0** | 0 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 897 | [Huriel GUENOLE](https://github.com/hurielguenole80-max) <sub>&#64;hurielguenole80-max</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 898 | [Ian Numbe](https://github.com/Iancover243) <sub>&#64;Iancover243</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 899 | [diaka innocent](https://github.com/inodiek) <sub>&#64;inodiek</sub> | **0** | 0 | <sub>Kinshasa République Démocratiqu…</sub> |
-| 900 | [ISIG-GOMA](https://github.com/isiggoma) <sub>&#64;isiggoma</sub> | **0** | 0 | <sub>Goma-Congo</sub> |
-| 901 | [osee gankira](https://github.com/Isog113) <sub>&#64;Isog113</sub> | **0** | 0 | <sub>Congo</sub> |
-| 902 | [Issa Traore](https://github.com/issatraoredev03) <sub>&#64;issatraoredev03</sub> | **0** | 0 | <sub>Brazzaville, Congo</sub> |
-| 903 | [DGTT-CG](https://github.com/it-dgtt-cg) <sub>&#64;it-dgtt-cg</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 904 | [Jeansy GOUYOU](https://github.com/JeansyGouyou60) <sub>&#64;JeansyGouyou60</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 905 | [jeffrey NK](https://github.com/Jeffrey3066) <sub>&#64;Jeffrey3066</sub> | **0** | 0 | <sub>Congo</sub> |
-| 906 | [Bradney Jerardy](https://github.com/Jerard955) <sub>&#64;Jerard955</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 907 | [Jeremie Sikila](https://github.com/jeremie-sikila) <sub>&#64;jeremie-sikila</sub> | **0** | 0 | <sub>Kinshasa(Democratic republic of…</sub> |
-| 908 | [Buingo Joseph](https://github.com/Jodrack) <sub>&#64;Jodrack</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 909 | [Florendo Mazanza](https://github.com/JohoanelDev) <sub>&#64;JohoanelDev</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 910 | [Jonathan243](https://github.com/Jonathan243) <sub>&#64;Jonathan243</sub> | **0** | 0 | <sub>Democratic Republic of Congo</sub> |
-| 911 | [RINXGROUP](https://github.com/jonathankalenda543-oss) <sub>&#64;jonathankalenda543-oss</sub> | **0** | 0 | <sub>Congo</sub> |
-| 912 | [Jonathan Kalonji](https://github.com/jonathankalonji29-netizen) <sub>&#64;jonathankalonji29-netizen</sub> | **0** | 0 | <sub>Kinshasa république démocratiqu…</sub> |
-| 913 | [Joseph369203](https://github.com/joseph3692003) <sub>&#64;joseph3692003</sub> | **0** | 0 | <sub>Congo pointe noire</sub> |
-| 914 | [Joseph Lukashala](https://github.com/Joseph7676) <sub>&#64;Joseph7676</sub> | **0** | 0 | <sub>Congo</sub> |
-| 915 | [NGANGA Jullya Archimède](https://github.com/Jullya-nganga) <sub>&#64;Jullya-nganga</sub> | **0** | 0 | <sub>Brazzaville, République du Congo</sub> |
-| 916 | [Juraj Mihaľov](https://github.com/JurajMFH) <sub>&#64;JurajMFH</sub> | **0** | 0 | <sub>Pointe-Noire, Republic of the C…</sub> |
-| 917 | [KAKUNDE NGOY Philston](https://github.com/KAKUNDE1982) <sub>&#64;KAKUNDE1982</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 918 | [Dorcas-Kanyeres](https://github.com/KanyereDorcas) <sub>&#64;KanyereDorcas</sub> | **0** | 0 | <sub>Congo</sub> |
-| 919 | [Karl Freidrich MOUKOUYOU MABIALA](https://github.com/karl2m) <sub>&#64;karl2m</sub> | **0** | 0 | <sub>Pointe-Noire - Congo</sub> |
-| 920 | [kenny luk](https://github.com/Kenny2891) <sub>&#64;Kenny2891</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 921 | [KESSI](https://github.com/kessidigital) <sub>&#64;kessidigital</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 922 | [v&#95;al&#95;d&#95;es](https://github.com/kezzymassamba-eng) <sub>&#64;kezzymassamba-eng</sub> | **0** | 0 | <sub>Pointe-Noire</sub> |
-| 923 | [Keren FURAHA](https://github.com/kfuraha1409) <sub>&#64;kfuraha1409</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 924 | [KOKO MUSHIGO Gédéon](https://github.com/KOKOGedeon) <sub>&#64;KOKOGedeon</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 925 | [Kongama](https://github.com/Kongama-Academy) <sub>&#64;Kongama-Academy</sub> | **0** | 0 | <sub>Congo-Brazzaville</sub> |
-| 926 | [Exauce KOUMEL](https://github.com/koumelexauce751-coder) <sub>&#64;koumelexauce751-coder</sub> | **0** | 0 | <sub>Congo</sub> |
-| 927 | [JOSUE](https://github.com/kulerdinho2-jpg) <sub>&#64;kulerdinho2-jpg</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 928 | [MIANGUE LARA](https://github.com/laramiangue9-oss) <sub>&#64;laramiangue9-oss</sub> | **0** | 0 | <sub>BRAZZAVILLE</sub> |
-| 929 | [LeroiDavidk20](https://github.com/LeroiDavidk20) <sub>&#64;LeroiDavidk20</sub> | **0** | 0 | <sub>Congo-Brazzaville</sub> |
-| 930 | [Cyrley-Arnaud N&#39;GALIEME](https://github.com/Ley0476) <sub>&#64;Ley0476</sub> | **0** | 0 | <sub>Pointe-Noire, République du Con…</sub> |
-| 931 | [Yohanh Senga](https://github.com/LFY-66) <sub>&#64;LFY-66</sub> | **0** | 0 | <sub>Congo/Brazzaville</sub> |
-| 932 | [Libii Technologies](https://github.com/libiitechnologies) <sub>&#64;libiitechnologies</sub> | **0** | 0 | <sub>Goma, Democratic Republic Of Co…</sub> |
-| 933 | [NGONO](https://github.com/Lois-NGONO) <sub>&#64;Lois-NGONO</sub> | **0** | 0 | <sub>Congo</sub> |
-| 934 | [ji xing ping](https://github.com/lromasco) <sub>&#64;lromasco</sub> | **0** | 0 | <sub>THE PEOPLES democratic republic…</sub> |
-| 935 | [Luc Moyika](https://github.com/lucky-moyika) <sub>&#64;lucky-moyika</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 936 | [LUC PHEMBA](https://github.com/lucphembaofficiel) <sub>&#64;lucphembaofficiel</sub> | **0** | 0 | <sub>Kinshasa, Congo DR</sub> |
-| 937 | [Luvuga Graphix](https://github.com/LuvugaGraphix) <sub>&#64;LuvugaGraphix</sub> | **0** | 0 | <sub>congo</sub> |
-| 938 | [Godefroid Mackila](https://github.com/mackgode-dev) <sub>&#64;mackgode-dev</sub> | **0** | 0 | <sub>Congo DR</sub> |
-| 939 | [Remercie Mampassi](https://github.com/mampassiremerciejuste-stack) <sub>&#64;mampassiremerciejuste-stack</sub> | **0** | 0 | <sub>Congo brazzaville</sub> |
-| 940 | [Marc Franck Mbida](https://github.com/marcfranckmbida-glitch) <sub>&#64;marcfranckmbida-glitch</sub> | **0** | 0 | <sub>Pointe Noire (Congo)</sub> |
-| 941 | [MARIUS OKOMO &#64;](https://github.com/mariusokomo25-pixel) <sub>&#64;mariusokomo25-pixel</sub> | **0** | 0 | <sub>Congo -brazzaville</sub> |
-| 942 | [MASSALA MAYEMBO Mickaël](https://github.com/massala-mm) <sub>&#64;massala-mm</sub> | **0** | 0 | <sub>Congo</sub> |
-| 943 | [Jordan Christ](https://github.com/Matondojordan) <sub>&#64;Matondojordan</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 944 | [Mazarinphilo](https://github.com/Mazarinphilo) <sub>&#64;Mazarinphilo</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 945 | [Paul Rigobert Harel Mboungou](https://github.com/mboungoupaulrigobertharel-19k) <sub>&#64;mboungoupaulrigobertharel-19k</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 946 | [Melaku Y. TEFERI](https://github.com/melaku800) <sub>&#64;melaku800</sub> | **0** | 0 | <sub>Brazzaville, Republic of Congo</sub> |
-| 947 | [Merlin Kamasatua](https://github.com/merlinkamasatua) <sub>&#64;merlinkamasatua</sub> | **0** | 0 | <sub>Kinshasa, Democratic Republic o…</sub> |
-| 948 | [monsieur enock](https://github.com/monsieurenock6-svg) <sub>&#64;monsieurenock6-svg</sub> | **0** | 0 | <sub>Congo</sub> |
-| 949 | [MRDev12](https://github.com/MRDev12) <sub>&#64;MRDev12</sub> | **0** | 0 | <sub>Congo</sub> |
-| 950 | [Manu Christian](https://github.com/Mtik10) <sub>&#64;Mtik10</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 951 | [Richard Mulaji](https://github.com/mulajirichard14-gif) <sub>&#64;mulajirichard14-gif</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 952 | [Armel MUMBERE](https://github.com/mumberea) <sub>&#64;mumberea</sub> | **0** | 0 | <sub>Kinshasa, R.D. Congo</sub> |
-| 953 | [Nathan BelN](https://github.com/Nathan-BelN) <sub>&#64;Nathan-BelN</sub> | **0** | 0 | <sub>POinte-Noire, République du Con…</sub> |
-| 954 | [Nathsy&#95;Tch&#95;L](https://github.com/nathsygamer10-cell) <sub>&#64;nathsygamer10-cell</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 955 | [Patrick Junior](https://github.com/nellngot-web) <sub>&#64;nellngot-web</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 956 | [IT-Brain&#95;NDINGA](https://github.com/ng5r2pv2v8-spec) <sub>&#64;ng5r2pv2v8-spec</sub> | **0** | 0 | <sub>République Démocratique de Congo</sub> |
-| 957 | [NKOMBO MANTSIKA Christ](https://github.com/NKOMBO-cloud) <sub>&#64;NKOMBO-cloud</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 958 | [WILLIAM Quam](https://github.com/Nomadic-Viking) <sub>&#64;Nomadic-Viking</sub> | **0** | 0 | <sub>Currently the Northwest coast o…</sub> |
-| 959 | [Nsankolo medy](https://github.com/nsankolojob-lab) <sub>&#64;nsankolojob-lab</sub> | **0** | 0 | <sub>Democratic Republic of Congo</sub> |
-| 960 | [Prince](https://github.com/obi-one14) <sub>&#64;obi-one14</sub> | **0** | 0 | <sub>Congo</sub> |
-| 961 | [Okjobs](https://github.com/okjobstm) <sub>&#64;okjobstm</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 962 | [Lord Rossy ONKILEKEMI](https://github.com/ONKILEKEMI) <sub>&#64;ONKILEKEMI</sub> | **0** | 0 | <sub>Brazzaville - CONGO</sub> |
-| 963 | [Victoir opina le cedi noir](https://github.com/opinarachelle5-blip) <sub>&#64;opinarachelle5-blip</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 964 | [Pamm-event&#95;officiel](https://github.com/pammevent-stack) <sub>&#64;pammevent-stack</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 965 | [paulmi mikolo](https://github.com/paulmi-mikolo) <sub>&#64;paulmi-mikolo</sub> | **0** | 0 | <sub>République du Congo</sub> |
-| 966 | [Paul Stone](https://github.com/pgmplomberie-blip) <sub>&#64;pgmplomberie-blip</sub> | **0** | 0 | <sub>Pointe Noire</sub> |
-| 967 | [Delors](https://github.com/prezdee) <sub>&#64;prezdee</sub> | **0** | 0 | <sub>Kinshasha DR Congo</sub> |
-| 968 | [PRINCE KALUMUNA](https://github.com/Prince159-max) <sub>&#64;Prince159-max</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 969 | [Priscille MALONGA](https://github.com/priscillearmella-cloud) <sub>&#64;priscillearmella-cloud</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 970 | [Prisson](https://github.com/Prisson) <sub>&#64;Prisson</sub> | **0** | 0 | <sub>Pointe Noire</sub> |
-| 971 | [mat](https://github.com/projectmat82-ops) <sub>&#64;projectmat82-ops</sub> | **0** | 0 | <sub>brazzaville</sub> |
-| 972 | [Providencia](https://github.com/ProvidenceBara3) <sub>&#64;ProvidenceBara3</sub> | **0** | 0 | <sub>Goma- DR CONGO</sub> |
-| 973 | [Ir ETIENNE KALANGA](https://github.com/PYTIENNE) <sub>&#64;PYTIENNE</sub> | **0** | 0 | <sub>CONGO, LOMAMI, NGANDAJIKA</sub> |
-| 974 | [Boslin Arc-En-Ciel DiaBankana](https://github.com/rainbowdiabankana-prog) <sub>&#64;rainbowdiabankana-prog</sub> | **0** | 0 | <sub>Republique of congo</sub> |
-| 975 | [MELACK](https://github.com/ramsesmelack) <sub>&#64;ramsesmelack</sub> | **0** | 0 | <sub>Sembé Sangha Congo Brazzaville</sub> |
-| 976 | [Raziel BACKOULAS](https://github.com/razielbackoulas) <sub>&#64;razielbackoulas</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 977 | [revenu-coder](https://github.com/revenudev) <sub>&#64;revenudev</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 978 | [Romaric Tour Guide](https://github.com/romarictourguide) <sub>&#64;romarictourguide</sub> | **0** | 0 | <sub>Congo</sub> |
-| 979 | [rosaire1998](https://github.com/rosaire1998) <sub>&#64;rosaire1998</sub> | **0** | 0 | <sub>CONGO</sub> |
-| 980 | [SAFOU Poupouche Lotsé](https://github.com/safoupoupouche) <sub>&#64;safoupoupouche</sub> | **0** | 0 | <sub>Congo - Brazzaville</sub> |
-| 981 | [saintbenidephilsinwandza-beep](https://github.com/saintbenidephilsinwandza-beep) <sub>&#64;saintbenidephilsinwandza-beep</sub> | **0** | 0 | <sub>Kintélé péage, Brazzaville</sub> |
-| 982 | [SAMER SURUR](https://github.com/samersurur-wq) <sub>&#64;samersurur-wq</sub> | **0** | 0 | <sub>Congo</sub> |
-| 983 | [Sam&#95;Prod](https://github.com/samuelprosper) <sub>&#64;samuelprosper</sub> | **0** | 0 | <sub>Congo-Brazzaville</sub> |
-| 984 | [Sarah A.](https://github.com/saraha-dev) <sub>&#64;saraha-dev</sub> | **0** | 0 | <sub>Brazzaville</sub> |
-| 985 | [Serge makonga](https://github.com/sergemakonga) <sub>&#64;sergemakonga</sub> | **0** | 0 | <sub>Lubumbashi république démocrati…</sub> |
-| 986 | [Monsieur l&#39;Ambassadeur Joyeux Aurel Pré…](https://github.com/SJL-Ambassadeur) <sub>&#64;SJL-Ambassadeur</sub> | **0** | 0 | <sub>Brazzaville, Republic of the Co…</sub> |
-| 987 | [Johnson Smytch](https://github.com/smytch) <sub>&#64;smytch</sub> | **0** | 0 | <sub>Rép du Congo / Brazzaville</sub> |
-| 988 | [Steeven Mulale](https://github.com/Steevy-debug) <sub>&#64;Steevy-debug</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 989 | [syljorez&#95;darlon](https://github.com/syljorezcreation-byte) <sub>&#64;syljorezcreation-byte</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 990 | [Ntech Development](https://github.com/takisone) <sub>&#64;takisone</sub> | **0** | 0 | <sub>République du Congo</sub> |
-| 991 | [TCHI-BOU Ing](https://github.com/tchikodibm-dotcom) <sub>&#64;tchikodibm-dotcom</sub> | **0** | 0 | <sub>Pointe-Noire</sub> |
-| 992 | [christ strauss kimbata](https://github.com/TechMasterSupport) <sub>&#64;TechMasterSupport</sub> | **0** | 0 | <sub>Congo</sub> |
-| 993 | [Bouma](https://github.com/timplardbouma) <sub>&#64;timplardbouma</sub> | **0** | 0 | <sub>Congo</sub> |
-| 994 | [Pirate21💀](https://github.com/tokanou21) <sub>&#64;tokanou21</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
-| 995 | [vernant Nganga](https://github.com/vernant-Nganga) <sub>&#64;vernant-Nganga</sub> | **0** | 0 | <sub>Congo</sub> |
-| 996 | [Valéry](https://github.com/vipanga) <sub>&#64;vipanga</sub> | **0** | 0 | <sub>D.R. Congo</sub> |
-| 997 | [Sundsu Shedim](https://github.com/visibleair1) <sub>&#64;visibleair1</sub> | **0** | 0 | <sub>Congo</sub> |
-| 998 | [Wangbab&#39;s](https://github.com/Wangbabs) <sub>&#64;Wangbabs</sub> | **0** | 0 | <sub>République du Congo</sub> |
-| 999 | [Elie Watson](https://github.com/Watson-gif) <sub>&#64;Watson-gif</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
-| 1000 | [wiilpay](https://github.com/wiilpayservice01-star) <sub>&#64;wiilpayservice01-star</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 892 | [Global Tech](https://github.com/Globaltech-officiel) <sub>&#64;Globaltech-officiel</sub> | **0** | 0 | <sub>Kinshasa RD.congo</sub> |
+| 893 | [gloireelohimndinga-lang](https://github.com/gloireelohimndinga-lang) <sub>&#64;gloireelohimndinga-lang</sub> | **0** | 0 | <sub>brazzaville</sub> |
+| 894 | [MAYOMBO MILONGO Habram Je T&#39;aime](https://github.com/habram06) <sub>&#64;habram06</sub> | **0** | 0 | <sub>Republic of Congo</sub> |
+| 895 | [Dieu-Veille MONKA](https://github.com/HackerMONKA) <sub>&#64;HackerMONKA</sub> | **0** | 0 | <sub>Brazzaville, République du Congo</sub> |
+| 896 | [Henrigloire](https://github.com/Henrigloire) <sub>&#64;Henrigloire</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 897 | [Hance Mazimi](https://github.com/HMaz1) <sub>&#64;HMaz1</sub> | **0** | 0 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 898 | [Huriel GUENOLE](https://github.com/hurielguenole80-max) <sub>&#64;hurielguenole80-max</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 899 | [Ian Numbe](https://github.com/Iancover243) <sub>&#64;Iancover243</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 900 | [diaka innocent](https://github.com/inodiek) <sub>&#64;inodiek</sub> | **0** | 0 | <sub>Kinshasa République Démocratiqu…</sub> |
+| 901 | [ISIG-GOMA](https://github.com/isiggoma) <sub>&#64;isiggoma</sub> | **0** | 0 | <sub>Goma-Congo</sub> |
+| 902 | [osee gankira](https://github.com/Isog113) <sub>&#64;Isog113</sub> | **0** | 0 | <sub>Congo</sub> |
+| 903 | [Issa Traore](https://github.com/issatraoredev03) <sub>&#64;issatraoredev03</sub> | **0** | 0 | <sub>Brazzaville, Congo</sub> |
+| 904 | [DGTT-CG](https://github.com/it-dgtt-cg) <sub>&#64;it-dgtt-cg</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 905 | [Jeansy GOUYOU](https://github.com/JeansyGouyou60) <sub>&#64;JeansyGouyou60</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 906 | [jeffrey NK](https://github.com/Jeffrey3066) <sub>&#64;Jeffrey3066</sub> | **0** | 0 | <sub>Congo</sub> |
+| 907 | [Bradney Jerardy](https://github.com/Jerard955) <sub>&#64;Jerard955</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 908 | [Jeremie Sikila](https://github.com/jeremie-sikila) <sub>&#64;jeremie-sikila</sub> | **0** | 0 | <sub>Kinshasa(Democratic republic of…</sub> |
+| 909 | [Buingo Joseph](https://github.com/Jodrack) <sub>&#64;Jodrack</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 910 | [Florendo Mazanza](https://github.com/JohoanelDev) <sub>&#64;JohoanelDev</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 911 | [Jonathan243](https://github.com/Jonathan243) <sub>&#64;Jonathan243</sub> | **0** | 0 | <sub>Democratic Republic of Congo</sub> |
+| 912 | [RINXGROUP](https://github.com/jonathankalenda543-oss) <sub>&#64;jonathankalenda543-oss</sub> | **0** | 0 | <sub>Congo</sub> |
+| 913 | [Jonathan Kalonji](https://github.com/jonathankalonji29-netizen) <sub>&#64;jonathankalonji29-netizen</sub> | **0** | 0 | <sub>Kinshasa république démocratiqu…</sub> |
+| 914 | [Joseph369203](https://github.com/joseph3692003) <sub>&#64;joseph3692003</sub> | **0** | 0 | <sub>Congo pointe noire</sub> |
+| 915 | [Joseph Lukashala](https://github.com/Joseph7676) <sub>&#64;Joseph7676</sub> | **0** | 0 | <sub>Congo</sub> |
+| 916 | [NGANGA Jullya Archimède](https://github.com/Jullya-nganga) <sub>&#64;Jullya-nganga</sub> | **0** | 0 | <sub>Brazzaville, République du Congo</sub> |
+| 917 | [Juraj Mihaľov](https://github.com/JurajMFH) <sub>&#64;JurajMFH</sub> | **0** | 0 | <sub>Pointe-Noire, Republic of the C…</sub> |
+| 918 | [KAKUNDE NGOY Philston](https://github.com/KAKUNDE1982) <sub>&#64;KAKUNDE1982</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 919 | [Dorcas-Kanyeres](https://github.com/KanyereDorcas) <sub>&#64;KanyereDorcas</sub> | **0** | 0 | <sub>Congo</sub> |
+| 920 | [Karl Freidrich MOUKOUYOU MABIALA](https://github.com/karl2m) <sub>&#64;karl2m</sub> | **0** | 0 | <sub>Pointe-Noire - Congo</sub> |
+| 921 | [kenny luk](https://github.com/Kenny2891) <sub>&#64;Kenny2891</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 922 | [KESSI](https://github.com/kessidigital) <sub>&#64;kessidigital</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 923 | [v&#95;al&#95;d&#95;es](https://github.com/kezzymassamba-eng) <sub>&#64;kezzymassamba-eng</sub> | **0** | 0 | <sub>Pointe-Noire</sub> |
+| 924 | [Keren FURAHA](https://github.com/kfuraha1409) <sub>&#64;kfuraha1409</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 925 | [KOKO MUSHIGO Gédéon](https://github.com/KOKOGedeon) <sub>&#64;KOKOGedeon</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 926 | [Kongama](https://github.com/Kongama-Academy) <sub>&#64;Kongama-Academy</sub> | **0** | 0 | <sub>Congo-Brazzaville</sub> |
+| 927 | [Exauce KOUMEL](https://github.com/koumelexauce751-coder) <sub>&#64;koumelexauce751-coder</sub> | **0** | 0 | <sub>Congo</sub> |
+| 928 | [JOSUE](https://github.com/kulerdinho2-jpg) <sub>&#64;kulerdinho2-jpg</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 929 | [MIANGUE LARA](https://github.com/laramiangue9-oss) <sub>&#64;laramiangue9-oss</sub> | **0** | 0 | <sub>BRAZZAVILLE</sub> |
+| 930 | [LeroiDavidk20](https://github.com/LeroiDavidk20) <sub>&#64;LeroiDavidk20</sub> | **0** | 0 | <sub>Congo-Brazzaville</sub> |
+| 931 | [Cyrley-Arnaud N&#39;GALIEME](https://github.com/Ley0476) <sub>&#64;Ley0476</sub> | **0** | 0 | <sub>Pointe-Noire, République du Con…</sub> |
+| 932 | [Yohanh Senga](https://github.com/LFY-66) <sub>&#64;LFY-66</sub> | **0** | 0 | <sub>Congo/Brazzaville</sub> |
+| 933 | [Libii Technologies](https://github.com/libiitechnologies) <sub>&#64;libiitechnologies</sub> | **0** | 0 | <sub>Goma, Democratic Republic Of Co…</sub> |
+| 934 | [NGONO](https://github.com/Lois-NGONO) <sub>&#64;Lois-NGONO</sub> | **0** | 0 | <sub>Congo</sub> |
+| 935 | [ji xing ping](https://github.com/lromasco) <sub>&#64;lromasco</sub> | **0** | 0 | <sub>THE PEOPLES democratic republic…</sub> |
+| 936 | [Luc Moyika](https://github.com/lucky-moyika) <sub>&#64;lucky-moyika</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 937 | [LUC PHEMBA](https://github.com/lucphembaofficiel) <sub>&#64;lucphembaofficiel</sub> | **0** | 0 | <sub>Kinshasa, Congo DR</sub> |
+| 938 | [Luvuga Graphix](https://github.com/LuvugaGraphix) <sub>&#64;LuvugaGraphix</sub> | **0** | 0 | <sub>congo</sub> |
+| 939 | [Godefroid Mackila](https://github.com/mackgode-dev) <sub>&#64;mackgode-dev</sub> | **0** | 0 | <sub>Congo DR</sub> |
+| 940 | [Remercie Mampassi](https://github.com/mampassiremerciejuste-stack) <sub>&#64;mampassiremerciejuste-stack</sub> | **0** | 0 | <sub>Congo brazzaville</sub> |
+| 941 | [Marc Franck Mbida](https://github.com/marcfranckmbida-glitch) <sub>&#64;marcfranckmbida-glitch</sub> | **0** | 0 | <sub>Pointe Noire (Congo)</sub> |
+| 942 | [MARIUS OKOMO &#64;](https://github.com/mariusokomo25-pixel) <sub>&#64;mariusokomo25-pixel</sub> | **0** | 0 | <sub>Congo -brazzaville</sub> |
+| 943 | [MASSALA MAYEMBO Mickaël](https://github.com/massala-mm) <sub>&#64;massala-mm</sub> | **0** | 0 | <sub>Congo</sub> |
+| 944 | [Jordan Christ](https://github.com/Matondojordan) <sub>&#64;Matondojordan</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 945 | [Mazarinphilo](https://github.com/Mazarinphilo) <sub>&#64;Mazarinphilo</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 946 | [Paul Rigobert Harel Mboungou](https://github.com/mboungoupaulrigobertharel-19k) <sub>&#64;mboungoupaulrigobertharel-19k</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 947 | [Melaku Y. TEFERI](https://github.com/melaku800) <sub>&#64;melaku800</sub> | **0** | 0 | <sub>Brazzaville, Republic of Congo</sub> |
+| 948 | [Merlin Kamasatua](https://github.com/merlinkamasatua) <sub>&#64;merlinkamasatua</sub> | **0** | 0 | <sub>Kinshasa, Democratic Republic o…</sub> |
+| 949 | [monsieur enock](https://github.com/monsieurenock6-svg) <sub>&#64;monsieurenock6-svg</sub> | **0** | 0 | <sub>Congo</sub> |
+| 950 | [MRDev12](https://github.com/MRDev12) <sub>&#64;MRDev12</sub> | **0** | 0 | <sub>Congo</sub> |
+| 951 | [Manu Christian](https://github.com/Mtik10) <sub>&#64;Mtik10</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 952 | [Richard Mulaji](https://github.com/mulajirichard14-gif) <sub>&#64;mulajirichard14-gif</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 953 | [Armel MUMBERE](https://github.com/mumberea) <sub>&#64;mumberea</sub> | **0** | 0 | <sub>Kinshasa, R.D. Congo</sub> |
+| 954 | [Nathan BelN](https://github.com/Nathan-BelN) <sub>&#64;Nathan-BelN</sub> | **0** | 0 | <sub>POinte-Noire, République du Con…</sub> |
+| 955 | [Nathsy&#95;Tch&#95;L](https://github.com/nathsygamer10-cell) <sub>&#64;nathsygamer10-cell</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 956 | [Patrick Junior](https://github.com/nellngot-web) <sub>&#64;nellngot-web</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 957 | [IT-Brain&#95;NDINGA](https://github.com/ng5r2pv2v8-spec) <sub>&#64;ng5r2pv2v8-spec</sub> | **0** | 0 | <sub>République Démocratique de Congo</sub> |
+| 958 | [NKOMBO MANTSIKA Christ](https://github.com/NKOMBO-cloud) <sub>&#64;NKOMBO-cloud</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 959 | [WILLIAM Quam](https://github.com/Nomadic-Viking) <sub>&#64;Nomadic-Viking</sub> | **0** | 0 | <sub>Currently the Northwest coast o…</sub> |
+| 960 | [Nsankolo medy](https://github.com/nsankolojob-lab) <sub>&#64;nsankolojob-lab</sub> | **0** | 0 | <sub>Democratic Republic of Congo</sub> |
+| 961 | [Prince](https://github.com/obi-one14) <sub>&#64;obi-one14</sub> | **0** | 0 | <sub>Congo</sub> |
+| 962 | [Okjobs](https://github.com/okjobstm) <sub>&#64;okjobstm</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 963 | [Lord Rossy ONKILEKEMI](https://github.com/ONKILEKEMI) <sub>&#64;ONKILEKEMI</sub> | **0** | 0 | <sub>Brazzaville - CONGO</sub> |
+| 964 | [Victoir opina le cedi noir](https://github.com/opinarachelle5-blip) <sub>&#64;opinarachelle5-blip</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 965 | [Pamm-event&#95;officiel](https://github.com/pammevent-stack) <sub>&#64;pammevent-stack</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 966 | [paulmi mikolo](https://github.com/paulmi-mikolo) <sub>&#64;paulmi-mikolo</sub> | **0** | 0 | <sub>République du Congo</sub> |
+| 967 | [Paul Stone](https://github.com/pgmplomberie-blip) <sub>&#64;pgmplomberie-blip</sub> | **0** | 0 | <sub>Pointe Noire</sub> |
+| 968 | [Delors](https://github.com/prezdee) <sub>&#64;prezdee</sub> | **0** | 0 | <sub>Kinshasha DR Congo</sub> |
+| 969 | [PRINCE KALUMUNA](https://github.com/Prince159-max) <sub>&#64;Prince159-max</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 970 | [Priscille MALONGA](https://github.com/priscillearmella-cloud) <sub>&#64;priscillearmella-cloud</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 971 | [Prisson](https://github.com/Prisson) <sub>&#64;Prisson</sub> | **0** | 0 | <sub>Pointe Noire</sub> |
+| 972 | [mat](https://github.com/projectmat82-ops) <sub>&#64;projectmat82-ops</sub> | **0** | 0 | <sub>brazzaville</sub> |
+| 973 | [Providencia](https://github.com/ProvidenceBara3) <sub>&#64;ProvidenceBara3</sub> | **0** | 0 | <sub>Goma- DR CONGO</sub> |
+| 974 | [Ir ETIENNE KALANGA](https://github.com/PYTIENNE) <sub>&#64;PYTIENNE</sub> | **0** | 0 | <sub>CONGO, LOMAMI, NGANDAJIKA</sub> |
+| 975 | [Boslin Arc-En-Ciel DiaBankana](https://github.com/rainbowdiabankana-prog) <sub>&#64;rainbowdiabankana-prog</sub> | **0** | 0 | <sub>Republique of congo</sub> |
+| 976 | [MELACK](https://github.com/ramsesmelack) <sub>&#64;ramsesmelack</sub> | **0** | 0 | <sub>Sembé Sangha Congo Brazzaville</sub> |
+| 977 | [Raziel BACKOULAS](https://github.com/razielbackoulas) <sub>&#64;razielbackoulas</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 978 | [revenu-coder](https://github.com/revenudev) <sub>&#64;revenudev</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 979 | [Romaric Tour Guide](https://github.com/romarictourguide) <sub>&#64;romarictourguide</sub> | **0** | 0 | <sub>Congo</sub> |
+| 980 | [rosaire1998](https://github.com/rosaire1998) <sub>&#64;rosaire1998</sub> | **0** | 0 | <sub>CONGO</sub> |
+| 981 | [SAFOU Poupouche Lotsé](https://github.com/safoupoupouche) <sub>&#64;safoupoupouche</sub> | **0** | 0 | <sub>Congo - Brazzaville</sub> |
+| 982 | [saintbenidephilsinwandza-beep](https://github.com/saintbenidephilsinwandza-beep) <sub>&#64;saintbenidephilsinwandza-beep</sub> | **0** | 0 | <sub>Kintélé péage, Brazzaville</sub> |
+| 983 | [SAMER SURUR](https://github.com/samersurur-wq) <sub>&#64;samersurur-wq</sub> | **0** | 0 | <sub>Congo</sub> |
+| 984 | [Sam&#95;Prod](https://github.com/samuelprosper) <sub>&#64;samuelprosper</sub> | **0** | 0 | <sub>Congo-Brazzaville</sub> |
+| 985 | [Sarah A.](https://github.com/saraha-dev) <sub>&#64;saraha-dev</sub> | **0** | 0 | <sub>Brazzaville</sub> |
+| 986 | [Serge makonga](https://github.com/sergemakonga) <sub>&#64;sergemakonga</sub> | **0** | 0 | <sub>Lubumbashi république démocrati…</sub> |
+| 987 | [Monsieur l&#39;Ambassadeur Joyeux Aurel Pré…](https://github.com/SJL-Ambassadeur) <sub>&#64;SJL-Ambassadeur</sub> | **0** | 0 | <sub>Brazzaville, Republic of the Co…</sub> |
+| 988 | [Johnson Smytch](https://github.com/smytch) <sub>&#64;smytch</sub> | **0** | 0 | <sub>Rép du Congo / Brazzaville</sub> |
+| 989 | [Steeven Mulale](https://github.com/Steevy-debug) <sub>&#64;Steevy-debug</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
+| 990 | [syljorez&#95;darlon](https://github.com/syljorezcreation-byte) <sub>&#64;syljorezcreation-byte</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 991 | [Ntech Development](https://github.com/takisone) <sub>&#64;takisone</sub> | **0** | 0 | <sub>République du Congo</sub> |
+| 992 | [TCHI-BOU Ing](https://github.com/tchikodibm-dotcom) <sub>&#64;tchikodibm-dotcom</sub> | **0** | 0 | <sub>Pointe-Noire</sub> |
+| 993 | [christ strauss kimbata](https://github.com/TechMasterSupport) <sub>&#64;TechMasterSupport</sub> | **0** | 0 | <sub>Congo</sub> |
+| 994 | [Bouma](https://github.com/timplardbouma) <sub>&#64;timplardbouma</sub> | **0** | 0 | <sub>Congo</sub> |
+| 995 | [Pirate21💀](https://github.com/tokanou21) <sub>&#64;tokanou21</sub> | **0** | 0 | <sub>Congo Brazzaville</sub> |
+| 996 | [vernant Nganga](https://github.com/vernant-Nganga) <sub>&#64;vernant-Nganga</sub> | **0** | 0 | <sub>Congo</sub> |
+| 997 | [Valéry](https://github.com/vipanga) <sub>&#64;vipanga</sub> | **0** | 0 | <sub>D.R. Congo</sub> |
+| 998 | [Sundsu Shedim](https://github.com/visibleair1) <sub>&#64;visibleair1</sub> | **0** | 0 | <sub>Congo</sub> |
+| 999 | [Wangbab&#39;s](https://github.com/Wangbabs) <sub>&#64;Wangbabs</sub> | **0** | 0 | <sub>République du Congo</sub> |
+| 1000 | [Elie Watson](https://github.com/Watson-gif) <sub>&#64;Watson-gif</sub> | **0** | 0 | <sub>Congo (République démocratique…</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Brazzaville | 244 | ████████ | #5 <a href="https://github.com/hkfmz">&#64;hkfmz</a> |
+| Brazzaville | 243 | ████████ | #5 <a href="https://github.com/hkfmz">&#64;hkfmz</a> |
 | Congo | 163 | █████▍ | #1 <a href="https://github.com/chronoss09">&#64;chronoss09</a> |
 | Congo Brazzaville | 65 | ██▏ | #9 <a href="https://github.com/btr-ss">&#64;btr-ss</a> |
 | Pointe-Noire | 58 | █▉ | #16 <a href="https://github.com/louzolo123">&#64;louzolo123</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,008 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 23 of 46 in round 1.
+- Organizations are excluded. 1,009 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 26 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

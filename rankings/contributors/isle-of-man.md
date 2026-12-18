@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 141</sub> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 365</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 142</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>141</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>142</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–141
+### Ranks 101–142
 
 <details>
-<summary><b>Ranks 101–141</b></summary>
+<summary><b>Ranks 101–142</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -948,33 +948,34 @@
 | 112 | [Tobias Morris](https://github.com/tobiasmorrisyb) <sub>&#64;tobiasmorrisyb</sub> | **1** | 1 | 0 | 0 | 0 |
 | 113 | [leewillis](https://github.com/leewillis) <sub>&#64;leewillis</sub> | **1** | 1 | 0 | 0 | 0 |
 | 114 | [Robert Crichton](https://github.com/robertc-cl) <sub>&#64;robertc-cl</sub> | **1** | 1 | 0 | 0 | 0 |
-| 115 | [Matt Ward](https://github.com/dannmat) <sub>&#64;dannmat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 116 | [Ash Leece](https://github.com/AshLeece) <sub>&#64;AshLeece</sub> | **1** | 0 | 0 | 0 | 1 |
-| 117 | [Jon Douglas-Beveridge](https://github.com/JBevvy) <sub>&#64;JBevvy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 118 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 119 | [Ctrl&#95;Alt&#95;Ed](https://github.com/CtrlAltEd) <sub>&#64;CtrlAltEd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 120 | [Optimus Fabius](https://github.com/fabiusoptimus) <sub>&#64;fabiusoptimus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 121 | [Matthew Sayle Danucore](https://github.com/MSayleDanucore) <sub>&#64;MSayleDanucore</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [Siren](https://github.com/apravvast-byte) <sub>&#64;apravvast-byte</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Viktor Capkanovski](https://github.com/capkanovskiv93-max) <sub>&#64;capkanovskiv93-max</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [CDAL-GC](https://github.com/CDAL-GC) <sub>&#64;CDAL-GC</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [Jack Christian](https://github.com/chrisjac1) <sub>&#64;chrisjac1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [Bryan&#64;Danucore](https://github.com/DanucoreBryan) <sub>&#64;DanucoreBryan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Dr. Ram Aesthetic](https://github.com/drramaesthetics) <sub>&#64;drramaesthetics</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Leonardo Garcia](https://github.com/garcileo-flutterint) <sub>&#64;garcileo-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [Michael Hogan](https://github.com/hoganmic-flutterint) <sub>&#64;hoganmic-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [Jack Stevens](https://github.com/JackStevensKL) <sub>&#64;JackStevensKL</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [J Bourne-Williams](https://github.com/jasonbw68-lab) <sub>&#64;jasonbw68-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 132 | [Julio Doce Diaz](https://github.com/jdocediaz) <sub>&#64;jdocediaz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Liam Cain](https://github.com/LiamCain-Utmost) <sub>&#64;LiamCain-Utmost</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Liam Moffatt](https://github.com/LiamM3Man) <sub>&#64;LiamM3Man</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [David McGhee](https://github.com/mcghedav-flutterint) <sub>&#64;mcghedav-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
-| 136 | [Oli Allen](https://github.com/oli-esurv) <sub>&#64;oli-esurv</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [Chris Robottom](https://github.com/robotchr-flutterint) <sub>&#64;robotchr-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
-| 138 | [Cheryl Alice](https://github.com/Starbug-Class-II) <sub>&#64;Starbug-Class-II</sub> | **1** | 0 | 0 | 0 | 0 |
-| 139 | [subhashgupta349](https://github.com/subhashgupta349) <sub>&#64;subhashgupta349</sub> | **1** | 0 | 0 | 0 | 0 |
-| 140 | [Tim Goldy](https://github.com/timg-flutterint) <sub>&#64;timg-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
-| 141 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
+| 115 | [Persona ?!](https://github.com/HylianInkCat) <sub>&#64;HylianInkCat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 116 | [Matt Ward](https://github.com/dannmat) <sub>&#64;dannmat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [Ash Leece](https://github.com/AshLeece) <sub>&#64;AshLeece</sub> | **1** | 0 | 0 | 0 | 1 |
+| 118 | [Jon Douglas-Beveridge](https://github.com/JBevvy) <sub>&#64;JBevvy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 119 | [Applikation UK](https://github.com/ApplikationUK) <sub>&#64;ApplikationUK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 120 | [Ctrl&#95;Alt&#95;Ed](https://github.com/CtrlAltEd) <sub>&#64;CtrlAltEd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [Optimus Fabius](https://github.com/fabiusoptimus) <sub>&#64;fabiusoptimus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Matthew Sayle Danucore](https://github.com/MSayleDanucore) <sub>&#64;MSayleDanucore</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Siren](https://github.com/apravvast-byte) <sub>&#64;apravvast-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Viktor Capkanovski](https://github.com/capkanovskiv93-max) <sub>&#64;capkanovskiv93-max</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [CDAL-GC](https://github.com/CDAL-GC) <sub>&#64;CDAL-GC</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Jack Christian](https://github.com/chrisjac1) <sub>&#64;chrisjac1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Bryan&#64;Danucore](https://github.com/DanucoreBryan) <sub>&#64;DanucoreBryan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [Dr. Ram Aesthetic](https://github.com/drramaesthetics) <sub>&#64;drramaesthetics</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Leonardo Garcia](https://github.com/garcileo-flutterint) <sub>&#64;garcileo-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Michael Hogan](https://github.com/hoganmic-flutterint) <sub>&#64;hoganmic-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Jack Stevens](https://github.com/JackStevensKL) <sub>&#64;JackStevensKL</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [J Bourne-Williams](https://github.com/jasonbw68-lab) <sub>&#64;jasonbw68-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Julio Doce Diaz](https://github.com/jdocediaz) <sub>&#64;jdocediaz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Liam Cain](https://github.com/LiamCain-Utmost) <sub>&#64;LiamCain-Utmost</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Liam Moffatt](https://github.com/LiamM3Man) <sub>&#64;LiamM3Man</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [David McGhee](https://github.com/mcghedav-flutterint) <sub>&#64;mcghedav-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [Oli Allen](https://github.com/oli-esurv) <sub>&#64;oli-esurv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 138 | [Chris Robottom](https://github.com/robotchr-flutterint) <sub>&#64;robotchr-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [Cheryl Alice](https://github.com/Starbug-Class-II) <sub>&#64;Starbug-Class-II</sub> | **1** | 0 | 0 | 0 | 0 |
+| 140 | [subhashgupta349](https://github.com/subhashgupta349) <sub>&#64;subhashgupta349</sub> | **1** | 0 | 0 | 0 | 0 |
+| 141 | [Tim Goldy](https://github.com/timg-flutterint) <sub>&#64;timg-flutterint</sub> | **1** | 0 | 0 | 0 | 0 |
+| 142 | [Gregorio O. DeMojeca](https://github.com/vis0) <sub>&#64;vis0</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1038,7 +1039,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 364 of 364 discovered developers (0 awaiting measurement).
+- **Measured:** 365 of 365 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

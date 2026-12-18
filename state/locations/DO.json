@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:6273efa1"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Dominican Republic","kind":"organizations","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T17:56:02.181Z","stats":{"splits":2,"leaves":1,"pages":1}},
+"active": {"term":"Dominican Republic","kind":"organizations","queue":[{"metric":[3125001,6250000],"created":null,"cursor":null,"page":1},{"metric":[0,3125000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T17:56:02.181Z","stats":{"splits":5,"leaves":4,"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":156,"pages":124,"accounts":4855},
+"stats": {"requests":162,"pages":127,"accounts":4855},
 "updatedAt": "2026-12-18T17:56:02.181Z"
 }

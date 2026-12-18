@@ -5,10 +5,10 @@
 "country": {"code":"CR","name":"Costa Rica","slug":"costa-rica"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2015,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2044,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0Mzg1MDM=","login":"Klerith","name":"Fernando Herrera","url":"https://github.com/Klerith","avatarUrl":"https://avatars.githubusercontent.com/u/3438503?s=80&v=4","followers":15664,"publicRepos":579,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":2,"id":"U_kgDOCxYo9w","login":"glittercowboy","name":"TÂCHES","url":"https://github.com/glittercowboy","avatarUrl":"https://avatars.githubusercontent.com/u/186001655?s=80&v=4","followers":1288,"publicRepos":28,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":2,"id":"U_kgDOCxYo9w","login":"glittercowboy","name":"TÂCHES","url":"https://github.com/glittercowboy","avatarUrl":"https://avatars.githubusercontent.com/u/186001655?s=80&v=4","followers":1287,"publicRepos":28,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":3,"id":"MDQ6VXNlcjMwMTY0NDQ3","login":"jorneycr","name":"Jorney Lopez","url":"https://github.com/jorneycr","avatarUrl":"https://avatars.githubusercontent.com/u/30164447?s=80&v=4","followers":768,"publicRepos":111,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"MDQ6VXNlcjM3OTA0","login":"tito","name":"Mathieu Virbel","url":"https://github.com/tito","avatarUrl":"https://avatars.githubusercontent.com/u/37904?s=80&v=4","followers":537,"publicRepos":132,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":5,"id":"MDQ6VXNlcjU1NzYwMDI0","login":"r0r0x-xx","name":"r0r0x","url":"https://github.com/r0r0x-xx","avatarUrl":"https://avatars.githubusercontent.com/u/55760024?s=80&v=4","followers":492,"publicRepos":22,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3NzE2","login":"emunoz","name":"Esteban Muñoz Solís","url":"https://github.com/emunoz","avatarUrl":"https://avatars.githubusercontent.com/u/17716?s=80&v=4","followers":8,"publicRepos":0,"location":"San José, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDODdJM7w","login":"Finn-McNamara","name":"ｎａｃｈ 𑄝 ｓ ᵎᵎ","url":"https://github.com/Finn-McNamara","avatarUrl":"https://avatars.githubusercontent.com/u/231886063?s=80&v=4","followers":8,"publicRepos":0,"location":"Beach House in Costa-Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "2b5de8590553bc51",
-"updatedAt": "2026-12-18T20:16:54.663Z",
+"contentHash": "026a50c3e75ad5dd",
+"updatedAt": "2026-12-18T20:58:37.139Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T20:16:54.663Z"
+"generatedAt": "2026-12-18T20:58:37.139Z"
 }
