@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":4,"candidates":1775,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":161,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjMzOTMwNA==","login":"eimg","name":"Ei Maung","url":"https://github.com/eimg","avatarUrl":"https://avatars.githubusercontent.com/u/339304?s=80&v=4","followers":4424,"publicRepos":111,"location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":1,"id":"MDQ6VXNlcjMzOTMwNA==","login":"eimg","name":"Ei Maung","url":"https://github.com/eimg","avatarUrl":"https://avatars.githubusercontent.com/u/339304?s=80&v=4","followers":4425,"publicRepos":112,"location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjEzMDAxMjE=","login":"minlwin","name":"Min Lwin","url":"https://github.com/minlwin","avatarUrl":"https://avatars.githubusercontent.com/u/1300121?s=80&v=4","followers":1208,"publicRepos":102,"location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":3,"id":"MDQ6VXNlcjcwNTA1MTMy","login":"sannlynnhtun-coding","name":"Sann Lynn Htun","url":"https://github.com/sannlynnhtun-coding","avatarUrl":"https://avatars.githubusercontent.com/u/70505132?s=80&v=4","followers":1086,"publicRepos":464,"location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"U_kgDOC_VgqQ","login":"ScorpioFento","name":"Pyae Sone Tun","url":"https://github.com/ScorpioFento","avatarUrl":"https://avatars.githubusercontent.com/u/200630441?s=80&v=4","followers":883,"publicRepos":5,"location":"Yangon","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
@@ -570,7 +570,7 @@
   {"rank":561,"id":"MDQ6VXNlcjIwNjQ3NDU0","login":"Kayzin-Lama25","name":null,"url":"https://github.com/Kayzin-Lama25","avatarUrl":"https://avatars.githubusercontent.com/u/20647454?s=80&v=4","followers":9,"publicRepos":46,"location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":562,"id":"MDQ6VXNlcjE0ODE3NjQy","login":"ninjastrikers","name":"NinjaStrikers","url":"https://github.com/ninjastrikers","avatarUrl":"https://avatars.githubusercontent.com/u/14817642?s=80&v=4","followers":9,"publicRepos":42,"location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":563,"id":"MDQ6VXNlcjg3ODQyNjMw","login":"acehidan","name":"Aung Aung Oo","url":"https://github.com/acehidan","avatarUrl":"https://avatars.githubusercontent.com/u/87842630?s=80&v=4","followers":9,"publicRepos":40,"location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":564,"id":"U_kgDOBa-4dw","login":"sumyataung20","name":"Hsu","url":"https://github.com/sumyataung20","avatarUrl":"https://avatars.githubusercontent.com/u/95402103?s=80&v=4","followers":9,"publicRepos":34,"location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
+  {"rank":564,"id":"U_kgDOBa-4dw","login":"sumyataung20","name":"Hsu","url":"https://github.com/sumyataung20","avatarUrl":"https://avatars.githubusercontent.com/u/95402103?s=80&v=4","followers":9,"publicRepos":34,"location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":565,"id":"U_kgDOCr7H4g","login":"Ssnig","name":"Kyaw San Htun","url":"https://github.com/Ssnig","avatarUrl":"https://avatars.githubusercontent.com/u/180275170?s=80&v=4","followers":9,"publicRepos":32,"location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":566,"id":"U_kgDOBbgR1Q","login":"waihsu","name":"hsuwai","url":"https://github.com/waihsu","avatarUrl":"https://avatars.githubusercontent.com/u/95949269?s=80&v=4","followers":9,"publicRepos":32,"location":"Myanmar,Mandalay,Wundwin,Tesu","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":567,"id":"MDQ6VXNlcjMyNTA3Mzg4","login":"Hein-Thu-Ya","name":"Hein Thu Ya","url":"https://github.com/Hein-Thu-Ya","avatarUrl":"https://avatars.githubusercontent.com/u/32507388?s=80&v=4","followers":9,"publicRepos":30,"location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOC5ts0w","login":"YawStar","name":"YawStar","url":"https://github.com/YawStar","avatarUrl":"https://avatars.githubusercontent.com/u/194735315?s=80&v=4","followers":4,"publicRepos":15,"location":"Burma (Myanmar)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":1000,"id":"U_kgDOBiQBCw","login":"AKhantKyaw","name":"Aung Khant Kyaw","url":"https://github.com/AKhantKyaw","avatarUrl":"https://avatars.githubusercontent.com/u/103022859?s=80&v=4","followers":4,"publicRepos":14,"location":"Myanmar,Mandalay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "8bfbd7f8b26305de",
-"updatedAt": "2026-12-18T19:33:21.242Z",
+"contentHash": "14713a4d8940014c",
+"updatedAt": "2026-12-18T20:16:54.663Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T19:33:21.242Z"
+"generatedAt": "2026-12-18T20:16:54.663Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim</sub></td>
-<td align="right"><b>25,337</b></td>
+<td align="right"><b>25,336</b></td>
 <td align="right">234</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sonnysangha"><img src="https://avatars.githubusercontent.com/u/24712956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonnysangha"><b>Sonny Sangha</b></a><br><sub>&#64;sonnysangha</sub></td>
-<td align="right"><b>5,179</b></td>
+<td align="right"><b>5,178</b></td>
 <td align="right">102</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/batermj"><img src="https://avatars.githubusercontent.com/u/250445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batermj"><b>Bater.Makhabel</b></a><br><sub>&#64;batermj</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,801</b></td>
 <td align="right">2,390</td>
 <td><sub>Abu Dhabi, UAE</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,730 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,735 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

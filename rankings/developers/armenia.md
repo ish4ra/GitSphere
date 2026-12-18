@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Robi2810"><img src="https://avatars.githubusercontent.com/u/99342659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Robi2810"><b>Rodion</b></a><br><sub>&#64;Robi2810</sub></td>
-<td align="right"><b>1,795</b></td>
+<td align="right"><b>1,794</b></td>
 <td align="right">31</td>
 <td><sub>Yerevan</sub></td>
 </tr>
@@ -738,7 +738,7 @@
 | 104 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **67** | 69 | <sub>Yerevan, Armenia</sub> |
 | 105 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
 | 106 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **67** | 1 | <sub>Yerevan, Armenia</sub> |
-| 107 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **67** | 0 | <sub>Yerevan</sub> |
+| 107 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **66** | 0 | <sub>Yerevan</sub> |
 | 108 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
 | 109 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |
 | 110 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **65** | 39 | <sub>Armenia</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,906 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,940 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>447</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;303k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>447</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;303k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -242,15 +242,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主 🌈🌝🐳🏳️🌈</b></a><br><sub>&#64;limbopro · 2,778 followers</sub></td>
-<td align="right"><b>2,069</b></td>
-<td align="right">2,067</td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/fluffynuts"><img src="https://avatars.githubusercontent.com/u/4669340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffynuts"><b>Davyd McColl</b></a><br><sub>&#64;fluffynuts · 67 followers</sub></td>
 <td align="right"><b>2,066</b></td>
 <td align="right">1,917</td>
@@ -259,13 +250,22 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/mrinc"><img src="https://avatars.githubusercontent.com/u/4445914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrinc"><b>Mitchell R</b></a><br><sub>&#64;mrinc · 18 followers</sub></td>
 <td align="right"><b>2,064</b></td>
 <td align="right">1,882</td>
 <td align="right">115</td>
 <td align="right">42</td>
 <td align="right">24</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/limbopro"><img src="https://avatars.githubusercontent.com/u/53378607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limbopro"><b>毒奶博主 🌈🌝🐳🏳️🌈</b></a><br><sub>&#64;limbopro · 2,781 followers</sub></td>
+<td align="right"><b>2,007</b></td>
+<td align="right">2,005</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1012,12 +1012,12 @@
 | 176 | [Sacha Wharton](https://github.com/sachajw) <sub>&#64;sachajw</sub> | **197** | 97 | 4 | 0 | 5 |
 | 177 | [Donald Mxolisi Mohlala](https://github.com/ByteBeem) <sub>&#64;ByteBeem</sub> | **187** | 161 | 6 | 0 | 0 |
 | 178 | [Rehan van der Merwe](https://github.com/rehanvdm) <sub>&#64;rehanvdm</sub> | **187** | 94 | 50 | 23 | 13 |
-| 179 | [Leon Jacobs](https://github.com/leonjza) <sub>&#64;leonjza</sub> | **181** | 167 | 4 | 1 | 3 |
-| 180 | [Dennis Mmachoene Ramara](https://github.com/dennis-mmachoene) <sub>&#64;dennis-mmachoene</sub> | **181** | 120 | 46 | 0 | 0 |
-| 181 | [Yattish Ramhorry](https://github.com/yattishr) <sub>&#64;yattishr</sub> | **177** | 161 | 2 | 0 | 9 |
-| 182 | [Dellan Muchengapadare](https://github.com/mactunechy) <sub>&#64;mactunechy</sub> | **175** | 165 | 9 | 0 | 0 |
-| 183 | [George T Chakama](https://github.com/gtchakama) <sub>&#64;gtchakama</sub> | **175** | 109 | 12 | 5 | 36 |
-| 184 | [Andrew van der Westhuizen](https://github.com/avanderw) <sub>&#64;avanderw</sub> | **173** | 164 | 0 | 0 | 3 |
+| 179 | [Dennis Mmachoene Ramara](https://github.com/dennis-mmachoene) <sub>&#64;dennis-mmachoene</sub> | **181** | 120 | 46 | 0 | 0 |
+| 180 | [Yattish Ramhorry](https://github.com/yattishr) <sub>&#64;yattishr</sub> | **177** | 161 | 2 | 0 | 9 |
+| 181 | [Dellan Muchengapadare](https://github.com/mactunechy) <sub>&#64;mactunechy</sub> | **175** | 165 | 9 | 0 | 0 |
+| 182 | [George T Chakama](https://github.com/gtchakama) <sub>&#64;gtchakama</sub> | **175** | 109 | 12 | 5 | 36 |
+| 183 | [Andrew van der Westhuizen](https://github.com/avanderw) <sub>&#64;avanderw</sub> | **173** | 164 | 0 | 0 | 3 |
+| 184 | [Leon Jacobs](https://github.com/leonjza) <sub>&#64;leonjza</sub> | **169** | 158 | 3 | 1 | 2 |
 | 185 | [Ross](https://github.com/hypn) <sub>&#64;hypn</sub> | **169** | 146 | 2 | 0 | 0 |
 | 186 | [Clayton Siby](https://github.com/ClaytonSiby) <sub>&#64;ClaytonSiby</sub> | **168** | 162 | 4 | 0 | 0 |
 | 187 | [Corneil du Plessis](https://github.com/corneil) <sub>&#64;corneil</sub> | **167** | 156 | 1 | 0 | 3 |
@@ -1352,7 +1352,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 520 of 2,072 discovered developers (1,552 awaiting measurement).
+- **Measured:** 521 of 2,106 discovered developers (1,585 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

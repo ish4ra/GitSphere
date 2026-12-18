@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>502</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;673k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>502</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;673k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NO.json">JSON</a>
 
 </div>
 
@@ -710,21 +710,21 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/datagutt"><img src="https://avatars.githubusercontent.com/u/67436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datagutt"><b>Thomas Lekanger</b></a><br><sub>&#64;datagutt · 228 followers</sub></td>
-<td align="right"><b>2,322</b></td>
-<td align="right">2,184</td>
-<td align="right">92</td>
-<td align="right">1</td>
-<td align="right">11</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/johansolbakken"><img src="https://avatars.githubusercontent.com/u/17887512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johansolbakken"><b>Johan Solbakken</b></a><br><sub>&#64;johansolbakken · 25 followers</sub></td>
 <td align="right"><b>2,315</b></td>
 <td align="right">1,356</td>
 <td align="right">465</td>
 <td align="right">443</td>
 <td align="right">48</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/datagutt"><img src="https://avatars.githubusercontent.com/u/67436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datagutt"><b>Thomas Lekanger</b></a><br><sub>&#64;datagutt · 228 followers</sub></td>
+<td align="right"><b>2,306</b></td>
+<td align="right">2,166</td>
+<td align="right">94</td>
+<td align="right">1</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -964,17 +964,17 @@
 | 128 | [David Toska](https://github.com/davidtoska) <sub>&#64;davidtoska</sub> | **959** | 951 | 5 | 0 | 0 |
 | 129 | [Stig B. Dørmænen](https://github.com/stigbd) <sub>&#64;stigbd</sub> | **929** | 666 | 167 | 2 | 87 |
 | 130 | [Dennis Ivanov](https://github.com/sxiii) <sub>&#64;sxiii</sub> | **925** | 864 | 27 | 0 | 7 |
-| 131 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **917** | 744 | 78 | 25 | 50 |
-| 132 | [Alexander Ponomarenko](https://github.com/Ponomaleks) <sub>&#64;Ponomaleks</sub> | **913** | 799 | 52 | 13 | 0 |
-| 133 | [Arvid Lundervold](https://github.com/arvidl) <sub>&#64;arvidl</sub> | **909** | 893 | 6 | 0 | 0 |
-| 134 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **905** | 255 | 167 | 277 | 186 |
-| 135 | [Sérgio Silveira](https://github.com/RagingKore) <sub>&#64;RagingKore</sub> | **904** | 831 | 33 | 23 | 2 |
-| 136 | [Birger Johan Nordølum](https://github.com/MindTooth) <sub>&#64;MindTooth</sub> | **899** | 483 | 308 | 26 | 46 |
-| 137 | [Kasper](https://github.com/kasper9n) <sub>&#64;kasper9n</sub> | **883** | 835 | 14 | 1 | 28 |
-| 138 | [Thomas Hagelien](https://github.com/quaat) <sub>&#64;quaat</sub> | **848** | 335 | 266 | 4 | 200 |
-| 139 | [Chris Searle](https://github.com/chrissearle) <sub>&#64;chrissearle</sub> | **833** | 715 | 38 | 44 | 25 |
-| 140 | [Bjørn Remseth](https://github.com/la3lma) <sub>&#64;la3lma</sub> | **827** | 655 | 137 | 3 | 27 |
-| 141 | [Thomas Jensen](https://github.com/th0jensen) <sub>&#64;th0jensen</sub> | **813** | 701 | 76 | 1 | 15 |
+| 131 | [Alexander Ponomarenko](https://github.com/Ponomaleks) <sub>&#64;Ponomaleks</sub> | **913** | 799 | 52 | 13 | 0 |
+| 132 | [Arvid Lundervold](https://github.com/arvidl) <sub>&#64;arvidl</sub> | **909** | 893 | 6 | 0 | 0 |
+| 133 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **905** | 255 | 167 | 277 | 186 |
+| 134 | [Sérgio Silveira](https://github.com/RagingKore) <sub>&#64;RagingKore</sub> | **904** | 831 | 33 | 23 | 2 |
+| 135 | [Birger Johan Nordølum](https://github.com/MindTooth) <sub>&#64;MindTooth</sub> | **899** | 483 | 308 | 26 | 46 |
+| 136 | [Kasper](https://github.com/kasper9n) <sub>&#64;kasper9n</sub> | **883** | 835 | 14 | 1 | 28 |
+| 137 | [Thomas Hagelien](https://github.com/quaat) <sub>&#64;quaat</sub> | **848** | 335 | 266 | 4 | 200 |
+| 138 | [Chris Searle](https://github.com/chrissearle) <sub>&#64;chrissearle</sub> | **833** | 715 | 38 | 44 | 25 |
+| 139 | [Bjørn Remseth](https://github.com/la3lma) <sub>&#64;la3lma</sub> | **827** | 655 | 137 | 3 | 27 |
+| 140 | [Thomas Jensen](https://github.com/th0jensen) <sub>&#64;th0jensen</sub> | **813** | 701 | 76 | 1 | 15 |
+| 141 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **806** | 687 | 25 | 26 | 50 |
 | 142 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **783** | 583 | 89 | 101 | 5 |
 | 143 | [Espen Klem](https://github.com/eklem) <sub>&#64;eklem</sub> | **764** | 640 | 1 | 6 | 114 |
 | 144 | [kivattt](https://github.com/kivattt) <sub>&#64;kivattt</sub> | **748** | 699 | 31 | 1 | 2 |
@@ -1016,15 +1016,15 @@
 | 180 | [Fredrik Høisæther Rasch](https://github.com/fredrikhr) <sub>&#64;fredrikhr</sub> | **565** | 514 | 1 | 44 | 1 |
 | 181 | [Eivind Norling](https://github.com/EwyBoy) <sub>&#64;EwyBoy</sub> | **563** | 409 | 147 | 5 | 1 |
 | 182 | [Christopher Kolstad](https://github.com/chriswk) <sub>&#64;chriswk</sub> | **541** | 210 | 132 | 196 | 2 |
-| 183 | [Mårten Rånge](https://github.com/mrange) <sub>&#64;mrange</sub> | **538** | 518 | 13 | 0 | 0 |
-| 184 | [Valentin David](https://github.com/valentindavid) <sub>&#64;valentindavid</sub> | **528** | 131 | 145 | 235 | 6 |
-| 185 | [Roy Sigurd Karlsbakk](https://github.com/rkarlsba) <sub>&#64;rkarlsba</sub> | **526** | 468 | 4 | 0 | 36 |
-| 186 | [Mats Estensen](https://github.com/matsest) <sub>&#64;matsest</sub> | **523** | 487 | 14 | 0 | 10 |
-| 187 | [Melvin L](https://github.com/Flangvik) <sub>&#64;Flangvik</sub> | **518** | 506 | 0 | 0 | 0 |
-| 188 | [Christian &lt;kimo&gt; B.](https://github.com/kimocoder) <sub>&#64;kimocoder</sub> | **498** | 338 | 127 | 0 | 2 |
-| 189 | [Gregor Decristoforo](https://github.com/gregordecristoforo) <sub>&#64;gregordecristoforo</sub> | **497** | 291 | 102 | 54 | 34 |
-| 190 | [Christoffer Winterkvist](https://github.com/zenangst) <sub>&#64;zenangst</sub> | **492** | 455 | 24 | 1 | 2 |
-| 191 | [Christian Johansen](https://github.com/cjohansen) <sub>&#64;cjohansen</sub> | **477** | 463 | 10 | 3 | 1 |
+| 183 | [Trond Hindenes](https://github.com/trondhindenes) <sub>&#64;trondhindenes</sub> | **540** | 366 | 90 | 0 | 65 |
+| 184 | [Mårten Rånge](https://github.com/mrange) <sub>&#64;mrange</sub> | **538** | 518 | 13 | 0 | 0 |
+| 185 | [Valentin David](https://github.com/valentindavid) <sub>&#64;valentindavid</sub> | **528** | 131 | 145 | 235 | 6 |
+| 186 | [Roy Sigurd Karlsbakk](https://github.com/rkarlsba) <sub>&#64;rkarlsba</sub> | **526** | 468 | 4 | 0 | 36 |
+| 187 | [Mats Estensen](https://github.com/matsest) <sub>&#64;matsest</sub> | **523** | 487 | 14 | 0 | 10 |
+| 188 | [Melvin L](https://github.com/Flangvik) <sub>&#64;Flangvik</sub> | **518** | 506 | 0 | 0 | 0 |
+| 189 | [Christian &lt;kimo&gt; B.](https://github.com/kimocoder) <sub>&#64;kimocoder</sub> | **498** | 338 | 127 | 0 | 2 |
+| 190 | [Gregor Decristoforo](https://github.com/gregordecristoforo) <sub>&#64;gregordecristoforo</sub> | **497** | 291 | 102 | 54 | 34 |
+| 191 | [Christoffer Winterkvist](https://github.com/zenangst) <sub>&#64;zenangst</sub> | **492** | 455 | 24 | 1 | 2 |
 | 192 | [Bjorn](https://github.com/thebjorn) <sub>&#64;thebjorn</sub> | **473** | 435 | 21 | 1 | 9 |
 | 193 | [Ole-André](https://github.com/rodlie) <sub>&#64;rodlie</sub> | **467** | 416 | 23 | 2 | 15 |
 | 194 | [Bernhard Richter](https://github.com/seesharper) <sub>&#64;seesharper</sub> | **462** | 349 | 106 | 2 | 4 |
@@ -1037,11 +1037,11 @@
 | 201 | [Thomas Hjelde Thoresen](https://github.com/thomasht86) <sub>&#64;thomasht86</sub> | **432** | 94 | 184 | 123 | 26 |
 | 202 | [Sondre Halvorsen](https://github.com/sonhal) <sub>&#64;sonhal</sub> | **431** | 249 | 161 | 0 | 13 |
 | 203 | [Johan von Forstner](https://github.com/johan12345) <sub>&#64;johan12345</sub> | **425** | 419 | 1 | 1 | 2 |
-| 204 | [Trond Hindenes](https://github.com/trondhindenes) <sub>&#64;trondhindenes</sub> | **418** | 282 | 59 | 0 | 57 |
-| 205 | [Thomas Thomassen](https://github.com/thomthom) <sub>&#64;thomthom</sub> | **416** | 250 | 38 | 22 | 92 |
-| 206 | [Vegar Ringdal](https://github.com/vegarringdal) <sub>&#64;vegarringdal</sub> | **415** | 363 | 28 | 0 | 9 |
-| 207 | [nwgat](https://github.com/nwgat) <sub>&#64;nwgat</sub> | **414** | 294 | 86 | 0 | 13 |
-| 208 | [Jostein Kjønigsen](https://github.com/josteink) <sub>&#64;josteink</sub> | **412** | 239 | 5 | 157 | 9 |
+| 204 | [Vegar Ringdal](https://github.com/vegarringdal) <sub>&#64;vegarringdal</sub> | **415** | 363 | 28 | 0 | 9 |
+| 205 | [nwgat](https://github.com/nwgat) <sub>&#64;nwgat</sub> | **414** | 294 | 86 | 0 | 13 |
+| 206 | [Thomas Thomassen](https://github.com/thomthom) <sub>&#64;thomthom</sub> | **412** | 247 | 39 | 21 | 92 |
+| 207 | [Jostein Kjønigsen](https://github.com/josteink) <sub>&#64;josteink</sub> | **412** | 239 | 5 | 157 | 9 |
+| 208 | [Christian Johansen](https://github.com/cjohansen) <sub>&#64;cjohansen</sub> | **404** | 390 | 10 | 3 | 1 |
 | 209 | [Martin Dørum](https://github.com/mortie) <sub>&#64;mortie</sub> | **403** | 383 | 8 | 0 | 5 |
 | 210 | [Shawn Rutledge](https://github.com/ec1oud) <sub>&#64;ec1oud</sub> | **403** | 345 | 32 | 1 | 14 |
 | 211 | [Matthew Grainger](https://github.com/DrMattG) <sub>&#64;DrMattG</sub> | **401** | 286 | 22 | 28 | 46 |
@@ -1415,7 +1415,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 533 of 1,996 discovered developers (1,463 awaiting measurement).
+- **Measured:** 534 of 1,996 discovered developers (1,462 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 167 in round 1.

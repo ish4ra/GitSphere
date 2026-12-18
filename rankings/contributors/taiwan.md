@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 472</sub> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 473</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>472</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;739k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;739k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TW.json">JSON</a>
 
 </div>
 
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/twtrubiks"><img src="https://avatars.githubusercontent.com/u/16622269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twtrubiks"><b>twtrubiks</b></a><br><sub>&#64;twtrubiks · 2,400 followers</sub></td>
+<td><a href="https://github.com/twtrubiks"><img src="https://avatars.githubusercontent.com/u/16622269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twtrubiks"><b>twtrubiks</b></a><br><sub>&#64;twtrubiks · 2,399 followers</sub></td>
 <td align="right"><b>1,871</b></td>
 <td align="right">1,824</td>
 <td align="right">19</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–472
+### Ranks 101–473
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -951,8 +951,8 @@
 | 115 | [Johnson Liang](https://github.com/MrOrz) <sub>&#64;MrOrz</sub> | **1,371** | 881 | 282 | 132 | 68 |
 | 116 | [Jacob Hsu](https://github.com/JacobHsu) <sub>&#64;JacobHsu</sub> | **1,367** | 1,248 | 24 | 0 | 29 |
 | 117 | [Eason Kang](https://github.com/yiskang) <sub>&#64;yiskang</sub> | **1,347** | 1,271 | 32 | 0 | 34 |
-| 118 | [Magic Len (Ron Li)](https://github.com/magiclen) <sub>&#64;magiclen</sub> | **1,343** | 1,325 | 6 | 0 | 7 |
-| 119 | [李進興 Vulcan](https://github.com/vulcanlee) <sub>&#64;vulcanlee</sub> | **1,342** | 1,316 | 5 | 0 | 0 |
+| 118 | [李進興 Vulcan](https://github.com/vulcanlee) <sub>&#64;vulcanlee</sub> | **1,342** | 1,316 | 5 | 0 | 0 |
+| 119 | [Magic Len (Ron Li)](https://github.com/magiclen) <sub>&#64;magiclen</sub> | **1,322** | 1,305 | 5 | 0 | 7 |
 | 120 | [Caleb Rogers](https://github.com/komali2) <sub>&#64;komali2</sub> | **1,273** | 804 | 170 | 9 | 283 |
 | 121 | [Andrew Chen](https://github.com/chuenchen309) <sub>&#64;chuenchen309</sub> | **1,263** | 437 | 653 | 24 | 52 |
 | 122 | [MilesChou](https://github.com/MilesChou) <sub>&#64;MilesChou</sub> | **1,224** | 692 | 215 | 26 | 277 |
@@ -971,7 +971,7 @@
 | 135 | [Leo Lu](https://github.com/leoluyi) <sub>&#64;leoluyi</sub> | **985** | 902 | 56 | 0 | 0 |
 | 136 | [石秉修(PING-HSIU SHIH)](https://github.com/isdaniel) <sub>&#64;isdaniel</sub> | **970** | 614 | 324 | 6 | 12 |
 | 137 | [Mars](https://github.com/seanmars) <sub>&#64;seanmars</sub> | **934** | 853 | 13 | 0 | 4 |
-| 138 | [Mike Huang](https://github.com/wellwind) <sub>&#64;wellwind</sub> | **903** | 695 | 184 | 0 | 20 |
+| 138 | [Mike Huang](https://github.com/wellwind) <sub>&#64;wellwind</sub> | **902** | 694 | 184 | 0 | 20 |
 | 139 | [Tzu-ping Chung](https://github.com/uranusjr) <sub>&#64;uranusjr</sub> | **883** | 161 | 145 | 562 | 15 |
 | 140 | [Inndy](https://github.com/Inndy) <sub>&#64;Inndy</sub> | **871** | 837 | 5 | 0 | 5 |
 | 141 | [Train Chen](https://github.com/TrainTravel) <sub>&#64;TrainTravel</sub> | **867** | 731 | 125 | 0 | 2 |
@@ -1069,8 +1069,8 @@
 | 233 | [james&#95;lin](https://github.com/jneo8) <sub>&#64;jneo8</sub> | **319** | 121 | 24 | 141 | 17 |
 | 234 | [david082321](https://github.com/david082321) <sub>&#64;david082321</sub> | **315** | 271 | 12 | 0 | 6 |
 | 235 | [takuya kodama](https://github.com/otegami) <sub>&#64;otegami</sub> | **314** | 154 | 108 | 18 | 22 |
-| 236 | [Gasol Wu](https://github.com/Gasol) <sub>&#64;Gasol</sub> | **313** | 300 | 4 | 0 | 6 |
-| 237 | [Chen Yu Pao](https://github.com/windperson) <sub>&#64;windperson</sub> | **311** | 243 | 7 | 0 | 5 |
+| 236 | [Chen Yu Pao](https://github.com/windperson) <sub>&#64;windperson</sub> | **311** | 243 | 7 | 0 | 5 |
+| 237 | [Gasol Wu](https://github.com/Gasol) <sub>&#64;Gasol</sub> | **307** | 294 | 4 | 0 | 6 |
 | 238 | [Chun-Hao Lien](https://github.com/FlandreDaisuki) <sub>&#64;FlandreDaisuki</sub> | **306** | 301 | 2 | 0 | 0 |
 | 239 | [H.C. Chen](https://github.com/hcchengithub) <sub>&#64;hcchengithub</sub> | **305** | 296 | 2 | 0 | 1 |
 | 240 | [Ymow Wu](https://github.com/ymow) <sub>&#64;ymow</sub> | **302** | 203 | 47 | 0 | 15 |
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–472</b></summary>
+<summary><b>Ranks 251–473</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1301,19 +1301,20 @@
 | 457 | [5idereal](https://github.com/5idereal) <sub>&#64;5idereal</sub> | **2** | 0 | 0 | 0 | 0 |
 | 458 | [CT Ling](https://github.com/lingchingteng) <sub>&#64;lingchingteng</sub> | **2** | 0 | 0 | 0 | 0 |
 | 459 | [Zack Yang](https://github.com/zack9433) <sub>&#64;zack9433</sub> | **2** | 0 | 0 | 0 | 1 |
-| 460 | [othree](https://github.com/othree) <sub>&#64;othree</sub> | **1** | 1 | 0 | 0 | 0 |
-| 461 | [Anson](https://github.com/Lu-Yi-Hsun) <sub>&#64;Lu-Yi-Hsun</sub> | **1** | 0 | 0 | 0 | 0 |
-| 462 | [Fly Chang](https://github.com/leo424y) <sub>&#64;leo424y</sub> | **1** | 0 | 0 | 0 | 0 |
-| 463 | [Allan Lei](https://github.com/allanlei) <sub>&#64;allanlei</sub> | **1** | 0 | 0 | 0 | 1 |
-| 464 | [balduran](https://github.com/balduran) <sub>&#64;balduran</sub> | **1** | 0 | 0 | 0 | 0 |
-| 465 | [Felix](https://github.com/FelixLinBH) <sub>&#64;FelixLinBH</sub> | **1** | 0 | 0 | 0 | 0 |
-| 466 | [Shashika Dharmasena](https://github.com/Shashika007) <sub>&#64;Shashika007</sub> | **1** | 0 | 0 | 0 | 0 |
-| 467 | [Shiao-Szu (Ivan) Chen](https://github.com/plsmaop) <sub>&#64;plsmaop</sub> | **1** | 0 | 1 | 0 | 0 |
-| 468 | [JackChan](https://github.com/jack5241027) <sub>&#64;jack5241027</sub> | **1** | 0 | 0 | 0 | 0 |
-| 469 | [Joseph Liu](https://github.com/natanovia) <sub>&#64;natanovia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 470 | [chitsung.lin](https://github.com/cactis) <sub>&#64;cactis</sub> | **1** | 0 | 0 | 0 | 0 |
-| 471 | [Zest Ho](https://github.com/jackmew) <sub>&#64;jackmew</sub> | **1** | 0 | 0 | 0 | 0 |
-| 472 | [minhaolee](https://github.com/mhlee0328) <sub>&#64;mhlee0328</sub> | **1** | 0 | 0 | 0 | 0 |
+| 460 | [Dennis](https://github.com/dennistang742) <sub>&#64;dennistang742</sub> | **2** | 0 | 0 | 0 | 0 |
+| 461 | [othree](https://github.com/othree) <sub>&#64;othree</sub> | **1** | 1 | 0 | 0 | 0 |
+| 462 | [Anson](https://github.com/Lu-Yi-Hsun) <sub>&#64;Lu-Yi-Hsun</sub> | **1** | 0 | 0 | 0 | 0 |
+| 463 | [Fly Chang](https://github.com/leo424y) <sub>&#64;leo424y</sub> | **1** | 0 | 0 | 0 | 0 |
+| 464 | [Allan Lei](https://github.com/allanlei) <sub>&#64;allanlei</sub> | **1** | 0 | 0 | 0 | 1 |
+| 465 | [balduran](https://github.com/balduran) <sub>&#64;balduran</sub> | **1** | 0 | 0 | 0 | 0 |
+| 466 | [Felix](https://github.com/FelixLinBH) <sub>&#64;FelixLinBH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 467 | [Shashika Dharmasena](https://github.com/Shashika007) <sub>&#64;Shashika007</sub> | **1** | 0 | 0 | 0 | 0 |
+| 468 | [Shiao-Szu (Ivan) Chen](https://github.com/plsmaop) <sub>&#64;plsmaop</sub> | **1** | 0 | 1 | 0 | 0 |
+| 469 | [JackChan](https://github.com/jack5241027) <sub>&#64;jack5241027</sub> | **1** | 0 | 0 | 0 | 0 |
+| 470 | [Joseph Liu](https://github.com/natanovia) <sub>&#64;natanovia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 471 | [chitsung.lin](https://github.com/cactis) <sub>&#64;cactis</sub> | **1** | 0 | 0 | 0 | 0 |
+| 472 | [Zest Ho](https://github.com/jackmew) <sub>&#64;jackmew</sub> | **1** | 0 | 0 | 0 | 0 |
+| 473 | [minhaolee](https://github.com/mhlee0328) <sub>&#64;mhlee0328</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1377,7 +1378,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 516 of 2,015 discovered developers (1,499 awaiting measurement).
+- **Measured:** 517 of 2,040 discovered developers (1,523 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,637</b></td>
+<td align="right"><b>3,638</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri</sub></td>
-<td align="right"><b>2,295</b></td>
+<td align="right"><b>2,293</b></td>
 <td align="right">97</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/www-root"><img src="https://avatars.githubusercontent.com/u/47294326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/www-root"><b>⚞ Asyrm ⚟</b></a><br><sub>&#64;www-root</sub></td>
-<td align="right"><b>1,762</b></td>
+<td align="right"><b>1,761</b></td>
 <td align="right">2</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/VargaDot"><img src="https://avatars.githubusercontent.com/u/110741996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VargaDot"><b>Varga</b></a><br><sub>&#64;VargaDot</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">34</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,939 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

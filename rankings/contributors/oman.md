@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>401</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;396k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>401</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;396k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
@@ -1044,13 +1044,13 @@
 | 208 | [yussufzidan](https://github.com/yussufzidan) <sub>&#64;yussufzidan</sub> | **53** | 49 | 0 | 0 | 1 |
 | 209 | [Ferial Echresh](https://github.com/ferial29) <sub>&#64;ferial29</sub> | **52** | 48 | 0 | 0 | 0 |
 | 210 | [Idris AlTamimi](https://github.com/idrisaltamimi) <sub>&#64;idrisaltamimi</sub> | **52** | 48 | 0 | 0 | 0 |
-| 211 | [Fahad Al Maashani](https://github.com/Fahad-Al-Maashani) <sub>&#64;Fahad-Al-Maashani</sub> | **50** | 32 | 0 | 0 | 0 |
-| 212 | [kaltham11](https://github.com/kaltham11) <sub>&#64;kaltham11</sub> | **49** | 34 | 0 | 0 | 0 |
-| 213 | [Omar Mahmoud](https://github.com/omarmahmoud00) <sub>&#64;omarmahmoud00</sub> | **49** | 33 | 6 | 0 | 0 |
-| 214 | [Sarathkumar K](https://github.com/sarathalapad) <sub>&#64;sarathalapad</sub> | **49** | 30 | 0 | 0 | 0 |
-| 215 | [mohammadrezaaghaei1998](https://github.com/mohammadrezaaghaei1998) <sub>&#64;mohammadrezaaghaei1998</sub> | **48** | 42 | 0 | 0 | 0 |
-| 216 | [Salman KM](https://github.com/Salmankotakuth) <sub>&#64;Salmankotakuth</sub> | **46** | 43 | 0 | 0 | 0 |
-| 217 | [Saqib Qamar](https://github.com/sqbqamar) <sub>&#64;sqbqamar</sub> | **46** | 40 | 0 | 0 | 0 |
+| 211 | [Saqib Qamar](https://github.com/sqbqamar) <sub>&#64;sqbqamar</sub> | **50** | 43 | 0 | 0 | 0 |
+| 212 | [Fahad Al Maashani](https://github.com/Fahad-Al-Maashani) <sub>&#64;Fahad-Al-Maashani</sub> | **50** | 32 | 0 | 0 | 0 |
+| 213 | [kaltham11](https://github.com/kaltham11) <sub>&#64;kaltham11</sub> | **49** | 34 | 0 | 0 | 0 |
+| 214 | [Omar Mahmoud](https://github.com/omarmahmoud00) <sub>&#64;omarmahmoud00</sub> | **49** | 33 | 6 | 0 | 0 |
+| 215 | [Sarathkumar K](https://github.com/sarathalapad) <sub>&#64;sarathalapad</sub> | **49** | 30 | 0 | 0 | 0 |
+| 216 | [mohammadrezaaghaei1998](https://github.com/mohammadrezaaghaei1998) <sub>&#64;mohammadrezaaghaei1998</sub> | **48** | 42 | 0 | 0 | 0 |
+| 217 | [Salman KM](https://github.com/Salmankotakuth) <sub>&#64;Salmankotakuth</sub> | **46** | 43 | 0 | 0 | 0 |
 | 218 | [Amjad Khalfan](https://github.com/i4mjad) <sub>&#64;i4mjad</sub> | **45** | 41 | 0 | 0 | 0 |
 | 219 | [Zainab](https://github.com/zainabnasser294) <sub>&#64;zainabnasser294</sub> | **45** | 38 | 0 | 0 | 0 |
 | 220 | [Da Svilu 3](https://github.com/DaSvilu3) <sub>&#64;DaSvilu3</sub> | **45** | 37 | 1 | 0 | 0 |
@@ -1191,10 +1191,10 @@
 | 347 | [Mohammed Hamad](https://github.com/mohammed9895) <sub>&#64;mohammed9895</sub> | **6** | 4 | 0 | 0 | 0 |
 | 348 | [fatma](https://github.com/fatma-alhabsi) <sub>&#64;fatma-alhabsi</sub> | **6** | 4 | 0 | 0 | 0 |
 | 349 | [Adnan AL-Haddabi](https://github.com/alhaddabi) <sub>&#64;alhaddabi</sub> | **6** | 3 | 0 | 0 | 0 |
-| 350 | [Sulaiman Al Habsi](https://github.com/sulaimanhabsi) <sub>&#64;sulaimanhabsi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 351 | [Faiz Yusuf](https://github.com/faizbinyousuf) <sub>&#64;faizbinyousuf</sub> | **5** | 4 | 0 | 0 | 0 |
-| 352 | [Abdul Rehman](https://github.com/abdulrehman-tech) <sub>&#64;abdulrehman-tech</sub> | **5** | 3 | 0 | 0 | 0 |
-| 353 | [Horiya Albusaidi](https://github.com/EchoCoder20) <sub>&#64;EchoCoder20</sub> | **5** | 3 | 1 | 0 | 0 |
+| 350 | [Majdi Al Dhayabi](https://github.com/EngMajdi) <sub>&#64;EngMajdi</sub> | **6** | 2 | 0 | 0 | 0 |
+| 351 | [Sulaiman Al Habsi](https://github.com/sulaimanhabsi) <sub>&#64;sulaimanhabsi</sub> | **5** | 4 | 0 | 0 | 0 |
+| 352 | [Faiz Yusuf](https://github.com/faizbinyousuf) <sub>&#64;faizbinyousuf</sub> | **5** | 4 | 0 | 0 | 0 |
+| 353 | [Abdul Rehman](https://github.com/abdulrehman-tech) <sub>&#64;abdulrehman-tech</sub> | **5** | 3 | 0 | 0 | 0 |
 | 354 | [Aseel Al Rawahi](https://github.com/DevAseel) <sub>&#64;DevAseel</sub> | **5** | 2 | 0 | 1 | 0 |
 | 355 | [Mariya Al Shaaibi](https://github.com/MariyaMoh) <sub>&#64;MariyaMoh</sub> | **5** | 2 | 1 | 0 | 0 |
 | 356 | [Saqer Al Shukaili](https://github.com/TOZXII) <sub>&#64;TOZXII</sub> | **4** | 3 | 1 | 0 | 0 |
@@ -1306,7 +1306,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 533 of 1,515 discovered developers (982 awaiting measurement).
+- **Measured:** 534 of 1,515 discovered developers (981 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 5 of 46 in round 2.

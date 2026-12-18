@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/NeuralNine"><img src="https://avatars.githubusercontent.com/u/49538132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeuralNine"><b>Florian Dedov</b></a><br><sub>&#64;NeuralNine</sub></td>
-<td align="right"><b>11,143</b></td>
+<td align="right"><b>11,142</b></td>
 <td align="right">21</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KrauseFx"><img src="https://avatars.githubusercontent.com/u/869950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrauseFx"><b>Felix Krause</b></a><br><sub>&#64;KrauseFx</sub></td>
-<td align="right"><b>5,639</b></td>
+<td align="right"><b>5,637</b></td>
 <td align="right">154</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TkDodo"><b>Dominik Dorfmeister 🔮</b></a><br><sub>&#64;TkDodo</sub></td>
-<td align="right"><b>3,583</b></td>
+<td align="right"><b>3,584</b></td>
 <td align="right">62</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/hu8813"><img src="https://avatars.githubusercontent.com/u/38990435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hu8813"><b>hüseyin kaya aydin</b></a><br><sub>&#64;hu8813</sub></td>
-<td align="right"><b>3,416</b></td>
+<td align="right"><b>3,415</b></td>
 <td align="right">53</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/manfredsteyer"><img src="https://avatars.githubusercontent.com/u/1573728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manfredsteyer"><b>Manfred Steyer</b></a><br><sub>&#64;manfredsteyer</sub></td>
-<td align="right"><b>2,702</b></td>
+<td align="right"><b>2,703</b></td>
 <td align="right">749</td>
 <td><sub>Graz, Austria</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,969 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,007 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

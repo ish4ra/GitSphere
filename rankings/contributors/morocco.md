@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>455</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;149k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>455</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;149k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
 
 </div>
 
@@ -1105,10 +1105,10 @@
 | 261 | [Moultamiss Imane](https://github.com/moultamissimane) <sub>&#64;moultamissimane</sub> | **42** | 36 | 0 | 0 | 0 |
 | 262 | [Jad Tounsi](https://github.com/jadouse5) <sub>&#64;jadouse5</sub> | **42** | 35 | 1 | 0 | 0 |
 | 263 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **41** | 35 | 0 | 0 | 0 |
-| 264 | [DotCipher](https://github.com/Wiran-Larbi) <sub>&#64;Wiran-Larbi</sub> | **41** | 30 | 4 | 0 | 0 |
-| 265 | [DARDAR SAAD](https://github.com/stodar) <sub>&#64;stodar</sub> | **40** | 32 | 1 | 0 | 0 |
-| 266 | [oussama ennadafy](https://github.com/oussamaennadafy) <sub>&#64;oussamaennadafy</sub> | **39** | 38 | 0 | 0 | 0 |
-| 267 | [Walid Belfatmi](https://github.com/Qirall79) <sub>&#64;Qirall79</sub> | **39** | 35 | 0 | 0 | 0 |
+| 264 | [DARDAR SAAD](https://github.com/stodar) <sub>&#64;stodar</sub> | **40** | 32 | 1 | 0 | 0 |
+| 265 | [oussama ennadafy](https://github.com/oussamaennadafy) <sub>&#64;oussamaennadafy</sub> | **39** | 38 | 0 | 0 | 0 |
+| 266 | [Walid Belfatmi](https://github.com/Qirall79) <sub>&#64;Qirall79</sub> | **39** | 35 | 0 | 0 | 0 |
+| 267 | [DotCipher](https://github.com/Wiran-Larbi) <sub>&#64;Wiran-Larbi</sub> | **39** | 29 | 3 | 0 | 0 |
 | 268 | [Issam El Jaouhari](https://github.com/IssamElJaouhari) <sub>&#64;IssamElJaouhari</sub> | **39** | 28 | 0 | 0 | 0 |
 | 269 | [aljebra school](https://github.com/aljebraschool) <sub>&#64;aljebraschool</sub> | **39** | 27 | 3 | 0 | 2 |
 | 270 | [Abdelkarim Hajji](https://github.com/abdelkarimhajji) <sub>&#64;abdelkarimhajji</sub> | **39** | 25 | 0 | 0 | 0 |
@@ -1360,7 +1360,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 538 of 2,139 discovered developers (1,601 awaiting measurement).
+- **Measured:** 539 of 2,139 discovered developers (1,600 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

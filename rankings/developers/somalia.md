@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Hasson23"><img src="https://avatars.githubusercontent.com/u/110424641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasson23"><b>Hassan Abdullah</b></a><br><sub>&#64;Hasson23</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">32</td>
 <td><sub>Somalia - Mogadishu</sub></td>
 </tr>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,346 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 99 in round 1.
+- Organizations are excluded. 1,351 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 27 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

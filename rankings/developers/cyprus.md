@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zloirock"><b>Denis Pushkarev</b></a><br><sub>&#64;zloirock</sub></td>
-<td align="right"><b>7,516</b></td>
+<td align="right"><b>7,517</b></td>
 <td align="right">10</td>
 <td><sub>Cyprus, Larnaca</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/blackhatethicalhacking"><img src="https://avatars.githubusercontent.com/u/13942386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackhatethicalhacking"><b>Black Hat Ethical Hacking</b></a><br><sub>&#64;blackhatethicalhacking</sub></td>
-<td align="right"><b>2,183</b></td>
+<td align="right"><b>2,182</b></td>
 <td align="right">366</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/jjoskey"><img src="https://avatars.githubusercontent.com/u/39490479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjoskey"><b>Alexander Ilyin</b></a><br><sub>&#64;jjoskey</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">1</td>
 <td><sub>Cyprus</sub></td>
 </tr>

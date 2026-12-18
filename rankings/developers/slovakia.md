@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 459</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/TheMorc"><img src="https://avatars.githubusercontent.com/u/13377926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheMorc"><b>Richard Gráčik</b></a><br><sub>&#64;TheMorc</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Biskupová, Topolčany, SLOVENSKÓÓ!</sub></td>
 </tr>
 <tr>
@@ -799,13 +799,13 @@
 | 165 | [Boris Bielik](https://github.com/bielikb) <sub>&#64;bielikb</sub> | **51** | 39 | <sub>Bratislava, Slovakia</sub> |
 | 166 | [Roman Sisik](https://github.com/sixo) <sub>&#64;sixo</sub> | **51** | 18 | <sub>Bratislava, Slovakia</sub> |
 | 167 | [Lukáš Poláček](https://github.com/lukipuki) <sub>&#64;lukipuki</sub> | **51** | 14 | <sub>Pezinok, Slovakia</sub> |
-| 168 | [Lubomir Panak](https://github.com/drakh) <sub>&#64;drakh</sub> | **51** | 0 | <sub>Bratislava</sub> |
-| 169 | [Patrik Bóna](https://github.com/mrhead) <sub>&#64;mrhead</sub> | **50** | 58 | <sub>Slovakia</sub> |
-| 170 | [miroslava ka](https://github.com/miroslavaka) <sub>&#64;miroslavaka</sub> | **50** | 56 | <sub>Bratislava, Slovakia</sub> |
-| 171 | [Marian Rusnak](https://github.com/marian-r) <sub>&#64;marian-r</sub> | **50** | 51 | <sub>Kosice, Slovakia</sub> |
-| 172 | [Martyn Davies](https://github.com/martyndavies) <sub>&#64;martyndavies</sub> | **50** | 41 | <sub>Košice, SK</sub> |
-| 173 | [Tomas Pytel](https://github.com/Pytlicek) <sub>&#64;Pytlicek</sub> | **50** | 26 | <sub>Slovakia/Bratislava</sub> |
-| 174 | [Ján Kušnír](https://github.com/yanokusnir-ai) <sub>&#64;yanokusnir-ai</sub> | **50** | 2 | <sub>Slovakia, Bratislava</sub> |
+| 168 | [Patrik Bóna](https://github.com/mrhead) <sub>&#64;mrhead</sub> | **50** | 58 | <sub>Slovakia</sub> |
+| 169 | [miroslava ka](https://github.com/miroslavaka) <sub>&#64;miroslavaka</sub> | **50** | 56 | <sub>Bratislava, Slovakia</sub> |
+| 170 | [Marian Rusnak](https://github.com/marian-r) <sub>&#64;marian-r</sub> | **50** | 51 | <sub>Kosice, Slovakia</sub> |
+| 171 | [Martyn Davies](https://github.com/martyndavies) <sub>&#64;martyndavies</sub> | **50** | 41 | <sub>Košice, SK</sub> |
+| 172 | [Tomas Pytel](https://github.com/Pytlicek) <sub>&#64;Pytlicek</sub> | **50** | 26 | <sub>Slovakia/Bratislava</sub> |
+| 173 | [Ján Kušnír](https://github.com/yanokusnir-ai) <sub>&#64;yanokusnir-ai</sub> | **50** | 2 | <sub>Slovakia, Bratislava</sub> |
+| 174 | [Lubomir Panak](https://github.com/drakh) <sub>&#64;drakh</sub> | **50** | 0 | <sub>Bratislava</sub> |
 | 175 | [Miňo Martiniak](https://github.com/Burgyn) <sub>&#64;Burgyn</sub> | **49** | 112 | <sub>Žilina, Slovakia</sub> |
 | 176 | [Michal Svrček](https://github.com/svrcekmichal) <sub>&#64;svrcekmichal</sub> | **48** | 29 | <sub>Bratislava, Slovakia</sub> |
 | 177 | [Šimon Krajňák](https://github.com/RandomTypek) <sub>&#64;RandomTypek</sub> | **48** | 11 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,826 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,839 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

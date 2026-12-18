@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 464</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/LeonidasEsteban"><img src="https://avatars.githubusercontent.com/u/1150114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonidasEsteban"><b>Leonidas Esteban</b></a><br><sub>&#64;LeonidasEsteban</sub></td>
-<td align="right"><b>5,093</b></td>
+<td align="right"><b>5,092</b></td>
 <td align="right">210</td>
 <td><sub>Ciudad de México</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/stan8086"><img src="https://avatars.githubusercontent.com/u/154884797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stan8086"><b>Jose Rodríguez</b></a><br><sub>&#64;stan8086</sub></td>
-<td align="right"><b>3,785</b></td>
+<td align="right"><b>3,786</b></td>
 <td align="right">13</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deromafilossali"><img src="https://avatars.githubusercontent.com/u/87487520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deromafilossali"><b>Rodrigo</b></a><br><sub>&#64;deromafilossali</sub></td>
-<td align="right"><b>2,281</b></td>
+<td align="right"><b>2,279</b></td>
 <td align="right">2</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/holasoymalva"><img src="https://avatars.githubusercontent.com/u/13058234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holasoymalva"><b>Leon Martin</b></a><br><sub>&#64;holasoymalva</sub></td>
-<td align="right"><b>2,266</b></td>
-<td align="right">299</td>
+<td align="right"><b>2,263</b></td>
+<td align="right">300</td>
 <td><sub>CDMX - Mexico.</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>449</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>449</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;306k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
 
 </div>
 
@@ -270,11 +270,11 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majkinetor"><b>Miodrag Milić</b></a><br><sub>&#64;majkinetor · 183 followers</sub></td>
-<td align="right"><b>2,547</b></td>
-<td align="right">2,050</td>
+<td align="right"><b>2,639</b></td>
+<td align="right">2,126</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">428</td>
+<td align="right">439</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -963,14 +963,14 @@
 | 127 | [Dejan Trajkovic](https://github.com/dtrajko) <sub>&#64;dtrajko</sub> | **445** | 292 | 150 | 0 | 0 |
 | 128 | [Evgeniy Zhelenskiy](https://github.com/zhelenskiy) <sub>&#64;zhelenskiy</sub> | **442** | 343 | 71 | 20 | 2 |
 | 129 | [Viktor Sokolov](https://github.com/gzigzigzeo) <sub>&#64;gzigzigzeo</sub> | **434** | 367 | 62 | 2 | 0 |
-| 130 | [Ivan Pavlovic](https://github.com/pavlovic-ivan) <sub>&#64;pavlovic-ivan</sub> | **432** | 210 | 169 | 50 | 1 |
-| 131 | [Aleksandr Sulimov](https://github.com/aleksul) <sub>&#64;aleksul</sub> | **431** | 347 | 64 | 10 | 5 |
-| 132 | [Željko Šević](https://github.com/zsevic) <sub>&#64;zsevic</sub> | **429** | 422 | 0 | 0 | 0 |
+| 130 | [Željko Šević](https://github.com/zsevic) <sub>&#64;zsevic</sub> | **432** | 425 | 0 | 0 | 0 |
+| 131 | [Ivan Pavlovic](https://github.com/pavlovic-ivan) <sub>&#64;pavlovic-ivan</sub> | **432** | 210 | 169 | 50 | 1 |
+| 132 | [Aleksandr Sulimov](https://github.com/aleksul) <sub>&#64;aleksul</sub> | **431** | 347 | 64 | 10 | 5 |
 | 133 | [Stefan Kupresak](https://github.com/dev-cyprium) <sub>&#64;dev-cyprium</sub> | **419** | 392 | 11 | 0 | 5 |
 | 134 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **408** | 398 | 1 | 0 | 3 |
 | 135 | [Ivan Kalinin](https://github.com/Rexagon) <sub>&#64;Rexagon</sub> | **405** | 283 | 20 | 79 | 9 |
-| 136 | [Teodor Vidakovic](https://github.com/Tekisha) <sub>&#64;Tekisha</sub> | **400** | 283 | 48 | 23 | 35 |
-| 137 | [Nikola Stojanović](https://github.com/Stojanovic94) <sub>&#64;Stojanovic94</sub> | **388** | 384 | 0 | 0 | 0 |
+| 136 | [Nikola Stojanović](https://github.com/Stojanovic94) <sub>&#64;Stojanovic94</sub> | **388** | 384 | 0 | 0 | 0 |
+| 137 | [Teodor Vidakovic](https://github.com/Tekisha) <sub>&#64;Tekisha</sub> | **383** | 266 | 48 | 23 | 35 |
 | 138 | [Velimir Đurković](https://github.com/djvelimir) <sub>&#64;djvelimir</sub> | **382** | 375 | 1 | 0 | 2 |
 | 139 | [Sergey Natalenko](https://github.com/andy-takker) <sub>&#64;andy-takker</sub> | **382** | 297 | 35 | 1 | 32 |
 | 140 | [Milos Petrovic](https://github.com/luidji95) <sub>&#64;luidji95</sub> | **381** | 368 | 5 | 0 | 1 |
@@ -985,8 +985,8 @@
 | 149 | [Igor «InoY» Zviagintsev](https://github.com/inoyakaigor) <sub>&#64;inoyakaigor</sub> | **333** | 312 | 3 | 0 | 10 |
 | 150 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **333** | 150 | 65 | 64 | 23 |
 | 151 | [Sandorex](https://github.com/sandorex) <sub>&#64;sandorex</sub> | **332** | 308 | 2 | 0 | 4 |
-| 152 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **331** | 95 | 37 | 179 | 3 |
-| 153 | [Viktor Babanov](https://github.com/viktorprogger) <sub>&#64;viktorprogger</sub> | **318** | 236 | 23 | 11 | 37 |
+| 152 | [Viktor Babanov](https://github.com/viktorprogger) <sub>&#64;viktorprogger</sub> | **318** | 236 | 23 | 11 | 37 |
+| 153 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **318** | 88 | 35 | 175 | 3 |
 | 154 | [Руслан Корнев](https://github.com/woto) <sub>&#64;woto</sub> | **316** | 311 | 0 | 0 | 0 |
 | 155 | [insxa](https://github.com/insxa) <sub>&#64;insxa</sub> | **314** | 17 | 1 | 0 | 268 |
 | 156 | [Alexander Sapozhnikov](https://github.com/shoorick) <sub>&#64;shoorick</sub> | **312** | 293 | 1 | 0 | 10 |
@@ -1109,13 +1109,13 @@
 | 265 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **81** | 71 | 0 | 0 | 0 |
 | 266 | [Hassan](https://github.com/Hassan-Mallah) <sub>&#64;Hassan-Mallah</sub> | **81** | 64 | 7 | 0 | 1 |
 | 267 | [Rosenstein](https://github.com/Rosenstein) <sub>&#64;Rosenstein</sub> | **81** | 44 | 7 | 0 | 2 |
-| 268 | [Zoran Horvat](https://github.com/zoran-horvat) <sub>&#64;zoran-horvat</sub> | **80** | 77 | 0 | 0 | 0 |
-| 269 | [Stefan Jovanovic](https://github.com/stevdza-san) <sub>&#64;stevdza-san</sub> | **79** | 71 | 0 | 1 | 1 |
-| 270 | [Vitaliy Bibaev](https://github.com/bibaev) <sub>&#64;bibaev</sub> | **79** | 52 | 26 | 0 | 0 |
-| 271 | [Andrei Karushev](https://github.com/infodusha) <sub>&#64;infodusha</sub> | **77** | 54 | 7 | 0 | 4 |
-| 272 | [Marko Jovanovic](https://github.com/fr1sk) <sub>&#64;fr1sk</sub> | **77** | 41 | 25 | 3 | 4 |
-| 273 | [Daniil Lipatkin](https://github.com/nt4f04uNd) <sub>&#64;nt4f04uNd</sub> | **76** | 16 | 9 | 23 | 24 |
-| 274 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **75** | 73 | 0 | 1 | 0 |
+| 268 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **80** | 78 | 0 | 1 | 0 |
+| 269 | [Zoran Horvat](https://github.com/zoran-horvat) <sub>&#64;zoran-horvat</sub> | **80** | 77 | 0 | 0 | 0 |
+| 270 | [Stefan Jovanovic](https://github.com/stevdza-san) <sub>&#64;stevdza-san</sub> | **79** | 71 | 0 | 1 | 1 |
+| 271 | [Vitaliy Bibaev](https://github.com/bibaev) <sub>&#64;bibaev</sub> | **79** | 52 | 26 | 0 | 0 |
+| 272 | [Andrei Karushev](https://github.com/infodusha) <sub>&#64;infodusha</sub> | **77** | 54 | 7 | 0 | 4 |
+| 273 | [Marko Jovanovic](https://github.com/fr1sk) <sub>&#64;fr1sk</sub> | **77** | 41 | 25 | 3 | 4 |
+| 274 | [Daniil Lipatkin](https://github.com/nt4f04uNd) <sub>&#64;nt4f04uNd</sub> | **76** | 16 | 9 | 23 | 24 |
 | 275 | [Mihailo Radović](https://github.com/mradovic38) <sub>&#64;mradovic38</sub> | **74** | 67 | 0 | 0 | 0 |
 | 276 | [Bojan Čoka](https://github.com/coka) <sub>&#64;coka</sub> | **74** | 62 | 0 | 0 | 6 |
 | 277 | [mniip](https://github.com/mniip) <sub>&#64;mniip</sub> | **74** | 54 | 7 | 7 | 4 |
@@ -1341,7 +1341,7 @@
 | 🥈 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **620** | #14 |
 | 🥉 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **597** | #18 |
 | 4 | [maratik123](https://github.com/maratik123) <sub>&#64;maratik123</sub> | **516** | #10 |
-| 5 | [Miodrag Milić](https://github.com/majkinetor) <sub>&#64;majkinetor</sub> | **428** | #28 |
+| 5 | [Miodrag Milić](https://github.com/majkinetor) <sub>&#64;majkinetor</sub> | **439** | #28 |
 | 6 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **361** | #47 |
 | 7 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **312** | #45 |
 | 8 | [insxa](https://github.com/insxa) <sub>&#64;insxa</sub> | **268** | #155 |
@@ -1354,7 +1354,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 524 of 1,952 discovered developers (1,428 awaiting measurement).
+- **Measured:** 525 of 1,952 discovered developers (1,427 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 2.

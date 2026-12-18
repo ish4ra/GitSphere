@@ -6,9 +6,9 @@
 "terms": {"count":127,"fingerprint":"127:135bd9f6"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Venezuela","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:16:08.587Z","stats":{"splits":31,"leaves":30,"pages":119}},
+"active": {"term":"Venezuela","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-09T20:27:07Z","2026-11-24T11:16:08Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[1,1],"created":["2017-04-28T05:38:05Z","2022-02-09T20:27:06Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T05:38:04Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:16:08.587Z","stats":{"splits":33,"leaves":30,"pages":123}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":150,"pages":119,"accounts":4769},
+"stats": {"requests":156,"pages":123,"accounts":4969},
 "updatedAt": "2026-11-24T11:16:08.587Z"
 }

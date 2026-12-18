@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>279</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>279</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 
@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">235</td>
+<td align="right">53</td>
+<td align="right">0</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Natanael-Exe"><img src="https://avatars.githubusercontent.com/u/42002702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natanael-Exe"><b>Exe Natanael</b></a><br><sub>&#64;Natanael-Exe · 4 followers</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">261</td>
@@ -133,16 +142,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">229</td>
-<td align="right">53</td>
+<td align="right">14</td>
+<td><a href="https://github.com/blessedwingtech"><img src="https://avatars.githubusercontent.com/u/180119526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedwingtech"><b>Blessed Wing Technology</b></a><br><sub>&#64;blessedwingtech · 1 followers</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">294</td>
 <td align="right">0</td>
-<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/dolphfi"><img src="https://avatars.githubusercontent.com/u/101019163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolphfi"><b>Fidele Delon Phayendy Rodolph</b></a><br><sub>&#64;dolphfi · 22 followers</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">300</td>
@@ -151,20 +160,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/odilson-dev"><img src="https://avatars.githubusercontent.com/u/109919684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odilson-dev"><b>Odilson W. Italis</b></a><br><sub>&#64;odilson-dev · 57 followers</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">246</td>
 <td align="right">42</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/blessedwingtech"><img src="https://avatars.githubusercontent.com/u/180119526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedwingtech"><b>Blessed Wing Technology</b></a><br><sub>&#64;blessedwingtech · 1 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">276</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1134,10 +1134,10 @@
 | 🥇 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **1,451** | #1 |
 | 🥈 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **730** | #4 |
 | 🥉 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
-| 4 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **59** | #12 |
+| 4 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **59** | #13 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **58** | #2 |
-| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #13 |
-| 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **42** | #15 |
+| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #12 |
+| 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **42** | #16 |
 | 8 | [Beaudry Jean Sauvenel](https://github.com/jsbeaudry) <sub>&#64;jsbeaudry</sub> | **34** | #29 |
 | 9 | [Bendy SERVILUS](https://github.com/bendy2509) <sub>&#64;bendy2509</sub> | **32** | #20 |
 | 10 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **27** | #43 |
@@ -1166,7 +1166,7 @@
 | 🥈 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #9 |
 | 🥉 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #19 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
-| 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **21** | #13 |
+| 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **21** | #12 |
 | 6 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #69 |
 | 7 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **4** | #25 |
 | 8 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #55 |
@@ -1179,7 +1179,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 563 of 777 discovered developers (214 awaiting measurement).
+- **Measured:** 564 of 777 discovered developers (213 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 69 of 92 in round 1.

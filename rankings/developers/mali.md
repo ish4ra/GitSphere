@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 778</sub> | <a href="../contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/Pelpav"><img src="https://avatars.githubusercontent.com/u/112887005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pelpav"><b>Christian Pavlov Elom Nouboukpo</b></a><br><sub>&#64;Pelpav</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>

@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **167,889** developers ranked
 
-<sub>🟢 111 published · 🟡 139 provisional</sub>
+<sub>🟢 114 published · 🟡 136 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -32,7 +32,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **601k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
 | 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **456k** | ██ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 14k</sub> |
-| 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **413k** | █▊ | <sub>&#64;antfu · 41k</sub> |
+| 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **344k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
 | 10 | 🇫🇷 <a href="./france.md">France</a> | **337k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
 | 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **282k** | █▎ | <sub>&#64;metatimeofficial · 18k</sub> |
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 19 published · 🟡 40 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 21 published · 🟡 38 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -81,7 +81,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟡 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟡 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 228</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 388 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
-| 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 824 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
+| 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 824 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟡 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
 | 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 681 | 3.3k | <sub>&#64;JovinMtl · 365</sub> |
 | 34 | 🇳🇪 [Niger](./niger.md) | 🟢 527 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
@@ -96,7 +96,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 361 | 1.4k | <sub>&#64;yvan-ngoahitsi · 123</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 247</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟡 442 | 1.1k | <sub>&#64;tamsirdev · 83</sub> |
-| 46 | 🇹🇩 [Chad](./chad.md) | 🟡 337 | 927 | <sub>&#64;Helionux · 219</sub> |
+| 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 927 | <sub>&#64;Helionux · 219</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 368 | 814 | <sub>&#64;wandilemawelela · 194</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 469 | <sub>&#64;PandaVPN · 129</sub> |
 | 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 299 | <sub>&#64;bassim18ramad · 36</sub> |
@@ -119,13 +119,13 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇨🇳 [China](./china.md) | 🟢 1,000 | 1.2M | <sub>&#64;ruanyf · 88k</sub> |
 | 2 | 🇮🇳 [India](./india.md) | 🟢 1,000 | 601k | <sub>&#64;hiteshchoudhary · 62k</sub> |
-| 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 413k | <sub>&#64;antfu · 41k</sub> |
+| 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 412k | <sub>&#64;antfu · 41k</sub> |
 | 4 | 🇸🇬 [Singapore](./singapore.md) | 🟡 1,000 | 344k | <sub>&#64;yyx990803 · 111k</sub> |
 | 5 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 1,000 | 282k | <sub>&#64;metatimeofficial · 18k</sub> |
 | 6 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 183k | <sub>&#64;htr-tech · 13k</sub> |
 | 7 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 1,000 | 151k | <sub>&#64;jojoldu · 6.7k</sub> |
-| 8 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 1,000 | 142k | <sub>&#64;sandhikagalih · 19k</sub> |
-| 9 | 🇮🇷 [Iran](./iran.md) | 🟢 1,000 | 141k | <sub>&#64;Ali-hey-0 · 14k</sub> |
+| 8 | 🇮🇷 [Iran](./iran.md) | 🟢 1,000 | 142k | <sub>&#64;Ali-hey-0 · 14k</sub> |
+| 9 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 1,000 | 142k | <sub>&#64;sandhikagalih · 19k</sub> |
 | 10 | 🇹🇼 [Taiwan](./taiwan.md) | 🟡 1,000 | 140k | <sub>&#64;topjohnwu · 12k</sub> |
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟡 1,000 | 112k | <sub>&#64;AhmadHassan-BTed · 11k</sub> |
 | 12 | 🇭🇰 [Hong Kong](./hong-kong.md) | 🟡 1,000 | 100k | <sub>&#64;tiann · 10k</sub> |
@@ -334,11 +334,11 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🧊 Antarctica
 
-<sub>5 countries and territories · 5 with results · 🟢 4 published · 🟡 1 provisional · <a href="../regions/antarctica.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>5 countries and territories · 5 with results · 🟢 5 published · <a href="../regions/antarctica.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
-| 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟡 1,000 | 6.6k | <sub>&#64;Washi1337 · 622</sub> |
+| 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟢 1,000 | 6.6k | <sub>&#64;Washi1337 · 622</sub> |
 | 2 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟢 18 | 55 | <sub>&#64;KirarinSnow · 26</sub> |
 | 3 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟢 15 | 38 | <sub>&#64;Voblit · 12</sub> |
 | 4 | 🇹🇫 [French Southern Territories](./french-southern-territories.md) | 🟢 17 | 24 | <sub>&#64;seeschloss · 16</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟡 337</sub></a> | <a href="./contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟢 337</sub></a> | <a href="./contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟢 156</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 110 multi-repository owners are queued for expansion.
-- **Location discovery:** term 71 of 74 in round 1.
+- **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

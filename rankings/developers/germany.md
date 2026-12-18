@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CelaDaniel"><img src="https://avatars.githubusercontent.com/u/13622306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelaDaniel"><b>Daniel Cela</b></a><br><sub>&#64;CelaDaniel</sub></td>
-<td align="right"><b>12,832</b></td>
+<td align="right"><b>12,833</b></td>
 <td align="right">115</td>
 <td><sub>Hamburg, Germany 🇩🇪</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ChristianLempa"><img src="https://avatars.githubusercontent.com/u/28359525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianLempa"><b>Christian Lempa</b></a><br><sub>&#64;ChristianLempa</sub></td>
-<td align="right"><b>11,805</b></td>
+<td align="right"><b>11,804</b></td>
 <td align="right">18</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -60,35 +60,35 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/rwieruch"><img src="https://avatars.githubusercontent.com/u/2479967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rwieruch"><b>Robin Wieruch</b></a><br><sub>&#64;rwieruch</sub></td>
-<td align="right"><b>9,103</b></td>
+<td align="right"><b>9,104</b></td>
 <td align="right">159</td>
 <td><sub>Berlin, Germany, Remote</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/maxschwarzmueller"><img src="https://avatars.githubusercontent.com/u/28806196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxschwarzmueller"><b>Maximilian Schwarzmüller</b></a><br><sub>&#64;maxschwarzmueller</sub></td>
-<td align="right"><b>8,811</b></td>
+<td align="right"><b>8,812</b></td>
 <td align="right">10</td>
 <td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,569</b></td>
+<td align="right"><b>8,571</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mschwarzmueller"><img src="https://avatars.githubusercontent.com/u/16095164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mschwarzmueller"><b>Maximilian</b></a><br><sub>&#64;mschwarzmueller</sub></td>
-<td align="right"><b>8,412</b></td>
+<td align="right"><b>8,411</b></td>
 <td align="right">64</td>
 <td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/rovo89"><img src="https://avatars.githubusercontent.com/u/1573299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rovo89"><b>Robert Vollmer</b></a><br><sub>&#64;rovo89</sub></td>
-<td align="right"><b>8,169</b></td>
+<td align="right"><b>8,172</b></td>
 <td align="right">81</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posva"><b>Eduardo San Martin Morote</b></a><br><sub>&#64;posva</sub></td>
 <td align="right"><b>6,607</b></td>
-<td align="right">365</td>
+<td align="right">367</td>
 <td><sub>Berlin</sub></td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeygrigorev"><b>Alexey Grigorev</b></a><br><sub>&#64;alexeygrigorev</sub></td>
-<td align="right"><b>6,473</b></td>
+<td align="right"><b>6,474</b></td>
 <td align="right">223</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mxmnk"><img src="https://avatars.githubusercontent.com/u/46030850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxmnk"><b>Jerzy</b></a><br><sub>&#64;mxmnk</sub></td>
-<td align="right"><b>6,425</b></td>
+<td align="right"><b>6,426</b></td>
 <td align="right">7</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun</sub></td>
-<td align="right"><b>5,601</b></td>
+<td align="right"><b>5,600</b></td>
 <td align="right">549</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/rusty1s"><img src="https://avatars.githubusercontent.com/u/6945922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rusty1s"><b>Matthias Fey</b></a><br><sub>&#64;rusty1s</sub></td>
-<td align="right"><b>5,247</b></td>
+<td align="right"><b>5,246</b></td>
 <td align="right">54</td>
 <td><sub>Dortmund, Germany</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/vietnh1009"><img src="https://avatars.githubusercontent.com/u/47221207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vietnh1009"><b>Viet Nguyen</b></a><br><sub>&#64;vietnh1009</sub></td>
-<td align="right"><b>5,191</b></td>
+<td align="right"><b>5,190</b></td>
 <td align="right">37</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/mirayavandiepen"><img src="https://avatars.githubusercontent.com/u/71933266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirayavandiepen"><b>Miraya van Diepen</b></a><br><sub>&#64;mirayavandiepen</sub></td>
-<td align="right"><b>4,901</b></td>
+<td align="right"><b>4,902</b></td>
 <td align="right">123</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/changkun"><img src="https://avatars.githubusercontent.com/u/5498964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/changkun"><b>Changkun Ou</b></a><br><sub>&#64;changkun</sub></td>
-<td align="right"><b>4,862</b></td>
+<td align="right"><b>4,864</b></td>
 <td align="right">161</td>
 <td><sub>Munich, Germany</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/lodhik9"><img src="https://avatars.githubusercontent.com/u/30498666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lodhik9"><b>Muhammad Khan Lodhi</b></a><br><sub>&#64;lodhik9</sub></td>
-<td align="right"><b>4,283</b></td>
+<td align="right"><b>4,282</b></td>
 <td align="right">39</td>
 <td><sub>Hamburg Germany</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/qpeckin"><img src="https://avatars.githubusercontent.com/u/64363113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qpeckin"><b>qpeckin</b></a><br><sub>&#64;qpeckin</sub></td>
-<td align="right"><b>4,171</b></td>
+<td align="right"><b>4,172</b></td>
 <td align="right">4</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>3,988</b></td>
+<td align="right"><b>3,991</b></td>
 <td align="right">102</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/keyboardsurfer"><img src="https://avatars.githubusercontent.com/u/336005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keyboardsurfer"><b>Ben Weiss</b></a><br><sub>&#64;keyboardsurfer</sub></td>
-<td align="right"><b>3,590</b></td>
+<td align="right"><b>3,591</b></td>
 <td align="right">8</td>
 <td><sub>Bavaria, Germany</sub></td>
 </tr>
@@ -382,21 +382,21 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/normanmaurer"><img src="https://avatars.githubusercontent.com/u/439362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/normanmaurer"><b>Norman Maurer</b></a><br><sub>&#64;normanmaurer</sub></td>
-<td align="right"><b>3,255</b></td>
+<td align="right"><b>3,254</b></td>
 <td align="right">92</td>
 <td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/yhilpisch"><img src="https://avatars.githubusercontent.com/u/4572544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhilpisch"><b>Dr. Yves Hilpisch</b></a><br><sub>&#64;yhilpisch</sub></td>
-<td align="right"><b>3,248</b></td>
+<td align="right"><b>3,250</b></td>
 <td align="right">64</td>
 <td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/armancodv"><img src="https://avatars.githubusercontent.com/u/9363099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armancodv"><b>Arman Kolahan</b></a><br><sub>&#64;armancodv</sub></td>
-<td align="right"><b>3,195</b></td>
+<td align="right"><b>3,194</b></td>
 <td align="right">51</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/alirezarezvani"><img src="https://avatars.githubusercontent.com/u/5697919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alirezarezvani"><b>Alireza Rezvani</b></a><br><sub>&#64;alirezarezvani</sub></td>
-<td align="right"><b>3,063</b></td>
+<td align="right"><b>3,062</b></td>
 <td align="right">34</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/cure53"><img src="https://avatars.githubusercontent.com/u/6709482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cure53"><b>Cure53</b></a><br><sub>&#64;cure53</sub></td>
-<td align="right"><b>2,784</b></td>
+<td align="right"><b>2,783</b></td>
 <td align="right">21</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/phanan"><img src="https://avatars.githubusercontent.com/u/8056274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanan"><b>Phan An</b></a><br><sub>&#64;phanan</sub></td>
-<td align="right"><b>2,437</b></td>
+<td align="right"><b>2,436</b></td>
 <td align="right">39</td>
 <td><sub>Munich</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/Gargron"><img src="https://avatars.githubusercontent.com/u/184731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargron"><b>Eugen Rochko</b></a><br><sub>&#64;Gargron</sub></td>
-<td align="right"><b>2,404</b></td>
+<td align="right"><b>2,405</b></td>
 <td align="right">66</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -627,37 +627,37 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/CelaFlori"><img src="https://avatars.githubusercontent.com/u/115738300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelaFlori"><b>Flori Cela</b></a><br><sub>&#64;CelaFlori</sub></td>
-<td align="right"><b>2,276</b></td>
+<td align="right"><b>2,277</b></td>
 <td align="right">124</td>
 <td><sub>Hamburg, Germany 🇩🇪</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/LekoArts"><img src="https://avatars.githubusercontent.com/u/16143594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LekoArts"><b>Lennart</b></a><br><sub>&#64;LekoArts</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,231</b></td>
 <td align="right">95</td>
 <td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/alireza0"><img src="https://avatars.githubusercontent.com/u/12573084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alireza0"><b>Alireza Ahmadi</b></a><br><sub>&#64;alireza0</sub></td>
-<td align="right"><b>2,203</b></td>
+<td align="right"><b>2,202</b></td>
 <td align="right">15</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/arn-c0de"><img src="https://avatars.githubusercontent.com/u/203662743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arn-c0de"><b>arn</b></a><br><sub>&#64;arn-c0de</sub></td>
+<td align="right"><b>2,195</b></td>
+<td align="right">26</td>
+<td><sub>Germany</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/mre"><img src="https://avatars.githubusercontent.com/u/175809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mre"><b>Matthias Endler</b></a><br><sub>&#64;mre</sub></td>
 <td align="right"><b>2,193</b></td>
 <td align="right">410</td>
 <td><sub>Düsseldorf, Germany</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/arn-c0de"><img src="https://avatars.githubusercontent.com/u/203662743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arn-c0de"><b>arn</b></a><br><sub>&#64;arn-c0de</sub></td>
-<td align="right"><b>2,190</b></td>
-<td align="right">26</td>
-<td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -696,16 +696,16 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/withoutboats"><img src="https://avatars.githubusercontent.com/u/9063376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/withoutboats"><b>srrrse</b></a><br><sub>&#64;withoutboats</sub></td>
-<td align="right"><b>2,077</b></td>
-<td align="right">71</td>
+<td><a href="https://github.com/rxrbln"><img src="https://avatars.githubusercontent.com/u/18517006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rxrbln"><b>René Rebe</b></a><br><sub>&#64;rxrbln</sub></td>
+<td align="right"><b>2,079</b></td>
+<td align="right">49</td>
 <td><sub>Berlin</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/rxrbln"><img src="https://avatars.githubusercontent.com/u/18517006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rxrbln"><b>René Rebe</b></a><br><sub>&#64;rxrbln</sub></td>
+<td><a href="https://github.com/withoutboats"><img src="https://avatars.githubusercontent.com/u/9063376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/withoutboats"><b>srrrse</b></a><br><sub>&#64;withoutboats</sub></td>
 <td align="right"><b>2,077</b></td>
-<td align="right">49</td>
+<td align="right">71</td>
 <td><sub>Berlin</sub></td>
 </tr>
 <tr>
@@ -733,48 +733,48 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Konstantin Haase](https://github.com/rkh) <sub>&#64;rkh</sub> | **2,061** | 216 | <sub>Berlin</sub> |
-| 102 | [Anna Henningsen](https://github.com/addaleax) <sub>&#64;addaleax</sub> | **2,036** | 245 | <sub>Germany</sub> |
-| 103 | [Justin M. Keyes](https://github.com/justinmk) <sub>&#64;justinmk</sub> | **2,027** | 32 | <sub>Berlin</sub> |
-| 104 | [Matthew Honnibal](https://github.com/honnibal) <sub>&#64;honnibal</sub> | **2,024** | 60 | <sub>Berlin</sub> |
-| 105 | [Nicole Wolf](https://github.com/joeel561) <sub>&#64;joeel561</sub> | **2,016** | 31 | <sub>Germany</sub> |
+| 102 | [Anna Henningsen](https://github.com/addaleax) <sub>&#64;addaleax</sub> | **2,037** | 245 | <sub>Germany</sub> |
+| 103 | [Justin M. Keyes](https://github.com/justinmk) <sub>&#64;justinmk</sub> | **2,030** | 32 | <sub>Berlin</sub> |
+| 104 | [Matthew Honnibal](https://github.com/honnibal) <sub>&#64;honnibal</sub> | **2,023** | 60 | <sub>Berlin</sub> |
+| 105 | [Nicole Wolf](https://github.com/joeel561) <sub>&#64;joeel561</sub> | **2,017** | 31 | <sub>Germany</sub> |
 | 106 | [Hynek Schlawack](https://github.com/hynek) <sub>&#64;hynek</sub> | **2,015** | 35 | <sub>Berlin</sub> |
 | 107 | [Cédric Scherer](https://github.com/z3tt) <sub>&#64;z3tt</sub> | **2,003** | 55 | <sub>Berlin</sub> |
-| 108 | [Roaa](https://github.com/Roaa94) <sub>&#64;Roaa94</sub> | **2,000** | 31 | <sub>Berlin, Germany</sub> |
+| 108 | [Roaa](https://github.com/Roaa94) <sub>&#64;Roaa94</sub> | **2,001** | 31 | <sub>Berlin, Germany</sub> |
 | 109 | [Amruth Pillai](https://github.com/amruthpillai) <sub>&#64;amruthpillai</sub> | **1,987** | 187 | <sub>Berlin, Germany</sub> |
 | 110 | [Morteza Bashsiz](https://github.com/MortezaBashsiz) <sub>&#64;MortezaBashsiz</sub> | **1,987** | 22 | <sub>Karlsruhe - Germany</sub> |
 | 111 | [Jan Lehnardt](https://github.com/janl) <sub>&#64;janl</sub> | **1,950** | 213 | <sub>Berlin, Germany</sub> |
-| 112 | [Christoph Molnar](https://github.com/christophM) <sub>&#64;christophM</sub> | **1,949** | 49 | <sub>Munich</sub> |
+| 112 | [Christoph Molnar](https://github.com/christophM) <sub>&#64;christophM</sub> | **1,950** | 49 | <sub>Munich</sub> |
 | 113 | [Fabian Vogelsteller](https://github.com/frozeman) <sub>&#64;frozeman</sub> | **1,930** | 120 | <sub>Berlin, Germany</sub> |
-| 114 | [Santosh Yadav](https://github.com/santoshyadavdev) <sub>&#64;santoshyadavdev</sub> | **1,914** | 269 | <sub>Germany</sub> |
-| 115 | [probonopd](https://github.com/probonopd) <sub>&#64;probonopd</sub> | **1,913** | 760 | <sub>Germany</sub> |
+| 114 | [probonopd](https://github.com/probonopd) <sub>&#64;probonopd</sub> | **1,913** | 761 | <sub>Germany</sub> |
+| 115 | [Santosh Yadav](https://github.com/santoshyadavdev) <sub>&#64;santoshyadavdev</sub> | **1,913** | 269 | <sub>Germany</sub> |
 | 116 | [Dominik Honnef](https://github.com/dominikh) <sub>&#64;dominikh</sub> | **1,892** | 115 | <sub>Germany</sub> |
 | 117 | [Lennart Poettering](https://github.com/poettering) <sub>&#64;poettering</sub> | **1,892** | 22 | <sub>Berlin, Germany</sub> |
-| 118 | [Sebastian &quot;Sebbie&quot; Silbermann](https://github.com/eps1lon) <sub>&#64;eps1lon</sub> | **1,865** | 376 | <sub>Berlin, Germany</sub> |
-| 119 | [jamwithai](https://github.com/jamwithai) <sub>&#64;jamwithai</sub> | **1,864** | 5 | <sub>Berlin, Germany</sub> |
+| 118 | [Sebastian &quot;Sebbie&quot; Silbermann](https://github.com/eps1lon) <sub>&#64;eps1lon</sub> | **1,866** | 376 | <sub>Berlin, Germany</sub> |
+| 119 | [jamwithai](https://github.com/jamwithai) <sub>&#64;jamwithai</sub> | **1,863** | 5 | <sub>Berlin, Germany</sub> |
 | 120 | [CUCER](https://github.com/1cucer) <sub>&#64;1cucer</sub> | **1,835** | 1,148 | <sub>Munich</sub> |
 | 121 | [Cornelius Denninger](https://github.com/colodenn) <sub>&#64;colodenn</sub> | **1,818** | 39 | <sub>Germany</sub> |
 | 122 | [Martin Kleppe](https://github.com/aemkei) <sub>&#64;aemkei</sub> | **1,797** | 72 | <sub>Hamburg, Germany</sub> |
 | 123 | [Pierre Krieger](https://github.com/tomaka) <sub>&#64;tomaka</sub> | **1,761** | 253 | <sub>Berlin, Germany</sub> |
 | 124 | [Benjamin Eberlei](https://github.com/beberlei) <sub>&#64;beberlei</sub> | **1,758** | 167 | <sub>Germany</sub> |
-| 125 | [Vas Ber](https://github.com/laurindoisaac) <sub>&#64;laurindoisaac</sub> | **1,757** | 329 | <sub>Berlin</sub> |
-| 126 | [makermoekoe](https://github.com/makermoekoe) <sub>&#64;makermoekoe</sub> | **1,757** | 18 | <sub>Dortmund, Germany</sub> |
+| 125 | [makermoekoe](https://github.com/makermoekoe) <sub>&#64;makermoekoe</sub> | **1,757** | 18 | <sub>Dortmund, Germany</sub> |
+| 126 | [Vas Ber](https://github.com/laurindoisaac) <sub>&#64;laurindoisaac</sub> | **1,756** | 329 | <sub>Berlin</sub> |
 | 127 | [Elbay Malik](https://github.com/elbay-malik) <sub>&#64;elbay-malik</sub> | **1,755** | 6 | <sub>Berlin</sub> |
 | 128 | [Julian Gruber](https://github.com/juliangruber) <sub>&#64;juliangruber</sub> | **1,748** | 820 | <sub>Kaufbeuren, Germany</sub> |
-| 129 | [Leo Lamprecht](https://github.com/leo) <sub>&#64;leo</sub> | **1,747** | 60 | <sub>Berlin</sub> |
+| 129 | [Leo Lamprecht](https://github.com/leo) <sub>&#64;leo</sub> | **1,748** | 60 | <sub>Berlin</sub> |
 | 130 | [Jonas Staudenmeir](https://github.com/staudenmeir) <sub>&#64;staudenmeir</sub> | **1,738** | 35 | <sub>Munich, Germany</sub> |
-| 131 | [Tien Nam Do](https://github.com/Tienisto) <sub>&#64;Tienisto</sub> | **1,725** | 54 | <sub>Berlin, Germany</sub> |
-| 132 | [Gerd](https://github.com/hagezi) <sub>&#64;hagezi</sub> | **1,719** | 10 | <sub>Germany</sub> |
-| 133 | [TUM - Institute of Automotive Technology](https://github.com/TUMFTM) <sub>&#64;TUMFTM</sub> | **1,718** | 195 | <sub>Munich</sub> |
-| 134 | [Marvin Hagemeister](https://github.com/marvinhagemeister) <sub>&#64;marvinhagemeister</sub> | **1,716** | 233 | <sub>Germany</sub> |
+| 131 | [Tien Nam Do](https://github.com/Tienisto) <sub>&#64;Tienisto</sub> | **1,727** | 54 | <sub>Berlin, Germany</sub> |
+| 132 | [Gerd](https://github.com/hagezi) <sub>&#64;hagezi</sub> | **1,725** | 10 | <sub>Germany</sub> |
+| 133 | [TUM - Institute of Automotive Technology](https://github.com/TUMFTM) <sub>&#64;TUMFTM</sub> | **1,718** | 196 | <sub>Munich</sub> |
+| 134 | [Marvin Hagemeister](https://github.com/marvinhagemeister) <sub>&#64;marvinhagemeister</sub> | **1,715** | 233 | <sub>Germany</sub> |
 | 135 | [Jorge Aparicio](https://github.com/japaric) <sub>&#64;japaric</sub> | **1,699** | 126 | <sub>Germany</sub> |
 | 136 | [Rashedul Alam Shakil](https://github.com/rashakil-ds) <sub>&#64;rashakil-ds</sub> | **1,691** | 43 | <sub>Erlangen, Bayern, Germany</sub> |
 | 137 | [Benedikt Meurer](https://github.com/bmeurer) <sub>&#64;bmeurer</sub> | **1,673** | 131 | <sub>Munich</sub> |
-| 138 | [Shay Rojansky](https://github.com/roji) <sub>&#64;roji</sub> | **1,670** | 87 | <sub>Berlin, Germany</sub> |
+| 138 | [Shay Rojansky](https://github.com/roji) <sub>&#64;roji</sub> | **1,671** | 87 | <sub>Berlin, Germany</sub> |
 | 139 | [Evgenii Shishkin](https://github.com/johnkil) <sub>&#64;johnkil</sub> | **1,667** | 42 | <sub>Berlin, Germany</sub> |
 | 140 | [Jonathan Müller](https://github.com/foonathan) <sub>&#64;foonathan</sub> | **1,652** | 18 | <sub>Aachen, Germany</sub> |
 | 141 | [V Körbes](https://github.com/vkorbes) <sub>&#64;vkorbes</sub> | **1,644** | 9 | <sub>🇩🇪</sub> |
 | 142 | [Christian Schwinne](https://github.com/Aircoookie) <sub>&#64;Aircoookie</sub> | **1,623** | 34 | <sub>Germany</sub> |
-| 143 | [Linus Henze](https://github.com/LinusHenze) <sub>&#64;LinusHenze</sub> | **1,569** | 12 | <sub>Germany</sub> |
+| 143 | [Linus Henze](https://github.com/LinusHenze) <sub>&#64;LinusHenze</sub> | **1,568** | 12 | <sub>Germany</sub> |
 | 144 | [Daniel Mendler](https://github.com/minad) <sub>&#64;minad</sub> | **1,562** | 175 | <sub>Germany</sub> |
 | 145 | [HANCORE](https://github.com/HANCORE-linux) <sub>&#64;HANCORE-linux</sub> | **1,556** | 49 | <sub>Germany</sub> |
 | 146 | [Arctic Ice Studio](https://github.com/arcticicestudio) <sub>&#64;arcticicestudio</sub> | **1,553** | 7 | <sub>$HOME/Germany</sub> |
@@ -1046,8 +1046,8 @@
 | 404 | [Gus Gadirov](https://github.com/gusgad) <sub>&#64;gusgad</sub> | **723** | 32 | <sub>Berlin, Germany</sub> |
 | 405 | [Christoph Rieke](https://github.com/chrieke) <sub>&#64;chrieke</sub> | **721** | 42 | <sub>Berlin, Germany</sub> |
 | 406 | [Daniel Winzen](https://github.com/DanWin) <sub>&#64;DanWin</sub> | **720** | 30 | <sub>Aachen, Germany</sub> |
-| 407 | [Paul Koop](https://github.com/pkoopongithub) <sub>&#64;pkoopongithub</sub> | **717** | 35 | <sub>Aachen</sub> |
-| 408 | [Praneeth Peiris](https://github.com/gnomezgrave) <sub>&#64;gnomezgrave</sub> | **716** | 39 | <sub>Düsseldorf - Germany</sub> |
+| 407 | [Praneeth Peiris](https://github.com/gnomezgrave) <sub>&#64;gnomezgrave</sub> | **716** | 39 | <sub>Düsseldorf - Germany</sub> |
+| 408 | [Paul Koop](https://github.com/pkoopongithub) <sub>&#64;pkoopongithub</sub> | **716** | 35 | <sub>Aachen</sub> |
 | 409 | [Niko Köbler](https://github.com/dasniko) <sub>&#64;dasniko</sub> | **715** | 84 | <sub>Darmstadt, DE</sub> |
 | 410 | [oneMarcFifty](https://github.com/onemarcfifty) <sub>&#64;onemarcfifty</sub> | **715** | 55 | <sub>Germany</sub> |
 | 411 | [Tobias Bieniek](https://github.com/Turbo87) <sub>&#64;Turbo87</sub> | **714** | 458 | <sub>Aachen, Germany</sub> |
@@ -1521,8 +1521,8 @@
 | 863 | [Klaus Iglberger](https://github.com/igl42) <sub>&#64;igl42</sub> | **390** | 13 | <sub>Erlangen, Germany</sub> |
 | 864 | [Thassia Devilart](https://github.com/thassiadevilart) <sub>&#64;thassiadevilart</sub> | **390** | 5 | <sub>Munich, Germany</sub> |
 | 865 | [Nelson Osacky](https://github.com/runningcode) <sub>&#64;runningcode</sub> | **389** | 184 | <sub>Berlin</sub> |
-| 866 | [Oliver Letterer](https://github.com/OliverLetterer) <sub>&#64;OliverLetterer</sub> | **389** | 111 | <sub>Germany</sub> |
-| 867 | [Lisa Charlotte Muth](https://github.com/lisacharlotterost) <sub>&#64;lisacharlotterost</sub> | **389** | 11 | <sub>Berlin, Germany</sub> |
+| 866 | [Lisa Charlotte Muth](https://github.com/lisacharlotterost) <sub>&#64;lisacharlotterost</sub> | **389** | 11 | <sub>Berlin, Germany</sub> |
+| 867 | [Oliver Letterer](https://github.com/OliverLetterer) <sub>&#64;OliverLetterer</sub> | **388** | 111 | <sub>Germany</sub> |
 | 868 | [Kilian Koeltzsch](https://github.com/kiliankoe) <sub>&#64;kiliankoe</sub> | **387** | 273 | <sub>Dresden, Germany</sub> |
 | 869 | [Mariano Guerra](https://github.com/marianoguerra) <sub>&#64;marianoguerra</sub> | **387** | 232 | <sub>Stuttgart, Germany</sub> |
 | 870 | [sp](https://github.com/sunilpaulmathew) <sub>&#64;sunilpaulmathew</sub> | **387** | 28 | <sub>Berlin, Germany</sub> |
@@ -1534,10 +1534,10 @@
 | 876 | [Moritz Bechler](https://github.com/mbechler) <sub>&#64;mbechler</sub> | **385** | 5 | <sub>Germany</sub> |
 | 877 | [DevLeon](https://github.com/lmachens) <sub>&#64;lmachens</sub> | **384** | 205 | <sub>Nottuln, Germany</sub> |
 | 878 | [Sebastian Ullrich](https://github.com/Kha) <sub>&#64;Kha</sub> | **384** | 133 | <sub>Munich, Germany</sub> |
-| 879 | [Elias Kotlyar](https://github.com/EliasKotlyar) <sub>&#64;EliasKotlyar</sub> | **384** | 47 | <sub>Munich</sub> |
-| 880 | [Dennis Felsing](https://github.com/def-) <sub>&#64;def-</sub> | **383** | 160 | <sub>Heidelberg, Germany</sub> |
-| 881 | [Tobias Augspurger](https://github.com/Ly0n) <sub>&#64;Ly0n</sub> | **383** | 132 | <sub>Germany, Aachen</sub> |
-| 882 | [Hendrik Liebau](https://github.com/unstubbable) <sub>&#64;unstubbable</sub> | **383** | 111 | <sub>Germany</sub> |
+| 879 | [Hendrik Liebau](https://github.com/unstubbable) <sub>&#64;unstubbable</sub> | **384** | 111 | <sub>Germany</sub> |
+| 880 | [Elias Kotlyar](https://github.com/EliasKotlyar) <sub>&#64;EliasKotlyar</sub> | **384** | 47 | <sub>Munich</sub> |
+| 881 | [Dennis Felsing](https://github.com/def-) <sub>&#64;def-</sub> | **383** | 160 | <sub>Heidelberg, Germany</sub> |
+| 882 | [Tobias Augspurger](https://github.com/Ly0n) <sub>&#64;Ly0n</sub> | **383** | 132 | <sub>Germany, Aachen</sub> |
 | 883 | [Benjamin Bossan](https://github.com/BenjaminBossan) <sub>&#64;BenjaminBossan</sub> | **383** | 58 | <sub>Berlin</sub> |
 | 884 | [Ayush Sharma](https://github.com/ayusharma) <sub>&#64;ayusharma</sub> | **383** | 31 | <sub>Düsseldorf, Germany</sub> |
 | 885 | [Moritz Warning](https://github.com/mwarning) <sub>&#64;mwarning</sub> | **382** | 67 | <sub>Berlin</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,288 attributed developers are tracked; the cutoff is 345 followers.
+- Organizations are excluded. 2,291 attributed developers are tracked; the cutoff is 345 followers.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

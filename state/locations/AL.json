@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:394b6fb3"},
 "termIndex": 21,
 "specIndex": 0,
-"active": {"term":"Tirana","kind":"users","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T17:47:39.891Z","stats":{"splits":3,"leaves":3,"pages":3}},
+"active": {"term":"Tirana","kind":"users","queue":[{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T17:47:39.891Z","stats":{"splits":6,"leaves":6,"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":156,"pages":124,"accounts":2857},
+"stats": {"requests":162,"pages":127,"accounts":2857},
 "updatedAt": "2026-12-18T13:10:29.293Z"
 }

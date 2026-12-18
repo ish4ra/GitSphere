@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz</sub></td>
-<td align="right"><b>2,054</b></td>
-<td align="right">14</td>
+<td align="right"><b>2,053</b></td>
+<td align="right">16</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -1512,9 +1512,9 @@
 | 854 | [Alexander Pérez](https://github.com/aperezg97) <sub>&#64;aperezg97</sub> | **2** | 39 | <sub>Nicaragua</sub> |
 | 855 | [Andy Diaz](https://github.com/BettleJuice-cmd) <sub>&#64;BettleJuice-cmd</sub> | **2** | 36 | <sub>Nicaragua</sub> |
 | 856 | [Felix](https://github.com/fm8910) <sub>&#64;fm8910</sub> | **2** | 33 | <sub>Nicaragua</sub> |
-| 857 | [Martin Tercero](https://github.com/martin-tercero1) <sub>&#64;martin-tercero1</sub> | **2** | 33 | <sub>San Marcos, Carazo - Nicaragua</sub> |
-| 858 | [Kenneth Abraham Mena Gomez](https://github.com/Kenneth32Mena) <sub>&#64;Kenneth32Mena</sub> | **2** | 32 | <sub>Managua, Nicaragua</sub> |
-| 859 | [Kenny Saenz](https://github.com/kenny1504) <sub>&#64;kenny1504</sub> | **2** | 32 | <sub>Managua, Nicaragua</sub> |
+| 857 | [Kenny Saenz](https://github.com/kenny1504) <sub>&#64;kenny1504</sub> | **2** | 33 | <sub>Managua, Nicaragua</sub> |
+| 858 | [Martin Tercero](https://github.com/martin-tercero1) <sub>&#64;martin-tercero1</sub> | **2** | 33 | <sub>San Marcos, Carazo - Nicaragua</sub> |
+| 859 | [Kenneth Abraham Mena Gomez](https://github.com/Kenneth32Mena) <sub>&#64;Kenneth32Mena</sub> | **2** | 32 | <sub>Managua, Nicaragua</sub> |
 | 860 | [Edwin Pérez](https://github.com/Edwinj10) <sub>&#64;Edwinj10</sub> | **2** | 30 | <sub>Esteli, Nicaragua</sub> |
 | 861 | [Lennox Monge](https://github.com/lem01) <sub>&#64;lem01</sub> | **2** | 28 | <sub>Nicaragua</sub> |
 | 862 | [AlbertFrontDesigner](https://github.com/alexo2407) <sub>&#64;alexo2407</sub> | **2** | 27 | <sub>Nicaragua - America</sub> |

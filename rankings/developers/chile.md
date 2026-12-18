@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoOFC"><b>Nacho</b></a><br><sub>&#64;NachoOFC</sub></td>
-<td align="right"><b>2,264</b></td>
+<td align="right"><b>2,263</b></td>
 <td align="right">101</td>
 <td><sub>Puerto Montt, Chile</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tomas"><img src="https://avatars.githubusercontent.com/u/10574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomas"><b>Tomás Pollak</b></a><br><sub>&#64;tomas</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">103</td>
 <td><sub>Valdivia, Chile</sub></td>
 </tr>
@@ -806,7 +806,7 @@
 | 172 | [Niba](https://github.com/niba291) <sub>&#64;niba291</sub> | **102** | 21 | <sub>Chile</sub> |
 | 173 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **101** | 144 | <sub>Chile</sub> |
 | 174 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **101** | 29 | <sub>Santiago, Chile</sub> |
-| 175 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 11 | <sub>Chile</sub> |
+| 175 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 10 | <sub>Chile</sub> |
 | 176 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **100** | 71 | <sub>Los Ángeles, Biobío, Chile</sub> |
 | 177 | [Lesly Zerna](https://github.com/leslysandra) <sub>&#64;leslysandra</sub> | **100** | 54 | <sub>Chile</sub> |
 | 178 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **100** | 53 | <sub>Santiago, Chile</sub> |

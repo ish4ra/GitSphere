@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,738</b></td>
+<td align="right"><b>5,737</b></td>
 <td align="right">328</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/dioptx"><img src="https://avatars.githubusercontent.com/u/20043465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dioptx"><b>Dennis P</b></a><br><sub>&#64;dioptx</sub></td>
-<td align="right"><b>3,594</b></td>
+<td align="right"><b>3,589</b></td>
 <td align="right">56</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/XhmikosR"><img src="https://avatars.githubusercontent.com/u/349621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XhmikosR"><b>XhmikosR</b></a><br><sub>&#64;XhmikosR</sub></td>
 <td align="right"><b>3,476</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daviwil"><b>David Wilson</b></a><br><sub>&#64;daviwil</sub></td>
-<td align="right"><b>1,981</b></td>
+<td align="right"><b>1,980</b></td>
 <td align="right">149</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/lipis"><img src="https://avatars.githubusercontent.com/u/125676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lipis"><b>Lipis</b></a><br><sub>&#64;lipis</sub></td>
 <td align="right"><b>1,717</b></td>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
@@ -943,10 +943,10 @@
 | 301 | [turri21](https://github.com/turri21) <sub>&#64;turri21</sub> | **84** | 415 | <sub>Greece</sub> |
 | 302 | [Chris Papadopoulos](https://github.com/Papadope-zz) <sub>&#64;Papadope-zz</sub> | **84** | 393 | <sub>Thessaloniki, Greece</sub> |
 | 303 | [Petros Demetrakopoulos](https://github.com/petrosDemetrakopoulos) <sub>&#64;petrosDemetrakopoulos</sub> | **84** | 63 | <sub>Athens, Greece</sub> |
-| 304 | [Dimitris Matsanganis](https://github.com/dmatsanganis) <sub>&#64;dmatsanganis</sub> | **84** | 47 | <sub>Athens, Greece</sub> |
-| 305 | [GiwrgosGlinias](https://github.com/GiwrgosGln) <sub>&#64;GiwrgosGln</sub> | **84** | 7 | <sub>Alexandroupoli, Greece</sub> |
-| 306 | [Aggelos Avgerinos](https://github.com/avgerin0s) <sub>&#64;avgerin0s</sub> | **83** | 77 | <sub>Athens, Greece</sub> |
-| 307 | [Christodoulos Fragkoudakis](https://github.com/christodoulos) <sub>&#64;christodoulos</sub> | **83** | 55 | <sub>Greece</sub> |
+| 304 | [GiwrgosGlinias](https://github.com/GiwrgosGln) <sub>&#64;GiwrgosGln</sub> | **84** | 7 | <sub>Alexandroupoli, Greece</sub> |
+| 305 | [Aggelos Avgerinos](https://github.com/avgerin0s) <sub>&#64;avgerin0s</sub> | **83** | 77 | <sub>Athens, Greece</sub> |
+| 306 | [Christodoulos Fragkoudakis](https://github.com/christodoulos) <sub>&#64;christodoulos</sub> | **83** | 55 | <sub>Greece</sub> |
+| 307 | [Dimitris Matsanganis](https://github.com/dmatsanganis) <sub>&#64;dmatsanganis</sub> | **83** | 47 | <sub>Athens, Greece</sub> |
 | 308 | [spkal01](https://github.com/spkal01) <sub>&#64;spkal01</sub> | **83** | 37 | <sub>Greece</sub> |
 | 309 | [Dimitrios Ntempos](https://github.com/ntemposd) <sub>&#64;ntemposd</sub> | **83** | 20 | <sub>Thessaloniki, Greece</sub> |
 | 310 | [Theodoros G. Karounos](https://github.com/tgkarounos) <sub>&#64;tgkarounos</sub> | **83** | 4 | <sub>Athens, Greece</sub> |

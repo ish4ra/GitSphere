@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1609,10 +1609,10 @@
 | 951 | [Saiful-Islam](https://github.com/Saiful-Saad) <sub>&#64;Saiful-Saad</sub> | **0** | 21 | <sub>Al-Jabriya, kuwait</sub> |
 | 952 | [Tarazi Group](https://github.com/tarazir) <sub>&#64;tarazir</sub> | **0** | 21 | <sub>Kuwait City</sub> |
 | 953 | [Ahmed the Green](https://github.com/Ahmed-Bader) <sub>&#64;Ahmed-Bader</sub> | **0** | 20 | <sub>Kuwait</sub> |
-| 954 | [Tharanga Rathnayaka](https://github.com/tharangaraju) <sub>&#64;tharangaraju</sub> | **0** | 20 | <sub>Kuwait City</sub> |
-| 955 | [Indrajeet Kumar](https://github.com/dev-indrajeet) <sub>&#64;dev-indrajeet</sub> | **0** | 19 | <sub>Kuwait</sub> |
-| 956 | [Afrah79](https://github.com/iminpiecesx) <sub>&#64;iminpiecesx</sub> | **0** | 19 | <sub>kuwait</sub> |
-| 957 | [MhdFoaad](https://github.com/mhdFoaad) <sub>&#64;mhdFoaad</sub> | **0** | 19 | <sub>Kuwait</sub> |
+| 954 | [MhdFoaad](https://github.com/mhdFoaad) <sub>&#64;mhdFoaad</sub> | **0** | 20 | <sub>Kuwait</sub> |
+| 955 | [Tharanga Rathnayaka](https://github.com/tharangaraju) <sub>&#64;tharangaraju</sub> | **0** | 20 | <sub>Kuwait City</sub> |
+| 956 | [Indrajeet Kumar](https://github.com/dev-indrajeet) <sub>&#64;dev-indrajeet</sub> | **0** | 19 | <sub>Kuwait</sub> |
+| 957 | [Afrah79](https://github.com/iminpiecesx) <sub>&#64;iminpiecesx</sub> | **0** | 19 | <sub>kuwait</sub> |
 | 958 | [khaled almunys](https://github.com/almunys) <sub>&#64;almunys</sub> | **0** | 18 | <sub>kuwait</sub> |
 | 959 | [Marawan Elhitawy](https://github.com/Marawan0) <sub>&#64;Marawan0</sub> | **0** | 18 | <sub>Kuwait</sub> |
 | 960 | [monal1s4](https://github.com/monal1s4) <sub>&#64;monal1s4</sub> | **0** | 18 | <sub>Kuwait</sub> |

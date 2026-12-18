@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/HelloZeroNet"><img src="https://avatars.githubusercontent.com/u/10350359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelloZeroNet"><b>ZeroNet</b></a><br><sub>&#64;HelloZeroNet</sub></td>
-<td align="right"><b>2,286</b></td>
+<td align="right"><b>2,285</b></td>
 <td align="right">30</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -771,7 +771,7 @@
 | 137 | [Martin Joo](https://github.com/mmartinjoo) <sub>&#64;mmartinjoo</sub> | **102** | 36 | <sub>Hungary</sub> |
 | 138 | [Attila Magyar](https://github.com/attilammagyar) <sub>&#64;attilammagyar</sub> | **101** | 25 | <sub>Hungary, Budapest</sub> |
 | 139 | [Rafael Keramidas](https://github.com/keraf) <sub>&#64;keraf</sub> | **101** | 23 | <sub>Budapest, Hungary</sub> |
-| 140 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **101** | 16 | <sub>Hungary</sub> |
+| 140 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **100** | 16 | <sub>Hungary</sub> |
 | 141 | [OSVALD LÁSZLÓ](https://github.com/osvaldlaszlo) <sub>&#64;osvaldlaszlo</sub> | **99** | 540 | <sub>Budapest, Hungary</sub> |
 | 142 | [Dávid Balatoni](https://github.com/balcsida) <sub>&#64;balcsida</sub> | **98** | 357 | <sub>Budapest, Hungary</sub> |
 | 143 | [Tamás Deme](https://github.com/tomzorz) <sub>&#64;tomzorz</sub> | **98** | 91 | <sub>Budapest, Hungary</sub> |
@@ -982,12 +982,12 @@
 | 340 | [Tamás András Horváth](https://github.com/icetee) <sub>&#64;icetee</sub> | **47** | 95 | <sub>Hungary</sub> |
 | 341 | [Attila Szabo](https://github.com/szaboat) <sub>&#64;szaboat</sub> | **47** | 71 | <sub>Budapest, Hungary</sub> |
 | 342 | [Hambalkó Bence](https://github.com/Traderain) <sub>&#64;Traderain</sub> | **47** | 54 | <sub>Hungary</sub> |
-| 343 | [Ayoub Oudmane](https://github.com/oudmane) <sub>&#64;oudmane</sub> | **47** | 52 | <sub>Budapest, Hungary</sub> |
-| 344 | [patrikx3](https://github.com/p3x-robot) <sub>&#64;p3x-robot</sub> | **47** | 5 | <sub>Hungary</sub> |
-| 345 | [Robert Keresnyei](https://github.com/yenshirak) <sub>&#64;yenshirak</sub> | **47** | 1 | <sub>Pécs, Hungary</sub> |
-| 346 | [Hegyi Áron Ferenc](https://github.com/Rettend) <sub>&#64;Rettend</sub> | **46** | 107 | <sub>Hungary</sub> |
-| 347 | [Andras Tim](https://github.com/andras-tim) <sub>&#64;andras-tim</sub> | **46** | 96 | <sub>Budapest, Hungary</sub> |
-| 348 | [Benjamin Forrás](https://github.com/benjaminforras) <sub>&#64;benjaminforras</sub> | **46** | 54 | <sub>Hungary</sub> |
+| 343 | [patrikx3](https://github.com/p3x-robot) <sub>&#64;p3x-robot</sub> | **47** | 5 | <sub>Hungary</sub> |
+| 344 | [Robert Keresnyei](https://github.com/yenshirak) <sub>&#64;yenshirak</sub> | **47** | 1 | <sub>Pécs, Hungary</sub> |
+| 345 | [Hegyi Áron Ferenc](https://github.com/Rettend) <sub>&#64;Rettend</sub> | **46** | 107 | <sub>Hungary</sub> |
+| 346 | [Andras Tim](https://github.com/andras-tim) <sub>&#64;andras-tim</sub> | **46** | 96 | <sub>Budapest, Hungary</sub> |
+| 347 | [Benjamin Forrás](https://github.com/benjaminforras) <sub>&#64;benjaminforras</sub> | **46** | 54 | <sub>Hungary</sub> |
+| 348 | [Ayoub Oudmane](https://github.com/oudmane) <sub>&#64;oudmane</sub> | **46** | 52 | <sub>Budapest, Hungary</sub> |
 | 349 | [Szél Péter](https://github.com/szelpe) <sub>&#64;szelpe</sub> | **46** | 49 | <sub>Hungary</sub> |
 | 350 | [Antal Szava](https://github.com/antalszava) <sub>&#64;antalszava</sub> | **46** | 44 | <sub>Budapest, Hungary</sub> |
 | 351 | [EnginEar](https://github.com/EnginEar-Proto) <sub>&#64;EnginEar-Proto</sub> | **46** | 40 | <sub>Hungary</sub> |

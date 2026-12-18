@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/photopea"><img src="https://avatars.githubusercontent.com/u/15955558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/photopea"><b>Photopea</b></a><br><sub>&#64;photopea</sub></td>
-<td align="right"><b>2,966</b></td>
+<td align="right"><b>2,965</b></td>
 <td align="right">13</td>
 <td><sub>Prague, the Czech Republic</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HangeZoe"><img src="https://avatars.githubusercontent.com/u/60126308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HangeZoe"><b>ハンジ・ゾエ</b></a><br><sub>&#64;HangeZoe</sub></td>
-<td align="right"><b>2,317</b></td>
+<td align="right"><b>2,318</b></td>
 <td align="right">15</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvaps"><b>Andrei Kvapil</b></a><br><sub>&#64;kvaps</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>658</b></td>
 <td align="right">311</td>
 <td><sub>Czech republic, EU</sub></td>
 </tr>

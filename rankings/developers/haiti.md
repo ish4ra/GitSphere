@@ -1014,7 +1014,7 @@
 | 372 | [ZOETIFIED](https://github.com/zoetified) <sub>&#64;zoetified</sub> | **1** | 0 | <sub>HAITI</sub> |
 | 373 | [plagtech](https://github.com/Plag-509-5) <sub>&#64;Plag-509-5</sub> | **0** | 30 | <sub>Haiti</sub> |
 | 374 | [Christopher Antoine](https://github.com/christopherantoine773-prog) <sub>&#64;christopherantoine773-prog</sub> | **0** | 29 | <sub>Haiti 🇭🇹</sub> |
-| 375 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **0** | 27 | <sub>Haiti</sub> |
+| 375 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **0** | 28 | <sub>Haiti</sub> |
 | 376 | [Claude Henry Delmas](https://github.com/chdelmas) <sub>&#64;chdelmas</sub> | **0** | 19 | <sub>Haiti</sub> |
 | 377 | [Jouby Mathias](https://github.com/le-isshiki) <sub>&#64;le-isshiki</sub> | **0** | 19 | <sub>Haiti</sub> |
 | 378 | [Bigvai Asgard Marcella](https://github.com/Baliba) <sub>&#64;Baliba</sub> | **0** | 17 | <sub>Haiti</sub> |

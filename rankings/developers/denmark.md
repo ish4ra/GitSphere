@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,670</b></td>
+<td align="right"><b>24,671</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/SimonVT"><img src="https://avatars.githubusercontent.com/u/549365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimonVT"><b>Simon</b></a><br><sub>&#64;SimonVT</sub></td>
-<td align="right"><b>3,945</b></td>
+<td align="right"><b>3,946</b></td>
 <td align="right">8</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Darksonn"><img src="https://avatars.githubusercontent.com/u/928074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darksonn"><b>Alice Ryhl</b></a><br><sub>&#64;Darksonn</sub></td>
-<td align="right"><b>2,771</b></td>
+<td align="right"><b>2,772</b></td>
 <td align="right">80</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MadsLorentzen"><img src="https://avatars.githubusercontent.com/u/50207393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadsLorentzen"><b>Mads Lorentzen</b></a><br><sub>&#64;MadsLorentzen</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,856</b></td>
 <td align="right">9</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/akien-mga"><img src="https://avatars.githubusercontent.com/u/4701338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akien-mga"><b>Rémi Verschelde</b></a><br><sub>&#64;akien-mga</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,802</b></td>
 <td align="right">218</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/andreasbm"><img src="https://avatars.githubusercontent.com/u/6267397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasbm"><b>Andreas Mehlsen</b></a><br><sub>&#64;andreasbm</sub></td>
-<td align="right"><b>1,632</b></td>
+<td align="right"><b>1,631</b></td>
 <td align="right">21</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrederikBolding"><b>Frederik Bolding</b></a><br><sub>&#64;FrederikBolding</sub></td>
-<td align="right"><b>484</b></td>
-<td align="right">111</td>
-<td><sub>Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/aeeux"><img src="https://avatars.githubusercontent.com/u/47341968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeeux"><b>Andreas E. Eriksen</b></a><br><sub>&#64;aeeux</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">39</td>
 <td><sub>Denmark, Copenhagen</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/FrederikBolding"><img src="https://avatars.githubusercontent.com/u/1561200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrederikBolding"><b>Frederik Bolding</b></a><br><sub>&#64;FrederikBolding</sub></td>
+<td align="right"><b>483</b></td>
+<td align="right">111</td>
+<td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

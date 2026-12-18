@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 465</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,588</b></td>
+<td align="right"><b>37,587</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm</sub></td>
-<td align="right"><b>2,956</b></td>
+<td align="right"><b>2,955</b></td>
 <td align="right">24</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -993,7 +993,7 @@
 | 351 | [Ante Novokmet](https://github.com/ANovokmet) <sub>&#64;ANovokmet</sub> | **28** | 51 | <sub>Zagreb, Croatia</sub> |
 | 352 | [vula](https://github.com/AnteVuletic) <sub>&#64;AnteVuletic</sub> | **28** | 47 | <sub>Croatia,Split</sub> |
 | 353 | [Mario Borna Mjertan](https://github.com/mbmjertan) <sub>&#64;mbmjertan</sub> | **28** | 37 | <sub>Croatia</sub> |
-| 354 | [Marijan Kopčić](https://github.com/mkopcic) <sub>&#64;mkopcic</sub> | **28** | 32 | <sub>Osijek, Croatia</sub> |
+| 354 | [Marijan Kopčić](https://github.com/mkopcic) <sub>&#64;mkopcic</sub> | **28** | 33 | <sub>Osijek, Croatia</sub> |
 | 355 | [Nenad Mijatovic](https://github.com/nenadom) <sub>&#64;nenadom</sub> | **28** | 24 | <sub>Croatia</sub> |
 | 356 | [Zoran Mihelcic](https://github.com/nikoinist) <sub>&#64;nikoinist</sub> | **28** | 21 | <sub>Slavonski Brod, Croatia</sub> |
 | 357 | [Ema Ilic](https://github.com/emailic) <sub>&#64;emailic</sub> | **28** | 16 | <sub>Rijeka, Croatia</sub> |

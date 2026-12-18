@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":1817,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":1834,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE0MTEyNjkw","login":"ismaely","name":"Gunza Ismael","url":"https://github.com/ismaely","avatarUrl":"https://avatars.githubusercontent.com/u/14112690?s=80&v=4","followers":1103,"publicRepos":29,"location":"Luanda - Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjI5OTUyNTA4","login":"MarcioQuimbundo","name":"Márcio Quimbundo","url":"https://github.com/MarcioQuimbundo","avatarUrl":"https://avatars.githubusercontent.com/u/29952508?s=80&v=4","followers":604,"publicRepos":169,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMxNTAyODU4","login":"angelohd","name":"Angelo Mwadiavita","url":"https://github.com/angelohd","avatarUrl":"https://avatars.githubusercontent.com/u/31502858?s=80&v=4","followers":5,"publicRepos":5,"location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDODCvhhg","login":"Chiquinho00","name":"Chico","url":"https://github.com/Chiquinho00","avatarUrl":"https://avatars.githubusercontent.com/u/204202374?s=80&v=4","followers":5,"publicRepos":5,"location":"Catabola, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "5037714b076cf37e",
-"updatedAt": "2026-12-18T19:33:21.242Z",
+"contentHash": "5df0da8d6c28e469",
+"updatedAt": "2026-12-18T20:16:54.663Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T19:33:21.242Z"
+"generatedAt": "2026-12-18T20:16:54.663Z"
 }

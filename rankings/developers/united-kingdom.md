@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock</sub></td>
-<td align="right"><b>60,670</b></td>
+<td align="right"><b>60,671</b></td>
 <td align="right">228</td>
 <td><sub>Oxfordshire</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nilbuild"><img src="https://avatars.githubusercontent.com/u/4921183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a><br><sub>&#64;nilbuild</sub></td>
-<td align="right"><b>41,671</b></td>
+<td align="right"><b>41,668</b></td>
 <td align="right">124</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/iamshaunjp"><img src="https://avatars.githubusercontent.com/u/9838872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamshaunjp"><b>Shaun</b></a><br><sub>&#64;iamshaunjp</sub></td>
-<td align="right"><b>32,601</b></td>
+<td align="right"><b>32,600</b></td>
 <td align="right">157</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/angelabauer"><img src="https://avatars.githubusercontent.com/u/8798027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelabauer"><b>Angela Yu</b></a><br><sub>&#64;angelabauer</sub></td>
-<td align="right"><b>20,613</b></td>
+<td align="right"><b>20,614</b></td>
 <td align="right">46</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/developedbyed"><img src="https://avatars.githubusercontent.com/u/31110235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developedbyed"><b>Simo Edwin</b></a><br><sub>&#64;developedbyed</sub></td>
-<td align="right"><b>20,590</b></td>
+<td align="right"><b>20,589</b></td>
 <td align="right">22</td>
 <td><sub>Scotland</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Elfocrash"><img src="https://avatars.githubusercontent.com/u/8199968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elfocrash"><b>Nick Chapsas</b></a><br><sub>&#64;Elfocrash</sub></td>
-<td align="right"><b>12,008</b></td>
+<td align="right"><b>12,010</b></td>
 <td align="right">53</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/twostraws"><img src="https://avatars.githubusercontent.com/u/190200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twostraws"><b>Paul Hudson</b></a><br><sub>&#64;twostraws</sub></td>
-<td align="right"><b>10,061</b></td>
+<td align="right"><b>10,062</b></td>
 <td align="right">82</td>
 <td><sub>Bath, UK</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/alyssaxuu"><img src="https://avatars.githubusercontent.com/u/7581348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alyssaxuu"><b>Alyssa X</b></a><br><sub>&#64;alyssaxuu</sub></td>
-<td align="right"><b>9,928</b></td>
+<td align="right"><b>9,929</b></td>
 <td align="right">18</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/davidbombal"><img src="https://avatars.githubusercontent.com/u/22679022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidbombal"><b>David Bombal</b></a><br><sub>&#64;davidbombal</sub></td>
-<td align="right"><b>8,350</b></td>
+<td align="right"><b>8,349</b></td>
 <td align="right">17</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/rohitg00"><img src="https://avatars.githubusercontent.com/u/48523873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohitg00"><b>Rohit Ghumare</b></a><br><sub>&#64;rohitg00</sub></td>
-<td align="right"><b>7,983</b></td>
-<td align="right">352</td>
+<td align="right"><b>7,987</b></td>
+<td align="right">353</td>
 <td><sub>UK</sub></td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jskeet"><img src="https://avatars.githubusercontent.com/u/17011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jskeet"><b>Jon Skeet</b></a><br><sub>&#64;jskeet</sub></td>
-<td align="right"><b>7,142</b></td>
+<td align="right"><b>7,143</b></td>
 <td align="right">35</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelcolvin"><b>Samuel Colvin</b></a><br><sub>&#64;samuelcolvin</sub></td>
-<td align="right"><b>6,792</b></td>
+<td align="right"><b>6,791</b></td>
 <td align="right">316</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
 <td align="right"><b>6,120</b></td>
-<td align="right">920</td>
+<td align="right">921</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
 <tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/milsaware"><img src="https://avatars.githubusercontent.com/u/95859352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milsaware"><b>milsaware</b></a><br><sub>&#64;milsaware</sub></td>
-<td align="right"><b>6,060</b></td>
+<td align="right"><b>6,062</b></td>
 <td align="right">23</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/jgthms"><img src="https://avatars.githubusercontent.com/u/1254808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgthms"><b>Jeremy Thomas</b></a><br><sub>&#64;jgthms</sub></td>
-<td align="right"><b>6,032</b></td>
+<td align="right"><b>6,033</b></td>
 <td align="right">102</td>
 <td><sub>London</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/alexellis"><img src="https://avatars.githubusercontent.com/u/6358735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexellis"><b>Alex Ellis</b></a><br><sub>&#64;alexellis</sub></td>
-<td align="right"><b>5,228</b></td>
+<td align="right"><b>5,227</b></td>
 <td align="right">471</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/csswizardry"><img src="https://avatars.githubusercontent.com/u/751944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csswizardry"><b>Harry Roberts</b></a><br><sub>&#64;csswizardry</sub></td>
 <td align="right"><b>5,178</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Leeds, UK</sub></td>
 </tr>
 <tr>
@@ -283,29 +283,29 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/surma"><img src="https://avatars.githubusercontent.com/u/234957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surma"><b>Surma</b></a><br><sub>&#64;surma</sub></td>
+<td align="right"><b>4,601</b></td>
+<td align="right">61</td>
+<td><sub>Bristol, England</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/threepointone"><img src="https://avatars.githubusercontent.com/u/18808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/threepointone"><b>Sunil Pai</b></a><br><sub>&#64;threepointone</sub></td>
 <td align="right"><b>4,600</b></td>
 <td align="right">360</td>
 <td><sub>Newcastle Upon Tyne, England</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/surma"><img src="https://avatars.githubusercontent.com/u/234957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surma"><b>Surma</b></a><br><sub>&#64;surma</sub></td>
-<td align="right"><b>4,600</b></td>
-<td align="right">61</td>
-<td><sub>Bristol, England</sub></td>
-</tr>
-<tr>
 <td align="right">40</td>
 <td><a href="https://github.com/MikeMcQuaid"><img src="https://avatars.githubusercontent.com/u/125011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeMcQuaid"><b>Mike McQuaid</b></a><br><sub>&#64;MikeMcQuaid</sub></td>
-<td align="right"><b>4,542</b></td>
+<td align="right"><b>4,543</b></td>
 <td align="right">38</td>
 <td><sub>Edinburgh, Scotland</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/iamtrask"><img src="https://avatars.githubusercontent.com/u/4328594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtrask"><b>Andrew Trask</b></a><br><sub>&#64;iamtrask</sub></td>
-<td align="right"><b>4,501</b></td>
+<td align="right"><b>4,500</b></td>
 <td align="right">95</td>
 <td><sub>Oxford, England</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/florina-muntenescu"><img src="https://avatars.githubusercontent.com/u/2998890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florina-muntenescu"><b>Florina Muntenescu</b></a><br><sub>&#64;florina-muntenescu</sub></td>
-<td align="right"><b>4,323</b></td>
+<td align="right"><b>4,324</b></td>
 <td align="right">19</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/matryer"><img src="https://avatars.githubusercontent.com/u/101659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matryer"><b>Mat Ryer</b></a><br><sub>&#64;matryer</sub></td>
-<td align="right"><b>4,167</b></td>
+<td align="right"><b>4,168</b></td>
 <td align="right">112</td>
 <td><sub>London</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/andrew"><img src="https://avatars.githubusercontent.com/u/1060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrew"><b>Andrew Nesbitt</b></a><br><sub>&#64;andrew</sub></td>
-<td align="right"><b>3,711</b></td>
+<td align="right"><b>3,712</b></td>
 <td align="right">229</td>
 <td><sub>Bristol, UK</sub></td>
 </tr>
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/g0tmi1k"><img src="https://avatars.githubusercontent.com/u/535942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g0tmi1k"><b>g0tmi1k</b></a><br><sub>&#64;g0tmi1k</sub></td>
-<td align="right"><b>3,577</b></td>
+<td align="right"><b>3,578</b></td>
 <td align="right">78</td>
 <td><sub>UK</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/delbaoliveira"><img src="https://avatars.githubusercontent.com/u/32464864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delbaoliveira"><b>Delba de Oliveira</b></a><br><sub>&#64;delbaoliveira</sub></td>
-<td align="right"><b>3,567</b></td>
+<td align="right"><b>3,568</b></td>
 <td align="right">34</td>
 <td><sub>England</sub></td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/steveruizok"><img src="https://avatars.githubusercontent.com/u/23072548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveruizok"><b>Steve Ruiz</b></a><br><sub>&#64;steveruizok</sub></td>
 <td align="right"><b>3,517</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
@@ -467,27 +467,27 @@
 <td align="right">64</td>
 <td><a href="https://github.com/jasondavies"><img src="https://avatars.githubusercontent.com/u/31223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasondavies"><b>Jason Davies</b></a><br><sub>&#64;jasondavies</sub></td>
 <td align="right"><b>3,295</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Archakov06"><img src="https://avatars.githubusercontent.com/u/12086860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Archakov06"><b>Archakov Dennis</b></a><br><sub>&#64;Archakov06</sub></td>
-<td align="right"><b>3,219</b></td>
+<td align="right"><b>3,218</b></td>
 <td align="right">155</td>
 <td><sub>London</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/ArefMq"><img src="https://avatars.githubusercontent.com/u/10897992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArefMq"><b>Aref Mehr</b></a><br><sub>&#64;ArefMq</sub></td>
-<td align="right"><b>3,162</b></td>
+<td align="right"><b>3,163</b></td>
 <td align="right">33</td>
 <td><sub>London, UK</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/TryCatchLearn"><img src="https://avatars.githubusercontent.com/u/31762828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TryCatchLearn"><b>Neil Cummings</b></a><br><sub>&#64;TryCatchLearn</sub></td>
-<td align="right"><b>3,158</b></td>
+<td align="right"><b>3,157</b></td>
 <td align="right">61</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/dli"><img src="https://avatars.githubusercontent.com/u/8669769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dli"><b>David Li</b></a><br><sub>&#64;dli</sub></td>
-<td align="right"><b>2,960</b></td>
+<td align="right"><b>2,959</b></td>
 <td align="right">7</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/0atman"><img src="https://avatars.githubusercontent.com/u/114097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0atman"><b>Tristram Oaten</b></a><br><sub>&#64;0atman</sub></td>
-<td align="right"><b>2,804</b></td>
-<td align="right">157</td>
-<td><sub>London, UK</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/binarythistle"><img src="https://avatars.githubusercontent.com/u/815719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/binarythistle"><b>Les Jackson</b></a><br><sub>&#64;binarythistle</sub></td>
 <td align="right"><b>2,804</b></td>
 <td align="right">65</td>
 <td><sub>London</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/0atman"><img src="https://avatars.githubusercontent.com/u/114097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0atman"><b>Tristram Oaten</b></a><br><sub>&#64;0atman</sub></td>
+<td align="right"><b>2,803</b></td>
+<td align="right">157</td>
+<td><sub>London, UK</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/mdisec"><img src="https://avatars.githubusercontent.com/u/4004716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdisec"><b>Mehmet INCE</b></a><br><sub>&#64;mdisec</sub></td>
-<td align="right"><b>2,787</b></td>
+<td align="right"><b>2,785</b></td>
 <td align="right">101</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/OpenFOAM"><img src="https://avatars.githubusercontent.com/u/189613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OpenFOAM"><b>Official OpenFOAM Repository</b></a><br><sub>&#64;OpenFOAM</sub></td>
-<td align="right"><b>2,708</b></td>
+<td align="right"><b>2,710</b></td>
 <td align="right">40</td>
 <td><sub>UK</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/andrewlock"><img src="https://avatars.githubusercontent.com/u/18755388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewlock"><b>Andrew Lock</b></a><br><sub>&#64;andrewlock</sub></td>
-<td align="right"><b>2,702</b></td>
+<td align="right"><b>2,704</b></td>
 <td align="right">123</td>
 <td><sub>Plymouth, UK</sub></td>
 </tr>
@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/paullewis"><img src="https://avatars.githubusercontent.com/u/617438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paullewis"><b>Paul Lewis</b></a><br><sub>&#64;paullewis</sub></td>
-<td align="right"><b>2,651</b></td>
+<td align="right"><b>2,652</b></td>
 <td align="right">9</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/mvdan"><img src="https://avatars.githubusercontent.com/u/3576549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvdan"><b>Daniel Martí</b></a><br><sub>&#64;mvdan</sub></td>
-<td align="right"><b>2,585</b></td>
+<td align="right"><b>2,586</b></td>
 <td align="right">74</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/ayyucekizrak"><img src="https://avatars.githubusercontent.com/u/32331090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayyucekizrak"><b>Dr. Ayyüce Kızrak</b></a><br><sub>&#64;ayyucekizrak</sub></td>
-<td align="right"><b>2,560</b></td>
+<td align="right"><b>2,559</b></td>
 <td align="right">48</td>
 <td><sub>London</sub></td>
 </tr>
@@ -648,14 +648,14 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/safishamsi"><img src="https://avatars.githubusercontent.com/u/216348667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safishamsi"><b>Safi</b></a><br><sub>&#64;safishamsi</sub></td>
-<td align="right"><b>2,477</b></td>
+<td align="right"><b>2,480</b></td>
 <td align="right">12</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/jbrooksuk"><img src="https://avatars.githubusercontent.com/u/246103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbrooksuk"><b>James Brooks</b></a><br><sub>&#64;jbrooksuk</sub></td>
-<td align="right"><b>2,452</b></td>
+<td align="right"><b>2,451</b></td>
 <td align="right">76</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/TodePond"><img src="https://avatars.githubusercontent.com/u/15892272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TodePond"><b>Lu Wilson</b></a><br><sub>&#64;TodePond</sub></td>
-<td align="right"><b>2,375</b></td>
+<td align="right"><b>2,374</b></td>
 <td align="right">142</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/MaggieAppleton"><img src="https://avatars.githubusercontent.com/u/5599295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaggieAppleton"><b>Maggie Appleton</b></a><br><sub>&#64;MaggieAppleton</sub></td>
-<td align="right"><b>2,355</b></td>
+<td align="right"><b>2,356</b></td>
 <td align="right">40</td>
 <td><sub>London</sub></td>
 </tr>
@@ -740,54 +740,54 @@
 | 106 | [Simon Lightfoot](https://github.com/slightfoot) <sub>&#64;slightfoot</sub> | **2,207** | 102 | <sub>London, UK</sub> |
 | 107 | [Sefik Ilkin Serengil](https://github.com/serengil) <sub>&#64;serengil</sub> | **2,194** | 37 | <sub>London</sub> |
 | 108 | [Marc Gravell](https://github.com/mgravell) <sub>&#64;mgravell</sub> | **2,170** | 84 | <sub>UK</sub> |
-| 109 | [Robin Cole](https://github.com/robmarkcole) <sub>&#64;robmarkcole</sub> | **2,128** | 410 | <sub>London, UK</sub> |
-| 110 | [Oliver](https://github.com/whitakeroliver) <sub>&#64;whitakeroliver</sub> | **2,103** | 78 | <sub>Manchester, United Kingdom</sub> |
+| 109 | [Robin Cole](https://github.com/robmarkcole) <sub>&#64;robmarkcole</sub> | **2,128** | 136 | <sub>London, UK</sub> |
+| 110 | [Oliver](https://github.com/whitakeroliver) <sub>&#64;whitakeroliver</sub> | **2,105** | 78 | <sub>Manchester, United Kingdom</sub> |
 | 111 | [Praveen Kumar Purushothaman](https://github.com/praveenscience) <sub>&#64;praveenscience</sub> | **2,100** | 664 | <sub>London, England, United Kingdom</sub> |
 | 112 | [mohammad](https://github.com/VagrantStory) <sub>&#64;VagrantStory</sub> | **2,057** | 9 | <sub>London, UK</sub> |
-| 113 | [Ben Trevett](https://github.com/bentrevett) <sub>&#64;bentrevett</sub> | **2,051** | 74 | <sub>UK</sub> |
+| 113 | [Sam Aaron](https://github.com/samaaron) <sub>&#64;samaaron</sub> | **2,051** | 122 | <sub>Sheffield, UK</sub> |
 | 114 | [Dan Harrin](https://github.com/danharrin) <sub>&#64;danharrin</sub> | **2,051** | 10 | <sub>Cardiff, UK</sub> |
-| 115 | [Sam Aaron](https://github.com/samaaron) <sub>&#64;samaaron</sub> | **2,050** | 122 | <sub>Sheffield, UK</sub> |
+| 115 | [Ben Trevett](https://github.com/bentrevett) <sub>&#64;bentrevett</sub> | **2,050** | 74 | <sub>UK</sub> |
 | 116 | [Kadi Kraman](https://github.com/kadikraman) <sub>&#64;kadikraman</sub> | **2,042** | 119 | <sub>London</sub> |
 | 117 | [Ben {chmark} Adams](https://github.com/benaadams) <sub>&#64;benaadams</sub> | **2,033** | 215 | <sub>Nottingham, UK</sub> |
 | 118 | [Karl Hadwen](https://github.com/karlhadwen) <sub>&#64;karlhadwen</sub> | **1,996** | 34 | <sub>Leeds, UK</sub> |
-| 119 | [Miles Cranmer](https://github.com/MilesCranmer) <sub>&#64;MilesCranmer</sub> | **1,985** | 277 | <sub>Cambridge, UK</sub> |
+| 119 | [Miles Cranmer](https://github.com/MilesCranmer) <sub>&#64;MilesCranmer</sub> | **1,984** | 277 | <sub>Cambridge, UK</sub> |
 | 120 | [Fabio Spampinato](https://github.com/fabiospampinato) <sub>&#64;fabiospampinato</sub> | **1,974** | 429 | <sub>London, UK</sub> |
 | 121 | [Christian Nwamba](https://github.com/christiannwamba) <sub>&#64;christiannwamba</sub> | **1,972** | 28 | <sub>London, UK</sub> |
 | 122 | [Tom Shaw](https://github.com/IAmTomShaw) <sub>&#64;IAmTomShaw</sub> | **1,971** | 33 | <sub>Manchester, UK</sub> |
-| 123 | [valeman](https://github.com/valeman) <sub>&#64;valeman</sub> | **1,958** | 2,166 | <sub>London, UK</sub> |
+| 123 | [valeman](https://github.com/valeman) <sub>&#64;valeman</sub> | **1,957** | 2,166 | <sub>London, UK</sub> |
 | 124 | [Brian Egan](https://github.com/brianegan) <sub>&#64;brianegan</sub> | **1,942** | 165 | <sub>Lake District, UK</sub> |
 | 125 | [Mark J. Price](https://github.com/markjprice) <sub>&#64;markjprice</sub> | **1,921** | 39 | <sub>Brighton, United Kingdom</sub> |
-| 126 | [Rob Allen](https://github.com/akrabat) <sub>&#64;akrabat</sub> | **1,898** | 260 | <sub>Worcester, UK</sub> |
-| 127 | [Kieron Quinn](https://github.com/KieronQuinn) <sub>&#64;KieronQuinn</sub> | **1,896** | 38 | <sub>Salford, UK</sub> |
-| 128 | [David S. Miller](https://github.com/davem330) <sub>&#64;davem330</sub> | **1,896** | 4 | <sub>London, UK</sub> |
-| 129 | [Nicholas Jackson](https://github.com/nicholasjackson) <sub>&#64;nicholasjackson</sub> | **1,891** | 325 | <sub>London</sub> |
-| 130 | [Peng](https://github.com/NotAFlightRisk) <sub>&#64;NotAFlightRisk</sub> | **1,890** | 101 | <sub>Essex, UK</sub> |
+| 126 | [Peng](https://github.com/NotAFlightRisk) <sub>&#64;NotAFlightRisk</sub> | **1,903** | 101 | <sub>Essex, UK</sub> |
+| 127 | [Rob Allen](https://github.com/akrabat) <sub>&#64;akrabat</sub> | **1,898** | 260 | <sub>Worcester, UK</sub> |
+| 128 | [Kieron Quinn](https://github.com/KieronQuinn) <sub>&#64;KieronQuinn</sub> | **1,896** | 38 | <sub>Salford, UK</sub> |
+| 129 | [David S. Miller](https://github.com/davem330) <sub>&#64;davem330</sub> | **1,896** | 4 | <sub>London, UK</sub> |
+| 130 | [Nicholas Jackson](https://github.com/nicholasjackson) <sub>&#64;nicholasjackson</sub> | **1,891** | 325 | <sub>London</sub> |
 | 131 | [Rachel Andrew](https://github.com/rachelandrew) <sub>&#64;rachelandrew</sub> | **1,884** | 46 | <sub>UK</sub> |
 | 132 | [eva](https://github.com/xyzeva) <sub>&#64;xyzeva</sub> | **1,882** | 8 | <sub>the internet, but sometimes the…</sub> |
 | 133 | [James Reeves](https://github.com/weavejester) <sub>&#64;weavejester</sub> | **1,868** | 175 | <sub>London, UK</sub> |
-| 134 | [Robbie](https://github.com/random-robbie) <sub>&#64;random-robbie</sub> | **1,866** | 324 | <sub>UK</sub> |
+| 134 | [Robbie](https://github.com/random-robbie) <sub>&#64;random-robbie</sub> | **1,865** | 324 | <sub>UK</sub> |
 | 135 | [Phil Pluckthun](https://github.com/kitten) <sub>&#64;kitten</sub> | **1,860** | 131 | <sub>London</sub> |
-| 136 | [Derick Rethans](https://github.com/derickr) <sub>&#64;derickr</sub> | **1,853** | 174 | <sub>London, UK</sub> |
+| 136 | [Derick Rethans](https://github.com/derickr) <sub>&#64;derickr</sub> | **1,854** | 174 | <sub>London, UK</sub> |
 | 137 | [Colin Eberhardt](https://github.com/ColinEberhardt) <sub>&#64;ColinEberhardt</sub> | **1,850** | 268 | <sub>Newcastle, UK</sub> |
-| 138 | [Enes Cingöz](https://github.com/enescingoz) <sub>&#64;enescingoz</sub> | **1,843** | 46 | <sub>London, UK</sub> |
-| 139 | [Daniil Okhlopkov](https://github.com/ohld) <sub>&#64;ohld</sub> | **1,816** | 127 | <sub>London</sub> |
+| 138 | [Enes Cingöz](https://github.com/enescingoz) <sub>&#64;enescingoz</sub> | **1,844** | 46 | <sub>London, UK</sub> |
+| 139 | [Daniil Okhlopkov](https://github.com/ohld) <sub>&#64;ohld</sub> | **1,815** | 127 | <sub>London</sub> |
 | 140 | [Keith Cirkel](https://github.com/keithamus) <sub>&#64;keithamus</sub> | **1,809** | 375 | <sub>London, England</sub> |
 | 141 | [Dmitrii Kovanikov](https://github.com/chshersh) <sub>&#64;chshersh</sub> | **1,809** | 30 | <sub>London, UK</sub> |
 | 142 | [Owain Lewis](https://github.com/owainlewis) <sub>&#64;owainlewis</sub> | **1,807** | 81 | <sub>United Kingdom</sub> |
 | 143 | [Edward Thomson](https://github.com/ethomson) <sub>&#64;ethomson</sub> | **1,796** | 176 | <sub>Cambridge, UK</sub> |
 | 144 | [Yuxuan Zhang](https://github.com/zRzRzRzRzRzRzR) <sub>&#64;zRzRzRzRzRzRzR</sub> | **1,775** | 21 | <sub>United Kingdom</sub> |
-| 145 | [Khushboo Verma](https://github.com/vermakhushboo) <sub>&#64;vermakhushboo</sub> | **1,773** | 108 | <sub>London</sub> |
+| 145 | [Khushboo Verma](https://github.com/vermakhushboo) <sub>&#64;vermakhushboo</sub> | **1,773** | 109 | <sub>London</sub> |
 | 146 | [Mohamad Lawand](https://github.com/mohamadlawand087) <sub>&#64;mohamadlawand087</sub> | **1,772** | 8 | <sub>Manchester, UK</sub> |
 | 147 | [Lovell Fuller](https://github.com/lovell) <sub>&#64;lovell</sub> | **1,768** | 78 | <sub>London, UK</sub> |
-| 148 | [Oliver](https://github.com/zmxdhc) <sub>&#64;zmxdhc</sub> | **1,764** | 59 | <sub>Manchester, United Kingdom</sub> |
-| 149 | [Fadhaa Ali](https://github.com/Fadhaa) <sub>&#64;Fadhaa</sub> | **1,762** | 15 | <sub>London-United Kingdom</sub> |
+| 148 | [Oliver](https://github.com/zmxdhc) <sub>&#64;zmxdhc</sub> | **1,765** | 59 | <sub>Manchester, United Kingdom</sub> |
+| 149 | [Fadhaa Ali](https://github.com/Fadhaa) <sub>&#64;Fadhaa</sub> | **1,761** | 15 | <sub>London-United Kingdom</sub> |
 | 150 | [CryptoCat](https://github.com/Crypto-Cat) <sub>&#64;Crypto-Cat</sub> | **1,754** | 9 | <sub>Belfast, Northern Ireland</sub> |
-| 151 | [Alex Jones](https://github.com/AlexsJones) <sub>&#64;AlexsJones</sub> | **1,715** | 277 | <sub>London</sub> |
-| 152 | [/XNL-h4ck3r](https://github.com/xnl-h4ck3r) <sub>&#64;xnl-h4ck3r</sub> | **1,706** | 29 | <sub>Wales</sub> |
+| 151 | [Alex Jones](https://github.com/AlexsJones) <sub>&#64;AlexsJones</sub> | **1,717** | 277 | <sub>London</sub> |
+| 152 | [/XNL-h4ck3r](https://github.com/xnl-h4ck3r) <sub>&#64;xnl-h4ck3r</sub> | **1,707** | 29 | <sub>Wales</sub> |
 | 153 | [Jacob Binnie](https://github.com/jacobbinnie) <sub>&#64;jacobbinnie</sub> | **1,702** | 13 | <sub>London, United Kingdom</sub> |
 | 154 | [Burak Yigit Kaya](https://github.com/BYK) <sub>&#64;BYK</sub> | **1,701** | 68 | <sub>London, UK</sub> |
-| 155 | [Hannah Wolfe](https://github.com/ErisDS) <sub>&#64;ErisDS</sub> | **1,686** | 73 | <sub>UK</sub> |
-| 156 | [Robin Wood](https://github.com/digininja) <sub>&#64;digininja</sub> | **1,686** | 66 | <sub>UK</sub> |
+| 155 | [Robin Wood](https://github.com/digininja) <sub>&#64;digininja</sub> | **1,687** | 66 | <sub>UK</sub> |
+| 156 | [Hannah Wolfe](https://github.com/ErisDS) <sub>&#64;ErisDS</sub> | **1,686** | 73 | <sub>UK</sub> |
 | 157 | [Sebastian Starke](https://github.com/sebastianstarke) <sub>&#64;sebastianstarke</sub> | **1,683** | 8 | <sub>London, UK</sub> |
 | 158 | [Venkat Nagappan](https://github.com/justmeandopensource) <sub>&#64;justmeandopensource</sub> | **1,677** | 16 | <sub>United Kingdom</sub> |
 | 159 | [Levvie - she/her](https://github.com/ItzLevvie) <sub>&#64;ItzLevvie</sub> | **1,672** | 7 | <sub>London, England, United Kingdom</sub> |
@@ -795,7 +795,7 @@
 | 161 | [Forbes Lindesay](https://github.com/ForbesLindesay) <sub>&#64;ForbesLindesay</sub> | **1,647** | 288 | <sub>London, UK</sub> |
 | 162 | [Yan Cui](https://github.com/theburningmonk) <sub>&#64;theburningmonk</sub> | **1,622** | 164 | <sub>UK</sub> |
 | 163 | [ihc童鞋&#64;提不起劲](https://github.com/ihciah) <sub>&#64;ihciah</sub> | **1,620** | 119 | <sub>London</sub> |
-| 164 | [Rossen Stoyanchev](https://github.com/rstoyanchev) <sub>&#64;rstoyanchev</sub> | **1,618** | 116 | <sub>Cambridge, UK</sub> |
+| 164 | [Rossen Stoyanchev](https://github.com/rstoyanchev) <sub>&#64;rstoyanchev</sub> | **1,617** | 116 | <sub>Cambridge, UK</sub> |
 | 165 | [Patalin](https://github.com/Patalin) <sub>&#64;Patalin</sub> | **1,616** | 115 | <sub>London</sub> |
 | 166 | [Matthew Hopson](https://github.com/Hopson97) <sub>&#64;Hopson97</sub> | **1,610** | 109 | <sub>UK</sub> |
 | 167 | [Alex Kretzschmar](https://github.com/ironicbadger) <sub>&#64;ironicbadger</sub> | **1,599** | 205 | <sub>Reading, UK</sub> |
@@ -877,7 +877,7 @@
 | 243 | [Nick Craig-Wood](https://github.com/ncw) <sub>&#64;ncw</sub> | **1,230** | 109 | <sub>Guildford, UK</sub> |
 | 244 | [Jon Kuperman](https://github.com/jkup) <sub>&#64;jkup</sub> | **1,219** | 223 | <sub>London</sub> |
 | 245 | [Pablo Galindo Salgado](https://github.com/pablogsal) <sub>&#64;pablogsal</sub> | **1,219** | 103 | <sub>London, United Kingdom</sub> |
-| 246 | [Billy Ellis](https://github.com/Billy-Ellis) <sub>&#64;Billy-Ellis</sub> | **1,217** | 23 | <sub>London</sub> |
+| 246 | [Billy Ellis](https://github.com/Billy-Ellis) <sub>&#64;Billy-Ellis</sub> | **1,218** | 23 | <sub>London</sub> |
 | 247 | [Diator](https://github.com/DiatorAI0) <sub>&#64;DiatorAI0</sub> | **1,216** | 65 | <sub>United Kingdom</sub> |
 | 248 | [Christian S. Perone](https://github.com/perone) <sub>&#64;perone</sub> | **1,215** | 49 | <sub>London, United Kingdom</sub> |
 | 249 | [Loris Leiva](https://github.com/lorisleiva) <sub>&#64;lorisleiva</sub> | **1,213** | 84 | <sub>United Kingdom</sub> |
@@ -903,8 +903,8 @@
 | 261 | [Dave Kerr](https://github.com/dwmkerr) <sub>&#64;dwmkerr</sub> | **1,161** | 135 | <sub>United Kingdom</sub> |
 | 262 | [Steve McDougall](https://github.com/JustSteveKing) <sub>&#64;JustSteveKing</sub> | **1,154** | 262 | <sub>Treherbert, Wales</sub> |
 | 263 | [simon gladman](https://github.com/FlexMonkey) <sub>&#64;FlexMonkey</sub> | **1,151** | 104 | <sub>London, United Kingdom</sub> |
-| 264 | [Bartlomiej Plotka](https://github.com/bwplotka) <sub>&#64;bwplotka</sub> | **1,149** | 164 | <sub>London, UK</sub> |
-| 265 | [Huw Prosser](https://github.com/huwprosser) <sub>&#64;huwprosser</sub> | **1,149** | 40 | <sub>London</sub> |
+| 264 | [Huw Prosser](https://github.com/huwprosser) <sub>&#64;huwprosser</sub> | **1,150** | 40 | <sub>London</sub> |
+| 265 | [Bartlomiej Plotka](https://github.com/bwplotka) <sub>&#64;bwplotka</sub> | **1,149** | 164 | <sub>London, UK</sub> |
 | 266 | [James Padolsey](https://github.com/padolsey) <sub>&#64;padolsey</sub> | **1,148** | 71 | <sub>London, UK, Europe</sub> |
 | 267 | [Chris Down](https://github.com/cdown) <sub>&#64;cdown</sub> | **1,147** | 133 | <sub>London, England</sub> |
 | 268 | [Mike Jolley](https://github.com/mikejolley) <sub>&#64;mikejolley</sub> | **1,147** | 10 | <sub>Cambridge, England, UK</sub> |
@@ -1064,8 +1064,8 @@
 | 422 | [Peter Cooper](https://github.com/peterc) <sub>&#64;peterc</sub> | **786** | 54 | <sub>United Kingdom</sub> |
 | 423 | [Kat Zień-Mendes](https://github.com/katzien) <sub>&#64;katzien</sub> | **786** | 16 | <sub>London, UK</sub> |
 | 424 | [whoiskatrin](https://github.com/whoiskatrin) <sub>&#64;whoiskatrin</sub> | **785** | 29 | <sub>London, UK</sub> |
-| 425 | [Luke Jackson](https://github.com/lukejacksonn) <sub>&#64;lukejacksonn</sub> | **784** | 111 | <sub>London, UK</sub> |
-| 426 | [Richard Chesterwood](https://github.com/DickChesterwood) <sub>&#64;DickChesterwood</sub> | **784** | 26 | <sub>Sheffield, UK</sub> |
+| 425 | [Richard Chesterwood](https://github.com/DickChesterwood) <sub>&#64;DickChesterwood</sub> | **784** | 26 | <sub>Sheffield, UK</sub> |
+| 426 | [Luke Jackson](https://github.com/lukejacksonn) <sub>&#64;lukejacksonn</sub> | **783** | 111 | <sub>London, UK</sub> |
 | 427 | [Jessica Yung](https://github.com/jessicayung) <sub>&#64;jessicayung</sub> | **783** | 50 | <sub>London</sub> |
 | 428 | [Ollie Charles](https://github.com/ocharles) <sub>&#64;ocharles</sub> | **781** | 347 | <sub>London</sub> |
 | 429 | [Rich Turner](https://github.com/bitcrazed) <sub>&#64;bitcrazed</sub> | **781** | 16 | <sub>Herefordshire, UK</sub> |
@@ -1263,7 +1263,7 @@
 | 613 | [Ryan McCaffery](https://github.com/mccaffers) <sub>&#64;mccaffers</sub> | **585** | 5 | <sub>United Kingdom 🇬🇧</sub> |
 | 614 | [tundsdev](https://github.com/tunds) <sub>&#64;tunds</sub> | **584** | 20 | <sub>Manchester, UK</sub> |
 | 615 | [Luke Hinds](https://github.com/lukehinds) <sub>&#64;lukehinds</sub> | **582** | 193 | <sub>UK</sub> |
-| 616 | [Oleg Frolov](https://github.com/Volorf) <sub>&#64;Volorf</sub> | **580** | 72 | <sub>United Kindom, London</sub> |
+| 616 | [Oleg Frolov](https://github.com/Volorf) <sub>&#64;Volorf</sub> | **581** | 72 | <sub>United Kindom, London</sub> |
 | 617 | [Heidi Howard](https://github.com/heidihoward) <sub>&#64;heidihoward</sub> | **580** | 61 | <sub>Cambridge, UK</sub> |
 | 618 | [Jeremy Walker](https://github.com/iHiD) <sub>&#64;iHiD</sub> | **579** | 147 | <sub>Birmingham, England</sub> |
 | 619 | [Ryan Castellucci](https://github.com/ryancdotorg) <sub>&#64;ryancdotorg</sub> | **579** | 143 | <sub>London, UK</sub> |
@@ -1385,9 +1385,9 @@
 | 735 | [Dale Harvey](https://github.com/daleharvey) <sub>&#64;daleharvey</sub> | **502** | 112 | <sub>Edinburgh, Scotland</sub> |
 | 736 | [Michelle Barker](https://github.com/mbarker84) <sub>&#64;mbarker84</sub> | **502** | 64 | <sub>United Kingdom</sub> |
 | 737 | [Muhammad Hassaan](https://github.com/Hassaan68) <sub>&#64;Hassaan68</sub> | **502** | 26 | <sub>Manchester, United Kingdom</sub> |
-| 738 | [Alex Baranov](https://github.com/sashabaranov) <sub>&#64;sashabaranov</sub> | **501** | 83 | <sub>London, United Kingdom</sub> |
-| 739 | [Alex Bradbury](https://github.com/asb) <sub>&#64;asb</sub> | **501** | 60 | <sub>Cambridge, UK</sub> |
-| 740 | [Marco Lancini](https://github.com/marco-lancini) <sub>&#64;marco-lancini</sub> | **501** | 23 | <sub>London</sub> |
+| 738 | [Marco Lancini](https://github.com/marco-lancini) <sub>&#64;marco-lancini</sub> | **502** | 23 | <sub>London</sub> |
+| 739 | [Alex Baranov](https://github.com/sashabaranov) <sub>&#64;sashabaranov</sub> | **501** | 83 | <sub>London, United Kingdom</sub> |
+| 740 | [Alex Bradbury](https://github.com/asb) <sub>&#64;asb</sub> | **501** | 60 | <sub>Cambridge, UK</sub> |
 | 741 | [David Foster](https://github.com/davidADSP) <sub>&#64;davidADSP</sub> | **500** | 29 | <sub>London</sub> |
 | 742 | [Sean Naren](https://github.com/SeanNaren) <sub>&#64;SeanNaren</sub> | **500** | 19 | <sub>London, UK</sub> |
 | 743 | [Ben Copsey](https://github.com/pokeb) <sub>&#64;pokeb</sub> | **500** | 9 | <sub>London, UK</sub> |
@@ -1670,7 +1670,7 @@
 | Cambridge | 27 | ▍ | #24 <a href="https://github.com/ept">&#64;ept</a> |
 | Edinburgh | 19 | ▎ | #27 <a href="https://github.com/danielroe">&#64;danielroe</a> |
 | Manchester | 18 | ▎ | #17 <a href="https://github.com/daneden">&#64;daneden</a> |
-| Bristol | 13 | ▎ | #39 <a href="https://github.com/surma">&#64;surma</a> |
+| Bristol | 13 | ▎ | #38 <a href="https://github.com/surma">&#64;surma</a> |
 | Oxford | 12 | ▎ | #41 <a href="https://github.com/iamtrask">&#64;iamtrask</a> |
 | Brighton | 9 | ▏ | #19 <a href="https://github.com/remy">&#64;remy</a> |
 | Birmingham | 7 | ▏ | #306 <a href="https://github.com/yfgeek">&#64;yfgeek</a> |
@@ -1678,7 +1678,7 @@
 | Bath | 5 | ▏ | #7 <a href="https://github.com/chrisbanes">&#64;chrisbanes</a> |
 | Norwich | 5 | ▏ | #193 <a href="https://github.com/phalt">&#64;phalt</a> |
 | Leeds | 4 | ▏ | #34 <a href="https://github.com/csswizardry">&#64;csswizardry</a> |
-| Newcastle upon Tyne | 4 | ▏ | #38 <a href="https://github.com/threepointone">&#64;threepointone</a> |
+| Newcastle upon Tyne | 4 | ▏ | #39 <a href="https://github.com/threepointone">&#64;threepointone</a> |
 | Sheffield | 4 | ▏ | #92 <a href="https://github.com/caolan">&#64;caolan</a> |
 | Reading | 4 | ▏ | #167 <a href="https://github.com/ironicbadger">&#64;ironicbadger</a> |
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,248 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,250 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

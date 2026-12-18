@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/djvelimir"><img src="https://avatars.githubusercontent.com/u/20823832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djvelimir"><b>Velimir Đurković</b></a><br><sub>&#64;djvelimir</sub></td>
-<td align="right"><b>11,004</b></td>
+<td align="right"><b>11,005</b></td>
 <td align="right">33</td>
 <td><sub>Novi Sad, Vojvodina, Serbia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ancaferro"><img src="https://avatars.githubusercontent.com/u/287352285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ancaferro"><b>Anca Kovach</b></a><br><sub>&#64;ancaferro</sub></td>
-<td align="right"><b>3,192</b></td>
+<td align="right"><b>3,191</b></td>
 <td align="right">7</td>
 <td><sub>Beograd, Srbija</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Tekisha"><img src="https://avatars.githubusercontent.com/u/104560670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tekisha"><b>Teodor Vidakovic</b></a><br><sub>&#64;Tekisha</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">45</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
@@ -797,10 +797,10 @@
 | 163 | [Marko Anić](https://github.com/anicmarko9) <sub>&#64;anicmarko9</sub> | **103** | 4 | <sub>Belgrade</sub> |
 | 164 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **102** | 115 | <sub>Novi Sad, Serbia</sub> |
 | 165 | [Nikola Ubavić](https://github.com/ubavic) <sub>&#64;ubavic</sub> | **102** | 36 | <sub>Serbia</sub> |
-| 166 | [vavilichev](https://github.com/vavilichev) <sub>&#64;vavilichev</sub> | **102** | 15 | <sub>Belgrade, Serbia</sub> |
-| 167 | [Igor Morozov](https://github.com/Morozzzko) <sub>&#64;Morozzzko</sub> | **101** | 84 | <sub>Beograd, Srbija</sub> |
-| 168 | [Dusan Malusev](https://github.com/CodeLieutenant) <sub>&#64;CodeLieutenant</sub> | **101** | 33 | <sub>Serbia</sub> |
-| 169 | [Ferenc Koler](https://github.com/fkoler) <sub>&#64;fkoler</sub> | **101** | 30 | <sub>Earth/Europe/Serbia/Novi&#95;Sad</sub> |
+| 166 | [Igor Morozov](https://github.com/Morozzzko) <sub>&#64;Morozzzko</sub> | **101** | 84 | <sub>Beograd, Srbija</sub> |
+| 167 | [Dusan Malusev](https://github.com/CodeLieutenant) <sub>&#64;CodeLieutenant</sub> | **101** | 33 | <sub>Serbia</sub> |
+| 168 | [Ferenc Koler](https://github.com/fkoler) <sub>&#64;fkoler</sub> | **101** | 30 | <sub>Earth/Europe/Serbia/Novi&#95;Sad</sub> |
+| 169 | [vavilichev](https://github.com/vavilichev) <sub>&#64;vavilichev</sub> | **101** | 15 | <sub>Belgrade, Serbia</sub> |
 | 170 | [Vladimir Stanković](https://github.com/svlada) <sub>&#64;svlada</sub> | **101** | 11 | <sub>Serbia, Belgrade</sub> |
 | 171 | [Dmitry Shibanov](https://github.com/dmitry-shibanov) <sub>&#64;dmitry-shibanov</sub> | **100** | 104 | <sub>Serbia, Belgrade</sub> |
 | 172 | [Danijel Džakula](https://github.com/danijeldzakula) <sub>&#64;danijeldzakula</sub> | **100** | 66 | <sub>Subotica, Serbia</sub> |

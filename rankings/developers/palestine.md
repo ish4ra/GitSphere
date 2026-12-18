@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed</sub></td>
-<td align="right"><b>1,860</b></td>
+<td align="right"><b>1,861</b></td>
 <td align="right">24</td>
 <td><sub>Tulkarm, Palestine</sub></td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Nedal-Esrar"><img src="https://avatars.githubusercontent.com/u/113736086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedal-Esrar"><b>Nedal-Esrar Ahmad</b></a><br><sub>&#64;Nedal-Esrar</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/HalaMadi"><img src="https://avatars.githubusercontent.com/u/32974204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalaMadi"><b>Hala Madi</b></a><br><sub>&#64;HalaMadi</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">24</td>
 <td><sub>Palestine - Salfit</sub></td>
 </tr>

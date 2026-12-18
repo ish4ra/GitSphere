@@ -787,7 +787,7 @@
 | 153 | [Mike Kwizera](https://github.com/mikekwizera) <sub>&#64;mikekwizera</sub> | **5** | 4 | <sub>Bujumbura</sub> |
 | 154 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
 | 155 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 28 | <sub>Burundi</sub> |
-| 156 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 19 | <sub>Burundi</sub> |
+| 156 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 20 | <sub>Burundi</sub> |
 | 157 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **4** | 16 | <sub>Burundi</sub> |
 | 158 | [Ma-San-Chan](https://github.com/MaSanChan) <sub>&#64;MaSanChan</sub> | **4** | 16 | <sub>Burundi</sub> |
 | 159 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **4** | 13 | <sub>BURUNDI</sub> |

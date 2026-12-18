@@ -5,7 +5,7 @@
 "country": {"code":"AQ","name":"Antarctica","slug":"antarctica"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":108,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":14,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":108,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":14,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMjAwODU2","name":"Marlin","nameWithOwner":"MarlinFirmware/Marlin","url":"https://github.com/MarlinFirmware/Marlin","description":"Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all common platforms. Many commercial 3D printers…","stars":17708,"forks":19742,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2011-08-13T08:07:20Z","pushedAt":"2026-12-17T08:39:24Z","archived":false,"owner":{"login":"MarlinFirmware","name":"Marlin","type":"Organization","url":"https://github.com/MarlinFirmware","location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MDI2MTI4Mg==","name":"single_file_libs","nameWithOwner":"r-lyeh/single_file_libs","url":"https://github.com/r-lyeh/single_file_libs","description":"List of single-file C/C++ libraries, with emphasis on clause-less licenses.","stars":10047,"forks":642,"primaryLanguage":null,"license":null,"createdAt":"2016-10-07T15:54:19Z","pushedAt":"2026-08-18T18:23:39Z","archived":false,"owner":{"login":"r-lyeh","name":null,"type":"User","url":"https://github.com/r-lyeh","location":"Vostok, Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOO37kBg","name":"cayo","nameWithOwner":"ublue-os/cayo","url":"https://github.com/ublue-os/cayo","description":null,"stars":109,"forks":4,"primaryLanguage":"Just","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-06-08T02:44:42Z","pushedAt":"2025-10-29T14:54:55Z","archived":true,"owner":{"login":"ublue-os","name":"Universal Blue","type":"Organization","url":"https://github.com/ublue-os","location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNTMyMzU5ODg=","name":"xtreamui_mirror","nameWithOwner":"emre1393/xtreamui_mirror","url":"https://github.com/emre1393/xtreamui_mirror","description":"This is an installation mirror for xtream ui software.","stars":108,"forks":153,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-04-05T13:01:23Z","pushedAt":"2025-06-12T16:13:08Z","archived":false,"owner":{"login":"emre1393","name":"Emre","type":"User","url":"https://github.com/emre1393","location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "a8b07c58b644bcf3",
-"updatedAt": "2026-12-18T18:14:08.499Z",
+"contentHash": "b682b45e96fb48fe",
+"updatedAt": "2026-12-18T20:16:54.663Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T18:14:08.499Z"
+"generatedAt": "2026-12-18T20:16:54.663Z"
 }

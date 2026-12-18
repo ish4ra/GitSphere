@@ -186,7 +186,7 @@
   {"rank":177,"id":"MDQ6VXNlcjEwODE4MTU=","login":"justasm","name":"Justas Medeišis","url":"https://github.com/justasm","avatarUrl":"https://avatars.githubusercontent.com/u/1081815?s=80&v=4","followers":45,"publicRepos":13,"location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":178,"id":"MDQ6VXNlcjU1NjU0Njk=","login":"gytisrepecka","name":"Gytis Repečka","url":"https://github.com/gytisrepecka","avatarUrl":"https://avatars.githubusercontent.com/u/5565469?s=80&v=4","followers":45,"publicRepos":9,"location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":179,"id":"MDQ6VXNlcjM5Mjk2","login":"blinkinglight","name":"M","url":"https://github.com/blinkinglight","avatarUrl":"https://avatars.githubusercontent.com/u/39296?s=80&v=4","followers":44,"publicRepos":298,"location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
-  {"rank":180,"id":"MDQ6VXNlcjI1MjMw","login":"andriusch","name":"Andrius Chamentauskas","url":"https://github.com/andriusch","avatarUrl":"https://avatars.githubusercontent.com/u/25230?s=80&v=4","followers":44,"publicRepos":33,"location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
+  {"rank":180,"id":"MDQ6VXNlcjI1MjMw","login":"andriusch","name":"Andrius Chamentauskas","url":"https://github.com/andriusch","avatarUrl":"https://avatars.githubusercontent.com/u/25230?s=80&v=4","followers":44,"publicRepos":33,"location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":181,"id":"MDQ6VXNlcjEyNzI1ODY4","login":"GegznaV","name":"Vilmantas Gegzna","url":"https://github.com/GegznaV","avatarUrl":"https://avatars.githubusercontent.com/u/12725868?s=80&v=4","followers":44,"publicRepos":16,"location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":182,"id":"MDQ6VXNlcjQ3NDUzNjg=","login":"tadaskay","name":"Tadas Krivickas","url":"https://github.com/tadaskay","avatarUrl":"https://avatars.githubusercontent.com/u/4745368?s=80&v=4","followers":44,"publicRepos":13,"location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-12"},
   {"rank":183,"id":"MDQ6VXNlcjM3NzA=","login":"mid","name":"Justinas L.","url":"https://github.com/mid","avatarUrl":"https://avatars.githubusercontent.com/u/3770?s=80&v=4","followers":44,"publicRepos":2,"location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU2NDYzODU=","login":"kudaras","name":"Petras Kudaras","url":"https://github.com/kudaras","avatarUrl":"https://avatars.githubusercontent.com/u/5646385?s=80&v=4","followers":9,"publicRepos":3,"location":"Vilnius, Lithuania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOCf4NEg","login":"1Laurenz1","name":null,"url":"https://github.com/1Laurenz1","avatarUrl":"https://avatars.githubusercontent.com/u/167644434?s=80&v=4","followers":9,"publicRepos":2,"location":"Lithuania, Vilnius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "be93666c6f657188",
-"updatedAt": "2026-12-18T19:33:21.242Z",
+"contentHash": "73c1251c7bf00ccc",
+"updatedAt": "2026-12-18T20:16:54.663Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T19:33:21.242Z"
+"generatedAt": "2026-12-18T20:16:54.663Z"
 }

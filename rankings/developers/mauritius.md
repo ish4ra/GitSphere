@@ -1020,7 +1020,7 @@
 | 378 | [FANHATCHA](https://github.com/FANHATCHA) <sub>&#64;FANHATCHA</sub> | **3** | 51 | <sub>Albion, Mauritius</sub> |
 | 379 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **3** | 47 | <sub>Mauritius</sub> |
 | 380 | [David Tendai Gondo](https://github.com/Stoichiometrical) <sub>&#64;Stoichiometrical</sub> | **3** | 46 | <sub>Beau Bassin,Mauritius</sub> |
-| 381 | [Nissaar](https://github.com/Nissaar) <sub>&#64;Nissaar</sub> | **3** | 39 | <sub>mauritius</sub> |
+| 381 | [Nissaar](https://github.com/Nissaar) <sub>&#64;Nissaar</sub> | **3** | 40 | <sub>mauritius</sub> |
 | 382 | [Deen](https://github.com/sumailasherif) <sub>&#64;sumailasherif</sub> | **3** | 38 | <sub>Mauritius</sub> |
 | 383 | [Yasin Khan](https://github.com/yasinkhan561) <sub>&#64;yasinkhan561</sub> | **3** | 38 | <sub>Mauritius</sub> |
 | 384 | [Kishanlall Kassinathdoss](https://github.com/Kassix007) <sub>&#64;Kassix007</sub> | **3** | 28 | <sub>Mauritius</sub> |

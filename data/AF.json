@@ -5,7 +5,7 @@
 "country": {"code":"AF","name":"Afghanistan","slug":"afghanistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":31,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":127,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":171,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":31,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":127,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":171,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR558jA","name":"olcrtc","nameWithOwner":"openlibrecommunity/olcrtc","url":"https://github.com/openlibrecommunity/olcrtc","description":"using meet services to access web","stars":2004,"forks":181,"primaryLanguage":null,"license":null,"createdAt":"2026-04-04T21:18:39Z","pushedAt":"2026-12-13T22:38:38Z","archived":true,"owner":{"login":"openlibrecommunity","name":"openlibrecommunity","type":"Organization","url":"https://github.com/openlibrecommunity","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDY2NDE1NDM=","name":"meteor-rejects","nameWithOwner":"AntiCope/meteor-rejects","url":"https://github.com/AntiCope/meteor-rejects","description":"An addon to Meteor Client with features that won't be added to Meteor. Because they were either rejected or are ports from other clients.","stars":698,"forks":227,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-03-11T09:08:21Z","pushedAt":"2026-11-29T13:12:28Z","archived":false,"owner":{"login":"AntiCope","name":"Anti Cope","type":"Organization","url":"https://github.com/AntiCope","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONB2lIg","name":"Javascript-Calendar","nameWithOwner":"Nasratullah-Shafiq/Javascript-Calendar","url":"https://github.com/Nasratullah-Shafiq/Javascript-Calendar","description":null,"stars":32,"forks":0,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2024-10-17T17:23:35Z","pushedAt":"2024-10-17T17:23:36Z","archived":false,"owner":{"login":"Nasratullah-Shafiq","name":"Nasratullah Shafiq","type":"User","url":"https://github.com/Nasratullah-Shafiq","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNDc1NTkzMDA=","name":"flutter_drawer_navigation","nameWithOwner":"Rapid-Technology/flutter_drawer_navigation","url":"https://github.com/Rapid-Technology/flutter_drawer_navigation","description":"Drawer Navigation Example in Flutter","stars":31,"forks":23,"primaryLanguage":"Dart","license":null,"createdAt":"2021-03-14T06:14:18Z","pushedAt":"2022-11-27T05:15:08Z","archived":false,"owner":{"login":"Rapid-Technology","name":"Flutter Cool","type":"Organization","url":"https://github.com/Rapid-Technology","location":"Kabul, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "770de6ec9bcf9d39",
-"updatedAt": "2026-12-18T17:33:16.018Z",
+"contentHash": "146148733b6368ff",
+"updatedAt": "2026-12-18T20:16:54.663Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T17:33:16.018Z"
+"generatedAt": "2026-12-18T20:16:54.663Z"
 }

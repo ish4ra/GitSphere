@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/gdgluanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdgluanda/rapidinho"><b>gdgluanda/rapidinho</b></a><br><sub>Unofficial delivery app for Rapidinho made with Flutter</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">75</td>
+<td align="right"><b>196</b></td>
+<td align="right">74</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -542,185 +542,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/LUK3D-Angola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUK3D-Angola/IC-InteractiveConstructor"><b>LUK3D-Angola/IC-InteractiveConstructor</b></a><br><sub>Construtor Interativo de website.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/noejunior299.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noejunior299/biblia-sagrada"><b>noejunior299/biblia-sagrada</b></a><br><sub>Um aplicativo completo da Bíblia Sagrada King James em Português, desenvolvido em Rust + SQLite3, com interface moderna…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/SaraTuma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaraTuma/Portifolio"><b>SaraTuma/Portifolio</b></a><br><sub>Meu portifolio</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/skillmio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skillmio/adr"><b>skillmio/adr</b></a> <sub>archived</sub><br><sub>ADR (Auto-Deploy Role) provides modular Linux deployment roles that work like Windows PowerShell’s Install-WindowsFeatu…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/trupakufi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trupakufi/react-native-full-pin"><b>trupakufi/react-native-full-pin</b></a><br><sub>React Native Full Pin - Javascript Module</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Amaro96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amaro96/MbongoUIApp"><b>Amaro96/MbongoUIApp</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/antonio-nicolau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonio-nicolau/flutter-with-go_router"><b>antonio-nicolau/flutter-with-go&#95;router</b></a><br><sub>A simple app to show how to work with go&#95;router in Flutter apps to manage route navigation</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
+<td><img src="https://github.com/Angopapo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Angopapo/Parse-Server-phone-number-auth"><b>Angopapo/Parse-Server-phone-number-auth</b></a><br><sub>An module to login users in parse server with phone numbers using AccountKit.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/manuelernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelernesto/darkmode_app_with_kotlin"><b>manuelernesto/darkmode&#95;app&#95;with&#95;kotlin</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/FabioJunik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FabioJunik/NetflixClone"><b>FabioJunik/NetflixClone</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/jormaedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jormaedes/cv-app"><b>jormaedes/cv-app</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/skillmio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skillmio/CoSec"><b>skillmio/CoSec</b></a> <sub>archived</sub><br><sub>Continuously generated domain and IP blocklists based on real-world traffic sourced from dns.skillmio.net servers for p…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/bacarPereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bacarPereira/YTS.MX-Clone-Angular"><b>bacarPereira/YTS.MX-Clone-Angular</b></a><br><sub>This project use the official Yts.mx API and shows several core features of Angular.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/eliezerantonio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliezerantonio/Flutter-TDD-Clean-Architecture-SOLID-e-Design-Patterns"><b>eliezerantonio/Flutter-TDD-Clean-Architecture-SOLID-e-Design-Patterns</b></a><br><sub>Udemy Course - Rodrigo Manguinho</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/git-marcopitra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-marcopitra/stylin.js"><b>git-marcopitra/stylin.js</b></a><br><sub>Stylin.js is a Javascript library to provide &quot;all&quot; css attributes builtin under component/element.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
+<td><img src="https://github.com/aocpc-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aocpc-community/aocpc-training-camp-2024"><b>aocpc-community/aocpc-training-camp-2024</b></a><br><sub>Treinamento anual de programação competitiva para os participantes do AoCPC, organizado pela AoCPC Community, num perío…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/CarlCr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlCr/AsteroidJS"><b>CarlCr/AsteroidJS</b></a><br><sub>This a game made with HTML5 and Javascript</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/himori123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/himori123/-CVE-2023-30845"><b>himori123/-CVE-2023-30845</b></a><br><sub>Explore CVE 2023-30845 automatically across multiple subdomains</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mr-body.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-body/docker-inspect-api"><b>mr-body/docker-inspect-api</b></a><br><sub>Este projeto permite inspecionar e listar informações do ambiente Docker de forma simples através de endpoints HTTP, in…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/azevedotau-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azevedotau-ai/HookBank-Webiste"><b>azevedotau-ai/HookBank-Webiste</b></a><br><sub>Leading Page Website Using ReactJS For a Bank</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
+<td><img src="https://github.com/BukaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BukaApp/startups-from-angola"><b>BukaApp/startups-from-angola</b></a><br><sub>This is the list of all startups from Angola.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">10</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/ganilson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ganilson/tabernacleorm"><b>ganilson/tabernacleorm</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
+<td><img src="https://github.com/nextbss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextbss/proxypay-kotlin"><b>nextbss/proxypay-kotlin</b></a><br><sub>A Java/Kotlin library to access and interact with the ProxyPay API</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/antonio-nicolau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonio-nicolau/flutter-in-app-purchase"><b>antonio-nicolau/flutter-in-app-purchase</b></a><br><sub>A Flutter app to show how to implement in-app purchase using the in-app-purchase package</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/monteirofutila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monteirofutila/laravel-backup-pulse"><b>monteirofutila/laravel-backup-pulse</b></a><br><sub>A Laravel Pulse card to monitor the health of the backups, and show an overview of all backups.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/anastaciopaulino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastaciopaulino/app_calculadora"><b>anastaciopaulino/app&#95;calculadora</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/joao-tambue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joao-tambue/Blip-toast"><b>joao-tambue/Blip-toast</b></a><br><sub>Toast notifications for React Native.</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/noejunior299.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noejunior299/pegatudo"><b>noejunior299/pegatudo</b></a></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Tsiangana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tsiangana/AOFlix"><b>Tsiangana/AOFlix</b></a><br><sub>A Plataforma AOFlix é uma plataforma de divulgação de Filmes, para além de ser uma plataforma voltada a divulgação de f…</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/uhmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uhmiller/django-proxypay"><b>uhmiller/django-proxypay</b></a><br><sub>Django Proxypay is a Django Framework application/library that facilitates the integration of your Django project with…</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/angolaosc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angolaosc/savanna-bot"><b>angolaosc/savanna-bot</b></a> <sub>archived</sub><br><sub>A discord bot to find github&#39;s good first issue on different repositories.</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -733,23 +733,23 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
-| TypeScript | 12 | ███▎ | 331 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
-| Python | 10 | ██▊ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
-| JavaScript | 9 | ██▌ | 235 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
-| No language detected | 6 | █▋ | 458 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
-| Kotlin | 6 | █▋ | 200 | #18 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
+| TypeScript | 11 | ███ | 316 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| Python | 8 | ██▎ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
+| JavaScript | 8 | ██▎ | 222 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
+| No language detected | 7 | █▉ | 474 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
+| Kotlin | 7 | █▉ | 215 | #18 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
 | C++ | 5 | █▍ | 115 | #32 <a href="https://github.com/antonio-nicolau/chaleno">antonio-nicolau/chaleno</a> |
+| HTML | 5 | █▍ | 97 | #38 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
 | PHP | 4 | █▏ | 80 | #51 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
 | Shell | 4 | █▏ | 76 | #62 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
 | Go | 3 | ▉ | 97 | #25 <a href="https://github.com/ortizdavid/go-nopain">ortizdavid/go-nopain</a> |
-| HTML | 3 | ▉ | 64 | #38 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
 | VBA | 2 | ▌ | 53 | #36 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
 | CSS | 2 | ▌ | 49 | #48 <a href="https://github.com/matheus-x91q/site-simples-com-html-e-css-">matheus-x91q/site-simples-com-html-e-cs…</a> |
 | Nix | 1 | ▎ | 292 | #5 <a href="https://github.com/SenchoPens/base16.nix">SenchoPens/base16.nix</a> |
 | C | 1 | ▎ | 23 | #55 <a href="https://github.com/Creuma-Kuzola/Biblioteca-de-provas-e-materiais">Creuma-Kuzola/Biblioteca-de-provas-e-ma…</a> |
 | SCSS | 1 | ▎ | 20 | #67 <a href="https://github.com/BaziotaBeans/game-landing-page-react">BaziotaBeans/game-landing-page-react</a> |
-| Rust | 1 | ▎ | 18 | #75 <a href="https://github.com/noejunior299/biblia-sagrada">noejunior299/biblia-sagrada</a> |
-| Java | 1 | ▎ | 17 | #79 <a href="https://github.com/Amaro96/MbongoUIApp">Amaro96/MbongoUIApp</a> |
+| Rust | 1 | ▎ | 18 | #76 <a href="https://github.com/noejunior299/biblia-sagrada">noejunior299/biblia-sagrada</a> |
+| Java | 1 | ▎ | 17 | #80 <a href="https://github.com/Amaro96/MbongoUIApp">Amaro96/MbongoUIApp</a> |
 
 </details>
 
@@ -758,8 +758,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

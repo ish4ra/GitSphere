@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>313</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>313</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
 
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/iCosmosNeuroverse"><img src="https://avatars.githubusercontent.com/u/82050128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iCosmosNeuroverse"><b>Cosmos Bennett</b></a><br><sub>&#64;iCosmosNeuroverse · 15 followers</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">332</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/VedangKevlani"><img src="https://avatars.githubusercontent.com/u/143026415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VedangKevlani"><b>VedangKevlani</b></a><br><sub>&#64;VedangKevlani · 10 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">316</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/jbogle28"><img src="https://avatars.githubusercontent.com/u/198487797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbogle28"><b>Jordan Bogle</b></a><br><sub>&#64;jbogle28 · 1 followers</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">311</td>
@@ -313,11 +304,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/JamarTG"><img src="https://avatars.githubusercontent.com/u/71823011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamarTG"><b>The Biscuit</b></a><br><sub>&#64;JamarTG · 20 followers</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">290</td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/iCosmosNeuroverse"><img src="https://avatars.githubusercontent.com/u/82050128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iCosmosNeuroverse"><b>Cosmos Bennett</b></a><br><sub>&#64;iCosmosNeuroverse · 15 followers</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">303</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1218,7 +1218,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 553 of 1,328 discovered developers (775 awaiting measurement).
+- **Measured:** 554 of 1,328 discovered developers (774 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 30 of 70 in round 1.

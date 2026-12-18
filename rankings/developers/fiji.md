@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,24 +220,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/rvdeo"><img src="https://avatars.githubusercontent.com/u/24847245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvdeo"><b>Ratneel Deo</b></a><br><sub>&#64;rvdeo</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">20</td>
+<td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/freeze228"><img src="https://avatars.githubusercontent.com/u/8199963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freeze228"><b>Lueilwitz Group</b></a><br><sub>&#64;freeze228</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>0988 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/audreybula"><img src="https://avatars.githubusercontent.com/u/46657101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreybula"><b>Olivia Bula</b></a><br><sub>&#64;audreybula</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">46</td>
 <td><sub>Suva, Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/rvdeo"><img src="https://avatars.githubusercontent.com/u/24847245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvdeo"><b>Ratneel Deo</b></a><br><sub>&#64;rvdeo</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">20</td>
-<td><sub>Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>

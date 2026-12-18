@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/thecodeholic"><img src="https://avatars.githubusercontent.com/u/4627922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thecodeholic"><b>TheCodeholic</b></a><br><sub>&#64;thecodeholic</sub></td>
-<td align="right"><b>3,772</b></td>
+<td align="right"><b>3,771</b></td>
 <td align="right">122</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -1649,7 +1649,7 @@
 | 991 | [vitali-kurlovich](https://github.com/vitali-kurlovich) <sub>&#64;vitali-kurlovich</sub> | **9** | 83 | <sub>Tbilisi, Georgia</sub> |
 | 992 | [Eli Rum](https://github.com/explosivebit) <sub>&#64;explosivebit</sub> | **9** | 78 | <sub>Tbilisi</sub> |
 | 993 | [Luka Aladashvili](https://github.com/llukito) <sub>&#64;llukito</sub> | **9** | 78 | <sub>Tbilisi, Georgia</sub> |
-| 994 | [Givi Vakhtangishvili](https://github.com/thothcher) <sub>&#64;thothcher</sub> | **9** | 62 | <sub>Tbilisi</sub> |
+| 994 | [Givi Vakhtangishvili](https://github.com/thothcher) <sub>&#64;thothcher</sub> | **9** | 63 | <sub>Tbilisi</sub> |
 | 995 | [Giorgi Khatiashvili](https://github.com/giorgikh93) <sub>&#64;giorgikh93</sub> | **9** | 53 | <sub>Georgia, Tbilisi</sub> |
 | 996 | [Alexander Tsamalashvili](https://github.com/AlexTsamala) <sub>&#64;AlexTsamala</sub> | **9** | 52 | <sub>Tbilisi</sub> |
 | 997 | [Ahmad Kaddour](https://github.com/WhereDidMyDivGo) <sub>&#64;WhereDidMyDivGo</sub> | **9** | 49 | <sub>Tbilisi, Georgia</sub> |

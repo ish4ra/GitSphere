@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/mada"><b>tsirysndr/mada</b></a><br><sub>Search for regions, districts, communes and fokontany right from your Terminal</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
