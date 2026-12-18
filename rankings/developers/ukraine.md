@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mishakorzik"><img src="https://avatars.githubusercontent.com/u/68460974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mishakorzik"><b>He1Zen</b></a><br><sub>&#64;mishakorzik</sub></td>
-<td align="right"><b>3,215</b></td>
+<td align="right"><b>3,216</b></td>
 <td align="right">54</td>
 <td><sub>Україна (Ukraine)</sub></td>
 </tr>
@@ -843,8 +843,8 @@
 | 209 | [Vitaliy Stoliarov](https://github.com/Ni55aN) <sub>&#64;Ni55aN</sub> | **204** | 36 | <sub>Kharkiv, Ukraine</sub> |
 | 210 | [Vladyslav Skopenko](https://github.com/VladSkopenko) <sub>&#64;VladSkopenko</sub> | **199** | 85 | <sub>Odesa, Ukraine</sub> |
 | 211 | [Alex Dragokas](https://github.com/dragokas) <sub>&#64;dragokas</sub> | **199** | 71 | <sub>Ukraine</sub> |
-| 212 | [Maksim Morenko](https://github.com/maximmorenko) <sub>&#64;maximmorenko</sub> | **198** | 97 | <sub>Ukraine</sub> |
-| 213 | [Dmytro Dumanskiy](https://github.com/doom369) <sub>&#64;doom369</sub> | **198** | 7 | <sub>Kyiv, Ukraine</sub> |
+| 212 | [Dmytro Dumanskiy](https://github.com/doom369) <sub>&#64;doom369</sub> | **198** | 7 | <sub>Kyiv, Ukraine</sub> |
+| 213 | [Maksim Morenko](https://github.com/maximmorenko) <sub>&#64;maximmorenko</sub> | **197** | 97 | <sub>Ukraine</sub> |
 | 214 | [Yevhenii Chykalov](https://github.com/bloodybaker) <sub>&#64;bloodybaker</sub> | **197** | 47 | <sub>Ukraine</sub> |
 | 215 | [Oleksii Demedetskyi](https://github.com/oleksii-demedetskyi) <sub>&#64;oleksii-demedetskyi</sub> | **196** | 50 | <sub>Ivano-Frankivsk</sub> |
 | 216 | [vgeronnica70](https://github.com/Vgeronnica) <sub>&#64;Vgeronnica</sub> | **195** | 190 | <sub>Ukraine</sub> |

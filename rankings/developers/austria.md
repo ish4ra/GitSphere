@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;240k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;240k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
 
 </div>
 
@@ -837,13 +837,13 @@
 | 203 | [Manfred Moitzi](https://github.com/mozman) <sub>&#64;mozman</sub> | **220** | 14 | <sub>Austria</sub> |
 | 204 | [Viktor Hofer](https://github.com/ViktorHofer) <sub>&#64;ViktorHofer</sub> | **218** | 116 | <sub>Austria, Europe</sub> |
 | 205 | [Christoph](https://github.com/auchri) <sub>&#64;auchri</sub> | **218** | 22 | <sub>Austria</sub> |
-| 206 | [Matthias Kurz](https://github.com/mkurz) <sub>&#64;mkurz</sub> | **217** | 412 | <sub>Vienna, Austria</sub> |
+| 206 | [Matthias Kurz](https://github.com/mkurz) <sub>&#64;mkurz</sub> | **216** | 412 | <sub>Vienna, Austria</sub> |
 | 207 | [DominikAngerer](https://github.com/DominikAngerer) <sub>&#64;DominikAngerer</sub> | **216** | 135 | <sub>Linz, Austria</sub> |
 | 208 | [Philipp Seerainer](https://github.com/seerainer) <sub>&#64;seerainer</sub> | **216** | 23 | <sub>Salzburg, Austria</sub> |
 | 209 | [Siegfried Pammer](https://github.com/siegfriedpammer) <sub>&#64;siegfriedpammer</sub> | **215** | 26 | <sub>Steyr, Austria</sub> |
 | 210 | [Bernhard Urban-Forster](https://github.com/lewurm) <sub>&#64;lewurm</sub> | **214** | 94 | <sub>Austria</sub> |
 | 211 | [Alexander Martinz](https://github.com/amartinz) <sub>&#64;amartinz</sub> | **212** | 112 | <sub>Wolfsberg &#124; Austria</sub> |
-| 212 | [Christoph Wille](https://github.com/christophwille) <sub>&#64;christophwille</sub> | **212** | 84 | <sub>Austria</sub> |
+| 212 | [Christoph Wille](https://github.com/christophwille) <sub>&#64;christophwille</sub> | **211** | 84 | <sub>Austria</sub> |
 | 213 | [Bezhan Salleh](https://github.com/bezhanSalleh) <sub>&#64;bezhanSalleh</sub> | **211** | 77 | <sub>Wein, Austria</sub> |
 | 214 | [Jan Schlüter](https://github.com/f0k) <sub>&#64;f0k</sub> | **211** | 60 | <sub>Austria</sub> |
 | 215 | [Adrián Bolonio](https://github.com/bolonio) <sub>&#64;bolonio</sub> | **211** | 32 | <sub>Vienna, Austria</sub> |
@@ -859,7 +859,7 @@
 | 225 | [Mario Hahn](https://github.com/mariohahn) <sub>&#64;mariohahn</sub> | **202** | 40 | <sub>Vienna</sub> |
 | 226 | [Michael Egger](https://github.com/gcarq) <sub>&#64;gcarq</sub> | **201** | 35 | <sub>Austria</sub> |
 | 227 | [Black-Seraph](https://github.com/Black-Seraph) <sub>&#64;Black-Seraph</sub> | **201** | 22 | <sub>Austria</sub> |
-| 228 | [Joney](https://github.com/joney-0117) <sub>&#64;joney-0117</sub> | **198** | 23 | <sub>Vienna, Austria</sub> |
+| 228 | [Joney](https://github.com/joney-0117) <sub>&#64;joney-0117</sub> | **200** | 23 | <sub>Vienna, Austria</sub> |
 | 229 | [Flavius Aspra](https://github.com/flavius) <sub>&#64;flavius</sub> | **195** | 55 | <sub>Austria</sub> |
 | 230 | [Christian Assing](https://github.com/chassing) <sub>&#64;chassing</sub> | **193** | 103 | <sub>Austria</sub> |
 | 231 | [Claire Xen](https://github.com/clairexen) <sub>&#64;clairexen</sub> | **193** | 11 | <sub>Vienna</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,849 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 1,893 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

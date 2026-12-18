@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:1a1188e8"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Azerbaijan","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-11T10:08:57Z","2026-11-22T10:49:31Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2024-07-01T09:28:21Z","2025-09-11T10:08:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T08:07:09Z","2024-07-01T09:28:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T05:24:46Z","2022-02-08T08:07:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:45Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:49:31.249Z","stats":{"splits":31,"leaves":27,"pages":107}},
+"active": {"term":"Azerbaijan","kind":"users","queue":[{"metric":[0,0],"created":["2025-09-11T10:08:57Z","2026-11-22T10:49:31Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2024-07-01T09:28:21Z","2025-09-11T10:08:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T08:07:09Z","2024-07-01T09:28:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T05:24:46Z","2022-02-08T08:07:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:45Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:49:31.249Z","stats":{"splits":31,"leaves":27,"pages":113}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":107,"accounts":4312},
+"stats": {"requests":144,"pages":113,"accounts":4612},
 "updatedAt": "2026-11-22T10:49:31.249Z"
 }

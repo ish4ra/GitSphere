@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Angola","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T08:06:04Z","2024-07-01T09:27:04Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-04-27T05:24:03Z","2022-02-08T08:06:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:04.589Z","stats":{"splits":31,"leaves":29,"pages":107}},
+"active": {"term":"Angola","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-08T08:06:04Z","2024-07-01T09:27:04Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,0],"created":["2017-04-27T05:24:03Z","2022-02-08T08:06:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:02Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:04.589Z","stats":{"splits":31,"leaves":29,"pages":113}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":107,"accounts":4185},
+"stats": {"requests":144,"pages":113,"accounts":4485},
 "updatedAt": "2026-11-22T10:48:04.589Z"
 }

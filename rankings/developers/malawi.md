@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-christian"><b>Christian</b></a><br><sub>&#64;i-christian</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">34</td>
 <td><sub>Mzuzu, Malawi</sub></td>
 </tr>
@@ -1051,7 +1051,7 @@
 | 409 | [Prince Kennedy](https://github.com/princekennedy) <sub>&#64;princekennedy</sub> | **5** | 35 | <sub>Blantyre,Malawi</sub> |
 | 410 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **5** | 32 | <sub>Blantyre, Malawi</sub> |
 | 411 | [Wongani Kaunda](https://github.com/Wongani1) <sub>&#64;Wongani1</sub> | **5** | 32 | <sub>Malawi, Blantyre</sub> |
-| 412 | [george mustafa taumbe](https://github.com/gmt667) <sub>&#64;gmt667</sub> | **5** | 28 | <sub>Malawi</sub> |
+| 412 | [george mustafa taumbe](https://github.com/gmt667) <sub>&#64;gmt667</sub> | **5** | 29 | <sub>Malawi</sub> |
 | 413 | [Samson K. Mphamba](https://github.com/samiemphamba) <sub>&#64;samiemphamba</sub> | **5** | 22 | <sub>Blantyre, Malawi</sub> |
 | 414 | [Nzeru Creations](https://github.com/FrancisZoeChituwi) <sub>&#64;FrancisZoeChituwi</sub> | **5** | 20 | <sub>Lilongwe, Malawi</sub> |
 | 415 | [George Tembo](https://github.com/GeorgeDrift) <sub>&#64;GeorgeDrift</sub> | **5** | 18 | <sub>malawi</sub> |

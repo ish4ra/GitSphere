@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,45 +416,45 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">1</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/tessery"><b>martian56/tessery</b></a><br><sub>Self-hosted platform to design software systems visually, generate their code and deploy them from development to produ…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/venx"><b>martian56/venx</b></a><br><sub>Wifi cracking, pentesting tool. Pre-connection and Post-connection attacks. Capturing handshakes and cracking existing…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/production-ready-DDD-EDA-Azure"><b>TuralSuleymani/production-ready-DDD-EDA-Azure</b></a><br><sub>Ultimate Domain-Driven Design on Azure: production-grade .NET service demonstrating CQRS, transactional outbox, Cosmos…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Portfolio-website"><b>MuradIsazade777/Portfolio-website</b></a><br><sub>Hello everyone My name is Murad. I have edited my first portfolio site here. I have added HTML CSS JS here. You can loo…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/6p30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/6p30/mriya"><b>6p30/mriya</b></a><br><sub>a scrolling x11 window manager.</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">1</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">1</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -738,7 +738,7 @@
 | C# | 8 | ██▌ | 845 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Dart | 8 | ██▌ | 813 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▌ | 412 | #49 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| Swift | 6 | █▉ | 555 | #29 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
+| Swift | 6 | █▉ | 556 | #29 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
 | Go | 4 | █▎ | 991 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Astro | 3 | █ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
@@ -748,7 +748,7 @@
 | HTML | 2 | ▋ | 340 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | PHP | 1 | ▍ | 387 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | QML | 1 | ▍ | 165 | #24 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
-| CSS | 1 | ▍ | 63 | #60 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
+| CSS | 1 | ▍ | 63 | #61 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 57 | #69 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #80 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 

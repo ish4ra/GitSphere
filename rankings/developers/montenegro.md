@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/YuriiMotov"><img src="https://avatars.githubusercontent.com/u/109919500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuriiMotov"><b>Yurii Motov</b></a><br><sub>&#64;YuriiMotov</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">36</td>
 <td><sub>Bar, Montenegro</sub></td>
 </tr>
@@ -931,7 +931,7 @@
 | 289 | [OІeg КoІomіets](https://github.com/okolomiets) <sub>&#64;okolomiets</sub> | **5** | 77 | <sub>Montenegro</sub> |
 | 290 | [Ivan](https://github.com/ivanjovovic) <sub>&#64;ivanjovovic</sub> | **5** | 46 | <sub>Montenegro</sub> |
 | 291 | [Dragan Jovanov](https://github.com/GakunGak) <sub>&#64;GakunGak</sub> | **5** | 40 | <sub>Herceg Novi, Montenegro</sub> |
-| 292 | [Nikita Biziaev](https://github.com/forestjava) <sub>&#64;forestjava</sub> | **5** | 36 | <sub>Sutomore, Montenegro</sub> |
+| 292 | [Nikita Biziaev](https://github.com/forestjava) <sub>&#64;forestjava</sub> | **5** | 37 | <sub>Sutomore, Montenegro</sub> |
 | 293 | [Igor Nosachev](https://github.com/igorianru) <sub>&#64;igorianru</sub> | **5** | 31 | <sub>Montenegro, Budva</sub> |
 | 294 | [Evgenii Denisov](https://github.com/eIGato) <sub>&#64;eIGato</sub> | **5** | 30 | <sub>Podgorica, Montenegro</sub> |
 | 295 | [Matheus Goetz](https://github.com/MatheusGoetz) <sub>&#64;MatheusGoetz</sub> | **5** | 28 | <sub>Montenegro</sub> |

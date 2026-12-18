@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 397</sub> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 398</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>397</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>398</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AO.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–397
+### Ranks 101–398
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–397</b></summary>
+<summary><b>Ranks 251–398</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1239,6 +1239,7 @@
 | 395 | [Eusébio Da Piedade Simão Joveth](https://github.com/EusebioJoveth) <sub>&#64;EusebioJoveth</sub> | **1** | 0 | 0 | 0 | 0 |
 | 396 | [Arão Nsidi Daniel](https://github.com/AraoNsidiDaniel) <sub>&#64;AraoNsidiDaniel</sub> | **1** | 0 | 0 | 0 | 0 |
 | 397 | [Bernardo Geraldo Pedro](https://github.com/Bernardo-BG) <sub>&#64;Bernardo-BG</sub> | **1** | 0 | 0 | 0 | 0 |
+| 398 | [ekizengue007](https://github.com/ekizengue007) <sub>&#64;ekizengue007</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1302,7 +1303,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 521 of 1,734 discovered developers (1,213 awaiting measurement).
+- **Measured:** 524 of 1,757 discovered developers (1,233 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 134 in round 1.

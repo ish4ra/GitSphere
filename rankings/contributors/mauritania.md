@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritania.md">👥<br><sub>Developers</sub><br><sub>🟡 473</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 256</sub> |
+| <a href="../mauritania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritania.md">👥<br><sub>Developers</sub><br><sub>🟡 473</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 257</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>256</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>257</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MR.json">JSON</a>
 
 </div>
 
@@ -242,20 +242,20 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/medmahmoudhdaya"><img src="https://avatars.githubusercontent.com/u/192469611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medmahmoudhdaya"><b>med mahmoud hdaya</b></a><br><sub>&#64;medmahmoudhdaya · 11 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">150</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/MouhamedMoukhtarval"><img src="https://avatars.githubusercontent.com/u/160268861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouhamedMoukhtarval"><b>Mohamed El Moctarval</b></a><br><sub>&#64;MouhamedMoukhtarval · 1 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">123</td>
 <td align="right">36</td>
 <td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/medmahmoudhdaya"><img src="https://avatars.githubusercontent.com/u/192469611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medmahmoudhdaya"><b>med mahmoud hdaya</b></a><br><sub>&#64;medmahmoudhdaya · 11 followers</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">138</td>
+<td align="right">10</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–256
+### Ranks 101–257
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–256</b></summary>
+<summary><b>Ranks 251–257</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1098,6 +1098,7 @@
 | 254 | [MWiML](https://github.com/mwimlmauritania-byte) <sub>&#64;mwimlmauritania-byte</sub> | **1** | 0 | 0 | 0 | 0 |
 | 255 | [ONG SEED](https://github.com/ongseed69-netizen) <sub>&#64;ongseed69-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
 | 256 | [OpenService](https://github.com/openservice2003-afk) <sub>&#64;openservice2003-afk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 257 | [Sarah-Cheikh](https://github.com/SarahCheikh-hub) <sub>&#64;SarahCheikh-hub</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1113,7 +1114,7 @@
 | 🥉 | [abdy mohameden](https://github.com/mohameden19961) <sub>&#64;mohameden19961</sub> | **160** | #1 |
 | 4 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **97** | #4 |
 | 5 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **37** | #28 |
-| 6 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **36** | #26 |
+| 6 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **36** | #25 |
 | 7 | [Amar](https://github.com/amarjedou1993) <sub>&#64;amarjedou1993</sub> | **33** | #24 |
 | 8 | [saeedbark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **31** | #33 |
 | 9 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **29** | #3 |
@@ -1127,7 +1128,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **104** | #5 |
-| 🥈 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **4** | #26 |
+| 🥈 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **4** | #25 |
 | 🥉 | [FOFANA BAKARY](https://github.com/FOFANA12) <sub>&#64;FOFANA12</sub> | **2** | #23 |
 | 4 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **1** | #2 |
 | 5 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | #4 |
@@ -1159,7 +1160,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 464 of 473 discovered developers (9 awaiting measurement).
+- **Measured:** 466 of 473 discovered developers (7 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 62 of 104 in round 1.

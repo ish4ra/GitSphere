@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T21:59:45.933Z",
 "terms": {"count":46,"fingerprint":"46:b2929e03"},
-"termIndex": 14,
+"termIndex": 17,
 "specIndex": 0,
-"active": {"term":"Pointe-Noire","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T05:13:39.556Z","stats":{"pages":1}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":136,"pages":109,"accounts":3075},
-"updatedAt": "2026-12-18T05:13:39.556Z"
+"stats": {"requests":142,"pages":115,"accounts":3126},
+"updatedAt": "2026-12-18T10:29:24.158Z"
 }

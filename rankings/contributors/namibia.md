@@ -252,8 +252,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/m-spangenberg"><img src="https://avatars.githubusercontent.com/u/20540855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-spangenberg"><b>Marthinus Spangenberg</b></a><br><sub>&#64;m-spangenberg · 30 followers</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">222</td>
+<td align="right"><b>240</b></td>
+<td align="right">225</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba · 12 followers</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">139</td>
+<td align="right"><b>169</b></td>
+<td align="right">141</td>
 <td align="right">8</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -368,21 +368,21 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo · 7 followers</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">148</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/mtjikuzu"><img src="https://avatars.githubusercontent.com/u/1013140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtjikuzu"><b>Mbaunguraije Tjikuzu</b></a><br><sub>&#64;mtjikuzu · 9 followers</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">104</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">33</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo · 7 followers</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">148</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -984,17 +984,17 @@
 | 148 | [Richard van Wyk](https://github.com/ShaneTeks) <sub>&#64;ShaneTeks</sub> | **27** | 21 | 0 | 0 | 0 |
 | 149 | [Mielie](https://github.com/vanniekerkcf) <sub>&#64;vanniekerkcf</sub> | **27** | 0 | 3 | 0 | 0 |
 | 150 | [typeKibwika&#95;io](https://github.com/typeKibwikaIo) <sub>&#64;typeKibwikaIo</sub> | **26** | 13 | 0 | 0 | 0 |
-| 151 | [Stanislaus Muetuinda](https://github.com/smuetuinda) <sub>&#64;smuetuinda</sub> | **25** | 22 | 0 | 0 | 0 |
-| 152 | [Emily Batubaja](https://github.com/EmilyWangah) <sub>&#64;EmilyWangah</sub> | **25** | 20 | 0 | 0 | 0 |
-| 153 | [TAKUDZWA BRANDON KUCHERERA](https://github.com/kuchbestylin) <sub>&#64;kuchbestylin</sub> | **25** | 19 | 5 | 0 | 0 |
-| 154 | [Shami](https://github.com/Shami262005) <sub>&#64;Shami262005</sub> | **25** | 17 | 0 | 0 | 0 |
-| 155 | [Sam Naholo](https://github.com/samboiki) <sub>&#64;samboiki</sub> | **24** | 21 | 0 | 0 | 1 |
-| 156 | [Samuel Nduw](https://github.com/SamuelNduw) <sub>&#64;SamuelNduw</sub> | **24** | 17 | 1 | 0 | 0 |
-| 157 | [Venture Media](https://github.com/venture-media) <sub>&#64;venture-media</sub> | **24** | 14 | 0 | 0 | 0 |
-| 158 | [Tielman van Lill](https://github.com/Zorthuun) <sub>&#64;Zorthuun</sub> | **23** | 18 | 0 | 0 | 0 |
-| 159 | [SG](https://github.com/sgnamibia2026) <sub>&#64;sgnamibia2026</sub> | **23** | 15 | 0 | 0 | 0 |
-| 160 | [Genuine Shitaleni](https://github.com/Genuine17) <sub>&#64;Genuine17</sub> | **22** | 20 | 0 | 0 | 0 |
-| 161 | [RAOUL BOCK](https://github.com/RaoulBock) <sub>&#64;RaoulBock</sub> | **21** | 20 | 0 | 0 | 0 |
+| 151 | [RAOUL BOCK](https://github.com/RaoulBock) <sub>&#64;RaoulBock</sub> | **25** | 23 | 0 | 0 | 0 |
+| 152 | [Stanislaus Muetuinda](https://github.com/smuetuinda) <sub>&#64;smuetuinda</sub> | **25** | 22 | 0 | 0 | 0 |
+| 153 | [Emily Batubaja](https://github.com/EmilyWangah) <sub>&#64;EmilyWangah</sub> | **25** | 20 | 0 | 0 | 0 |
+| 154 | [TAKUDZWA BRANDON KUCHERERA](https://github.com/kuchbestylin) <sub>&#64;kuchbestylin</sub> | **25** | 19 | 5 | 0 | 0 |
+| 155 | [Shami](https://github.com/Shami262005) <sub>&#64;Shami262005</sub> | **25** | 17 | 0 | 0 | 0 |
+| 156 | [Sam Naholo](https://github.com/samboiki) <sub>&#64;samboiki</sub> | **24** | 21 | 0 | 0 | 1 |
+| 157 | [Samuel Nduw](https://github.com/SamuelNduw) <sub>&#64;SamuelNduw</sub> | **24** | 17 | 1 | 0 | 0 |
+| 158 | [Venture Media](https://github.com/venture-media) <sub>&#64;venture-media</sub> | **24** | 14 | 0 | 0 | 0 |
+| 159 | [Tielman van Lill](https://github.com/Zorthuun) <sub>&#64;Zorthuun</sub> | **23** | 18 | 0 | 0 | 0 |
+| 160 | [SG](https://github.com/sgnamibia2026) <sub>&#64;sgnamibia2026</sub> | **23** | 15 | 0 | 0 | 0 |
+| 161 | [Genuine Shitaleni](https://github.com/Genuine17) <sub>&#64;Genuine17</sub> | **22** | 20 | 0 | 0 | 0 |
 | 162 | [Jason Kashimbode](https://github.com/Tuhafeni-Jason) <sub>&#64;Tuhafeni-Jason</sub> | **21** | 17 | 0 | 0 | 0 |
 | 163 | [David David](https://github.com/intellectualtech) <sub>&#64;intellectualtech</sub> | **21** | 15 | 0 | 0 | 0 |
 | 164 | [Chantelle van Wyk](https://github.com/chrisane) <sub>&#64;chrisane</sub> | **20** | 19 | 0 | 0 | 0 |
@@ -1184,7 +1184,7 @@
 | 4 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **64** | #2 |
 | 5 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #46 |
 | 6 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **49** | #3 |
-| 7 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **33** | #40 |
+| 7 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **33** | #39 |
 | 8 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **23** | #6 |
 | 9 | [David Nasibu](https://github.com/saidinasibu) <sub>&#64;saidinasibu</sub> | **10** | #71 |
 | 10 | [Bernard Wiesner](https://github.com/wiesnerbernard) <sub>&#64;wiesnerbernard</sub> | **10** | #93 |
@@ -1195,7 +1195,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 459 of 1,348 discovered developers (889 awaiting measurement).
+- **Measured:** 461 of 1,348 discovered developers (887 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 91 in round 1.

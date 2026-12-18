@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -627,30 +627,30 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/LizzParody"><img src="https://avatars.githubusercontent.com/u/13105188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizzParody"><b>Lizz Parody</b></a><br><sub>&#64;LizzParody</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">88</td>
 <td><sub>Medellín</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">118</td>
-<td><sub>Colombia &#124; LATAM • Cyberspace</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/sap0408"><img src="https://avatars.githubusercontent.com/u/7339020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sap0408"><b>sonia ardila</b></a><br><sub>&#64;sap0408</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">29</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/EngAndres"><img src="https://avatars.githubusercontent.com/u/5447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngAndres"><b>Carlos Andres Sierra</b></a><br><sub>&#64;EngAndres</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">7</td>
 <td><sub>Bogota D.C., Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/AlejoCNYT"><img src="https://avatars.githubusercontent.com/u/89206637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlejoCNYT"><b>Daniel Alejandro AV☄️</b></a><br><sub>&#64;AlejoCNYT</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">118</td>
+<td><sub>Colombia &#124; LATAM • Cyberspace</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,065 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,094 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

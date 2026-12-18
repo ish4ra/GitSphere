@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,14 +438,14 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">70</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Tekisha"><img src="https://avatars.githubusercontent.com/u/104560670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tekisha"><b>Teodor Vidakovic</b></a><br><sub>&#64;Tekisha</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">45</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>

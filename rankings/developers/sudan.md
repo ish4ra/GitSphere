@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 290</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/mortada1199"><img src="https://avatars.githubusercontent.com/u/96249895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortada1199"><b>murtada abd algalil</b></a><br><sub>&#64;mortada1199</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">28</td>
-<td><sub>Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/BAZINJAN"><img src="https://avatars.githubusercontent.com/u/20187723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAZINJAN"><b>Moutaman</b></a><br><sub>&#64;BAZINJAN</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">1</td>
 <td><sub>Khartoum, Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/mortada1199"><img src="https://avatars.githubusercontent.com/u/96249895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortada1199"><b>murtada abd algalil</b></a><br><sub>&#64;mortada1199</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">28</td>
+<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

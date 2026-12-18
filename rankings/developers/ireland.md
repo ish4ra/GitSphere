@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,7 +735,7 @@
 | 101 | [Mark Regan](https://github.com/markdregan) <sub>&#64;markdregan</sub> | **302** | 14 | <sub>Dublin</sub> |
 | 102 | [Göksel Köksal](https://github.com/gokselkoksal) <sub>&#64;gokselkoksal</sub> | **299** | 21 | <sub>Dublin, Ireland</sub> |
 | 103 | [Anton Gerdelan](https://github.com/capnramses) <sub>&#64;capnramses</sub> | **296** | 21 | <sub>Dublin, Ireland</sub> |
-| 104 | [Ricardo Bánffy](https://github.com/rbanffy) <sub>&#64;rbanffy</sub> | **295** | 114 | <sub>Dublin, Ireland</sub> |
+| 104 | [Ricardo Bánffy](https://github.com/rbanffy) <sub>&#64;rbanffy</sub> | **294** | 114 | <sub>Dublin, Ireland</sub> |
 | 105 | [Simone ☞ /^syx.&#42;$/](https://github.com/syxanash) <sub>&#64;syxanash</sub> | **286** | 32 | <sub>Dublin, Ireland</sub> |
 | 106 | [Utkarsh Gupta](https://github.com/gupta-utkarsh) <sub>&#64;gupta-utkarsh</sub> | **283** | 21 | <sub>Dublin, Ireland</sub> |
 | 107 | [Ian McLoughlin](https://github.com/ianmcloughlin) <sub>&#64;ianmcloughlin</sub> | **282** | 8 | <sub>Galway, Ireland</sub> |
@@ -753,7 +753,7 @@
 | 119 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **259** | 254 | <sub>Ireland</sub> |
 | 120 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
 | 121 | [Michele Cattafesta](https://github.com/mesta1) <sub>&#64;mesta1</sub> | **257** | 48 | <sub>Dublin (Ireland)</sub> |
-| 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **252** | 116 | <sub>Limerick, Ireland</sub> |
+| 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **252** | 118 | <sub>Limerick, Ireland</sub> |
 | 123 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **250** | 96 | <sub>Dublin</sub> |
 | 124 | [Greg Chapple](https://github.com/gchp) <sub>&#64;gchp</sub> | **250** | 55 | <sub>Dublin, Ireland</sub> |
 | 125 | [Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman) <sub>&#64;Kevin-Mattheus-Moerman</sub> | **246** | 99 | <sub>Galway, Ireland</sub> |
@@ -782,12 +782,12 @@
 | 148 | [Shish](https://github.com/shish) <sub>&#64;shish</sub> | **217** | 172 | <sub>Dublin, Ireland</sub> |
 | 149 | [Adrian Cooney](https://github.com/adriancooney) <sub>&#64;adriancooney</sub> | **217** | 137 | <sub>Ireland</sub> |
 | 150 | [Alexsandro Souza](https://github.com/apssouza22) <sub>&#64;apssouza22</sub> | **215** | 85 | <sub>Dublin - Ireland</sub> |
-| 151 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **213** | 32 | <sub>Dublin, Ireland</sub> |
+| 151 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **214** | 32 | <sub>Dublin, Ireland</sub> |
 | 152 | [Nayeon Ryann Keum](https://github.com/NayeonKeum) <sub>&#64;NayeonKeum</sub> | **209** | 62 | <sub>Dublin</sub> |
 | 153 | [Anton Whalley](https://github.com/No9) <sub>&#64;No9</sub> | **207** | 398 | <sub>Dublin</sub> |
 | 154 | [Matt Rudge](https://github.com/lechien73) <sub>&#64;lechien73</sub> | **207** | 154 | <sub>Dublin, Ireland</sub> |
 | 155 | [Thiago Kenji Okada](https://github.com/thiagokokada) <sub>&#64;thiagokokada</sub> | **207** | 117 | <sub>Dublin, Ireland</sub> |
-| 156 | [Fabio Cerqueira](https://github.com/fabiocerqueira) <sub>&#64;fabiocerqueira</sub> | **207** | 41 | <sub>Ireland</sub> |
+| 156 | [Fabio Cerqueira](https://github.com/fabiocerqueira) <sub>&#64;fabiocerqueira</sub> | **206** | 41 | <sub>Ireland</sub> |
 | 157 | [Aemie Jariwala](https://github.com/AemieJ) <sub>&#64;AemieJ</sub> | **205** | 77 | <sub>Dublin, Ireland</sub> |
 | 158 | [Alex Martinelli](https://github.com/5agado) <sub>&#64;5agado</sub> | **205** | 21 | <sub>Dublin, Ireland</sub> |
 | 159 | [David Gonzalez](https://github.com/dgonzalez) <sub>&#64;dgonzalez</sub> | **204** | 97 | <sub>Dublin</sub> |

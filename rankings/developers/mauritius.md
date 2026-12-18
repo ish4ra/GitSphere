@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,14 +780,14 @@
 | 146 | [Arlon Mukeba](https://github.com/ArlonTM) <sub>&#64;ArlonTM</sub> | **13** | 179 | <sub>Mauritius</sub> |
 | 147 | [chrisgeek07](https://github.com/chrisgeek07) <sub>&#64;chrisgeek07</sub> | **13** | 70 | <sub>Mauritius</sub> |
 | 148 | [Soobratty Anas](https://github.com/Nass2912) <sub>&#64;Nass2912</sub> | **13** | 58 | <sub>Mauritius</sub> |
-| 149 | [Yann Labour](https://github.com/yayann) <sub>&#64;yayann</sub> | **13** | 28 | <sub>Mauritius</sub> |
-| 150 | [Christophe Ramsamy](https://github.com/kyushiro) <sub>&#64;kyushiro</sub> | **13** | 17 | <sub>Mauritius</sub> |
-| 151 | [Akasha](https://github.com/AkashaLilith) <sub>&#64;AkashaLilith</sub> | **13** | 9 | <sub>Mauritius</sub> |
-| 152 | [ankush955](https://github.com/homeshwarpertaub) <sub>&#64;homeshwarpertaub</sub> | **13** | 6 | <sub>Mauritius</sub> |
-| 153 | [Ilya Gurov](https://github.com/IlyaFaer) <sub>&#64;IlyaFaer</sub> | **13** | 2 | <sub>Mauritius</sub> |
-| 154 | [Sadiq Rabiu](https://github.com/sadeeqrabiu) <sub>&#64;sadeeqrabiu</sub> | **12** | 120 | <sub>Mauritius</sub> |
-| 155 | [Shana Straycat](https://github.com/shanastraycat) <sub>&#64;shanastraycat</sub> | **12** | 54 | <sub>Mauritius</sub> |
-| 156 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **12** | 41 | <sub>Mauritius</sub> |
+| 149 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **13** | 42 | <sub>Mauritius</sub> |
+| 150 | [Yann Labour](https://github.com/yayann) <sub>&#64;yayann</sub> | **13** | 28 | <sub>Mauritius</sub> |
+| 151 | [Christophe Ramsamy](https://github.com/kyushiro) <sub>&#64;kyushiro</sub> | **13** | 17 | <sub>Mauritius</sub> |
+| 152 | [Akasha](https://github.com/AkashaLilith) <sub>&#64;AkashaLilith</sub> | **13** | 9 | <sub>Mauritius</sub> |
+| 153 | [ankush955](https://github.com/homeshwarpertaub) <sub>&#64;homeshwarpertaub</sub> | **13** | 6 | <sub>Mauritius</sub> |
+| 154 | [Ilya Gurov](https://github.com/IlyaFaer) <sub>&#64;IlyaFaer</sub> | **13** | 2 | <sub>Mauritius</sub> |
+| 155 | [Sadiq Rabiu](https://github.com/sadeeqrabiu) <sub>&#64;sadeeqrabiu</sub> | **12** | 120 | <sub>Mauritius</sub> |
+| 156 | [Shana Straycat](https://github.com/shanastraycat) <sub>&#64;shanastraycat</sub> | **12** | 54 | <sub>Mauritius</sub> |
 | 157 | [Avinash Lingaloo](https://github.com/avinashlng1080) <sub>&#64;avinashlng1080</sub> | **12** | 37 | <sub>Mauritius</sub> |
 | 158 | [Boris Sedov](https://github.com/borissedov) <sub>&#64;borissedov</sub> | **12** | 35 | <sub>Tamarin, Mauritius</sub> |
 | 159 | [Akhilesh Boodhun](https://github.com/akhileshboodhun) <sub>&#64;akhileshboodhun</sub> | **12** | 34 | <sub>Mauritius</sub> |
@@ -968,7 +968,7 @@
 | 326 | [Johan Dahlborg](https://github.com/jdahlborg) <sub>&#64;jdahlborg</sub> | **4** | 64 | <sub>Grand Baie, Mauritius</sub> |
 | 327 | [Yusuf Emritte](https://github.com/ysfemritte) <sub>&#64;ysfemritte</sub> | **4** | 45 | <sub>Mauritius</sub> |
 | 328 | [Rishi](https://github.com/RishiRajGujadhur) <sub>&#64;RishiRajGujadhur</sub> | **4** | 43 | <sub>Mauritius</sub> |
-| 329 | [Lakubu Mayanda David](https://github.com/lakubuDavid) <sub>&#64;lakubuDavid</sub> | **4** | 39 | <sub>Mauritius</sub> |
+| 329 | [Lakubu Mayanda David](https://github.com/lakubuDavid) <sub>&#64;lakubuDavid</sub> | **4** | 40 | <sub>Mauritius</sub> |
 | 330 | [Hanif Olayiwola](https://github.com/TheNonFungibleHuman) <sub>&#64;TheNonFungibleHuman</sub> | **4** | 38 | <sub>Mauritius</sub> |
 | 331 | [Girish Luckhun](https://github.com/RitLuck) <sub>&#64;RitLuck</sub> | **4** | 36 | <sub>Mauritius</sub> |
 | 332 | [Andriamiharisoa Ny Aina Isaac](https://github.com/Isaac-Andriamiharisoa) <sub>&#64;Isaac-Andriamiharisoa</sub> | **4** | 34 | <sub>Mauritius, Quatres Bornes</sub> |

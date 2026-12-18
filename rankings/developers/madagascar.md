@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1211,8 +1211,8 @@
 | 561 | [Elie Zedeck RANDRIAMIANDRIRAY](https://github.com/eliezedeck) <sub>&#64;eliezedeck</sub> | **7** | 34 | <sub>Madagascar</sub> |
 | 562 | [i Ilo RANDRIANATOANDRO](https://github.com/iIloRandrianatoandro) <sub>&#64;iIloRandrianatoandro</sub> | **7** | 34 | <sub>Madagascar</sub> |
 | 563 | [RDH](https://github.com/David-RDH) <sub>&#64;David-RDH</sub> | **7** | 33 | <sub>Antananarivo - Madagascar</sub> |
-| 564 | [Arcade SOGAMENA](https://github.com/sogamena) <sub>&#64;sogamena</sub> | **7** | 30 | <sub>TOAMASINA MADAGASCAR</sub> |
-| 565 | [Nekena Andriniaina](https://github.com/andriniainanekena) <sub>&#64;andriniainanekena</sub> | **7** | 29 | <sub>Madagascar, Antananarivo</sub> |
+| 564 | [Nekena Andriniaina](https://github.com/andriniainanekena) <sub>&#64;andriniainanekena</sub> | **7** | 30 | <sub>Madagascar, Antananarivo</sub> |
+| 565 | [Arcade SOGAMENA](https://github.com/sogamena) <sub>&#64;sogamena</sub> | **7** | 30 | <sub>TOAMASINA MADAGASCAR</sub> |
 | 566 | [Lancaster Dufresnes](https://github.com/Lancs0022) <sub>&#64;Lancs0022</sub> | **7** | 28 | <sub>Toamasina Madagascar</sub> |
 | 567 | [Rova](https://github.com/RovaFitia) <sub>&#64;RovaFitia</sub> | **7** | 27 | <sub>Madagascar</sub> |
 | 568 | [HAJANIAINA Mamitiana](https://github.com/lybunny08) <sub>&#64;lybunny08</sub> | **7** | 24 | <sub>Madagascar</sub> |

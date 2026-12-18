@@ -742,8 +742,8 @@
 | 108 | [Sander Kerby Seide](https://github.com/sanderseide) <sub>&#64;sanderseide</sub> | **6** | 38 | <sub>Haiti</sub> |
 | 109 | [Clivince Estinvil](https://github.com/estinvilclivince) <sub>&#64;estinvilclivince</sub> | **6** | 33 | <sub>Port-au-prince ,Haiti</sub> |
 | 110 | [Claudin Saintil](https://github.com/Claudin0305) <sub>&#64;Claudin0305</sub> | **6** | 29 | <sub>Haiti</sub> |
-| 111 | [Rootchy](https://github.com/MadeusRootchy) <sub>&#64;MadeusRootchy</sub> | **6** | 28 | <sub>Haiti</sub> |
-| 112 | [Richardson Cliford cimy](https://github.com/cimyrichardson) <sub>&#64;cimyrichardson</sub> | **6** | 27 | <sub>Haiti</sub> |
+| 111 | [Richardson Cliford cimy](https://github.com/cimyrichardson) <sub>&#64;cimyrichardson</sub> | **6** | 28 | <sub>Haiti</sub> |
+| 112 | [Rootchy](https://github.com/MadeusRootchy) <sub>&#64;MadeusRootchy</sub> | **6** | 28 | <sub>Haiti</sub> |
 | 113 | [Vladimir Beine](https://github.com/vladimirbeine) <sub>&#64;vladimirbeine</sub> | **6** | 27 | <sub>Ave Christophe, Port-au-Prince…</sub> |
 | 114 | [alcindor losthelven](https://github.com/alcindorlosthelven) <sub>&#64;alcindorlosthelven</sub> | **6** | 20 | <sub>Haiti</sub> |
 | 115 | [Mars Doulens](https://github.com/itzmars) <sub>&#64;itzmars</sub> | **6** | 16 | <sub>Port-au-Prince, Haiti</sub> |

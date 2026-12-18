@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -572,13 +572,13 @@
 <td align="right">79</td>
 <td><a href="https://github.com/BioGeek"><img src="https://avatars.githubusercontent.com/u/59344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioGeek"><b>Jeroen Van Goey</b></a><br><sub>&#64;BioGeek</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">321</td>
+<td align="right">322</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">64</td>
 <td><sub>South Africa, Free State, Bloemfontein</sub></td>
 </tr>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/nogesiyasanga"><img src="https://avatars.githubusercontent.com/u/136093300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nogesiyasanga"><b>Siyasanga Noge</b></a><br><sub>&#64;nogesiyasanga</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">6</td>
+<td><sub>Cape Town</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/bley-gold"><img src="https://avatars.githubusercontent.com/u/136028346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bley-gold"><b>Blessings Mwale</b></a><br><sub>&#64;bley-gold</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">12</td>
 <td><sub>Pretoria, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/nogesiyasanga"><img src="https://avatars.githubusercontent.com/u/136093300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nogesiyasanga"><b>Siyasanga Noge</b></a><br><sub>&#64;nogesiyasanga</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">6</td>
-<td><sub>Cape Town</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">18</td>
-<td><sub>Johannesburg</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">101</td>
 <td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">18</td>
+<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

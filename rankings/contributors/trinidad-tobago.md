@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 226</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 227</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>226</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>227</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/anomrac21"><img src="https://avatars.githubusercontent.com/u/38049465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anomrac21"><b>anomrac21</b></a><br><sub>&#64;anomrac21 · 0 followers</sub></td>
-<td align="right"><b>885</b></td>
-<td align="right">861</td>
+<td align="right"><b>870</b></td>
+<td align="right">846</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–226
+### Ranks 101–227
 
 <details>
-<summary><b>Ranks 101–226</b></summary>
+<summary><b>Ranks 101–227</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1055,11 +1055,12 @@
 | 219 | [Shinu](https://github.com/Shinu) <sub>&#64;Shinu</sub> | **1** | 0 | 0 | 0 | 1 |
 | 220 | [Trevon Bevan Bernard](https://github.com/Trevy05) <sub>&#64;Trevy05</sub> | **1** | 0 | 0 | 0 | 0 |
 | 221 | [Keshon Sandy](https://github.com/Aalpha777) <sub>&#64;Aalpha777</sub> | **1** | 0 | 0 | 0 | 1 |
-| 222 | [Stephan Wilson](https://github.com/Chiggs-I-Am) <sub>&#64;Chiggs-I-Am</sub> | **1** | 0 | 0 | 0 | 1 |
-| 223 | [IWhoI](https://github.com/IWhoI) <sub>&#64;IWhoI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 224 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
-| 225 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 226 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 222 | [Anill Maraj](https://github.com/AnillMaraj) <sub>&#64;AnillMaraj</sub> | **1** | 0 | 0 | 0 | 1 |
+| 223 | [Stephan Wilson](https://github.com/Chiggs-I-Am) <sub>&#64;Chiggs-I-Am</sub> | **1** | 0 | 0 | 0 | 1 |
+| 224 | [IWhoI](https://github.com/IWhoI) <sub>&#64;IWhoI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 225 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
+| 226 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
+| 227 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1123,7 +1124,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 438 of 854 discovered developers (416 awaiting measurement).
+- **Measured:** 440 of 854 discovered developers (414 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

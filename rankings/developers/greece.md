@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 435</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Chalarangelo"><img src="https://avatars.githubusercontent.com/u/8281875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chalarangelo"><b>Angelos Chalaris</b></a><br><sub>&#64;Chalarangelo</sub></td>
-<td align="right"><b>3,371</b></td>
+<td align="right"><b>3,372</b></td>
 <td align="right">92</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -738,8 +738,8 @@
 | 104 | [Nicholas K. Dionysopoulos](https://github.com/nikosdion) <sub>&#64;nikosdion</sub> | **214** | 7 | <sub>Athens, Greece</sub> |
 | 105 | [Giorgos Xanthopoulos](https://github.com/Gexos) <sub>&#64;Gexos</sub> | **213** | 16 | <sub>Greece</sub> |
 | 106 | [Nikolaos S. Papaspyrou](https://github.com/nickie) <sub>&#64;nickie</sub> | **207** | 17 | <sub>Athens, Greece</sub> |
-| 107 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **198** | 57 | <sub>Athens, Greece</sub> |
-| 108 | [Ammar Qammaz](https://github.com/AmmarkoV) <sub>&#64;AmmarkoV</sub> | **197** | 72 | <sub>Heraklion, Crete, Greece</sub> |
+| 107 | [Ammar Qammaz](https://github.com/AmmarkoV) <sub>&#64;AmmarkoV</sub> | **198** | 72 | <sub>Heraklion, Crete, Greece</sub> |
+| 108 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **198** | 57 | <sub>Athens, Greece</sub> |
 | 109 | [Fotis Evangelou](https://github.com/fevangelou) <sub>&#64;fevangelou</sub> | **196** | 20 | <sub>Athens, Greece</sub> |
 | 110 | [Petros Angelatos](https://github.com/petrosagg) <sub>&#64;petrosagg</sub> | **191** | 133 | <sub>Athens, Greece</sub> |
 | 111 | [Alexander Gladysh](https://github.com/agladysh) <sub>&#64;agladysh</sub> | **191** | 91 | <sub>Attica, Greece</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Athens | 397 | ████████ | #2 <a href="https://github.com/dioptx">&#64;dioptx</a> |
 | Thessaloniki | 99 | ██ | #1 <a href="https://github.com/gakonst">&#64;gakonst</a> |
-| Heraklion | 15 | ▎ | #108 <a href="https://github.com/AmmarkoV">&#64;AmmarkoV</a> |
+| Heraklion | 15 | ▎ | #107 <a href="https://github.com/AmmarkoV">&#64;AmmarkoV</a> |
 | Patras | 14 | ▎ | #37 <a href="https://github.com/GeorgeGkolfis">&#64;GeorgeGkolfis</a> |
 | Athens Greece | 8 | ▏ | #23 <a href="https://github.com/stevsharp">&#64;stevsharp</a> |
 | Corfu | 7 | ▏ | #124 <a href="https://github.com/iani">&#64;iani</a> |

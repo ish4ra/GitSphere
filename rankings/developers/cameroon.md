@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1537,10 +1537,10 @@
 | 879 | [Afahnyu Pila](https://github.com/afahnyupila03) <sub>&#64;afahnyupila03</sub> | **4** | 29 | <sub>Buea-Cameroon</sub> |
 | 880 | [DZE RICHARD](https://github.com/DFRICHARD) <sub>&#64;DFRICHARD</sub> | **4** | 29 | <sub>Douala, Cameroon</sub> |
 | 881 | [SylvieIsCodding](https://github.com/SylvieIsCodding) <sub>&#64;SylvieIsCodding</sub> | **4** | 29 | <sub>Cameroon</sub> |
-| 882 | [Claire Deborah](https://github.com/Clairedebs) <sub>&#64;Clairedebs</sub> | **4** | 27 | <sub>Douala, Cameroon</sub> |
-| 883 | [Henrietta](https://github.com/Henriettahenrietta) <sub>&#64;Henriettahenrietta</sub> | **4** | 27 | <sub>Yaoudé-Cameroon</sub> |
-| 884 | [Nkaze Anderson](https://github.com/NkazeAnderson) <sub>&#64;NkazeAnderson</sub> | **4** | 27 | <sub>Bamenda, Cameroon, West Africa</sub> |
-| 885 | [Yassine-13](https://github.com/Yassine-13-dev) <sub>&#64;Yassine-13-dev</sub> | **4** | 27 | <sub>Cameroon</sub> |
+| 882 | [Henrietta](https://github.com/Henriettahenrietta) <sub>&#64;Henriettahenrietta</sub> | **4** | 27 | <sub>Yaoudé-Cameroon</sub> |
+| 883 | [Nkaze Anderson](https://github.com/NkazeAnderson) <sub>&#64;NkazeAnderson</sub> | **4** | 27 | <sub>Bamenda, Cameroon, West Africa</sub> |
+| 884 | [Yassine-13](https://github.com/Yassine-13-dev) <sub>&#64;Yassine-13-dev</sub> | **4** | 27 | <sub>Cameroon</sub> |
+| 885 | [Claire Deborah](https://github.com/Clairedebs) <sub>&#64;Clairedebs</sub> | **4** | 26 | <sub>Douala, Cameroon</sub> |
 | 886 | [Dan LOUBOVE](https://github.com/dloubove) <sub>&#64;dloubove</sub> | **4** | 26 | <sub>Cameroon</sub> |
 | 887 | [Adriel mwofoh](https://github.com/Mwofoh-Adriel) <sub>&#64;Mwofoh-Adriel</sub> | **4** | 26 | <sub>Buea, Cameroon</sub> |
 | 888 | [Tanyu Brandon](https://github.com/tanyubrandon) <sub>&#64;tanyubrandon</sub> | **4** | 26 | <sub>Cameroon</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,665 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,675 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

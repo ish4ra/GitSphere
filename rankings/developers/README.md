@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **167,509** developers ranked
+**250** countries and territories · **167,524** developers ranked
 
 <sub>🟢 106 published · 🟡 144 provisional</sub>
 
@@ -87,7 +87,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 34 | 🇳🇪 [Niger](./niger.md) | 🟡 527 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟡 1,000 | 2.9k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟡 1,000 | 2.7k | <sub>&#64;Fuzzworth · 241</sub> |
-| 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 986 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
+| 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 1,000 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
 | 38 | 🇲🇱 [Mali](./mali.md) | 🟡 778 | 2.0k | <sub>&#64;ibrahimkelly · 195</sub> |
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 895 | 1.9k | <sub>&#64;mdsomah · 301</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 473 | 1.9k | <sub>&#64;AymanMady · 156</sub> |
@@ -141,7 +141,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 22 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟡 1,000 | 34k | <sub>&#64;Elbagoury · 1.5k</sub> |
 | 23 | 🇨🇾 [Cyprus](./cyprus.md) | 🟡 1,000 | 33k | <sub>&#64;zloirock · 7.5k</sub> |
 | 24 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟡 1,000 | 32k | <sub>&#64;anvarnarz · 2.6k</sub> |
-| 25 | 🇬🇪 [Georgia](./georgia.md) | 🟡 666 | 28k | <sub>&#64;thecodeholic · 3.8k</sub> |
+| 25 | 🇬🇪 [Georgia](./georgia.md) | 🟡 667 | 28k | <sub>&#64;thecodeholic · 3.8k</sub> |
 | 26 | 🇮🇶 [Iraq](./iraq.md) | 🟡 1,000 | 27k | <sub>&#64;Aziz-AXG · 3.6k</sub> |
 | 27 | 🇦🇲 [Armenia](./armenia.md) | 🟡 1,000 | 23k | <sub>&#64;Robi2810 · 1.8k</sub> |
 | 28 | 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟡 1,000 | 23k | <sub>&#64;eimg · 4.4k</sub> |

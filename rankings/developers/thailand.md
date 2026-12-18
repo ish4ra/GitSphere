@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 411</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth</sub></td>
-<td align="right"><b>2,161</b></td>
+<td align="right"><b>2,160</b></td>
 <td align="right">915</td>
 <td><sub>Krungthepmahanakhonamonrattanakosinmahintharayu…</sub></td>
 </tr>
@@ -736,19 +736,19 @@
 | 102 | [Amornchai Kanokpullwad](https://github.com/zoonooz) <sub>&#64;zoonooz</sub> | **218** | 36 | <sub>Thailand</sub> |
 | 103 | [Prab](https://github.com/NotPrab) <sub>&#64;NotPrab</sub> | **217** | 7 | <sub>Thailand</sub> |
 | 104 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **215** | 113 | <sub>Chiang Mai, Thailand</sub> |
-| 105 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **213** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
+| 105 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **212** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
 | 106 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **211** | 126 | <sub>Bangkok</sub> |
 | 107 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **210** | 199 | <sub>Bangkok, Thailand</sub> |
-| 108 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **208** | 97 | <sub>Thailand, Kalasin</sub> |
+| 108 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **209** | 97 | <sub>Thailand, Kalasin</sub> |
 | 109 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **207** | 7 | <sub>Bangkok, Thailand</sub> |
 | 110 | [Palm](https://github.com/PalmDevs) <sub>&#64;PalmDevs</sub> | **206** | 23 | <sub>Thailand</sub> |
 | 111 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **203** | 4,884 | <sub>Bangkok, Thailand.</sub> |
 | 112 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **203** | 521 | <sub>Thailand</sub> |
 | 113 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **203** | 153 | <sub>Thailand Bangkok</sub> |
-| 114 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **199** | 76 | <sub>Chiang Mai, Thailand</sub> |
-| 115 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |
+| 114 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |
+| 115 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **198** | 76 | <sub>Chiang Mai, Thailand</sub> |
 | 116 | [Lucas Larroche](https://github.com/lucaslarroche) <sub>&#64;lucaslarroche</sub> | **198** | 5 | <sub>Thailand</sub> |
-| 117 | [Pun Butrach](https://github.com/validcube) <sub>&#64;validcube</sub> | **196** | 68 | <sub>Thailand</sub> |
+| 117 | [Pun Butrach](https://github.com/validcube) <sub>&#64;validcube</sub> | **197** | 68 | <sub>Thailand</sub> |
 | 118 | [PanJ](https://github.com/PanJ) <sub>&#64;PanJ</sub> | **196** | 53 | <sub>Thailand</sub> |
 | 119 | [Kobkrit Viriyayudhakorn](https://github.com/kobkrit) <sub>&#64;kobkrit</sub> | **195** | 148 | <sub>Bangkok</sub> |
 | 120 | [Narate Ketram](https://github.com/narate) <sub>&#64;narate</sub> | **194** | 139 | <sub>Bangkok, Thailand</sub> |

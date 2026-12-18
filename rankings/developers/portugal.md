@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -821,13 +821,13 @@
 | 187 | [João Antunes](https://github.com/joaofbantunes) <sub>&#64;joaofbantunes</sub> | **217** | 92 | <sub>Cascais, Portugal</sub> |
 | 188 | [Scott D](https://github.com/gottagetgit) <sub>&#64;gottagetgit</sub> | **215** | 25 | <sub>Lisbon, PT</sub> |
 | 189 | [Alexandre Bento Freire](https://github.com/a-bentofreire) <sub>&#64;a-bentofreire</sub> | **215** | 15 | <sub>Lisboa, Portugal</sub> |
-| 190 | [Nuno José Barata Alves](https://github.com/PoweredBrain1) <sub>&#64;PoweredBrain1</sub> | **215** | 9 | <sub>Portugal</sub> |
+| 190 | [Nuno José Barata Alves](https://github.com/PoweredBrain1) <sub>&#64;PoweredBrain1</sub> | **214** | 9 | <sub>Portugal</sub> |
 | 191 | [Nicolas Takashi](https://github.com/nicolastakashi) <sub>&#64;nicolastakashi</sub> | **213** | 96 | <sub>Braga - Portugal</sub> |
 | 192 | [André Rainho](https://github.com/arainho) <sub>&#64;arainho</sub> | **213** | 17 | <sub>Aveiro - Portugal</sub> |
 | 193 | [Nuno C.](https://github.com/nunocoracao) <sub>&#64;nunocoracao</sub> | **212** | 78 | <sub>Lisbon, Portugal</sub> |
 | 194 | [David Francisco](https://github.com/dmfrancisco) <sub>&#64;dmfrancisco</sub> | **212** | 73 | <sub>Coimbra, Portugal</sub> |
 | 195 | [Alexandre Pinto](https://github.com/alexpnt) <sub>&#64;alexpnt</sub> | **211** | 50 | <sub>Portugal</sub> |
-| 196 | [Erez Rokah](https://github.com/erezrokah) <sub>&#64;erezrokah</sub> | **209** | 161 | <sub>Portugal</sub> |
+| 196 | [Erez Rokah](https://github.com/erezrokah) <sub>&#64;erezrokah</sub> | **209** | 163 | <sub>Portugal</sub> |
 | 197 | [Mariane Neiva](https://github.com/marianeneiva) <sub>&#64;marianeneiva</sub> | **209** | 24 | <sub>Aveiro, Portugal</sub> |
 | 198 | [Nuno Cruces](https://github.com/ncruces) <sub>&#64;ncruces</sub> | **208** | 53 | <sub>Lisboa, Portugal</sub> |
 | 199 | [Rodrigo Constanzo](https://github.com/rconstanzo) <sub>&#64;rconstanzo</sub> | **207** | 14 | <sub>Porto, Portugal</sub> |
@@ -1655,7 +1655,7 @@
 | 997 | [Marta C.](https://github.com/martacpt) <sub>&#64;martacpt</sub> | **64** | 14 | <sub>Portugal</sub> |
 | 998 | [Laura Acuña](https://github.com/Lauriacunia) <sub>&#64;Lauriacunia</sub> | **63** | 176 | <sub>Porto, Portugal</sub> |
 | 999 | [João Costa](https://github.com/JD557) <sub>&#64;JD557</sub> | **63** | 103 | <sub>Braga, Portugal</sub> |
-| 1000 | [José Pedro Sousa](https://github.com/signorecello) <sub>&#64;signorecello</sub> | **63** | 81 | <sub>Portugal</sub> |
+| 1000 | [Carlos Rodrigues](https://github.com/carlosefr) <sub>&#64;carlosefr</sub> | **63** | 62 | <sub>Lisbon, Portugal</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lisbon | 196 | ████████ | #8 <a href="https://github.com/m1guelpf">&#64;m1guelpf</a> |
+| Lisbon | 197 | ████████ | #8 <a href="https://github.com/m1guelpf">&#64;m1guelpf</a> |
 | Porto | 169 | ██████▉ | #15 <a href="https://github.com/SimCoderYoutube">&#64;SimCoderYoutube</a> |
 | Braga | 43 | █▊ | #9 <a href="https://github.com/nelsonic">&#64;nelsonic</a> |
 | Lisboa | 29 | █▏ | #18 <a href="https://github.com/sgolemon">&#64;sgolemon</a> |

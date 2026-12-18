@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/stan8086"><img src="https://avatars.githubusercontent.com/u/154884797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stan8086"><b>Jose Rodríguez</b></a><br><sub>&#64;stan8086</sub></td>
-<td align="right"><b>3,786</b></td>
+<td align="right"><b>3,785</b></td>
 <td align="right">13</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -790,16 +790,16 @@
 | 156 | [Miguel Segura](https://github.com/MiguelBrav) <sub>&#64;MiguelBrav</sub> | **217** | 45 | <sub>Cerro Azul, Ver.</sub> |
 | 157 | [Ana Villanueva](https://github.com/anagvillanueva) <sub>&#64;anagvillanueva</sub> | **213** | 33 | <sub>México</sub> |
 | 158 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **213** | 30 | <sub>México</sub> |
-| 159 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **212** | 41 | <sub>Mexico</sub> |
-| 160 | [Alvaro Capaceta](https://github.com/INGCapaDev) <sub>&#64;INGCapaDev</sub> | **212** | 18 | <sub>Mazatlan, Sinaloa, Mexico.</sub> |
-| 161 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **208** | 149 | <sub>México</sub> |
+| 159 | [Alvaro Capaceta](https://github.com/INGCapaDev) <sub>&#64;INGCapaDev</sub> | **212** | 18 | <sub>Mazatlan, Sinaloa, Mexico.</sub> |
+| 160 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **210** | 41 | <sub>Mexico</sub> |
+| 161 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **207** | 149 | <sub>México</sub> |
 | 162 | [ZM](https://github.com/TsukiZombina) <sub>&#64;TsukiZombina</sub> | **206** | 82 | <sub>Mexico City</sub> |
 | 163 | [Norberto Ortigoza](https://github.com/hiphoox) <sub>&#64;hiphoox</sub> | **206** | 67 | <sub>Mexico DF</sub> |
 | 164 | [Código IoT](https://github.com/codigo-iot) <sub>&#64;codigo-iot</sub> | **205** | 110 | <sub>CDMX</sub> |
 | 165 | [C Alonso C Ortega](https://github.com/AlonsoK28) <sub>&#64;AlonsoK28</sub> | **204** | 31 | <sub>México</sub> |
 | 166 | [Nhomar &#91;Vauxoo&#93;](https://github.com/nhomar) <sub>&#64;nhomar</sub> | **202** | 73 | <sub>Colima - México</sub> |
 | 167 | [Kyle King](https://github.com/KyleKing) <sub>&#64;KyleKing</sub> | **200** | 95 | <sub>Mexico CIty</sub> |
-| 168 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **199** | 57 | <sub>Mexico</sub> |
+| 168 | [Edgar Ramírez Mondragón](https://github.com/edgarrmondragon) <sub>&#64;edgarrmondragon</sub> | **198** | 57 | <sub>Mexico</sub> |
 | 169 | [Oscar Javier Blancarte Iturralde](https://github.com/oscarjb1) <sub>&#64;oscarjb1</sub> | **198** | 37 | <sub>Mexico City</sub> |
 | 170 | [klozz (TeamMEX)](https://github.com/Klozz) <sub>&#64;Klozz</sub> | **197** | 737 | <sub>Michoacán , México</sub> |
 | 171 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |
@@ -1233,10 +1233,10 @@
 | 583 | [Enrique Ulises Báez Gómez Tagle](https://github.com/enriquegomeztagle) <sub>&#64;enriquegomeztagle</sub> | **73** | 77 | <sub>Mexico City</sub> |
 | 584 | [Sahid Ayala](https://github.com/SahidAyala) <sub>&#64;SahidAyala</sub> | **73** | 76 | <sub>Guadalajara, Mexico</sub> |
 | 585 | [Armando Sosa](https://github.com/soska) <sub>&#64;soska</sub> | **73** | 75 | <sub>Guadalajara, Jal. Mexico</sub> |
-| 586 | [Ricardo Echavarria](https://github.com/r-icarus) <sub>&#64;r-icarus</sub> | **73** | 39 | <sub>Chihuahua, Mexico</sub> |
-| 587 | [Cristopher PS](https://github.com/ps-cristopher) <sub>&#64;ps-cristopher</sub> | **73** | 14 | <sub>México</sub> |
-| 588 | [Hector De Diego](https://github.com/hectorddmx) <sub>&#64;hectorddmx</sub> | **72** | 112 | <sub>Mexico City</sub> |
-| 589 | [Sergio Lopez](https://github.com/sergiolopezloya) <sub>&#64;sergiolopezloya</sub> | **72** | 40 | <sub>Mexico City</sub> |
+| 586 | [Cristopher PS](https://github.com/ps-cristopher) <sub>&#64;ps-cristopher</sub> | **73** | 14 | <sub>México</sub> |
+| 587 | [Hector De Diego](https://github.com/hectorddmx) <sub>&#64;hectorddmx</sub> | **72** | 112 | <sub>Mexico City</sub> |
+| 588 | [Sergio Lopez](https://github.com/sergiolopezloya) <sub>&#64;sergiolopezloya</sub> | **72** | 40 | <sub>Mexico City</sub> |
+| 589 | [Ricardo Echavarria](https://github.com/r-icarus) <sub>&#64;r-icarus</sub> | **72** | 39 | <sub>Chihuahua, Mexico</sub> |
 | 590 | [Miguel Angel](https://github.com/RigelAlgebar) <sub>&#64;RigelAlgebar</sub> | **72** | 36 | <sub>Mexico</sub> |
 | 591 | [Emin Khateeb](https://github.com/emin93) <sub>&#64;emin93</sub> | **72** | 22 | <sub>Tulum, Mexico</sub> |
 | 592 | [Daniel Castillejo](https://github.com/dkast) <sub>&#64;dkast</sub> | **72** | 15 | <sub>Mexico</sub> |
@@ -1321,83 +1321,83 @@
 | 671 | [Angel Miranda](https://github.com/pixeldev) <sub>&#64;pixeldev</sub> | **64** | 36 | <sub>Mexico</sub> |
 | 672 | [Jonas Lara](https://github.com/jonas1ara) <sub>&#64;jonas1ara</sub> | **64** | 16 | <sub>Mexiko</sub> |
 | 673 | [Ivan Rodriguez](https://github.com/gatopanx) <sub>&#64;gatopanx</sub> | **64** | 5 | <sub>Tijuana, Mexico</sub> |
-| 674 | [.me](https://github.com/neurons-me) <sub>&#64;neurons-me</sub> | **64** | 0 | <sub>Fortin de las Flores, Veracruz</sub> |
-| 675 | [Guillermo Estrada](https://github.com/phrozen) <sub>&#64;phrozen</sub> | **63** | 70 | <sub>Zapopan, Jalisco, Mexico</sub> |
-| 676 | [Gilberto Nava Marcos](https://github.com/Gilberto-xyz) <sub>&#64;Gilberto-xyz</sub> | **63** | 49 | <sub>Mexico</sub> |
-| 677 | [Alfredo Barrón](https://github.com/alfredobarron) <sub>&#64;alfredobarron</sub> | **63** | 33 | <sub>Monterrey, Nuevo León</sub> |
-| 678 | [Diego Alvarez](https://github.com/DiegoSt23) <sub>&#64;DiegoSt23</sub> | **63** | 27 | <sub>Mexico</sub> |
-| 679 | [Juan Paulo Pérez-Tejada](https://github.com/Maclenn77) <sub>&#64;Maclenn77</sub> | **62** | 94 | <sub>Mexico</sub> |
-| 680 | [Juan Alberto Reséndiz Arteaga](https://github.com/jresendiz27) <sub>&#64;jresendiz27</sub> | **62** | 79 | <sub>Mexico City</sub> |
-| 681 | [Gabriela Martinez](https://github.com/gmartinezsan) <sub>&#64;gmartinezsan</sub> | **62** | 20 | <sub>Mexico</sub> |
-| 682 | [Sebas Buffo Sempe](https://github.com/sbuffose) <sub>&#64;sbuffose</sub> | **62** | 18 | <sub>Remote - Mexico, Santiago &amp; Bue…</sub> |
-| 683 | [Leonardo Martínez](https://github.com/leomtz) <sub>&#64;leomtz</sub> | **62** | 7 | <sub>Mexico</sub> |
-| 684 | [Maria Luiza Matos](https://github.com/malufmatos) <sub>&#64;malufmatos</sub> | **62** | 6 | <sub>Mexico</sub> |
-| 685 | [Ismael López](https://github.com/ismaeldevmw) <sub>&#64;ismaeldevmw</sub> | **61** | 130 | <sub>Mexico</sub> |
-| 686 | [Gabriel](https://github.com/GaboGomezT) <sub>&#64;GaboGomezT</sub> | **61** | 110 | <sub>Mexico City</sub> |
-| 687 | [Jesús Fernández](https://github.com/jsfdz) <sub>&#64;jsfdz</sub> | **61** | 86 | <sub>Mexico</sub> |
-| 688 | [Lorenzo Cárdenas Cárdenas](https://github.com/lorenzo1285) <sub>&#64;lorenzo1285</sub> | **61** | 78 | <sub>Mexico</sub> |
-| 689 | [Gualberto](https://github.com/gumodi35) <sub>&#64;gumodi35</sub> | **61** | 72 | <sub>Puebla, Mexico.</sub> |
-| 690 | [Armando Genis](https://github.com/armando-genis) <sub>&#64;armando-genis</sub> | **61** | 54 | <sub>Mexico</sub> |
-| 691 | [adamo jordan](https://github.com/adamofig) <sub>&#64;adamofig</sub> | **61** | 42 | <sub>Mexico City</sub> |
-| 692 | [Saúl Buentello](https://github.com/cosmoduende) <sub>&#64;cosmoduende</sub> | **61** | 41 | <sub>Mexico City</sub> |
-| 693 | [Rodrigo Francisco](https://github.com/rodrigofrancisco) <sub>&#64;rodrigofrancisco</sub> | **61** | 29 | <sub>Mexico city</sub> |
-| 694 | [Brian Salomaki](https://github.com/yesthatguy) <sub>&#64;yesthatguy</sub> | **61** | 26 | <sub>Mexico City</sub> |
-| 695 | [Javier Olan](https://github.com/javikin) <sub>&#64;javikin</sub> | **61** | 17 | <sub>Mexico, Merida</sub> |
-| 696 | [Víctor Adrián](https://github.com/lobo-tuerto) <sub>&#64;lobo-tuerto</sub> | **61** | 17 | <sub>Mexico City</sub> |
-| 697 | [Caio Andrade](https://github.com/caioertai) <sub>&#64;caioertai</sub> | **60** | 207 | <sub>Mexico City</sub> |
-| 698 | [Yabin Alejandro Lagunes Cuevas](https://github.com/Alekla0126) <sub>&#64;Alekla0126</sub> | **60** | 80 | <sub>Puebla, Mexico</sub> |
-| 699 | [Jesus Manuel Garcia Torres](https://github.com/gartox) <sub>&#64;gartox</sub> | **60** | 53 | <sub>Mexico</sub> |
-| 700 | [Cristobal Vega](https://github.com/cristobalvega) <sub>&#64;cristobalvega</sub> | **60** | 48 | <sub>Mexico</sub> |
-| 701 | [Axel Mendoza](https://github.com/ConsciousML) <sub>&#64;ConsciousML</sub> | **60** | 40 | <sub>Mexico</sub> |
-| 702 | [Daniel](https://github.com/dan-zx) <sub>&#64;dan-zx</sub> | **60** | 20 | <sub>Mexico</sub> |
-| 703 | [Diego (Briaares) González Hernández](https://github.com/DiegoBriaares) <sub>&#64;DiegoBriaares</sub> | **60** | 9 | <sub>Zapopan, Jalisco, Mexico</sub> |
-| 704 | [Pedro Reyes Alejandre](https://github.com/REAP720801) <sub>&#64;REAP720801</sub> | **59** | 149 | <sub>Mexico city</sub> |
-| 705 | [Eliot Fabián Valdés Luis](https://github.com/eliottvaldes) <sub>&#64;eliottvaldes</sub> | **59** | 74 | <sub>Mexico City</sub> |
-| 706 | [Eduardo Aranda Hernández](https://github.com/eduardoarandah) <sub>&#64;eduardoarandah</sub> | **59** | 60 | <sub>Mexico</sub> |
-| 707 | [Gilberto Echeverria](https://github.com/gilecheverria) <sub>&#64;gilecheverria</sub> | **59** | 46 | <sub>Mexico City, Mexico</sub> |
-| 708 | [Vicente Guerra](https://github.com/vicenteguerra) <sub>&#64;vicenteguerra</sub> | **59** | 39 | <sub>Mexico City</sub> |
-| 709 | [Ana Ruth Escoto Castillo](https://github.com/aniuxa) <sub>&#64;aniuxa</sub> | **59** | 34 | <sub>Mexico</sub> |
-| 710 | [Jose Castaneyra](https://github.com/jcastaneyra) <sub>&#64;jcastaneyra</sub> | **59** | 23 | <sub>Mexico City</sub> |
-| 711 | [Tamas Geczy](https://github.com/tgeczy) <sub>&#64;tgeczy</sub> | **59** | 23 | <sub>Albuquerque New Mexico</sub> |
-| 712 | [natorro](https://github.com/natorro) <sub>&#64;natorro</sub> | **59** | 13 | <sub>Mexico</sub> |
-| 713 | [Paco JE](https://github.com/Shayuru) <sub>&#64;Shayuru</sub> | **59** | 7 | <sub>Mexico</sub> |
-| 714 | [Armando Gonzalez](https://github.com/manduks) <sub>&#64;manduks</sub> | **58** | 100 | <sub>Mexico</sub> |
-| 715 | [Eduardo Hernandez](https://github.com/EduardoGHdez) <sub>&#64;EduardoGHdez</sub> | **58** | 74 | <sub>Leon, Guanajuato, Mexico</sub> |
-| 716 | [Ivan Reyes](https://github.com/Ivanrs297) <sub>&#64;Ivanrs297</sub> | **58** | 67 | <sub>Mexico</sub> |
-| 717 | [Braulio Aguilar](https://github.com/brawdev) <sub>&#64;brawdev</sub> | **58** | 55 | <sub>Mexico City</sub> |
-| 718 | [Kevin](https://github.com/jistro) <sub>&#64;jistro</sub> | **58** | 46 | <sub>Mexico, Puebla</sub> |
-| 719 | [Alejandro Muñoz](https://github.com/astroboyReloaded) <sub>&#64;astroboyReloaded</sub> | **58** | 42 | <sub>Mexico</sub> |
-| 720 | [Germán Rodríguez](https://github.com/germanrdz) <sub>&#64;germanrdz</sub> | **58** | 34 | <sub>Hermosillo, Mexico</sub> |
-| 721 | [Lord Friky](https://github.com/lordfriky) <sub>&#64;lordfriky</sub> | **58** | 30 | <sub>Mexico</sub> |
-| 722 | [Angel Torres](https://github.com/jangeltr) <sub>&#64;jangeltr</sub> | **58** | 26 | <sub>Tlajomulco de Zuñiga Jalisco Me…</sub> |
-| 723 | [Ivan C. Flores Tesmov](https://github.com/RIvanCF) <sub>&#64;RIvanCF</sub> | **58** | 16 | <sub>Mexico city</sub> |
-| 724 | [Dave Gámez](https://github.com/davegamez) <sub>&#64;davegamez</sub> | **58** | 5 | <sub>Mexico</sub> |
-| 725 | [Atlas](https://github.com/ChIrPs-TRoCkA3) <sub>&#64;ChIrPs-TRoCkA3</sub> | **58** | 2 | <sub>Mexico :)</sub> |
-| 726 | [Tony Garcia](https://github.com/tonyskapunk) <sub>&#64;tonyskapunk</sub> | **57** | 138 | <sub>Mexico</sub> |
-| 727 | [Alchemist](https://github.com/DrMaxis) <sub>&#64;DrMaxis</sub> | **57** | 127 | <sub>Ixtal</sub> |
-| 728 | [Irving Juárez](https://github.com/irvingvjuarez) <sub>&#64;irvingvjuarez</sub> | **57** | 111 | <sub>State of Mexico, Mexico</sub> |
-| 729 | [Joseph Hynimoto Aguilar Lopez](https://github.com/JosepHyv) <sub>&#64;JosepHyv</sub> | **57** | 60 | <sub>Mexico</sub> |
-| 730 | [Oscar De La Lanza](https://github.com/oscardelalanza) <sub>&#64;oscardelalanza</sub> | **57** | 56 | <sub>Tijuana, Mexico</sub> |
-| 731 | [Silvia Gutiérrez](https://github.com/silviaegt) <sub>&#64;silviaegt</sub> | **57** | 56 | <sub>Mexico</sub> |
-| 732 | [Jose Noriega](https://github.com/JoseNoriegaa) <sub>&#64;JoseNoriegaa</sub> | **57** | 55 | <sub>Sonora, Mexico</sub> |
-| 733 | [Alexis Guijarro](https://github.com/TOTON95) <sub>&#64;TOTON95</sub> | **57** | 49 | <sub>Mexico</sub> |
-| 734 | [Adrian Ancona Novelo](https://github.com/soonick) <sub>&#64;soonick</sub> | **57** | 48 | <sub>Cancun, Mexico</sub> |
-| 735 | [Ricardo González](https://github.com/rickygzz) <sub>&#64;rickygzz</sub> | **57** | 43 | <sub>Guadalupe, N.L. (México)</sub> |
-| 736 | [Diego Plascencia](https://github.com/diego-d5000) <sub>&#64;diego-d5000</sub> | **57** | 42 | <sub>Mexico city</sub> |
-| 737 | [Vanessa Martínez Romero](https://github.com/yosassenav) <sub>&#64;yosassenav</sub> | **57** | 41 | <sub>Mexico</sub> |
-| 738 | [Marcos Silva (washiprah)](https://github.com/MarcosSilvaG) <sub>&#64;MarcosSilvaG</sub> | **57** | 32 | <sub>Mexico</sub> |
-| 739 | [Matheus Pedroso](https://github.com/mathop) <sub>&#64;mathop</sub> | **57** | 28 | <sub>Mexico City, Mexico</sub> |
-| 740 | [Pedro Alonso Moreno Salcedo](https://github.com/pedroalonsoms) <sub>&#64;pedroalonsoms</sub> | **57** | 20 | <sub>Mexico</sub> |
-| 741 | [Cristhian Martínez Ochoa](https://github.com/QROkes) <sub>&#64;QROkes</sub> | **57** | 1 | <sub>Mexico</sub> |
-| 742 | [Pier Bover](https://github.com/PierBover) <sub>&#64;PierBover</sub> | **56** | 224 | <sub>Mexico</sub> |
-| 743 | [Omar Navarro](https://github.com/jomarnavarro) <sub>&#64;jomarnavarro</sub> | **56** | 181 | <sub>Guadalajara, Mexico</sub> |
-| 744 | [Juan Manuel Gonzalez Calleros](https://github.com/jumagoca78) <sub>&#64;jumagoca78</sub> | **56** | 155 | <sub>Puebla, Mexico</sub> |
-| 745 | [Victor De la Rocha](https://github.com/vyk2rr) <sub>&#64;vyk2rr</sub> | **56** | 75 | <sub>Colima, Mexico</sub> |
-| 746 | [Leonel Aguirre](https://github.com/leonel-aguirre) <sub>&#64;leonel-aguirre</sub> | **56** | 65 | <sub>Mexico</sub> |
-| 747 | [tx44](https://github.com/tx44) <sub>&#64;tx44</sub> | **56** | 42 | <sub>CDMX, Mexico</sub> |
-| 748 | [Georgina Zeron](https://github.com/930r91na) <sub>&#64;930r91na</sub> | **56** | 36 | <sub>Mexico</sub> |
-| 749 | [Vayioleta](https://github.com/Vayioleta) <sub>&#64;Vayioleta</sub> | **56** | 26 | <sub>Mexico</sub> |
-| 750 | [Venom24](https://github.com/venom-24) <sub>&#64;venom-24</sub> | **56** | 21 | <sub>Mexico</sub> |
+| 674 | [Miguel Covarrubias](https://github.com/MiguelCovarrubiasdaiz) <sub>&#64;MiguelCovarrubiasdaiz</sub> | **64** | 0 | <sub>Guadalajara JAL</sub> |
+| 675 | [.me](https://github.com/neurons-me) <sub>&#64;neurons-me</sub> | **64** | 0 | <sub>Fortin de las Flores, Veracruz</sub> |
+| 676 | [Guillermo Estrada](https://github.com/phrozen) <sub>&#64;phrozen</sub> | **63** | 70 | <sub>Zapopan, Jalisco, Mexico</sub> |
+| 677 | [Gilberto Nava Marcos](https://github.com/Gilberto-xyz) <sub>&#64;Gilberto-xyz</sub> | **63** | 49 | <sub>Mexico</sub> |
+| 678 | [Alfredo Barrón](https://github.com/alfredobarron) <sub>&#64;alfredobarron</sub> | **63** | 33 | <sub>Monterrey, Nuevo León</sub> |
+| 679 | [Diego Alvarez](https://github.com/DiegoSt23) <sub>&#64;DiegoSt23</sub> | **63** | 27 | <sub>Mexico</sub> |
+| 680 | [Juan Paulo Pérez-Tejada](https://github.com/Maclenn77) <sub>&#64;Maclenn77</sub> | **62** | 94 | <sub>Mexico</sub> |
+| 681 | [Juan Alberto Reséndiz Arteaga](https://github.com/jresendiz27) <sub>&#64;jresendiz27</sub> | **62** | 79 | <sub>Mexico City</sub> |
+| 682 | [Gabriela Martinez](https://github.com/gmartinezsan) <sub>&#64;gmartinezsan</sub> | **62** | 20 | <sub>Mexico</sub> |
+| 683 | [Sebas Buffo Sempe](https://github.com/sbuffose) <sub>&#64;sbuffose</sub> | **62** | 18 | <sub>Remote - Mexico, Santiago &amp; Bue…</sub> |
+| 684 | [Leonardo Martínez](https://github.com/leomtz) <sub>&#64;leomtz</sub> | **62** | 7 | <sub>Mexico</sub> |
+| 685 | [Maria Luiza Matos](https://github.com/malufmatos) <sub>&#64;malufmatos</sub> | **62** | 6 | <sub>Mexico</sub> |
+| 686 | [Ismael López](https://github.com/ismaeldevmw) <sub>&#64;ismaeldevmw</sub> | **61** | 130 | <sub>Mexico</sub> |
+| 687 | [Gabriel](https://github.com/GaboGomezT) <sub>&#64;GaboGomezT</sub> | **61** | 110 | <sub>Mexico City</sub> |
+| 688 | [Jesús Fernández](https://github.com/jsfdz) <sub>&#64;jsfdz</sub> | **61** | 86 | <sub>Mexico</sub> |
+| 689 | [Lorenzo Cárdenas Cárdenas](https://github.com/lorenzo1285) <sub>&#64;lorenzo1285</sub> | **61** | 78 | <sub>Mexico</sub> |
+| 690 | [Gualberto](https://github.com/gumodi35) <sub>&#64;gumodi35</sub> | **61** | 72 | <sub>Puebla, Mexico.</sub> |
+| 691 | [Armando Genis](https://github.com/armando-genis) <sub>&#64;armando-genis</sub> | **61** | 54 | <sub>Mexico</sub> |
+| 692 | [adamo jordan](https://github.com/adamofig) <sub>&#64;adamofig</sub> | **61** | 42 | <sub>Mexico City</sub> |
+| 693 | [Saúl Buentello](https://github.com/cosmoduende) <sub>&#64;cosmoduende</sub> | **61** | 41 | <sub>Mexico City</sub> |
+| 694 | [Rodrigo Francisco](https://github.com/rodrigofrancisco) <sub>&#64;rodrigofrancisco</sub> | **61** | 29 | <sub>Mexico city</sub> |
+| 695 | [Brian Salomaki](https://github.com/yesthatguy) <sub>&#64;yesthatguy</sub> | **61** | 26 | <sub>Mexico City</sub> |
+| 696 | [Javier Olan](https://github.com/javikin) <sub>&#64;javikin</sub> | **61** | 17 | <sub>Mexico, Merida</sub> |
+| 697 | [Víctor Adrián](https://github.com/lobo-tuerto) <sub>&#64;lobo-tuerto</sub> | **61** | 17 | <sub>Mexico City</sub> |
+| 698 | [Caio Andrade](https://github.com/caioertai) <sub>&#64;caioertai</sub> | **60** | 207 | <sub>Mexico City</sub> |
+| 699 | [Yabin Alejandro Lagunes Cuevas](https://github.com/Alekla0126) <sub>&#64;Alekla0126</sub> | **60** | 80 | <sub>Puebla, Mexico</sub> |
+| 700 | [Jesus Manuel Garcia Torres](https://github.com/gartox) <sub>&#64;gartox</sub> | **60** | 53 | <sub>Mexico</sub> |
+| 701 | [Cristobal Vega](https://github.com/cristobalvega) <sub>&#64;cristobalvega</sub> | **60** | 48 | <sub>Mexico</sub> |
+| 702 | [Axel Mendoza](https://github.com/ConsciousML) <sub>&#64;ConsciousML</sub> | **60** | 40 | <sub>Mexico</sub> |
+| 703 | [Daniel](https://github.com/dan-zx) <sub>&#64;dan-zx</sub> | **60** | 20 | <sub>Mexico</sub> |
+| 704 | [Diego (Briaares) González Hernández](https://github.com/DiegoBriaares) <sub>&#64;DiegoBriaares</sub> | **60** | 9 | <sub>Zapopan, Jalisco, Mexico</sub> |
+| 705 | [Pedro Reyes Alejandre](https://github.com/REAP720801) <sub>&#64;REAP720801</sub> | **59** | 149 | <sub>Mexico city</sub> |
+| 706 | [Eliot Fabián Valdés Luis](https://github.com/eliottvaldes) <sub>&#64;eliottvaldes</sub> | **59** | 74 | <sub>Mexico City</sub> |
+| 707 | [Eduardo Aranda Hernández](https://github.com/eduardoarandah) <sub>&#64;eduardoarandah</sub> | **59** | 60 | <sub>Mexico</sub> |
+| 708 | [Gilberto Echeverria](https://github.com/gilecheverria) <sub>&#64;gilecheverria</sub> | **59** | 46 | <sub>Mexico City, Mexico</sub> |
+| 709 | [Vicente Guerra](https://github.com/vicenteguerra) <sub>&#64;vicenteguerra</sub> | **59** | 39 | <sub>Mexico City</sub> |
+| 710 | [Ana Ruth Escoto Castillo](https://github.com/aniuxa) <sub>&#64;aniuxa</sub> | **59** | 34 | <sub>Mexico</sub> |
+| 711 | [Jose Castaneyra](https://github.com/jcastaneyra) <sub>&#64;jcastaneyra</sub> | **59** | 23 | <sub>Mexico City</sub> |
+| 712 | [Tamas Geczy](https://github.com/tgeczy) <sub>&#64;tgeczy</sub> | **59** | 23 | <sub>Albuquerque New Mexico</sub> |
+| 713 | [natorro](https://github.com/natorro) <sub>&#64;natorro</sub> | **59** | 13 | <sub>Mexico</sub> |
+| 714 | [Paco JE](https://github.com/Shayuru) <sub>&#64;Shayuru</sub> | **59** | 7 | <sub>Mexico</sub> |
+| 715 | [Armando Gonzalez](https://github.com/manduks) <sub>&#64;manduks</sub> | **58** | 100 | <sub>Mexico</sub> |
+| 716 | [Eduardo Hernandez](https://github.com/EduardoGHdez) <sub>&#64;EduardoGHdez</sub> | **58** | 74 | <sub>Leon, Guanajuato, Mexico</sub> |
+| 717 | [Ivan Reyes](https://github.com/Ivanrs297) <sub>&#64;Ivanrs297</sub> | **58** | 67 | <sub>Mexico</sub> |
+| 718 | [Braulio Aguilar](https://github.com/brawdev) <sub>&#64;brawdev</sub> | **58** | 55 | <sub>Mexico City</sub> |
+| 719 | [Kevin](https://github.com/jistro) <sub>&#64;jistro</sub> | **58** | 46 | <sub>Mexico, Puebla</sub> |
+| 720 | [Alejandro Muñoz](https://github.com/astroboyReloaded) <sub>&#64;astroboyReloaded</sub> | **58** | 42 | <sub>Mexico</sub> |
+| 721 | [Germán Rodríguez](https://github.com/germanrdz) <sub>&#64;germanrdz</sub> | **58** | 34 | <sub>Hermosillo, Mexico</sub> |
+| 722 | [Lord Friky](https://github.com/lordfriky) <sub>&#64;lordfriky</sub> | **58** | 30 | <sub>Mexico</sub> |
+| 723 | [Angel Torres](https://github.com/jangeltr) <sub>&#64;jangeltr</sub> | **58** | 26 | <sub>Tlajomulco de Zuñiga Jalisco Me…</sub> |
+| 724 | [Ivan C. Flores Tesmov](https://github.com/RIvanCF) <sub>&#64;RIvanCF</sub> | **58** | 16 | <sub>Mexico city</sub> |
+| 725 | [Dave Gámez](https://github.com/davegamez) <sub>&#64;davegamez</sub> | **58** | 5 | <sub>Mexico</sub> |
+| 726 | [Atlas](https://github.com/ChIrPs-TRoCkA3) <sub>&#64;ChIrPs-TRoCkA3</sub> | **58** | 2 | <sub>Mexico :)</sub> |
+| 727 | [Tony Garcia](https://github.com/tonyskapunk) <sub>&#64;tonyskapunk</sub> | **57** | 138 | <sub>Mexico</sub> |
+| 728 | [Alchemist](https://github.com/DrMaxis) <sub>&#64;DrMaxis</sub> | **57** | 127 | <sub>Ixtal</sub> |
+| 729 | [Irving Juárez](https://github.com/irvingvjuarez) <sub>&#64;irvingvjuarez</sub> | **57** | 111 | <sub>State of Mexico, Mexico</sub> |
+| 730 | [Joseph Hynimoto Aguilar Lopez](https://github.com/JosepHyv) <sub>&#64;JosepHyv</sub> | **57** | 60 | <sub>Mexico</sub> |
+| 731 | [Oscar De La Lanza](https://github.com/oscardelalanza) <sub>&#64;oscardelalanza</sub> | **57** | 56 | <sub>Tijuana, Mexico</sub> |
+| 732 | [Silvia Gutiérrez](https://github.com/silviaegt) <sub>&#64;silviaegt</sub> | **57** | 56 | <sub>Mexico</sub> |
+| 733 | [Jose Noriega](https://github.com/JoseNoriegaa) <sub>&#64;JoseNoriegaa</sub> | **57** | 55 | <sub>Sonora, Mexico</sub> |
+| 734 | [Alexis Guijarro](https://github.com/TOTON95) <sub>&#64;TOTON95</sub> | **57** | 49 | <sub>Mexico</sub> |
+| 735 | [Adrian Ancona Novelo](https://github.com/soonick) <sub>&#64;soonick</sub> | **57** | 48 | <sub>Cancun, Mexico</sub> |
+| 736 | [Ricardo González](https://github.com/rickygzz) <sub>&#64;rickygzz</sub> | **57** | 43 | <sub>Guadalupe, N.L. (México)</sub> |
+| 737 | [Diego Plascencia](https://github.com/diego-d5000) <sub>&#64;diego-d5000</sub> | **57** | 42 | <sub>Mexico city</sub> |
+| 738 | [Vanessa Martínez Romero](https://github.com/yosassenav) <sub>&#64;yosassenav</sub> | **57** | 41 | <sub>Mexico</sub> |
+| 739 | [Marcos Silva (washiprah)](https://github.com/MarcosSilvaG) <sub>&#64;MarcosSilvaG</sub> | **57** | 32 | <sub>Mexico</sub> |
+| 740 | [Matheus Pedroso](https://github.com/mathop) <sub>&#64;mathop</sub> | **57** | 28 | <sub>Mexico City, Mexico</sub> |
+| 741 | [Pedro Alonso Moreno Salcedo](https://github.com/pedroalonsoms) <sub>&#64;pedroalonsoms</sub> | **57** | 20 | <sub>Mexico</sub> |
+| 742 | [Cristhian Martínez Ochoa](https://github.com/QROkes) <sub>&#64;QROkes</sub> | **57** | 1 | <sub>Mexico</sub> |
+| 743 | [Pier Bover](https://github.com/PierBover) <sub>&#64;PierBover</sub> | **56** | 224 | <sub>Mexico</sub> |
+| 744 | [Omar Navarro](https://github.com/jomarnavarro) <sub>&#64;jomarnavarro</sub> | **56** | 181 | <sub>Guadalajara, Mexico</sub> |
+| 745 | [Juan Manuel Gonzalez Calleros](https://github.com/jumagoca78) <sub>&#64;jumagoca78</sub> | **56** | 155 | <sub>Puebla, Mexico</sub> |
+| 746 | [Victor De la Rocha](https://github.com/vyk2rr) <sub>&#64;vyk2rr</sub> | **56** | 75 | <sub>Colima, Mexico</sub> |
+| 747 | [Leonel Aguirre](https://github.com/leonel-aguirre) <sub>&#64;leonel-aguirre</sub> | **56** | 65 | <sub>Mexico</sub> |
+| 748 | [tx44](https://github.com/tx44) <sub>&#64;tx44</sub> | **56** | 42 | <sub>CDMX, Mexico</sub> |
+| 749 | [Georgina Zeron](https://github.com/930r91na) <sub>&#64;930r91na</sub> | **56** | 36 | <sub>Mexico</sub> |
+| 750 | [Vayioleta](https://github.com/Vayioleta) <sub>&#64;Vayioleta</sub> | **56** | 26 | <sub>Mexico</sub> |
 
 </details>
 
@@ -1406,67 +1406,67 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [wozgeass](https://github.com/wozgeass) <sub>&#64;wozgeass</sub> | **56** | 20 | <sub>Mexico-Puebla</sub> |
-| 752 | [Angel M.](https://github.com/xBeastMode) <sub>&#64;xBeastMode</sub> | **56** | 12 | <sub>Mexico</sub> |
-| 753 | [Eli José Carrasquero](https://github.com/ielijose) <sub>&#64;ielijose</sub> | **56** | 0 | <sub>Mérida, Yucatán</sub> |
-| 754 | [Carlos Manuel Gonzalez](https://github.com/cmglezpdev) <sub>&#64;cmglezpdev</sub> | **55** | 118 | <sub>Mexico</sub> |
-| 755 | [Juan Carlos](https://github.com/juanjcsr) <sub>&#64;juanjcsr</sub> | **55** | 98 | <sub>Mexico</sub> |
-| 756 | [Mariana Ávalos Arce](https://github.com/the-other-mariana) <sub>&#64;the-other-mariana</sub> | **55** | 71 | <sub>Guadalajara, Mexico.</sub> |
-| 757 | [Alex Taberoa](https://github.com/taberoajorge) <sub>&#64;taberoajorge</sub> | **55** | 67 | <sub>CDMX, Mexico.</sub> |
-| 758 | [Emily &quot;Eddie&quot; Brockett](https://github.com/BrockBatBlue) <sub>&#64;BrockBatBlue</sub> | **55** | 59 | <sub>Mexico</sub> |
-| 759 | [Simon Frost](https://github.com/SimonHFrost) <sub>&#64;SimonHFrost</sub> | **55** | 51 | <sub>Mexico City</sub> |
-| 760 | [Mikhail Cruz Andrade](https://github.com/jailandrade) <sub>&#64;jailandrade</sub> | **55** | 48 | <sub>Web/Mexico</sub> |
-| 761 | [Luis Fernando Barrera](https://github.com/luisfernandobarrera) <sub>&#64;luisfernandobarrera</sub> | **55** | 33 | <sub>Mexico City, Mexico</sub> |
-| 762 | [Austin Michaud](https://github.com/foobar404) <sub>&#64;foobar404</sub> | **55** | 31 | <sub>Mexico City, Mexico</sub> |
-| 763 | [Christopher Pérez](https://github.com/chistoperez) <sub>&#64;chistoperez</sub> | **55** | 12 | <sub>Mexico</sub> |
-| 764 | [Addiel](https://github.com/addieljuarez) <sub>&#64;addieljuarez</sub> | **54** | 122 | <sub>Mexico City</sub> |
-| 765 | [Adan Palacios](https://github.com/AJPalacios) <sub>&#64;AJPalacios</sub> | **54** | 116 | <sub>mexico</sub> |
-| 766 | [David](https://github.com/xraylarac) <sub>&#64;xraylarac</sub> | **54** | 98 | <sub>Mexico</sub> |
-| 767 | [Alberto Romero](https://github.com/aromeronavia) <sub>&#64;aromeronavia</sub> | **54** | 78 | <sub>Mexico</sub> |
-| 768 | [Bryan Lundberg](https://github.com/bryanlundberg) <sub>&#64;bryanlundberg</sub> | **54** | 78 | <sub>México</sub> |
-| 769 | [Wako](https://github.com/4k1k0) <sub>&#64;4k1k0</sub> | **54** | 60 | <sub>Mexico City</sub> |
-| 770 | [Ferdinand](https://github.com/feraranas) <sub>&#64;feraranas</sub> | **54** | 58 | <sub>Mexico City</sub> |
-| 771 | [Bernardo Kuri](https://github.com/bkuri) <sub>&#64;bkuri</sub> | **54** | 51 | <sub>Mexico City</sub> |
-| 772 | [Juan Velez Ballesteros](https://github.com/jvelezb) <sub>&#64;jvelezb</sub> | **54** | 51 | <sub>Mexico City</sub> |
-| 773 | [Fernando Maldonado](https://github.com/Fmaldonado6) <sub>&#64;Fmaldonado6</sub> | **54** | 45 | <sub>Nuevo Leon, Mexico</sub> |
-| 774 | [Isaac Serrano](https://github.com/isaacsa51) <sub>&#64;isaacsa51</sub> | **54** | 41 | <sub>Sinaloa. México</sub> |
-| 775 | [Odon ML](https://github.com/odonML) <sub>&#64;odonML</sub> | **54** | 41 | <sub>Mexico</sub> |
-| 776 | [Negro Bolche](https://github.com/NegroBolchevique) <sub>&#64;NegroBolchevique</sub> | **54** | 40 | <sub>Mexico</sub> |
-| 777 | [Miguel Torres](https://github.com/datormx) <sub>&#64;datormx</sub> | **54** | 28 | <sub>Mexico</sub> |
-| 778 | [LaloTGx](https://github.com/LaloTGx) <sub>&#64;LaloTGx</sub> | **54** | 8 | <sub>Mexico</sub> |
-| 779 | [Benito Serna](https://github.com/bhserna) <sub>&#64;bhserna</sub> | **54** | 0 | <sub>Monterrey, Nuevo León</sub> |
-| 780 | [Víctor Altamirano](https://github.com/altaga) <sub>&#64;altaga</sub> | **53** | 219 | <sub>Mexico, CDMX</sub> |
-| 781 | [Fernando Dorantes](https://github.com/fdorantesm) <sub>&#64;fdorantesm</sub> | **53** | 186 | <sub>Mexico City</sub> |
-| 782 | [Omar Aguirre](https://github.com/omero) <sub>&#64;omero</sub> | **53** | 135 | <sub>Mexico , Monterrey</sub> |
-| 783 | [frenchy77](https://github.com/VictorBatta) <sub>&#64;VictorBatta</sub> | **53** | 109 | <sub>Mexico</sub> |
-| 784 | [Betobaz](https://github.com/betobaz) <sub>&#64;betobaz</sub> | **53** | 82 | <sub>Veracruz, Mexico</sub> |
-| 785 | [Kyle S Passarelli](https://github.com/kpassapk) <sub>&#64;kpassapk</sub> | **53** | 75 | <sub>Mexico City</sub> |
-| 786 | [Jorge Fco.™](https://github.com/jorge-fco) <sub>&#64;jorge-fco</sub> | **53** | 70 | <sub>Guadalajara, Mexico City.</sub> |
-| 787 | [Enrique Espinoza Salas](https://github.com/terry1921) <sub>&#64;terry1921</sub> | **53** | 52 | <sub>Queretaro, Mexico</sub> |
-| 788 | [Luis Zubia](https://github.com/luigirazum) <sub>&#64;luigirazum</sub> | **53** | 51 | <sub>Mexico</sub> |
-| 789 | [Alex Fish](https://github.com/Hykudoru) <sub>&#64;Hykudoru</sub> | **53** | 32 | <sub>Mexico</sub> |
-| 790 | [Rubén Santa Anna](https://github.com/geekfactory) <sub>&#64;geekfactory</sub> | **53** | 30 | <sub>CDMX, México</sub> |
-| 791 | [Gustavo Perez](https://github.com/gdpp) <sub>&#64;gdpp</sub> | **53** | 25 | <sub>Guadalajara, Jalisco, Mexico</sub> |
-| 792 | [Marte Baquerizo](https://github.com/martemorfosis) <sub>&#64;martemorfosis</sub> | **53** | 25 | <sub>Mexico</sub> |
-| 793 | [Adrian Castillo](https://github.com/rodacato) <sub>&#64;rodacato</sub> | **53** | 23 | <sub>Colima, Mexico</sub> |
-| 794 | [Greg Hernandez](https://github.com/GregHdezQroMx) <sub>&#64;GregHdezQroMx</sub> | **53** | 18 | <sub>Mexico</sub> |
-| 795 | [Cody Marx Bailey](https://github.com/superphly) <sub>&#64;superphly</sub> | **53** | 17 | <sub>Mexico City, Mexico</sub> |
-| 796 | [Pablo R](https://github.com/pablorm296) <sub>&#64;pablorm296</sub> | **53** | 11 | <sub>Mexico City</sub> |
-| 797 | [Gustavo Gómez Macías (Goz)](https://github.com/codewithgoz) <sub>&#64;codewithgoz</sub> | **53** | 8 | <sub>Mexico DF.</sub> |
-| 798 | [David Austria](https://github.com/davidaustria) <sub>&#64;davidaustria</sub> | **53** | 7 | <sub>Mexico</sub> |
-| 799 | [Angela Cuahutle](https://github.com/angelacuahutle) <sub>&#64;angelacuahutle</sub> | **52** | 78 | <sub>Mexico City, MEXICO</sub> |
-| 800 | [Gabriel Rendon](https://github.com/gabrielyea) <sub>&#64;gabrielyea</sub> | **52** | 74 | <sub>Mexico</sub> |
-| 801 | [David Ponce Vargas](https://github.com/david-ponc) <sub>&#64;david-ponc</sub> | **52** | 51 | <sub>Mexico</sub> |
-| 802 | [Valentin Perez](https://github.com/valentin7) <sub>&#64;valentin7</sub> | **52** | 47 | <sub>Brown University &#124; Cancun, Mexi…</sub> |
-| 803 | [Luis Lara](https://github.com/LuisLara28) <sub>&#64;LuisLara28</sub> | **52** | 36 | <sub>Mexico</sub> |
-| 804 | [Iván Álvarez Frías](https://github.com/ivanhoe) <sub>&#64;ivanhoe</sub> | **52** | 30 | <sub>Mexico</sub> |
-| 805 | [Oscar Estrada](https://github.com/OscarStrada) <sub>&#64;OscarStrada</sub> | **52** | 29 | <sub>Mexico</sub> |
-| 806 | [Kevin Grajeda](https://github.com/KevinGrajeda) <sub>&#64;KevinGrajeda</sub> | **52** | 18 | <sub>Mexico</sub> |
-| 807 | [A. Reyes](https://github.com/mmelkings) <sub>&#64;mmelkings</sub> | **52** | 17 | <sub>Monterrey, Mexico</sub> |
-| 808 | [Maria.Cruz](https://github.com/MariaCruzg) <sub>&#64;MariaCruzg</sub> | **52** | 16 | <sub>Mexico</sub> |
-| 809 | [FernuDev](https://github.com/FernuDev) <sub>&#64;FernuDev</sub> | **52** | 10 | <sub>Mexico</sub> |
-| 810 | [Kenny Cruz](https://github.com/jokenox) <sub>&#64;jokenox</sub> | **52** | 5 | <sub>Mexico City</sub> |
-| 811 | [Miguel Covarrubias](https://github.com/MiguelCovarrubiasdaiz) <sub>&#64;MiguelCovarrubiasdaiz</sub> | **52** | 0 | <sub>Guadalajara JAL</sub> |
+| 751 | [Venom24](https://github.com/venom-24) <sub>&#64;venom-24</sub> | **56** | 21 | <sub>Mexico</sub> |
+| 752 | [wozgeass](https://github.com/wozgeass) <sub>&#64;wozgeass</sub> | **56** | 20 | <sub>Mexico-Puebla</sub> |
+| 753 | [Angel M.](https://github.com/xBeastMode) <sub>&#64;xBeastMode</sub> | **56** | 12 | <sub>Mexico</sub> |
+| 754 | [Eli José Carrasquero](https://github.com/ielijose) <sub>&#64;ielijose</sub> | **56** | 0 | <sub>Mérida, Yucatán</sub> |
+| 755 | [Carlos Manuel Gonzalez](https://github.com/cmglezpdev) <sub>&#64;cmglezpdev</sub> | **55** | 118 | <sub>Mexico</sub> |
+| 756 | [Juan Carlos](https://github.com/juanjcsr) <sub>&#64;juanjcsr</sub> | **55** | 98 | <sub>Mexico</sub> |
+| 757 | [Mariana Ávalos Arce](https://github.com/the-other-mariana) <sub>&#64;the-other-mariana</sub> | **55** | 71 | <sub>Guadalajara, Mexico.</sub> |
+| 758 | [Alex Taberoa](https://github.com/taberoajorge) <sub>&#64;taberoajorge</sub> | **55** | 67 | <sub>CDMX, Mexico.</sub> |
+| 759 | [Emily &quot;Eddie&quot; Brockett](https://github.com/BrockBatBlue) <sub>&#64;BrockBatBlue</sub> | **55** | 59 | <sub>Mexico</sub> |
+| 760 | [Simon Frost](https://github.com/SimonHFrost) <sub>&#64;SimonHFrost</sub> | **55** | 51 | <sub>Mexico City</sub> |
+| 761 | [Mikhail Cruz Andrade](https://github.com/jailandrade) <sub>&#64;jailandrade</sub> | **55** | 48 | <sub>Web/Mexico</sub> |
+| 762 | [Luis Fernando Barrera](https://github.com/luisfernandobarrera) <sub>&#64;luisfernandobarrera</sub> | **55** | 33 | <sub>Mexico City, Mexico</sub> |
+| 763 | [Austin Michaud](https://github.com/foobar404) <sub>&#64;foobar404</sub> | **55** | 31 | <sub>Mexico City, Mexico</sub> |
+| 764 | [Christopher Pérez](https://github.com/chistoperez) <sub>&#64;chistoperez</sub> | **55** | 12 | <sub>Mexico</sub> |
+| 765 | [Addiel](https://github.com/addieljuarez) <sub>&#64;addieljuarez</sub> | **54** | 122 | <sub>Mexico City</sub> |
+| 766 | [Adan Palacios](https://github.com/AJPalacios) <sub>&#64;AJPalacios</sub> | **54** | 116 | <sub>mexico</sub> |
+| 767 | [David](https://github.com/xraylarac) <sub>&#64;xraylarac</sub> | **54** | 98 | <sub>Mexico</sub> |
+| 768 | [Alberto Romero](https://github.com/aromeronavia) <sub>&#64;aromeronavia</sub> | **54** | 78 | <sub>Mexico</sub> |
+| 769 | [Bryan Lundberg](https://github.com/bryanlundberg) <sub>&#64;bryanlundberg</sub> | **54** | 78 | <sub>México</sub> |
+| 770 | [Wako](https://github.com/4k1k0) <sub>&#64;4k1k0</sub> | **54** | 60 | <sub>Mexico City</sub> |
+| 771 | [Ferdinand](https://github.com/feraranas) <sub>&#64;feraranas</sub> | **54** | 58 | <sub>Mexico City</sub> |
+| 772 | [Bernardo Kuri](https://github.com/bkuri) <sub>&#64;bkuri</sub> | **54** | 51 | <sub>Mexico City</sub> |
+| 773 | [Juan Velez Ballesteros](https://github.com/jvelezb) <sub>&#64;jvelezb</sub> | **54** | 51 | <sub>Mexico City</sub> |
+| 774 | [Fernando Maldonado](https://github.com/Fmaldonado6) <sub>&#64;Fmaldonado6</sub> | **54** | 45 | <sub>Nuevo Leon, Mexico</sub> |
+| 775 | [Isaac Serrano](https://github.com/isaacsa51) <sub>&#64;isaacsa51</sub> | **54** | 41 | <sub>Sinaloa. México</sub> |
+| 776 | [Odon ML](https://github.com/odonML) <sub>&#64;odonML</sub> | **54** | 41 | <sub>Mexico</sub> |
+| 777 | [Negro Bolche](https://github.com/NegroBolchevique) <sub>&#64;NegroBolchevique</sub> | **54** | 40 | <sub>Mexico</sub> |
+| 778 | [Miguel Torres](https://github.com/datormx) <sub>&#64;datormx</sub> | **54** | 28 | <sub>Mexico</sub> |
+| 779 | [LaloTGx](https://github.com/LaloTGx) <sub>&#64;LaloTGx</sub> | **54** | 8 | <sub>Mexico</sub> |
+| 780 | [Benito Serna](https://github.com/bhserna) <sub>&#64;bhserna</sub> | **54** | 0 | <sub>Monterrey, Nuevo León</sub> |
+| 781 | [Víctor Altamirano](https://github.com/altaga) <sub>&#64;altaga</sub> | **53** | 219 | <sub>Mexico, CDMX</sub> |
+| 782 | [Fernando Dorantes](https://github.com/fdorantesm) <sub>&#64;fdorantesm</sub> | **53** | 186 | <sub>Mexico City</sub> |
+| 783 | [Omar Aguirre](https://github.com/omero) <sub>&#64;omero</sub> | **53** | 135 | <sub>Mexico , Monterrey</sub> |
+| 784 | [frenchy77](https://github.com/VictorBatta) <sub>&#64;VictorBatta</sub> | **53** | 109 | <sub>Mexico</sub> |
+| 785 | [Betobaz](https://github.com/betobaz) <sub>&#64;betobaz</sub> | **53** | 82 | <sub>Veracruz, Mexico</sub> |
+| 786 | [Kyle S Passarelli](https://github.com/kpassapk) <sub>&#64;kpassapk</sub> | **53** | 75 | <sub>Mexico City</sub> |
+| 787 | [Jorge Fco.™](https://github.com/jorge-fco) <sub>&#64;jorge-fco</sub> | **53** | 70 | <sub>Guadalajara, Mexico City.</sub> |
+| 788 | [Enrique Espinoza Salas](https://github.com/terry1921) <sub>&#64;terry1921</sub> | **53** | 52 | <sub>Queretaro, Mexico</sub> |
+| 789 | [Luis Zubia](https://github.com/luigirazum) <sub>&#64;luigirazum</sub> | **53** | 51 | <sub>Mexico</sub> |
+| 790 | [Alex Fish](https://github.com/Hykudoru) <sub>&#64;Hykudoru</sub> | **53** | 32 | <sub>Mexico</sub> |
+| 791 | [Rubén Santa Anna](https://github.com/geekfactory) <sub>&#64;geekfactory</sub> | **53** | 30 | <sub>CDMX, México</sub> |
+| 792 | [Gustavo Perez](https://github.com/gdpp) <sub>&#64;gdpp</sub> | **53** | 25 | <sub>Guadalajara, Jalisco, Mexico</sub> |
+| 793 | [Marte Baquerizo](https://github.com/martemorfosis) <sub>&#64;martemorfosis</sub> | **53** | 25 | <sub>Mexico</sub> |
+| 794 | [Adrian Castillo](https://github.com/rodacato) <sub>&#64;rodacato</sub> | **53** | 23 | <sub>Colima, Mexico</sub> |
+| 795 | [Greg Hernandez](https://github.com/GregHdezQroMx) <sub>&#64;GregHdezQroMx</sub> | **53** | 18 | <sub>Mexico</sub> |
+| 796 | [Cody Marx Bailey](https://github.com/superphly) <sub>&#64;superphly</sub> | **53** | 17 | <sub>Mexico City, Mexico</sub> |
+| 797 | [Pablo R](https://github.com/pablorm296) <sub>&#64;pablorm296</sub> | **53** | 11 | <sub>Mexico City</sub> |
+| 798 | [Gustavo Gómez Macías (Goz)](https://github.com/codewithgoz) <sub>&#64;codewithgoz</sub> | **53** | 8 | <sub>Mexico DF.</sub> |
+| 799 | [David Austria](https://github.com/davidaustria) <sub>&#64;davidaustria</sub> | **53** | 7 | <sub>Mexico</sub> |
+| 800 | [Angela Cuahutle](https://github.com/angelacuahutle) <sub>&#64;angelacuahutle</sub> | **52** | 78 | <sub>Mexico City, MEXICO</sub> |
+| 801 | [Gabriel Rendon](https://github.com/gabrielyea) <sub>&#64;gabrielyea</sub> | **52** | 74 | <sub>Mexico</sub> |
+| 802 | [David Ponce Vargas](https://github.com/david-ponc) <sub>&#64;david-ponc</sub> | **52** | 51 | <sub>Mexico</sub> |
+| 803 | [Valentin Perez](https://github.com/valentin7) <sub>&#64;valentin7</sub> | **52** | 47 | <sub>Brown University &#124; Cancun, Mexi…</sub> |
+| 804 | [Luis Lara](https://github.com/LuisLara28) <sub>&#64;LuisLara28</sub> | **52** | 36 | <sub>Mexico</sub> |
+| 805 | [Iván Álvarez Frías](https://github.com/ivanhoe) <sub>&#64;ivanhoe</sub> | **52** | 30 | <sub>Mexico</sub> |
+| 806 | [Oscar Estrada](https://github.com/OscarStrada) <sub>&#64;OscarStrada</sub> | **52** | 29 | <sub>Mexico</sub> |
+| 807 | [Kevin Grajeda](https://github.com/KevinGrajeda) <sub>&#64;KevinGrajeda</sub> | **52** | 18 | <sub>Mexico</sub> |
+| 808 | [A. Reyes](https://github.com/mmelkings) <sub>&#64;mmelkings</sub> | **52** | 17 | <sub>Monterrey, Mexico</sub> |
+| 809 | [Maria.Cruz](https://github.com/MariaCruzg) <sub>&#64;MariaCruzg</sub> | **52** | 16 | <sub>Mexico</sub> |
+| 810 | [FernuDev](https://github.com/FernuDev) <sub>&#64;FernuDev</sub> | **52** | 10 | <sub>Mexico</sub> |
+| 811 | [Kenny Cruz](https://github.com/jokenox) <sub>&#64;jokenox</sub> | **52** | 5 | <sub>Mexico City</sub> |
 | 812 | [Alberto Ferrer](https://github.com/bet0x) <sub>&#64;bet0x</sub> | **51** | 515 | <sub>Mexico</sub> |
 | 813 | [Jorge Díaz](https://github.com/jdiazmx) <sub>&#64;jdiazmx</sub> | **51** | 283 | <sub>México</sub> |
 | 814 | [Alan Badillo Salas](https://github.com/dragonnomada) <sub>&#64;dragonnomada</sub> | **51** | 135 | <sub>Mexico City</sub> |

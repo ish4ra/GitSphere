@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1094,27 +1094,27 @@
 | 452 | [Paulius Danėnas](https://github.com/paudan) <sub>&#64;paudan</sub> | **20** | 0 | <sub>Kaunas</sub> |
 | 453 | [Mykolas Peteraitis](https://github.com/PonasKovas) <sub>&#64;PonasKovas</sub> | **20** | 0 | <sub>Kaunas</sub> |
 | 454 | [Anton Zakharenka](https://github.com/Zaharenko) <sub>&#64;Zaharenko</sub> | **19** | 56 | <sub>Vilnius, Lithuania</sub> |
-| 455 | [Simonas Sankauskas](https://github.com/simonas-dev) <sub>&#64;simonas-dev</sub> | **19** | 42 | <sub>Vilnius, Lithuania</sub> |
-| 456 | [Kornelijus](https://github.com/Kornelijus) <sub>&#64;Kornelijus</sub> | **19** | 32 | <sub>Vilnius, Lithuania 🇱🇹 🇪🇺</sub> |
-| 457 | [Ruta Jakute](https://github.com/rutaio) <sub>&#64;rutaio</sub> | **19** | 30 | <sub>Vilnius, Lithuania</sub> |
-| 458 | [Mantas](https://github.com/xHeptc) <sub>&#64;xHeptc</sub> | **19** | 30 | <sub>Lithuania</sub> |
-| 459 | [Darau, Blė](https://github.com/darauble) <sub>&#64;darauble</sub> | **19** | 28 | <sub>Lithuania</sub> |
-| 460 | [Anton Pocius](https://github.com/nolequen) <sub>&#64;nolequen</sub> | **19** | 25 | <sub>Klaipeda, Lithuania</sub> |
-| 461 | [Daniel Grek Sanchez Castellanos](https://github.com/dasaco) <sub>&#64;dasaco</sub> | **19** | 22 | <sub>Vilnius, Lithuania</sub> |
-| 462 | [Laurynas Liutkus](https://github.com/laurynasl) <sub>&#64;laurynasl</sub> | **19** | 20 | <sub>Vilnius, Lithuania</sub> |
-| 463 | [Marijus Ravickas](https://github.com/marijus-ravickas) <sub>&#64;marijus-ravickas</sub> | **19** | 18 | <sub>Vilnius, Lithuania</sub> |
-| 464 | [Erlandas Barauskas](https://github.com/Erlandys) <sub>&#64;Erlandys</sub> | **19** | 15 | <sub>Lithuania</sub> |
-| 465 | [Rimvydas Kanapka](https://github.com/rkanapka) <sub>&#64;rkanapka</sub> | **19** | 14 | <sub>Lithuania</sub> |
-| 466 | [Andrius Velykis](https://github.com/andriusvelykis) <sub>&#64;andriusvelykis</sub> | **19** | 13 | <sub>Kaunas, Lithuania</sub> |
-| 467 | [Nikita Patrikejev](https://github.com/cheloveq) <sub>&#64;cheloveq</sub> | **19** | 13 | <sub>Vilnius, Lithuania</sub> |
-| 468 | [Ugnė Pacevičiūtė](https://github.com/buuugne) <sub>&#64;buuugne</sub> | **19** | 6 | <sub>Lithuania</sub> |
-| 469 | [Martynas Puronas](https://github.com/MarPur) <sub>&#64;MarPur</sub> | **19** | 6 | <sub>Vilnius, Lithuania</sub> |
-| 470 | [Simonas Jončys](https://github.com/joncys) <sub>&#64;joncys</sub> | **19** | 3 | <sub>Vilnius, Lithuania</sub> |
-| 471 | [Adim](https://github.com/adim-att) <sub>&#64;adim-att</sub> | **19** | 0 | <sub>Kaunas, Lithuania</sub> |
-| 472 | [nedas](https://github.com/frontned) <sub>&#64;frontned</sub> | **19** | 0 | <sub>Lithuania</sub> |
-| 473 | [Algimantas K.](https://github.com/Algiras) <sub>&#64;Algiras</sub> | **18** | 96 | <sub>Vilnius, Lithuania</sub> |
-| 474 | [Ruslan](https://github.com/unrealsolver) <sub>&#64;unrealsolver</sub> | **18** | 69 | <sub>Vilnius, Lithuania</sub> |
-| 475 | [Rifat](https://github.com/Rifat-Ahammed) <sub>&#64;Rifat-Ahammed</sub> | **18** | 49 | <sub>Lithuania</sub> |
+| 455 | [Kornelijus](https://github.com/Kornelijus) <sub>&#64;Kornelijus</sub> | **19** | 32 | <sub>Vilnius, Lithuania 🇱🇹 🇪🇺</sub> |
+| 456 | [Ruta Jakute](https://github.com/rutaio) <sub>&#64;rutaio</sub> | **19** | 30 | <sub>Vilnius, Lithuania</sub> |
+| 457 | [Mantas](https://github.com/xHeptc) <sub>&#64;xHeptc</sub> | **19** | 30 | <sub>Lithuania</sub> |
+| 458 | [Darau, Blė](https://github.com/darauble) <sub>&#64;darauble</sub> | **19** | 28 | <sub>Lithuania</sub> |
+| 459 | [Anton Pocius](https://github.com/nolequen) <sub>&#64;nolequen</sub> | **19** | 25 | <sub>Klaipeda, Lithuania</sub> |
+| 460 | [Daniel Grek Sanchez Castellanos](https://github.com/dasaco) <sub>&#64;dasaco</sub> | **19** | 22 | <sub>Vilnius, Lithuania</sub> |
+| 461 | [Laurynas Liutkus](https://github.com/laurynasl) <sub>&#64;laurynasl</sub> | **19** | 20 | <sub>Vilnius, Lithuania</sub> |
+| 462 | [Marijus Ravickas](https://github.com/marijus-ravickas) <sub>&#64;marijus-ravickas</sub> | **19** | 18 | <sub>Vilnius, Lithuania</sub> |
+| 463 | [Erlandas Barauskas](https://github.com/Erlandys) <sub>&#64;Erlandys</sub> | **19** | 15 | <sub>Lithuania</sub> |
+| 464 | [Rimvydas Kanapka](https://github.com/rkanapka) <sub>&#64;rkanapka</sub> | **19** | 14 | <sub>Lithuania</sub> |
+| 465 | [Andrius Velykis](https://github.com/andriusvelykis) <sub>&#64;andriusvelykis</sub> | **19** | 13 | <sub>Kaunas, Lithuania</sub> |
+| 466 | [Nikita Patrikejev](https://github.com/cheloveq) <sub>&#64;cheloveq</sub> | **19** | 13 | <sub>Vilnius, Lithuania</sub> |
+| 467 | [Ugnė Pacevičiūtė](https://github.com/buuugne) <sub>&#64;buuugne</sub> | **19** | 6 | <sub>Lithuania</sub> |
+| 468 | [Martynas Puronas](https://github.com/MarPur) <sub>&#64;MarPur</sub> | **19** | 6 | <sub>Vilnius, Lithuania</sub> |
+| 469 | [Simonas Jončys](https://github.com/joncys) <sub>&#64;joncys</sub> | **19** | 3 | <sub>Vilnius, Lithuania</sub> |
+| 470 | [Adim](https://github.com/adim-att) <sub>&#64;adim-att</sub> | **19** | 0 | <sub>Kaunas, Lithuania</sub> |
+| 471 | [nedas](https://github.com/frontned) <sub>&#64;frontned</sub> | **19** | 0 | <sub>Lithuania</sub> |
+| 472 | [Algimantas K.](https://github.com/Algiras) <sub>&#64;Algiras</sub> | **18** | 96 | <sub>Vilnius, Lithuania</sub> |
+| 473 | [Ruslan](https://github.com/unrealsolver) <sub>&#64;unrealsolver</sub> | **18** | 69 | <sub>Vilnius, Lithuania</sub> |
+| 474 | [Rifat](https://github.com/Rifat-Ahammed) <sub>&#64;Rifat-Ahammed</sub> | **18** | 49 | <sub>Lithuania</sub> |
+| 475 | [Simonas Sankauskas](https://github.com/simonas-dev) <sub>&#64;simonas-dev</sub> | **18** | 42 | <sub>Vilnius, Lithuania</sub> |
 | 476 | [Skaidrius](https://github.com/Skaidrius) <sub>&#64;Skaidrius</sub> | **18** | 31 | <sub>Vilnius, Lithuania</sub> |
 | 477 | [Andrius Laukavičius](https://github.com/oerp-odoo) <sub>&#64;oerp-odoo</sub> | **18** | 30 | <sub>Lithuania</sub> |
 | 478 | [Paulius Maruška](https://github.com/Paulius-Maruska) <sub>&#64;Paulius-Maruska</sub> | **18** | 26 | <sub>Vilnius, Lithuania</sub> |

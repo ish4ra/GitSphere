@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Doberto555"><img src="https://avatars.githubusercontent.com/u/235633378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doberto555"><b>DOBERTO MRLIT DEV</b></a><br><sub>&#64;Doberto555 · 54 followers</sub></td>
-<td align="right"><b>1,024</b></td>
-<td align="right">983</td>
-<td align="right">14</td>
+<td align="right"><b>1,074</b></td>
+<td align="right">1,024</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/cimyrichardson"><img src="https://avatars.githubusercontent.com/u/150982607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cimyrichardson"><b>Richardson Cliford cimy</b></a><br><sub>&#64;cimyrichardson · 6 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">104</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/EdManDev"><img src="https://avatars.githubusercontent.com/u/29899463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdManDev"><b>EdManDev</b></a><br><sub>&#64;EdManDev · 44 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">107</td>
@@ -394,21 +403,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/louidorjp"><img src="https://avatars.githubusercontent.com/u/56307966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louidorjp"><b>Jean-Paul Louidor</b></a><br><sub>&#64;louidorjp · 5 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">75</td>
 <td align="right">27</td>
 <td align="right">17</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/cimyrichardson"><img src="https://avatars.githubusercontent.com/u/150982607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cimyrichardson"><b>Richardson Cliford cimy</b></a><br><sub>&#64;cimyrichardson · 6 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">94</td>
-<td align="right">2</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1100,7 +1100,7 @@
 | 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **42** | #15 |
 | 8 | [Beaudry Jean Sauvenel](https://github.com/jsbeaudry) <sub>&#64;jsbeaudry</sub> | **34** | #29 |
 | 9 | [Bendy SERVILUS](https://github.com/bendy2509) <sub>&#64;bendy2509</sub> | **32** | #20 |
-| 10 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **27** | #42 |
+| 10 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **27** | #43 |
 
 </details>
 
@@ -1110,7 +1110,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jean Emmanuel Cadet](https://github.com/jecode93) <sub>&#64;jecode93</sub> | **201** | #8 |
-| 🥈 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **17** | #42 |
+| 🥈 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **17** | #43 |
 | 🥉 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **12** | #4 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **10** | #1 |
 | 5 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #87 |
@@ -1139,7 +1139,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 482 of 773 discovered developers (291 awaiting measurement).
+- **Measured:** 485 of 773 discovered developers (288 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 60 of 92 in round 1.

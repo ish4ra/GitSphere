@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/syibrahima31"><img src="https://avatars.githubusercontent.com/u/57324028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syibrahima31"><b>Ibrahima SY</b></a><br><sub>&#64;syibrahima31</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">64</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -248,24 +248,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">65</td>
-<td><sub>Thies, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">69</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">9</td>
 <td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">65</td>
+<td><sub>Thies, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/lodjim"><img src="https://avatars.githubusercontent.com/u/60322462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lodjim"><b>Djim Momar Lo</b></a><br><sub>&#64;lodjim</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><sub>senegal</sub></td>
 </tr>
 <tr>
@@ -1670,7 +1670,7 @@
 | Dakar Senegal | 25 | ▌ | #72 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
 | Dakar - Senegal | 18 | ▍ | #18 <a href="https://github.com/ridwanediallo">&#64;ridwanediallo</a> |
 | Dakar-Senegal | 14 | ▎ | #198 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
-| Thies | 13 | ▎ | #33 <a href="https://github.com/Gblack98">&#64;Gblack98</a> |
+| Thies | 13 | ▎ | #35 <a href="https://github.com/Gblack98">&#64;Gblack98</a> |
 | Senegal Dakar | 7 | ▏ | #80 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
 | Mbour | 7 | ▏ | #110 <a href="https://github.com/ndams55">&#64;ndams55</a> |
 | Saint-Louis | 5 | ▏ | #132 <a href="https://github.com/DiopBabacarEdu">&#64;DiopBabacarEdu</a> |

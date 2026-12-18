@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai</sub></td>
-<td align="right"><b>6,837</b></td>
+<td align="right"><b>6,836</b></td>
 <td align="right">109</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/sudarshan-koirala"><img src="https://avatars.githubusercontent.com/u/14214659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudarshan-koirala"><b>Sudarshan Koirala</b></a><br><sub>&#64;sudarshan-koirala</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">126</td>
-<td><sub>Espoo, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raine"><b>Raine Virta</b></a><br><sub>&#64;raine</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">281</td>
 <td><sub>Helsinki, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/sudarshan-koirala"><img src="https://avatars.githubusercontent.com/u/14214659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudarshan-koirala"><b>Sudarshan Koirala</b></a><br><sub>&#64;sudarshan-koirala</sub></td>
+<td align="right"><b>365</b></td>
+<td align="right">126</td>
+<td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

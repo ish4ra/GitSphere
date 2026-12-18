@@ -44,20 +44,20 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/Matela-cyber"><img src="https://avatars.githubusercontent.com/u/143181642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matela-cyber"><b>Vicent Matela</b></a><br><sub>&#64;Matela-cyber · 1 followers</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">327</td>
+<td align="right">4</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/LNkholise"><img src="https://avatars.githubusercontent.com/u/98850226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LNkholise"><b>Leonard Nkholise</b></a><br><sub>&#64;LNkholise · 8 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">328</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/Matela-cyber"><img src="https://avatars.githubusercontent.com/u/143181642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matela-cyber"><b>Vicent Matela</b></a><br><sub>&#64;Matela-cyber · 1 followers</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">316</td>
-<td align="right">1</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha · 211 followers</sub></td>
+<td><a href="https://github.com/LomNtetha"><img src="https://avatars.githubusercontent.com/u/67831973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LomNtetha"><b>Lumkile Ntetha</b></a><br><sub>&#64;LomNtetha · 212 followers</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">211</td>
 <td align="right">0</td>
@@ -1085,7 +1085,7 @@
 | 🥇 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **25** | #19 |
 | 🥈 | [Tshaka Lekholoane](https://github.com/tshakalekholoane) <sub>&#64;tshakalekholoane</sub> | **21** | #21 |
 | 🥉 | [Lereko Seholoholo](https://github.com/reitumetseseholoholo-svg) <sub>&#64;reitumetseseholoholo-svg</sub> | **4** | #5 |
-| 4 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | #4 |
+| 4 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | #3 |
 | 5 | [Rethabile Mabaso](https://github.com/rethabile-mabaso) <sub>&#64;rethabile-mabaso</sub> | **1** | #49 |
 | 6 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | #67 |
 | 7 | [Hlompho](https://github.com/AtomLaw) <sub>&#64;AtomLaw</sub> | **1** | #103 |
@@ -1116,7 +1116,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 471 of 567 discovered developers (96 awaiting measurement).
+- **Measured:** 473 of 567 discovered developers (94 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

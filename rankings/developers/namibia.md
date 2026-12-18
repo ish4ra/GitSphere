@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">23</td>
+<td><sub>Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/RaoulBock"><img src="https://avatars.githubusercontent.com/u/52930905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaoulBock"><b>RAOUL BOCK</b></a><br><sub>&#64;RaoulBock</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">23</td>
 <td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">22</td>
-<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

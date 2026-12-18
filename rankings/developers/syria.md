@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Abdulaziz5h"><img src="https://avatars.githubusercontent.com/u/48730605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulaziz5h"><b>Abdulaziz Shahrour</b></a><br><sub>&#64;Abdulaziz5h</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">19</td>
 <td><sub>Syria, Aleppo</sub></td>
 </tr>
@@ -1149,9 +1149,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 501 | [Zein Alabdeen Ghrra](https://github.com/zeinghra) <sub>&#64;zeinghra</sub> | **5** | 26 | <sub>Lattakia Syria</sub> |
-| 502 | [Ibrahim Ibrahim](https://github.com/IbrahimIbrahim2001) <sub>&#64;IbrahimIbrahim2001</sub> | **5** | 25 | <sub>Latakia, Syria</sub> |
-| 503 | [AhmadAlabed](https://github.com/AhmadAlabed) <sub>&#64;AhmadAlabed</sub> | **5** | 24 | <sub>Syria</sub> |
-| 504 | [Ahmed GH](https://github.com/GH-ZX) <sub>&#64;GH-ZX</sub> | **5** | 23 | <sub>Syria</sub> |
+| 502 | [Ahmed GH](https://github.com/GH-ZX) <sub>&#64;GH-ZX</sub> | **5** | 25 | <sub>Syria</sub> |
+| 503 | [Ibrahim Ibrahim](https://github.com/IbrahimIbrahim2001) <sub>&#64;IbrahimIbrahim2001</sub> | **5** | 25 | <sub>Latakia, Syria</sub> |
+| 504 | [AhmadAlabed](https://github.com/AhmadAlabed) <sub>&#64;AhmadAlabed</sub> | **5** | 24 | <sub>Syria</sub> |
 | 505 | [Bit](https://github.com/bit-01) <sub>&#64;bit-01</sub> | **5** | 22 | <sub>Syria</sub> |
 | 506 | [Hamid Alhaj](https://github.com/hamidAlhaj) <sub>&#64;hamidAlhaj</sub> | **5** | 22 | <sub>Syria</sub> |
 | 507 | [Bakr Mslmani](https://github.com/bakrms) <sub>&#64;bakrms</sub> | **5** | 20 | <sub>Damascus,Syria</sub> |

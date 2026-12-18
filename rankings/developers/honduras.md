@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1583,13 +1583,13 @@
 | 925 | [Jose Guillermo Avila Griffin](https://github.com/Slyther) <sub>&#64;Slyther</sub> | **1** | 26 | <sub>San Pedro Sula, Honduras</sub> |
 | 926 | [Daniel Mejia](https://github.com/jdmc-unah) <sub>&#64;jdmc-unah</sub> | **1** | 25 | <sub>Honduras</sub> |
 | 927 | [Katie Chiu](https://github.com/KatieChiu) <sub>&#64;KatieChiu</sub> | **1** | 25 | <sub>Honduras</sub> |
-| 928 | [LubiaG170](https://github.com/Lubia-web) <sub>&#64;Lubia-web</sub> | **1** | 25 | <sub>Honduras</sub> |
-| 929 | [Mario Pon](https://github.com/ryunosuke21) <sub>&#64;ryunosuke21</sub> | **1** | 25 | <sub>Honduras</sub> |
-| 930 | [Diego Rios](https://github.com/dandresrp) <sub>&#64;dandresrp</sub> | **1** | 24 | <sub>Honduras</sub> |
-| 931 | [DanielBrizuela](https://github.com/Danielbrizg) <sub>&#64;Danielbrizg</sub> | **1** | 24 | <sub>Honduras</sub> |
-| 932 | [Jeraldheo](https://github.com/Jeraldheo) <sub>&#64;Jeraldheo</sub> | **1** | 24 | <sub>San Pedro Sula, Honduras.</sub> |
-| 933 | [Jose Rubio](https://github.com/Jos467) <sub>&#64;Jos467</sub> | **1** | 24 | <sub>Santa Rosa de Copan, Copan, Hon…</sub> |
-| 934 | [Laurel Xiomara Cerrato Ramírez](https://github.com/laurelcerrato) <sub>&#64;laurelcerrato</sub> | **1** | 24 | <sub>Honduras</sub> |
+| 928 | [Laurel Xiomara Cerrato Ramírez](https://github.com/laurelcerrato) <sub>&#64;laurelcerrato</sub> | **1** | 25 | <sub>Honduras</sub> |
+| 929 | [LubiaG170](https://github.com/Lubia-web) <sub>&#64;Lubia-web</sub> | **1** | 25 | <sub>Honduras</sub> |
+| 930 | [Mario Pon](https://github.com/ryunosuke21) <sub>&#64;ryunosuke21</sub> | **1** | 25 | <sub>Honduras</sub> |
+| 931 | [Diego Rios](https://github.com/dandresrp) <sub>&#64;dandresrp</sub> | **1** | 24 | <sub>Honduras</sub> |
+| 932 | [DanielBrizuela](https://github.com/Danielbrizg) <sub>&#64;Danielbrizg</sub> | **1** | 24 | <sub>Honduras</sub> |
+| 933 | [Jeraldheo](https://github.com/Jeraldheo) <sub>&#64;Jeraldheo</sub> | **1** | 24 | <sub>San Pedro Sula, Honduras.</sub> |
+| 934 | [Jose Rubio](https://github.com/Jos467) <sub>&#64;Jos467</sub> | **1** | 24 | <sub>Santa Rosa de Copan, Copan, Hon…</sub> |
 | 935 | [Ricardo Reyes](https://github.com/rich23rl) <sub>&#64;rich23rl</sub> | **1** | 23 | <sub>Tegucigalpa, Honduras</sub> |
 | 936 | [Walter Sandoval](https://github.com/walteersandoval) <sub>&#64;walteersandoval</sub> | **1** | 23 | <sub>Choluteca Honduras</sub> |
 | 937 | [alexander cardona](https://github.com/xanleard) <sub>&#64;xanleard</sub> | **1** | 23 | <sub>honduras</sub> |

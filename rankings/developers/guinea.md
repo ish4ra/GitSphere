@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 531</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 225</sub></a> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 531</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 226</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Berrystatic"><img src="https://avatars.githubusercontent.com/u/258425046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berrystatic"><b>𝑧𝑦𝑛 🍓. ❛</b></a><br><sub>&#64;Berrystatic</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">1</td>
 <td><sub>At spawn or with my friends/bf (灬^&#95;&#95;^灬)</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,29 +228,29 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">5</td>
 <td><sub>kigali,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">57</td>
-<td><sub>Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">108</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">57</td>
+<td><sub>Kigali</sub></td>
+</tr>
+<tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Elie1Z"><img src="https://avatars.githubusercontent.com/u/103949227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elie1Z"><b>Elie Mugisha</b></a><br><sub>&#64;Elie1Z</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">36</td>
+<td align="right"><b>197</b></td>
+<td align="right">37</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
@@ -794,8 +794,8 @@
 | 160 | [MUGISHA Pascal](https://github.com/MUGISHA-Pascal) <sub>&#64;MUGISHA-Pascal</sub> | **62** | 32 | <sub>Kigali, Rwanda</sub> |
 | 161 | [Ivad Yves HABIMANA](https://github.com/Yvad60) <sub>&#64;Yvad60</sub> | **61** | 94 | <sub>Kigali, Rwanda</sub> |
 | 162 | [Major vargas](https://github.com/Uwihanganyeobed) <sub>&#64;Uwihanganyeobed</sub> | **60** | 148 | <sub>Rwanda</sub> |
-| 163 | [Ghis8](https://github.com/Ghis8) <sub>&#64;Ghis8</sub> | **60** | 77 | <sub>Rwanda</sub> |
-| 164 | [Blessed Madukoma](https://github.com/blessedmadukoma) <sub>&#64;blessedmadukoma</sub> | **59** | 81 | <sub>Kigali, Rwanda</sub> |
+| 163 | [Blessed Madukoma](https://github.com/blessedmadukoma) <sub>&#64;blessedmadukoma</sub> | **59** | 81 | <sub>Kigali, Rwanda</sub> |
+| 164 | [Ghis8](https://github.com/Ghis8) <sub>&#64;Ghis8</sub> | **59** | 77 | <sub>Rwanda</sub> |
 | 165 | [NSABIMANA Issa](https://github.com/mansurissa) <sub>&#64;mansurissa</sub> | **59** | 54 | <sub>Kigali, Rwanda</sub> |
 | 166 | [Innocent NDAHIMANA](https://github.com/Innocent259) <sub>&#64;Innocent259</sub> | **58** | 57 | <sub>Rwanda</sub> |
 | 167 | [UMUHIRE Heritier](https://github.com/muhireheir) <sub>&#64;muhireheir</sub> | **58** | 55 | <sub>Kigali,Rwanda</sub> |

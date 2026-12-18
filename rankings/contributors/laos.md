@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Billion101"><img src="https://avatars.githubusercontent.com/u/128774567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Billion101"><b>Billion101</b></a><br><sub>&#64;Billion101 · 4 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">104</td>
+<td align="right"><b>113</b></td>
+<td align="right">102</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -557,6 +557,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/rbeer789"><img src="https://avatars.githubusercontent.com/u/194602558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbeer789"><b>VTBCREATIVE</b></a><br><sub>&#64;rbeer789 · 5 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">43</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/khamsyher"><img src="https://avatars.githubusercontent.com/u/114057321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khamsyher"><b>Khamsy</b></a><br><sub>&#64;khamsyher · 7 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">55</td>
@@ -565,20 +574,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/souvls"><img src="https://avatars.githubusercontent.com/u/107106046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souvls"><b>soulixai vilasit</b></a><br><sub>&#64;souvls · 7 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">60</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/rbeer789"><img src="https://avatars.githubusercontent.com/u/194602558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbeer789"><b>VTBCREATIVE</b></a><br><sub>&#64;rbeer789 · 5 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">38</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1137,7 +1137,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 471 of 696 discovered developers (225 awaiting measurement).
+- **Measured:** 473 of 696 discovered developers (223 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 60 of 112 in round 1.

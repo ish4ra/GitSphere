@@ -917,10 +917,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Abdijaliil9"><img src="https://avatars.githubusercontent.com/u/223908637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdijaliil9"><b>abdi jallil</b></a><br><sub>&#64;Abdijaliil9 · 2 followers</sub></td>
-<td align="right"><b>83</b></td>
+<td><a href="https://github.com/AbdiqadirAbdikrin"><img src="https://avatars.githubusercontent.com/u/211131450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdiqadirAbdikrin"><b>abdikadir abdikarin</b></a><br><sub>&#64;AbdiqadirAbdikrin · 7 followers</sub></td>
+<td align="right"><b>82</b></td>
 <td align="right">65</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [abdikadir abdikarin](https://github.com/AbdiqadirAbdikrin) <sub>&#64;AbdiqadirAbdikrin</sub> | **82** | 65 | 1 | 0 | 0 |
+| 101 | [abdi jallil](https://github.com/Abdijaliil9) <sub>&#64;Abdijaliil9</sub> | **80** | 64 | 0 | 0 | 0 |
 | 102 | [Elkenzi](https://github.com/moelkenzi) <sub>&#64;moelkenzi</sub> | **80** | 21 | 8 | 1 | 4 |
 | 103 | [Said Abdisalam](https://github.com/Said-Abdi) <sub>&#64;Said-Abdi</sub> | **79** | 62 | 0 | 0 | 0 |
 | 104 | [Ali Omar Abdi](https://github.com/Ali-Key) <sub>&#64;Ali-Key</sub> | **79** | 60 | 15 | 0 | 0 |
@@ -1236,7 +1236,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 444 of 1,346 discovered developers (902 awaiting measurement).
+- **Measured:** 446 of 1,346 discovered developers (900 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 18 of 99 in round 1.

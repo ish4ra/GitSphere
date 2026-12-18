@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:00:46.505Z",
 "terms": {"count":115,"fingerprint":"115:624078a2"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Cameroon","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:23Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:46.505Z","stats":{"splits":30,"leaves":30,"pages":105}},
+"specIndex": 1,
+"active": {"term":"Cameroon","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T10:30:19.577Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":135,"pages":105,"accounts":4065},
-"updatedAt": "2026-11-22T22:00:46.505Z"
+"stats": {"requests":141,"pages":111,"accounts":4349},
+"updatedAt": "2026-12-18T10:30:19.577Z"
 }

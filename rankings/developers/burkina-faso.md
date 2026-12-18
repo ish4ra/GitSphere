@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">19</td>
+<td><sub>Koudougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/leaston"><img src="https://avatars.githubusercontent.com/u/26797738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leaston"><b>Nkuna Charles</b></a><br><sub>&#64;leaston</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">12</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">19</td>
-<td><sub>Koudougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1670,7 +1670,7 @@
 | Bobo-Dioulasso | 19 | ▍ | #147 <a href="https://github.com/SergeAlain96">&#64;SergeAlain96</a> |
 | Bobo Dioulasso | 12 | ▎ | #81 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
 | Ouagadougou Burkina Faso | 11 | ▎ | #83 <a href="https://github.com/Miracle-Zidouemba">&#64;Miracle-Zidouemba</a> |
-| Koudougou | 10 | ▏ | #19 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
+| Koudougou | 10 | ▏ | #18 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
 | Burkina-Faso | 7 | ▏ | #9 <a href="https://github.com/faso-dev">&#64;faso-dev</a> |
 | Ouagadougou (Burkina Faso) | 5 | ▏ | #1 <a href="https://github.com/Yonaba">&#64;Yonaba</a> |
 | Burkina Faso - Ouagadougou | 4 | ▏ | #12 <a href="https://github.com/bsrodrigue">&#64;bsrodrigue</a> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,054 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 55 of 115 in round 1.
+- **Location discovery:** term 58 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

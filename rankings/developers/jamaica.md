@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 283</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,21 +780,21 @@
 | 146 | [KG](https://github.com/hackerrithm) <sub>&#64;hackerrithm</sub> | **11** | 72 | <sub>Jamaica</sub> |
 | 147 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **11** | 59 | <sub>Jamaica</sub> |
 | 148 | [Raniel Brown](https://github.com/klasikcorp30) <sub>&#64;klasikcorp30</sub> | **11** | 53 | <sub>Kingston, Jamaica</sub> |
-| 149 | [Dennis Machel](https://github.com/dennismachel) <sub>&#64;dennismachel</sub> | **11** | 44 | <sub>Jamaica</sub> |
-| 150 | [RMWilson](https://github.com/Richardmwilson191) <sub>&#64;Richardmwilson191</sub> | **11** | 42 | <sub>Jamaica</sub> |
-| 151 | [Akinyele Thompson](https://github.com/akinyele) <sub>&#64;akinyele</sub> | **11** | 38 | <sub>Kinston, Jamaica</sub> |
-| 152 | [Anakai Richards](https://github.com/richtwin567) <sub>&#64;richtwin567</sub> | **11** | 37 | <sub>Jamaica</sub> |
-| 153 | [Sabrina Medwinter](https://github.com/kalecream) <sub>&#64;kalecream</sub> | **11** | 26 | <sub>Kingston, Jamaica</sub> |
-| 154 | [Chennel Williams](https://github.com/chenw-3) <sub>&#64;chenw-3</sub> | **11** | 19 | <sub>Kingston, Jamaica</sub> |
-| 155 | [Daniel Rook](https://github.com/Dev-Rook) <sub>&#64;Dev-Rook</sub> | **11** | 19 | <sub>Jamaica</sub> |
-| 156 | [SHELDON SMALL](https://github.com/sheldon-small) <sub>&#64;sheldon-small</sub> | **11** | 15 | <sub>Jamaica</sub> |
-| 157 | [Darryl Noakes](https://github.com/darrylnoakes) <sub>&#64;darrylnoakes</sub> | **11** | 8 | <sub>Mandeville, Manchester, Jamaica…</sub> |
-| 158 | [Dayton Outar](https://github.com/dayton-outar) <sub>&#64;dayton-outar</sub> | **11** | 7 | <sub>Jamaica</sub> |
-| 159 | [Angel Pinnock](https://github.com/AngelArtyz) <sub>&#64;AngelArtyz</sub> | **11** | 4 | <sub>Jamaica</sub> |
-| 160 | [Kemoy79](https://github.com/kemoy79) <sub>&#64;kemoy79</sub> | **11** | 4 | <sub>Jamaica</sub> |
-| 161 | [Duxon](https://github.com/Duxon900) <sub>&#64;Duxon900</sub> | **11** | 3 | <sub>Jamaica</sub> |
-| 162 | [Michael Clerk](https://github.com/mclerk) <sub>&#64;mclerk</sub> | **11** | 2 | <sub>Jamaica</sub> |
-| 163 | [learnTechFoundation](https://github.com/bertlandh) <sub>&#64;bertlandh</sub> | **10** | 61 | <sub>Jamaica</sub> |
+| 149 | [RMWilson](https://github.com/Richardmwilson191) <sub>&#64;Richardmwilson191</sub> | **11** | 42 | <sub>Jamaica</sub> |
+| 150 | [Akinyele Thompson](https://github.com/akinyele) <sub>&#64;akinyele</sub> | **11** | 38 | <sub>Kinston, Jamaica</sub> |
+| 151 | [Anakai Richards](https://github.com/richtwin567) <sub>&#64;richtwin567</sub> | **11** | 37 | <sub>Jamaica</sub> |
+| 152 | [Sabrina Medwinter](https://github.com/kalecream) <sub>&#64;kalecream</sub> | **11** | 26 | <sub>Kingston, Jamaica</sub> |
+| 153 | [Chennel Williams](https://github.com/chenw-3) <sub>&#64;chenw-3</sub> | **11** | 19 | <sub>Kingston, Jamaica</sub> |
+| 154 | [Daniel Rook](https://github.com/Dev-Rook) <sub>&#64;Dev-Rook</sub> | **11** | 19 | <sub>Jamaica</sub> |
+| 155 | [SHELDON SMALL](https://github.com/sheldon-small) <sub>&#64;sheldon-small</sub> | **11** | 15 | <sub>Jamaica</sub> |
+| 156 | [Darryl Noakes](https://github.com/darrylnoakes) <sub>&#64;darrylnoakes</sub> | **11** | 8 | <sub>Mandeville, Manchester, Jamaica…</sub> |
+| 157 | [Dayton Outar](https://github.com/dayton-outar) <sub>&#64;dayton-outar</sub> | **11** | 7 | <sub>Jamaica</sub> |
+| 158 | [Angel Pinnock](https://github.com/AngelArtyz) <sub>&#64;AngelArtyz</sub> | **11** | 4 | <sub>Jamaica</sub> |
+| 159 | [Kemoy79](https://github.com/kemoy79) <sub>&#64;kemoy79</sub> | **11** | 4 | <sub>Jamaica</sub> |
+| 160 | [Duxon](https://github.com/Duxon900) <sub>&#64;Duxon900</sub> | **11** | 3 | <sub>Jamaica</sub> |
+| 161 | [Michael Clerk](https://github.com/mclerk) <sub>&#64;mclerk</sub> | **11** | 2 | <sub>Jamaica</sub> |
+| 162 | [learnTechFoundation](https://github.com/bertlandh) <sub>&#64;bertlandh</sub> | **10** | 61 | <sub>Jamaica</sub> |
+| 163 | [Dennis Machel](https://github.com/dennismachel) <sub>&#64;dennismachel</sub> | **10** | 44 | <sub>Jamaica</sub> |
 | 164 | [Ricardo Gaynor](https://github.com/ricardogaynorgaynor) <sub>&#64;ricardogaynorgaynor</sub> | **10** | 44 | <sub>Kingston Jamaica</sub> |
 | 165 | [Denis Bell](https://github.com/denisdbell) <sub>&#64;denisdbell</sub> | **10** | 42 | <sub>Jamaica</sub> |
 | 166 | [VedangKevlani](https://github.com/VedangKevlani) <sub>&#64;VedangKevlani</sub> | **10** | 39 | <sub>Jamaica</sub> |
@@ -1670,11 +1670,11 @@
 | Kingston Jamaica | 20 | ▊ | #164 <a href="https://github.com/ricardogaynorgaynor">&#64;ricardogaynorgaynor</a> |
 | Montego Bay | 13 | ▌ | #28 <a href="https://github.com/rbramwell">&#64;rbramwell</a> |
 | Portmore | 8 | ▎ | #30 <a href="https://github.com/Tajcore">&#64;Tajcore</a> |
-| Mandeville | 5 | ▏ | #157 <a href="https://github.com/darrylnoakes">&#64;darrylnoakes</a> |
+| Mandeville | 5 | ▏ | #156 <a href="https://github.com/darrylnoakes">&#64;darrylnoakes</a> |
 | St. Catherine | 5 | ▏ | #281 <a href="https://github.com/Shane4368">&#64;Shane4368</a> |
 | Alps | 4 | ▏ | #6 <a href="https://github.com/profConradi">&#64;profConradi</a> |
 | Ocho Rios | 3 | ▏ | #105 <a href="https://github.com/Teino1978-Corp">&#64;Teino1978-Corp</a> |
-| Kinston | 3 | ▏ | #151 <a href="https://github.com/akinyele">&#64;akinyele</a> |
+| Kinston | 3 | ▏ | #150 <a href="https://github.com/akinyele">&#64;akinyele</a> |
 | Mandeville Jamaica | 3 | ▏ | #171 <a href="https://github.com/Daniija">&#64;Daniija</a> |
 | Spanish Town | 3 | ▏ | #551 <a href="https://github.com/tytyhensley">&#64;tytyhensley</a> |
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/Bawanthathilan"><img src="https://avatars.githubusercontent.com/u/38850236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bawanthathilan"><b>Bawantha Thilan</b></a><br><sub>&#64;Bawanthathilan</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">156</td>
+<td><sub>Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/chalaniS"><img src="https://avatars.githubusercontent.com/u/99180967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chalaniS"><b>Chalani Rajapaksha</b></a><br><sub>&#64;chalaniS</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">79</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/Bawanthathilan"><img src="https://avatars.githubusercontent.com/u/38850236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bawanthathilan"><b>Bawantha Thilan</b></a><br><sub>&#64;Bawanthathilan</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">156</td>
-<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">842</td>
+<td><sub>Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/lakinduakash"><img src="https://avatars.githubusercontent.com/u/12690013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakinduakash"><b>Lakindu Akash</b></a><br><sub>&#64;lakinduakash</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">115</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">842</td>
-<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

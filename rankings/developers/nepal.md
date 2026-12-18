@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -495,13 +495,13 @@
 <td align="right">68</td>
 <td><a href="https://github.com/Subash"><img src="https://avatars.githubusercontent.com/u/3478693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Subash"><b>Subash Pathak</b></a><br><sub>&#64;Subash</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/ashokpant"><img src="https://avatars.githubusercontent.com/u/1482925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashokpant"><b>Ashok Kumar Pant</b></a><br><sub>&#64;ashokpant</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">228</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/RashikaKarki"><img src="https://avatars.githubusercontent.com/u/41114269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RashikaKarki"><b>Rashika Karki</b></a><br><sub>&#64;RashikaKarki</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
@@ -849,10 +849,10 @@
 | 215 | [Madhav Sapkota](https://github.com/MadhavSapkota) <sub>&#64;MadhavSapkota</sub> | **90** | 138 | <sub>Kathmandu Nepal</sub> |
 | 216 | [Rabindra Joshi](https://github.com/therj) <sub>&#64;therj</sub> | **90** | 113 | <sub>Kathmandu, Nepal</sub> |
 | 217 | [Binamra Lamsal](https://github.com/binamralamsal) <sub>&#64;binamralamsal</sub> | **90** | 83 | <sub>Kathmandu, Nepal</sub> |
-| 218 | [Roshan Bajgain](https://github.com/roshan-bajgain) <sub>&#64;roshan-bajgain</sub> | **90** | 76 | <sub>Arjundhara jhapa,Nepal</sub> |
-| 219 | [anita](https://github.com/anita00001) <sub>&#64;anita00001</sub> | **90** | 59 | <sub>Nepal</sub> |
-| 220 | [AASISH POKHREL](https://github.com/AasishPokhrel) <sub>&#64;AasishPokhrel</sub> | **90** | 26 | <sub>BUTWAL,NEPAL</sub> |
-| 221 | [Sakshyam Baral](https://github.com/SakshL) <sub>&#64;SakshL</sub> | **90** | 19 | <sub>Nepal</sub> |
+| 218 | [anita](https://github.com/anita00001) <sub>&#64;anita00001</sub> | **90** | 59 | <sub>Nepal</sub> |
+| 219 | [AASISH POKHREL](https://github.com/AasishPokhrel) <sub>&#64;AasishPokhrel</sub> | **90** | 26 | <sub>BUTWAL,NEPAL</sub> |
+| 220 | [Sakshyam Baral](https://github.com/SakshL) <sub>&#64;SakshL</sub> | **90** | 19 | <sub>Nepal</sub> |
+| 221 | [Roshan Bajgain](https://github.com/roshan-bajgain) <sub>&#64;roshan-bajgain</sub> | **89** | 76 | <sub>Arjundhara jhapa,Nepal</sub> |
 | 222 | [Sumina Awa](https://github.com/awasumina) <sub>&#64;awasumina</sub> | **89** | 65 | <sub>Kavre, Nepal</sub> |
 | 223 | [NISHAN PRADHAN](https://github.com/Nishan-Pradhan06) <sub>&#64;Nishan-Pradhan06</sub> | **89** | 55 | <sub>Morang, Nepal</sub> |
 | 224 | [FirozSama](https://github.com/Firojpaudel) <sub>&#64;Firojpaudel</sub> | **88** | 67 | <sub>Kathmandu, Nepal</sub> |

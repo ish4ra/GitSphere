@@ -877,11 +877,11 @@
 | 243 | [Malísima](https://github.com/malisima) <sub>&#64;malisima</sub> | **0** | 12 | <sub>Andorra La Vella</sub> |
 | 244 | [SPCLOUD HOSTING](https://github.com/SPCL0UD) <sub>&#64;SPCL0UD</sub> | **0** | 12 | <sub>Andorra</sub> |
 | 245 | [DiegoValentini](https://github.com/diegovalentini) <sub>&#64;diegovalentini</sub> | **0** | 10 | <sub>Andorra</sub> |
-| 246 | [Lloyd Ganal](https://github.com/lloydganal) <sub>&#64;lloydganal</sub> | **0** | 10 | <sub>Andorra</sub> |
-| 247 | [M-Exley](https://github.com/M-Exley) <sub>&#64;M-Exley</sub> | **0** | 10 | <sub>Andorra</sub> |
-| 248 | [Nahuel](https://github.com/nahuel10pm) <sub>&#64;nahuel10pm</sub> | **0** | 10 | <sub>Andorra la Vella, Andorra</sub> |
-| 249 | [Charlio94](https://github.com/Charlio94) <sub>&#64;Charlio94</sub> | **0** | 9 | <sub>Andorra</sub> |
-| 250 | [Daniel Pinzón](https://github.com/Justdanielfloyd) <sub>&#64;Justdanielfloyd</sub> | **0** | 9 | <sub>Andorra La Vella</sub> |
+| 246 | [kenopk](https://github.com/kenopk) <sub>&#64;kenopk</sub> | **0** | 10 | <sub>Andorra</sub> |
+| 247 | [Lloyd Ganal](https://github.com/lloydganal) <sub>&#64;lloydganal</sub> | **0** | 10 | <sub>Andorra</sub> |
+| 248 | [M-Exley](https://github.com/M-Exley) <sub>&#64;M-Exley</sub> | **0** | 10 | <sub>Andorra</sub> |
+| 249 | [Nahuel](https://github.com/nahuel10pm) <sub>&#64;nahuel10pm</sub> | **0** | 10 | <sub>Andorra la Vella, Andorra</sub> |
+| 250 | [Charlio94](https://github.com/Charlio94) <sub>&#64;Charlio94</sub> | **0** | 9 | <sub>Andorra</sub> |
 
 </details>
 
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [kenopk](https://github.com/kenopk) <sub>&#64;kenopk</sub> | **0** | 9 | <sub>Andorra</sub> |
+| 251 | [Daniel Pinzón](https://github.com/Justdanielfloyd) <sub>&#64;Justdanielfloyd</sub> | **0** | 9 | <sub>Andorra La Vella</sub> |
 | 252 | [Nuria Homs Duró](https://github.com/nunuhoms) <sub>&#64;nunuhoms</sub> | **0** | 9 | <sub>Andorra</sub> |
 | 253 | [Sergio Sans](https://github.com/seavba) <sub>&#64;seavba</sub> | **0** | 9 | <sub>Andorra</sub> |
 | 254 | [Daniel A. Caballero](https://github.com/cordeliasguy) <sub>&#64;cordeliasguy</sub> | **0** | 8 | <sub>Sant Julia de Loria, Andorra</sub> |
