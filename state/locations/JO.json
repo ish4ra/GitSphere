@@ -6,9 +6,9 @@
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Jordan","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:31:36Z","2022-02-08T20:17:23Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:11.695Z","stats":{"splits":29,"leaves":27,"pages":97}},
+"active": {"term":"Jordan","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:31:36Z","2022-02-08T20:17:23Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:11.695Z","stats":{"splits":29,"leaves":27,"pages":103}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":97,"accounts":3713},
+"stats": {"requests":132,"pages":103,"accounts":4013},
 "updatedAt": "2026-11-23T03:03:11.695Z"
 }

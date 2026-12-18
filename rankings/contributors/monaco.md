@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MC.json">JSON</a>
 
 </div>
 
@@ -827,15 +827,6 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/KentinGuillemot"><img src="https://avatars.githubusercontent.com/u/145775190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentinGuillemot"><b>Kentin Guillemot</b></a><br><sub>&#64;KentinGuillemot · 7 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/ShreejitSen11"><img src="https://avatars.githubusercontent.com/u/251051647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShreejitSen11"><b>Shreejit Sen</b></a><br><sub>&#64;ShreejitSen11 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -844,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Vik-tec"><img src="https://avatars.githubusercontent.com/u/271997307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vik-tec"><b>Vik</b></a><br><sub>&#64;Vik-tec · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -853,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Electron-pas-libre"><img src="https://avatars.githubusercontent.com/u/242055950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Electron-pas-libre"><b>Electron-pas-libre</b></a><br><sub>&#64;Electron-pas-libre · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -862,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/YannLeCorse"><img src="https://avatars.githubusercontent.com/u/24908655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YannLeCorse"><b>Yann Dameron</b></a><br><sub>&#64;YannLeCorse · 3 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -871,7 +862,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/AliGera03"><img src="https://avatars.githubusercontent.com/u/252324213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliGera03"><b>Alpina</b></a><br><sub>&#64;AliGera03 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -880,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/igouidriss"><img src="https://avatars.githubusercontent.com/u/51753769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igouidriss"><b>Idris Igoulalene</b></a><br><sub>&#64;igouidriss · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -889,10 +880,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/plogseggy0"><img src="https://avatars.githubusercontent.com/u/279469899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plogseggy0"><b>Bella</b></a><br><sub>&#64;plogseggy0 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/KentinGuillemot"><img src="https://avatars.githubusercontent.com/u/145775190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentinGuillemot"><b>Kentin Guillemot</b></a><br><sub>&#64;KentinGuillemot · 7 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

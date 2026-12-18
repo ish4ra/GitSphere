@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../italy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../italy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 408</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,21 +130,21 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/flaviocopes"><img src="https://avatars.githubusercontent.com/u/11783388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flaviocopes"><b>Flavio Copes</b></a><br><sub>&#64;flaviocopes</sub></td>
-<td align="right"><b>2,462</b></td>
+<td align="right"><b>2,463</b></td>
 <td align="right">57</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/bocaletto-luca"><img src="https://avatars.githubusercontent.com/u/58043613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bocaletto-luca"><b>Bocaletto Luca</b></a><br><sub>&#64;bocaletto-luca</sub></td>
-<td align="right"><b>2,358</b></td>
+<td align="right"><b>2,360</b></td>
 <td align="right">291</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/cubiq"><img src="https://avatars.githubusercontent.com/u/427614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cubiq"><b>Matteo Spinelli</b></a><br><sub>&#64;cubiq</sub></td>
-<td align="right"><b>2,349</b></td>
+<td align="right"><b>2,347</b></td>
 <td align="right">50</td>
 <td><sub>Florence, Italy</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/FezVrasta"><img src="https://avatars.githubusercontent.com/u/5382443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FezVrasta"><b>Federico Zivolo</b></a><br><sub>&#64;FezVrasta</sub></td>
-<td align="right"><b>2,166</b></td>
+<td align="right"><b>2,167</b></td>
 <td align="right">332</td>
 <td><sub>Milano, Italy</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/lucaboca82"><img src="https://avatars.githubusercontent.com/u/215742493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucaboca82"><b>Luca ;)</b></a><br><sub>&#64;lucaboca82</sub></td>
-<td align="right"><b>1,822</b></td>
+<td align="right"><b>1,824</b></td>
 <td align="right">155</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -187,20 +187,20 @@
 <td align="right">24</td>
 <td><a href="https://github.com/Rinnegatamante"><img src="https://avatars.githubusercontent.com/u/9152710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinnegatamante"><b>Alessio Tosto</b></a><br><sub>&#64;Rinnegatamante</sub></td>
 <td align="right"><b>1,778</b></td>
-<td align="right">398</td>
+<td align="right">399</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/as-cii"><img src="https://avatars.githubusercontent.com/u/482957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/as-cii"><b>Antonio Scandurra</b></a><br><sub>&#64;as-cii</sub></td>
-<td align="right"><b>1,640</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">53</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/GeoSn0w"><img src="https://avatars.githubusercontent.com/u/15067741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeoSn0w"><b>GeoSn0w</b></a><br><sub>&#64;GeoSn0w</sub></td>
-<td align="right"><b>1,630</b></td>
+<td align="right"><b>1,631</b></td>
 <td align="right">172</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -235,21 +235,21 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Datalux"><img src="https://avatars.githubusercontent.com/u/26717218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Datalux"><b>Giuseppe Criscione</b></a><br><sub>&#64;Datalux</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,461</b></td>
 <td align="right">64</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennf93"><b>Renzo Franceschini</b></a><br><sub>&#64;rennf93</sub></td>
-<td align="right"><b>1,388</b></td>
+<td align="right"><b>1,387</b></td>
 <td align="right">137</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/antonioCoco"><img src="https://avatars.githubusercontent.com/u/19797064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonioCoco"><b>antonioCoco</b></a><br><sub>&#64;antonioCoco</sub></td>
-<td align="right"><b>1,380</b></td>
+<td align="right"><b>1,381</b></td>
 <td align="right">12</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/CONSTELLATED-NIGHT"><img src="https://avatars.githubusercontent.com/u/209848817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CONSTELLATED-NIGHT"><b>ㅤㅤrowanㅤcinderㅤany</b></a><br><sub>&#64;CONSTELLATED-NIGHT</sub></td>
-<td align="right"><b>1,253</b></td>
+<td align="right"><b>1,254</b></td>
 <td align="right">0</td>
 <td><sub>ㅤaround caves or near library, and sometimes ne…</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/lballabio"><img src="https://avatars.githubusercontent.com/u/170560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lballabio"><b>Luigi Ballabio</b></a><br><sub>&#64;lballabio</sub></td>
-<td align="right"><b>1,233</b></td>
+<td align="right"><b>1,232</b></td>
 <td align="right">16</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/HosseinJafari2001"><img src="https://avatars.githubusercontent.com/u/70998598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HosseinJafari2001"><b>Hossein jafari</b></a><br><sub>&#64;HosseinJafari2001</sub></td>
-<td align="right"><b>1,134</b></td>
+<td align="right"><b>1,133</b></td>
 <td align="right">8</td>
 <td><sub>Bologna, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/GyulyVGC"><img src="https://avatars.githubusercontent.com/u/100347457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GyulyVGC"><b>Giuliano Bellini</b></a><br><sub>&#64;GyulyVGC</sub></td>
-<td align="right"><b>1,123</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">53</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/vittorioPiotti"><img src="https://avatars.githubusercontent.com/u/108131700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vittorioPiotti"><b>vittorioPiotti</b></a><br><sub>&#64;vittorioPiotti</sub></td>
-<td align="right"><b>1,070</b></td>
+<td align="right"><b>1,071</b></td>
 <td align="right">23</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/silicia-apps"><img src="https://avatars.githubusercontent.com/u/39646929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silicia-apps"><b>Francesco Bozzotta</b></a><br><sub>&#64;silicia-apps</sub></td>
-<td align="right"><b>987</b></td>
-<td align="right">10</td>
-<td><sub>Italy</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/mmazzarolo"><img src="https://avatars.githubusercontent.com/u/9536354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmazzarolo"><b>Matteo Mazzarolo</b></a><br><sub>&#64;mmazzarolo</sub></td>
 <td align="right"><b>986</b></td>
 <td align="right">85</td>
 <td><sub>Italy (Padova)</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/silicia-apps"><img src="https://avatars.githubusercontent.com/u/39646929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silicia-apps"><b>Francesco Bozzotta</b></a><br><sub>&#64;silicia-apps</sub></td>
+<td align="right"><b>986</b></td>
+<td align="right">10</td>
+<td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -768,7 +768,7 @@
 | 134 | [Saajan Saini](https://github.com/saajann) <sub>&#64;saajann</sub> | **488** | 29 | <sub>Italy</sub> |
 | 135 | [Leonardo Montini](https://github.com/Balastrong) <sub>&#64;Balastrong</sub> | **487** | 127 | <sub>Italy</sub> |
 | 136 | [Sina Tavakoli](https://github.com/sntk-76) <sub>&#64;sntk-76</sub> | **476** | 19 | <sub>Padua, Veneto, Italy</sub> |
-| 137 | [Loreto Parisi](https://github.com/loretoparisi) <sub>&#64;loretoparisi</sub> | **474** | 745 | <sub>Italy, Bologna</sub> |
+| 137 | [Loreto Parisi](https://github.com/loretoparisi) <sub>&#64;loretoparisi</sub> | **473** | 745 | <sub>Italy, Bologna</sub> |
 | 138 | [Arturo Filastò](https://github.com/hellais) <sub>&#64;hellais</sub> | **473** | 206 | <sub>Rome, Italy</sub> |
 | 139 | [Dan](https://github.com/delivrance) <sub>&#64;delivrance</sub> | **473** | 5 | <sub>Italy</sub> |
 | 140 | [ADeltaX](https://github.com/ADeltaX) <sub>&#64;ADeltaX</sub> | **471** | 29 | <sub>Italy</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,966 attributed developers are tracked; the cutoff is 97 followers.
+- Organizations are excluded. 1,997 attributed developers are tracked; the cutoff is 97 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

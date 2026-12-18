@@ -6,9 +6,9 @@
 "terms": {"count":195,"fingerprint":"195:a27fcb05"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"France","kind":"users","queue":[{"metric":[48,53],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:28.154Z","stats":{"splits":25,"leaves":24,"pages":101}},
+"active": {"term":"France","kind":"users","queue":[{"metric":[48,53],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:28.154Z","stats":{"splits":25,"leaves":24,"pages":107}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":101,"accounts":4074},
+"stats": {"requests":132,"pages":107,"accounts":4374},
 "updatedAt": "2026-11-22T22:05:28.154Z"
 }

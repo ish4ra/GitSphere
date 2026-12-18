@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 285</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 291</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/axdjuraev"><img src="https://avatars.githubusercontent.com/u/108299402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axdjuraev"><b>axdjuraev</b></a><br><sub>&#64;axdjuraev</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">11</td>
-<td><sub>Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/bekov0004"><img src="https://avatars.githubusercontent.com/u/116736021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekov0004"><b>Bekov Anushevon</b></a><br><sub>&#64;bekov0004</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">52</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/azick7553"><img src="https://avatars.githubusercontent.com/u/42314636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azick7553"><b>Azizdzhon Muminov</b></a><br><sub>&#64;azick7553</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">49</td>
 <td><sub>Tajikistan, Dushanbe</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/axdjuraev"><img src="https://avatars.githubusercontent.com/u/108299402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axdjuraev"><b>axdjuraev</b></a><br><sub>&#64;axdjuraev</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">11</td>
+<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

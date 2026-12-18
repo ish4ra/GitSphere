@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 372</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/heinhtetzan"><img src="https://avatars.githubusercontent.com/u/55886970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzan"><b>Kendrick Dev</b></a><br><sub>&#64;heinhtetzan</sub></td>
-<td align="right"><b>1,912</b></td>
+<td align="right"><b>1,913</b></td>
 <td align="right">17</td>
 <td><sub>Bangkok</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukechilds"><b>Luke Childs</b></a><br><sub>&#64;lukechilds</sub></td>
-<td align="right"><b>1,818</b></td>
+<td align="right"><b>1,819</b></td>
 <td align="right">226</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ludo53"><img src="https://avatars.githubusercontent.com/u/97764715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludo53"><b>Ludo</b></a><br><sub>&#64;ludo53</sub></td>
-<td align="right"><b>1,473</b></td>
+<td align="right"><b>1,474</b></td>
 <td align="right">167</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
 <td align="right"><b>1,324</b></td>
-<td align="right">366</td>
+<td align="right">365</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/UncleEngineer"><img src="https://avatars.githubusercontent.com/u/9037936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleEngineer"><b>Uncle Engineer</b></a><br><sub>&#64;UncleEngineer</sub></td>
-<td align="right"><b>1,057</b></td>
+<td align="right"><b>1,056</b></td>
 <td align="right">284</td>
 <td><sub>Bangkok</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/up1"><b>Somkiat Puisungnoen</b></a><br><sub>&#64;up1</sub></td>
-<td align="right"><b>958</b></td>
-<td align="right">2,886</td>
+<td align="right"><b>957</b></td>
+<td align="right">2,887</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
-<td align="right"><b>947</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">434</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daviwil"><b>David Wilson</b></a><br><sub>&#64;daviwil</sub></td>
-<td align="right"><b>1,980</b></td>
+<td align="right"><b>1,981</b></td>
 <td align="right">149</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/lipis"><img src="https://avatars.githubusercontent.com/u/125676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lipis"><b>Lipis</b></a><br><sub>&#64;lipis</sub></td>
-<td align="right"><b>1,716</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">140</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis</sub></td>
 <td align="right"><b>950</b></td>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,889 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 1,924 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

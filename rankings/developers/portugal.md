@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/gdbinit"><img src="https://avatars.githubusercontent.com/u/859134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdbinit"><b>fG!</b></a><br><sub>&#64;gdbinit</sub></td>
-<td align="right"><b>1,711</b></td>
+<td align="right"><b>1,712</b></td>
 <td align="right">104</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guithepc"><b>Guilherme Pessoa</b></a><br><sub>&#64;guithepc</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,510</b></td>
 <td align="right">11</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/wbnns"><img src="https://avatars.githubusercontent.com/u/1130872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbnns"><b>Will Binns</b></a><br><sub>&#64;wbnns</sub></td>
-<td align="right"><b>1,218</b></td>
+<td align="right"><b>1,219</b></td>
 <td align="right">207</td>
 <td><sub>Azores, Portugal</sub></td>
 </tr>
@@ -207,23 +207,23 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/pedrouid"><img src="https://avatars.githubusercontent.com/u/10136079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrouid"><b>Pedro Gomes</b></a><br><sub>&#64;pedrouid</sub></td>
-<td align="right"><b>1,028</b></td>
+<td align="right"><b>1,029</b></td>
 <td align="right">253</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
-<td align="right"><b>1,026</b></td>
-<td align="right">53</td>
-<td><sub>Porto, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/elizabetdev"><img src="https://avatars.githubusercontent.com/u/2750668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elizabetdev"><b>Elizabet Oliveira</b></a><br><sub>&#64;elizabetdev</sub></td>
 <td align="right"><b>1,025</b></td>
 <td align="right">59</td>
 <td><sub>Lisbon, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
+<td align="right"><b>1,025</b></td>
+<td align="right">53</td>
+<td><sub>Porto, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">8</td>
 <td><sub>Miami Beach / Cascais, Portugal</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/marciofelicioo"><img src="https://avatars.githubusercontent.com/u/94942168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciofelicioo"><b>Márcio Felício</b></a><br><sub>&#64;marciofelicioo</sub></td>
-<td align="right"><b>939</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">16</td>
 <td><sub>🇵🇹 8900-335</sub></td>
 </tr>

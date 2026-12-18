@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 274</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 278</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -783,20 +783,20 @@
 | 149 | [Hamad M. Adhbiyah](https://github.com/Q8HMA-zz) <sub>&#64;Q8HMA-zz</sub> | **10** | 22 | <sub>KUWAIT</sub> |
 | 150 | [Ashfaq Patwari](https://github.com/ASHFAQPATWARI) <sub>&#64;ASHFAQPATWARI</sub> | **10** | 21 | <sub>Kuwait</sub> |
 | 151 | [Ahmad Mollaei](https://github.com/lonlydwolf) <sub>&#64;lonlydwolf</sub> | **10** | 21 | <sub>Kuwait</sub> |
-| 152 | [ABDULRAHMAN](https://github.com/abdulrhmankaizen) <sub>&#64;abdulrhmankaizen</sub> | **10** | 14 | <sub>Kuwait</sub> |
-| 153 | [Ahmed Elsman](https://github.com/Ahmed-Elsman) <sub>&#64;Ahmed-Elsman</sub> | **10** | 12 | <sub>Kuwait</sub> |
-| 154 | [Samuel](https://github.com/Samufds) <sub>&#64;Samufds</sub> | **10** | 7 | <sub>Kuwait</sub> |
-| 155 | [Bgb tru](https://github.com/Alburaq303) <sub>&#64;Alburaq303</sub> | **10** | 4 | <sub>Kuwait</sub> |
-| 156 | [Buaziz](https://github.com/buaziz) <sub>&#64;buaziz</sub> | **10** | 4 | <sub>Kuwait</sub> |
-| 157 | [Hala Q.](https://github.com/halaq) <sub>&#64;halaq</sub> | **10** | 3 | <sub>Kuwait</sub> |
-| 158 | [Ahmad Hegazy](https://github.com/AhmadHegazy) <sub>&#64;AhmadHegazy</sub> | **9** | 231 | <sub>Kuwait</sub> |
-| 159 | [Abanoub Ibrahim](https://github.com/AbanoubIbrahim98) <sub>&#64;AbanoubIbrahim98</sub> | **9** | 67 | <sub>Kuwait City</sub> |
-| 160 | [Tarek Chaalan](https://github.com/tarekchaalan) <sub>&#64;tarekchaalan</sub> | **9** | 32 | <sub>Kuwait</sub> |
-| 161 | [Abdulaziz Karam](https://github.com/wormadev) <sub>&#64;wormadev</sub> | **9** | 26 | <sub>Kuwait</sub> |
-| 162 | [Mohammad Alabdullah](https://github.com/malabdullah89) <sub>&#64;malabdullah89</sub> | **9** | 22 | <sub>Kuwait</sub> |
-| 163 | [Ahmed Mandour](https://github.com/ahmedmandur) <sub>&#64;ahmedmandur</sub> | **9** | 21 | <sub>Kuwait</sub> |
-| 164 | [Turxay](https://github.com/turxay) <sub>&#64;turxay</sub> | **9** | 18 | <sub>Kuwait</sub> |
-| 165 | [Muhannad A.Alhariri](https://github.com/muhannad-alhariri) <sub>&#64;muhannad-alhariri</sub> | **9** | 17 | <sub>Kuwait</sub> |
+| 152 | [Ahmed Elsman](https://github.com/Ahmed-Elsman) <sub>&#64;Ahmed-Elsman</sub> | **10** | 12 | <sub>Kuwait</sub> |
+| 153 | [Samuel](https://github.com/Samufds) <sub>&#64;Samufds</sub> | **10** | 7 | <sub>Kuwait</sub> |
+| 154 | [Bgb tru](https://github.com/Alburaq303) <sub>&#64;Alburaq303</sub> | **10** | 4 | <sub>Kuwait</sub> |
+| 155 | [Buaziz](https://github.com/buaziz) <sub>&#64;buaziz</sub> | **10** | 4 | <sub>Kuwait</sub> |
+| 156 | [Hala Q.](https://github.com/halaq) <sub>&#64;halaq</sub> | **10** | 3 | <sub>Kuwait</sub> |
+| 157 | [Ahmad Hegazy](https://github.com/AhmadHegazy) <sub>&#64;AhmadHegazy</sub> | **9** | 231 | <sub>Kuwait</sub> |
+| 158 | [Abanoub Ibrahim](https://github.com/AbanoubIbrahim98) <sub>&#64;AbanoubIbrahim98</sub> | **9** | 67 | <sub>Kuwait City</sub> |
+| 159 | [Tarek Chaalan](https://github.com/tarekchaalan) <sub>&#64;tarekchaalan</sub> | **9** | 32 | <sub>Kuwait</sub> |
+| 160 | [Abdulaziz Karam](https://github.com/wormadev) <sub>&#64;wormadev</sub> | **9** | 26 | <sub>Kuwait</sub> |
+| 161 | [Mohammad Alabdullah](https://github.com/malabdullah89) <sub>&#64;malabdullah89</sub> | **9** | 22 | <sub>Kuwait</sub> |
+| 162 | [Ahmed Mandour](https://github.com/ahmedmandur) <sub>&#64;ahmedmandur</sub> | **9** | 21 | <sub>Kuwait</sub> |
+| 163 | [Turxay](https://github.com/turxay) <sub>&#64;turxay</sub> | **9** | 18 | <sub>Kuwait</sub> |
+| 164 | [Muhannad A.Alhariri](https://github.com/muhannad-alhariri) <sub>&#64;muhannad-alhariri</sub> | **9** | 17 | <sub>Kuwait</sub> |
+| 165 | [ABDULRAHMAN](https://github.com/abdulrhmankaizen) <sub>&#64;abdulrhmankaizen</sub> | **9** | 14 | <sub>Kuwait</sub> |
 | 166 | [Tariq Alotaibi](https://github.com/Alotaibiuop) <sub>&#64;Alotaibiuop</sub> | **9** | 9 | <sub>Kuwait</sub> |
 | 167 | [Ammar Nassan Alhaj Ali](https://github.com/AmmarNassan) <sub>&#64;AmmarNassan</sub> | **9** | 7 | <sub>Kuwait</sub> |
 | 168 | [Abdulaziz Alenezi](https://github.com/Abdulziz92) <sub>&#64;Abdulziz92</sub> | **9** | 5 | <sub>Kuwait</sub> |
@@ -1679,7 +1679,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,427 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 3 of 32 in round 1.
+- **Location discovery:** term 6 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

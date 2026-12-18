@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 451</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;240k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;240k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/alexedwards"><img src="https://avatars.githubusercontent.com/u/228149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexedwards"><b>Alex Edwards</b></a><br><sub>&#64;alexedwards</sub></td>
-<td align="right"><b>2,021</b></td>
+<td align="right"><b>2,022</b></td>
 <td align="right">11</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/alexjc"><img src="https://avatars.githubusercontent.com/u/445208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexjc"><b>Alex J. Champandard</b></a><br><sub>&#64;alexjc</sub></td>
-<td align="right"><b>1,626</b></td>
+<td align="right"><b>1,624</b></td>
 <td align="right">24</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Tomato6966"><img src="https://avatars.githubusercontent.com/u/68145571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomato6966"><b>Chrissy8283 (aka Tomato6966)</b></a><br><sub>&#64;Tomato6966</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,235</b></td>
 <td align="right">120</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -825,9 +825,9 @@
 | 191 | [rfjakob](https://github.com/rfjakob) <sub>&#64;rfjakob</sub> | **229** | 62 | <sub>Vienna, Austria</sub> |
 | 192 | [Sergey Alexandrov](https://github.com/taketwo) <sub>&#64;taketwo</sub> | **229** | 52 | <sub>Vienna, Austria</sub> |
 | 193 | [Alexander Schuch](https://github.com/aschuch) <sub>&#64;aschuch</sub> | **226** | 19 | <sub>Vienna, Austria</sub> |
-| 194 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **224** | 102 | <sub>Vienna, Austria</sub> |
-| 195 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **224** | 39 | <sub>Austria</sub> |
-| 196 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **224** | 21 | <sub>Vienna</sub> |
+| 194 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **225** | 21 | <sub>Vienna</sub> |
+| 195 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **224** | 102 | <sub>Vienna, Austria</sub> |
+| 196 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **224** | 39 | <sub>Austria</sub> |
 | 197 | [Dave Cottlehuber](https://github.com/dch) <sub>&#64;dch</sub> | **223** | 109 | <sub>Vienna, Austria</sub> |
 | 198 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **222** | 98 | <sub>Austria, Vienna</sub> |
 | 199 | [Gregor Mitscha-Baude](https://github.com/mitschabaude) <sub>&#64;mitschabaude</sub> | **222** | 43 | <sub>Vienna, Austria</sub> |

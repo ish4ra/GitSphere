@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/RobinMalfait"><img src="https://avatars.githubusercontent.com/u/1834413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobinMalfait"><b>Robin Malfait</b></a><br><sub>&#64;RobinMalfait</sub></td>
-<td align="right"><b>2,215</b></td>
+<td align="right"><b>2,213</b></td>
 <td align="right">69</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/brendt"><img src="https://avatars.githubusercontent.com/u/6905297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendt"><b>Brent Roose</b></a><br><sub>&#64;brendt</sub></td>
-<td align="right"><b>2,073</b></td>
+<td align="right"><b>2,072</b></td>
 <td align="right">199</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/arthurvr"><img src="https://avatars.githubusercontent.com/u/6025224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurvr"><b>Arthur Verschaeve</b></a><br><sub>&#64;arthurvr</sub></td>
-<td align="right"><b>1,737</b></td>
+<td align="right"><b>1,739</b></td>
 <td align="right">179</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Yenthe666"><img src="https://avatars.githubusercontent.com/u/6352350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yenthe666"><b>Yenthe Van Ginneken</b></a><br><sub>&#64;Yenthe666</sub></td>
-<td align="right"><b>1,593</b></td>
+<td align="right"><b>1,595</b></td>
 <td align="right">24</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/glouppe"><img src="https://avatars.githubusercontent.com/u/477771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glouppe"><b>Gilles Louppe</b></a><br><sub>&#64;glouppe</sub></td>
-<td align="right"><b>1,250</b></td>
+<td align="right"><b>1,251</b></td>
 <td align="right">97</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/hazexone"><img src="https://avatars.githubusercontent.com/u/33762985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazexone"><b>Haze</b></a><br><sub>&#64;hazexone</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,187</b></td>
 <td align="right">4</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jestemAria"><img src="https://avatars.githubusercontent.com/u/52974021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestemAria"><b>Aria Radmehr</b></a><br><sub>&#64;jestemAria</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,089</b></td>
 <td align="right">23</td>
 <td><sub>Brussels</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/fpodoo"><img src="https://avatars.githubusercontent.com/u/6844179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fpodoo"><b>Fabien Pinckaers</b></a><br><sub>&#64;fpodoo</sub></td>
-<td align="right"><b>1,075</b></td>
+<td align="right"><b>1,076</b></td>
 <td align="right">8</td>
 <td><sub>Grand-Rosière, Belgium</sub></td>
 </tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/bramus"><img src="https://avatars.githubusercontent.com/u/213073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramus"><b>Bramus</b></a><br><sub>&#64;bramus</sub></td>
 <td align="right"><b>959</b></td>
-<td align="right">154</td>
+<td align="right">155</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>

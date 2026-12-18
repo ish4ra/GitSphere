@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;993 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;992 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jz222"><img src="https://avatars.githubusercontent.com/u/43854691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jz222"><b>Timo Zimmermann</b></a><br><sub>&#64;jz222</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">25</td>
 <td><sub>Monte-Carlo, Monaco</sub></td>
 </tr>

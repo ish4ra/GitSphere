@@ -6,9 +6,9 @@
 "terms": {"count":166,"fingerprint":"166:adb45f74"},
 "termIndex": 25,
 "specIndex": 0,
-"active": {"term":"Tbilisi","kind":"users","queue":[{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-16T18:12:12.901Z","stats":{"splits":17,"leaves":17,"pages":17}},
+"active": {"term":"Tbilisi","kind":"users","queue":[{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-16T18:12:12.901Z","stats":{"splits":20,"leaves":20,"pages":20}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":84,"pages":67,"accounts":88},
+"stats": {"requests":90,"pages":70,"accounts":151},
 "updatedAt": "2026-12-16T18:12:12.901Z"
 }

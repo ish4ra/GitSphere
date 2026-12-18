@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 292</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>

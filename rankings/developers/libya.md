@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 307</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1258,9 +1258,9 @@
 | 608 | [shimboo](https://github.com/shimboo) <sub>&#64;shimboo</sub> | **1** | 11 | <sub>Libya</sub> |
 | 609 | [moh-SBETA](https://github.com/moh-sbeta) <sub>&#64;moh-sbeta</sub> | **1** | 10 | <sub>Tripoli Libya</sub> |
 | 610 | [Ahmed Alghazali](https://github.com/ahmed-alghazali) <sub>&#64;ahmed-alghazali</sub> | **1** | 9 | <sub>Libya</sub> |
-| 611 | [Abdulwahhab O.Bukamar](https://github.com/w1ty) <sub>&#64;w1ty</sub> | **1** | 9 | <sub>Libya</sub> |
-| 612 | [abdullahalhmali](https://github.com/abdoalhmali) <sub>&#64;abdoalhmali</sub> | **1** | 8 | <sub>libya</sub> |
-| 613 | [Ali kablan](https://github.com/Ali-kablan) <sub>&#64;Ali-kablan</sub> | **1** | 8 | <sub>libya</sub> |
+| 611 | [Ali kablan](https://github.com/Ali-kablan) <sub>&#64;Ali-kablan</sub> | **1** | 9 | <sub>libya</sub> |
+| 612 | [Abdulwahhab O.Bukamar](https://github.com/w1ty) <sub>&#64;w1ty</sub> | **1** | 9 | <sub>Libya</sub> |
+| 613 | [abdullahalhmali](https://github.com/abdoalhmali) <sub>&#64;abdoalhmali</sub> | **1** | 8 | <sub>libya</sub> |
 | 614 | [Ali Fnier](https://github.com/AliFnieer) <sub>&#64;AliFnieer</sub> | **1** | 8 | <sub>Libya</sub> |
 | 615 | [Ahmed Ben Mansur](https://github.com/ixmnsr) <sub>&#64;ixmnsr</sub> | **1** | 8 | <sub>Libya, Tripoli</sub> |
 | 616 | [Mohammed Shokri](https://github.com/mhd9023) <sub>&#64;mhd9023</sub> | **1** | 8 | <sub>Misurata, Libya</sub> |

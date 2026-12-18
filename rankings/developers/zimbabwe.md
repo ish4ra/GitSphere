@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 294</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva</sub></td>
-<td align="right"><b>1,293</b></td>
+<td align="right"><b>1,295</b></td>
 <td align="right">39</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -791,14 +791,14 @@
 | 157 | [Bruce Migeri](https://github.com/bruce-mig) <sub>&#64;bruce-mig</sub> | **22** | 136 | <sub>Zimbabwe</sub> |
 | 158 | [Maqhawe Thabiso Ngwenya](https://github.com/Thabisomaqhawengwenya) <sub>&#64;Thabisomaqhawengwenya</sub> | **22** | 103 | <sub>Bulawayo,Zimbabwe</sub> |
 | 159 | [douglas nyabasa](https://github.com/DouglaNyabasa) <sub>&#64;DouglaNyabasa</sub> | **22** | 61 | <sub>Zimbabwe, Harare</sub> |
-| 160 | [TERRENCE CHUWE](https://github.com/PAPA-CHUWE) <sub>&#64;PAPA-CHUWE</sub> | **22** | 34 | <sub>HARARE,ZIMBABWE</sub> |
-| 161 | [Leslie Nyahwa](https://github.com/leslieongit) <sub>&#64;leslieongit</sub> | **22** | 28 | <sub>Harare, Zimbabwe</sub> |
-| 162 | [Loyd Tafireyi](https://github.com/Loydtafireyi) <sub>&#64;Loydtafireyi</sub> | **22** | 17 | <sub>Harare, Zimbabwe</sub> |
-| 163 | [Promise Kudzai Makufa](https://github.com/KudzaiMakufa) <sub>&#64;KudzaiMakufa</sub> | **21** | 58 | <sub>Harare ,Zimbabwe</sub> |
-| 164 | [Kudzai Prichard Matizirofa](https://github.com/kudzaiprichard) <sub>&#64;kudzaiprichard</sub> | **21** | 52 | <sub>Mashonaland West Province, Zimb…</sub> |
-| 165 | [Chengetanai Mukanhairi](https://github.com/Chengetanaim) <sub>&#64;Chengetanaim</sub> | **21** | 47 | <sub>Harare, Zimbabwe</sub> |
-| 166 | [Munyaradzi Matindike](https://github.com/devMunyaradziMatindike) <sub>&#64;devMunyaradziMatindike</sub> | **21** | 45 | <sub>Harare,Zimbabwe</sub> |
-| 167 | [Abigirl Muchineripi](https://github.com/AbigirlMuchineripi) <sub>&#64;AbigirlMuchineripi</sub> | **21** | 37 | <sub>Zimbabwe</sub> |
+| 160 | [Leslie Nyahwa](https://github.com/leslieongit) <sub>&#64;leslieongit</sub> | **22** | 28 | <sub>Harare, Zimbabwe</sub> |
+| 161 | [Loyd Tafireyi](https://github.com/Loydtafireyi) <sub>&#64;Loydtafireyi</sub> | **22** | 17 | <sub>Harare, Zimbabwe</sub> |
+| 162 | [Promise Kudzai Makufa](https://github.com/KudzaiMakufa) <sub>&#64;KudzaiMakufa</sub> | **21** | 58 | <sub>Harare ,Zimbabwe</sub> |
+| 163 | [Kudzai Prichard Matizirofa](https://github.com/kudzaiprichard) <sub>&#64;kudzaiprichard</sub> | **21** | 52 | <sub>Mashonaland West Province, Zimb…</sub> |
+| 164 | [Chengetanai Mukanhairi](https://github.com/Chengetanaim) <sub>&#64;Chengetanaim</sub> | **21** | 47 | <sub>Harare, Zimbabwe</sub> |
+| 165 | [Munyaradzi Matindike](https://github.com/devMunyaradziMatindike) <sub>&#64;devMunyaradziMatindike</sub> | **21** | 45 | <sub>Harare,Zimbabwe</sub> |
+| 166 | [Abigirl Muchineripi](https://github.com/AbigirlMuchineripi) <sub>&#64;AbigirlMuchineripi</sub> | **21** | 37 | <sub>Zimbabwe</sub> |
+| 167 | [TERRENCE CHUWE](https://github.com/PAPA-CHUWE) <sub>&#64;PAPA-CHUWE</sub> | **21** | 34 | <sub>HARARE,ZIMBABWE</sub> |
 | 168 | [Darlington Hapanamambo](https://github.com/darlingtonhp) <sub>&#64;darlingtonhp</sub> | **21** | 24 | <sub>Mutare, Zimbabwe</sub> |
 | 169 | [Zawadi](https://github.com/Z3DDIEZ) <sub>&#64;Z3DDIEZ</sub> | **21** | 12 | <sub>Zimbabwe</sub> |
 | 170 | [Lincoln Tawanda Dausi](https://github.com/WandaDausi) <sub>&#64;WandaDausi</sub> | **21** | 9 | <sub>Harare, Zimbabwe</sub> |

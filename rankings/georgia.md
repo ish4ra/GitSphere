@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 517</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 518</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,584</b></td>
-<td align="right">459</td>
+<td align="right"><b>4,587</b></td>
+<td align="right">460</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
 <td align="right"><b>1,714</b></td>
-<td align="right">344</td>
+<td align="right">345</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -166,29 +166,29 @@
 <td align="right">21</td>
 <td><img src="https://github.com/akalongman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akalongman/sublimetext-codeformatter"><b>akalongman/sublimetext-codeformatter</b></a><br><sub>Code Formatter plugin for ST2/ST3</sub></td>
 <td align="right"><b>768</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
 <td align="right"><b>739</b></td>
-<td align="right">97</td>
+<td align="right">100</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">23</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><img src="https://github.com/andy-landy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andy-landy/traceback_with_variables"><b>andy-landy/traceback&#95;with&#95;variables</b></a><br><sub>Adds variables to python traceback. Simple, lightweight, controllable. Customize formats and colors. Debug reasons of e…</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">31</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
+<td align="right"><b>702</b></td>
+<td align="right">23</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>606</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
@@ -243,13 +243,13 @@
 <td align="right">32</td>
 <td><img src="https://github.com/awarebayes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarebayes/RecNN"><b>awarebayes/RecNN</b></a><br><sub>Reinforced Recommendation toolkit built around pytorch 1.7</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">111</td>
+<td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
-<td align="right"><b>575</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">274</td>
 <td>Java</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/LINQPad.QueryPlanVisualizer"><b>Giorgi/LINQPad.QueryPlanVisualizer</b></a><br><sub>SQL Server and PostgreSQL query execution plan visualizer for LINQPad</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -742,7 +742,7 @@
 | HTML | 3 | █▎ | 1.8k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
 | Swift | 3 | █▎ | 1.1k | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
-| Java | 2 | ▉ | 957 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Java | 2 | ▉ | 959 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #78 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 187 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

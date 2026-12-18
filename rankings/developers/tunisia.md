@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 325</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/www-root"><img src="https://avatars.githubusercontent.com/u/47294326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/www-root"><b>⚞ Asyrm ⚟</b></a><br><sub>&#64;www-root</sub></td>
-<td align="right"><b>1,760</b></td>
+<td align="right"><b>1,762</b></td>
 <td align="right">2</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nour-yahyaoui"><b>Nour-Yahyaoui</b></a><br><sub>&#64;Nour-yahyaoui</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">47</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403</sub></td>
-<td align="right"><b>998</b></td>
+<td align="right"><b>999</b></td>
 <td align="right">36</td>
 <td><sub>Gafsa-Tunisia</sub></td>
 </tr>
@@ -960,13 +960,13 @@
 | 318 | [Adam Ben Rhaiem](https://github.com/adam-ben-rhaiem) <sub>&#64;adam-ben-rhaiem</sub> | **47** | 16 | <sub>Tunisia</sub> |
 | 319 | [Jihen Skima](https://github.com/JihenSkima) <sub>&#64;JihenSkima</sub> | **47** | 14 | <sub>Monastir , Tunisia</sub> |
 | 320 | [Mohamed Nour](https://github.com/MohamedNourTN) <sub>&#64;MohamedNourTN</sub> | **47** | 10 | <sub>Tunisia</sub> |
-| 321 | [Younes Makhlouf](https://github.com/YounesMakhlouf) <sub>&#64;YounesMakhlouf</sub> | **46** | 35 | <sub>Tunisia</sub> |
-| 322 | [Ahmed Hammami](https://github.com/AhmedHammami7) <sub>&#64;AhmedHammami7</sub> | **46** | 31 | <sub>Tunisia</sub> |
-| 323 | [Fedy chihaoui](https://github.com/fedy69) <sub>&#64;fedy69</sub> | **46** | 27 | <sub>Tunisia</sub> |
-| 324 | [Rabie](https://github.com/isp1x3r) <sub>&#64;isp1x3r</sub> | **46** | 4 | <sub>Tunisia</sub> |
-| 325 | [Ferid HELALI](https://github.com/feridHelali) <sub>&#64;feridHelali</sub> | **45** | 198 | <sub>Tunisia</sub> |
-| 326 | [bb00x](https://github.com/bb00x) <sub>&#64;bb00x</sub> | **45** | 162 | <sub>Tunisia</sub> |
-| 327 | [Mohamed Amin Naimi](https://github.com/Amin-Naimi) <sub>&#64;Amin-Naimi</sub> | **45** | 62 | <sub>Tunisia</sub> |
+| 321 | [Mohamed Amin Naimi](https://github.com/Amin-Naimi) <sub>&#64;Amin-Naimi</sub> | **46** | 62 | <sub>Tunisia</sub> |
+| 322 | [Younes Makhlouf](https://github.com/YounesMakhlouf) <sub>&#64;YounesMakhlouf</sub> | **46** | 35 | <sub>Tunisia</sub> |
+| 323 | [Ahmed Hammami](https://github.com/AhmedHammami7) <sub>&#64;AhmedHammami7</sub> | **46** | 31 | <sub>Tunisia</sub> |
+| 324 | [Fedy chihaoui](https://github.com/fedy69) <sub>&#64;fedy69</sub> | **46** | 27 | <sub>Tunisia</sub> |
+| 325 | [Rabie](https://github.com/isp1x3r) <sub>&#64;isp1x3r</sub> | **46** | 4 | <sub>Tunisia</sub> |
+| 326 | [Ferid HELALI](https://github.com/feridHelali) <sub>&#64;feridHelali</sub> | **45** | 198 | <sub>Tunisia</sub> |
+| 327 | [bb00x](https://github.com/bb00x) <sub>&#64;bb00x</sub> | **45** | 162 | <sub>Tunisia</sub> |
 | 328 | [oumaymabg](https://github.com/oumaymabg) <sub>&#64;oumaymabg</sub> | **45** | 38 | <sub>Tunisia</sub> |
 | 329 | [Ahmed Harabi](https://github.com/ahmedharabi) <sub>&#64;ahmedharabi</sub> | **45** | 32 | <sub>Tunisia</sub> |
 | 330 | [Fatma Bouzouita](https://github.com/fatma-bouzouita) <sub>&#64;fatma-bouzouita</sub> | **45** | 19 | <sub>Tunisia</sub> |

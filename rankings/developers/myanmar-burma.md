@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 310</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/mg-kh"><img src="https://avatars.githubusercontent.com/u/47512802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mg-kh"><b>Kaung Htet</b></a><br><sub>&#64;mg-kh</sub></td>
+<td><a href="https://github.com/r1skkam"><img src="https://avatars.githubusercontent.com/u/58542375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r1skkam"><b>Kam Khan Sang</b></a><br><sub>&#64;r1skkam</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">12</td>
-<td><sub>Myanmar</sub></td>
+<td align="right">134</td>
+<td><sub>Yangon, Myanmar (Burma)</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/HanZawNyein"><img src="https://avatars.githubusercontent.com/u/103014946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HanZawNyein"><b>Agga</b></a><br><sub>&#64;HanZawNyein</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">201</td>
+<td><a href="https://github.com/mg-kh"><img src="https://avatars.githubusercontent.com/u/47512802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mg-kh"><b>Kaung Htet</b></a><br><sub>&#64;mg-kh</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">12</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Kam Khan Sang](https://github.com/r1skkam) <sub>&#64;r1skkam</sub> | **54** | 134 | <sub>Yangon, Myanmar (Burma)</sub> |
+| 101 | [Agga](https://github.com/HanZawNyein) <sub>&#64;HanZawNyein</sub> | **54** | 201 | <sub>Myanmar</sub> |
 | 102 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **54** | 110 | <sub>Myanmar</sub> |
 | 103 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
 | 104 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **54** | 25 | <sub>Myanmar</sub> |

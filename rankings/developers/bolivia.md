@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 352</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 360</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin</sub></td>
-<td align="right"><b>2,487</b></td>
+<td align="right"><b>2,486</b></td>
 <td align="right">110</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/nicobytes"><img src="https://avatars.githubusercontent.com/u/7611944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicobytes"><b>Nicolas Molina Monroy</b></a><br><sub>&#64;nicobytes</sub></td>
 <td align="right"><b>1,404</b></td>
-<td align="right">193</td>
+<td align="right">192</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
@@ -605,45 +605,45 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/AnahiSU"><img src="https://avatars.githubusercontent.com/u/81058245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnahiSU"><b>Anahí Sanabria Ugarte</b></a><br><sub>&#64;AnahiSU</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">49</td>
+<td><sub>Cochabamba, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/LuisaMora"><img src="https://avatars.githubusercontent.com/u/79343096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisaMora"><b>Luisa Mora</b></a><br><sub>&#64;LuisaMora</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">25</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/AlvaroLimber"><img src="https://avatars.githubusercontent.com/u/8467833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvaroLimber"><b>Alvaro Limber Chirino Gutierrez</b></a><br><sub>&#64;AlvaroLimber</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">22</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/DevLatBo"><img src="https://avatars.githubusercontent.com/u/5255678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevLatBo"><b>Oscar Rolando Gamboa A.</b></a><br><sub>&#64;DevLatBo</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">19</td>
 <td><sub>Cochabamba Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/ArturoMauricioDev"><img src="https://avatars.githubusercontent.com/u/61112938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArturoMauricioDev"><b>Arturo Mauricio</b></a><br><sub>&#64;ArturoMauricioDev</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">94</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/chelobotix"><img src="https://avatars.githubusercontent.com/u/65084923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chelobotix"><b>Marcelo Alarcon</b></a><br><sub>&#64;chelobotix</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">90</td>
 <td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/AnahiSU"><img src="https://avatars.githubusercontent.com/u/81058245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnahiSU"><b>Anahí Sanabria Ugarte</b></a><br><sub>&#64;AnahiSU</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">49</td>
-<td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1508,8 +1508,8 @@
 | 850 | [Jherson Rodriguez](https://github.com/jhersON1) <sub>&#64;jhersON1</sub> | **4** | 59 | <sub>Bolivia</sub> |
 | 851 | [Alcides Ticlla](https://github.com/Ticlla) <sub>&#64;Ticlla</sub> | **4** | 59 | <sub>Bolivia</sub> |
 | 852 | [Albert Jhonatan Quisbert Mújica](https://github.com/AlbertJQM) <sub>&#64;AlbertJQM</sub> | **4** | 55 | <sub>La Paz - Bolivia</sub> |
-| 853 | [Chris Conchari](https://github.com/ChristianConchari) <sub>&#64;ChristianConchari</sub> | **4** | 50 | <sub>Bolivia</sub> |
-| 854 | [Luis Alberto Morales Villaca](https://github.com/LuchoNoPrograma) <sub>&#64;LuchoNoPrograma</sub> | **4** | 50 | <sub>Cobija, Pando, Bolivia</sub> |
+| 853 | [Luis Alberto Morales Villaca](https://github.com/LuchoNoPrograma) <sub>&#64;LuchoNoPrograma</sub> | **4** | 51 | <sub>Cobija, Pando, Bolivia</sub> |
+| 854 | [Chris Conchari](https://github.com/ChristianConchari) <sub>&#64;ChristianConchari</sub> | **4** | 50 | <sub>Bolivia</sub> |
 | 855 | [Aldair Mendoza](https://github.com/AdrikMendoza) <sub>&#64;AdrikMendoza</sub> | **4** | 48 | <sub>La Paz, Bolivia</sub> |
 | 856 | [Never Adrian Sossa](https://github.com/nadris) <sub>&#64;nadris</sub> | **4** | 47 | <sub>La Paz, Bolivia</sub> |
 | 857 | [Rafael Vargas](https://github.com/rafael1199v) <sub>&#64;rafael1199v</sub> | **4** | 46 | <sub>Bolivia</sub> |
@@ -1679,7 +1679,7 @@
 | Santa Cruz Bolivia | 12 | ▊ | #158 <a href="https://github.com/xandyx2014">&#64;xandyx2014</a> |
 | Sucre - Bolivia | 9 | ▌ | #10 <a href="https://github.com/cwpachecol">&#64;cwpachecol</a> |
 | Tarija | 7 | ▍ | #81 <a href="https://github.com/MiguelT18">&#64;MiguelT18</a> |
-| Cochabamba Bolivia | 7 | ▍ | #86 <a href="https://github.com/DevLatBo">&#64;DevLatBo</a> |
+| Cochabamba Bolivia | 7 | ▍ | #87 <a href="https://github.com/DevLatBo">&#64;DevLatBo</a> |
 | Santa Cruz-Bolivia | 7 | ▍ | #214 <a href="https://github.com/RaulOrtiz99">&#64;RaulOrtiz99</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

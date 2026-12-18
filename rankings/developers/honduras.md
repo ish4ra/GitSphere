@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 297</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,49 +605,49 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/darwin-luque"><img src="https://avatars.githubusercontent.com/u/50032250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwin-luque"><b>Darwin Luque</b></a><br><sub>&#64;darwin-luque</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">26</td>
-<td><sub>Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/jorgeacaballero"><img src="https://avatars.githubusercontent.com/u/2957505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgeacaballero"><b>Jorge Caballero</b></a><br><sub>&#64;jorgeacaballero</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">26</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/iamdperez"><img src="https://avatars.githubusercontent.com/u/7467793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdperez"><b>Daniel Perez</b></a><br><sub>&#64;iamdperez</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">25</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/drshotyou"><img src="https://avatars.githubusercontent.com/u/24842567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drshotyou"><b>Alden Rivera</b></a><br><sub>&#64;drshotyou</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/daywalkerhn"><img src="https://avatars.githubusercontent.com/u/2080791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daywalkerhn"><b>Wilson Sánchez</b></a><br><sub>&#64;daywalkerhn</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/jehielmartinez"><img src="https://avatars.githubusercontent.com/u/38274012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jehielmartinez"><b>Jehiel Martinez</b></a><br><sub>&#64;jehielmartinez</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">45</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/aescarias"><img src="https://avatars.githubusercontent.com/u/69056344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aescarias"><b>Ángel Carias</b></a><br><sub>&#64;aescarias</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">26</td>
+<td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/darwin-luque"><img src="https://avatars.githubusercontent.com/u/50032250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwin-luque"><b>Darwin Luque</b></a><br><sub>&#64;darwin-luque</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">26</td>
 <td><sub>Honduras</sub></td>
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,627 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 3 of 111 in round 1.
+- **Location discovery:** term 6 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

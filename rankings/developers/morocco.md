@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 350</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/El-Tousy"><img src="https://avatars.githubusercontent.com/u/250871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-Tousy"><b>Silvaxs</b></a><br><sub>&#64;El-Tousy</sub></td>
-<td align="right"><b>1,706</b></td>
+<td align="right"><b>1,705</b></td>
 <td align="right">14</td>
 <td><sub>Marokko</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair</sub></td>
-<td align="right"><b>1,499</b></td>
+<td align="right"><b>1,494</b></td>
 <td align="right">66</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/CandleLearner-M"><img src="https://avatars.githubusercontent.com/u/154463223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CandleLearner-M"><b>Mostafa El Issati</b></a><br><sub>&#64;CandleLearner-M</sub></td>
-<td align="right"><b>1,073</b></td>
+<td align="right"><b>1,075</b></td>
 <td align="right">33</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/MrMDrX"><img src="https://avatars.githubusercontent.com/u/106492427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrMDrX"><b>Med</b></a><br><sub>&#64;MrMDrX</sub></td>
-<td align="right"><b>1,072</b></td>
+<td align="right"><b>1,074</b></td>
 <td align="right">37</td>
 <td><sub>Morocco, Earth</sub></td>
 </tr>
@@ -123,21 +123,21 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Safae26"><img src="https://avatars.githubusercontent.com/u/149904770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safae26"><b>Safae ERAJI</b></a><br><sub>&#64;Safae26</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">40</td>
 <td><sub>Meknes, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/NawfalMotii79"><img src="https://avatars.githubusercontent.com/u/215612484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NawfalMotii79"><b>NawfalMotii79</b></a><br><sub>&#64;NawfalMotii79</sub></td>
-<td align="right"><b>1,014</b></td>
+<td align="right"><b>1,016</b></td>
 <td align="right">1</td>
 <td><sub>Casablanca, MOROCCO</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/nuuxcode"><img src="https://avatars.githubusercontent.com/u/24565896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuuxcode"><b>Mounssif BOUHLAOUI (nuuX)</b></a><br><sub>&#64;nuuxcode</sub></td>
-<td align="right"><b>981</b></td>
+<td align="right"><b>983</b></td>
 <td align="right">63</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 341</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,35 +88,35 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/akella"><img src="https://avatars.githubusercontent.com/u/76031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akella"><b>Yuri Artiukh</b></a><br><sub>&#64;akella</sub></td>
-<td align="right"><b>2,722</b></td>
+<td align="right"><b>2,721</b></td>
 <td align="right">207</td>
 <td><sub>Kyiv</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/bobuk"><img src="https://avatars.githubusercontent.com/u/1919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobuk"><b>Grigory Bakunov</b></a><br><sub>&#64;bobuk</sub></td>
-<td align="right"><b>2,455</b></td>
+<td align="right"><b>2,454</b></td>
 <td align="right">40</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/blynkkk"><img src="https://avatars.githubusercontent.com/u/11541426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blynkkk"><b>Blynk IoT platform</b></a><br><sub>&#64;blynkkk</sub></td>
-<td align="right"><b>2,447</b></td>
+<td align="right"><b>2,446</b></td>
 <td align="right">12</td>
 <td><sub>New York, US – Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/filedonkey"><img src="https://avatars.githubusercontent.com/u/206841003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filedonkey"><b>FileDonkey</b></a><br><sub>&#64;filedonkey</sub></td>
-<td align="right"><b>2,383</b></td>
+<td align="right"><b>2,380</b></td>
 <td align="right">1</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/stryker-project"><img src="https://avatars.githubusercontent.com/u/93190160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stryker-project"><b>Stryker</b></a><br><sub>&#64;stryker-project</sub></td>
-<td align="right"><b>1,519</b></td>
+<td align="right"><b>1,520</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hebasto"><img src="https://avatars.githubusercontent.com/u/32963518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hebasto"><b>Hennadii Stepanov</b></a><br><sub>&#64;hebasto</sub></td>
-<td align="right"><b>1,350</b></td>
+<td align="right"><b>1,349</b></td>
 <td align="right">85</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/Dmytro1991ua"><img src="https://avatars.githubusercontent.com/u/61331410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmytro1991ua"><b>Dmytro Kurchenko</b></a><br><sub>&#64;Dmytro1991ua</sub></td>
+<td align="right"><b>1,086</b></td>
+<td align="right">36</td>
+<td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/dimsemenov"><img src="https://avatars.githubusercontent.com/u/1061115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimsemenov"><b>Dmytro Semenov</b></a><br><sub>&#64;dimsemenov</sub></td>
 <td align="right"><b>1,086</b></td>
 <td align="right">18</td>
 <td><sub>Ukraine, Kyiv</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/Dmytro1991ua"><img src="https://avatars.githubusercontent.com/u/61331410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmytro1991ua"><b>Dmytro Kurchenko</b></a><br><sub>&#64;Dmytro1991ua</sub></td>
-<td align="right"><b>1,085</b></td>
-<td align="right">36</td>
-<td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 299</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/lemonxah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemonxah/zestbay"><b>lemonxah/zestbay</b></a><br><sub>A PipeWire patchbay for Linux that visualizes your audio graph, hosts LV2, VST2, VST3, LADSPA, and CLAP effects plugins…</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/NjabuloJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NjabuloJ/Njabulo-Jb"><b>NjabuloJ/Njabulo-Jb</b></a><br><sub>Njabulo-Jb</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><img src="https://github.com/lemonxah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemonxah/zestbay"><b>lemonxah/zestbay</b></a><br><sub>A PipeWire patchbay for Linux that visualizes your audio graph, hosts LV2, VST2, VST3, LADSPA, and CLAP effects plugins…</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">4</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 216 | #4 <a href="https://github.com/NjabuloJ/Njabulo-Jb">NjabuloJ/Njabulo-Jb</a> |
+| JavaScript | 17 | ████████ | 216 | #5 <a href="https://github.com/NjabuloJ/Njabulo-Jb">NjabuloJ/Njabulo-Jb</a> |
 | Elixir | 16 | ███████▌ | 109 | #10 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
 | TypeScript | 14 | ██████▋ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
 | No language detected | 11 | █████▏ | 75 | #11 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
@@ -741,7 +741,7 @@
 | HTML | 5 | ██▍ | 29 | #14 <a href="https://github.com/Developers-Circle-Gaborone/bwjobsforgraduates">Developers-Circle-Gaborone/bwjobsforgra…</a> |
 | Java | 4 | █▉ | 20 | #27 <a href="https://github.com/mrmotsumi/Java-Algorithms-AND-Data-Structures">mrmotsumi/Java-Algorithms-AND-Data-Stru…</a> |
 | Dart | 4 | █▉ | 13 | #54 <a href="https://github.com/DreuDavids/Fade">DreuDavids/Fade</a> |
-| Rust | 2 | █ | 77 | #5 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
+| Rust | 2 | █ | 79 | #4 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
 | Ruby | 2 | █ | 6 | #85 <a href="https://github.com/Timbar09/Blogister">Timbar09/Blogister</a> |
 | Shell | 1 | ▌ | 93 | #3 <a href="https://github.com/Fuzzworth/alx_test_suite">Fuzzworth/alx&#95;test&#95;suite</a> |
 | MQL5 | 1 | ▌ | 40 | #7 <a href="https://github.com/darula-hpp/ict-ea">darula-hpp/ict-ea</a> |
