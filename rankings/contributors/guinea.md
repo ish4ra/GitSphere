@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 245</sub> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 531</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 247</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>245</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>247</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GN.json">JSON</a>
 
 </div>
 
@@ -80,27 +80,27 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/IbrahimaSS"><img src="https://avatars.githubusercontent.com/u/160127548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimaSS"><b>Ibrahima Sory Soumah</b></a><br><sub>&#64;IbrahimaSS · 1 followers</sub></td>
-<td align="right"><b>532</b></td>
-<td align="right">400</td>
-<td align="right">122</td>
+<td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev · 73 followers</sub></td>
+<td align="right"><b>558</b></td>
+<td align="right">538</td>
+<td align="right">7</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev · 73 followers</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">478</td>
-<td align="right">7</td>
+<td><a href="https://github.com/IbrahimaSS"><img src="https://avatars.githubusercontent.com/u/160127548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimaSS"><b>Ibrahima Sory Soumah</b></a><br><sub>&#64;IbrahimaSS · 1 followers</sub></td>
+<td align="right"><b>532</b></td>
+<td align="right">399</td>
+<td align="right">125</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/diallo2026"><img src="https://avatars.githubusercontent.com/u/272228572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diallo2026"><b>SOULEYMANE DIALLO</b></a><br><sub>&#64;diallo2026 · 0 followers</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">438</td>
+<td align="right"><b>475</b></td>
+<td align="right">462</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Hayy-Balde"><img src="https://avatars.githubusercontent.com/u/105126163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hayy-Balde"><b>Mamadou Oury Baldé</b></a><br><sub>&#64;Hayy-Balde · 1 followers</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">425</td>
-<td align="right">1</td>
+<td align="right"><b>454</b></td>
+<td align="right">444</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/EORBAH"><img src="https://avatars.githubusercontent.com/u/182552823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EORBAH"><b>EOR&#95;BAH545</b></a><br><sub>&#64;EORBAH · 6 followers</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">192</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/AlhsGdev"><img src="https://avatars.githubusercontent.com/u/168209110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlhsGdev"><b>Alhousseny Bangoura</b></a><br><sub>&#64;AlhsGdev · 1 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">181</td>
@@ -223,11 +214,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/kantecellou70-hub"><img src="https://avatars.githubusercontent.com/u/227260530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kantecellou70-hub"><b>CelKa</b></a><br><sub>&#64;kantecellou70-hub · 5 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">160</td>
 <td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/EORBAH"><img src="https://avatars.githubusercontent.com/u/182552823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EORBAH"><b>EOR&#95;BAH545</b></a><br><sub>&#64;EORBAH · 6 followers</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">164</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–245
+### Ranks 101–247
 
 <details>
-<summary><b>Ranks 101–245</b></summary>
+<summary><b>Ranks 101–247</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1079,6 +1079,8 @@
 | 243 | [Nobe224](https://github.com/sow523531-jpg) <sub>&#64;sow523531-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
 | 244 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **1** | 0 | 0 | 0 | 0 |
 | 245 | [Wattane-Dev](https://github.com/wattaneamara-a11y) <sub>&#64;wattaneamara-a11y</sub> | **1** | 0 | 0 | 0 | 0 |
+| 246 | [Yao Fofana](https://github.com/yaocom235) <sub>&#64;yaocom235</sub> | **1** | 0 | 0 | 0 | 0 |
+| 247 | [YUHTECH-MULTISERVICES](https://github.com/yuhtechmultiservices-rgb) <sub>&#64;yuhtechmultiservices-rgb</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,11 +1094,11 @@
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **628** | #1 |
 | 🥈 | [Pricemou Cece Djibril](https://github.com/Cecedjibrilpricemou) <sub>&#64;Cecedjibrilpricemou</sub> | **395** | #4 |
 | 🥉 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **251** | #3 |
-| 4 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **122** | #7 |
+| 4 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **125** | #8 |
 | 5 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **114** | #6 |
 | 6 | [MARX](https://github.com/Mrmara32) <sub>&#64;Mrmara32</sub> | **104** | #12 |
 | 7 | [Amadou Doumbouya](https://github.com/amadou11doumbouya10-lgtm) <sub>&#64;amadou11doumbouya10-lgtm</sub> | **40** | #13 |
-| 8 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #23 |
+| 8 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #22 |
 | 9 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **18** | #11 |
 | 10 | [Youssouf](https://github.com/DialloYoussef) <sub>&#64;DialloYoussef</sub> | **16** | #15 |
 
@@ -1137,7 +1139,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 529 of 531 discovered developers (2 awaiting measurement).
+- **Measured:** 531 of 531 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 40 of 76 in round 2.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg</sub></td>
-<td align="right"><b>12,967</b></td>
+<td align="right"><b>12,966</b></td>
 <td align="right">206</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ematipico"><b>Emanuele Stoppa</b></a><br><sub>&#64;ematipico</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>932</b></td>
 <td align="right">107</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -971,8 +971,8 @@
 | 329 | [Chenyang Lyu](https://github.com/lyuchenyang) <sub>&#64;lyuchenyang</sub> | **123** | 18 | <sub>Dublin, Ireland</sub> |
 | 330 | [Caio Emidio de Andrade Carnelós](https://github.com/caio-emidio) <sub>&#64;caio-emidio</sub> | **122** | 52 | <sub>Dublin/IE</sub> |
 | 331 | [Darth Joker](https://github.com/darth30joker) <sub>&#64;darth30joker</sub> | **122** | 37 | <sub>Dublin, Ireland</sub> |
-| 332 | [Anatoly Mikhaylov](https://github.com/mikhailov) <sub>&#64;mikhailov</sub> | **122** | 3 | <sub>Ireland</sub> |
-| 333 | [Junior Torres](https://github.com/JuniorTorresMTJ) <sub>&#64;JuniorTorresMTJ</sub> | **121** | 34 | <sub>Dublin, Ireland</sub> |
+| 332 | [Junior Torres](https://github.com/JuniorTorresMTJ) <sub>&#64;JuniorTorresMTJ</sub> | **121** | 34 | <sub>Dublin, Ireland</sub> |
+| 333 | [Anatoly Mikhaylov](https://github.com/mikhailov) <sub>&#64;mikhailov</sub> | **121** | 3 | <sub>Ireland</sub> |
 | 334 | [Peter David Fagan](https://github.com/peterdavidfagan) <sub>&#64;peterdavidfagan</sub> | **120** | 114 | <sub>Ireland</sub> |
 | 335 | [Cian Butler](https://github.com/butlerx) <sub>&#64;butlerx</sub> | **120** | 82 | <sub>Dublin, Ireland</sub> |
 | 336 | [Marlon Bernardes](https://github.com/marlonbernardes) <sub>&#64;marlonbernardes</sub> | **120** | 32 | <sub>Dublin, Ireland</sub> |

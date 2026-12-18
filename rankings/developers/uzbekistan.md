@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/jakhongirs"><img src="https://avatars.githubusercontent.com/u/60522700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakhongirs"><b>Jakhongir Sagdullaev</b></a><br><sub>&#64;jakhongirs</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">33</td>
-<td><sub>Uzbekistan</sub></td>
+<td><a href="https://github.com/jzr-supove"><img src="https://avatars.githubusercontent.com/u/26520665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzr-supove"><b>Jasur Yusupov</b></a><br><sub>&#64;jzr-supove</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">26</td>
+<td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/jzr-supove"><img src="https://avatars.githubusercontent.com/u/26520665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzr-supove"><b>Jasur Yusupov</b></a><br><sub>&#64;jzr-supove</sub></td>
+<td><a href="https://github.com/Matyoqubov2010"><img src="https://avatars.githubusercontent.com/u/233433309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matyoqubov2010"><b>UMIDBEK</b></a><br><sub>&#64;Matyoqubov2010</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">26</td>
-<td><sub>Uzbekistan, Tashkent</sub></td>
+<td align="right">83</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Dilshod Murtazoyev](https://github.com/Murtazoyev) <sub>&#64;Murtazoyev</sub> | **120** | 16 | <sub>Uzbekistan, Bukhara, Tashkent</sub> |
-| 102 | [zilola](https://github.com/Zilola-Nazarova) <sub>&#64;Zilola-Nazarova</sub> | **119** | 102 | <sub>Tashkent, Uzbekistan</sub> |
-| 103 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **118** | 83 | <sub>Uzbekistan</sub> |
+| 101 | [Jakhongir Sagdullaev](https://github.com/jakhongirs) <sub>&#64;jakhongirs</sub> | **120** | 33 | <sub>Uzbekistan</sub> |
+| 102 | [Dilshod Murtazoyev](https://github.com/Murtazoyev) <sub>&#64;Murtazoyev</sub> | **120** | 16 | <sub>Uzbekistan, Bukhara, Tashkent</sub> |
+| 103 | [zilola](https://github.com/Zilola-Nazarova) <sub>&#64;Zilola-Nazarova</sub> | **119** | 102 | <sub>Tashkent, Uzbekistan</sub> |
 | 104 | [Jumabek Alikhan](https://github.com/Jumabek) <sub>&#64;Jumabek</sub> | **118** | 38 | <sub>Namangan, Uzbekistan</sub> |
 | 105 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
 | 106 | [Arslan Khadjibudinov](https://github.com/arsLan4k1390) <sub>&#64;arsLan4k1390</sub> | **116** | 10 | <sub>Samarkand, Uzbekistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,987 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,017 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

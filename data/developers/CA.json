@@ -5,7 +5,7 @@
 "country": {"code":"CA","name":"Canada","slug":"canada"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":256,"candidates":2187,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":102,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":256,"candidates":2189,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":102,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3NjAxMw==","login":"wesbos","name":"Wes Bos","url":"https://github.com/wesbos","avatarUrl":"https://avatars.githubusercontent.com/u/176013?s=80&v=4","followers":36566,"publicRepos":444,"location":"Hamilton, Ontario","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjQzNTE2NTU0","login":"standardgalactic","name":"Cogito Ergo Sum","url":"https://github.com/standardgalactic","avatarUrl":"https://avatars.githubusercontent.com/u/43516554?s=80&v=4","followers":34377,"publicRepos":24857,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM3ODgxNTY=","login":"bobsummerwill","name":"Bob Summerwill","url":"https://github.com/bobsummerwill","avatarUrl":"https://avatars.githubusercontent.com/u/3788156?s=80&v=4","followers":257,"publicRepos":79,"location":"Vancouver, BC","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjE2OTM3NzU3","login":"Ethiel97","name":"Ethiel ADIASSA","url":"https://github.com/Ethiel97","avatarUrl":"https://avatars.githubusercontent.com/u/16937757?s=80&v=4","followers":256,"publicRepos":166,"location":"Canada","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "09211790b46cf314",
-"updatedAt": "2026-12-18T16:52:05.349Z",
+"contentHash": "517a3344949b68df",
+"updatedAt": "2026-12-18T17:33:16.018Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T16:52:05.349Z"
+"generatedAt": "2026-12-18T17:33:16.018Z"
 }

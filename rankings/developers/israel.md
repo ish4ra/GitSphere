@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 471</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -829,23 +829,23 @@
 | 195 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **125** | 85 | <sub>Israel</sub> |
 | 196 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
 | 197 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 24 | <sub>Israel</sub> |
-| 198 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **124** | 285 | <sub>Israel</sub> |
-| 199 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **124** | 181 | <sub>Israel</sub> |
-| 200 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
-| 201 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
-| 202 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
-| 203 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **123** | 266 | <sub>Ariel, Israel</sub> |
-| 204 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
-| 205 | [Shahar Kazaz](https://github.com/shaharkazaz) <sub>&#64;shaharkazaz</sub> | **123** | 31 | <sub>Tel Aviv, Israel</sub> |
-| 206 | [Flafy](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
+| 198 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **124** | 181 | <sub>Israel</sub> |
+| 199 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
+| 200 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
+| 201 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
+| 202 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **123** | 285 | <sub>Israel</sub> |
+| 203 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
+| 204 | [Shahar Kazaz](https://github.com/shaharkazaz) <sub>&#64;shaharkazaz</sub> | **123** | 31 | <sub>Tel Aviv, Israel</sub> |
+| 205 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **122** | 266 | <sub>Ariel, Israel</sub> |
+| 206 | [Shalev Arazi](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
 | 207 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
 | 208 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **122** | 25 | <sub>Tel Aviv</sub> |
 | 209 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
 | 210 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 19 | <sub>Israel</sub> |
-| 211 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **120** | 164 | <sub>Tel-Aviv</sub> |
-| 212 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **120** | 51 | <sub>Tel Aviv</sub> |
-| 213 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
-| 214 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **120** | 8 | <sub>Tel Aviv, Israel</sub> |
+| 211 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **121** | 8 | <sub>Tel Aviv, Israel</sub> |
+| 212 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **120** | 164 | <sub>Tel-Aviv</sub> |
+| 213 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **120** | 51 | <sub>Tel Aviv</sub> |
+| 214 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
 | 215 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **119** | 99 | <sub>Israel</sub> |
 | 216 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **119** | 84 | <sub>Israel</sub> |
 | 217 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **119** | 2 | <sub>Israel</sub> |
@@ -1381,23 +1381,23 @@
 | 731 | [Ori A](https://github.com/oriash93) <sub>&#64;oriash93</sub> | **39** | 8 | <sub>Israel</sub> |
 | 732 | [Yoav Kadosh](https://github.com/ykadosh) <sub>&#64;ykadosh</sub> | **39** | 5 | <sub>Israel</sub> |
 | 733 | [Yoav Voichek](https://github.com/voichek) <sub>&#64;voichek</sub> | **39** | 2 | <sub>Tel-Aviv, Israel</sub> |
-| 734 | [Mor Shemesh](https://github.com/morsh) <sub>&#64;morsh</sub> | **38** | 74 | <sub>Israel</sub> |
-| 735 | [Omri Bar-Zik](https://github.com/OmriBarZik) <sub>&#64;OmriBarZik</sub> | **38** | 74 | <sub>Israel, Petah Tikva</sub> |
-| 736 | [Dor Lugasi-Gal](https://github.com/dorlugasigal) <sub>&#64;dorlugasigal</sub> | **38** | 71 | <sub>Israel</sub> |
-| 737 | [David Shlemayev](https://github.com/Wazzaps) <sub>&#64;Wazzaps</sub> | **38** | 58 | <sub>Israel</sub> |
-| 738 | [Jonathan Zarecki](https://github.com/jonzarecki) <sub>&#64;jonzarecki</sub> | **38** | 55 | <sub>Tel Aviv, Israel</sub> |
-| 739 | [magicode](https://github.com/magicode) <sub>&#64;magicode</sub> | **38** | 52 | <sub>israel</sub> |
-| 740 | [Guy Zylberberg](https://github.com/guyzyl) <sub>&#64;guyzyl</sub> | **38** | 46 | <sub>Tel Aviv, Israel</sub> |
-| 741 | [Kfir Goldfarb](https://github.com/kggold4) <sub>&#64;kggold4</sub> | **38** | 40 | <sub>Israel</sub> |
-| 742 | [Boris Gorelik](https://github.com/bgbg) <sub>&#64;bgbg</sub> | **38** | 39 | <sub>Israel</sub> |
-| 743 | [Guy Romm](https://github.com/rommguy) <sub>&#64;rommguy</sub> | **38** | 38 | <sub>Tel Aviv</sub> |
-| 744 | [Jenia Golbstein](https://github.com/Golbstein) <sub>&#64;Golbstein</sub> | **38** | 35 | <sub>Tel Aviv</sub> |
-| 745 | [Roi Poranne](https://github.com/Roipo) <sub>&#64;Roipo</sub> | **38** | 33 | <sub>Haifa, Israel</sub> |
-| 746 | [Imri Sagive &#124; BrandTactics](https://github.com/sagive) <sub>&#64;sagive</sub> | **38** | 31 | <sub>Ben Avigdor 28, Tel Aviv, Israel</sub> |
-| 747 | [E.C](https://github.com/eldadcaspi) <sub>&#64;eldadcaspi</sub> | **38** | 24 | <sub>Tel Aviv, Israel</sub> |
-| 748 | [Jetserver Web Services](https://github.com/Jetserver) <sub>&#64;Jetserver</sub> | **38** | 17 | <sub>Israel</sub> |
-| 749 | [Shaden Bsharat](https://github.com/shadencodes) <sub>&#64;shadencodes</sub> | **38** | 6 | <sub>Nazareth, Israel</sub> |
-| 750 | [Roye Rozov](https://github.com/rozovr) <sub>&#64;rozovr</sub> | **38** | 5 | <sub>Israel</sub> |
+| 734 | [Roy Golan](https://github.com/rgolangh) <sub>&#64;rgolangh</sub> | **38** | 195 | <sub>Raanana, Israel</sub> |
+| 735 | [Mor Shemesh](https://github.com/morsh) <sub>&#64;morsh</sub> | **38** | 74 | <sub>Israel</sub> |
+| 736 | [Omri Bar-Zik](https://github.com/OmriBarZik) <sub>&#64;OmriBarZik</sub> | **38** | 74 | <sub>Israel, Petah Tikva</sub> |
+| 737 | [Dor Lugasi-Gal](https://github.com/dorlugasigal) <sub>&#64;dorlugasigal</sub> | **38** | 71 | <sub>Israel</sub> |
+| 738 | [David Shlemayev](https://github.com/Wazzaps) <sub>&#64;Wazzaps</sub> | **38** | 58 | <sub>Israel</sub> |
+| 739 | [Jonathan Zarecki](https://github.com/jonzarecki) <sub>&#64;jonzarecki</sub> | **38** | 55 | <sub>Tel Aviv, Israel</sub> |
+| 740 | [magicode](https://github.com/magicode) <sub>&#64;magicode</sub> | **38** | 52 | <sub>israel</sub> |
+| 741 | [Guy Zylberberg](https://github.com/guyzyl) <sub>&#64;guyzyl</sub> | **38** | 46 | <sub>Tel Aviv, Israel</sub> |
+| 742 | [Kfir Goldfarb](https://github.com/kggold4) <sub>&#64;kggold4</sub> | **38** | 40 | <sub>Israel</sub> |
+| 743 | [Boris Gorelik](https://github.com/bgbg) <sub>&#64;bgbg</sub> | **38** | 39 | <sub>Israel</sub> |
+| 744 | [Guy Romm](https://github.com/rommguy) <sub>&#64;rommguy</sub> | **38** | 38 | <sub>Tel Aviv</sub> |
+| 745 | [Jenia Golbstein](https://github.com/Golbstein) <sub>&#64;Golbstein</sub> | **38** | 35 | <sub>Tel Aviv</sub> |
+| 746 | [Roi Poranne](https://github.com/Roipo) <sub>&#64;Roipo</sub> | **38** | 33 | <sub>Haifa, Israel</sub> |
+| 747 | [Imri Sagive &#124; BrandTactics](https://github.com/sagive) <sub>&#64;sagive</sub> | **38** | 31 | <sub>Ben Avigdor 28, Tel Aviv, Israel</sub> |
+| 748 | [E.C](https://github.com/eldadcaspi) <sub>&#64;eldadcaspi</sub> | **38** | 24 | <sub>Tel Aviv, Israel</sub> |
+| 749 | [Jetserver Web Services](https://github.com/Jetserver) <sub>&#64;Jetserver</sub> | **38** | 17 | <sub>Israel</sub> |
+| 750 | [Shaden Bsharat](https://github.com/shadencodes) <sub>&#64;shadencodes</sub> | **38** | 6 | <sub>Nazareth, Israel</sub> |
 
 </details>
 
@@ -1406,9 +1406,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Oded Amir](https://github.com/odedamir) <sub>&#64;odedamir</sub> | **38** | 3 | <sub>Israel</sub> |
-| 752 | [Netanel Tesfay](https://github.com/NatiTesfay) <sub>&#64;NatiTesfay</sub> | **38** | 1 | <sub>Israel</sub> |
-| 753 | [Roy Golan](https://github.com/rgolangh) <sub>&#64;rgolangh</sub> | **37** | 195 | <sub>Raanana, Israel</sub> |
+| 751 | [Roye Rozov](https://github.com/rozovr) <sub>&#64;rozovr</sub> | **38** | 5 | <sub>Israel</sub> |
+| 752 | [Oded Amir](https://github.com/odedamir) <sub>&#64;odedamir</sub> | **38** | 3 | <sub>Israel</sub> |
+| 753 | [Netanel Tesfay](https://github.com/NatiTesfay) <sub>&#64;NatiTesfay</sub> | **38** | 1 | <sub>Israel</sub> |
 | 754 | [Bar Horing](https://github.com/barhoring) <sub>&#64;barhoring</sub> | **37** | 183 | <sub>Israel</sub> |
 | 755 | [Allon Mureinik](https://github.com/mureinik) <sub>&#64;mureinik</sub> | **37** | 169 | <sub>Petah Tikva, Israel</sub> |
 | 756 | [Eliezer Croitoru](https://github.com/elico) <sub>&#64;elico</sub> | **37** | 133 | <sub>Israel</sub> |

@@ -61,7 +61,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 8 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 100 | 24k | <sub>NASA-AMMOS/3DTilesRendererJS · ★ 2.6k</sub> |
 | 9 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟢 100 | 18k | <sub>frectonz/sql-studio · ★ 3.7k</sub> |
 | 10 | 🇨🇲 [Cameroon](./cameroon.md) | 🟡 100 | 18k | <sub>ln-dev7/circle · ★ 4.8k</sub> |
-| 11 | 🇸🇳 [Senegal](./senegal.md) | 🟡 100 | 16k | <sub>iib0011/omni-tools · ★ 11k</sub> |
+| 11 | 🇸🇳 [Senegal](./senegal.md) | 🟡 100 | 17k | <sub>iib0011/omni-tools · ★ 11k</sub> |
 | 12 | 🇧🇯 [Benin](./benin.md) | 🟡 100 | 15k | <sub>JideGuru/FlutterEbookApp · ★ 3.3k</sub> |
 | 13 | 🇬🇭 [Ghana](./ghana.md) | 🟡 100 | 14k | <sub>emonney/QuickApp · ★ 1.4k</sub> |
 | 14 | 🇺🇬 [Uganda](./uganda.md) | 🟡 100 | 12k | <sub>has2k1/plotnine · ★ 4.8k</sub> |

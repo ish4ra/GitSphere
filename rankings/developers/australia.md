@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 558</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/robjhyndman"><img src="https://avatars.githubusercontent.com/u/127518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robjhyndman"><b>Rob J Hyndman</b></a><br><sub>&#64;robjhyndman</sub></td>
-<td align="right"><b>3,143</b></td>
+<td align="right"><b>3,144</b></td>
 <td align="right">165</td>
 <td><sub>Wurundjeri country, Australia</sub></td>
 </tr>
@@ -749,7 +749,7 @@
 | 115 | [Ryan (Narayan) Dhungel](https://github.com/kaloraat) <sub>&#64;kaloraat</sub> | **915** | 67 | <sub>Sydney Australia</sub> |
 | 116 | [Ciro Nunes](https://github.com/cironunes) <sub>&#64;cironunes</sub> | **887** | 123 | <sub>Sydney</sub> |
 | 117 | [Michael Bui](https://github.com/MaikuB) <sub>&#64;MaikuB</sub> | **882** | 40 | <sub>Sydney, Australia</sub> |
-| 118 | [Mark McDonald](https://github.com/markmcd) <sub>&#64;markmcd</sub> | **880** | 113 | <sub>Perth, Australia</sub> |
+| 118 | [Mark McDonald](https://github.com/markmcd) <sub>&#64;markmcd</sub> | **881** | 113 | <sub>Perth, Australia</sub> |
 | 119 | [Heidi Dang](https://github.com/heidi-dang) <sub>&#64;heidi-dang</sub> | **877** | 49 | <sub>Australia</sub> |
 | 120 | [Matthew Palmer](https://github.com/matthewpalmer) <sub>&#64;matthewpalmer</sub> | **874** | 81 | <sub>Sydney, Australia</sub> |
 | 121 | [Brendan Zabarauskas](https://github.com/brendanzab) <sub>&#64;brendanzab</sub> | **872** | 112 | <sub>Melbourne, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,204 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

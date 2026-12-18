@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,10 +752,10 @@
 | 118 | [Muhammad Obadaa Almasri](https://github.com/MuhammadObadaa) <sub>&#64;MuhammadObadaa</sub> | **22** | 6 | <sub>Syria, Damascuse</sub> |
 | 119 | [Wissam Al Kahwaji](https://github.com/wissam-al-kahwaji) <sub>&#64;wissam-al-kahwaji</sub> | **22** | 6 | <sub>Syria</sub> |
 | 120 | [Fatima Bitar](https://github.com/fatimabitar) <sub>&#64;fatimabitar</sub> | **21** | 28 | <sub>Syria - Lattakia</sub> |
-| 121 | [Eng.Mahmoud Tarraf](https://github.com/MahmoudTarraf) <sub>&#64;MahmoudTarraf</sub> | **21** | 21 | <sub>Syria, Latakia</sub> |
-| 122 | [Mohmad Al Kahal](https://github.com/Mohmadkahal22) <sub>&#64;Mohmadkahal22</sub> | **21** | 9 | <sub>Syria</sub> |
-| 123 | [Wajd Heshme](https://github.com/WajdMHeshme) <sub>&#64;WajdMHeshme</sub> | **20** | 38 | <sub>Lattakia, Syria</sub> |
-| 124 | [Bayan Shehadeh](https://github.com/BayanShehadeh) <sub>&#64;BayanShehadeh</sub> | **20** | 33 | <sub>Syria</sub> |
+| 121 | [Mohmad Al Kahal](https://github.com/Mohmadkahal22) <sub>&#64;Mohmadkahal22</sub> | **21** | 9 | <sub>Syria</sub> |
+| 122 | [Wajd Heshme](https://github.com/WajdMHeshme) <sub>&#64;WajdMHeshme</sub> | **20** | 38 | <sub>Lattakia, Syria</sub> |
+| 123 | [Bayan Shehadeh](https://github.com/BayanShehadeh) <sub>&#64;BayanShehadeh</sub> | **20** | 33 | <sub>Syria</sub> |
+| 124 | [Eng.Mahmoud Tarraf](https://github.com/MahmoudTarraf) <sub>&#64;MahmoudTarraf</sub> | **20** | 21 | <sub>Syria, Latakia</sub> |
 | 125 | [Khaled Sukkar](https://github.com/khaledsukkar2) <sub>&#64;khaledsukkar2</sub> | **20** | 17 | <sub>Damascus, Syria</sub> |
 | 126 | [Muhammad Sayyah Ghunaim](https://github.com/Muhammad-S-Gh) <sub>&#64;Muhammad-S-Gh</sub> | **20** | 12 | <sub>Damascus, Syria</sub> |
 | 127 | [Iyad Alanssary](https://github.com/IyadAlanssary) <sub>&#64;IyadAlanssary</sub> | **20** | 6 | <sub>Damascus, Syria</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,715 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 1 of 136 in round 1.
+- Organizations are excluded. 1,717 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 4 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

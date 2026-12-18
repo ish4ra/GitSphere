@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/pauloesteban"><img src="https://avatars.githubusercontent.com/u/12860112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauloesteban"><b>Paulo Chiliguano</b></a><br><sub>&#64;pauloesteban</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">56</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/wbandabarragan"><img src="https://avatars.githubusercontent.com/u/30240951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbandabarragan"><b>Wladimir Eduardo Banda Barragán</b></a><br><sub>&#64;wbandabarragan</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">32</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/denises99"><img src="https://avatars.githubusercontent.com/u/42183825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denises99"><b>Génesis Otero Suarez</b></a><br><sub>&#64;denises99</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">4</td>
 <td><sub>ECUADOR-MILAGRO</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/fherrerao"><img src="https://avatars.githubusercontent.com/u/91301423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fherrerao"><b>Fernando Herrera</b></a><br><sub>&#64;fherrerao</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">97</td>
 <td><sub>Quito-Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ennerperez"><img src="https://avatars.githubusercontent.com/u/1206858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ennerperez"><b>Enner Pérez</b></a><br><sub>&#64;ennerperez</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">90</td>
 <td><sub>Quito, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/pauloesteban"><img src="https://avatars.githubusercontent.com/u/12860112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauloesteban"><b>Paulo Chiliguano</b></a><br><sub>&#64;pauloesteban</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">56</td>
+<td><sub>Ecuador</sub></td>
 </tr>
 </tbody>
 </table>
@@ -1670,7 +1670,7 @@
 | Guayaquil | 97 | ████▉ | #7 <a href="https://github.com/asantibanez">&#64;asantibanez</a> |
 | Cuenca | 39 | ██ | #2 <a href="https://github.com/mikehardy">&#64;mikehardy</a> |
 | Quito - Ecuador | 38 | █▉ | #69 <a href="https://github.com/quemasandy">&#64;quemasandy</a> |
-| Quito-Ecuador | 22 | █▏ | #99 <a href="https://github.com/fherrerao">&#64;fherrerao</a> |
+| Quito-Ecuador | 22 | █▏ | #98 <a href="https://github.com/fherrerao">&#64;fherrerao</a> |
 | Loja | 21 | █ | #47 <a href="https://github.com/statick88">&#64;statick88</a> |
 | Guayaquil - Ecuador | 9 | ▌ | #3 <a href="https://github.com/monster555">&#64;monster555</a> |
 | Manta | 8 | ▍ | #459 <a href="https://github.com/Imanolasolo">&#64;Imanolasolo</a> |
@@ -1679,7 +1679,7 @@
 | Loja - Ecuador | 5 | ▎ | #246 <a href="https://github.com/lsantiago">&#64;lsantiago</a> |
 | Santo Domingo | 4 | ▎ | #54 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
 | Loja-Ecuador | 4 | ▎ | #238 <a href="https://github.com/miltonlab">&#64;miltonlab</a> |
-| Ecuador-Milagro | 3 | ▏ | #98 <a href="https://github.com/denises99">&#64;denises99</a> |
+| Ecuador-Milagro | 3 | ▏ | #97 <a href="https://github.com/denises99">&#64;denises99</a> |
 | Ibarra | 3 | ▏ | #239 <a href="https://github.com/JuanGuevara90">&#64;JuanGuevara90</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

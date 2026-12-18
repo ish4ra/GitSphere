@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 470</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 476</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,7 +741,7 @@
 | 107 | [Mike Polinowski](https://github.com/mpolinowski) <sub>&#64;mpolinowski</sub> | **318** | 340 | <sub>Shenzhen/Hongkong</sub> |
 | 108 | [Alan Ho](https://github.com/alanho) <sub>&#64;alanho</sub> | **318** | 69 | <sub>Hong Kong</sub> |
 | 109 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **318** | 57 | <sub>Hong Kong</sub> |
-| 110 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **316** | 68 | <sub>Hong Kong</sub> |
+| 110 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **317** | 68 | <sub>Hong Kong</sub> |
 | 111 | [zrguo](https://github.com/LarFii) <sub>&#64;LarFii</sub> | **316** | 9 | <sub>Hong Kong</sub> |
 | 112 | [T00ls.Com](https://github.com/T00lsCom) <sub>&#64;T00lsCom</sub> | **314** | 9 | <sub>HongKong</sub> |
 | 113 | [Ben Lau](https://github.com/yanpanlau) <sub>&#64;yanpanlau</sub> | **309** | 9 | <sub>Hong Kong</sub> |
@@ -1012,7 +1012,7 @@
 | 370 | [Cao Junjia](https://github.com/Cjj040721) <sub>&#64;Cjj040721</sub> | **119** | 25 | <sub>Hong Kong</sub> |
 | 371 | [cchen-cc](https://github.com/cchen-cc) <sub>&#64;cchen-cc</sub> | **119** | 19 | <sub>Hong Kong</sub> |
 | 372 | [Mengzhao Chen](https://github.com/ChenMnZ) <sub>&#64;ChenMnZ</sub> | **119** | 9 | <sub>Hong Kong</sub> |
-| 373 | [Abby](https://github.com/abbychau) <sub>&#64;abbychau</sub> | **118** | 285 | <sub>Tokyo / Hong Kong</sub> |
+| 373 | [Abby](https://github.com/abbychau) <sub>&#64;abbychau</sub> | **118** | 286 | <sub>Tokyo / Hong Kong</sub> |
 | 374 | [darkcl](https://github.com/darkcl) <sub>&#64;darkcl</sub> | **118** | 243 | <sub>Hong Kong</sub> |
 | 375 | [You Zhiyuan](https://github.com/zhiyuanyou) <sub>&#64;zhiyuanyou</sub> | **118** | 25 | <sub>Hong Kong</sub> |
 | 376 | [Jintao Lin](https://github.com/dreamerlin) <sub>&#64;dreamerlin</sub> | **117** | 38 | <sub>Hong Kong</sub> |

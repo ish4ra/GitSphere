@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 394</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -735,10 +735,10 @@
 | 101 | [Rayed Alrashed](https://github.com/rayed) <sub>&#64;rayed</sub> | **125** | 21 | <sub>Riyadh Saudi Arabia</sub> |
 | 102 | [BrCraft131313 🇸🇦](https://github.com/BrCraft131313) <sub>&#64;BrCraft131313</sub> | **125** | 20 | <sub>Saudi Arabia</sub> |
 | 103 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **124** | 50 | <sub>Thuwal</sub> |
-| 104 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **123** | 359 | <sub>Saudi Arabia</sub> |
+| 104 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **123** | 360 | <sub>Saudi Arabia</sub> |
 | 105 | [Abdullah Alhaider](https://github.com/cs4alhaider) <sub>&#64;cs4alhaider</sub> | **123** | 111 | <sub>Riyadh, Saudi Arabia</sub> |
-| 106 | [Ahmed Sayed](https://github.com/Ahmed525-12) <sub>&#64;Ahmed525-12</sub> | **123** | 75 | <sub>Al Madinah Al Munawara , Saudi…</sub> |
-| 107 | [Hamoud Alhoqbani](https://github.com/alhoqbani) <sub>&#64;alhoqbani</sub> | **122** | 125 | <sub>Jeddah, Saudi Arabia</sub> |
+| 106 | [Hamoud Alhoqbani](https://github.com/alhoqbani) <sub>&#64;alhoqbani</sub> | **122** | 125 | <sub>Jeddah, Saudi Arabia</sub> |
+| 107 | [Ahmed Sayed](https://github.com/Ahmed525-12) <sub>&#64;Ahmed525-12</sub> | **122** | 75 | <sub>Al Madinah Al Munawara , Saudi…</sub> |
 | 108 | [0xr2r](https://github.com/0xr2r) <sub>&#64;0xr2r</sub> | **121** | 22 | <sub>Saudi Arabia</sub> |
 | 109 | [Mohamed Mostafa](https://github.com/mohamedCleanCode) <sub>&#64;mohamedCleanCode</sub> | **120** | 89 | <sub>Riyadh, Saudi Arabia</sub> |
 | 110 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **118** | 148 | <sub>Riyadh SA</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,923 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 1,956 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

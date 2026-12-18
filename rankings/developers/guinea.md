@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 531</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 245</sub></a> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 531</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 247</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -818,8 +818,8 @@
 | 184 | [Maxime KPOGHOMOU](https://github.com/MaximeKPOGHOMOU) <sub>&#64;MaximeKPOGHOMOU</sub> | **1** | 15 | <sub>Guinee</sub> |
 | 185 | [Amadou Diallo](https://github.com/amadoudllo) <sub>&#64;amadoudllo</sub> | **1** | 14 | <sub>Guinée, Conakry</sub> |
 | 186 | [MAMADY CHEICK SOUARE](https://github.com/mamadycheicksouare) <sub>&#64;mamadycheicksouare</sub> | **1** | 14 | <sub>Conakry</sub> |
-| 187 | [Mouctar](https://github.com/dmmouctar) <sub>&#64;dmmouctar</sub> | **1** | 11 | <sub>Guinée, Conakry</sub> |
-| 188 | [Mamadou Oury Baldé](https://github.com/Hayy-Balde) <sub>&#64;Hayy-Balde</sub> | **1** | 11 | <sub>Guinea</sub> |
+| 187 | [Mamadou Oury Baldé](https://github.com/Hayy-Balde) <sub>&#64;Hayy-Balde</sub> | **1** | 12 | <sub>Guinea</sub> |
+| 188 | [Mouctar](https://github.com/dmmouctar) <sub>&#64;dmmouctar</sub> | **1** | 11 | <sub>Guinée, Conakry</sub> |
 | 189 | [Diallo Mamadou](https://github.com/Mamadou-2) <sub>&#64;Mamadou-2</sub> | **1** | 11 | <sub>Conakry</sub> |
 | 190 | [&#64;MFoula&#95;LY](https://github.com/pathtoscience) <sub>&#64;pathtoscience</sub> | **1** | 11 | <sub>Guinea</sub> |
 | 191 | [Sonia NGOMO](https://github.com/Soniangomo) <sub>&#64;Soniangomo</sub> | **1** | 11 | <sub>MALABO- EQUATORIAL GUINEA</sub> |
@@ -958,8 +958,8 @@
 | 316 | [Fatoumata Binta BARRY](https://github.com/atnibbarry) <sub>&#64;atnibbarry</sub> | **0** | 13 | <sub>Guinea</sub> |
 | 317 | [woudry](https://github.com/woudryaboubacar) <sub>&#64;woudryaboubacar</sub> | **0** | 13 | <sub>guinee</sub> |
 | 318 | [Amadou Diarra](https://github.com/Ahmadou1714) <sub>&#64;Ahmadou1714</sub> | **0** | 12 | <sub>Conakry</sub> |
-| 319 | [Barry](https://github.com/AmirMisra) <sub>&#64;AmirMisra</sub> | **0** | 11 | <sub>Guinea</sub> |
-| 320 | [SOULEYMANE DIALLO](https://github.com/diallo2026) <sub>&#64;diallo2026</sub> | **0** | 11 | <sub>GUINEE</sub> |
+| 319 | [SOULEYMANE DIALLO](https://github.com/diallo2026) <sub>&#64;diallo2026</sub> | **0** | 12 | <sub>GUINEE</sub> |
+| 320 | [Barry](https://github.com/AmirMisra) <sub>&#64;AmirMisra</sub> | **0** | 11 | <sub>Guinea</sub> |
 | 321 | [MhdBalde](https://github.com/Balday2) <sub>&#64;Balday2</sub> | **0** | 10 | <sub>Guinea</sub> |
 | 322 | [Abdoulayebahdev](https://github.com/Abdoulayebahdev) <sub>&#64;Abdoulayebahdev</sub> | **0** | 9 | <sub>Conakry</sub> |
 | 323 | [Oumou](https://github.com/cocci123) <sub>&#64;cocci123</sub> | **0** | 8 | <sub>Conakry</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"TG","name":"Togo","slug":"togo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOWHtHGw","name":"cvedeck","nameWithOwner":"HACKER2025998/cvedeck","url":"https://github.com/HACKER2025998/cvedeck","description":"Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, AT…","stars":490,"forks":113,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-12-05T08:42:29Z","pushedAt":"2026-12-05T09:08:57Z","archived":false,"owner":{"login":"HACKER2025998","name":"ADJOGBLE Kossi Bernard Etonam","type":"User","url":"https://github.com/HACKER2025998","location":"Lomé,Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjM1MTk0MjI=","name":"is-Engine","nameWithOwner":"Is-Daouda/is-Engine","url":"https://github.com/Is-Daouda/is-Engine","description":"C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.","stars":236,"forks":22,"primaryLanguage":"C","license":{"spdxId":"Zlib"},"createdAt":"2018-12-29T15:01:27Z","pushedAt":"2026-09-14T16:48:45Z","archived":false,"owner":{"login":"Is-Daouda","name":"Is Daouda","type":"User","url":"https://github.com/Is-Daouda","location":"Lomé","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-15"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOTssw0g","name":"compose-task-manager","nameWithOwner":"Godark14/compose-task-manager","url":"https://github.com/Godark14/compose-task-manager","description":"A polished task manager app built with Jetpack Compose & Material 3. Categories, priorities, subtask checklists, due-date reminders, calendar view, and Canvas-…","stars":7,"forks":0,"primaryLanguage":"Kotlin","license":{"spdxId":"MIT"},"createdAt":"2026-08-03T15:27:56Z","pushedAt":"2026-08-08T19:11:24Z","archived":false,"owner":{"login":"Godark14","name":"Godwin AGBEMADOKPONOU","type":"User","url":"https://github.com/Godark14","location":"Lomé, TOGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOHQO7uA","name":"create-react-app-lambda","nameWithOwner":"kosher9/create-react-app-lambda","url":"https://github.com/kosher9/create-react-app-lambda","description":null,"stars":7,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-04-29T00:04:14Z","pushedAt":"2022-04-29T00:05:23Z","archived":false,"owner":{"login":"kosher9","name":"Cédric Kossi","type":"User","url":"https://github.com/kosher9","location":"Lome, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "c9f3ea7e2de85e3f",
-"updatedAt": "2026-12-18T16:52:05.349Z",
+"contentHash": "ef6ddc9a8d55aea5",
+"updatedAt": "2026-12-18T17:33:16.018Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T16:52:05.349Z"
+"generatedAt": "2026-12-18T17:33:16.018Z"
 }

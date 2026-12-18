@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/genciiv"><img src="https://avatars.githubusercontent.com/u/30412971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genciiv"><b>G-code</b></a><br><sub>&#64;genciiv</sub></td>
 <td align="right"><b>92</b></td>
-<td align="right">9</td>
+<td align="right">5</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/adalenv"><img src="https://avatars.githubusercontent.com/u/7238874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adalenv"><b>Adalen Vladi</b></a><br><sub>&#64;adalenv</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/ilstarno"><img src="https://avatars.githubusercontent.com/u/1752451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilstarno"><b>Indrit</b></a><br><sub>&#64;ilstarno</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">29</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ilstarno"><img src="https://avatars.githubusercontent.com/u/1752451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilstarno"><b>Indrit</b></a><br><sub>&#64;ilstarno</sub></td>
+<td><a href="https://github.com/adalenv"><img src="https://avatars.githubusercontent.com/u/7238874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adalenv"><b>Adalen Vladi</b></a><br><sub>&#64;adalenv</sub></td>
 <td align="right"><b>51</b></td>
-<td align="right">29</td>
+<td align="right">9</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>

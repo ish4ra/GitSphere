@@ -5,7 +5,7 @@
 "country": {"code":"QA","name":"Qatar","slug":"qatar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":34,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":108,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":43,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":34,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":108,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":43,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDONNMPsA","name":"ShadowDumper","nameWithOwner":"Offensive-Panda/ShadowDumper","url":"https://github.com/Offensive-Panda/ShadowDumper","description":"Shadow Dumper is a powerful tool used to dump LSASS memory, often needed in penetration testing and red teaming. It uses multiple advanced techniques to dump m…","stars":595,"forks":90,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-11-10T15:26:28Z","pushedAt":"2025-05-22T10:20:38Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"R_kgDOMmACRQ","name":"ProcessInjectionTechniques","nameWithOwner":"Offensive-Panda/ProcessInjectionTechniques","url":"https://github.com/Offensive-Panda/ProcessInjectionTechniques","description":"This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals who aim to stay at the forefront of the fi…","stars":477,"forks":86,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-08-20T17:24:23Z","pushedAt":"2026-06-10T19:56:25Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMfmz3Q","name":"NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE","nameWithOwner":"Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE","url":"https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE","description":"This exploit rebuilds and exploit the CVE-2019-16098 which is in driver Micro-Star MSI Afterburner 4.6.2.15658 (aka RTCore64.sys and RTCore32.sys) allows any a…","stars":34,"forks":9,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-08-05T16:55:40Z","pushedAt":"2024-08-05T18:31:16Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-16"},
   {"rank":100,"id":"R_kgDOJnPLTA","name":"datavizs23.classes.andrewheiss.com","nameWithOwner":"andrewheiss/datavizs23.classes.andrewheiss.com","url":"https://github.com/andrewheiss/datavizs23.classes.andrewheiss.com","description":"📊 🌐 🧑🏫 Website for graduate-level course on data visualization using R and ggplot2, built with Quarto","stars":34,"forks":5,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2023-05-25T01:21:47Z","pushedAt":"2023-08-18T18:45:38Z","archived":false,"owner":{"login":"andrewheiss","name":"Andrew Heiss","type":"User","url":"https://github.com/andrewheiss","location":"Doha, Qatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "9b79949b804da4ec",
-"updatedAt": "2026-12-18T16:52:05.349Z",
+"contentHash": "956e2d67e8f4338f",
+"updatedAt": "2026-12-18T17:33:16.018Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-18T16:52:05.349Z"
+"generatedAt": "2026-12-18T17:33:16.018Z"
 }

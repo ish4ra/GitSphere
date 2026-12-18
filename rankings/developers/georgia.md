@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 302</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 309</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">7</td>
+<td><sub>Batumi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/pa7lux"><img src="https://avatars.githubusercontent.com/u/6544403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pa7lux"><b>Sasha Patlukh</b></a><br><sub>&#64;pa7lux</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">43</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/DZakh"><img src="https://avatars.githubusercontent.com/u/49292466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DZakh"><b>Dmitry Zakharov</b></a><br><sub>&#64;DZakh</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">26</td>
 <td><sub>Georgia, Batumi</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">7</td>
-<td><sub>Batumi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

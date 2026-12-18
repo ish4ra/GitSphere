@@ -5,7 +5,7 @@
 "country": {"code":"ES","name":"Spain","slug":"spain"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":126,"candidates":2089,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":126,"candidates":2090,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":125,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3MDQzNDAy","login":"mouredev","name":"Brais Moure","url":"https://github.com/mouredev","avatarUrl":"https://avatars.githubusercontent.com/u/17043402?s=80&v=4","followers":38325,"publicRepos":53,"location":"Building software with ♥ from Galicia (Spain) to the world.","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOB4WptQ","login":"S4IL21","name":"S4IL","url":"https://github.com/S4IL21","avatarUrl":"https://avatars.githubusercontent.com/u/126200245?s=80&v=4","followers":10453,"publicRepos":13,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -73,7 +73,7 @@
   {"rank":64,"id":"MDQ6VXNlcjY4OTY5NDg=","login":"iturbides","name":"Iturbides","url":"https://github.com/iturbides","avatarUrl":"https://avatars.githubusercontent.com/u/6896948?s=80&v=4","followers":1281,"publicRepos":18,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":65,"id":"MDQ6VXNlcjY2MzQ2MA==","login":"ajsb85","name":"Alexander Salas Bastidas","url":"https://github.com/ajsb85","avatarUrl":"https://avatars.githubusercontent.com/u/663460?s=80&v=4","followers":1230,"publicRepos":563,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":66,"id":"MDQ6VXNlcjgxOTc5MTY=","login":"eirannejad","name":"Ehsan Iran-Nejad","url":"https://github.com/eirannejad","avatarUrl":"https://avatars.githubusercontent.com/u/8197916?s=80&v=4","followers":1189,"publicRepos":6,"location":"PDX | SEA","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
-  {"rank":67,"id":"MDQ6VXNlcjM5MTcxMzA2","login":"R0rt1z2","name":"Roger Ortiz","url":"https://github.com/R0rt1z2","avatarUrl":"https://avatars.githubusercontent.com/u/39171306?s=80&v=4","followers":1168,"publicRepos":100,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":67,"id":"MDQ6VXNlcjM5MTcxMzA2","login":"R0rt1z2","name":"Roger Ortiz","url":"https://github.com/R0rt1z2","avatarUrl":"https://avatars.githubusercontent.com/u/39171306?s=80&v=4","followers":1169,"publicRepos":100,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":68,"id":"MDQ6VXNlcjQzMjQ2MzYy","login":"afordigital","name":"afor digital","url":"https://github.com/afordigital","avatarUrl":"https://avatars.githubusercontent.com/u/43246362?s=80&v=4","followers":1161,"publicRepos":55,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":69,"id":"MDQ6VXNlcjYyODc3MzAw","login":"pheralb","name":"Pablo Hdez","url":"https://github.com/pheralb","avatarUrl":"https://avatars.githubusercontent.com/u/62877300?s=80&v=4","followers":1149,"publicRepos":59,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":70,"id":"MDQ6VXNlcjk4ODIxODE=","login":"therealdreg","name":"Dreg","url":"https://github.com/therealdreg","avatarUrl":"https://avatars.githubusercontent.com/u/9882181?s=80&v=4","followers":1145,"publicRepos":101,"location":"Spain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM1MDI4MDA=","login":"jmagrippis","name":"Johnny Magrippis","url":"https://github.com/jmagrippis","avatarUrl":"https://avatars.githubusercontent.com/u/3502800?s=80&v=4","followers":126,"publicRepos":114,"location":"Barcelona, Spain","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjEyNzgwMw==","login":"jatorre","name":"Javier de la Torre","url":"https://github.com/jatorre","avatarUrl":"https://avatars.githubusercontent.com/u/127803?s=80&v=4","followers":126,"publicRepos":104,"location":"Madrid","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "fb930d27ef1d9112",
-"updatedAt": "2026-12-18T16:52:05.349Z",
+"contentHash": "be82ab872c574bfa",
+"updatedAt": "2026-12-18T17:33:16.018Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-18T16:52:05.349Z"
+"generatedAt": "2026-12-18T17:33:16.018Z"
 }

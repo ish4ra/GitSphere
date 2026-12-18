@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 364</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1485,8 +1485,8 @@
 | 827 | [VMS86](https://github.com/syszelj9) <sub>&#64;syszelj9</sub> | **2** | 14 | <sub>Bosnia and Herzegovina</sub> |
 | 828 | [Ernis Kucuk](https://github.com/Erniskucuk) <sub>&#64;Erniskucuk</sub> | **2** | 13 | <sub>Sarajevo,Bosnia nad Herzegovina</sub> |
 | 829 | [Tarik Ćosović](https://github.com/tarikcosovic) <sub>&#64;tarikcosovic</sub> | **2** | 13 | <sub>Bosnia and Herzegovina</sub> |
-| 830 | [Ajdin Fazlihodžić](https://github.com/AjdinFazlihodzicUNZE) <sub>&#64;AjdinFazlihodzicUNZE</sub> | **2** | 12 | <sub>Kiseljak, Bosnia and Herzegovina</sub> |
-| 831 | [Ismar Sacirovic](https://github.com/IsmoPismo) <sub>&#64;IsmoPismo</sub> | **2** | 12 | <sub>Bosnia and Herzegovina</sub> |
+| 830 | [Ismar Sacirovic](https://github.com/IsmoPismo) <sub>&#64;IsmoPismo</sub> | **2** | 12 | <sub>Bosnia and Herzegovina</sub> |
+| 831 | [Ajdin Fazlihodžić](https://github.com/AjdinFazlihodzicUNZE) <sub>&#64;AjdinFazlihodzicUNZE</sub> | **2** | 11 | <sub>Kiseljak, Bosnia and Herzegovina</sub> |
 | 832 | [Anes Hrvačić](https://github.com/anhrv) <sub>&#64;anhrv</sub> | **2** | 11 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 833 | [Faris Sikira](https://github.com/farissikira) <sub>&#64;farissikira</sub> | **2** | 11 | <sub>Kakanj/Sarajevo,Bosnia and Herz…</sub> |
 | 834 | [K](https://github.com/khgffjjjgvv) <sub>&#64;khgffjjjgvv</sub> | **2** | 11 | <sub>Bosnia and Herzegovina</sub> |

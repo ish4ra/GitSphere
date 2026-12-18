@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 792</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1125,20 +1125,20 @@
 | 483 | [AzizKuliew](https://github.com/AzizKuliew) <sub>&#64;AzizKuliew</sub> | **1** | 4 | <sub>Turkmenistan</sub> |
 | 484 | [berdiyev](https://github.com/vberdiyev) <sub>&#64;vberdiyev</sub> | **1** | 4 | <sub>Ashgabat</sub> |
 | 485 | [Mekan](https://github.com/19Admin96) <sub>&#64;19Admin96</sub> | **1** | 3 | <sub>Mary, Turkmenistan</sub> |
-| 486 | [gurbanly](https://github.com/gurbanly) <sub>&#64;gurbanly</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
-| 487 | [Reshit](https://github.com/lesheshiy) <sub>&#64;lesheshiy</sub> | **1** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 488 | [Luka Gadza](https://github.com/lukagadza) <sub>&#64;lukagadza</sub> | **1** | 3 | <sub>Balkan</sub> |
-| 489 | [Gadam Meredov](https://github.com/meredovgadam) <sub>&#64;meredovgadam</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
-| 490 | [Ruslan](https://github.com/RuslanHojatov) <sub>&#64;RuslanHojatov</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
-| 491 | [Seyitnazar Arabov](https://github.com/seyitnazar-said) <sub>&#64;seyitnazar-said</sub> | **1** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 492 | [Yarangeldi Geldiyev](https://github.com/unik998) <sub>&#64;unik998</sub> | **1** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
-| 493 | [Agabek N.](https://github.com/agabek01n) <sub>&#64;agabek01n</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 494 | [Tim](https://github.com/aimtimtimtim) <sub>&#64;aimtimtimtim</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
-| 495 | [Akmammet Hojayew](https://github.com/akmammethojayew) <sub>&#64;akmammethojayew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 496 | [Azat Hydyrow](https://github.com/Amanweli) <sub>&#64;Amanweli</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 497 | [Atoshison](https://github.com/Atoshison) <sub>&#64;Atoshison</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 498 | [Bayram](https://github.com/BayramKuliyew) <sub>&#64;BayramKuliyew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
-| 499 | [Dawut Nuryagdiev](https://github.com/dawutNur) <sub>&#64;dawutNur</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 486 | [Dawut Nuryagdiev](https://github.com/dawutNur) <sub>&#64;dawutNur</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
+| 487 | [gurbanly](https://github.com/gurbanly) <sub>&#64;gurbanly</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
+| 488 | [Reshit](https://github.com/lesheshiy) <sub>&#64;lesheshiy</sub> | **1** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
+| 489 | [Luka Gadza](https://github.com/lukagadza) <sub>&#64;lukagadza</sub> | **1** | 3 | <sub>Balkan</sub> |
+| 490 | [Gadam Meredov](https://github.com/meredovgadam) <sub>&#64;meredovgadam</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
+| 491 | [Ruslan](https://github.com/RuslanHojatov) <sub>&#64;RuslanHojatov</sub> | **1** | 3 | <sub>Turkmenistan</sub> |
+| 492 | [Seyitnazar Arabov](https://github.com/seyitnazar-said) <sub>&#64;seyitnazar-said</sub> | **1** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
+| 493 | [Yarangeldi Geldiyev](https://github.com/unik998) <sub>&#64;unik998</sub> | **1** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
+| 494 | [Agabek N.](https://github.com/agabek01n) <sub>&#64;agabek01n</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 495 | [Tim](https://github.com/aimtimtimtim) <sub>&#64;aimtimtimtim</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
+| 496 | [Akmammet Hojayew](https://github.com/akmammethojayew) <sub>&#64;akmammethojayew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 497 | [Azat Hydyrow](https://github.com/Amanweli) <sub>&#64;Amanweli</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 498 | [Atoshison](https://github.com/Atoshison) <sub>&#64;Atoshison</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
+| 499 | [Bayram](https://github.com/BayramKuliyew) <sub>&#64;BayramKuliyew</sub> | **1** | 2 | <sub>Turkmenistan</sub> |
 | 500 | [exemptedd](https://github.com/exemptedd) <sub>&#64;exemptedd</sub> | **1** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
 
 </details>
@@ -1481,7 +1481,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 792 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 40 of 132 in round 2.
+- **Location discovery:** term 43 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
