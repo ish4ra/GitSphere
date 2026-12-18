@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 347</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/mrakodol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site"><b>mrakodol/Laravel-5-Bootstrap-3-Starter-Site</b></a><br><sub>Laravel Framework 5 Bootstrap 3 Starter Site is a basic application with news, photo and video galeries.</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">388</td>
+<td align="right">387</td>
 <td>PHP</td>
 </tr>
 <tr>

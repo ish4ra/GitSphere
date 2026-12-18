@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1068,7 +1068,7 @@
 | 426 | [Edrick](https://github.com/edxe) <sub>&#64;edxe</sub> | **5** | 21 | <sub>Puerto Rico</sub> |
 | 427 | [Barbara P. Gonzalez-Rivera](https://github.com/gonzaba) <sub>&#64;gonzaba</sub> | **5** | 20 | <sub>Puerto Rico</sub> |
 | 428 | [Yared Torres](https://github.com/partychu) <sub>&#64;partychu</sub> | **5** | 20 | <sub>San Juan, Puerto Rico</sub> |
-| 429 | [Mark Saum](https://github.com/msaum) <sub>&#64;msaum</sub> | **5** | 18 | <sub>San Juan, Puerto Rico, USA</sub> |
+| 429 | [Mark Saum](https://github.com/msaum) <sub>&#64;msaum</sub> | **5** | 19 | <sub>San Juan, Puerto Rico, USA</sub> |
 | 430 | [Sweety](https://github.com/SMCastr) <sub>&#64;SMCastr</sub> | **5** | 18 | <sub>Puerto Rico</sub> |
 | 431 | [Erick Barreto](https://github.com/erickbr24) <sub>&#64;erickbr24</sub> | **5** | 17 | <sub>Puerto Rico</sub> |
 | 432 | [John G. Wilson](https://github.com/JakeRylander) <sub>&#64;JakeRylander</sub> | **5** | 17 | <sub>Puerto Rico</sub> |

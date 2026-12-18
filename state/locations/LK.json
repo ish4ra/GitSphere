@@ -6,9 +6,9 @@
 "terms": {"count":95,"fingerprint":"95:51c896dc"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Sri Lanka","kind":"users","queue":[{"metric":[9,10],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:02.165Z","stats":{"splits":28,"leaves":26,"pages":110}},
+"active": {"term":"Sri Lanka","kind":"users","queue":[{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:02.165Z","stats":{"splits":28,"leaves":27,"pages":116}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":110,"accounts":4456},
+"stats": {"requests":144,"pages":116,"accounts":4754},
 "updatedAt": "2026-11-23T12:45:02.165Z"
 }

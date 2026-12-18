@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 280</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 282</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jgmdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgmdev/ddos-deflate"><b>jgmdev/ddos-deflate</b></a><br><sub>Fork of DDoS Deflate with fixes, improvements and new features.</sub></td>
-<td align="right"><b>857</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">264</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/wallpapers"><b>FrenzyExists/wallpapers</b></a><br><sub>My personal Pick of wallpapers</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>

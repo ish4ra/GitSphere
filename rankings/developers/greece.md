@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis</sub></td>
-<td align="right"><b>1,711</b></td>
+<td align="right"><b>1,710</b></td>
 <td align="right">189</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/Swordpdf"><img src="https://avatars.githubusercontent.com/u/201261494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swordpdf"><b>Sword</b></a><br><sub>&#64;Swordpdf</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">6</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -907,9 +907,9 @@
 | 265 | [Tilemachos Zoitsas](https://github.com/tilemachoscfu) <sub>&#64;tilemachoscfu</sub> | **95** | 21 | <sub>Athens,Greece</sub> |
 | 266 | [Giorgos Tsiftsis](https://github.com/chief) <sub>&#64;chief</sub> | **95** | 16 | <sub>Athens, Greece</sub> |
 | 267 | [Noel Koutlis](https://github.com/noelkoutlis) <sub>&#64;noelkoutlis</sub> | **95** | 15 | <sub>Athens, Greece</sub> |
-| 268 | [frizchar](https://github.com/frizchar) <sub>&#64;frizchar</sub> | **94** | 22 | <sub>Athens, Greece</sub> |
-| 269 | [Alexandros Peteinaris](https://github.com/AlexPeti) <sub>&#64;AlexPeti</sub> | **94** | 18 | <sub>Athens, Greece</sub> |
-| 270 | [Vision](https://github.com/VisionR1) <sub>&#64;VisionR1</sub> | **93** | 29 | <sub>Greece</sub> |
+| 268 | [Vision](https://github.com/VisionR1) <sub>&#64;VisionR1</sub> | **94** | 29 | <sub>Greece</sub> |
+| 269 | [frizchar](https://github.com/frizchar) <sub>&#64;frizchar</sub> | **94** | 22 | <sub>Athens, Greece</sub> |
+| 270 | [Alexandros Peteinaris](https://github.com/AlexPeti) <sub>&#64;AlexPeti</sub> | **94** | 18 | <sub>Athens, Greece</sub> |
 | 271 | [ΑΓΓΗΣ ΠΑΝΑΓΙΩΤΗΣ](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **93** | 7 | <sub>Kavala, Greece</sub> |
 | 272 | [Ioannis Anifantakis](https://github.com/ioannisa) <sub>&#64;ioannisa</sub> | **92** | 77 | <sub>Heraklion, Crete, Greece</sub> |
 | 273 | [Mr. Φίλιππος](https://github.com/d3vilh) <sub>&#64;d3vilh</sub> | **92** | 0 | <sub>Grece</sub> |
@@ -1407,7 +1407,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Haris Dimitriou](https://github.com/xarisd) <sub>&#64;xarisd</sub> | **39** | 53 | <sub>Thessaloniki, Greece</sub> |
-| 752 | [Christos Chronis](https://github.com/chronis10) <sub>&#64;chronis10</sub> | **39** | 51 | <sub>Greece</sub> |
+| 752 | [Christos Chronis](https://github.com/chronis10) <sub>&#64;chronis10</sub> | **39** | 52 | <sub>Greece</sub> |
 | 753 | [Pavlos](https://github.com/PavlosMelissinos) <sub>&#64;PavlosMelissinos</sub> | **39** | 43 | <sub>Thessaloniki</sub> |
 | 754 | [Tasos Sangiotis](https://github.com/tsangiotis) <sub>&#64;tsangiotis</sub> | **39** | 40 | <sub>Athens, Greece</sub> |
 | 755 | [Marios Antonoudiou](https://github.com/mariosant) <sub>&#64;mariosant</sub> | **39** | 39 | <sub>Athens, Greece</sub> |

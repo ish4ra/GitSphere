@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>845</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>

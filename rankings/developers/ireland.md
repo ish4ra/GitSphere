@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 448</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -838,7 +838,7 @@
 | 204 | [Aditya Gupta](https://github.com/adityastic) <sub>&#64;adityastic</sub> | **165** | 111 | <sub>Dublin, Ireland</sub> |
 | 205 | [Karl Matthias](https://github.com/relistan) <sub>&#64;relistan</sub> | **165** | 88 | <sub>Dublin, Ireland</sub> |
 | 206 | [Jack Clarke](https://github.com/Jackojc) <sub>&#64;Jackojc</sub> | **165** | 61 | <sub>Ireland</sub> |
-| 207 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **164** | 45 | <sub>Dublin</sub> |
+| 207 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **164** | 47 | <sub>Dublin</sub> |
 | 208 | [Deep Bhattacharyya](https://github.com/coderick14) <sub>&#64;coderick14</sub> | **164** | 23 | <sub>Dublin</sub> |
 | 209 | [Ruben Bartelink](https://github.com/bartelink) <sub>&#64;bartelink</sub> | **163** | 84 | <sub>Dublin, Ireland</sub> |
 | 210 | [Brian Quinn](https://github.com/BDQ) <sub>&#64;BDQ</sub> | **163** | 79 | <sub>Dublin, Ireland</sub> |
@@ -952,11 +952,11 @@
 | 310 | [Eric Moynihan](https://github.com/ericm) <sub>&#64;ericm</sub> | **127** | 66 | <sub>Dublin, Ireland</sub> |
 | 311 | [Fábio Theophilo](https://github.com/Ziggoto) <sub>&#64;Ziggoto</sub> | **127** | 60 | <sub>Dublin, Ireland</sub> |
 | 312 | [Honey Sukesan](https://github.com/honey-speaks-tech) <sub>&#64;honey-speaks-tech</sub> | **127** | 57 | <sub>Ireland</sub> |
-| 313 | [mo](https://github.com/michaeloliverx) <sub>&#64;michaeloliverx</sub> | **127** | 41 | <sub>Ireland</sub> |
-| 314 | [Jake Ward](https://github.com/GamingGeek) <sub>&#64;GamingGeek</sub> | **127** | 22 | <sub>Ireland</sub> |
-| 315 | [Elise Landman](https://github.com/elisemercury) <sub>&#64;elisemercury</sub> | **127** | 20 | <sub>Dublin, Ireland</sub> |
-| 316 | [Júlia Finassi](https://github.com/julia-finassi) <sub>&#64;julia-finassi</sub> | **127** | 19 | <sub>Dublin, Ireland</sub> |
-| 317 | [Mirzad Ismail](https://github.com/Mirzzie) <sub>&#64;Mirzzie</sub> | **126** | 47 | <sub>Ireland</sub> |
+| 313 | [Jake Ward](https://github.com/GamingGeek) <sub>&#64;GamingGeek</sub> | **127** | 22 | <sub>Ireland</sub> |
+| 314 | [Elise Landman](https://github.com/elisemercury) <sub>&#64;elisemercury</sub> | **127** | 20 | <sub>Dublin, Ireland</sub> |
+| 315 | [Júlia Finassi](https://github.com/julia-finassi) <sub>&#64;julia-finassi</sub> | **127** | 19 | <sub>Dublin, Ireland</sub> |
+| 316 | [Mirzad Ismail](https://github.com/Mirzzie) <sub>&#64;Mirzzie</sub> | **126** | 47 | <sub>Ireland</sub> |
+| 317 | [mo](https://github.com/michaeloliverx) <sub>&#64;michaeloliverx</sub> | **126** | 41 | <sub>Ireland</sub> |
 | 318 | [nating](https://github.com/nating) <sub>&#64;nating</sub> | **126** | 41 | <sub>Dublin, Ireland</sub> |
 | 319 | [Zeeshan Rafique](https://github.com/zeeshanrafique23) <sub>&#64;zeeshanrafique23</sub> | **126** | 21 | <sub>Cork, Ireland</sub> |
 | 320 | [Eduarda Scharnhorst](https://github.com/dudaschar) <sub>&#64;dudaschar</sub> | **126** | 14 | <sub>Dublin, IE</sub> |

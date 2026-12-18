@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 443</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 447</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1384,20 +1384,20 @@
 | 734 | [Hans Kristian Rosbach](https://github.com/Dead2) <sub>&#64;Dead2</sub> | **60** | 16 | <sub>Norway</sub> |
 | 735 | [Sergey Jakobsen](https://github.com/sergiosja) <sub>&#64;sergiosja</sub> | **60** | 13 | <sub>Oslo, Norway</sub> |
 | 736 | [Ivar Nakken](https://github.com/ivarnakken) <sub>&#64;ivarnakken</sub> | **60** | 4 | <sub>Oslo, Norway</sub> |
-| 737 | [Erik Godding Boye](https://github.com/erikgb) <sub>&#64;erikgb</sub> | **59** | 147 | <sub>Oslo, Norway</sub> |
-| 738 | [Thomas Dreibholz](https://github.com/dreibh) <sub>&#64;dreibh</sub> | **59** | 115 | <sub>Oslo, Norway</sub> |
-| 739 | [Leonardo Oliveira](https://github.com/Leozartino) <sub>&#64;Leozartino</sub> | **59** | 82 | <sub>Norway</sub> |
-| 740 | [Hamza Zafar](https://github.com/hamzafer) <sub>&#64;hamzafer</sub> | **59** | 63 | <sub>Norway</sub> |
-| 741 | [Espen](https://github.com/leftieFriele) <sub>&#64;leftieFriele</sub> | **59** | 60 | <sub>Oslo, Norway</sub> |
-| 742 | [Simon Wolfgang Funke](https://github.com/funsim) <sub>&#64;funsim</sub> | **59** | 52 | <sub>Oslo, Norway</sub> |
-| 743 | [Rein Gundersen Bentdal](https://github.com/ReinBentdal) <sub>&#64;ReinBentdal</sub> | **59** | 36 | <sub>Norway</sub> |
-| 744 | [Nicolaas Groeneboom](https://github.com/leuat) <sub>&#64;leuat</sub> | **59** | 31 | <sub>Oslo, Norway</sub> |
-| 745 | [Aleksander S.](https://github.com/myth) <sub>&#64;myth</sub> | **59** | 22 | <sub>Oslo, Norway</sub> |
-| 746 | [Mads](https://github.com/MadsLeander) <sub>&#64;MadsLeander</sub> | **59** | 21 | <sub>Norway</sub> |
-| 747 | [Viv](https://github.com/vivax3794) <sub>&#64;vivax3794</sub> | **59** | 17 | <sub>Norway</sub> |
-| 748 | [Quoc-Anh TRAN](https://github.com/QuocAnh90) <sub>&#64;QuocAnh90</sub> | **59** | 10 | <sub>Trondheim, Norway</sub> |
-| 749 | [olkal](https://github.com/olkal) <sub>&#64;olkal</sub> | **59** | 8 | <sub>Bergen, Norway</sub> |
-| 750 | [Håvard Vasshaug](https://github.com/vasshaug) <sub>&#64;vasshaug</sub> | **59** | 2 | <sub>Oslo, Norway</sub> |
+| 737 | [André Storhaug](https://github.com/andstor) <sub>&#64;andstor</sub> | **60** | 0 | <sub>Oslo</sub> |
+| 738 | [Erik Godding Boye](https://github.com/erikgb) <sub>&#64;erikgb</sub> | **59** | 147 | <sub>Oslo, Norway</sub> |
+| 739 | [Thomas Dreibholz](https://github.com/dreibh) <sub>&#64;dreibh</sub> | **59** | 115 | <sub>Oslo, Norway</sub> |
+| 740 | [Leonardo Oliveira](https://github.com/Leozartino) <sub>&#64;Leozartino</sub> | **59** | 82 | <sub>Norway</sub> |
+| 741 | [Hamza Zafar](https://github.com/hamzafer) <sub>&#64;hamzafer</sub> | **59** | 63 | <sub>Norway</sub> |
+| 742 | [Espen](https://github.com/leftieFriele) <sub>&#64;leftieFriele</sub> | **59** | 60 | <sub>Oslo, Norway</sub> |
+| 743 | [Simon Wolfgang Funke](https://github.com/funsim) <sub>&#64;funsim</sub> | **59** | 52 | <sub>Oslo, Norway</sub> |
+| 744 | [Rein Gundersen Bentdal](https://github.com/ReinBentdal) <sub>&#64;ReinBentdal</sub> | **59** | 36 | <sub>Norway</sub> |
+| 745 | [Nicolaas Groeneboom](https://github.com/leuat) <sub>&#64;leuat</sub> | **59** | 31 | <sub>Oslo, Norway</sub> |
+| 746 | [Aleksander S.](https://github.com/myth) <sub>&#64;myth</sub> | **59** | 22 | <sub>Oslo, Norway</sub> |
+| 747 | [Mads](https://github.com/MadsLeander) <sub>&#64;MadsLeander</sub> | **59** | 21 | <sub>Norway</sub> |
+| 748 | [Viv](https://github.com/vivax3794) <sub>&#64;vivax3794</sub> | **59** | 17 | <sub>Norway</sub> |
+| 749 | [Quoc-Anh TRAN](https://github.com/QuocAnh90) <sub>&#64;QuocAnh90</sub> | **59** | 10 | <sub>Trondheim, Norway</sub> |
+| 750 | [olkal](https://github.com/olkal) <sub>&#64;olkal</sub> | **59** | 8 | <sub>Bergen, Norway</sub> |
 
 </details>
 
@@ -1406,7 +1406,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [André Storhaug](https://github.com/andstor) <sub>&#64;andstor</sub> | **59** | 0 | <sub>Oslo</sub> |
+| 751 | [Håvard Vasshaug](https://github.com/vasshaug) <sub>&#64;vasshaug</sub> | **59** | 2 | <sub>Oslo, Norway</sub> |
 | 752 | [Per Buer](https://github.com/perbu) <sub>&#64;perbu</sub> | **59** | 0 | <sub>Oslo</sub> |
 | 753 | [Thomas Viktil](https://github.com/mandarinx) <sub>&#64;mandarinx</sub> | **58** | 127 | <sub>Kolbotn, Norway</sub> |
 | 754 | [HASAN AHAMED](https://github.com/LitHaxor) <sub>&#64;LitHaxor</sub> | **58** | 107 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,920 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

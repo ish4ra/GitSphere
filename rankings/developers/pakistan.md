@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;254k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;254k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PK.json">JSON</a>
 
 </div>
 
@@ -994,42 +994,42 @@
 | 352 | [Muhammad Bilal Mohib-ul-Nabi](https://github.com/bilalmohib) <sub>&#64;bilalmohib</sub> | **175** | 220 | <sub>lahore,pakistan</sub> |
 | 353 | [Naqeeb Ullah](https://github.com/naqeebullahcoder) <sub>&#64;naqeebullahcoder</sub> | **175** | 32 | <sub>Islamabad Pakistan</sub> |
 | 354 | [Husnain Munawar](https://github.com/HUSNAIN-MUNAWAR) <sub>&#64;HUSNAIN-MUNAWAR</sub> | **175** | 26 | <sub>Pakistan</sub> |
-| 355 | [Ali Khan](https://github.com/oliviaharmx) <sub>&#64;oliviaharmx</sub> | **175** | 1 | <sub>Karachi, Pakistan</sub> |
-| 356 | [Usama Sarwar](https://github.com/UsamaSarwar) <sub>&#64;UsamaSarwar</sub> | **174** | 92 | <sub>Faisalabad, Pakistan</sub> |
-| 357 | [Deepak Kumar](https://github.com/DeepakKumarKhatri) <sub>&#64;DeepakKumarKhatri</sub> | **173** | 81 | <sub>Islamabad Pakistan</sub> |
-| 358 | [M Saif Ullah](https://github.com/saifi369) <sub>&#64;saifi369</sub> | **173** | 67 | <sub>Pakistan</sub> |
-| 359 | [Muhammad Muzamil Hussain](https://github.com/BinaryBreaker) <sub>&#64;BinaryBreaker</sub> | **173** | 21 | <sub>Pakistan , Islamabad</sub> |
-| 360 | [HAIDER ALI](https://github.com/HAIDERALiiii01) <sub>&#64;HAIDERALiiii01</sub> | **173** | 3 | <sub>Karachi, Pakistan</sub> |
+| 355 | [Usama Sarwar](https://github.com/UsamaSarwar) <sub>&#64;UsamaSarwar</sub> | **174** | 92 | <sub>Faisalabad, Pakistan</sub> |
+| 356 | [HAIDER ALI](https://github.com/HAIDERALiiii01) <sub>&#64;HAIDERALiiii01</sub> | **174** | 3 | <sub>Karachi, Pakistan</sub> |
+| 357 | [Ali Khan](https://github.com/oliviaharmx) <sub>&#64;oliviaharmx</sub> | **174** | 1 | <sub>Karachi, Pakistan</sub> |
+| 358 | [Deepak Kumar](https://github.com/DeepakKumarKhatri) <sub>&#64;DeepakKumarKhatri</sub> | **173** | 81 | <sub>Islamabad Pakistan</sub> |
+| 359 | [M Saif Ullah](https://github.com/saifi369) <sub>&#64;saifi369</sub> | **173** | 67 | <sub>Pakistan</sub> |
+| 360 | [Muhammad Muzamil Hussain](https://github.com/BinaryBreaker) <sub>&#64;BinaryBreaker</sub> | **173** | 21 | <sub>Pakistan , Islamabad</sub> |
 | 361 | [Muhammad Zaryab Rafique](https://github.com/mzaryabrafique) <sub>&#64;mzaryabrafique</sub> | **172** | 146 | <sub>Lahore, Pakistan</sub> |
 | 362 | [Tayyaba Tabassum](https://github.com/tayyabadev) <sub>&#64;tayyabadev</sub> | **172** | 29 | <sub>Pakistan</sub> |
 | 363 | [BALOOCH](https://github.com/BALOOXH-BRAND) <sub>&#64;BALOOXH-BRAND</sub> | **172** | 28 | <sub>Pakistan</sub> |
-| 364 | [Maqbool Ahmed](https://github.com/Maqbool61) <sub>&#64;Maqbool61</sub> | **172** | 28 | <sub>Pakistan</sub> |
-| 365 | [Muhammad Rashid](https://github.com/codewithmuh) <sub>&#64;codewithmuh</sub> | **171** | 229 | <sub>Lahore, Pakistan</sub> |
-| 366 | [RuhamaMalik](https://github.com/RuhamaMalik) <sub>&#64;RuhamaMalik</sub> | **171** | 65 | <sub>Karachi , Pakistan</sub> |
-| 367 | [Shahzaib-Anees](https://github.com/Shahzaib-Anees) <sub>&#64;Shahzaib-Anees</sub> | **171** | 64 | <sub>Karachi,Sindh,Pakistan</sub> |
-| 368 | [Sohaib Nehal](https://github.com/sohaibnehal) <sub>&#64;sohaibnehal</sub> | **171** | 33 | <sub>Karachi</sub> |
+| 364 | [Muhammad Rashid](https://github.com/codewithmuh) <sub>&#64;codewithmuh</sub> | **171** | 229 | <sub>Lahore, Pakistan</sub> |
+| 365 | [RuhamaMalik](https://github.com/RuhamaMalik) <sub>&#64;RuhamaMalik</sub> | **171** | 65 | <sub>Karachi , Pakistan</sub> |
+| 366 | [Shahzaib-Anees](https://github.com/Shahzaib-Anees) <sub>&#64;Shahzaib-Anees</sub> | **171** | 64 | <sub>Karachi,Sindh,Pakistan</sub> |
+| 367 | [Sohaib Nehal](https://github.com/sohaibnehal) <sub>&#64;sohaibnehal</sub> | **171** | 33 | <sub>Karachi</sub> |
+| 368 | [Maqbool Ahmed](https://github.com/Maqbool61) <sub>&#64;Maqbool61</sub> | **171** | 28 | <sub>Pakistan</sub> |
 | 369 | [Sadiq Shah](https://github.com/sadiqshah786) <sub>&#64;sadiqshah786</sub> | **170** | 107 | <sub>Pakistan</sub> |
 | 370 | [Mehmood-Ul-Haq](https://github.com/mehmoodulhaq570) <sub>&#64;mehmoodulhaq570</sub> | **170** | 63 | <sub>UET, Lahore: PK</sub> |
-| 371 | [Asima Parveen](https://github.com/Asima-Parveen1) <sub>&#64;Asima-Parveen1</sub> | **170** | 11 | <sub>Kasur Punjab</sub> |
-| 372 | [Miraj Balghari](https://github.com/MirajBalghari) <sub>&#64;MirajBalghari</sub> | **170** | 8 | <sub>pakistan</sub> |
-| 373 | [Waseem Baloch](https://github.com/waseembaloch21) <sub>&#64;waseembaloch21</sub> | **169** | 61 | <sub>Karachi</sub> |
+| 371 | [Waseem Baloch](https://github.com/waseembaloch21) <sub>&#64;waseembaloch21</sub> | **170** | 61 | <sub>Karachi</sub> |
+| 372 | [Asima Parveen](https://github.com/Asima-Parveen1) <sub>&#64;Asima-Parveen1</sub> | **170** | 11 | <sub>Kasur Punjab</sub> |
+| 373 | [Miraj Balghari](https://github.com/MirajBalghari) <sub>&#64;MirajBalghari</sub> | **170** | 8 | <sub>pakistan</sub> |
 | 374 | [Ahsan Khan](https://github.com/ahsankhan26) <sub>&#64;ahsankhan26</sub> | **169** | 31 | <sub>Karachi, Pakistan</sub> |
 | 375 | [Yousuf Soomro](https://github.com/Yousuf-developer) <sub>&#64;Yousuf-developer</sub> | **169** | 3 | <sub>Pakistan, Karachi</sub> |
-| 376 | [Sami Ullah Khan](https://github.com/devsamikhan) <sub>&#64;devsamikhan</sub> | **168** | 33 | <sub>Pakistan</sub> |
+| 376 | [Sami Ullah Khan](https://github.com/devsamikhan) <sub>&#64;devsamikhan</sub> | **168** | 34 | <sub>Pakistan</sub> |
 | 377 | [RedByts Security](https://github.com/skyw4tch3r) <sub>&#64;skyw4tch3r</sub> | **168** | 33 | <sub>Pakistan</sub> |
 | 378 | [Abdulbasit](https://github.com/AbdulBasitBinQadeer) <sub>&#64;AbdulBasitBinQadeer</sub> | **168** | 16 | <sub>Multan</sub> |
 | 379 | [Muhammad Waseem](https://github.com/Mwaseemzakir) <sub>&#64;Mwaseemzakir</sub> | **168** | 15 | <sub>Lahore,Pakistan</sub> |
 | 380 | [skahmerali](https://github.com/skahmerali) <sub>&#64;skahmerali</sub> | **167** | 130 | <sub>Karachi, Pakistan</sub> |
 | 381 | [Muhammad Hamza](https://github.com/Hamzi-SE) <sub>&#64;Hamzi-SE</sub> | **167** | 31 | <sub>Pakistan</sub> |
-| 382 | [Layeq Layeqat](https://github.com/layeqleyaqat) <sub>&#64;layeqleyaqat</sub> | **167** | 30 | <sub>Pakistan</sub> |
-| 383 | [Muhammad Aziz](https://github.com/zeezeee96) <sub>&#64;zeezeee96</sub> | **167** | 13 | <sub>Chakwal, Punjab, Pakistan</sub> |
-| 384 | [Sheryar](https://github.com/ninjhacks) <sub>&#64;ninjhacks</sub> | **167** | 10 | <sub>Pakistan</sub> |
+| 382 | [Sheryar](https://github.com/ninjhacks) <sub>&#64;ninjhacks</sub> | **167** | 10 | <sub>Pakistan</sub> |
+| 383 | [Layeq Layeqat](https://github.com/layeqleyaqat) <sub>&#64;layeqleyaqat</sub> | **166** | 30 | <sub>Pakistan</sub> |
+| 384 | [Muhammad Aziz](https://github.com/zeezeee96) <sub>&#64;zeezeee96</sub> | **166** | 13 | <sub>Chakwal, Punjab, Pakistan</sub> |
 | 385 | [mujeeb ul hasssan](https://github.com/mubeeyashkun95) <sub>&#64;mubeeyashkun95</sub> | **166** | 10 | <sub>Gilgt Pakistan</sub> |
 | 386 | [Hannan](https://github.com/truehannan) <sub>&#64;truehannan</sub> | **165** | 61 | <sub>Pakistan</sub> |
 | 387 | [Muhammad Yasir](https://github.com/yasirshabeer912) <sub>&#64;yasirshabeer912</sub> | **165** | 32 | <sub>Pakistan</sub> |
-| 388 | [Abdul Hafeez](https://github.com/abdul-hafeez12) <sub>&#64;abdul-hafeez12</sub> | **163** | 24 | <sub>Pakistan</sub> |
-| 389 | [Fahad Bin Ashfaq](https://github.com/Fahd-Bin-Ashfaq) <sub>&#64;Fahd-Bin-Ashfaq</sub> | **163** | 24 | <sub>Karachi Pakistan</sub> |
-| 390 | [MUHAMMAD ADIL RAZA](https://github.com/madilraza) <sub>&#64;madilraza</sub> | **162** | 342 | <sub>karachi, sindh, Pakistan</sub> |
+| 388 | [MUHAMMAD ADIL RAZA](https://github.com/madilraza) <sub>&#64;madilraza</sub> | **163** | 342 | <sub>karachi, sindh, Pakistan</sub> |
+| 389 | [Abdul Hafeez](https://github.com/abdul-hafeez12) <sub>&#64;abdul-hafeez12</sub> | **163** | 24 | <sub>Pakistan</sub> |
+| 390 | [Fahad Bin Ashfaq](https://github.com/Fahd-Bin-Ashfaq) <sub>&#64;Fahd-Bin-Ashfaq</sub> | **163** | 24 | <sub>Karachi Pakistan</sub> |
 | 391 | [Sohaib khan](https://github.com/Sohaibkhan100) <sub>&#64;Sohaibkhan100</sub> | **162** | 48 | <sub>karachi,pakistan</sub> |
 | 392 | [Faisal Masood Khan](https://github.com/fkhan79) <sub>&#64;fkhan79</sub> | **162** | 11 | <sub>Karachi,Sindh,Pakistan</sub> |
 | 393 | [Syed Muhammad Arsalan Shah](https://github.com/SyedMuhammadArsalanShah) <sub>&#64;SyedMuhammadArsalanShah</sub> | **161** | 173 | <sub>Karachi</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,989 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,019 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

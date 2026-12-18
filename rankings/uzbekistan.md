@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/pyte"><b>selectel/pyte</b></a><br><sub>Simple VTXXX-compatible linux terminal emulator</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>757</b></td>
 <td align="right">124</td>
 <td>Python</td>
 </tr>

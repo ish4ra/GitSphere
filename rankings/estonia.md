@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;225k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;225k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
 
 </div>
 
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">103</td>
+<td align="right"><b>902</b></td>
+<td align="right">104</td>
 <td>—</td>
 </tr>
 <tr>
@@ -403,15 +403,15 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">279</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">136</td>
+<td align="right"><b>878</b></td>
+<td align="right">137</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/carlrannaberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlrannaberg/claudekit"><b>carlrannaberg/claudekit</b></a><br><sub>A toolkit of custom commands, hooks, and utilities for Claude Code</sub></td>
-<td align="right"><b>763</b></td>
-<td align="right">113</td>
+<td align="right"><b>771</b></td>
+<td align="right">115</td>
 <td>TypeScript</td>
 </tr>
 <tr>

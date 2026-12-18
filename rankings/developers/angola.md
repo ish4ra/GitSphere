@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,16 +122,16 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/jofranqueira"><img src="https://avatars.githubusercontent.com/u/205443412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jofranqueira"><b>José Frangueira</b></a><br><sub>&#64;jofranqueira</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/nazarepiedady"><img src="https://avatars.githubusercontent.com/u/31008635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarepiedady"><b>Nazaré da Piedade</b></a><br><sub>&#64;nazarepiedady</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">307</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/nazarepiedady"><img src="https://avatars.githubusercontent.com/u/31008635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarepiedady"><b>Nazaré da Piedade</b></a><br><sub>&#64;nazarepiedady</sub></td>
+<td><a href="https://github.com/jofranqueira"><img src="https://avatars.githubusercontent.com/u/205443412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jofranqueira"><b>José Frangueira</b></a><br><sub>&#64;jofranqueira</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">307</td>
+<td align="right">8</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>

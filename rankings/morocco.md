@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,15 +158,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/yassinebridi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebridi/serpl"><b>yassinebridi/serpl</b></a><br><sub>A simple terminal UI for search and replace, ala VS Code.</sub></td>
-<td align="right"><b>866</b></td>
+<td align="right"><b>865</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
-<td align="right"><b>800</b></td>
-<td align="right">119</td>
+<td align="right"><b>801</b></td>
+<td align="right">120</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/s-shemmee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s-shemmee/SQL-101"><b>s-shemmee/SQL-101</b></a><br><sub>Get started with SQL database programming. This beginner&#39;s guide provides step-by-step tutorials, practical examples, e…</sub></td>
 <td align="right"><b>762</b></td>
-<td align="right">154</td>
+<td align="right">155</td>
 <td>—</td>
 </tr>
 <tr>

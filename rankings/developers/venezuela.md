@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">4</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/ahn-nath"><img src="https://avatars.githubusercontent.com/u/67247850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahn-nath"><b>Nathaly Toledo</b></a><br><sub>&#64;ahn-nath</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">42</td>
 <td><sub>Caracas, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/mardous"><img src="https://avatars.githubusercontent.com/u/37917778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mardous"><b>Christian</b></a><br><sub>&#64;mardous</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">4</td>
+<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -269,23 +269,23 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">31</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/ernestomedinam"><img src="https://avatars.githubusercontent.com/u/28765343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestomedinam"><b>Ernesto Medina</b></a><br><sub>&#64;ernestomedinam</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">101</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">34</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">31</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"LY","name":"Libya","slug":"libya"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":10,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":10,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzE5MzgwOTU=","name":"AdvancedPageControl","nameWithOwner":"mohn93/AdvancedPageControl","url":"https://github.com/mohn93/AdvancedPageControl","description":"A simple yet powerful animated page control indicator for iOS.","stars":666,"forks":78,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2020-01-05T15:34:56Z","pushedAt":"2026-04-16T17:44:15Z","archived":false,"owner":{"login":"mohn93","name":"Mohaned Benmesken","type":"User","url":"https://github.com/mohn93","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"R_kgDOHlL6tA","name":"Farhan","nameWithOwner":"tahaak67/Farhan","url":"https://github.com/tahaak67/Farhan","description":"An Android app to help you with phone addiction.","stars":213,"forks":9,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2022-06-29T15:49:07Z","pushedAt":"2026-07-12T16:00:14Z","archived":false,"owner":{"login":"tahaak67","name":"Taha Ben Ashur","type":"User","url":"https://github.com/tahaak67","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOOfoEBg","name":"Pulsr","nameWithOwner":"risc-vee/Pulsr","url":"https://github.com/risc-vee/Pulsr","description":"An in-process pub-sub broadcaster","stars":11,"forks":0,"primaryLanguage":"C#","license":null,"createdAt":"2025-04-25T13:41:36Z","pushedAt":"2025-07-18T15:29:39Z","archived":false,"owner":{"login":"risc-vee","name":"Malik Ashebani","type":"User","url":"https://github.com/risc-vee","location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk0MDMwNjc4MzM=","name":"Flutter-GetX-Auth-Api-Starter","nameWithOwner":"Alashiq/Flutter-GetX-Auth-Api-Starter","url":"https://github.com/Alashiq/Flutter-GetX-Auth-Api-Starter","description":"Starter Flutter Project (Authentication System with GetX and Restful API)","stars":10,"forks":4,"primaryLanguage":"Dart","license":null,"createdAt":"2021-09-04T13:47:19Z","pushedAt":"2021-10-16T14:36:26Z","archived":false,"owner":{"login":"Alashiq","name":"Abdulsamia Alashiq","type":"User","url":"https://github.com/Alashiq","location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d807bb80b33a6e71",
-"updatedAt": "2026-12-18T06:57:49.386Z",
+"contentHash": "193cfc50f080ffee",
+"updatedAt": "2026-12-18T12:13:57.069Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T06:57:49.386Z"
+"generatedAt": "2026-12-18T12:13:57.069Z"
 }

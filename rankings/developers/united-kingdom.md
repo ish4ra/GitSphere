@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/rohitg00"><img src="https://avatars.githubusercontent.com/u/48523873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohitg00"><b>Rohit Ghumare</b></a><br><sub>&#64;rohitg00</sub></td>
-<td align="right"><b>7,978</b></td>
+<td align="right"><b>7,981</b></td>
 <td align="right">352</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/matryer"><img src="https://avatars.githubusercontent.com/u/101659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matryer"><b>Mat Ryer</b></a><br><sub>&#64;matryer</sub></td>
-<td align="right"><b>4,166</b></td>
+<td align="right"><b>4,167</b></td>
 <td align="right">112</td>
 <td><sub>London</sub></td>
 </tr>
@@ -1474,11 +1474,11 @@
 | 816 | [javascripter](https://github.com/javascripter) <sub>&#64;javascripter</sub> | **458** | 174 | <sub>London</sub> |
 | 817 | [Jaures Beinjamin](https://github.com/Jaures-beinjamin) <sub>&#64;Jaures-beinjamin</sub> | **458** | 84 | <sub>London, England</sub> |
 | 818 | [Andrew Smith](https://github.com/silentworks) <sub>&#64;silentworks</sub> | **457** | 72 | <sub>London, UK</sub> |
-| 819 | [Rob Heaton](https://github.com/robert) <sub>&#64;robert</sub> | **457** | 46 | <sub>London</sub> |
-| 820 | [Shakker](https://github.com/shakkernerd) <sub>&#64;shakkernerd</sub> | **457** | 13 | <sub>London</sub> |
-| 821 | [Alex Choi](https://github.com/alexechoi) <sub>&#64;alexechoi</sub> | **456** | 142 | <sub>London, UK</sub> |
-| 822 | [Jacob Herper](https://github.com/jakeherp) <sub>&#64;jakeherp</sub> | **456** | 83 | <sub>London, United Kingdom</sub> |
-| 823 | [Nick Williams](https://github.com/WickyNilliams) <sub>&#64;WickyNilliams</sub> | **456** | 72 | <sub>Wales, UK</sub> |
+| 819 | [Nick Williams](https://github.com/WickyNilliams) <sub>&#64;WickyNilliams</sub> | **457** | 72 | <sub>Wales, UK</sub> |
+| 820 | [Rob Heaton](https://github.com/robert) <sub>&#64;robert</sub> | **457** | 46 | <sub>London</sub> |
+| 821 | [Shakker](https://github.com/shakkernerd) <sub>&#64;shakkernerd</sub> | **457** | 13 | <sub>London</sub> |
+| 822 | [Alex Choi](https://github.com/alexechoi) <sub>&#64;alexechoi</sub> | **456** | 142 | <sub>London, UK</sub> |
+| 823 | [Jacob Herper](https://github.com/jakeherp) <sub>&#64;jakeherp</sub> | **456** | 83 | <sub>London, United Kingdom</sub> |
 | 824 | [Cosimo Lupo](https://github.com/anthrotype) <sub>&#64;anthrotype</sub> | **455** | 281 | <sub>London</sub> |
 | 825 | [Bruno Rodrigues](https://github.com/brunocroh) <sub>&#64;brunocroh</sub> | **455** | 125 | <sub>United Kingdom</sub> |
 | 826 | [Tim Hall](https://github.com/oraclebase) <sub>&#64;oraclebase</sub> | **455** | 7 | <sub>UK</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,200 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

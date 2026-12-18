@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 428</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/MelakuDemeke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelakuDemeke/kenat"><b>MelakuDemeke/kenat</b></a><br><sub>https://www.npmjs.com/package/kenat</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">13</td>
+<td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>

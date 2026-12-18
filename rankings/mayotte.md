@@ -692,7 +692,7 @@
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/MwambaCam"><b>Dronego/MwambaCam</b></a><br><sub>Camera series for environnemental studies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -728,15 +728,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by No language detected (17 repositories)</summary>
+<summary><b>15 languages</b> — led by HTML (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 17 | ████████ | 10 | #3 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
 | HTML | 17 | ████████ | 6 | #6 <a href="https://github.com/beeraw/beeraw-hex">beeraw/beeraw-hex</a> |
+| No language detected | 16 | ███████▌ | 10 | #3 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
 | JavaScript | 11 | █████▏ | 2 | #10 <a href="https://github.com/bacardeveloper/BOTPREF">bacardeveloper/BOTPREF</a> |
+| C++ | 9 | ████▎ | 3 | #5 <a href="https://github.com/ssrb/mpitb">ssrb/mpitb</a> |
 | PHP | 8 | ███▊ | 7 | #4 <a href="https://github.com/nykopol/gpsd-client">nykopol/gpsd-client</a> |
-| C++ | 8 | ███▊ | 3 | #5 <a href="https://github.com/ssrb/mpitb">ssrb/mpitb</a> |
 | CSS | 8 | ███▊ | 3 | #17 <a href="https://github.com/Kavu-Dechet/Kavu-Front">Kavu-Dechet/Kavu-Front</a> |
 | Ruby | 8 | ███▊ | 0 | #36 <a href="https://github.com/anniou21/blog">anniou21/blog</a> |
 | TypeScript | 6 | ██▉ | 19 | #1 <a href="https://github.com/ssrb/mega-structure">ssrb/mega-structure</a> |

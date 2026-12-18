@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 458</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ivaylokenov"><img src="https://avatars.githubusercontent.com/u/3391906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivaylokenov"><b>Ivaylo Kenov</b></a><br><sub>&#64;ivaylokenov</sub></td>
-<td align="right"><b>3,764</b></td>
+<td align="right"><b>3,765</b></td>
 <td align="right">67</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -741,7 +741,7 @@
 | 107 | [Georgi Angelov](https://github.com/Wiz-IO) <sub>&#64;Wiz-IO</sub> | **174** | 62 | <sub>Bulgaria</sub> |
 | 108 | [Dobromir Hristov](https://github.com/dobromir-hristov) <sub>&#64;dobromir-hristov</sub> | **171** | 67 | <sub>Bulgaria</sub> |
 | 109 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
-| 110 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 82 | <sub>Bulgaria</sub> |
+| 110 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 83 | <sub>Bulgaria</sub> |
 | 111 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **169** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 112 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 113 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **162** | 61 | <sub>Sofia, Bulgaria</sub> |

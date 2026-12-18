@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>895</b></td>
+<td align="right"><b>896</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -369,13 +369,13 @@
 <td align="right">50</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/testplane"><b>gemini-testing/testplane</b></a><br><sub>Testplane (ex-hermione) browser test runner based on mocha and wdio</sub></td>
 <td align="right"><b>833</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/looks-same"><b>gemini-testing/looks-same</b></a><br><sub>Node.js library for comparing images</sub></td>
-<td align="right"><b>825</b></td>
+<td align="right"><b>826</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
@@ -752,7 +752,7 @@
 | Common Lisp | 1 | ▌ | 1.5k | #27 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
 | Ruby | 1 | ▌ | 1.1k | #36 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
-| Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
+| Nix | 1 | ▌ | 896 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
 | GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 575 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |

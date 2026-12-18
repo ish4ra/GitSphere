@@ -339,45 +339,45 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">5</td>
+<td><sub>North Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/MsMaddyMac"><img src="https://avatars.githubusercontent.com/u/53921783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MsMaddyMac"><b>Maddy</b></a><br><sub>&#64;MsMaddyMac</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">101</td>
 <td><sub>South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/DomenicScarcella"><img src="https://avatars.githubusercontent.com/u/76451364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DomenicScarcella"><b>Domenic Scarcella</b></a><br><sub>&#64;DomenicScarcella</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">69</td>
 <td><sub>South Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/cwallenpoole"><img src="https://avatars.githubusercontent.com/u/159607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwallenpoole"><b>Christopher Allen-Poole</b></a><br><sub>&#64;cwallenpoole</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">50</td>
 <td><sub>Northern New Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/saharVac"><img src="https://avatars.githubusercontent.com/u/31993866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saharVac"><b>Sahar Vacnich</b></a><br><sub>&#64;saharVac</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">40</td>
 <td><sub>North Jersey / New York City</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/isaulv"><img src="https://avatars.githubusercontent.com/u/585003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaulv"><b>Isaul Vargas</b></a><br><sub>&#64;isaulv</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">11</td>
 <td><sub>Central Jersey</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">5</td>
-<td><sub>North Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

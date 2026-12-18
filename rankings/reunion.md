@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/PhilDL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilDL/astro-starter-ghost"><b>PhilDL/astro-starter-ghost</b></a><br><sub>A starter template to build lightning fast websites with Ghost and Astro</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">21</td>
 <td>Astro</td>
 </tr>
@@ -750,7 +750,7 @@
 | Ruby | 2 | █▏ | 23 | #22 <a href="https://github.com/D3nX/raylib-ruby-ffi">D3nX/raylib-ruby-ffi</a> |
 | SCSS | 1 | ▋ | 157 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
 | C++ | 1 | ▋ | 100 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
-| Astro | 1 | ▋ | 63 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |
+| Astro | 1 | ▋ | 62 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |
 | TeX | 1 | ▋ | 30 | #17 <a href="https://github.com/pquentin/nnlp">pquentin/nnlp</a> |
 | Objective-C | 1 | ▋ | 11 | #31 <a href="https://github.com/SquirrelMobile/pdfview">SquirrelMobile/pdfview</a> |
 | Shell | 1 | ▋ | 10 | #34 <a href="https://github.com/edouard-claude/ironloop">edouard-claude/ironloop</a> |

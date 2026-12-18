@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,29 +859,29 @@
 | 225 | [Bl4ckSku11](https://github.com/bl4cksku11) <sub>&#64;bl4cksku11</sub> | **8** | 19 | <sub>Panama</sub> |
 | 226 | [Lourdes Morales](https://github.com/lourdes-morales) <sub>&#64;lourdes-morales</sub> | **8** | 17 | <sub>Panama City, Panama</sub> |
 | 227 | [Davis Alvarez](https://github.com/davisclick) <sub>&#64;davisclick</sub> | **8** | 14 | <sub>Panama City, Panama</sub> |
-| 228 | [Francisco Gimeno](https://github.com/kikov79) <sub>&#64;kikov79</sub> | **8** | 13 | <sub>Panama</sub> |
-| 229 | [Jose Quesada](https://github.com/jquesada92) <sub>&#64;jquesada92</sub> | **8** | 11 | <sub>Panama</sub> |
-| 230 | [Johnny Navarro](https://github.com/JohnnyJamesNavarro) <sub>&#64;JohnnyJamesNavarro</sub> | **8** | 10 | <sub>Panama</sub> |
-| 231 | [Diego Rodriguez](https://github.com/LeXeL) <sub>&#64;LeXeL</sub> | **8** | 9 | <sub>Panama</sub> |
-| 232 | [Gabriel Camargo](https://github.com/GabrielFrontDev) <sub>&#64;GabrielFrontDev</sub> | **8** | 7 | <sub>Panama</sub> |
-| 233 | [Hector Guerrero](https://github.com/hguerrero-dev) <sub>&#64;hguerrero-dev</sub> | **8** | 7 | <sub>Panama</sub> |
-| 234 | [Miguel Arrocha](https://github.com/MiguelMathCode) <sub>&#64;MiguelMathCode</sub> | **8** | 6 | <sub>Panama</sub> |
-| 235 | [Rodney](https://github.com/SirRodney) <sub>&#64;SirRodney</sub> | **8** | 3 | <sub>Panama</sub> |
-| 236 | [Jamkeatesis Sarmiento](https://github.com/JamSwiftDev) <sub>&#64;JamSwiftDev</sub> | **8** | 1 | <sub>Panama/Panama</sub> |
-| 237 | [luiserdef](https://github.com/luiserdef) <sub>&#64;luiserdef</sub> | **8** | 0 | <sub>Panamá</sub> |
-| 238 | [Nabil Aparicio](https://github.com/nabilAparicio) <sub>&#64;nabilAparicio</sub> | **7** | 60 | <sub>Panama City, Panama</sub> |
-| 239 | [V4ld3vrr4m4](https://github.com/v4ld3rr4m4) <sub>&#64;v4ld3rr4m4</sub> | **7** | 47 | <sub>Panama</sub> |
-| 240 | [Jean Carlos Nuñez](https://github.com/jeann2013) <sub>&#64;jeann2013</sub> | **7** | 45 | <sub>Panama</sub> |
-| 241 | [Rafael](https://github.com/Rafael13es) <sub>&#64;Rafael13es</sub> | **7** | 43 | <sub>Panama</sub> |
-| 242 | [rigojr](https://github.com/rigojr) <sub>&#64;rigojr</sub> | **7** | 39 | <sub>Panama</sub> |
-| 243 | [Xavier Lamela](https://github.com/sirArthurDayne) <sub>&#64;sirArthurDayne</sub> | **7** | 38 | <sub>Panama</sub> |
-| 244 | [Euris J. Rodríguez V.](https://github.com/3UR12) <sub>&#64;3UR12</sub> | **7** | 34 | <sub>Panama</sub> |
-| 245 | [Jose Saavedra](https://github.com/jose137sp) <sub>&#64;jose137sp</sub> | **7** | 27 | <sub>Panama City, Panama</sub> |
-| 246 | [Victor David Montes](https://github.com/VITIDEV06) <sub>&#64;VITIDEV06</sub> | **7** | 27 | <sub>Panama, Panama, Panama City</sub> |
-| 247 | [jonathan vergara](https://github.com/jonny0702) <sub>&#64;jonny0702</sub> | **7** | 25 | <sub>Panama</sub> |
-| 248 | [Sebastian Cheikh](https://github.com/SrPlugin) <sub>&#64;SrPlugin</sub> | **7** | 25 | <sub>Panama</sub> |
-| 249 | [Franklin Pimentel](https://github.com/Franklingp) <sub>&#64;Franklingp</sub> | **7** | 24 | <sub>Panama</sub> |
-| 250 | [Braulio Alberto Bueno](https://github.com/babuenop) <sub>&#64;babuenop</sub> | **7** | 18 | <sub>Panama</sub> |
+| 228 | [M. Luisa Carrión](https://github.com/luisacarrion) <sub>&#64;luisacarrion</sub> | **8** | 14 | <sub>Panama</sub> |
+| 229 | [Francisco Gimeno](https://github.com/kikov79) <sub>&#64;kikov79</sub> | **8** | 13 | <sub>Panama</sub> |
+| 230 | [Jose Quesada](https://github.com/jquesada92) <sub>&#64;jquesada92</sub> | **8** | 11 | <sub>Panama</sub> |
+| 231 | [Johnny Navarro](https://github.com/JohnnyJamesNavarro) <sub>&#64;JohnnyJamesNavarro</sub> | **8** | 10 | <sub>Panama</sub> |
+| 232 | [Diego Rodriguez](https://github.com/LeXeL) <sub>&#64;LeXeL</sub> | **8** | 9 | <sub>Panama</sub> |
+| 233 | [Gabriel Camargo](https://github.com/GabrielFrontDev) <sub>&#64;GabrielFrontDev</sub> | **8** | 7 | <sub>Panama</sub> |
+| 234 | [Hector Guerrero](https://github.com/hguerrero-dev) <sub>&#64;hguerrero-dev</sub> | **8** | 7 | <sub>Panama</sub> |
+| 235 | [Miguel Arrocha](https://github.com/MiguelMathCode) <sub>&#64;MiguelMathCode</sub> | **8** | 6 | <sub>Panama</sub> |
+| 236 | [Rodney](https://github.com/SirRodney) <sub>&#64;SirRodney</sub> | **8** | 3 | <sub>Panama</sub> |
+| 237 | [Jamkeatesis Sarmiento](https://github.com/JamSwiftDev) <sub>&#64;JamSwiftDev</sub> | **8** | 1 | <sub>Panama/Panama</sub> |
+| 238 | [luiserdef](https://github.com/luiserdef) <sub>&#64;luiserdef</sub> | **8** | 0 | <sub>Panamá</sub> |
+| 239 | [Nabil Aparicio](https://github.com/nabilAparicio) <sub>&#64;nabilAparicio</sub> | **7** | 60 | <sub>Panama City, Panama</sub> |
+| 240 | [V4ld3vrr4m4](https://github.com/v4ld3rr4m4) <sub>&#64;v4ld3rr4m4</sub> | **7** | 47 | <sub>Panama</sub> |
+| 241 | [Jean Carlos Nuñez](https://github.com/jeann2013) <sub>&#64;jeann2013</sub> | **7** | 45 | <sub>Panama</sub> |
+| 242 | [Rafael](https://github.com/Rafael13es) <sub>&#64;Rafael13es</sub> | **7** | 43 | <sub>Panama</sub> |
+| 243 | [rigojr](https://github.com/rigojr) <sub>&#64;rigojr</sub> | **7** | 39 | <sub>Panama</sub> |
+| 244 | [Xavier Lamela](https://github.com/sirArthurDayne) <sub>&#64;sirArthurDayne</sub> | **7** | 38 | <sub>Panama</sub> |
+| 245 | [Euris J. Rodríguez V.](https://github.com/3UR12) <sub>&#64;3UR12</sub> | **7** | 34 | <sub>Panama</sub> |
+| 246 | [Jose Saavedra](https://github.com/jose137sp) <sub>&#64;jose137sp</sub> | **7** | 27 | <sub>Panama City, Panama</sub> |
+| 247 | [Victor David Montes](https://github.com/VITIDEV06) <sub>&#64;VITIDEV06</sub> | **7** | 27 | <sub>Panama, Panama, Panama City</sub> |
+| 248 | [jonathan vergara](https://github.com/jonny0702) <sub>&#64;jonny0702</sub> | **7** | 25 | <sub>Panama</sub> |
+| 249 | [Sebastian Cheikh](https://github.com/SrPlugin) <sub>&#64;SrPlugin</sub> | **7** | 25 | <sub>Panama</sub> |
+| 250 | [Franklin Pimentel](https://github.com/Franklingp) <sub>&#64;Franklingp</sub> | **7** | 24 | <sub>Panama</sub> |
 
 </details>
 
@@ -890,9 +890,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [JoseG1990](https://github.com/josegl06) <sub>&#64;josegl06</sub> | **7** | 15 | <sub>Panama</sub> |
-| 252 | [Rafael Chung](https://github.com/Rchungye) <sub>&#64;Rchungye</sub> | **7** | 15 | <sub>Panama, Panama City</sub> |
-| 253 | [M. Luisa Carrión](https://github.com/luisacarrion) <sub>&#64;luisacarrion</sub> | **7** | 14 | <sub>Panama</sub> |
+| 251 | [Braulio Alberto Bueno](https://github.com/babuenop) <sub>&#64;babuenop</sub> | **7** | 18 | <sub>Panama</sub> |
+| 252 | [JoseG1990](https://github.com/josegl06) <sub>&#64;josegl06</sub> | **7** | 15 | <sub>Panama</sub> |
+| 253 | [Rafael Chung](https://github.com/Rchungye) <sub>&#64;Rchungye</sub> | **7** | 15 | <sub>Panama, Panama City</sub> |
 | 254 | [Fernando Castillo Valdés](https://github.com/nandocdev) <sub>&#64;nandocdev</sub> | **7** | 14 | <sub>Panama, Panama City</sub> |
 | 255 | [Randol H Gonzalez](https://github.com/randol696) <sub>&#64;randol696</sub> | **7** | 14 | <sub>Chitre Panama</sub> |
 | 256 | [ENNUBA](https://github.com/EnnubaBPMN2) <sub>&#64;EnnubaBPMN2</sub> | **7** | 13 | <sub>Panama</sub> |
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,495 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 5 of 81 in round 1.
+- **Location discovery:** term 8 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 372</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -243,20 +243,20 @@
 <td align="right">32</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/wp-update-server"><b>YahnisElsts/wp-update-server</b></a><br><sub>A custom update API for WordPress plugins and themes. Intended to be used in conjunction with my plugin-update-checker…</sub></td>
 <td align="right"><b>884</b></td>
-<td align="right">178</td>
+<td align="right">177</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
-<td align="right"><b>883</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/erica-synths.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erica-synths/diy-eurorack"><b>erica-synths/diy-eurorack</b></a><br><sub>Erica Synths DIY Eurorack Modules</sub></td>
-<td align="right"><b>786</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">99</td>
 <td>—</td>
 </tr>

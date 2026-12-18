@@ -529,8 +529,8 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/dj-navarro"><img src="https://avatars.githubusercontent.com/u/56789665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dj-navarro"><b>Kalh</b></a><br><sub>&#64;dj-navarro</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">9</td>
+<td align="right"><b>11</b></td>
+<td align="right">10</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

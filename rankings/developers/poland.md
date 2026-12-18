@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 432</sub></a> |
+| <a href="../poland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 436</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1157,11 +1157,11 @@
 | 507 | [Pedro Silva](https://github.com/pedrocoutinhosilva) <sub>&#64;pedrocoutinhosilva</sub> | **165** | 16 | <sub>Warsaw, Poland</sub> |
 | 508 | [Aleksander Smywiński-Pohl](https://github.com/apohllo) <sub>&#64;apohllo</sub> | **164** | 113 | <sub>Poland</sub> |
 | 509 | [Vitalii Bobrov](https://github.com/vitaliy-bobrov) <sub>&#64;vitaliy-bobrov</sub> | **164** | 51 | <sub>Wrocław, Poland</sub> |
-| 510 | [Łukasz Zmysło](https://github.com/ZMASLO) <sub>&#64;ZMASLO</sub> | **164** | 20 | <sub>Poand, Katowice</sub> |
-| 511 | [Kamil Król](https://github.com/KPKrol85) <sub>&#64;KPKrol85</sub> | **164** | 19 | <sub>Poland</sub> |
-| 512 | [Nafis Faysal](https://github.com/nafisfaysal) <sub>&#64;nafisfaysal</sub> | **163** | 58 | <sub>Poland</sub> |
-| 513 | [Oleh](https://github.com/OlegWock) <sub>&#64;OlegWock</sub> | **163** | 52 | <sub>Poland</sub> |
-| 514 | [Mikhail Peraviortkin](https://github.com/micode-ai) <sub>&#64;micode-ai</sub> | **163** | 30 | <sub>Gdansk, Poland</sub> |
+| 510 | [Mikhail Peraviortkin](https://github.com/micode-ai) <sub>&#64;micode-ai</sub> | **164** | 30 | <sub>Gdansk, Poland</sub> |
+| 511 | [Łukasz Zmysło](https://github.com/ZMASLO) <sub>&#64;ZMASLO</sub> | **164** | 20 | <sub>Poand, Katowice</sub> |
+| 512 | [Kamil Król](https://github.com/KPKrol85) <sub>&#64;KPKrol85</sub> | **164** | 19 | <sub>Poland</sub> |
+| 513 | [Nafis Faysal](https://github.com/nafisfaysal) <sub>&#64;nafisfaysal</sub> | **163** | 58 | <sub>Poland</sub> |
+| 514 | [Oleh](https://github.com/OlegWock) <sub>&#64;OlegWock</sub> | **163** | 52 | <sub>Poland</sub> |
 | 515 | [Mikolaj Dobrucki](https://github.com/mikolajdobrucki) <sub>&#64;mikolajdobrucki</sub> | **163** | 12 | <sub>Kraków, Poland</sub> |
 | 516 | [Mateusz Piórowski](https://github.com/mpiorowski) <sub>&#64;mpiorowski</sub> | **162** | 67 | <sub>Poland</sub> |
 | 517 | [mateuszbuda](https://github.com/mateuszbuda) <sub>&#64;mateuszbuda</sub> | **162** | 63 | <sub>Warsaw, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,067 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,086 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

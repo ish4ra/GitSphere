@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 416</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;191k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;191k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
 
 </div>
 
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/DSVW"><b>stamparm/DSVW</b></a><br><sub>Damn Small Vulnerable Web</sub></td>
-<td align="right"><b>887</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">382</td>
 <td>Python</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/loboris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo"><b>loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</b></a><br><sub>MicroPython for ESP32 with psRAM support</sub></td>
-<td align="right"><b>876</b></td>
+<td align="right"><b>877</b></td>
 <td align="right">348</td>
 <td>C</td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/ivan-sincek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-sincek/penetration-testing-cheat-sheet"><b>ivan-sincek/penetration-testing-cheat-sheet</b></a><br><sub>Work in progress...</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">167</td>
 <td>PHP</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ai-resume-analyzer"><b>adrianhajdin/ai-resume-analyzer</b></a><br><sub>AI-powered Resume Analyzer built with React &amp; Puter.js. Includes seamless auth, upload and store resumes, and match can…</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>829</b></td>
 <td align="right">215</td>
 <td>JavaScript</td>
 </tr>
@@ -691,34 +691,34 @@
 <td align="right">96</td>
 <td><img src="https://github.com/ditdot-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ditdot-dev/vue-flow-form"><b>ditdot-dev/vue-flow-form</b></a><br><sub>Create conversational conditional-logic forms with Vue.js.</sub></td>
 <td align="right"><b>804</b></td>
-<td align="right">173</td>
+<td align="right">172</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-native-movie-app"><b>adrianhajdin/react-native-movie-app</b></a><br><sub>Get hands-on with React Native and Expo in this crash course! Build a mobile movie app from scratch, and learn essentia…</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">241</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_crowdfunding"><b>adrianhajdin/project&#95;crowdfunding</b></a><br><sub>With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethere…</sub></td>
-<td align="right"><b>780</b></td>
+<td align="right"><b>781</b></td>
 <td align="right">396</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/podcastr"><b>adrianhajdin/podcastr</b></a></td>
-<td align="right"><b>774</b></td>
+<td align="right"><b>775</b></td>
 <td align="right">150</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/identYwaf"><b>stamparm/identYwaf</b></a><br><sub>Blind WAF identification tool</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">128</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | Perl | 1 | ▎ | 1.8k | #34 <a href="https://github.com/kost/dvcs-ripper">kost/dvcs-ripper</a> |
 | Rust | 1 | ▎ | 1.6k | #39 <a href="https://github.com/hudikhq/hoodik">hudikhq/hoodik</a> |
 | VBA | 1 | ▎ | 1.4k | #51 <a href="https://github.com/ivankokan/Excel2LaTeX">ivankokan/Excel2LaTeX</a> |
-| C | 1 | ▎ | 876 | #90 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
+| C | 1 | ▎ | 877 | #90 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
 | Vue | 1 | ▎ | 804 | #96 <a href="https://github.com/ditdot-dev/vue-flow-form">ditdot-dev/vue-flow-form</a> |
 
 </details>
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 760 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 759 stars; 150 attributed candidates are tracked.
 - 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

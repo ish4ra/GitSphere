@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/devn7ck"><img src="https://avatars.githubusercontent.com/u/70990830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devn7ck"><b>Nicholas A. K.</b></a><br><sub>&#64;devn7ck</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">9</td>
+<td><sub>Ghana.</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/teflon40"><img src="https://avatars.githubusercontent.com/u/125450033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teflon40"><b>Bernard Frimpong</b></a><br><sub>&#64;teflon40</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">8</td>
 <td><sub>Kumasi, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/devn7ck"><img src="https://avatars.githubusercontent.com/u/70990830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devn7ck"><b>Nicholas A. K.</b></a><br><sub>&#64;devn7ck</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">9</td>
-<td><sub>Ghana.</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

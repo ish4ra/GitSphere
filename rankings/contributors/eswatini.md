@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/benele-m"><img src="https://avatars.githubusercontent.com/u/259622962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benele-m"><b>Benele Mamba</b></a><br><sub>&#64;benele-m · 1 followers</sub></td>
+<td><a href="https://github.com/benele-m"><img src="https://avatars.githubusercontent.com/u/259622962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benele-m"><b>Benele Mamba</b></a><br><sub>&#64;benele-m · 2 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">37</td>
 <td align="right">0</td>

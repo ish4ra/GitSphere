@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/AgriEmpower"><b>samertall/AgriEmpower</b></a><br><sub>A platform to educate female farmers in Rwanda to fight food insecurity and child malnutrition.</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><img src="https://github.com/yazd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazd/DKit"><b>yazd/DKit</b></a><br><sub>DKit is a package to aid developing D programs using Sublime Text 3.</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/orpc-shield"><b>omar-dulaimi/orpc-shield</b></a><br><sub>🛡 An oRPC tool to ease the creation of permission layer</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/AgriEmpower"><b>samertall/AgriEmpower</b></a><br><sub>A platform to educate female farmers in Rwanda to fight food insecurity and child malnutrition.</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>

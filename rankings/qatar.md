@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/NextJS-RealEstate-Clone"><b>vahid-nejad/NextJS-RealEstate-Clone</b></a></td>
+<td align="right"><b>62</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/iamwebwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamwebwiz/staff-management-system"><b>iamwebwiz/staff-management-system</b></a><br><sub>Manage your staff from one place. Featuring Staff leave management 🏖, payslips 💵 generation &amp; emailing, messaging 📨a…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">40</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/NextJS-RealEstate-Clone"><b>vahid-nejad/NextJS-RealEstate-Clone</b></a></td>
-<td align="right"><b>61</b></td>
-<td align="right">15</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -743,7 +743,7 @@
 | Java | 5 | █▊ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | C# | 4 | █▍ | 184 | #60 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
 | Kotlin | 3 | █ | 603 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
-| PHP | 3 | █ | 147 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
+| PHP | 3 | █ | 147 | #52 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 311 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
 | PowerShell | 1 | ▍ | 112 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |

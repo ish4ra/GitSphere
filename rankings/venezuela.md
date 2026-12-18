@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
-<td align="right"><b>879</b></td>
-<td align="right">48</td>
+<td align="right"><b>880</b></td>
+<td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>841</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">104</td>
 <td>C</td>
 </tr>

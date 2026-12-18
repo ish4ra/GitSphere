@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 427</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;480k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;480k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
 
 </div>
 
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>901</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/imbaniac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbaniac/awesome-blockchain"><b>imbaniac/awesome-blockchain</b></a><br><sub>Curated list of blockchain services and exchanges 🔥🏦🔥🏦🔥🏦🔥</sub></td>
 <td align="right"><b>894</b></td>
-<td align="right">171</td>
+<td align="right">172</td>
 <td>—</td>
 </tr>
 <tr>
@@ -663,35 +663,35 @@
 <td align="right">92</td>
 <td><img src="https://github.com/cubedro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubedro/eth-netstats"><b>cubedro/eth-netstats</b></a><br><sub>Ethereum Network Stats</sub></td>
 <td align="right"><b>858</b></td>
-<td align="right">544</td>
+<td align="right">543</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/andreipfeiffer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreipfeiffer/css-in-js"><b>andreipfeiffer/css-in-js</b></a><br><sub>A thorough analysis of all the current CSS-in-JS solutions with SSR &amp; TypeScript support for Next.js</sub></td>
-<td align="right"><b>853</b></td>
+<td align="right"><b>850</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/trpc-sveltekit"><b>icflorescu/trpc-sveltekit</b></a><br><sub>End-to-end typesafe APIs with tRPC.io for your SvelteKit applications.</sub></td>
-<td align="right"><b>834</b></td>
-<td align="right">44</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">191</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">95</td>
+<td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/trpc-sveltekit"><b>icflorescu/trpc-sveltekit</b></a><br><sub>End-to-end typesafe APIs with tRPC.io for your SvelteKit applications.</sub></td>
+<td align="right"><b>834</b></td>
+<td align="right">45</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">96</td>
 <td><img src="https://github.com/cloudbase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudbase/windows-imaging-tools"><b>cloudbase/windows-imaging-tools</b></a><br><sub>Tools to automate the creation of a Windows image for OpenStack, supporting KVM, Hyper-V, ESXi and more.</sub></td>
-<td align="right"><b>797</b></td>
-<td align="right">243</td>
+<td align="right"><b>798</b></td>
+<td align="right">242</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>786</b></td>
-<td align="right">154</td>
+<td align="right"><b>788</b></td>
+<td align="right">155</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
 | CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
 | Assembly | 1 | ▎ | 935 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
-| Shell | 1 | ▎ | 786 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
+| Shell | 1 | ▎ | 788 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 
 </details>
 

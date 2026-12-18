@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -989,8 +989,8 @@
 | 347 | [Frozenberrys](https://github.com/FrozenBerrys) <sub>&#64;FrozenBerrys</sub> | **4** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 348 | [gray](https://github.com/Ganaa0910) <sub>&#64;Ganaa0910</sub> | **4** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 349 | [Namka](https://github.com/Namnantseren) <sub>&#64;Namnantseren</sub> | **4** | 11 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 350 | [Dulguun Otgon](https://github.com/dulguun0225) <sub>&#64;dulguun0225</sub> | **4** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 351 | [Erdenee](https://github.com/Rudensama) <sub>&#64;Rudensama</sub> | **4** | 10 | <sub>Mongolia</sub> |
+| 350 | [Erdenee](https://github.com/Rudensama) <sub>&#64;Rudensama</sub> | **4** | 11 | <sub>Mongolia</sub> |
+| 351 | [Dulguun Otgon](https://github.com/dulguun0225) <sub>&#64;dulguun0225</sub> | **4** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 352 | [Khureltulga Batgerel](https://github.com/tulgaab) <sub>&#64;tulgaab</sub> | **4** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 353 | [Enkh-Amgalan Bayarsaikhan](https://github.com/Amgalan1999) <sub>&#64;Amgalan1999</sub> | **4** | 9 | <sub>UB Mongolia</sub> |
 | 354 | [Tuvshinsaikhan](https://github.com/makearesolution) <sub>&#64;makearesolution</sub> | **4** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,356 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 14 of 152 in round 1.
+- Organizations are excluded. 1,357 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 17 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/fitoprincipe"><img src="https://avatars.githubusercontent.com/u/10751505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitoprincipe"><b>Rodrigo E. Principe</b></a><br><sub>&#64;fitoprincipe</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">61</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/chinoogawa"><img src="https://avatars.githubusercontent.com/u/4343403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinoogawa"><b>Gustavo Nicolas Ogawa</b></a><br><sub>&#64;chinoogawa</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">4</td>
-<td><sub>Argentina, Buenos Aires</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateolafalce"><b>Mateo Lafalce</b></a><br><sub>&#64;mateolafalce</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">82</td>
 <td><sub>Argentina</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/chinoogawa"><img src="https://avatars.githubusercontent.com/u/4343403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinoogawa"><b>Gustavo Nicolas Ogawa</b></a><br><sub>&#64;chinoogawa</sub></td>
+<td align="right"><b>571</b></td>
+<td align="right">4</td>
+<td><sub>Argentina, Buenos Aires</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -873,15 +873,15 @@
 | 239 | [Wan Cirone](https://github.com/WanCirone) <sub>&#64;WanCirone</sub> | **174** | 21 | <sub>Buenos Aires, Argentina</sub> |
 | 240 | [Federico Andres Lois](https://github.com/redknightlois) <sub>&#64;redknightlois</sub> | **173** | 51 | <sub>Buenos Aires - Argentina</sub> |
 | 241 | [Cristhian Duran](https://github.com/durancristhian) <sub>&#64;durancristhian</sub> | **173** | 49 | <sub>Buenos Aires, Argentina</sub> |
-| 242 | [Natanael Lima](https://github.com/natanael-lima) <sub>&#64;natanael-lima</sub> | **173** | 37 | <sub>Jujuy, Argentina</sub> |
-| 243 | [JuanJo Ciarlante](https://github.com/jjo) <sub>&#64;jjo</sub> | **172** | 104 | <sub>Mendoza, Argentina</sub> |
-| 244 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **172** | 85 | <sub>Argentina</sub> |
+| 242 | [JuanJo Ciarlante](https://github.com/jjo) <sub>&#64;jjo</sub> | **172** | 104 | <sub>Mendoza, Argentina</sub> |
+| 243 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **172** | 85 | <sub>Argentina</sub> |
+| 244 | [Natanael Lima](https://github.com/natanael-lima) <sub>&#64;natanael-lima</sub> | **172** | 37 | <sub>Jujuy, Argentina</sub> |
 | 245 | [Pablo Ruiz](https://github.com/pabloruiz55) <sub>&#64;pabloruiz55</sub> | **172** | 36 | <sub>Buenos Aires, Argentina</sub> |
 | 246 | [César Casas](https://github.com/lortmorris) <sub>&#64;lortmorris</sub> | **172** | 13 | <sub>Buenos Aires, Argentina</sub> |
 | 247 | [Masse Fierro](https://github.com/elmasse) <sub>&#64;elmasse</sub> | **171** | 38 | <sub>La Plata, Buenos Aires.</sub> |
 | 248 | [Santiago Carmuega](https://github.com/scarmuega) <sub>&#64;scarmuega</sub> | **171** | 32 | <sub>Buenos Aires, Argentina</sub> |
-| 249 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **170** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
-| 250 | [Ramiro Saenz](https://github.com/saenzramiro) <sub>&#64;saenzramiro</sub> | **170** | 38 | <sub>Rosario, Argentina</sub> |
+| 249 | [Ramiro Saenz](https://github.com/saenzramiro) <sub>&#64;saenzramiro</sub> | **170** | 38 | <sub>Rosario, Argentina</sub> |
+| 250 | [Alberto Solino](https://github.com/asolino) <sub>&#64;asolino</sub> | **170** | 8 | <sub>Argentina</sub> |
 
 </details>
 
@@ -890,11 +890,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Alberto Solino](https://github.com/asolino) <sub>&#64;asolino</sub> | **170** | 8 | <sub>Argentina</sub> |
+| 251 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **169** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
 | 252 | [Arthur ITurres](https://github.com/ITurres) <sub>&#64;ITurres</sub> | **168** | 73 | <sub>Cordoba - Argentina</sub> |
 | 253 | [Andrés Nicolás Tonello](https://github.com/andreuscafe) <sub>&#64;andreuscafe</sub> | **168** | 57 | <sub>Buenos Aires, Argentina</sub> |
 | 254 | [Fermin Rodriguez Penelas](https://github.com/ferminrp) <sub>&#64;ferminrp</sub> | **168** | 24 | <sub>Buenos Aires, Argentina</sub> |
-| 255 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **167** | 107 | <sub>Argentina - Buenos Aires</sub> |
+| 255 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **166** | 107 | <sub>Argentina - Buenos Aires</sub> |
 | 256 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **165** | 33 | <sub>Buenos Aires</sub> |
 | 257 | [Matias Vallejos](https://github.com/mativallej) <sub>&#64;mativallej</sub> | **165** | 32 | <sub>Argentina</sub> |
 | 258 | [Caos binario](https://github.com/caosbinario) <sub>&#64;caosbinario</sub> | **164** | 10 | <sub>Buenos Aires, Argentina</sub> |

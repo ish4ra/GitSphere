@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Hexendi"><img src="https://avatars.githubusercontent.com/u/223420433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hexendi"><b>HxND</b></a><br><sub>&#64;Hexendi</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">11</td>
 <td><sub>Mauritania</sub></td>
 </tr>
@@ -1145,7 +1145,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 473 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 62 of 104 in round 1.
+- **Location discovery:** term 65 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

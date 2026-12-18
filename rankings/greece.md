@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;413k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;413k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GR.json">JSON</a>
 
 </div>
 
@@ -493,22 +493,22 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
+<td align="right"><b>900</b></td>
+<td align="right">163</td>
+<td>Emacs Lisp</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/iridakos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iridakos/goto"><b>iridakos/goto</b></a><br><sub>Alias and navigate to directories with tab completion in Linux</sub></td>
 <td align="right"><b>900</b></td>
 <td align="right">63</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">163</td>
-<td>Emacs Lisp</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>894</b></td>
+<td align="right"><b>895</b></td>
 <td align="right">106</td>
 <td>Java</td>
 </tr>
@@ -522,21 +522,21 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>867</b></td>
+<td align="right"><b>869</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/manoss96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manoss96/pregex"><b>manoss96/pregex</b></a><br><sub>PRegEx - Programmable Regular Expressions</sub></td>
-<td align="right"><b>857</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/android-simg2img"><b>anestisb/android-simg2img</b></a><br><sub>Tool to convert Android sparse images to raw images</sub></td>
-<td align="right"><b>848</b></td>
+<td align="right"><b>849</b></td>
 <td align="right">226</td>
 <td>C++</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/fakiolinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fakiolinho/react-loading"><b>fakiolinho/react-loading</b></a><br><sub>React component for loading animations</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">107</td>
 <td>TypeScript</td>
 </tr>
@@ -579,36 +579,36 @@
 <td align="right">80</td>
 <td><img src="https://github.com/cyb3rmik3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyb3rmik3/KQL-threat-hunting-queries"><b>cyb3rmik3/KQL-threat-hunting-queries</b></a><br><sub>A repository of KQL queries focused on threat hunting and threat detecting for Microsoft Sentinel &amp; Microsoft XDR (Form…</sub></td>
 <td align="right"><b>811</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE</b></a><br><sub>Raylib C++ Starter Template for VSCODE</sub></td>
-<td align="right"><b>810</b></td>
-<td align="right">60</td>
+<td align="right"><b>811</b></td>
+<td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/tsironis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsironis/lockr"><b>tsironis/lockr</b></a><br><sub>A minimal API wrapper for localStorage</sub></td>
-<td align="right"><b>808</b></td>
+<td align="right"><b>809</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/ThanosFisherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThanosFisherman/WifiUtils"><b>ThanosFisherman/WifiUtils</b></a> <sub>archived</sub><br><sub>Easily Connect to WiFi Networks</sub></td>
-<td align="right"><b>799</b></td>
-<td align="right">207</td>
-<td>Java</td>
+<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
+<td align="right"><b>808</b></td>
+<td align="right">75</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-mvfg"><b>Swordpdf/ps5-mvfg</b></a><br><sub>Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu</sub></td>
-<td align="right"><b>795</b></td>
-<td align="right">71</td>
-<td>C</td>
+<td><img src="https://github.com/ThanosFisherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThanosFisherman/WifiUtils"><b>ThanosFisherman/WifiUtils</b></a> <sub>archived</sub><br><sub>Easily Connect to WiFi Networks</sub></td>
+<td align="right"><b>800</b></td>
+<td align="right">207</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/GeopJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeopJr/Tuba"><b>GeopJr/Tuba</b></a><br><sub>Browse the Fediverse</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">74</td>
 <td>Vala</td>
 </tr>
@@ -633,30 +633,30 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
-<td align="right"><b>761</b></td>
-<td align="right">52</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/rewindui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rewindui/rewindui"><b>rewindui/rewindui</b></a><br><sub>A React component library for building modern web applications using Tailwind CSS.</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
+<td align="right"><b>760</b></td>
+<td align="right">52</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">90</td>
 <td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
 <td align="right"><b>757</b></td>
-<td align="right">166</td>
+<td align="right">167</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>752</b></td>
-<td align="right">102</td>
+<td align="right"><b>754</b></td>
+<td align="right">103</td>
 <td>—</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | Shell | 6 | ██▋ | 32k | #4 <a href="https://github.com/k4m4/terminals-are-sexy">k4m4/terminals-are-sexy</a> |
 | Go | 5 | ██▎ | 38k | #2 <a href="https://github.com/kataras/iris">kataras/iris</a> |
 | TypeScript | 5 | ██▎ | 4.8k | #46 <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda">bitloops/ddd-hexagonal-cqrs-es-eda</a> |
-| C | 5 | ██▎ | 4.3k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
+| C | 5 | ██▎ | 4.4k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
 | CSS | 3 | █▍ | 20k | #3 <a href="https://github.com/Chalarangelo/30-seconds-of-css">Chalarangelo/30-seconds-of-css</a> |
 | HTML | 3 | █▍ | 16k | #5 <a href="https://github.com/lipis/flag-icons">lipis/flag-icons</a> |
 | Java | 3 | █▍ | 4.3k | #29 <a href="https://github.com/chrisk44/Hijacker">chrisk44/Hijacker</a> |
@@ -755,7 +755,7 @@
 | TeX | 1 | ▌ | 1.3k | #48 <a href="https://github.com/dspinellis/latex-advice">dspinellis/latex-advice</a> |
 | Makefile | 1 | ▌ | 835 | #75 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
 | R | 1 | ▌ | 816 | #77 <a href="https://github.com/Mcompetitions/M4-methods">Mcompetitions/M4-methods</a> |
-| Vala | 1 | ▌ | 766 | #86 <a href="https://github.com/GeopJr/Tuba">GeopJr/Tuba</a> |
+| Vala | 1 | ▌ | 767 | #86 <a href="https://github.com/GeopJr/Tuba">GeopJr/Tuba</a> |
 | Vim Script | 1 | ▌ | 764 | #87 <a href="https://github.com/z4p5a9/blamer.nvim">z4p5a9/blamer.nvim</a> |
 | C# | 1 | ▌ | 730 | #93 <a href="https://github.com/abatsakidis/PDFDeSecure">abatsakidis/PDFDeSecure</a> |
 

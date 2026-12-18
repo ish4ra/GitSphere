@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -853,7 +853,7 @@
 | 219 | [fsamy-an](https://github.com/Fenohasina22) <sub>&#64;Fenohasina22</sub> | **21** | 3 | <sub>Antananarivo, Madagascar</sub> |
 | 220 | [Christian RAVELOJAONA](https://github.com/ChristianMDG) <sub>&#64;ChristianMDG</sub> | **20** | 92 | <sub>Antananarivo Madagascar</sub> |
 | 221 | [Niaina](https://github.com/niainamahefa) <sub>&#64;niainamahefa</sub> | **20** | 30 | <sub>Madagascar</sub> |
-| 222 | [Natanaël RALAIVOAVY](https://github.com/NathanRael) <sub>&#64;NathanRael</sub> | **20** | 28 | <sub>Fianarantsoa Madagascar</sub> |
+| 222 | [Natanaël RALAIVOAVY](https://github.com/NathanRael) <sub>&#64;NathanRael</sub> | **20** | 29 | <sub>Fianarantsoa Madagascar</sub> |
 | 223 | [NyAary](https://github.com/NyAary29) <sub>&#64;NyAary29</sub> | **20** | 16 | <sub>Madagascar Antananarivo</sub> |
 | 224 | [hei-teacher](https://github.com/hei-teacher) <sub>&#64;hei-teacher</sub> | **20** | 8 | <sub>Antananarivo Madagascar</sub> |
 | 225 | [Miora Raoeliarijaona](https://github.com/MioraRaoeliarijaona) <sub>&#64;MioraRaoeliarijaona</sub> | **20** | 4 | <sub>Madagascar</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,698 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 4 of 174 in round 1.
+- **Location discovery:** term 7 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -83,7 +83,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 30 | 🇸🇩 [Sudan](./sudan.md) | 🟡 100 | 2.9k | <sub>wadgamaraldeen/My-Hunting-Methodolo… · ★ 457</sub> |
 | 31 | 🇷🇪 [Réunion](./reunion.md) | 🟡 100 | 2.7k | <sub>edouard-claude/snip · ★ 492</sub> |
 | 32 | 🇹🇬 [Togo](./togo.md) | 🟡 100 | 2.7k | <sub>HACKER2025998/cvedeck · ★ 490</sub> |
-| 33 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.6k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 867</sub> |
+| 33 | 🇱🇷 [Liberia](./liberia.md) | 🟡 100 | 2.6k | <sub>JimmyLiang-lzm/biliDownloader&#95;GUI · ★ 868</sub> |
 | 34 | 🇧🇼 [Botswana](./botswana.md) | 🟡 100 | 2.1k | <sub>darula-hpp/shimmer-from-structure · ★ 1.1k</sub> |
 | 35 | 🇲🇼 [Malawi](./malawi.md) | 🟡 100 | 2.0k | <sub>ngomile/anigrab · ★ 135</sub> |
 | 36 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 100 | 1.8k | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> |
@@ -93,7 +93,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 1.0k | <sub>Ziyadsk/scc · ★ 123</sub> |
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 891 | <sub>gokoururi/homepage · ★ 132</sub> |
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 757 | <sub>kodjodevf/d4rt · ★ 77</sub> |
-| 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 667 | <sub>ntu-aris/MMAUD · ★ 300</sub> |
+| 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 666 | <sub>ntu-aris/MMAUD · ★ 300</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 625 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 510 | <sub>alidi-hassani/IMEI-Tracker · ★ 15</sub> |
@@ -161,7 +161,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 42 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 100 | 9.9k | <sub>tortuvshin/open-apps · ★ 4.5k</sub> |
 | 43 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 100 | 9.2k | <sub>eszdman/PhotonCamera · ★ 1.2k</sub> |
 | 44 | 🇵🇸 [Palestine](./palestine.md) | 🟡 100 | 6.8k | <sub>skmail/responsive-viewer · ★ 847</sub> |
-| 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 788</sub> |
+| 45 | 🇾🇪 [Yemen](./yemen.md) | 🟡 100 | 5.3k | <sub>AhmedSaadi0/NibrasShell · ★ 790</sub> |
 | 46 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 4.2k | <sub>vbauerster/mpb · ★ 2.5k</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 100 | 1.9k | <sub>opensoldat/opensoldat · ★ 1.5k</sub> |
 | 48 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 100 | 1.6k | <sub>shukkkur/VolleyVision · ★ 343</sub> |

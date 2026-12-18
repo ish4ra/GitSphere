@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 355</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,15 +235,15 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">57</td>
+<td align="right"><b>804</b></td>
+<td align="right">59</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/vkuznecovas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkuznecovas/mouthful"><b>vkuznecovas/mouthful</b></a><br><sub>Mouthful is a self-hosted alternative to Disqus</sub></td>
 <td align="right"><b>777</b></td>
-<td align="right">43</td>
+<td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"BR","name":"Brazil","slug":"brazil"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":378,"candidates":2332,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":378,"candidates":2340,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg2ODMzNzg=","login":"gustavoguanabara","name":"Gustavo Guanabara","url":"https://github.com/gustavoguanabara","avatarUrl":"https://avatars.githubusercontent.com/u/8683378?s=80&v=4","followers":118860,"publicRepos":16,"location":"Rio de Janeiro, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjU0MzIyODU0","login":"rafaballerini","name":"Rafaella Ballerini","url":"https://github.com/rafaballerini","avatarUrl":"https://avatars.githubusercontent.com/u/54322854?s=80&v=4","followers":60161,"publicRepos":62,"location":"Santa Catarina, Brasil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgwNjU4MDU2","login":"joaoflaviosantos","name":"João Flávio Santos","url":"https://github.com/joaoflaviosantos","avatarUrl":"https://avatars.githubusercontent.com/u/80658056?s=80&v=4","followers":379,"publicRepos":3,"location":"Criciúma-SC, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjE3MzQwODM5","login":"glaucotodesco","name":"Glauco Todesco","url":"https://github.com/glaucotodesco","avatarUrl":"https://avatars.githubusercontent.com/u/17340839?s=80&v=4","followers":378,"publicRepos":216,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "8bb69acd52ac1703",
-"updatedAt": "2026-12-18T11:34:01.393Z",
+"contentHash": "e5d6dc2a0178cf01",
+"updatedAt": "2026-12-18T12:13:57.069Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T11:34:01.393Z"
+"generatedAt": "2026-12-18T12:13:57.069Z"
 }

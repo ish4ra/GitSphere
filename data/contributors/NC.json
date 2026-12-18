@@ -5,7 +5,7 @@
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":320,"measuredAccounts":320,"measurementBacklog":0,"window":{"from":"2025-12-13T22:00:00Z","to":"2026-12-13T22:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":62,"terms":65,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":320,"measuredAccounts":320,"measurementBacklog":0,"window":{"from":"2025-12-13T22:00:00Z","to":"2026-12-13T22:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":65,"terms":65,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcxMDk4NTY=","login":"MelanieGault","name":"Mélanie","url":"https://github.com/MelanieGault","avatarUrl":"https://avatars.githubusercontent.com/u/7109856?s=80&v=4","followers":4,"publicRepos":65,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13","contributions":{"public":7107,"commits":4169,"pullRequests":2523,"reviews":1,"issues":414,"repositories":0,"windowFrom":"2025-12-13T22:00:00Z","windowTo":"2026-12-13T22:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOD7m1JQ","login":"NAVIGUIDE-for-Berry-Mappemonde","name":"Clément Filisetti","url":"https://github.com/NAVIGUIDE-for-Berry-Mappemonde","avatarUrl":"https://avatars.githubusercontent.com/u/263828773?s=80&v=4","followers":2,"publicRepos":0,"location":"Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":4909,"commits":4113,"pullRequests":634,"reviews":160,"issues":1,"repositories":0,"windowFrom":"2025-12-16T10:00:00Z","windowTo":"2026-12-16T10:00:00Z","measuredOn":"2026-12-16"}},
@@ -144,8 +144,8 @@
   {"rank":135,"id":"U_kgDOFNOJZw","login":"tamfraicheur-emilie","name":"Tamfraicheur","url":"https://github.com/tamfraicheur-emilie","avatarUrl":"https://avatars.githubusercontent.com/u/349407591?s=80&v=4","followers":0,"publicRepos":0,"location":"nouvelle calédonie","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T14:00:00Z","windowTo":"2026-12-17T14:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":136,"id":"U_kgDOEOxIgg","login":"Workload-HR","name":"Hennerick ROY","url":"https://github.com/Workload-HR","avatarUrl":"https://avatars.githubusercontent.com/u/283920514?s=80&v=4","followers":0,"publicRepos":0,"location":"New caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T14:00:00Z","windowTo":"2026-12-17T14:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "4f4bba6763c84933",
-"updatedAt": "2026-12-18T06:57:49.386Z",
+"contentHash": "572cdd3ab52c6010",
+"updatedAt": "2026-12-18T12:13:57.069Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T06:57:49.386Z"
+"generatedAt": "2026-12-18T12:13:57.069Z"
 }

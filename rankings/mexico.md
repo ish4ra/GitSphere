@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 410</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/eddiesigner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddiesigner/sketch-map-generator"><b>eddiesigner/sketch-map-generator</b></a><br><sub>Sketch plugin to fill a shape with a map generated from a given location using Google Maps and Mapbox</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>846</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-sweet-theme"><b>EliverLara/firefox-sweet-theme</b></a><br><sub>:candy: A dark and modern theme for firefox with vibrant colors</sub></td>
-<td align="right"><b>820</b></td>
-<td align="right">39</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">175</td>
+<td align="right"><b>822</b></td>
+<td align="right">177</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/obie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obie/claude-on-rails"><b>obie/claude-on-rails</b></a><br><sub>A development framework for Ruby on Rails developers using Claude Code, inspired by SuperClaude</sub></td>
 <td align="right"><b>819</b></td>
 <td align="right">47</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-sweet-theme"><b>EliverLara/firefox-sweet-theme</b></a><br><sub>:candy: A dark and modern theme for firefox with vibrant colors</sub></td>
+<td align="right"><b>819</b></td>
+<td align="right">39</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">48</td>

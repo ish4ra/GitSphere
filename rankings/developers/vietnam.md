@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -738,7 +738,7 @@
 | 104 | [Tran Minh Tan](https://github.com/tanbaycu) <sub>&#64;tanbaycu</sub> | **339** | 60 | <sub>Vietnam</sub> |
 | 105 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **336** | 1,116 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 106 | [Nguyễn Anh Nhân](https://github.com/monokaijs) <sub>&#64;monokaijs</sub> | **335** | 237 | <sub>Hanoi, Vietnam</sub> |
-| 107 | [Hong Phuc Nguyen](https://github.com/xnohat) <sub>&#64;xnohat</sub> | **334** | 165 | <sub>Vietnam</sub> |
+| 107 | [Hong Phuc Nguyen](https://github.com/xnohat) <sub>&#64;xnohat</sub> | **335** | 165 | <sub>Vietnam</sub> |
 | 108 | [Trần Ngọc Tiến](https://github.com/ngoctienTNT) <sub>&#64;ngoctienTNT</sub> | **330** | 58 | <sub>Hồ Chí Minh</sub> |
 | 109 | [toan](https://github.com/phamtoantn1) <sub>&#64;phamtoantn1</sub> | **329** | 5 | <sub>viet nam</sub> |
 | 110 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **327** | 80 | <sub>Ho Chi Minh, Vietnam</sub> |
@@ -879,9 +879,9 @@
 | 245 | [Nguyễn Minh Nguyên](https://github.com/nax-handle) <sub>&#64;nax-handle</sub> | **170** | 43 | <sub>Việt Nam</sub> |
 | 246 | [Đỗ Thành](https://github.com/thanhdo1110) <sub>&#64;thanhdo1110</sub> | **170** | 33 | <sub>Việt Nam</sub> |
 | 247 | [Trấn Thành](https://github.com/thanhfuho1) <sub>&#64;thanhfuho1</sub> | **170** | 1 | <sub>Việt Nam</sub> |
-| 248 | [DaiDH](https://github.com/id1945) <sub>&#64;id1945</sub> | **169** | 81 | <sub>Việt Nam</sub> |
-| 249 | [Huỳnh Trần Khanh](https://github.com/huynhtrankhanh) <sub>&#64;huynhtrankhanh</sub> | **169** | 68 | <sub>Vietnam</sub> |
-| 250 | [Nguyễn Đức Chiến](https://github.com/nobipm) <sub>&#64;nobipm</sub> | **169** | 0 | <sub>Hồ Chí Minh</sub> |
+| 248 | [Nick / Hoài Nhớ](https://github.com/hoainho) <sub>&#64;hoainho</sub> | **169** | 121 | <sub>Ho Chi Minh</sub> |
+| 249 | [DaiDH](https://github.com/id1945) <sub>&#64;id1945</sub> | **169** | 81 | <sub>Việt Nam</sub> |
+| 250 | [Huỳnh Trần Khanh](https://github.com/huynhtrankhanh) <sub>&#64;huynhtrankhanh</sub> | **169** | 68 | <sub>Vietnam</sub> |
 
 </details>
 
@@ -890,15 +890,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Nick / Hoài Nhớ](https://github.com/hoainho) <sub>&#64;hoainho</sub> | **168** | 121 | <sub>Ho Chi Minh</sub> |
+| 251 | [Nguyễn Đức Chiến](https://github.com/nobipm) <sub>&#64;nobipm</sub> | **169** | 0 | <sub>Hồ Chí Minh</sub> |
 | 252 | [Phuong Le](https://github.com/func25) <sub>&#64;func25</sub> | **168** | 23 | <sub>Vietnam</sub> |
 | 253 | [QUANG-HUY-BINH PHAM](https://github.com/HBinhCT) <sub>&#64;HBinhCT</sub> | **168** | 3 | <sub>Cần Thơ, Vietnam</sub> |
-| 254 | [Xinh Nguyen](https://github.com/ntxinh) <sub>&#64;ntxinh</sub> | **167** | 142 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 255 | [Quan Doan](https://github.com/xbucks) <sub>&#64;xbucks</sub> | **167** | 75 | <sub>Vietnam</sub> |
-| 256 | [Quan Hua](https://github.com/quanhua92) <sub>&#64;quanhua92</sub> | **167** | 61 | <sub>Ho Chi Minh city, Vietnam</sub> |
-| 257 | [Nguyen Truong Giang](https://github.com/talenguyen) <sub>&#64;talenguyen</sub> | **166** | 275 | <sub>Ho Chi Minh city, Vietnam</sub> |
-| 258 | [Zin Myo Maung](https://github.com/phoelapyae) <sub>&#64;phoelapyae</sub> | **166** | 269 | <sub>Vietnam</sub> |
-| 259 | [Vu Tuan Hai](https://github.com/vutuanhai237) <sub>&#64;vutuanhai237</sub> | **166** | 64 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 254 | [Zin Myo Maung](https://github.com/phoelapyae) <sub>&#64;phoelapyae</sub> | **167** | 269 | <sub>Vietnam</sub> |
+| 255 | [Xinh Nguyen](https://github.com/ntxinh) <sub>&#64;ntxinh</sub> | **167** | 142 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 256 | [Vu Tuan Hai](https://github.com/vutuanhai237) <sub>&#64;vutuanhai237</sub> | **167** | 64 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 257 | [Quan Hua](https://github.com/quanhua92) <sub>&#64;quanhua92</sub> | **167** | 61 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 258 | [Nguyen Truong Giang](https://github.com/talenguyen) <sub>&#64;talenguyen</sub> | **166** | 275 | <sub>Ho Chi Minh city, Vietnam</sub> |
+| 259 | [Quan Doan](https://github.com/xbucks) <sub>&#64;xbucks</sub> | **166** | 75 | <sub>Vietnam</sub> |
 | 260 | [Trần Minh Sáng](https://github.com/tmsanghoclaptrinh) <sub>&#64;tmsanghoclaptrinh</sub> | **166** | 61 | <sub>Hanoi, Vietnam</sub> |
 | 261 | [Ha](https://github.com/huynhsamha) <sub>&#64;huynhsamha</sub> | **166** | 55 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 262 | [Nguyen Huy Phat](https://github.com/PhatBK) <sub>&#64;PhatBK</sub> | **165** | 190 | <sub>Việt Nam</sub> |
@@ -1160,10 +1160,10 @@
 | 510 | [Hien Vuong](https://github.com/hienvd) <sub>&#64;hienvd</sub> | **93** | 48 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 511 | [Dr Mo El-Haj](https://github.com/drelhaj) <sub>&#64;drelhaj</sub> | **93** | 30 | <sub>Hanoi, Vietnam</sub> |
 | 512 | [duong xuanmanh](https://github.com/duongxuanmanh) <sub>&#64;duongxuanmanh</sub> | **93** | 1 | <sub>vietnam</sub> |
-| 513 | [Võ Văn Hoàng Tuân](https://github.com/whoant) <sub>&#64;whoant</sub> | **92** | 81 | <sub>Nha Trang, VietNam</sub> |
-| 514 | [Huy Hieu PHAM](https://github.com/huyhieupham) <sub>&#64;huyhieupham</sub> | **92** | 12 | <sub>Hanoi, Vietnam</sub> |
-| 515 | [ThuanPhat](https://github.com/ThuanPhat1908) <sub>&#64;ThuanPhat1908</sub> | **92** | 2 | <sub>VietNam</sub> |
-| 516 | [Nguyen Thuan Duong](https://github.com/ThuanNaN) <sub>&#64;ThuanNaN</sub> | **92** | 0 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 513 | [Nguyen Thuan Duong](https://github.com/ThuanNaN) <sub>&#64;ThuanNaN</sub> | **93** | 0 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 514 | [Võ Văn Hoàng Tuân](https://github.com/whoant) <sub>&#64;whoant</sub> | **92** | 81 | <sub>Nha Trang, VietNam</sub> |
+| 515 | [Huy Hieu PHAM](https://github.com/huyhieupham) <sub>&#64;huyhieupham</sub> | **92** | 12 | <sub>Hanoi, Vietnam</sub> |
+| 516 | [ThuanPhat](https://github.com/ThuanPhat1908) <sub>&#64;ThuanPhat1908</sub> | **92** | 2 | <sub>VietNam</sub> |
 | 517 | [Hung Nguyen](https://github.com/nguyenanhung) <sub>&#64;nguyenanhung</sub> | **91** | 685 | <sub>Hanoi, Vietnam</sub> |
 | 518 | [Phát Nguyễn (Fast)](https://github.com/phatnguyenuit) <sub>&#64;phatnguyenuit</sub> | **91** | 233 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 519 | [Tuan Nguyen](https://github.com/tuzkituan) <sub>&#64;tuzkituan</sub> | **91** | 36 | <sub>Ho Chi Minh City, Vietnam</sub> |

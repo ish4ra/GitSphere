@@ -20,7 +20,7 @@
   {"rank":11,"id":"MDQ6VXNlcjIyNDQxMTg3","login":"lininn","name":"Emerson Towne","url":"https://github.com/lininn","avatarUrl":"https://avatars.githubusercontent.com/u/22441187?s=80&v=4","followers":2,"publicRepos":80,"location":"029 ,Bosco Views ,Aishaburgh ,South Carolina ,Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":12,"id":"MDQ6VXNlcjg3MDE3Mzg0","login":"Sneethe","name":"Charles Tamzarian","url":"https://github.com/Sneethe","avatarUrl":"https://avatars.githubusercontent.com/u/87017384?s=80&v=4","followers":2,"publicRepos":59,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":13,"id":"MDQ6VXNlcjM2NTkyNzMy","login":"riehjs","name":"Brijesh","url":"https://github.com/riehjs","avatarUrl":"https://avatars.githubusercontent.com/u/36592732?s=80&v=4","followers":2,"publicRepos":18,"location":"honeycomb","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
-  {"rank":14,"id":"MDQ6VXNlcjc1Mjc2MDc=","login":"mangiBr","name":"Brian Mangi","url":"https://github.com/mangiBr","avatarUrl":"https://avatars.githubusercontent.com/u/7527607?s=80&v=4","followers":2,"publicRepos":11,"location":"Honiara, Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":14,"id":"MDQ6VXNlcjc1Mjc2MDc=","login":"mangiBr","name":"Brian Mangi","url":"https://github.com/mangiBr","avatarUrl":"https://avatars.githubusercontent.com/u/7527607?s=80&v=4","followers":2,"publicRepos":11,"location":"Honiara, Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":15,"id":"U_kgDOCihqOw","login":"Pegah461","name":"Perry Siola","url":"https://github.com/Pegah461","avatarUrl":"https://avatars.githubusercontent.com/u/170420795?s=80&v=4","followers":2,"publicRepos":7,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":16,"id":"MDQ6VXNlcjM0NjIwMDM5","login":"replica47","name":"Emmanuel Tora Jnr","url":"https://github.com/replica47","avatarUrl":"https://avatars.githubusercontent.com/u/34620039?s=80&v=4","followers":2,"publicRepos":4,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":17,"id":"MDQ6VXNlcjE4MjUyNDg3","login":"seishimaybeC","name":"Saria","url":"https://github.com/seishimaybeC","avatarUrl":"https://avatars.githubusercontent.com/u/18252487?s=80&v=4","followers":2,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
@@ -104,8 +104,8 @@
   {"rank":95,"id":"MDQ6VXNlcjc1NjU4NTA1","login":"tokenteamhub","name":"Token","url":"https://github.com/tokenteamhub","avatarUrl":"https://avatars.githubusercontent.com/u/75658505?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":96,"id":"MDQ6VXNlcjkyOTExNTg=","login":"wanikwai","name":"wanikwai","url":"https://github.com/wanikwai","avatarUrl":"https://avatars.githubusercontent.com/u/9291158?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-15"}
 ],
-"contentHash": "421ba129b6abbab9",
-"updatedAt": "2026-12-18T10:09:22.206Z",
+"contentHash": "114cf820f038b77a",
+"updatedAt": "2026-12-18T12:13:57.069Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-18T10:09:22.206Z"
+"generatedAt": "2026-12-18T12:13:57.069Z"
 }

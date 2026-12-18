@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,29 +115,29 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
+<td align="right"><b>939</b></td>
+<td align="right">283</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/dondai1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dondai1234/master-fetch"><b>dondai1234/master-fetch</b></a><br><sub>MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no AP…</sub></td>
 <td align="right"><b>910</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
-<td align="right"><b>855</b></td>
-<td align="right">268</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">16</td>
 <td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/youtube_player_flutter"><b>sarbagyastha/youtube&#95;player&#95;flutter</b></a><br><sub>A Flutter plugin for inline playback or streaming of YouTube videos using the official iFrame Player API.</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">1,003</td>
+<td align="right">1,004</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>Receipt OCR: turn receipt photos into structured JSON with vision LLMs. CLI, library and API for any OpenAI-compatible…</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>773</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>

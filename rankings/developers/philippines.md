@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 420</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 423</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -801,8 +801,8 @@
 | 167 | [Simon Degala Campos](https://github.com/simoncampos1022) <sub>&#64;simoncampos1022</sub> | **172** | 41 | <sub>Tanay, Philippines</sub> |
 | 168 | [Fyke](https://github.com/ultraelectronica) <sub>&#64;ultraelectronica</sub> | **170** | 41 | <sub>Manila, Philippines</sub> |
 | 169 | [Aj Dumanhug](https://github.com/ajdumanhug) <sub>&#64;ajdumanhug</sub> | **169** | 41 | <sub>Manila, Philippines</sub> |
-| 170 | [Martin](https://github.com/JM-creater) <sub>&#64;JM-creater</sub> | **168** | 26 | <sub>Cebu City</sub> |
-| 171 | [Ting](https://github.com/ting-prado) <sub>&#64;ting-prado</sub> | **167** | 30 | <sub>Gingoog City, Philippines</sub> |
+| 170 | [Ting](https://github.com/ting-prado) <sub>&#64;ting-prado</sub> | **168** | 30 | <sub>Gingoog City, Philippines</sub> |
+| 171 | [Martin](https://github.com/JM-creater) <sub>&#64;JM-creater</sub> | **168** | 26 | <sub>Cebu City</sub> |
 | 172 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **164** | 30 | <sub>Philippines</sub> |
 | 173 | [Erna-kristi Martinez](https://github.com/emartinezUBaguio) <sub>&#64;emartinezUBaguio</sub> | **164** | 7 | <sub>Baguio City, Philippines</sub> |
 | 174 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **162** | 94 | <sub>Davao City</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,979 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,014 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

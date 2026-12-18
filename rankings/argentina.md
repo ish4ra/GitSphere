@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 486</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
 
 </div>
 
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/shin"><b>linuxmobile/shin</b></a><br><sub>A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">48</td>
 <td>Nix</td>
 </tr>
@@ -598,31 +598,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/Haervwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haervwe/open-webui-tools"><b>Haervwe/open-webui-tools</b></a><br><sub>Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerfu…</sub></td>
+<td align="right"><b>848</b></td>
+<td align="right">89</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/vault-development.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vault-development/react-native-svg-uri"><b>vault-development/react-native-svg-uri</b></a><br><sub>Render SVG images in React Native from an URL or static file</sub></td>
 <td align="right"><b>847</b></td>
 <td align="right">323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Haervwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haervwe/open-webui-tools"><b>Haervwe/open-webui-tools</b></a><br><sub>Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerfu…</sub></td>
-<td align="right"><b>845</b></td>
-<td align="right">89</td>
+<td align="right">85</td>
+<td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/instaBrute"><b>chinoogawa/instaBrute</b></a><br><sub>Instagram bruteforce exploit module</sub></td>
+<td align="right"><b>834</b></td>
+<td align="right">182</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
 <td align="right"><b>833</b></td>
 <td align="right">55</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/instaBrute"><b>chinoogawa/instaBrute</b></a><br><sub>Instagram bruteforce exploit module</sub></td>
-<td align="right"><b>832</b></td>
-<td align="right">182</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">63</td>
+<td align="right"><b>780</b></td>
+<td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/aaaguirrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaaguirrep/offensive-docker"><b>aaaguirrep/offensive-docker</b></a> <sub>archived</sub><br><sub>Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch a…</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>773</b></td>
 <td align="right">157</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/rolodato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rolodato/dotenv-safe"><b>rolodato/dotenv-safe</b></a><br><sub>Load environment variables from .env and ensure they are all present</sub></td>
-<td align="right"><b>766</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">93</td>
 <td>JavaScript</td>
 </tr>
@@ -753,10 +753,10 @@
 | Nim | 1 | ▍ | 1.1k | #55 <a href="https://github.com/juancarlospaco/faster-than-requests">juancarlospaco/faster-than-requests</a> |
 | Starlark | 1 | ▍ | 1.0k | #61 <a href="https://github.com/lucperkins/colossus">lucperkins/colossus</a> |
 | Pug | 1 | ▍ | 930 | #71 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
-| Nix | 1 | ▍ | 889 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
+| Nix | 1 | ▍ | 892 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
 | Processing | 1 | ▍ | 879 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
-| Dockerfile | 1 | ▍ | 772 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
+| Dockerfile | 1 | ▍ | 773 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
 | Elixir | 1 | ▍ | 719 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
 
 </details>

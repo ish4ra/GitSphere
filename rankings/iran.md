@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,21 +193,21 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ramtinak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramtinak/InstagramApiSharp"><b>ramtinak/InstagramApiSharp</b></a><br><sub>A complete Private Instagram API for .NET (C#, VB.NET).</sub></td>
-<td align="right"><b>895</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">243</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
-<td align="right"><b>864</b></td>
+<td align="right"><b>865</b></td>
 <td align="right">127</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">115</td>
 <td>HTML</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/mhbashari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhbashari/awesome-persian-nlp-ir"><b>mhbashari/awesome-persian-nlp-ir</b></a><br><sub>Curated List of Persian Natural Language Processing and Information Retrieval Tools and Resources</sub></td>
 <td align="right"><b>773</b></td>
-<td align="right">119</td>
+<td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/webkiller"><b>ultrasecurity/webkiller</b></a><br><sub>agentic recon &amp; exploitation engine for bug bounty &amp; pentest.</sub></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>757</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>

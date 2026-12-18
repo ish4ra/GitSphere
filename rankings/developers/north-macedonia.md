@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 332</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 336</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1126,10 +1126,10 @@
 | 484 | [Vlado Bozhinovski](https://github.com/vlado-b) <sub>&#64;vlado-b</sub> | **6** | 25 | <sub>Skopje, Macedonia</sub> |
 | 485 | [Viktor Sadikovic](https://github.com/viktorsadikovic) <sub>&#64;viktorsadikovic</sub> | **6** | 23 | <sub>Skopje, Macedonia</sub> |
 | 486 | [Blagoja Bozinovski](https://github.com/blagojabozinovski) <sub>&#64;blagojabozinovski</sub> | **6** | 21 | <sub>Bitola</sub> |
-| 487 | [Nikola Stanojkovski](https://github.com/nikolaStanojkovski) <sub>&#64;nikolaStanojkovski</sub> | **6** | 20 | <sub>Skopje, North Macedonia</sub> |
-| 488 | [Stefan-Davido](https://github.com/Stefan-Davido) <sub>&#64;Stefan-Davido</sub> | **6** | 20 | <sub>Skopje Macedonia</sub> |
-| 489 | [Boban](https://github.com/BobanNikolov) <sub>&#64;BobanNikolov</sub> | **6** | 19 | <sub>Macedonia</sub> |
-| 490 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **6** | 19 | <sub>Skopje, Macedonia</sub> |
+| 487 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **6** | 20 | <sub>Skopje, Macedonia</sub> |
+| 488 | [Nikola Stanojkovski](https://github.com/nikolaStanojkovski) <sub>&#64;nikolaStanojkovski</sub> | **6** | 20 | <sub>Skopje, North Macedonia</sub> |
+| 489 | [Stefan-Davido](https://github.com/Stefan-Davido) <sub>&#64;Stefan-Davido</sub> | **6** | 20 | <sub>Skopje Macedonia</sub> |
+| 490 | [Boban](https://github.com/BobanNikolov) <sub>&#64;BobanNikolov</sub> | **6** | 19 | <sub>Macedonia</sub> |
 | 491 | [Endrit Ambari](https://github.com/eambari) <sub>&#64;eambari</sub> | **6** | 18 | <sub>Skopje, North Macedonia</sub> |
 | 492 | [Milan Trpchevski](https://github.com/MilanTrpchevski) <sub>&#64;MilanTrpchevski</sub> | **6** | 18 | <sub>Macedonia</sub> |
 | 493 | [Alex](https://github.com/shaklev) <sub>&#64;shaklev</sub> | **6** | 18 | <sub>Stip,Macedonia</sub> |

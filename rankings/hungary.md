@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
 
 </div>
 
@@ -487,21 +487,21 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/redis-ui"><b>patrikx3/redis-ui</b></a><br><sub>📡 P3X Redis UI: A highly functional and convenient database GUI that fits in your pocket, accessible on both responsiv…</sub></td>
-<td align="right"><b>811</b></td>
-<td align="right">75</td>
+<td align="right"><b>810</b></td>
+<td align="right">76</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/gulyasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gulyasm/jsonui"><b>gulyasm/jsonui</b></a> <sub>archived</sub><br><sub>jsonui is an interactive JSON explorer on your command line</sub></td>
 <td align="right"><b>805</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Hexworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexworks/zircon"><b>Hexworks/zircon</b></a><br><sub>Zircon is an extensible and user-friendly, multiplatform tile engine.</sub></td>
-<td align="right"><b>797</b></td>
+<td align="right"><b>798</b></td>
 <td align="right">134</td>
 <td>Kotlin</td>
 </tr>
@@ -515,22 +515,22 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/raszi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raszi/node-tmp"><b>raszi/node-tmp</b></a><br><sub>Temporary file and directory creator for node.js</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">105</td>
+<td align="right"><b>774</b></td>
+<td align="right">108</td>
 <td>JavaScript</td>
 </tr>
 <tr>

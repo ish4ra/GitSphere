@@ -6,9 +6,9 @@
 "terms": {"count":210,"fingerprint":"210:b1f00a4e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Philippines","kind":"users","queue":[{"metric":[9,10],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:06:38.131Z","stats":{"splits":28,"leaves":26,"pages":110}},
+"active": {"term":"Philippines","kind":"users","queue":[{"metric":[9,10],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:06:38.131Z","stats":{"splits":28,"leaves":26,"pages":116}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":138,"pages":110,"accounts":4448},
+"stats": {"requests":144,"pages":116,"accounts":4748},
 "updatedAt": "2026-11-24T01:06:38.131Z"
 }

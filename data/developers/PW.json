@@ -9,7 +9,7 @@
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3MDk1Nzk4","login":"nbaulesglobalsolutions","name":"Ngirngerikl Baules","url":"https://github.com/nbaulesglobalsolutions","avatarUrl":"https://avatars.githubusercontent.com/u/17095798?s=80&v=4","followers":23,"publicRepos":32,"location":"Koror, Palau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjMxNzg0NjE1","login":"jbalbalosa","name":"Jeffrey Balbalosa","url":"https://github.com/jbalbalosa","avatarUrl":"https://avatars.githubusercontent.com/u/31784615?s=80&v=4","followers":16,"publicRepos":176,"location":"Koror, Palau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
-  {"rank":3,"id":"MDQ6VXNlcjgwOTY4MDg=","login":"bcys","name":"Gaius bcys","url":"https://github.com/bcys","avatarUrl":"https://avatars.githubusercontent.com/u/8096808?s=80&v=4","followers":0,"publicRepos":14,"location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":3,"id":"MDQ6VXNlcjgwOTY4MDg=","login":"bcys","name":"Gaius bcys","url":"https://github.com/bcys","avatarUrl":"https://avatars.githubusercontent.com/u/8096808?s=80&v=4","followers":0,"publicRepos":14,"location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"U_kgDOCTITQQ","login":"1CherryCandy1","name":"1CherryCandy1","url":"https://github.com/1CherryCandy1","avatarUrl":"https://avatars.githubusercontent.com/u/154276673?s=80&v=4","followers":0,"publicRepos":5,"location":"Ngerulmud","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-16"},
   {"rank":5,"id":"U_kgDOCt_8wg","login":"courteousgold","name":null,"url":"https://github.com/courteousgold","avatarUrl":"https://avatars.githubusercontent.com/u/182451394?s=80&v=4","followers":0,"publicRepos":5,"location":"Palau (PW)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-15"},
   {"rank":6,"id":"U_kgDOEM4ewA","login":"yukihikohatta","name":"Yukihiko Hatta","url":"https://github.com/yukihikohatta","avatarUrl":"https://avatars.githubusercontent.com/u/281943744?s=80&v=4","followers":0,"publicRepos":5,"location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -25,8 +25,8 @@
   {"rank":16,"id":"U_kgDOCVJk2Q","login":"palaulanguage","name":"Palau Language Commission","url":"https://github.com/palaulanguage","avatarUrl":"https://avatars.githubusercontent.com/u/156394713?s=80&v=4","followers":0,"publicRepos":0,"location":"PCC Building, Koror","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-14"},
   {"rank":17,"id":"MDQ6VXNlcjc2NzcwMzg2","login":"theLobsterRevolution","name":null,"url":"https://github.com/theLobsterRevolution","avatarUrl":"https://avatars.githubusercontent.com/u/76770386?s=80&v=4","followers":0,"publicRepos":0,"location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"}
 ],
-"contentHash": "0c0d0019f4863683",
-"updatedAt": "2026-12-18T10:09:22.206Z",
+"contentHash": "1fc42366a18be220",
+"updatedAt": "2026-12-18T12:13:57.069Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T10:09:22.206Z"
+"generatedAt": "2026-12-18T12:13:57.069Z"
 }

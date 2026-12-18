@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 346</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 348</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1038,8 +1038,8 @@
 | 396 | [Benyamin Mokhtarpour](https://github.com/benjimkh) <sub>&#64;benjimkh</sub> | **4** | 21 | <sub>Tehran-Qatar</sub> |
 | 397 | [Maria](https://github.com/Maria-Aidarus) <sub>&#64;Maria-Aidarus</sub> | **4** | 20 | <sub>Doha, Qatar</sub> |
 | 398 | [Ubaid Ismail](https://github.com/ubaidismail) <sub>&#64;ubaidismail</sub> | **4** | 19 | <sub>Qatar</sub> |
-| 399 | [Hari Govind](https://github.com/harigovind-m) <sub>&#64;harigovind-m</sub> | **4** | 17 | <sub>Qatar, Doha</sub> |
-| 400 | [Abd El-Rahman Seada](https://github.com/Aboodseada1) <sub>&#64;Aboodseada1</sub> | **4** | 16 | <sub>Doha, Qatar</sub> |
+| 399 | [Abd El-Rahman Seada](https://github.com/Aboodseada1) <sub>&#64;Aboodseada1</sub> | **4** | 17 | <sub>Doha, Qatar</sub> |
+| 400 | [Hari Govind](https://github.com/harigovind-m) <sub>&#64;harigovind-m</sub> | **4** | 17 | <sub>Qatar, Doha</sub> |
 | 401 | [Muhammad Noman](https://github.com/nomankhan1012) <sub>&#64;nomankhan1012</sub> | **4** | 16 | <sub>Doha, Qatar</sub> |
 | 402 | [Zaib Ali](https://github.com/Zaibali9999) <sub>&#64;Zaibali9999</sub> | **4** | 16 | <sub>doha, Qatar</sub> |
 | 403 | [Aminu Aminaldo](https://github.com/aminuaminaldo) <sub>&#64;aminuaminaldo</sub> | **4** | 14 | <sub>Al Khor, Qatar</sub> |

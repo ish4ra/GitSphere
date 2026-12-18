@@ -157,24 +157,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/adwoakwabrown"><img src="https://avatars.githubusercontent.com/u/305814630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adwoakwabrown"><b>Ammar Rajihi</b></a><br><sub>&#64;adwoakwabrown</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">2</td>
+<td><sub>Irbid, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/RazanAl-Quran"><img src="https://avatars.githubusercontent.com/u/55733363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RazanAl-Quran"><b>Razan Al-Quran</b></a><br><sub>&#64;RazanAl-Quran</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">133</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Mohammed-jalamneh"><img src="https://avatars.githubusercontent.com/u/234012929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-jalamneh"><b>Mohammed jalamneh</b></a><br><sub>&#64;Mohammed-jalamneh</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">11</td>
 <td><sub>Irbid , Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/adwoakwabrown"><img src="https://avatars.githubusercontent.com/u/305814630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adwoakwabrown"><b>Ammar Rajihi</b></a><br><sub>&#64;adwoakwabrown</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">2</td>
-<td><sub>Irbid, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">65</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefinetlyNotAI"><b>Shahm Najeeb</b></a><br><sub>&#64;DefinetlyNotAI</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td><sub>Jordan, Amman</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/leenallafi"><img src="https://avatars.githubusercontent.com/u/134053024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leenallafi"><b>leen</b></a><br><sub>&#64;leenallafi</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">3</td>
 <td><sub>Amman , Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Revxrsal"><img src="https://avatars.githubusercontent.com/u/26172484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Revxrsal"><b>Ali Al-Kasasbeh</b></a><br><sub>&#64;Revxrsal</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">97</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/roaaabualeeqa"><img src="https://avatars.githubusercontent.com/u/52521355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roaaabualeeqa"><b>Roaa Abualigah</b></a><br><sub>&#64;roaaabualeeqa</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">89</td>
 <td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">65</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1672,7 +1672,7 @@
 | Jordan-Amman | 16 | ▍ | #4 <a href="https://github.com/tjoudeh">&#64;tjoudeh</a> |
 | Amman Jordan | 16 | ▍ | #48 <a href="https://github.com/se-abdallah">&#64;se-abdallah</a> |
 | Jordan - Amman | 16 | ▍ | #143 <a href="https://github.com/AhmedSakkijha">&#64;AhmedSakkijha</a> |
-| Irbid | 8 | ▎ | #21 <a href="https://github.com/Mohammed-jalamneh">&#64;Mohammed-jalamneh</a> |
+| Irbid | 8 | ▎ | #20 <a href="https://github.com/adwoakwabrown">&#64;adwoakwabrown</a> |
 | Zarqa | 6 | ▏ | #519 <a href="https://github.com/Viltho">&#64;Viltho</a> |
 | Irbid - Jordan | 5 | ▏ | #190 <a href="https://github.com/Leenhazaimeh">&#64;Leenhazaimeh</a> |
 | Irbid-Jordan | 4 | ▏ | #264 <a href="https://github.com/WllaTalafha">&#64;WllaTalafha</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>792</b></td>
 <td align="right">100</td>
 <td>C</td>
 </tr>
@@ -741,7 +741,7 @@
 | Rust | 5 | █▉ | 36 | #31 <a href="https://github.com/aantoooon/BinanceConnector">aantoooon/BinanceConnector</a> |
 | TeX | 3 | █▏ | 132 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
 | No language detected | 3 | █▏ | 22 | #21 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
-| C | 2 | ▊ | 814 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
+| C | 2 | ▊ | 815 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
 | HTML | 2 | ▊ | 11 | #43 <a href="https://github.com/pragmaticpapers/pragmaticpapers.github.io">pragmaticpapers/pragmaticpapers.github.…</a> |
 | C++ | 2 | ▊ | 7 | #61 <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken">WingWR/A-ZeldaGame-Based-On-Awaken</a> |
 | Shell | 2 | ▊ | 7 | #60 <a href="https://github.com/Oqaasileriffik/lt-course">Oqaasileriffik/lt-course</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 507</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adam-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adam-p/markdown-here"><b>adam-p/markdown-here</b></a><br><sub>Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.</sub></td>
-<td align="right"><b>60,235</b></td>
-<td align="right">10,938</td>
+<td align="right"><b>60,236</b></td>
+<td align="right">10,935</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ziishaned.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziishaned/learn-regex"><b>ziishaned/learn-regex</b></a><br><sub>Learn regex the easy way</sub></td>
-<td align="right"><b>46,021</b></td>
-<td align="right">6,075</td>
+<td align="right"><b>46,017</b></td>
+<td align="right">6,071</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ibraheemdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibraheemdev/modern-unix"><b>ibraheemdev/modern-unix</b></a><br><sub>A collection of modern/faster/saner alternatives to common unix commands.</sub></td>
-<td align="right"><b>33,045</b></td>
-<td align="right">824</td>
+<td align="right"><b>33,041</b></td>
+<td align="right">823</td>
 <td>—</td>
 </tr>
 <tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/StevenBlack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenBlack/hosts"><b>StevenBlack/hosts</b></a><br><sub>🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, soci…</sub></td>
-<td align="right"><b>31,602</b></td>
-<td align="right">2,469</td>
+<td align="right"><b>31,614</b></td>
+<td align="right">2,467</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/syl20bnr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syl20bnr/spacemacs"><b>syl20bnr/spacemacs</b></a><br><sub>A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it&#39;s Emacs &#42;and&#42; Vim!</sub></td>
-<td align="right"><b>24,564</b></td>
-<td align="right">4,806</td>
+<td align="right"><b>24,559</b></td>
+<td align="right">4,804</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/k4yt3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4yt3x/video2x"><b>k4yt3x/video2x</b></a><br><sub>A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.</sub></td>
-<td align="right"><b>23,119</b></td>
-<td align="right">2,026</td>
+<td align="right"><b>23,157</b></td>
+<td align="right">2,029</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/stas00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stas00/ml-engineering"><b>stas00/ml-engineering</b></a><br><sub>Machine Learning Engineering Open Book</sub></td>
-<td align="right"><b>19,871</b></td>
-<td align="right">1,325</td>
+<td align="right"><b>19,890</b></td>
+<td align="right">1,332</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/clauderic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clauderic/dnd-kit"><b>clauderic/dnd-kit</b></a><br><sub>The modern toolkit for building drag and drop interfaces</sub></td>
-<td align="right"><b>17,943</b></td>
-<td align="right">966</td>
+<td align="right"><b>17,950</b></td>
+<td align="right">969</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -354,14 +354,14 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/benfred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benfred/py-spy"><b>benfred/py-spy</b></a><br><sub>Sampling profiler for Python programs</sub></td>
-<td align="right"><b>15,690</b></td>
-<td align="right">566</td>
+<td align="right"><b>15,697</b></td>
+<td align="right">567</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/zziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zziz/pwc"><b>zziz/pwc</b></a><br><sub>This repository is no longer maintained.</sub></td>
-<td align="right"><b>15,289</b></td>
+<td align="right"><b>15,290</b></td>
 <td align="right">2,407</td>
 <td>—</td>
 </tr>
@@ -396,15 +396,15 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ClementTsang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClementTsang/bottom"><b>ClementTsang/bottom</b></a><br><sub>Yet another cross-platform graphical process/system monitor.</sub></td>
-<td align="right"><b>14,406</b></td>
-<td align="right">412</td>
+<td align="right"><b>14,426</b></td>
+<td align="right">415</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ajayyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajayyy/SponsorBlock"><b>ajayyy/SponsorBlock</b></a><br><sub>Skip YouTube video sponsors (browser extension)</sub></td>
-<td align="right"><b>14,356</b></td>
-<td align="right">496</td>
+<td align="right"><b>14,378</b></td>
+<td align="right">500</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -445,15 +445,15 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/DustinBrett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DustinBrett/daedalOS"><b>DustinBrett/daedalOS</b></a><br><sub>Desktop environment in the browser</sub></td>
-<td align="right"><b>13,133</b></td>
-<td align="right">1,211</td>
+<td align="right"><b>13,134</b></td>
+<td align="right">1,210</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/chenyuntc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenyuntc/pytorch-book"><b>chenyuntc/pytorch-book</b></a><br><sub>PyTorch tutorials and fun projects including neural talk, neural style, poem writing, anime generation (《深度学习框架PyTorch：…</sub></td>
-<td align="right"><b>12,847</b></td>
-<td align="right">3,695</td>
+<td align="right"><b>12,845</b></td>
+<td align="right">3,693</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/elebumm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elebumm/RedditVideoMakerBot"><b>elebumm/RedditVideoMakerBot</b></a><br><sub>Create Reddit Videos with just✨ one command ✨</sub></td>
-<td align="right"><b>12,577</b></td>
-<td align="right">2,853</td>
+<td align="right"><b>12,575</b></td>
+<td align="right">2,851</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/adambard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adambard/learnxinyminutes-docs"><b>adambard/learnxinyminutes-docs</b></a><br><sub>Code documentation written as code! How novel and totally my idea!</sub></td>
-<td align="right"><b>12,394</b></td>
-<td align="right">3,718</td>
+<td align="right"><b>12,400</b></td>
+<td align="right">3,725</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/dzenbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzenbot/DZNEmptyDataSet"><b>dzenbot/DZNEmptyDataSet</b></a> <sub>archived</sub><br><sub>A drop-in UITableView/UICollectionView superclass category for showing empty datasets whenever the view has no content…</sub></td>
 <td align="right"><b>11,990</b></td>
-<td align="right">1,701</td>
+<td align="right">1,700</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/logaretm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logaretm/vee-validate"><b>logaretm/vee-validate</b></a><br><sub>✅ Painless Vue forms</sub></td>
-<td align="right"><b>11,250</b></td>
+<td align="right"><b>11,247</b></td>
 <td align="right">1,294</td>
 <td>TypeScript</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/xuebinqin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xuebinqin/U-2-Net"><b>xuebinqin/U-2-Net</b></a><br><sub>The code for our newly accepted paper in Pattern Recognition 2020: &quot;U^2-Net: Going Deeper with Nested U-Structure for S…</sub></td>
-<td align="right"><b>9,911</b></td>
+<td align="right"><b>9,908</b></td>
 <td align="right">1,611</td>
 <td>Python</td>
 </tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/lmcinnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmcinnes/umap"><b>lmcinnes/umap</b></a><br><sub>Uniform Manifold Approximation and Projection</sub></td>
-<td align="right"><b>8,355</b></td>
-<td align="right">908</td>
+<td align="right"><b>8,356</b></td>
+<td align="right">910</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/MarshallOfSound.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-"><b>MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-</b></a><br><sub>A beautiful cross platform Desktop Player for Google Play Music</sub></td>
-<td align="right"><b>8,187</b></td>
+<td align="right"><b>8,186</b></td>
 <td align="right">741</td>
 <td>JavaScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 19 | ████████ | 297k | #10 <a href="https://github.com/tobi/qmd">tobi/qmd</a> |
 | JavaScript | 17 | ███████▏ | 349k | #3 <a href="https://github.com/gorhill/uBlock">gorhill/uBlock</a> |
-| Python | 14 | █████▉ | 254k | #5 <a href="https://github.com/ziishaned/learn-regex">ziishaned/learn-regex</a> |
+| Python | 14 | █████▉ | 255k | #5 <a href="https://github.com/ziishaned/learn-regex">ziishaned/learn-regex</a> |
 | Go | 9 | ███▊ | 180k | #8 <a href="https://github.com/tailscale/tailscale">tailscale/tailscale</a> |
 | No language detected | 9 | ███▊ | 180k | #7 <a href="https://github.com/k88hudson/git-flight-rules">k88hudson/git-flight-rules</a> |
 | Rust | 6 | ██▌ | 271k | #1 <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8,187 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 8,186 stars; 150 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

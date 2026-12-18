@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-12-10T03:11:36.772Z",
 "terms": {"count":46,"fingerprint":"46:9e0a5d79"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Oman","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-06T01:35:48Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:11:36.773Z","stats":{"splits":29,"leaves":29,"pages":73}},
+"specIndex": 1,
+"active": {"term":"Oman","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T11:54:12.769Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":73,"accounts":2462},
-"updatedAt": "2026-12-10T03:11:36.772Z"
+"stats": {"requests":108,"pages":79,"accounts":2743},
+"updatedAt": "2026-12-18T11:54:12.769Z"
 }

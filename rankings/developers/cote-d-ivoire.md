@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1339,26 +1339,26 @@
 | 689 | [Diarra Aboubacar](https://github.com/diarra030) <sub>&#64;diarra030</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 690 | [Gouli](https://github.com/goulie) <sub>&#64;goulie</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 691 | [Moran Fofana](https://github.com/itsmemoran) <sub>&#64;itsmemoran</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 692 | [Judicaël Kouly](https://github.com/judicaelkouly) <sub>&#64;judicaelkouly</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 693 | [lechefescargot](https://github.com/lechefescargot) <sub>&#64;lechefescargot</sub> | **0** | 9 | <sub>côte d&#39;ivoire</sub> |
-| 694 | [Hugues Blanchard N&#39;DJA](https://github.com/NdjaBlanchard) <sub>&#64;NdjaBlanchard</sub> | **0** | 9 | <sub>Côte d&#39;Ivoire</sub> |
-| 695 | [YOUL SANSAN FULGENCE](https://github.com/youlsansan123-cloud) <sub>&#64;youlsansan123-cloud</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire.</sub> |
-| 696 | [Teki Yves Gontran N&#39;guessan](https://github.com/yves-teki) <sub>&#64;yves-teki</sub> | **0** | 9 | <sub>Abidjan, côte d&#39;ivoire</sub> |
-| 697 | [Issa Traore](https://github.com/0142704513) <sub>&#64;0142704513</sub> | **0** | 8 | <sub>Côte d&#39;Ivoire</sub> |
-| 698 | [ADOUJEAN](https://github.com/ADOUJEAN) <sub>&#64;ADOUJEAN</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 699 | [Kouassi Aouman](https://github.com/aouman) <sub>&#64;aouman</sub> | **0** | 8 | <sub>Côte d&#39;Ivoire</sub> |
-| 700 | [Kouadio Kouakou Franck-Arnaud](https://github.com/arnaud2029) <sub>&#64;arnaud2029</sub> | **0** | 8 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
-| 701 | [Ben-Imad KOUAKAN](https://github.com/Ben-Imad) <sub>&#64;Ben-Imad</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 702 | [Jismadev](https://github.com/CIsmaelJunior) <sub>&#64;CIsmaelJunior</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 703 | [Darnel-KOUA](https://github.com/Darnel-KOUA) <sub>&#64;Darnel-KOUA</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 704 | [degeek](https://github.com/De-jacques) <sub>&#64;De-jacques</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
-| 705 | [KOUAKOU Edmond Brice](https://github.com/Edmerick) <sub>&#64;Edmerick</sub> | **0** | 8 | <sub>Côte d&#39;Ivoire / Abidjan</sub> |
-| 706 | [Ouatatchin Kone](https://github.com/EZBanks) <sub>&#64;EZBanks</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 707 | [Foruno&#95;dev&#95;IA](https://github.com/FortunodevIA) <sub>&#64;FortunodevIA</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 708 | [Foungnigué Jean-Paul Soro](https://github.com/foungniguejeanpaul) <sub>&#64;foungniguejeanpaul</sub> | **0** | 8 | <sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub> |
-| 709 | [Lydie Kouakou](https://github.com/idy1503) <sub>&#64;idy1503</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 710 | [YEO Kaffanan Issa](https://github.com/Ikaff2024) <sub>&#64;Ikaff2024</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 711 | [Jean Christophe Dibi](https://github.com/jeanchristophedibi) <sub>&#64;jeanchristophedibi</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 692 | [Jean Christophe Dibi](https://github.com/jeanchristophedibi) <sub>&#64;jeanchristophedibi</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 693 | [Judicaël Kouly](https://github.com/judicaelkouly) <sub>&#64;judicaelkouly</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 694 | [lechefescargot](https://github.com/lechefescargot) <sub>&#64;lechefescargot</sub> | **0** | 9 | <sub>côte d&#39;ivoire</sub> |
+| 695 | [Hugues Blanchard N&#39;DJA](https://github.com/NdjaBlanchard) <sub>&#64;NdjaBlanchard</sub> | **0** | 9 | <sub>Côte d&#39;Ivoire</sub> |
+| 696 | [YOUL SANSAN FULGENCE](https://github.com/youlsansan123-cloud) <sub>&#64;youlsansan123-cloud</sub> | **0** | 9 | <sub>Abidjan, Côte d&#39;Ivoire.</sub> |
+| 697 | [Teki Yves Gontran N&#39;guessan](https://github.com/yves-teki) <sub>&#64;yves-teki</sub> | **0** | 9 | <sub>Abidjan, côte d&#39;ivoire</sub> |
+| 698 | [Issa Traore](https://github.com/0142704513) <sub>&#64;0142704513</sub> | **0** | 8 | <sub>Côte d&#39;Ivoire</sub> |
+| 699 | [ADOUJEAN](https://github.com/ADOUJEAN) <sub>&#64;ADOUJEAN</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 700 | [Kouassi Aouman](https://github.com/aouman) <sub>&#64;aouman</sub> | **0** | 8 | <sub>Côte d&#39;Ivoire</sub> |
+| 701 | [Kouadio Kouakou Franck-Arnaud](https://github.com/arnaud2029) <sub>&#64;arnaud2029</sub> | **0** | 8 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
+| 702 | [Ben-Imad KOUAKAN](https://github.com/Ben-Imad) <sub>&#64;Ben-Imad</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 703 | [Jismadev](https://github.com/CIsmaelJunior) <sub>&#64;CIsmaelJunior</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 704 | [Darnel-KOUA](https://github.com/Darnel-KOUA) <sub>&#64;Darnel-KOUA</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 705 | [degeek](https://github.com/De-jacques) <sub>&#64;De-jacques</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
+| 706 | [KOUAKOU Edmond Brice](https://github.com/Edmerick) <sub>&#64;Edmerick</sub> | **0** | 8 | <sub>Côte d&#39;Ivoire / Abidjan</sub> |
+| 707 | [Ouatatchin Kone](https://github.com/EZBanks) <sub>&#64;EZBanks</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 708 | [Foruno&#95;dev&#95;IA](https://github.com/FortunodevIA) <sub>&#64;FortunodevIA</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 709 | [Foungnigué Jean-Paul Soro](https://github.com/foungniguejeanpaul) <sub>&#64;foungniguejeanpaul</sub> | **0** | 8 | <sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub> |
+| 710 | [Lydie Kouakou](https://github.com/idy1503) <sub>&#64;idy1503</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 711 | [YEO Kaffanan Issa](https://github.com/Ikaff2024) <sub>&#64;Ikaff2024</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 712 | [Are abraham Junior](https://github.com/juniorare-KING) <sub>&#64;juniorare-KING</sub> | **0** | 8 | <sub>côte d&#39;ivoire</sub> |
 | 713 | [Kouamé Boni Ezechiel](https://github.com/KouameBoniEzechiel) <sub>&#64;KouameBoniEzechiel</sub> | **0** | 8 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
 | 714 | [Jaurès KANGAH](https://github.com/Labodata) <sub>&#64;Labodata</sub> | **0** | 8 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
