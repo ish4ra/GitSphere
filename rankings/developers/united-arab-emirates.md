@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/0x4m4"><img src="https://avatars.githubusercontent.com/u/127080303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4m4"><b>Muhammad Osama</b></a><br><sub>&#64;0x4m4</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>968</b></td>
 <td align="right">14</td>
 <td><sub>United Arab Emirates</sub></td>
 </tr>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Illya Barziy](https://github.com/PanPip) <sub>&#64;PanPip</sub> | **278** | 25 | <sub>Abu Dhabi, United Arab Emirates</sub> |
 | 102 | [Andrey Kuznetsov](https://github.com/onsails) <sub>&#64;onsails</sub> | **274** | 199 | <sub>Dubai, UAE</sub> |
-| 103 | [Anshita Bhasin](https://github.com/Anshita-Bhasin) <sub>&#64;Anshita-Bhasin</sub> | **271** | 70 | <sub>Dubai</sub> |
+| 103 | [Anshita Bhasin](https://github.com/Anshita-Bhasin) <sub>&#64;Anshita-Bhasin</sub> | **271** | 71 | <sub>Dubai</sub> |
 | 104 | [Timofey Kachalov](https://github.com/sanex3339) <sub>&#64;sanex3339</sub> | **267** | 66 | <sub>UAE, Dubai</sub> |
 | 105 | [Igor Aleksanov](https://github.com/popzxc) <sub>&#64;popzxc</sub> | **266** | 63 | <sub>Dubai, UAE</sub> |
 | 106 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **266** | 38 | <sub>Ras Al-Khaimah</sub> |
@@ -752,7 +752,7 @@
 | 118 | [Ahmed Shawky](https://github.com/lnxg33k) <sub>&#64;lnxg33k</sub> | **251** | 31 | <sub>Dubai, UAE</sub> |
 | 119 | [Murat Mehmet Akin](https://github.com/thedejaware) <sub>&#64;thedejaware</sub> | **251** | 22 | <sub>Dubai</sub> |
 | 120 | [Rahul Sethuram](https://github.com/rhlsthrm) <sub>&#64;rhlsthrm</sub> | **250** | 83 | <sub>Dubai, UAE</sub> |
-| 121 | [Dhruv Baldawa](https://github.com/dhruvbaldawa) <sub>&#64;dhruvbaldawa</sub> | **249** | 92 | <sub>Dubai, UAE</sub> |
+| 121 | [Dhruv Baldawa](https://github.com/dhruvbaldawa) <sub>&#64;dhruvbaldawa</sub> | **248** | 92 | <sub>Dubai, UAE</sub> |
 | 122 | [Fahad Murtaza aka iSuperCoder](https://github.com/fahdi) <sub>&#64;fahdi</sub> | **247** | 343 | <sub>Dubai</sub> |
 | 123 | [DenizParlak](https://github.com/DenizParlak) <sub>&#64;DenizParlak</sub> | **247** | 46 | <sub>Dubai</sub> |
 | 124 | [Dani El-Ayyass](https://github.com/dayyass) <sub>&#64;dayyass</sub> | **246** | 38 | <sub>Dubai, UAE</sub> |
@@ -1203,7 +1203,7 @@
 | 553 | [Indraneel Patil](https://github.com/indraneelpatil) <sub>&#64;indraneelpatil</sub> | **49** | 58 | <sub>United Arab Emirates</sub> |
 | 554 | [Omar Masad](https://github.com/Massad) <sub>&#64;Massad</sub> | **49** | 26 | <sub>United Arab Emirates, Dubai</sub> |
 | 555 | [Mohammad HosseinPour](https://github.com/mohamadhpp) <sub>&#64;mohamadhpp</sub> | **49** | 11 | <sub>Dubai, United Arab Emirates</sub> |
-| 556 | [Gihan Karunarathne](https://github.com/gihankarunarathne) <sub>&#64;gihankarunarathne</sub> | **48** | 56 | <sub>Downtown Dubai</sub> |
+| 556 | [Gihan Karunarathne](https://github.com/gihankarunarathne) <sub>&#64;gihankarunarathne</sub> | **48** | 55 | <sub>Downtown Dubai</sub> |
 | 557 | [Eugene Zolotarev](https://github.com/EugZol) <sub>&#64;EugZol</sub> | **48** | 50 | <sub>UAE</sub> |
 | 558 | [Ruslan Alikhamov](https://github.com/art-divin) <sub>&#64;art-divin</sub> | **48** | 35 | <sub>UAE</sub> |
 | 559 | [Abrar](https://github.com/Saxsori) <sub>&#64;Saxsori</sub> | **48** | 27 | <sub>United Arab Emirates, Abu Dhabi</sub> |

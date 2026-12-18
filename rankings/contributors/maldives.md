@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟡 887</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 283</sub> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟡 888</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 284</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>283</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>284</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–283
+### Ranks 101–284
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–283</b></summary>
+<summary><b>Ranks 251–284</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1123,8 +1123,9 @@
 | 279 | [Sayim](https://github.com/werty80) <sub>&#64;werty80</sub> | **1** | 0 | 0 | 0 | 0 |
 | 280 | [D2 Clicks Mv](https://github.com/d2clicks) <sub>&#64;d2clicks</sub> | **1** | 0 | 0 | 0 | 0 |
 | 281 | [dhimv](https://github.com/dhimv) <sub>&#64;dhimv</sub> | **1** | 0 | 1 | 0 | 0 |
-| 282 | [nishamnisham](https://github.com/nishamnisham) <sub>&#64;nishamnisham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 283 | [Hassan Zihan](https://github.com/xi-khan) <sub>&#64;xi-khan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 282 | [Looth Mohamed](https://github.com/lmbmabdullah) <sub>&#64;lmbmabdullah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 283 | [nishamnisham](https://github.com/nishamnisham) <sub>&#64;nishamnisham</sub> | **1** | 0 | 0 | 0 | 0 |
+| 284 | [Hassan Zihan](https://github.com/xi-khan) <sub>&#64;xi-khan</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1188,10 +1189,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 453 of 887 discovered developers (434 awaiting measurement).
+- **Measured:** 458 of 888 discovered developers (430 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 55 of 68 in round 1.
+- **Location discovery:** term 58 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

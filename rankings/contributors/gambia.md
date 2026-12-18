@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 187</sub> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gambia.md">👥<br><sub>Developers</sub><br><sub>🟡 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 186</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–187
+### Ranks 101–186
 
 <details>
-<summary><b>Ranks 101–187</b></summary>
+<summary><b>Ranks 101–186</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -992,35 +992,34 @@
 | 156 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
 | 157 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
 | 158 | [Ousman Ceesay](https://github.com/ousmanceesay1992) <sub>&#64;ousmanceesay1992</sub> | **2** | 1 | 0 | 0 | 0 |
-| 159 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **2** | 1 | 0 | 0 | 0 |
-| 160 | [Saidy Barry](https://github.com/saidybarry) <sub>&#64;saidybarry</sub> | **2** | 0 | 1 | 0 | 0 |
-| 161 | [E.J.S.](https://github.com/ejspartygurop-png) <sub>&#64;ejspartygurop-png</sub> | **2** | 0 | 0 | 0 | 0 |
-| 162 | [Omar](https://github.com/molaminsowe27-del) <sub>&#64;molaminsowe27-del</sub> | **2** | 0 | 0 | 0 | 0 |
-| 163 | [Gladstone Walters](https://github.com/Advantagemedia1) <sub>&#64;Advantagemedia1</sub> | **2** | 0 | 0 | 0 | 0 |
-| 164 | [Muhammed Dibbasey](https://github.com/muhammedd-design) <sub>&#64;muhammedd-design</sub> | **2** | 0 | 0 | 1 | 0 |
-| 165 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **2** | 0 | 0 | 0 | 0 |
-| 166 | [Lamin Sonko](https://github.com/SonkoAl-amin) <sub>&#64;SonkoAl-amin</sub> | **2** | 0 | 0 | 0 | 0 |
-| 167 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
-| 168 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Integify Sms](https://github.com/integifysms) <sub>&#64;integifysms</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
-| 176 | [Muhammed Lamin Jaiteh](https://github.com/businessgambgo-boop) <sub>&#64;businessgambgo-boop</sub> | **1** | 0 | 0 | 0 | 0 |
-| 177 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 178 | [Dodou Drammeh](https://github.com/drammehdodou8-coder) <sub>&#64;drammehdodou8-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 179 | [E.J.S.](https://github.com/EJS075) <sub>&#64;EJS075</sub> | **1** | 0 | 0 | 0 | 0 |
-| 180 | [sheriff](https://github.com/gambiaports2025-glitch) <sub>&#64;gambiaports2025-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [Kotu Senior Secondary School Mathematic…](https://github.com/kmtc-manager) <sub>&#64;kmtc-manager</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [mamato-tech](https://github.com/mamato-tech) <sub>&#64;mamato-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [Talabuy Company Limited](https://github.com/mocsay92) <sub>&#64;mocsay92</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [Modou Lamin Camara](https://github.com/pamanneh603) <sub>&#64;pamanneh603</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [ReewCore](https://github.com/reewcore) <sub>&#64;reewcore</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [Sokolend](https://github.com/sokolend-ai) <sub>&#64;sokolend-ai</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [Saidy Barry](https://github.com/saidybarry) <sub>&#64;saidybarry</sub> | **2** | 0 | 1 | 0 | 0 |
+| 160 | [E.J.S.](https://github.com/ejspartygurop-png) <sub>&#64;ejspartygurop-png</sub> | **2** | 0 | 0 | 0 | 0 |
+| 161 | [Omar](https://github.com/molaminsowe27-del) <sub>&#64;molaminsowe27-del</sub> | **2** | 0 | 0 | 0 | 0 |
+| 162 | [Gladstone Walters](https://github.com/Advantagemedia1) <sub>&#64;Advantagemedia1</sub> | **2** | 0 | 0 | 0 | 0 |
+| 163 | [Muhammed Dibbasey](https://github.com/muhammedd-design) <sub>&#64;muhammedd-design</sub> | **2** | 0 | 0 | 1 | 0 |
+| 164 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **2** | 0 | 0 | 0 | 0 |
+| 165 | [Lamin Sonko](https://github.com/SonkoAl-amin) <sub>&#64;SonkoAl-amin</sub> | **2** | 0 | 0 | 0 | 0 |
+| 166 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **1** | 1 | 0 | 0 | 0 |
+| 167 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Integify Sms](https://github.com/integifysms) <sub>&#64;integifysms</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [Muhammed Lamin Jaiteh](https://github.com/businessgambgo-boop) <sub>&#64;businessgambgo-boop</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [Dodou Drammeh](https://github.com/drammehdodou8-coder) <sub>&#64;drammehdodou8-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 178 | [E.J.S.](https://github.com/EJS075) <sub>&#64;EJS075</sub> | **1** | 0 | 0 | 0 | 0 |
+| 179 | [sheriff](https://github.com/gambiaports2025-glitch) <sub>&#64;gambiaports2025-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 180 | [Kotu Senior Secondary School Mathematic…](https://github.com/kmtc-manager) <sub>&#64;kmtc-manager</sub> | **1** | 0 | 0 | 0 | 0 |
+| 181 | [mamato-tech](https://github.com/mamato-tech) <sub>&#64;mamato-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [Talabuy Company Limited](https://github.com/mocsay92) <sub>&#64;mocsay92</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [Modou Lamin Camara](https://github.com/pamanneh603) <sub>&#64;pamanneh603</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [ReewCore](https://github.com/reewcore) <sub>&#64;reewcore</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [Sokolend](https://github.com/sokolend-ai) <sub>&#64;sokolend-ai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 186 | [Kalilu](https://github.com/sowekalilou3-alt) <sub>&#64;sowekalilou3-alt</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

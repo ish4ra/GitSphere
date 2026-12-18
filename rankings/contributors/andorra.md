@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/priyanikkk"><img src="https://avatars.githubusercontent.com/u/258250516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/priyanikkk"><b>priyanik</b></a><br><sub>&#64;priyanikkk · 2 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">194</td>
+<td align="right"><b>203</b></td>
+<td align="right">196</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -368,11 +368,11 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/jrecasens95"><img src="https://avatars.githubusercontent.com/u/37191997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrecasens95"><b>Joan Recasens</b></a><br><sub>&#64;jrecasens95 · 12 followers</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">115</td>
-<td align="right">10</td>
-<td align="right">0</td>
+<td><a href="https://github.com/jrecasens95"><img src="https://avatars.githubusercontent.com/u/37191997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrecasens95"><b>Joan Recasens</b></a><br><sub>&#64;jrecasens95 · 11 followers</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">117</td>
+<td align="right">11</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -450,10 +450,10 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/delgod"><img src="https://avatars.githubusercontent.com/u/303592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delgod"><b>Mykola Marzhan</b></a><br><sub>&#64;delgod · 81 followers</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">28</td>
 <td align="right">34</td>
-<td align="right">37</td>
+<td align="right">32</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -1088,8 +1088,8 @@
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **308** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **187** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
-| 5 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **37** | #48 |
-| 6 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #37 |
+| 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #37 |
+| 6 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #48 |
 | 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **31** | #29 |
 | 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **28** | #47 |
 | 9 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **23** | #27 |

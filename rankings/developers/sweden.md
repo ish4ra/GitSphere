@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../sweden.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| <a href="../sweden.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -972,9 +972,9 @@
 | 330 | [Abenezer Anglo](https://github.com/AbaSheger) <sub>&#64;AbaSheger</sub> | **247** | 60 | <sub>Borlänge, Dalarna</sub> |
 | 331 | [Jan Öberg](https://github.com/gpuTitanX) <sub>&#64;gpuTitanX</sub> | **246** | 1 | <sub>Stockholm</sub> |
 | 332 | [V-Dem Institute](https://github.com/vdeminstitute) <sub>&#64;vdeminstitute</sub> | **245** | 9 | <sub>Gothenburg, Sweden</sub> |
-| 333 | [Ali Razmjoo](https://github.com/Ali-Razmjoo) <sub>&#64;Ali-Razmjoo</sub> | **244** | 25 | <sub>Stockholm</sub> |
-| 334 | [Kasia](https://github.com/kaaes) <sub>&#64;kaaes</sub> | **244** | 21 | <sub>Stockholm</sub> |
-| 335 | [Tony Olsson](https://github.com/Bobotech79) <sub>&#64;Bobotech79</sub> | **243** | 36 | <sub>Örebro, Sweden</sub> |
+| 333 | [Tony Olsson](https://github.com/Bobotech79) <sub>&#64;Bobotech79</sub> | **244** | 36 | <sub>Örebro, Sweden</sub> |
+| 334 | [Ali Razmjoo](https://github.com/Ali-Razmjoo) <sub>&#64;Ali-Razmjoo</sub> | **244** | 25 | <sub>Stockholm</sub> |
+| 335 | [Kasia](https://github.com/kaaes) <sub>&#64;kaaes</sub> | **244** | 21 | <sub>Stockholm</sub> |
 | 336 | [Rumesh Eranga Hapuarachchi](https://github.com/rehrumesh) <sub>&#64;rehrumesh</sub> | **242** | 94 | <sub>Stockholm, Sweden</sub> |
 | 337 | [Shouvik Roy](https://github.com/royshouvik) <sub>&#64;royshouvik</sub> | **241** | 93 | <sub>Stockholm, Sweden</sub> |
 | 338 | [Rez](https://github.com/rezkam) <sub>&#64;rezkam</sub> | **241** | 73 | <sub>Sweden</sub> |

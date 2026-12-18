@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/anatoly-bobrovsky"><img src="https://avatars.githubusercontent.com/u/45330762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anatoly-bobrovsky"><b>Anatoly Bobrovsky</b></a><br><sub>&#64;anatoly-bobrovsky</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">15</td>
 <td><sub>Bishkek</sub></td>
 </tr>

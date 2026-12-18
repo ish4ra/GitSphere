@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 375</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roryp"><b>Rory Preddy</b></a><br><sub>&#64;roryp</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">291</td>
 <td><sub>Johannesburg</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/jondo89"><img src="https://avatars.githubusercontent.com/u/2895399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondo89"><b>Jonathan</b></a><br><sub>&#64;jondo89</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>

@@ -5,9 +5,9 @@
 "country": {"code":"GB","name":"United Kingdom","slug":"united-kingdom"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":386,"candidates":2167,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":192,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":386,"candidates":2171,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":192,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjI4MjkzMzY1","login":"mattpocock","name":"Matt Pocock","url":"https://github.com/mattpocock","avatarUrl":"https://avatars.githubusercontent.com/u/28293365?s=80&v=4","followers":60518,"publicRepos":228,"location":"Oxfordshire","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
+  {"rank":1,"id":"MDQ6VXNlcjI4MjkzMzY1","login":"mattpocock","name":"Matt Pocock","url":"https://github.com/mattpocock","avatarUrl":"https://avatars.githubusercontent.com/u/28293365?s=80&v=4","followers":60553,"publicRepos":228,"location":"Oxfordshire","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjQ5MjExODM=","login":"nilbuild","name":"Kamran Ahmed","url":"https://github.com/nilbuild","avatarUrl":"https://avatars.githubusercontent.com/u/4921183?s=80&v=4","followers":41666,"publicRepos":124,"location":"United Kingdom","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":3,"id":"MDQ6VXNlcjQyNjk4NTMz","login":"kunal-kushwaha","name":"Kunal Kushwaha","url":"https://github.com/kunal-kushwaha","avatarUrl":"https://avatars.githubusercontent.com/u/42698533?s=80&v=4","followers":38513,"publicRepos":50,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":4,"id":"MDQ6VXNlcjk4Mzg4NzI=","login":"iamshaunjp","name":"Shaun","url":"https://github.com/iamshaunjp","avatarUrl":"https://avatars.githubusercontent.com/u/9838872?s=80&v=4","followers":32601,"publicRepos":157,"location":"United Kingdom","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -18,7 +18,7 @@
   {"rank":9,"id":"MDQ6VXNlcjU4Mjc2","login":"tomnomnom","name":"TomNomNom","url":"https://github.com/tomnomnom","avatarUrl":"https://avatars.githubusercontent.com/u/58276?s=80&v=4","followers":14080,"publicRepos":105,"location":"Yorkshire, UK","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":10,"id":"MDQ6VXNlcjgxOTk5Njg=","login":"Elfocrash","name":"Nick Chapsas","url":"https://github.com/Elfocrash","avatarUrl":"https://avatars.githubusercontent.com/u/8199968?s=80&v=4","followers":12008,"publicRepos":53,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":11,"id":"MDQ6VXNlcjU5NTg0NDA3","login":"frontend-joe","name":"Joe","url":"https://github.com/frontend-joe","avatarUrl":"https://avatars.githubusercontent.com/u/59584407?s=80&v=4","followers":11076,"publicRepos":102,"location":"United Kingdom","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":12,"id":"MDQ6VXNlcjE5MDIwMA==","login":"twostraws","name":"Paul Hudson","url":"https://github.com/twostraws","avatarUrl":"https://avatars.githubusercontent.com/u/190200?s=80&v=4","followers":10062,"publicRepos":82,"location":"Bath, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":12,"id":"MDQ6VXNlcjE5MDIwMA==","login":"twostraws","name":"Paul Hudson","url":"https://github.com/twostraws","avatarUrl":"https://avatars.githubusercontent.com/u/190200?s=80&v=4","followers":10061,"publicRepos":82,"location":"Bath, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":13,"id":"MDQ6VXNlcjc1ODEzNDg=","login":"alyssaxuu","name":"Alyssa X","url":"https://github.com/alyssaxuu","avatarUrl":"https://avatars.githubusercontent.com/u/7581348?s=80&v=4","followers":9928,"publicRepos":18,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":14,"id":"MDQ6VXNlcjE2NTU5Njg=","login":"toddmotto","name":"Todd Motto","url":"https://github.com/toddmotto","avatarUrl":"https://avatars.githubusercontent.com/u/1655968?s=80&v=4","followers":9723,"publicRepos":74,"location":"England, UK","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":15,"id":"MDQ6VXNlcjYyNDc2MA==","login":"eddiejaoude","name":"Eddie Jaoude","url":"https://github.com/eddiejaoude","avatarUrl":"https://avatars.githubusercontent.com/u/624760?s=80&v=4","followers":8739,"publicRepos":109,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE2MTMwODE2","login":"sambhav","name":"Sambhav Kothari","url":"https://github.com/sambhav","avatarUrl":"https://avatars.githubusercontent.com/u/16130816?s=80&v=4","followers":386,"publicRepos":191,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjUzNA==","login":"ericallam","name":"Eric Allam","url":"https://github.com/ericallam","avatarUrl":"https://avatars.githubusercontent.com/u/534?s=80&v=4","followers":386,"publicRepos":187,"location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "bd411cde7b116c1f",
-"updatedAt": "2026-12-18T06:14:27.638Z",
+"contentHash": "b303319470e770ad",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T06:14:27.638Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }

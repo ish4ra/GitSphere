@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 342</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -869,9 +869,9 @@
 | 235 | [Abdoulaye FAYE](https://github.com/abdfaye) <sub>&#64;abdfaye</sub> | **10** | 24 | <sub>Senegal</sub> |
 | 236 | [massamba fall](https://github.com/massamba0809) <sub>&#64;massamba0809</sub> | **10** | 24 | <sub>Dakar, Senegal</sub> |
 | 237 | [Abdou Khadre DIOP](https://github.com/djili) <sub>&#64;djili</sub> | **10** | 19 | <sub>Senegal</sub> |
-| 238 | [Moctar Diop](https://github.com/moctar-diop) <sub>&#64;moctar-diop</sub> | **10** | 19 | <sub>Senegal, Dakar</sub> |
-| 239 | [Claude Hangui](https://github.com/ClaudeHangui) <sub>&#64;ClaudeHangui</sub> | **10** | 18 | <sub>Dakar, Senegal</sub> |
-| 240 | [Mohamed M. NIANG](https://github.com/marocainperdu) <sub>&#64;marocainperdu</sub> | **10** | 18 | <sub>Senegal/Dakar</sub> |
+| 238 | [Mohamed M. NIANG](https://github.com/marocainperdu) <sub>&#64;marocainperdu</sub> | **10** | 19 | <sub>Senegal/Dakar</sub> |
+| 239 | [Moctar Diop](https://github.com/moctar-diop) <sub>&#64;moctar-diop</sub> | **10** | 19 | <sub>Senegal, Dakar</sub> |
+| 240 | [Claude Hangui](https://github.com/ClaudeHangui) <sub>&#64;ClaudeHangui</sub> | **10** | 18 | <sub>Dakar, Senegal</sub> |
 | 241 | [Danyspb](https://github.com/Danyspb) <sub>&#64;Danyspb</sub> | **10** | 17 | <sub>Dakar, Senegal</sub> |
 | 242 | [Mamadou Fam](https://github.com/fammamadou30) <sub>&#64;fammamadou30</sub> | **10** | 5 | <sub>senegal</sub> |
 | 243 | [Moussa Ball](https://github.com/Moussa-Ball) <sub>&#64;Moussa-Ball</sub> | **10** | 0 | <sub>Dakar, Sénégal</sub> |

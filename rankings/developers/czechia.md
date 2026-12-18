@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -748,8 +748,8 @@
 | 114 | [Vijay Jaisankar](https://github.com/vijay-jaisankar) <sub>&#64;vijay-jaisankar</sub> | **260** | 172 | <sub>Prague, Czech Republic</sub> |
 | 115 | [Farkhod Sadykov](https://github.com/TheR1D) <sub>&#64;TheR1D</sub> | **260** | 5 | <sub>Prague, Czech Republic</sub> |
 | 116 | [Roman Parak](https://github.com/rparak) <sub>&#64;rparak</sub> | **259** | 63 | <sub>Brno, Czech Republic</sub> |
-| 117 | [Michal Danilák](https://github.com/Mimino666) <sub>&#64;Mimino666</sub> | **259** | 17 | <sub>Czechia</sub> |
-| 118 | [Sergey Iryupin](https://github.com/biblelamp) <sub>&#64;biblelamp</sub> | **258** | 35 | <sub>Czech Republic</sub> |
+| 117 | [Sergey Iryupin](https://github.com/biblelamp) <sub>&#64;biblelamp</sub> | **258** | 35 | <sub>Czech Republic</sub> |
+| 118 | [Michal Danilák](https://github.com/Mimino666) <sub>&#64;Mimino666</sub> | **258** | 17 | <sub>Czechia</sub> |
 | 119 | [Jan Vlnas](https://github.com/jnv) <sub>&#64;jnv</sub> | **255** | 181 | <sub>Prague, Czech Republic</sub> |
 | 120 | [SeshatCZ](https://github.com/SeshatCZ) <sub>&#64;SeshatCZ</sub> | **251** | 1 | <sub>Czech republic</sub> |
 | 121 | [Hynek Petrak](https://github.com/HynekPetrak) <sub>&#64;HynekPetrak</sub> | **250** | 41 | <sub>Czech Republic</sub> |

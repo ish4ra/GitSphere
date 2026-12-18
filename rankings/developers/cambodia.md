@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 406</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbrunnkvist"><b>Conny Brunnkvist</b></a><br><sub>&#64;cbrunnkvist</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">144</td>
+<td><sub>Siem Reap, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/petsereypanha"><img src="https://avatars.githubusercontent.com/u/104156851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petsereypanha"><b>SEREYPANHA</b></a><br><sub>&#64;petsereypanha</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">48</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/ungsophy"><img src="https://avatars.githubusercontent.com/u/32359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ungsophy"><b>Sophy Eung</b></a><br><sub>&#64;ungsophy</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">4</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/cbrunnkvist"><img src="https://avatars.githubusercontent.com/u/34006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbrunnkvist"><b>Conny Brunnkvist</b></a><br><sub>&#64;cbrunnkvist</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">144</td>
-<td><sub>Siem Reap, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Phnom Penh | 444 | ████████ | #3 <a href="https://github.com/kosalgeek">&#64;kosalgeek</a> |
-| Siem Reap | 16 | ▎ | #52 <a href="https://github.com/cbrunnkvist">&#64;cbrunnkvist</a> |
+| Siem Reap | 16 | ▎ | #50 <a href="https://github.com/cbrunnkvist">&#64;cbrunnkvist</a> |
 | Phnom Penh Cambodia | 12 | ▎ | #150 <a href="https://github.com/kimoun759">&#64;kimoun759</a> |
 | Battambang | 5 | ▏ | #196 <a href="https://github.com/heangdeveloper">&#64;heangdeveloper</a> |
 | Phnom Penh City | 4 | ▏ | #37 <a href="https://github.com/MuyleangIng">&#64;MuyleangIng</a> |

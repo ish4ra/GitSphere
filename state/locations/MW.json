@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:51:16.291Z",
 "terms": {"count":46,"fingerprint":"46:eba3b900"},
-"termIndex": 16,
-"specIndex": 1,
-"active": null,
+"termIndex": 17,
+"specIndex": 0,
+"active": {"term":"Lilongwe","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T06:31:55.292Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":132,"pages":103,"accounts":2323},
-"updatedAt": "2026-12-18T03:54:35.338Z"
+"stats": {"requests":138,"pages":109,"accounts":2573},
+"updatedAt": "2026-12-18T06:31:55.291Z"
 }

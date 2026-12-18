@@ -5,7 +5,7 @@
 "country": {"code":"DE","name":"Germany","slug":"germany"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":345,"candidates":2204,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":137,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":345,"candidates":2209,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":137,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcw","login":"schacon","name":"Scott Chacon","url":"https://github.com/schacon","avatarUrl":"https://avatars.githubusercontent.com/u/70?s=80&v=4","followers":14452,"publicRepos":249,"location":"Berlin, Germany","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjUzOTMzMzMz","login":"philipplackner","name":"Philipp Lackner","url":"https://github.com/philipplackner","avatarUrl":"https://avatars.githubusercontent.com/u/53933333?s=80&v=4","followers":13393,"publicRepos":326,"location":"Germany","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU4NTk2NTc=","login":"flazer","name":"Chris Figge","url":"https://github.com/flazer","avatarUrl":"https://avatars.githubusercontent.com/u/5859657?s=80&v=4","followers":345,"publicRepos":16,"location":"Germany","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"U_kgDODsUIdA","login":"Ferhat-Yasinoglu","name":"Farhad Yaqoobi","url":"https://github.com/Ferhat-Yasinoglu","avatarUrl":"https://avatars.githubusercontent.com/u/247793780?s=80&v=4","followers":345,"publicRepos":5,"location":"NRW, Germany","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "d8a01f0523d56163",
-"updatedAt": "2026-12-18T06:14:27.638Z",
+"contentHash": "31134f6748763536",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-18T06:14:27.638Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"ML","name":"Mali","slug":"mali"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":778,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":778,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":80,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBZtxNw","login":"ibrahimkelly","name":"I-K(***)Y","url":"https://github.com/ibrahimkelly","avatarUrl":"https://avatars.githubusercontent.com/u/94073143?s=80&v=4","followers":195,"publicRepos":109,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDQ6VXNlcjU3OTI5","login":"rgaudin","name":"rgaudin","url":"https://github.com/rgaudin","avatarUrl":"https://avatars.githubusercontent.com/u/57929?s=80&v=4","followers":131,"publicRepos":52,"location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-17"},
@@ -222,10 +222,10 @@
   {"rank":213,"id":"MDQ6VXNlcjYwMjIxNTk5","login":"doumbia97","name":"Sekouba Doumbia","url":"https://github.com/doumbia97","avatarUrl":"https://avatars.githubusercontent.com/u/60221599?s=80&v=4","followers":2,"publicRepos":2,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
   {"rank":214,"id":"MDQ6VXNlcjc0NTA5MzE3","login":"MahamadouIssaghaDiop","name":"ISSAGHA DIOP","url":"https://github.com/MahamadouIssaghaDiop","avatarUrl":"https://avatars.githubusercontent.com/u/74509317?s=80&v=4","followers":2,"publicRepos":2,"location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-17"},
   {"rank":215,"id":"U_kgDOBbAi_Q","login":"arounas3","name":"Arouna Sangaré","url":"https://github.com/arounas3","avatarUrl":"https://avatars.githubusercontent.com/u/95429373?s=80&v=4","followers":2,"publicRepos":1,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
-  {"rank":216,"id":"U_kgDOCXOEhQ","login":"emomar","name":"Emomar","url":"https://github.com/emomar","avatarUrl":"https://avatars.githubusercontent.com/u/158565509?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-12"},
-  {"rank":217,"id":"MDQ6VXNlcjg0NDUzNzQy","login":"Leweeskys","name":"Souleymane Bore","url":"https://github.com/Leweeskys","avatarUrl":"https://avatars.githubusercontent.com/u/84453742?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-12"},
-  {"rank":218,"id":"MDQ6VXNlcjI1MTI1MjMw","login":"simobservices","name":"Simob Services","url":"https://github.com/simobservices","avatarUrl":"https://avatars.githubusercontent.com/u/25125230?s=80&v=4","followers":2,"publicRepos":1,"location":"Mali - Bamako","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-12"},
-  {"rank":219,"id":"MDQ6VXNlcjMwOTM0ODc5","login":"traoreyacouba","name":"Yaouba TRAORE","url":"https://github.com/traoreyacouba","avatarUrl":"https://avatars.githubusercontent.com/u/30934879?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-12"},
+  {"rank":216,"id":"U_kgDOCXOEhQ","login":"emomar","name":"Emomar","url":"https://github.com/emomar","avatarUrl":"https://avatars.githubusercontent.com/u/158565509?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
+  {"rank":217,"id":"MDQ6VXNlcjg0NDUzNzQy","login":"Leweeskys","name":"Souleymane Bore","url":"https://github.com/Leweeskys","avatarUrl":"https://avatars.githubusercontent.com/u/84453742?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
+  {"rank":218,"id":"MDQ6VXNlcjI1MTI1MjMw","login":"simobservices","name":"Simob Services","url":"https://github.com/simobservices","avatarUrl":"https://avatars.githubusercontent.com/u/25125230?s=80&v=4","followers":2,"publicRepos":1,"location":"Mali - Bamako","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-18"},
+  {"rank":219,"id":"MDQ6VXNlcjMwOTM0ODc5","login":"traoreyacouba","name":"Yaouba TRAORE","url":"https://github.com/traoreyacouba","avatarUrl":"https://avatars.githubusercontent.com/u/30934879?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":220,"id":"U_kgDOCUQGCA","login":"yelensoft","name":null,"url":"https://github.com/yelensoft","avatarUrl":"https://avatars.githubusercontent.com/u/155452936?s=80&v=4","followers":2,"publicRepos":1,"location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-12"},
   {"rank":221,"id":"U_kgDOCncD3Q","login":"David-Telly","name":"David Telly","url":"https://github.com/David-Telly","avatarUrl":"https://avatars.githubusercontent.com/u/175571933?s=80&v=4","followers":2,"publicRepos":0,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16"},
   {"rank":222,"id":"MDQ6VXNlcjU1ODU2OTIz","login":"dehsy","name":"Deh SY KEITA","url":"https://github.com/dehsy","avatarUrl":"https://avatars.githubusercontent.com/u/55856923?s=80&v=4","followers":2,"publicRepos":0,"location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-12"},
@@ -786,8 +786,8 @@
   {"rank":777,"id":"U_kgDOFQgHAA","login":"zoom21-hash","name":"Zoumana Koné","url":"https://github.com/zoom21-hash","avatarUrl":"https://avatars.githubusercontent.com/u/352847616?s=80&v=4","followers":0,"publicRepos":0,"location":"Bamako/Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-13"},
   {"rank":778,"id":"U_kgDOFWr2Cg","login":"zoumannadiallo","name":"Zoumana Diallo","url":"https://github.com/zoumannadiallo","avatarUrl":"https://avatars.githubusercontent.com/u/359331338?s=80&v=4","followers":0,"publicRepos":0,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "060ce77ff2268d7e",
-"updatedAt": "2026-12-18T06:14:27.638Z",
+"contentHash": "18a430743e11d35f",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T06:14:27.638Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }

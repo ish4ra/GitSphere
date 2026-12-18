@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/dmitoiu"><img src="https://avatars.githubusercontent.com/u/40803897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitoiu"><b>Darie-Dragoș Mitoiu</b></a><br><sub>&#64;dmitoiu</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">42</td>
 <td><sub>Europa, România, Craiova</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/sebuzdugan"><img src="https://avatars.githubusercontent.com/u/81054605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebuzdugan"><b>Sebastian Buzdugan</b></a><br><sub>&#64;sebuzdugan</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">76</td>
 <td><sub>Cluj-Napoca</sub></td>
 </tr>
@@ -918,9 +918,9 @@
 | 276 | [Flavius Dinu](https://github.com/flavius-dinu) <sub>&#64;flavius-dinu</sub> | **86** | 52 | <sub>Bucharest, Romania</sub> |
 | 277 | [Alexander Minza](https://github.com/alexminza) <sub>&#64;alexminza</sub> | **86** | 24 | <sub>Bucharest, Romania</sub> |
 | 278 | [Constantin Lungu](https://github.com/cnstlungu) <sub>&#64;cnstlungu</sub> | **86** | 24 | <sub>Bucharest</sub> |
-| 279 | [Madalin Popa](https://github.com/madalinpopa) <sub>&#64;madalinpopa</sub> | **86** | 11 | <sub>Romania</sub> |
-| 280 | [TOFANA SILVIA](https://github.com/silviatofana) <sub>&#64;silviatofana</sub> | **85** | 74 | <sub>Maieru, Bistrita-Nasaud,Romania</sub> |
-| 281 | [Mircea-Pavel Anton](https://github.com/mircea-pavel-anton) <sub>&#64;mircea-pavel-anton</sub> | **85** | 26 | <sub>Bucharest, Romania</sub> |
+| 279 | [TOFANA SILVIA](https://github.com/silviatofana) <sub>&#64;silviatofana</sub> | **85** | 74 | <sub>Maieru, Bistrita-Nasaud,Romania</sub> |
+| 280 | [Mircea-Pavel Anton](https://github.com/mircea-pavel-anton) <sub>&#64;mircea-pavel-anton</sub> | **85** | 26 | <sub>Bucharest, Romania</sub> |
+| 281 | [Madalin Popa](https://github.com/madalinpopa) <sub>&#64;madalinpopa</sub> | **85** | 11 | <sub>Romania</sub> |
 | 282 | [Alex Negulescu](https://github.com/alecs) <sub>&#64;alecs</sub> | **85** | 9 | <sub>Romania</sub> |
 | 283 | [Adrian Enescu](https://github.com/Adrian-Enescu) <sub>&#64;Adrian-Enescu</sub> | **85** | 0 | <sub>Sibiu, Romania</sub> |
 | 284 | [Mihnea Dobrescu-Balaur](https://github.com/mihneadb) <sub>&#64;mihneadb</sub> | **84** | 115 | <sub>Bucharest, Romania</sub> |

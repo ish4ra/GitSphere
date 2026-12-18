@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 338</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/ebrahimHakimuddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimHakimuddin/aniview"><b>ebrahimHakimuddin/aniview</b></a></td>
+<td align="right"><b>68</b></td>
+<td align="right">7</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/ospic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospic/webapp"><b>ospic/webapp</b></a><br><sub>Hospital management system web application repo</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">44</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Python-Speech-Recognition-"><b>Kalebu/Python-Speech-Recognition-</b></a><br><sub>This consist of basic examples of performing Speech Recognition in Python using Google Speech Recognition Engine</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">42</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/ebrahimHakimuddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimHakimuddin/aniview"><b>ebrahimHakimuddin/aniview</b></a></td>
-<td align="right"><b>66</b></td>
-<td align="right">7</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -744,12 +744,12 @@
 | MQL5 | 2 | ▋ | 391 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
 | CSS | 2 | ▋ | 186 | #41 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #33 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
-| Vue | 2 | ▋ | 125 | #58 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
+| Vue | 2 | ▋ | 125 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
 | Rust | 1 | ▎ | 285 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
 | C# | 1 | ▎ | 253 | #18 <a href="https://github.com/NASA-AMMOS/Unity3DTiles">NASA-AMMOS/Unity3DTiles</a> |
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
 | GDScript | 1 | ▎ | 70 | #55 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
-| Dart | 1 | ▎ | 66 | #60 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
+| Dart | 1 | ▎ | 68 | #58 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
 | C++ | 1 | ▎ | 37 | #92 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
 | Jupyter Notebook | 1 | ▎ | 32 | #98 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
 

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/opt-nc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opt-nc/yamlfixer"><b>opt-nc/yamlfixer</b></a><br><sub>Automates the fixing of problems reported by yamllint by parsing its output</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | R | 19 | ████████ | 341 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
 | JavaScript | 13 | █████▌ | 116 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
-| Python | 10 | ████▎ | 178 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
+| Python | 10 | ████▎ | 177 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
 | HTML | 7 | ███ | 250 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
 | Shell | 7 | ███ | 62 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
 | C | 6 | ██▌ | 41 | #32 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 59 of 65 in round 1.
+- **Location discovery:** term 62 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

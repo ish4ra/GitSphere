@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 401</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SaltyAom"><img src="https://avatars.githubusercontent.com/u/35027979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaltyAom"><b>SaltyAom</b></a><br><sub>&#64;SaltyAom</sub></td>
-<td align="right"><b>4,197</b></td>
+<td align="right"><b>4,198</b></td>
 <td align="right">329</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/jittat"><img src="https://avatars.githubusercontent.com/u/57401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jittat"><b>Jittat Fakcharoenphol</b></a><br><sub>&#64;jittat</sub></td>
 <td align="right"><b>264</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>

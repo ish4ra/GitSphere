@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:52:07.561Z",
 "terms": {"count":91,"fingerprint":"91:751d3550"},
-"termIndex": 24,
+"termIndex": 26,
 "specIndex": 0,
-"active": {"term":"Windhoek","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-17T19:23:56.458Z","stats":{"pages":13}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":132,"pages":108,"accounts":1922},
-"updatedAt": "2026-12-17T19:23:56.458Z"
+"stats": {"requests":138,"pages":114,"accounts":2098},
+"updatedAt": "2026-12-18T06:33:06.171Z"
 }

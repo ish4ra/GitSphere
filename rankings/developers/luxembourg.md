@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/kimwalisch"><img src="https://avatars.githubusercontent.com/u/4656219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimwalisch"><b>Kim Walisch</b></a><br><sub>&#64;kimwalisch</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">30</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -654,23 +654,23 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/jgrip"><img src="https://avatars.githubusercontent.com/u/500266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgrip"><b>Johan Grip</b></a><br><sub>&#64;jgrip</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">13</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/AtaxyaNetwork"><img src="https://avatars.githubusercontent.com/u/58917141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtaxyaNetwork"><b>Cécile Morange</b></a><br><sub>&#64;AtaxyaNetwork</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">12</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/geopanag"><img src="https://avatars.githubusercontent.com/u/4355813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geopanag"><b>George Panagopoulos</b></a><br><sub>&#64;geopanag</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">27</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/jgrip"><img src="https://avatars.githubusercontent.com/u/500266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgrip"><b>Johan Grip</b></a><br><sub>&#64;jgrip</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">13</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -1286,7 +1286,7 @@
 | 636 | [Pierrick Kinif](https://github.com/pkinif) <sub>&#64;pkinif</sub> | **9** | 36 | <sub>Luxembourg</sub> |
 | 637 | [Daniel Gareev](https://github.com/lowlypalace) <sub>&#64;lowlypalace</sub> | **9** | 34 | <sub>Luxembourg</sub> |
 | 638 | [Sunil GOULAMHOUSSEN](https://github.com/SnyDrive) <sub>&#64;SnyDrive</sub> | **9** | 33 | <sub>Luxembourg</sub> |
-| 639 | [Anthony](https://github.com/Fen0l) <sub>&#64;Fen0l</sub> | **9** | 31 | <sub>Luxembourg</sub> |
+| 639 | [Anthony](https://github.com/Fen0l) <sub>&#64;Fen0l</sub> | **9** | 32 | <sub>Luxembourg</sub> |
 | 640 | [NinoxDz](https://github.com/NinoxDz) <sub>&#64;NinoxDz</sub> | **9** | 29 | <sub>luxembourg</sub> |
 | 641 | [Amal&#95;AKLI](https://github.com/Amal-AK) <sub>&#64;Amal-AK</sub> | **9** | 28 | <sub>Luxembourg</sub> |
 | 642 | [Andrey Lebedev](https://github.com/Andremoniy) <sub>&#64;Andremoniy</sub> | **9** | 28 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,655 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,680 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

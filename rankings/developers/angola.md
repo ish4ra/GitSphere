@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -990,7 +990,7 @@
 | 348 | [Justino Soares](https://github.com/JustinoSoares) <sub>&#64;JustinoSoares</sub> | **18** | 58 | <sub>Luanda, Angola</sub> |
 | 349 | [antonio lugogo](https://github.com/DDarkLexs) <sub>&#64;DDarkLexs</sub> | **18** | 41 | <sub>Angola,luanda</sub> |
 | 350 | [Matuta Jorge](https://github.com/matutaj) <sub>&#64;matutaj</sub> | **18** | 32 | <sub>Luanda, Angola</sub> |
-| 351 | [Leandro Ventura](https://github.com/leandroleonard) <sub>&#64;leandroleonard</sub> | **18** | 29 | <sub>Angola</sub> |
+| 351 | [Leandro Ventura](https://github.com/leandroleonard) <sub>&#64;leandroleonard</sub> | **18** | 30 | <sub>Angola</sub> |
 | 352 | [Lucílio Gomes](https://github.com/luciliogomez) <sub>&#64;luciliogomez</sub> | **18** | 29 | <sub>Angola</sub> |
 | 353 | [António Yosica](https://github.com/antonioyosica) <sub>&#64;antonioyosica</sub> | **18** | 25 | <sub>Luanda, Angola</sub> |
 | 354 | [Vanilson Ribeiro](https://github.com/ribeiro-jr) <sub>&#64;ribeiro-jr</sub> | **18** | 20 | <sub>Angola, Luanda</sub> |

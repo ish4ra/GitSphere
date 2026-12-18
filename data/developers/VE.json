@@ -13,8 +13,8 @@
   {"rank":4,"id":"MDQ6VXNlcjU5MzI4OTI1","login":"samuelmarina","name":"Samuel Mariña","url":"https://github.com/samuelmarina","avatarUrl":"https://avatars.githubusercontent.com/u/59328925?s=80&v=4","followers":341,"publicRepos":29,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":5,"id":"MDQ6VXNlcjc3NTY2OQ==","login":"jestevez","name":"Jose Luis Estevez","url":"https://github.com/jestevez","avatarUrl":"https://avatars.githubusercontent.com/u/775669?s=80&v=4","followers":320,"publicRepos":172,"location":"Caracas - Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":6,"id":"MDQ6VXNlcjQ5Nzk4NDEz","login":"alexanyernas","name":"Alexanyer Naranjo","url":"https://github.com/alexanyernas","avatarUrl":"https://avatars.githubusercontent.com/u/49798413?s=80&v=4","followers":294,"publicRepos":37,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":7,"id":"MDQ6VXNlcjQ1MjIxNTI4","login":"joakor89","name":"Joaco L.","url":"https://github.com/joakor89","avatarUrl":"https://avatars.githubusercontent.com/u/45221528?s=80&v=4","followers":282,"publicRepos":70,"location":"Caracas","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17"},
-  {"rank":8,"id":"MDQ6VXNlcjMxNzM3Mjcz","login":"danestves","name":"Daniel Esteves","url":"https://github.com/danestves","avatarUrl":"https://avatars.githubusercontent.com/u/31737273?s=80&v=4","followers":262,"publicRepos":62,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
+  {"rank":7,"id":"MDQ6VXNlcjQ1MjIxNTI4","login":"joakor89","name":"Joaco L.","url":"https://github.com/joakor89","avatarUrl":"https://avatars.githubusercontent.com/u/45221528?s=80&v=4","followers":281,"publicRepos":70,"location":"Caracas","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
+  {"rank":8,"id":"MDQ6VXNlcjMxNzM3Mjcz","login":"danestves","name":"Daniel Esteves","url":"https://github.com/danestves","avatarUrl":"https://avatars.githubusercontent.com/u/31737273?s=80&v=4","followers":262,"publicRepos":62,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":9,"id":"MDQ6VXNlcjExNDcwOTI3","login":"JellyBitz","name":"Engels Quintero","url":"https://github.com/JellyBitz","avatarUrl":"https://avatars.githubusercontent.com/u/11470927?s=80&v=4","followers":239,"publicRepos":24,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":10,"id":"MDQ6VXNlcjg0NjA3MzY=","login":"AlexR1712","name":"Alexander J. Rodriguez D.","url":"https://github.com/AlexR1712","avatarUrl":"https://avatars.githubusercontent.com/u/8460736?s=80&v=4","followers":229,"publicRepos":197,"location":"Barquisimeto, Lara, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":11,"id":"MDQ6VXNlcjkwNTg3OTEx","login":"bl4tcz","name":"Bryant Caballero","url":"https://github.com/bl4tcz","avatarUrl":"https://avatars.githubusercontent.com/u/90587911?s=80&v=4","followers":227,"publicRepos":33,"location":"Venezuela · Remote (GMT-4)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjIzNDM5MDI2","login":"D4veCode","name":"David Alejandro Serrada Botía","url":"https://github.com/D4veCode","avatarUrl":"https://avatars.githubusercontent.com/u/23439026?s=80&v=4","followers":11,"publicRepos":19,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"U_kgDOBeLvQA","login":"danedsant","name":"Daniel V. Santamaria","url":"https://github.com/danedsant","avatarUrl":"https://avatars.githubusercontent.com/u/98758464?s=80&v=4","followers":11,"publicRepos":18,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "15d12ed7e93d665a",
-"updatedAt": "2026-12-18T06:14:27.638Z",
+"contentHash": "1e9cd2ad7b942ad8",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T06:14:27.638Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }

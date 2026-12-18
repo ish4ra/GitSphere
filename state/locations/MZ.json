@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:51:54.240Z",
 "terms": {"count":92,"fingerprint":"92:89775872"},
-"termIndex": 14,
+"termIndex": 16,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Maputo","kind":"users","queue":[{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T06:32:52.588Z","stats":{"splits":1,"leaves":1,"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":132,"pages":105,"accounts":2838},
-"updatedAt": "2026-12-18T03:55:11.458Z"
+"stats": {"requests":138,"pages":110,"accounts":2901},
+"updatedAt": "2026-12-18T06:32:52.588Z"
 }

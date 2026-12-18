@@ -5,7 +5,7 @@
 "country": {"code":"SS","name":"South Sudan","slug":"south-sudan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":387,"measuredAccounts":387,"measurementBacklog":0,"window":{"from":"2025-12-16T07:00:00Z","to":"2026-12-16T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":47,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":388,"measuredAccounts":388,"measurementBacklog":0,"window":{"from":"2025-12-16T07:00:00Z","to":"2026-12-16T07:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":47,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDODu9EJA","login":"BLAZeriSeRWyR","name":null,"url":"https://github.com/BLAZeriSeRWyR","avatarUrl":"https://avatars.githubusercontent.com/u/250561572?s=80&v=4","followers":0,"publicRepos":1,"location":"Cloud, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":21011,"commits":21009,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-16T07:00:00Z","windowTo":"2026-12-16T07:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":2,"id":"U_kgDODHhtMQ","login":"davelee001","name":"David Leek","url":"https://github.com/davelee001","avatarUrl":"https://avatars.githubusercontent.com/u/209218865?s=80&v=4","followers":9,"publicRepos":20,"location":"South Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17","contributions":{"public":5808,"commits":5787,"pullRequests":5,"reviews":0,"issues":0,"repositories":16,"windowFrom":"2025-12-14T04:00:00Z","windowTo":"2026-12-14T04:00:00Z","measuredOn":"2026-12-14"}},
@@ -183,8 +183,8 @@
   {"rank":174,"id":"U_kgDOEYki6Q","login":"victortabuley-eng","name":"Victor Tabuley Santino","url":"https://github.com/victortabuley-eng","avatarUrl":"https://avatars.githubusercontent.com/u/294200041?s=80&v=4","followers":0,"publicRepos":0,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T22:00:00Z","windowTo":"2026-12-17T22:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":175,"id":"U_kgDOEDsSPA","login":"williamdengAI","name":"William M. Deng","url":"https://github.com/williamdengAI","avatarUrl":"https://avatars.githubusercontent.com/u/272306748?s=80&v=4","followers":0,"publicRepos":0,"location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-17T22:00:00Z","windowTo":"2026-12-17T22:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "21c2893d816e1b25",
-"updatedAt": "2026-12-18T05:33:09.040Z",
+"contentHash": "481a2f2ffd3d34e2",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T05:33:09.040Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }

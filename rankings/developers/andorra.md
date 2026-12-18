@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/jrecasens95"><img src="https://avatars.githubusercontent.com/u/37191997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrecasens95"><b>Joan Recasens</b></a><br><sub>&#64;jrecasens95</sub></td>
-<td align="right"><b>12</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td><sub>Andorra</sub></td>
 </tr>

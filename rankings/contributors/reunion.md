@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Nathan17reunion"><img src="https://avatars.githubusercontent.com/u/186296771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathan17reunion"><b>Rayan ROWER</b></a><br><sub>&#64;Nathan17reunion · 0 followers</sub></td>
+<td><a href="https://github.com/Nathan17reunion"><img src="https://avatars.githubusercontent.com/u/186296771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathan17reunion"><b>Rayan ROWER</b></a><br><sub>&#64;Nathan17reunion · 1 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">220</td>
 <td align="right">0</td>
@@ -296,6 +296,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/arno974"><img src="https://avatars.githubusercontent.com/u/425243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arno974"><b>Vandecasteele</b></a><br><sub>&#64;arno974 · 5 followers</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">138</td>
+<td align="right">60</td>
+<td align="right">1</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/hshsdtestou-hub"><img src="https://avatars.githubusercontent.com/u/256707341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hshsdtestou-hub"><b>TV Smarters La Réunion</b></a><br><sub>&#64;hshsdtestou-hub · 0 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">188</td>
@@ -304,40 +313,31 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><a href="https://github.com/GryphusOneSeven"><img src="https://avatars.githubusercontent.com/u/91674925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GryphusOneSeven"><b>Gaël EDMOND</b></a><br><sub>&#64;GryphusOneSeven · 0 followers</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">118</td>
-<td align="right">26</td>
-<td align="right">7</td>
 <td align="right">33</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/arno974"><img src="https://avatars.githubusercontent.com/u/425243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arno974"><b>Vandecasteele</b></a><br><sub>&#64;arno974 · 5 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">104</td>
-<td align="right">51</td>
-<td align="right">1</td>
-<td align="right">10</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Say-Goodbi"><img src="https://avatars.githubusercontent.com/u/182765904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Say-Goodbi"><b>Lucien Rivière</b></a><br><sub>&#64;Say-Goodbi · 5 followers</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">88</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">66</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/mhoareau"><img src="https://avatars.githubusercontent.com/u/517581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhoareau"><b>Mickaël Hoareau</b></a><br><sub>&#64;mhoareau · 11 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">145</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/GryphusOneSeven"><img src="https://avatars.githubusercontent.com/u/91674925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GryphusOneSeven"><b>Gaël EDMOND</b></a><br><sub>&#64;GryphusOneSeven · 0 followers</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">110</td>
+<td align="right">24</td>
+<td align="right">7</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/Say-Goodbi"><img src="https://avatars.githubusercontent.com/u/182765904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Say-Goodbi"><b>Lucien Rivière</b></a><br><sub>&#64;Say-Goodbi · 5 followers</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">88</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1057,7 +1057,7 @@
 | 7 | [Romain](https://github.com/romain-amoileole) <sub>&#64;romain-amoileole</sub> | **14** | #45 |
 | 8 | [Gabriel VILLEMONTE](https://github.com/DrakoGabi) <sub>&#64;DrakoGabi</sub> | **14** | #60 |
 | 9 | [Aymeric Robert](https://github.com/N3ur0sis) <sub>&#64;N3ur0sis</sub> | **10** | #50 |
-| 10 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **7** | #32 |
+| 10 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **7** | #34 |
 
 </details>
 
@@ -1069,12 +1069,12 @@
 | 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **994** | #1 |
 | 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **373** | #2 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **183** | #19 |
-| 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #34 |
+| 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #35 |
 | 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #56 |
 | 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #26 |
-| 7 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **33** | #32 |
-| 8 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **31** | #21 |
-| 9 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #39 |
+| 7 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **31** | #21 |
+| 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #39 |
+| 9 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **23** | #34 |
 | 10 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **22** | #23 |
 
 </details>

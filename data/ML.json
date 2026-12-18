@@ -5,7 +5,7 @@
 "country": {"code":"ML","name":"Mali","slug":"mali"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":80,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MzkxMTM0NA==","name":"tikzedt","nameWithOwner":"mkantem/tikzedt","url":"https://github.com/mkantem/tikzedt","description":"TikzEdt is a combined WYSIWYG/text editor designed for editing Tikz code.","stars":26,"forks":4,"primaryLanguage":"C#","license":null,"createdAt":"2016-03-15T03:24:03Z","pushedAt":"2020-07-09T13:45:02Z","archived":false,"owner":{"login":"mkantem","name":"Kante Mahamadou","type":"User","url":"https://github.com/mkantem","location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOMzmNdg","name":"journey_world","nameWithOwner":"minato223/journey_world","url":"https://github.com/minato223/journey_world","description":null,"stars":24,"forks":4,"primaryLanguage":"Dart","license":null,"createdAt":"2024-09-18T16:00:14Z","pushedAt":"2024-09-19T16:44:48Z","archived":false,"owner":{"login":"minato223","name":"Lamine Diarra","type":"User","url":"https://github.com/minato223","location":"Bamako | Mali","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUIza7g","name":"ubuntu-sway","nameWithOwner":"diarray-hub/ubuntu-sway","url":"https://github.com/diarray-hub/ubuntu-sway","description":"A minimalist yet ELEGANTO sway desktop configuation for ubuntu.","stars":2,"forks":2,"primaryLanguage":"Shell","license":null,"createdAt":"2026-08-30T13:12:02Z","pushedAt":"2026-10-17T12:07:03Z","archived":false,"owner":{"login":"diarray-hub","name":"Diarra Yacouba","type":"User","url":"https://github.com/diarray-hub","location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOVXMDzA","name":"batiscan-qgis","nameWithOwner":"guindoallayecontact7/batiscan-qgis","url":"https://github.com/guindoallayecontact7/batiscan-qgis","description":"Extension QGIS : cartographie des bâtiments par IA (détection automatique sur image satellite, ou points de terrain transformés en emprises avec SAM)","stars":2,"forks":2,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-10-25T20:30:30Z","pushedAt":"2026-12-07T17:44:07Z","archived":false,"owner":{"login":"guindoallayecontact7","name":"Allaye GUINDO","type":"User","url":"https://github.com/guindoallayecontact7","location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "8b911520eb0c03ff",
-"updatedAt": "2026-12-18T04:15:21.895Z",
+"contentHash": "539800336af8e6b6",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-18T04:15:21.895Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }

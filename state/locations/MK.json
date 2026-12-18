@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:48:18.732Z",
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
 "termIndex": 1,
-"specIndex": 0,
-"active": {"term":"Macedonia","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-01T05:52:46Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-30T11:45:32.161Z","stats":{"splits":29,"leaves":29,"pages":82}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":130,"pages":101,"accounts":3727},
-"updatedAt": "2026-11-30T11:45:32.161Z"
+"stats": {"requests":136,"pages":107,"accounts":4019},
+"updatedAt": "2026-12-18T06:31:27.295Z"
 }

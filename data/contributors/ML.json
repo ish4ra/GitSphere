@@ -5,7 +5,7 @@
 "country": {"code":"ML","name":"Mali","slug":"mali"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":778,"measuredAccounts":453,"measurementBacklog":325,"window":{"from":"2025-12-14T16:00:00Z","to":"2026-12-14T16:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":80,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":778,"measuredAccounts":457,"measurementBacklog":321,"window":{"from":"2025-12-14T16:00:00Z","to":"2026-12-14T16:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":80,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCFG_wQ","login":"koneke55","name":"कोनेके","url":"https://github.com/koneke55","avatarUrl":"https://avatars.githubusercontent.com/u/139575233?s=80&v=4","followers":21,"publicRepos":33,"location":"Bamako, Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-14","contributions":{"public":5952,"commits":5913,"pullRequests":16,"reviews":2,"issues":0,"repositories":21,"windowFrom":"2025-12-14T16:00:00Z","windowTo":"2026-12-14T16:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"U_kgDOCpPrpw","login":"MFOF7310","name":"MFOFANA","url":"https://github.com/MFOF7310","avatarUrl":"https://avatars.githubusercontent.com/u/177466279?s=80&v=4","followers":9,"publicRepos":11,"location":"Bamako,Mali","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-17","contributions":{"public":4635,"commits":4598,"pullRequests":19,"reviews":0,"issues":1,"repositories":11,"windowFrom":"2025-12-15T13:00:00Z","windowTo":"2026-12-15T13:00:00Z","measuredOn":"2026-12-15"}},
@@ -302,8 +302,8 @@
   {"rank":293,"id":"U_kgDOCM3kpA","login":"Mamadou-Coulibaly","name":"Mamadou","url":"https://github.com/Mamadou-Coulibaly","avatarUrl":"https://avatars.githubusercontent.com/u/147711140?s=80&v=4","followers":1,"publicRepos":5,"location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T09:00:00Z","windowTo":"2026-12-17T09:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":294,"id":"U_kgDODAmolw","login":"modibotoure749","name":"Modibo toute~balmer","url":"https://github.com/modibotoure749","avatarUrl":"https://avatars.githubusercontent.com/u/201959575?s=80&v=4","followers":1,"publicRepos":2,"location":"bamako","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-17","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-17T22:00:00Z","windowTo":"2026-12-17T22:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "fa8ec916b50c5e40",
-"updatedAt": "2026-12-18T06:14:27.638Z",
+"contentHash": "ab4783b111a443a0",
+"updatedAt": "2026-12-18T06:57:49.386Z",
 "verifiedOn": "2026-12-04",
-"generatedAt": "2026-12-18T06:14:27.638Z"
+"generatedAt": "2026-12-18T06:57:49.386Z"
 }
