@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 449</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdy1"><b>Donny/강동윤</b></a><br><sub>&#64;kdy1</sub></td>
-<td align="right"><b>4,516</b></td>
+<td align="right"><b>4,517</b></td>
 <td align="right">332</td>
 <td><sub>South korea</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/sjchoi86"><img src="https://avatars.githubusercontent.com/u/14815269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjchoi86"><b>Sungjoon</b></a><br><sub>&#64;sjchoi86</sub></td>
-<td align="right"><b>1,563</b></td>
+<td align="right"><b>1,562</b></td>
 <td align="right">89</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,069 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

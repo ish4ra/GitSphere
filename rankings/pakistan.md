@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Ovi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ovi/DummyJSON"><b>Ovi/DummyJSON</b></a><br><sub>DummyJSON.com provides different types of REST Endpoints filled with JSON data which you can use in developing the fron…</sub></td>
-<td align="right"><b>3,007</b></td>
+<td align="right"><b>3,010</b></td>
 <td align="right">318</td>
 <td>EJS</td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
-<td align="right"><b>2,043</b></td>
+<td align="right"><b>2,046</b></td>
 <td align="right">334</td>
 <td>—</td>
 </tr>
@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/thecodrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodrr/fdir"><b>thecodrr/fdir</b></a><br><sub>⚡ The fastest directory crawler &amp; globbing library for NodeJS. Crawls 1m files in &lt; 1s</sub></td>
-<td align="right"><b>1,743</b></td>
-<td align="right">76</td>
+<td align="right"><b>1,742</b></td>
+<td align="right">75</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/MTK911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTK911/Attiny85"><b>MTK911/Attiny85</b></a><br><sub>RubberDucky like payloads for DigiSpark Attiny85</sub></td>
-<td align="right"><b>1,653</b></td>
+<td align="right"><b>1,654</b></td>
 <td align="right">406</td>
 <td>C++</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/mubaidr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3"><b>mubaidr/vite-vue3-browser-extension-v3</b></a><br><sub>Another vite powered web extension (chrome, firefox, etc.) starter template.</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>788</b></td>
 <td align="right">91</td>
 <td>Vue</td>
 </tr>
@@ -752,7 +752,7 @@
 | Shell | 1 | ▎ | 2.0k | #50 <a href="https://github.com/evildevill/instahack">evildevill/instahack</a> |
 | Objective-C | 1 | ▎ | 1.4k | #62 <a href="https://github.com/erdwin90/crypto-bar-mac">erdwin90/crypto-bar-mac</a> |
 | Dart | 1 | ▎ | 1.0k | #75 <a href="https://github.com/Rykode/Golem">Rykode/Golem</a> |
-| Vue | 1 | ▎ | 790 | #88 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
+| Vue | 1 | ▎ | 788 | #88 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
 
 </details>
 

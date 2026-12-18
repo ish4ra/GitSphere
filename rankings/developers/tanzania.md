@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 369</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">8</td>
-<td><sub>Dodoma - Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/Davisy"><img src="https://avatars.githubusercontent.com/u/20296550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davisy"><b>Davis David</b></a><br><sub>&#64;Davisy</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">60</td>
 <td><sub>Dar es salaam,Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/ALTUM-02"><img src="https://avatars.githubusercontent.com/u/253796738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALTUM-02"><b>Altum02</b></a><br><sub>&#64;ALTUM-02</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">8</td>
+<td><sub>Dodoma - Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -761,8 +761,8 @@
 | 127 | [fridolinmpiza, Msc.](https://github.com/fmpiza) <sub>&#64;fmpiza</sub> | **56** | 91 | <sub>Tanzania</sub> |
 | 128 | [Fatma Nassib](https://github.com/fatma-nassib) <sub>&#64;fatma-nassib</sub> | **56** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
 | 129 | [Jenadius Nicholaus](https://github.com/jenadiusnicholaus) <sub>&#64;jenadiusnicholaus</sub> | **55** | 136 | <sub>Dar es salaam, Tanzania</sub> |
-| 130 | [Ngajilo lukelo](https://github.com/lukeloNgajilo) <sub>&#64;lukeloNgajilo</sub> | **55** | 41 | <sub>Tanzania</sub> |
-| 131 | [Tumaini Maganiko](https://github.com/tumainimaganiko) <sub>&#64;tumainimaganiko</sub> | **54** | 56 | <sub>Dar es salaam, Tanzania 🇹🇿</sub> |
+| 130 | [Tumaini Maganiko](https://github.com/tumainimaganiko) <sub>&#64;tumainimaganiko</sub> | **54** | 56 | <sub>Dar es salaam, Tanzania 🇹🇿</sub> |
+| 131 | [Ngajilo lukelo](https://github.com/lukeloNgajilo) <sub>&#64;lukeloNgajilo</sub> | **54** | 41 | <sub>Tanzania</sub> |
 | 132 | [Rajab Mkomwa](https://github.com/rajey) <sub>&#64;rajey</sub> | **54** | 29 | <sub>Dar es Salaam, Tanzania</sub> |
 | 133 | [will john](https://github.com/bainari8136) <sub>&#64;bainari8136</sub> | **54** | 27 | <sub>Songwe, Tanzania</sub> |
 | 134 | [ignas xv](https://github.com/ignasxv) <sub>&#64;ignasxv</sub> | **54** | 3 | <sub>Tanzania</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
+| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -793,7 +793,7 @@
 | 159 | [İbrahim Furkan Sarkım](https://github.com/dribrahimfurkansarkim) <sub>&#64;dribrahimfurkansarkim</sub> | **576** | 41 | <sub>Turkiye</sub> |
 | 160 | [Yasemin KOÇ](https://github.com/yaseminkoc) <sub>&#64;yaseminkoc</sub> | **562** | 35 | <sub>Istanbul</sub> |
 | 161 | [Cem DURAK](https://github.com/cemdrk) <sub>&#64;cemdrk</sub> | **559** | 123 | <sub>Turkey</sub> |
-| 162 | [Erkan ŞİRİN](https://github.com/erkansirin78) <sub>&#64;erkansirin78</sub> | **559** | 24 | <sub>İstanbul</sub> |
+| 162 | [Erkan ŞİRİN](https://github.com/erkansirin78) <sub>&#64;erkansirin78</sub> | **558** | 24 | <sub>İstanbul</sub> |
 | 163 | [berkay Vuran](https://github.com/berkayvuran) <sub>&#64;berkayvuran</sub> | **554** | 28 | <sub>Ankara, Turkey</sub> |
 | 164 | [yakintech](https://github.com/yakintech) <sub>&#64;yakintech</sub> | **549** | 326 | <sub>İstanbul</sub> |
 | 165 | [Cem Olcay](https://github.com/cemolcay) <sub>&#64;cemolcay</sub> | **549** | 118 | <sub>Istanbul</sub> |
@@ -955,11 +955,11 @@
 | 313 | [Taylan Sabırcan](https://github.com/savepopulation) <sub>&#64;savepopulation</sub> | **352** | 44 | <sub>Turkey</sub> |
 | 314 | [Serdar OZTURK](https://github.com/serdarozturk95) <sub>&#64;serdarozturk95</sub> | **350** | 10 | <sub>Istanbul</sub> |
 | 315 | [Tarek Kalaji](https://github.com/101t) <sub>&#64;101t</sub> | **349** | 52 | <sub>Türkiye</sub> |
-| 316 | [Mehmet Burak AYKENAR](https://github.com/mbaykenar) <sub>&#64;mbaykenar</sub> | **349** | 11 | <sub>Ankara</sub> |
-| 317 | [Osman Tunahan ARIKAN](https://github.com/OsmanTunahan) <sub>&#64;OsmanTunahan</sub> | **348** | 54 | <sub>Turkey</sub> |
-| 318 | [0x94](https://github.com/antichown) <sub>&#64;antichown</sub> | **346** | 460 | <sub>Turkey</sub> |
-| 319 | [Ayşe ALBAYRAK](https://github.com/Melkitaulamunn) <sub>&#64;Melkitaulamunn</sub> | **346** | 33 | <sub>TURKEY</sub> |
-| 320 | [Yıldız Dikme](https://github.com/YildizDikme) <sub>&#64;YildizDikme</sub> | **346** | 19 | <sub>Istanbul, Türkiye</sub> |
+| 316 | [Yıldız Dikme](https://github.com/YildizDikme) <sub>&#64;YildizDikme</sub> | **349** | 19 | <sub>Istanbul, Türkiye</sub> |
+| 317 | [Mehmet Burak AYKENAR](https://github.com/mbaykenar) <sub>&#64;mbaykenar</sub> | **349** | 11 | <sub>Ankara</sub> |
+| 318 | [Osman Tunahan ARIKAN](https://github.com/OsmanTunahan) <sub>&#64;OsmanTunahan</sub> | **348** | 54 | <sub>Turkey</sub> |
+| 319 | [0x94](https://github.com/antichown) <sub>&#64;antichown</sub> | **346** | 460 | <sub>Turkey</sub> |
+| 320 | [Ayşe ALBAYRAK](https://github.com/Melkitaulamunn) <sub>&#64;Melkitaulamunn</sub> | **346** | 33 | <sub>TURKEY</sub> |
 | 321 | [Ibrahim KIVANC](https://github.com/ikivanc) <sub>&#64;ikivanc</sub> | **345** | 107 | <sub>Istanbul</sub> |
 | 322 | [Murat BABAYIGIT](https://github.com/muratbabayigit) <sub>&#64;muratbabayigit</sub> | **343** | 152 | <sub>Turkiye</sub> |
 | 323 | [Hazem Khaled](https://github.com/HazemKhaled) <sub>&#64;HazemKhaled</sub> | **343** | 150 | <sub>Istanbul, Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,006 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,007 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

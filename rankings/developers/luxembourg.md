@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1288,10 +1288,10 @@
 | 638 | [Sunil GOULAMHOUSSEN](https://github.com/SnyDrive) <sub>&#64;SnyDrive</sub> | **9** | 33 | <sub>Luxembourg</sub> |
 | 639 | [Anthony](https://github.com/Fen0l) <sub>&#64;Fen0l</sub> | **9** | 32 | <sub>Luxembourg</sub> |
 | 640 | [NinoxDz](https://github.com/NinoxDz) <sub>&#64;NinoxDz</sub> | **9** | 29 | <sub>luxembourg</sub> |
-| 641 | [Amal&#95;AKLI](https://github.com/Amal-AK) <sub>&#64;Amal-AK</sub> | **9** | 28 | <sub>Luxembourg</sub> |
-| 642 | [Andrey Lebedev](https://github.com/Andremoniy) <sub>&#64;Andremoniy</sub> | **9** | 28 | <sub>Luxembourg</sub> |
-| 643 | [Hugo Costa](https://github.com/hugoncosta) <sub>&#64;hugoncosta</sub> | **9** | 28 | <sub>Luxembourg</sub> |
-| 644 | [Shaman Narayanasamy](https://github.com/shaman-narayanasamy) <sub>&#64;shaman-narayanasamy</sub> | **9** | 28 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 641 | [Shaman Narayanasamy](https://github.com/shaman-narayanasamy) <sub>&#64;shaman-narayanasamy</sub> | **9** | 29 | <sub>Esch-sur-Alzette, Luxembourg</sub> |
+| 642 | [Amal&#95;AKLI](https://github.com/Amal-AK) <sub>&#64;Amal-AK</sub> | **9** | 28 | <sub>Luxembourg</sub> |
+| 643 | [Andrey Lebedev](https://github.com/Andremoniy) <sub>&#64;Andremoniy</sub> | **9** | 28 | <sub>Luxembourg</sub> |
+| 644 | [Hugo Costa](https://github.com/hugoncosta) <sub>&#64;hugoncosta</sub> | **9** | 28 | <sub>Luxembourg</sub> |
 | 645 | [Jean-Claude Feltes](https://github.com/jean-claudeF) <sub>&#64;jean-claudeF</sub> | **9** | 27 | <sub>Luxembourg</sub> |
 | 646 | [Giovanni Prisco](https://github.com/Gprisco) <sub>&#64;Gprisco</sub> | **9** | 25 | <sub>Luxembourg</sub> |
 | 647 | [Lourenco Steve](https://github.com/loust333) <sub>&#64;loust333</sub> | **9** | 24 | <sub>Luxembourg</sub> |

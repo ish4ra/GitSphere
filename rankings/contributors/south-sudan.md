@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/naurissteins"><img src="https://avatars.githubusercontent.com/u/5653746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naurissteins"><b>Nauris Steins</b></a><br><sub>&#64;naurissteins · 16 followers</sub></td>
+<td><a href="https://github.com/naurissteins"><img src="https://avatars.githubusercontent.com/u/5653746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naurissteins"><b>Nauris Steins</b></a><br><sub>&#64;naurissteins · 15 followers</sub></td>
 <td align="right"><b>5,059</b></td>
 <td align="right">3,359</td>
 <td align="right">1,665</td>

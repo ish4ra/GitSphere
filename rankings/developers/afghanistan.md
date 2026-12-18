@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1417,8 +1417,8 @@
 | 759 | [Mohammad Hanif Shahi](https://github.com/hanifshahy) <sub>&#64;hanifshahy</sub> | **4** | 24 | <sub>Afghanistan, Herat, Guzara</sub> |
 | 760 | [AhmadFarzadHakimi](https://github.com/AhmadFarzad175) <sub>&#64;AhmadFarzad175</sub> | **4** | 23 | <sub>kabul, Afghanistan</sub> |
 | 761 | [Ghufran Ataie](https://github.com/ghufranataie) <sub>&#64;ghufranataie</sub> | **4** | 23 | <sub>Mazar-e Sharif, Balkh, Afghanis…</sub> |
-| 762 | [Abdul Ghafor Sabury](https://github.com/gsabury) <sub>&#64;gsabury</sub> | **4** | 21 | <sub>Herat, Afghanistan</sub> |
-| 763 | [Ataullah Arabzai](https://github.com/ataullaharabzai) <sub>&#64;ataullaharabzai</sub> | **4** | 19 | <sub>Jalalabad Afghanistan</sub> |
+| 762 | [Ataullah Arabzai](https://github.com/ataullaharabzai) <sub>&#64;ataullaharabzai</sub> | **4** | 21 | <sub>Jalalabad Afghanistan</sub> |
+| 763 | [Abdul Ghafor Sabury](https://github.com/gsabury) <sub>&#64;gsabury</sub> | **4** | 21 | <sub>Herat, Afghanistan</sub> |
 | 764 | [Mohammad Aziz Nabizada](https://github.com/aziznabizada) <sub>&#64;aziznabizada</sub> | **4** | 19 | <sub>Kabul Afghanistan</sub> |
 | 765 | [Mohammad Kamal](https://github.com/MKamal369) <sub>&#64;MKamal369</sub> | **4** | 19 | <sub>Kabul, Afghanistan</sub> |
 | 766 | [Sarwar](https://github.com/sarwaraminy) <sub>&#64;sarwaraminy</sub> | **4** | 19 | <sub>Kabul, Afghanistan</sub> |

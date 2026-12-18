@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 382</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/xcode-27-system-prompts"><b>artemnovichkov/xcode-27-system-prompts</b></a><br><sub>Xcode 27 system prompts and internal documentation</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/Yevgenium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yevgenium/weather-chart-card"><b>Yevgenium/weather-chart-card</b></a> <sub>archived</sub><br><sub>Custom weather card with charts</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>

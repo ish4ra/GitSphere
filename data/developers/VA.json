@@ -56,7 +56,7 @@
   {"rank":47,"id":"U_kgDOBvBhJg","login":"monolitodelas404","name":"Monolito","url":"https://github.com/monolitodelas404","avatarUrl":"https://avatars.githubusercontent.com/u/116416806?s=80&v=4","followers":0,"publicRepos":4,"location":"Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":48,"id":"U_kgDOBj0xAQ","login":"Darkw3ll","name":"Darkwell","url":"https://github.com/Darkw3ll","avatarUrl":"https://avatars.githubusercontent.com/u/104673537?s=80&v=4","followers":0,"publicRepos":3,"location":"Vatican City, Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":49,"id":"U_kgDOBiJdmw","login":"EgorCorp-228","name":null,"url":"https://github.com/EgorCorp-228","avatarUrl":"https://avatars.githubusercontent.com/u/102915483?s=80&v=4","followers":0,"publicRepos":3,"location":"Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
-  {"rank":50,"id":"U_kgDODrcboQ","login":"kn0del","name":"KNØDEL","url":"https://github.com/kn0del","avatarUrl":"https://avatars.githubusercontent.com/u/246881185?s=80&v=4","followers":0,"publicRepos":3,"location":"vatican city","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":50,"id":"U_kgDODrcboQ","login":"kn0del","name":"KNØDEL","url":"https://github.com/kn0del","avatarUrl":"https://avatars.githubusercontent.com/u/246881185?s=80&v=4","followers":0,"publicRepos":3,"location":"vatican city","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":51,"id":"U_kgDOCtJypA","login":"powerbladeskyfall","name":null,"url":"https://github.com/powerbladeskyfall","avatarUrl":"https://avatars.githubusercontent.com/u/181564068?s=80&v=4","followers":0,"publicRepos":3,"location":"Vatican City (VA)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":52,"id":"U_kgDODWdSZw","login":"vitomc2","name":"Vito","url":"https://github.com/vitomc2","avatarUrl":"https://avatars.githubusercontent.com/u/224875111?s=80&v=4","followers":0,"publicRepos":3,"location":"Vaticano","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":53,"id":"U_kgDOCThI7g","login":"1601FrozenWarrior","name":"1601FrozenWarrior","url":"https://github.com/1601FrozenWarrior","avatarUrl":"https://avatars.githubusercontent.com/u/154683630?s=80&v=4","followers":0,"publicRepos":2,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"U_kgDOBf8fzw","login":"the-one-and-only-me","name":"Verdigris","url":"https://github.com/the-one-and-only-me","avatarUrl":"https://avatars.githubusercontent.com/u/100605903?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"U_kgDODNj5Vw","login":"YoungChibrax","name":"Young Chirax","url":"https://github.com/YoungChibrax","avatarUrl":"https://avatars.githubusercontent.com/u/215546199?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "305060b068b9109f",
-"updatedAt": "2026-12-18T13:36:19.233Z",
+"contentHash": "149cfe9126008123",
+"updatedAt": "2026-12-18T14:17:19.728Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-18T13:36:19.233Z"
+"generatedAt": "2026-12-18T14:17:19.728Z"
 }

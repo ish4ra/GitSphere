@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1024,13 +1024,13 @@
 | 382 | [Laura](https://github.com/alicetragedy) <sub>&#64;alicetragedy</sub> | **135** | 51 | <sub>Vienna, Austria</sub> |
 | 383 | [Kaarel Kaljurand](https://github.com/Kaljurand) <sub>&#64;Kaljurand</sub> | **135** | 41 | <sub>Vienna, Austria</sub> |
 | 384 | [Susanna](https://github.com/suereact) <sub>&#64;suereact</sub> | **135** | 19 | <sub>Austria</sub> |
-| 385 | [Anton Pirker](https://github.com/antonpirker) <sub>&#64;antonpirker</sub> | **134** | 63 | <sub>Vienna</sub> |
-| 386 | [Soheil Alizadeh](https://github.com/soheilxor) <sub>&#64;soheilxor</sub> | **134** | 63 | <sub>Vienna, Austria</sub> |
-| 387 | [Andreas Vogler](https://github.com/vogler75) <sub>&#64;vogler75</sub> | **134** | 48 | <sub>Austria</sub> |
-| 388 | [GameTec-live](https://github.com/GameTec-live) <sub>&#64;GameTec-live</sub> | **134** | 43 | <sub>Austria</sub> |
-| 389 | [Dario Sanfilippo](https://github.com/dariosanfilippo) <sub>&#64;dariosanfilippo</sub> | **134** | 28 | <sub>Vienna</sub> |
-| 390 | [Florian Beer](https://github.com/florianbeer) <sub>&#64;florianbeer</sub> | **134** | 16 | <sub>Vienna, Austria</sub> |
-| 391 | [Erik Unger](https://github.com/ungerik) <sub>&#64;ungerik</sub> | **133** | 88 | <sub>Austria</sub> |
+| 385 | [Erik Unger](https://github.com/ungerik) <sub>&#64;ungerik</sub> | **134** | 88 | <sub>Austria</sub> |
+| 386 | [Anton Pirker](https://github.com/antonpirker) <sub>&#64;antonpirker</sub> | **134** | 63 | <sub>Vienna</sub> |
+| 387 | [Soheil Alizadeh](https://github.com/soheilxor) <sub>&#64;soheilxor</sub> | **134** | 63 | <sub>Vienna, Austria</sub> |
+| 388 | [Andreas Vogler](https://github.com/vogler75) <sub>&#64;vogler75</sub> | **134** | 48 | <sub>Austria</sub> |
+| 389 | [GameTec-live](https://github.com/GameTec-live) <sub>&#64;GameTec-live</sub> | **134** | 43 | <sub>Austria</sub> |
+| 390 | [Dario Sanfilippo](https://github.com/dariosanfilippo) <sub>&#64;dariosanfilippo</sub> | **134** | 28 | <sub>Vienna</sub> |
+| 391 | [Florian Beer](https://github.com/florianbeer) <sub>&#64;florianbeer</sub> | **134** | 16 | <sub>Vienna, Austria</sub> |
 | 392 | [Martin Jung](https://github.com/Martin-Jung) <sub>&#64;Martin-Jung</sub> | **133** | 57 | <sub>Vienna</sub> |
 | 393 | [Christof Ressi](https://github.com/Spacechild1) <sub>&#64;Spacechild1</sub> | **133** | 28 | <sub>Austria</sub> |
 | 394 | [Florian Bischof](https://github.com/Falke-Design) <sub>&#64;Falke-Design</sub> | **132** | 45 | <sub>Austria, Vorarlberg</sub> |

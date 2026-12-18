@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 415</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,8 +431,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/mareksuscak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mareksuscak/cs50"><b>mareksuscak/cs50</b></a><br><sub>🎓 Harvard CS50x — 2018 solutions 👨🏫</sub></td>
-<td align="right"><b>525</b></td>
-<td align="right">407</td>
+<td align="right"><b>524</b></td>
+<td align="right">406</td>
 <td>C</td>
 </tr>
 <tr>
@@ -446,20 +446,20 @@
 <td align="right">61</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
 <td align="right"><b>508</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/igm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igm/sockjs-go"><b>igm/sockjs-go</b></a><br><sub>WebSocket emulation - Go server library</sub></td>
 <td align="right"><b>505</b></td>
-<td align="right">97</td>
+<td align="right">96</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/go-project-blueprint"><b>MartinHeinz/go-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Golang Projects</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">103</td>
 <td>Makefile</td>
 </tr>

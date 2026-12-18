@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/raghad-murad"><img src="https://avatars.githubusercontent.com/u/189636173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raghad-murad"><b>Raghad Murad</b></a><br><sub>&#64;raghad-murad</sub></td>
 <td align="right"><b>134</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Salfeet, Palestine</sub></td>
 </tr>
 <tr>

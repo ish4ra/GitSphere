@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 187</sub> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 565</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 188</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>188</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–187
+### Ranks 101–188
 
 <details>
-<summary><b>Ranks 101–187</b></summary>
+<summary><b>Ranks 101–188</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1020,7 +1020,8 @@
 | 184 | [No one knows me.](https://github.com/K1ttyUwU) <sub>&#64;K1ttyUwU</sub> | **1** | 0 | 0 | 0 | 0 |
 | 185 | [Angelo Garcia](https://github.com/Kim-Il-Sung-1912) <sub>&#64;Kim-Il-Sung-1912</sub> | **1** | 0 | 0 | 0 | 0 |
 | 186 | [LarryConner1999-9X](https://github.com/LarryConner1999-9X) <sub>&#64;LarryConner1999-9X</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
+| 187 | [m-DowdyAshley](https://github.com/m-DowdyAshley) <sub>&#64;m-DowdyAshley</sub> | **1** | 0 | 0 | 0 | 0 |
+| 188 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1081,10 +1082,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 481 of 565 discovered developers (84 awaiting measurement).
+- **Measured:** 489 of 565 discovered developers (76 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 64 of 130 in round 1.
+- **Location discovery:** term 67 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

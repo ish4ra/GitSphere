@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -911,9 +911,9 @@
 | 269 | [Alejandro Gonzalez](https://github.com/aledevme) <sub>&#64;aledevme</sub> | **17** | 56 | <sub>San Salvador, El Salvador</sub> |
 | 270 | [Erick B. Gómez](https://github.com/ErickBGomez) <sub>&#64;ErickBGomez</sub> | **17** | 43 | <sub>El Salvador</sub> |
 | 271 | [Mirna Zuleyma Lemus Recinos](https://github.com/Tec-Mirna) <sub>&#64;Tec-Mirna</sub> | **17** | 42 | <sub>Sonsonate, El Salvador</sub> |
-| 272 | [Ricardo Castaneda](https://github.com/rcastaneda-dev) <sub>&#64;rcastaneda-dev</sub> | **17** | 39 | <sub>San Salvador, El Salvador</sub> |
-| 273 | [Edwin Cabrera](https://github.com/EWRC01) <sub>&#64;EWRC01</sub> | **17** | 38 | <sub>El Salvador</sub> |
-| 274 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **17** | 38 | <sub>San Salvador, El Salvador</sub> |
+| 272 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **17** | 39 | <sub>San Salvador, El Salvador</sub> |
+| 273 | [Ricardo Castaneda](https://github.com/rcastaneda-dev) <sub>&#64;rcastaneda-dev</sub> | **17** | 39 | <sub>San Salvador, El Salvador</sub> |
+| 274 | [Edwin Cabrera](https://github.com/EWRC01) <sub>&#64;EWRC01</sub> | **17** | 38 | <sub>El Salvador</sub> |
 | 275 | [Kevin Rivas](https://github.com/rivaslive) <sub>&#64;rivaslive</sub> | **17** | 33 | <sub>EL Salvador, Chalatenango</sub> |
 | 276 | [Daniel An](https://github.com/DaniAn2002) <sub>&#64;DaniAn2002</sub> | **17** | 28 | <sub>San Salvador, El Salvador</sub> |
 | 277 | [Andino](https://github.com/Andino) <sub>&#64;Andino</sub> | **17** | 27 | <sub>San Salvador, El Salvador</sub> |

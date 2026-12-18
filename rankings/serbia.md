@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 414</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
-<td align="right"><b>15,872</b></td>
-<td align="right">1,121</td>
+<td align="right"><b>15,874</b></td>
+<td align="right">1,119</td>
 <td>Vim Script</td>
 </tr>
 <tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/s3rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s3rius/FastAPI-template"><b>s3rius/FastAPI-template</b></a><br><sub>Feature rich robust FastAPI template.</sub></td>
-<td align="right"><b>2,836</b></td>
-<td align="right">242</td>
+<td align="right"><b>2,837</b></td>
+<td align="right">243</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -122,23 +122,23 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>2,060</b></td>
-<td align="right">142</td>
-<td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>2,026</b></td>
+<td align="right"><b>2,071</b></td>
 <td align="right">92</td>
 <td>Rust</td>
 </tr>
 <tr>
+<td align="right">16</td>
+<td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
+<td align="right"><b>2,062</b></td>
+<td align="right">142</td>
+<td>Vim Script</td>
+</tr>
+<tr>
 <td align="right">17</td>
 <td><img src="https://github.com/luka0x12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luka0x12/Lyra"><b>luka0x12/Lyra</b></a><br><sub>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…</sub></td>
-<td align="right"><b>1,993</b></td>
-<td align="right">252</td>
+<td align="right"><b>2,031</b></td>
+<td align="right">257</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
-<td align="right"><b>1,779</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">349</td>
 <td>SCSS</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydd/sketch"><b>vydd/sketch</b></a><br><sub>A Common Lisp framework for the creation of electronic art, visual design, game prototyping, game making, computer grap…</sub></td>
-<td align="right"><b>1,504</b></td>
+<td align="right"><b>1,505</b></td>
 <td align="right">67</td>
 <td>Common Lisp</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,340</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/kutovoys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutovoys/xray-checker"><b>kutovoys/xray-checker</b></a><br><sub>Xray Checker: A Prometheus exporter for monitoring Xray proxies</sub></td>
-<td align="right"><b>954</b></td>
+<td align="right"><b>953</b></td>
 <td align="right">103</td>
 <td>Go</td>
 </tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/svlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svlada/springboot-security-jwt"><b>svlada/springboot-security-jwt</b></a><br><sub>Token-based authentication using Spring Boot and JWT.</sub></td>
 <td align="right"><b>739</b></td>
-<td align="right">358</td>
+<td align="right">357</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -495,13 +495,13 @@
 <td align="right">68</td>
 <td><img src="https://github.com/ynwarcs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ynwarcs/CVE-2024-38063"><b>ynwarcs/CVE-2024-38063</b></a><br><sub>poc for CVE-2024-38063 (RCE in tcpip.sys)</sub></td>
 <td align="right"><b>692</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/artginzburg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artginzburg/sudo-touchid"><b>artginzburg/sudo-touchid</b></a><br><sub> Permanent TouchID support 👆 for &#96;sudo&#96;.</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>688</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/bojanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojanz/currency"><b>bojanz/currency</b></a><br><sub>Currency handling for Go.</sub></td>
 <td align="right"><b>644</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
+<td align="right"><b>549</b></td>
+<td align="right">108</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/WildChlamydia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChlamydia/MiVOLO"><b>WildChlamydia/MiVOLO</b></a><br><sub>MiVOLO age &amp; gender transformer neural network</sub></td>
 <td align="right"><b>549</b></td>
 <td align="right">99</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">108</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>

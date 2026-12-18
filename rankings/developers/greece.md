@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 468</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -802,10 +802,10 @@
 | 168 | [Emmanouil Papadeas](https://github.com/OverloadedOrama) <sub>&#64;OverloadedOrama</sub> | **136** | 43 | <sub>Athens, Greece</sub> |
 | 169 | [Vasileios Kochliaridis](https://github.com/kochlisGit) <sub>&#64;kochlisGit</sub> | **136** | 31 | <sub>Greece</sub> |
 | 170 | [pkotsorgios](https://github.com/PanagiotisKotsorgios) <sub>&#64;PanagiotisKotsorgios</sub> | **136** | 8 | <sub>GREECE</sub> |
-| 171 | [George Raptis](https://github.com/georapbox) <sub>&#64;georapbox</sub> | **134** | 225 | <sub>Greece</sub> |
-| 172 | [George Stavrinos](https://github.com/gstavrinos) <sub>&#64;gstavrinos</sub> | **134** | 213 | <sub>Athens, Greece</sub> |
-| 173 | [Nikos Koukis](https://github.com/bergercookie) <sub>&#64;bergercookie</sub> | **134** | 198 | <sub>Thessaloniki, Greece</sub> |
-| 174 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **134** | 154 | <sub>Athens, Greece</sub> |
+| 171 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **135** | 154 | <sub>Athens, Greece</sub> |
+| 172 | [George Raptis](https://github.com/georapbox) <sub>&#64;georapbox</sub> | **134** | 225 | <sub>Greece</sub> |
+| 173 | [George Stavrinos](https://github.com/gstavrinos) <sub>&#64;gstavrinos</sub> | **134** | 213 | <sub>Athens, Greece</sub> |
+| 174 | [Nikos Koukis](https://github.com/bergercookie) <sub>&#64;bergercookie</sub> | **134** | 199 | <sub>Thessaloniki, Greece</sub> |
 | 175 | [Efstathios Iosifidis, DVM, MSc](https://github.com/iosifidis) <sub>&#64;iosifidis</sub> | **133** | 84 | <sub>Thessaloniki, Greece</sub> |
 | 176 | [Nikolaos Passalis](https://github.com/passalis) <sub>&#64;passalis</sub> | **132** | 39 | <sub>Thessaloniki, Greece</sub> |
 | 177 | [Paris Oplopoios](https://github.com/OFFTKP) <sub>&#64;OFFTKP</sub> | **132** | 11 | <sub>Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,988 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
+| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 441</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Dani-8"><img src="https://avatars.githubusercontent.com/u/156370366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dani-8"><b>Daniyal</b></a><br><sub>&#64;Dani-8</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>870</b></td>
 <td align="right">69</td>
 <td><sub>Karachi, Pakistan</sub></td>
 </tr>
@@ -798,7 +798,7 @@
 | 164 | [Tayyab Riaz](https://github.com/mrtayyabriaz) <sub>&#64;mrtayyabriaz</sub> | **362** | 15 | <sub>Pakistan</sub> |
 | 165 | [Usman Ashraf](https://github.com/usmanashrf) <sub>&#64;usmanashrf</sub> | **360** | 86 | <sub>Pakistan</sub> |
 | 166 | [Aymana Tech](https://github.com/aymanatech) <sub>&#64;aymanatech</sub> | **359** | 3 | <sub>Lahore, Pakistan, 54000,Pk</sub> |
-| 167 | [Muhammad](https://github.com/Ovi) <sub>&#64;Ovi</sub> | **355** | 22 | <sub>Karachi, Pakistan</sub> |
+| 167 | [Muhammad](https://github.com/Ovi) <sub>&#64;Ovi</sub> | **356** | 22 | <sub>Karachi, Pakistan</sub> |
 | 168 | [Mujeeb Ullah](https://github.com/mkcreator) <sub>&#64;mkcreator</sub> | **355** | 20 | <sub>Lower Dir Talash kpk Pakistan</sub> |
 | 169 | [Nasir Akram](https://github.com/NasirAkra) <sub>&#64;NasirAkra</sub> | **353** | 41 | <sub>Lahore , Pakistan</sub> |
 | 170 | [Danyal Rana](https://github.com/Danyal-Rana) <sub>&#64;Danyal-Rana</sub> | **351** | 72 | <sub>Islamabad, Pakistan</sub> |
@@ -1087,22 +1087,22 @@
 | 445 | [Muhammad Furqan](https://github.com/Furqankhanzada) <sub>&#64;Furqankhanzada</sub> | **141** | 51 | <sub>Karachi, Pakistan</sub> |
 | 446 | [Muhammad Talal Majeed](https://github.com/TalalMajeed) <sub>&#64;TalalMajeed</sub> | **141** | 25 | <sub>Islamabad, Pakistan</sub> |
 | 447 | [Noman Rafique](https://github.com/NomanRafique01) <sub>&#64;NomanRafique01</sub> | **141** | 22 | <sub>Multan, Pakistan</sub> |
-| 448 | [ASADULLAH SHAFIQUE](https://github.com/asadullah48) <sub>&#64;asadullah48</sub> | **140** | 527 | <sub>Karachi</sub> |
-| 449 | [Ramiz Raja](https://github.com/informramiz) <sub>&#64;informramiz</sub> | **140** | 151 | <sub>Lahore, Punjab, Pakistan</sub> |
-| 450 | [Sarah Ahmed](https://github.com/sarahsga) <sub>&#64;sarahsga</sub> | **140** | 106 | <sub>Karachi, Pakistan</sub> |
-| 451 | [Muhammad Hammad](https://github.com/muhammadhammadtech) <sub>&#64;muhammadhammadtech</sub> | **140** | 38 | <sub>Karachi, Pakistan</sub> |
-| 452 | [Qasim Mirza](https://github.com/qasimmirza96) <sub>&#64;qasimmirza96</sub> | **140** | 33 | <sub>Pakistan</sub> |
-| 453 | [Muhammad Hashim](https://github.com/HashimThePassionate) <sub>&#64;HashimThePassionate</sub> | **140** | 31 | <sub>Pakistan</sub> |
+| 448 | [Ramiz Raja](https://github.com/informramiz) <sub>&#64;informramiz</sub> | **140** | 151 | <sub>Lahore, Punjab, Pakistan</sub> |
+| 449 | [Sarah Ahmed](https://github.com/sarahsga) <sub>&#64;sarahsga</sub> | **140** | 106 | <sub>Karachi, Pakistan</sub> |
+| 450 | [Muhammad Hammad](https://github.com/muhammadhammadtech) <sub>&#64;muhammadhammadtech</sub> | **140** | 38 | <sub>Karachi, Pakistan</sub> |
+| 451 | [Qasim Mirza](https://github.com/qasimmirza96) <sub>&#64;qasimmirza96</sub> | **140** | 33 | <sub>Pakistan</sub> |
+| 452 | [Muhammad Hashim](https://github.com/HashimThePassionate) <sub>&#64;HashimThePassionate</sub> | **140** | 31 | <sub>Pakistan</sub> |
+| 453 | [ASADULLAH SHAFIQUE](https://github.com/asadullah48) <sub>&#64;asadullah48</sub> | **139** | 527 | <sub>Karachi</sub> |
 | 454 | [Iqra Sarwar](https://github.com/iqrasarwar) <sub>&#64;iqrasarwar</sub> | **139** | 117 | <sub>Lahore</sub> |
-| 455 | [Ibrahim Rehman](https://github.com/ibrahimrehman1) <sub>&#64;ibrahimrehman1</sub> | **139** | 56 | <sub>Karachi, Pakistan</sub> |
-| 456 | [Hassan Munir](https://github.com/hsnmnr) <sub>&#64;hsnmnr</sub> | **139** | 41 | <sub>Lahore, Pakistan</sub> |
-| 457 | [Danyal khan](https://github.com/codeXdanyal) <sub>&#64;codeXdanyal</sub> | **139** | 4 | <sub>Pakistan</sub> |
-| 458 | [Raheem Ullah He/Him 💻](https://github.com/Raheemullah8) <sub>&#64;Raheemullah8</sub> | **138** | 68 | <sub>Karachi Pakistan</sub> |
+| 455 | [Hassan Munir](https://github.com/hsnmnr) <sub>&#64;hsnmnr</sub> | **139** | 41 | <sub>Lahore, Pakistan</sub> |
+| 456 | [Danyal khan](https://github.com/codeXdanyal) <sub>&#64;codeXdanyal</sub> | **139** | 4 | <sub>Pakistan</sub> |
+| 457 | [Raheem Ullah He/Him 💻](https://github.com/Raheemullah8) <sub>&#64;Raheemullah8</sub> | **138** | 68 | <sub>Karachi Pakistan</sub> |
+| 458 | [Ibrahim Rehman](https://github.com/ibrahimrehman1) <sub>&#64;ibrahimrehman1</sub> | **138** | 56 | <sub>Karachi, Pakistan</sub> |
 | 459 | [Hamza Alvi](https://github.com/hamzaalvi1) <sub>&#64;hamzaalvi1</sub> | **138** | 44 | <sub>Karachi, Pakistan</sub> |
 | 460 | [Atta ✨](https://github.com/attacomsian) <sub>&#64;attacomsian</sub> | **138** | 35 | <sub>🇵🇰</sub> |
 | 461 | [Ahmad Hassan](https://github.com/ahmad9059) <sub>&#64;ahmad9059</sub> | **138** | 24 | <sub>Multan, Pakistan</sub> |
 | 462 | [Rifat Zaman](https://github.com/rifatzaman5) <sub>&#64;rifatzaman5</sub> | **138** | 22 | <sub>Lahore, Pakistan</sub> |
-| 463 | [M. Ahmad Malik](https://github.com/AHMADMALIK1376) <sub>&#64;AHMADMALIK1376</sub> | **138** | 20 | <sub>Rawalpindi, Punjab, Pakistan</sub> |
+| 463 | [M. Ahmad Malik](https://github.com/AHMADMALIK1376) <sub>&#64;AHMADMALIK1376</sub> | **138** | 21 | <sub>Rawalpindi, Punjab, Pakistan</sub> |
 | 464 | [Mohsin Hayat](https://github.com/mohsinht) <sub>&#64;mohsinht</sub> | **137** | 60 | <sub>Lahore, Pakistan</sub> |
 | 465 | [Muhammad Tahir](https://github.com/mtahir08) <sub>&#64;mtahir08</sub> | **137** | 48 | <sub>Karachi</sub> |
 | 466 | [Zaid Ahmed Soomro](https://github.com/iamzaidsoomro) <sub>&#64;iamzaidsoomro</sub> | **137** | 40 | <sub>Sindh, Pakistan</sub> |

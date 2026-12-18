@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 446</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 453</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/NarimanN2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarimanN2/ollama-playground"><b>NarimanN2/ollama-playground</b></a><br><sub>Interesting LLM projects that I created for my YouTube channel using Ollama&#39;s open-source models.</sub></td>
+<td align="right"><b>545</b></td>
+<td align="right">190</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/bkhezry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkhezry/weather"><b>bkhezry/weather</b></a><br><sub>⛈ Weather app with OpenWeatherMap API</sub></td>
 <td align="right"><b>544</b></td>
 <td align="right">198</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/NarimanN2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarimanN2/ollama-playground"><b>NarimanN2/ollama-playground</b></a><br><sub>Interesting LLM projects that I created for my YouTube channel using Ollama&#39;s open-source models.</sub></td>
-<td align="right"><b>544</b></td>
-<td align="right">190</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
 <td align="right"><b>529</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/ThisIsDara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThisIsDara/mhr-cfw-go"><b>ThisIsDara/mhr-cfw-go</b></a><br><sub>A local proxy that runs on your machine and forwards traffic through Google.</sub></td>
 <td align="right"><b>509</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">91</td>
+<td align="right"><b>503</b></td>
+<td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>

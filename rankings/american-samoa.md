@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-prettier"><b>neoclide/coc-prettier</b></a><br><sub>Prettier extension for coc.nvim.</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>

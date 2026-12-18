@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 357</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 362</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,13 +754,13 @@
 | 120 | [aiman abo-molik](https://github.com/Aiman20-eng) <sub>&#64;Aiman20-eng</sub> | **31** | 19 | <sub>Taiz Yemen</sub> |
 | 121 | [Nabeel Khalid Zawia](https://github.com/Nabeel-Zawia) <sub>&#64;Nabeel-Zawia</sub> | **31** | 18 | <sub>Sana&#39;a Yemen</sub> |
 | 122 | [Tr0cks ( Rami Ahmed )](https://github.com/ramiKahmed) <sub>&#64;ramiKahmed</sub> | **30** | 38 | <sub>Yemen-Sana-a</sub> |
-| 123 | [Ahmed AlMadhaji (Abo Night)](https://github.com/AhmedAlMadhji) <sub>&#64;AhmedAlMadhji</sub> | **30** | 20 | <sub>Yemen</sub> |
-| 124 | [Mohammad Zaki](https://github.com/MohammedZakiBinMahfood) <sub>&#64;MohammedZakiBinMahfood</sub> | **30** | 18 | <sub>yemen - hadrmout - mukalla</sub> |
-| 125 | [First Geek](https://github.com/first-and-geek) <sub>&#64;first-and-geek</sub> | **30** | 7 | <sub>Yemen</sub> |
-| 126 | [Esmail Ebrahim Hamza - إسماعيل إبراهيم…](https://github.com/EsmailEbrahim) <sub>&#64;EsmailEbrahim</sub> | **29** | 59 | <sub>Sana&#39;a, Yemen.</sub> |
-| 127 | [Osama Mohammed](https://github.com/osamalzabidi) <sub>&#64;osamalzabidi</sub> | **29** | 30 | <sub>Yemen</sub> |
-| 128 | [HDEV Coder](https://github.com/HDEVCODER) <sub>&#64;HDEVCODER</sub> | **29** | 27 | <sub>yemen</sub> |
-| 129 | [Abdulaziz Alhashedi](https://github.com/abdulaziz-alhashedi) <sub>&#64;abdulaziz-alhashedi</sub> | **29** | 21 | <sub>Yemen</sub> |
+| 123 | [Mohammad Zaki](https://github.com/MohammedZakiBinMahfood) <sub>&#64;MohammedZakiBinMahfood</sub> | **30** | 18 | <sub>yemen - hadrmout - mukalla</sub> |
+| 124 | [First Geek](https://github.com/first-and-geek) <sub>&#64;first-and-geek</sub> | **30** | 7 | <sub>Yemen</sub> |
+| 125 | [Esmail Ebrahim Hamza - إسماعيل إبراهيم…](https://github.com/EsmailEbrahim) <sub>&#64;EsmailEbrahim</sub> | **29** | 59 | <sub>Sana&#39;a, Yemen.</sub> |
+| 126 | [Osama Mohammed](https://github.com/osamalzabidi) <sub>&#64;osamalzabidi</sub> | **29** | 30 | <sub>Yemen</sub> |
+| 127 | [HDEV Coder](https://github.com/HDEVCODER) <sub>&#64;HDEVCODER</sub> | **29** | 27 | <sub>yemen</sub> |
+| 128 | [Abdulaziz Alhashedi](https://github.com/abdulaziz-alhashedi) <sub>&#64;abdulaziz-alhashedi</sub> | **29** | 21 | <sub>Yemen</sub> |
+| 129 | [Ahmed AlMadhaji (Abo Night)](https://github.com/AhmedAlMadhji) <sub>&#64;AhmedAlMadhji</sub> | **29** | 20 | <sub>Yemen</sub> |
 | 130 | [Helmy Al Dobhany](https://github.com/731MY) <sub>&#64;731MY</sub> | **29** | 17 | <sub>Taiz, Yemen</sub> |
 | 131 | [مصطفى باحميد](https://github.com/WebPsychopath) <sub>&#64;WebPsychopath</sub> | **29** | 0 | <sub>Sana&#39;a, Yemen</sub> |
 | 132 | [Abrar Alkhorasani](https://github.com/Abrar-Abdulwahed) <sub>&#64;Abrar-Abdulwahed</sub> | **28** | 190 | <sub>Taiz, Yemen</sub> |

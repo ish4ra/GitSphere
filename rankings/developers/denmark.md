@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 501</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -917,10 +917,10 @@
 | 275 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **139** | 8 | <sub>Copenhagen</sub> |
 | 276 | [Jesper Schulz-Wedde](https://github.com/JesperSchulz) <sub>&#64;JesperSchulz</sub> | **139** | 3 | <sub>MDCC, Lyngby, Denmark</sub> |
 | 277 | [Mathias Lykkegaard Lorenzen](https://github.com/ffMathy) <sub>&#64;ffMathy</sub> | **138** | 258 | <sub>Aarhus, Denmark</sub> |
-| 278 | [Tommy Mikkelsen](https://github.com/ukdtom) <sub>&#64;ukdtom</sub> | **138** | 27 | <sub>Denmark</sub> |
-| 279 | [Daniel Eggert](https://github.com/danieleggert) <sub>&#64;danieleggert</sub> | **138** | 25 | <sub>Copenhagen, Denmark</sub> |
-| 280 | [Troels Mortensen](https://github.com/TroelsMortensen) <sub>&#64;TroelsMortensen</sub> | **137** | 63 | <sub>Horsens, Denmark</sub> |
-| 281 | [Nikola Irinchev](https://github.com/nirinchev) <sub>&#64;nirinchev</sub> | **137** | 52 | <sub>Copenhagen</sub> |
+| 278 | [Nikola Irinchev](https://github.com/nirinchev) <sub>&#64;nirinchev</sub> | **138** | 52 | <sub>Copenhagen</sub> |
+| 279 | [Tommy Mikkelsen](https://github.com/ukdtom) <sub>&#64;ukdtom</sub> | **138** | 27 | <sub>Denmark</sub> |
+| 280 | [Daniel Eggert](https://github.com/danieleggert) <sub>&#64;danieleggert</sub> | **138** | 25 | <sub>Copenhagen, Denmark</sub> |
+| 281 | [Troels Mortensen](https://github.com/TroelsMortensen) <sub>&#64;TroelsMortensen</sub> | **137** | 63 | <sub>Horsens, Denmark</sub> |
 | 282 | [Nynne Just Christoffersen](https://github.com/nynnejc) <sub>&#64;nynnejc</sub> | **137** | 50 | <sub>Copenhagen, Denmark</sub> |
 | 283 | [Jakob Miland](https://github.com/saebekassebil) <sub>&#64;saebekassebil</sub> | **137** | 45 | <sub>Copenhagen, Denmark</sub> |
 | 284 | [Ilias Chalkidis](https://github.com/iliaschalkidis) <sub>&#64;iliaschalkidis</sub> | **137** | 20 | <sub>Copenhagen</sub> |

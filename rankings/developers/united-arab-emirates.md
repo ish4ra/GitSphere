@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 402</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -901,7 +901,7 @@
 | 259 | [Aditya Sanghi](https://github.com/asanghi) <sub>&#64;asanghi</sub> | **134** | 80 | <sub>Dubai, UAE</sub> |
 | 260 | [Muhammad Ali Zia](https://github.com/the-javapocalypse) <sub>&#64;the-javapocalypse</sub> | **134** | 49 | <sub>Dubai, UAE</sub> |
 | 261 | [Zohaib Mughal](https://github.com/Mzohaibm) <sub>&#64;Mzohaibm</sub> | **134** | 36 | <sub>UAE</sub> |
-| 262 | [Hnin Diab Singer](https://github.com/bakoorahnin) <sub>&#64;bakoorahnin</sub> | **132** | 186 | <sub>Abu Dhabi - UAE.</sub> |
+| 262 | [Hnin Diab Singer](https://github.com/bakoorahnin) <sub>&#64;bakoorahnin</sub> | **133** | 186 | <sub>Abu Dhabi - UAE.</sub> |
 | 263 | [Florent Ramière](https://github.com/framiere) <sub>&#64;framiere</sub> | **132** | 133 | <sub>Dubai</sub> |
 | 264 | [Filippo Neysofu Costa](https://github.com/neysofu) <sub>&#64;neysofu</sub> | **131** | 49 | <sub>United Arab Emirates</sub> |
 | 265 | [ChristinRaju](https://github.com/ChristinRaju) <sub>&#64;ChristinRaju</sub> | **131** | 34 | <sub>Dubai, UAE</sub> |
@@ -1307,14 +1307,14 @@
 | 657 | [0xKarl (Revault Tech)](https://github.com/0xKarl-dev) <sub>&#64;0xKarl-dev</sub> | **37** | 9 | <sub>Dubai, UAE</sub> |
 | 658 | [Fanzhen Liu](https://github.com/FanzhenLiu) <sub>&#64;FanzhenLiu</sub> | **37** | 0 | <sub>Abu Dhabi, UAE</sub> |
 | 659 | [Ilia Luchnikov](https://github.com/LuchnikovI) <sub>&#64;LuchnikovI</sub> | **37** | 0 | <sub>Abu Dhabi</sub> |
-| 660 | [Roman Posudnevskiy](https://github.com/rposudnevskiy) <sub>&#64;rposudnevskiy</sub> | **37** | 0 | <sub>Dubai, UAE</sub> |
-| 661 | [Mohammad Alatrash](https://github.com/mohammad19991) <sub>&#64;mohammad19991</sub> | **36** | 47 | <sub>United Arab Emirates, Dubai</sub> |
-| 662 | [Abdullah Mahmood](https://github.com/abdullahau) <sub>&#64;abdullahau</sub> | **36** | 29 | <sub>Dubai, United Arab Emirates</sub> |
-| 663 | [Abiha](https://github.com/AbihaFatima) <sub>&#64;AbihaFatima</sub> | **36** | 22 | <sub>United Arab Emirates</sub> |
-| 664 | [Ahmed Elawad](https://github.com/ahmed-el-awad) <sub>&#64;ahmed-el-awad</sub> | **36** | 22 | <sub>United Arab Emirates</sub> |
-| 665 | [Naji Kadri](https://github.com/najikadri) <sub>&#64;najikadri</sub> | **36** | 12 | <sub>Dubai, United Arab Emirates</sub> |
-| 666 | [Hieu (Harrison) Van](https://github.com/hieuvp) <sub>&#64;hieuvp</sub> | **36** | 0 | <sub>Dubai</sub> |
-| 667 | [Jian Zhang](https://github.com/jianzhang96) <sub>&#64;jianzhang96</sub> | **36** | 0 | <sub>UAE</sub> |
+| 660 | [Mohammad Alatrash](https://github.com/mohammad19991) <sub>&#64;mohammad19991</sub> | **36** | 47 | <sub>United Arab Emirates, Dubai</sub> |
+| 661 | [Abdullah Mahmood](https://github.com/abdullahau) <sub>&#64;abdullahau</sub> | **36** | 29 | <sub>Dubai, United Arab Emirates</sub> |
+| 662 | [Abiha](https://github.com/AbihaFatima) <sub>&#64;AbihaFatima</sub> | **36** | 22 | <sub>United Arab Emirates</sub> |
+| 663 | [Ahmed Elawad](https://github.com/ahmed-el-awad) <sub>&#64;ahmed-el-awad</sub> | **36** | 22 | <sub>United Arab Emirates</sub> |
+| 664 | [Naji Kadri](https://github.com/najikadri) <sub>&#64;najikadri</sub> | **36** | 12 | <sub>Dubai, United Arab Emirates</sub> |
+| 665 | [Hieu (Harrison) Van](https://github.com/hieuvp) <sub>&#64;hieuvp</sub> | **36** | 0 | <sub>Dubai</sub> |
+| 666 | [Jian Zhang](https://github.com/jianzhang96) <sub>&#64;jianzhang96</sub> | **36** | 0 | <sub>UAE</sub> |
+| 667 | [Roman Posudnevskiy](https://github.com/rposudnevskiy) <sub>&#64;rposudnevskiy</sub> | **36** | 0 | <sub>Dubai, UAE</sub> |
 | 668 | [Alexander Merkulov](https://github.com/merqlove) <sub>&#64;merqlove</sub> | **35** | 166 | <sub>Dubai</sub> |
 | 669 | [George Kutsurua](https://github.com/suquant) <sub>&#64;suquant</sub> | **35** | 135 | <sub>Dubai, UAE</sub> |
 | 670 | [Emran BinJamaan](https://github.com/Pastifier) <sub>&#64;Pastifier</sub> | **35** | 36 | <sub>Abu Dhabi, United Arab Emirates</sub> |

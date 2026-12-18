@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 455</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -945,11 +945,11 @@
 | 303 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 128 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
 | 304 | [WhiteNoise](https://github.com/davidqw) <sub>&#64;davidqw</sub> | **138** | 72 | <sub>HongKong</sub> |
 | 305 | [Tianhe Wu](https://github.com/TianheWu) <sub>&#64;TianheWu</sub> | **137** | 51 | <sub>Hong Kong</sub> |
-| 306 | [Sansa Gong](https://github.com/summmeer) <sub>&#64;summmeer</sub> | **137** | 15 | <sub>Hong Kong</sub> |
-| 307 | [Kevin Leung](https://github.com/kevinresol) <sub>&#64;kevinresol</sub> | **136** | 393 | <sub>Sydney / Hong Kong</sub> |
-| 308 | [Zhixuan Liang](https://github.com/Liang-ZX) <sub>&#64;Liang-ZX</sub> | **136** | 124 | <sub>Hong Kong</sub> |
-| 309 | [0x0E](https://github.com/WayneTimer) <sub>&#64;WayneTimer</sub> | **136** | 47 | <sub>Hong Kong</sub> |
-| 310 | [Zj-BinXia](https://github.com/Zj-BinXia) <sub>&#64;Zj-BinXia</sub> | **136** | 19 | <sub>Hong Kong</sub> |
+| 306 | [Zj-BinXia](https://github.com/Zj-BinXia) <sub>&#64;Zj-BinXia</sub> | **137** | 19 | <sub>Hong Kong</sub> |
+| 307 | [Sansa Gong](https://github.com/summmeer) <sub>&#64;summmeer</sub> | **137** | 15 | <sub>Hong Kong</sub> |
+| 308 | [Kevin Leung](https://github.com/kevinresol) <sub>&#64;kevinresol</sub> | **136** | 393 | <sub>Sydney / Hong Kong</sub> |
+| 309 | [Zhixuan Liang](https://github.com/Liang-ZX) <sub>&#64;Liang-ZX</sub> | **136** | 124 | <sub>Hong Kong</sub> |
+| 310 | [0x0E](https://github.com/WayneTimer) <sub>&#64;WayneTimer</sub> | **136** | 47 | <sub>Hong Kong</sub> |
 | 311 | [Wei Ma](https://github.com/Lemma1) <sub>&#64;Lemma1</sub> | **136** | 14 | <sub>Hong Kong</sub> |
 | 312 | [Xiangtao Kong](https://github.com/Xiangtaokong) <sub>&#64;Xiangtaokong</sub> | **135** | 26 | <sub>HongKong</sub> |
 | 313 | [Li Hao](https://github.com/cpsxhao) <sub>&#64;cpsxhao</sub> | **135** | 21 | <sub>Hong Kong / Beijing</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,037 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

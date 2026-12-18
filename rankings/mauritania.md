@@ -94,59 +94,59 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/Archiv-app"><b>SidA7MD/Archiv-app</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/blabla"><b>SidA7MD/blabla</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/Book-Stor"><b>SidA7MD/Book-Stor</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/Note-app"><b>SidA7MD/Note-app</b></a><br><sub>it is a note app</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/SidA7MD"><b>SidA7MD/SidA7MD</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/To-Do-App-"><b>SidA7MD/To-Do-App-</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/bechir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bechir/courat"><b>bechir/courat</b></a><br><sub>Open Source online courses website for Mauritanians</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 190 | #10 <a href="https://github.com/SidA7MD/Sayke">SidA7MD/Sayke</a> |
-| No language detected | 17 | ███████▏ | 114 | #12 <a href="https://github.com/SidA7MD/blabla">SidA7MD/blabla</a> |
+| No language detected | 17 | ███████▏ | 114 | #13 <a href="https://github.com/SidA7MD/blabla">SidA7MD/blabla</a> |
 | Python | 11 | ████▋ | 160 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
 | PHP | 7 | ███ | 145 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
 | Shell | 6 | ██▌ | 100 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
@@ -749,7 +749,7 @@
 | Go | 1 | ▍ | 51 | #3 <a href="https://github.com/1set/starlet">1set/starlet</a> |
 | Vim Script | 1 | ▍ | 18 | #6 <a href="https://github.com/Ziyadsk/dotfiles">Ziyadsk/dotfiles</a> |
 | Assembly | 1 | ▍ | 16 | #7 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
-| Kotlin | 1 | ▍ | 13 | #18 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Kotlin | 1 | ▍ | 14 | #11 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
 | Java | 1 | ▍ | 4 | #68 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |
 | Typst | 1 | ▍ | 4 | #63 <a href="https://github.com/aziz0x00/master-dissertation">aziz0x00/master-dissertation</a> |
 | Bro | 1 | ▍ | 3 | #75 <a href="https://github.com/binorassocies/bro-scripts">binorassocies/bro-scripts</a> |

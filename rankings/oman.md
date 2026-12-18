@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 367</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc"><b>sanjeed5/awesome-cursor-rules-mdc</b></a><br><sub>Curated list of awesome Cursor Rules .mdc files</sub></td>
-<td align="right"><b>3,590</b></td>
+<td align="right"><b>3,587</b></td>
 <td align="right">456</td>
 <td>Python</td>
 </tr>
@@ -40,20 +40,20 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Zerx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zerx0r/Kage"><b>Zerx0r/Kage</b></a> <sub>archived</sub><br><sub>Kage is Graphical User Interface for Metasploit Meterpreter and Session Handler</sub></td>
 <td align="right"><b>1,235</b></td>
-<td align="right">284</td>
+<td align="right">283</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/DLiPA"><b>AhmedBafkir/DLiPA</b></a><br><sub>An iOS app inspired by the ipatool project. It allows users to download, install, and share App Store applications usin…</sub></td>
-<td align="right"><b>1,069</b></td>
+<td align="right"><b>1,075</b></td>
 <td align="right">60</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/HosseinShabani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HosseinShabani/react-native-modern-datepicker"><b>HosseinShabani/react-native-modern-datepicker</b></a><br><sub>A customizable calendar, time &amp; month picker for React Native (including Persian Jalaali calendar &amp; locale)</sub></td>
-<td align="right"><b>709</b></td>
+<td align="right"><b>708</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | TypeScript | 15 | ████▊ | 1.6k | #8 <a href="https://github.com/Aslemammad/vitext">Aslemammad/vitext</a> |
 | No language detected | 10 | ███▎ | 1.3k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
 | Kotlin | 8 | ██▌ | 16k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
-| JavaScript | 8 | ██▌ | 859 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
+| JavaScript | 8 | ██▌ | 858 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
 | Jupyter Notebook | 5 | █▋ | 164 | #19 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
 | C# | 3 | █ | 99 | #30 <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3">tourist7r/Unity-Cube-Simulator-3x3x3</a> |
 | TeX | 3 | █ | 81 | #34 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |

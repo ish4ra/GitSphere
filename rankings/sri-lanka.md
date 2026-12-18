@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 434</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 439</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">1,095</td>
+<td align="right"><b>540</b></td>
+<td align="right">1,094</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rockz5555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockz5555/NFG-Multi-Crack"><b>rockz5555/NFG-Multi-Crack</b></a><br><sub>Ultimate Android Toolkit</sub></td>
-<td align="right"><b>503</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>

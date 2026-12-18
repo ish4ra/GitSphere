@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 463</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -800,11 +800,11 @@
 | 166 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
 | 167 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **144** | 29 | <sub>Haifa, Israel</sub> |
 | 168 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
-| 169 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **141** | 83 | <sub>Tel-Aviv, Israel</sub> |
-| 170 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **141** | 27 | <sub>Israel</sub> |
-| 171 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **141** | 11 | <sub>Israel</sub> |
-| 172 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **141** | 3 | <sub>Israel</sub> |
-| 173 | [Yaniv Efraim](https://github.com/yanivefraim) <sub>&#64;yanivefraim</sub> | **140** | 175 | <sub>Israel</sub> |
+| 169 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **141** | 27 | <sub>Israel</sub> |
+| 170 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **141** | 11 | <sub>Israel</sub> |
+| 171 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **141** | 3 | <sub>Israel</sub> |
+| 172 | [Yaniv Efraim](https://github.com/yanivefraim) <sub>&#64;yanivefraim</sub> | **140** | 175 | <sub>Israel</sub> |
+| 173 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **140** | 83 | <sub>Tel-Aviv, Israel</sub> |
 | 174 | [Felix Kreuk](https://github.com/felixkreuk) <sub>&#64;felixkreuk</sub> | **140** | 21 | <sub>Israel</sub> |
 | 175 | [Matan Dobrushin](https://github.com/matandobr) <sub>&#64;matandobr</sub> | **139** | 22 | <sub>Israel</sub> |
 | 176 | [Itay Almog](https://github.com/Itay2805) <sub>&#64;Itay2805</sub> | **138** | 62 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,975 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,007 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

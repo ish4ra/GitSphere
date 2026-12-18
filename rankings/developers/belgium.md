@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -946,14 +946,14 @@
 | 304 | [Christophe Troestler](https://github.com/Chris00) <sub>&#64;Chris00</sub> | **140** | 157 | <sub>Belgium</sub> |
 | 305 | [David Delabassée](https://github.com/delabassee) <sub>&#64;delabassee</sub> | **140** | 97 | <sub>Tournai Belgium</sub> |
 | 306 | [Patrick Allaert](https://github.com/patrickallaert) <sub>&#64;patrickallaert</sub> | **140** | 62 | <sub>Brussels</sub> |
-| 307 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **140** | 37 | <sub>Belgium</sub> |
+| 307 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **140** | 38 | <sub>Belgium</sub> |
 | 308 | [Michiel De Mey](https://github.com/MichielDeMey) <sub>&#64;MichielDeMey</sub> | **139** | 157 | <sub>Ghent, Belgium</sub> |
 | 309 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **139** | 134 | <sub>Belgium</sub> |
 | 310 | [Mike Kestemont](https://github.com/mikekestemont) <sub>&#64;mikekestemont</sub> | **139** | 95 | <sub>Brussels, Belgium</sub> |
 | 311 | [Pablo Huijse](https://github.com/phuijse) <sub>&#64;phuijse</sub> | **139** | 40 | <sub>Belgium</sub> |
 | 312 | [Simone Chiaretta](https://github.com/simonech) <sub>&#64;simonech</sub> | **139** | 17 | <sub>Bruxelles, Belgium</sub> |
-| 313 | [Devoxx4Kids](https://github.com/devoxx4kids) <sub>&#64;devoxx4kids</sub> | **139** | 2 | <sub>Belgium</sub> |
-| 314 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 123 | <sub>Belgium</sub> |
+| 313 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 123 | <sub>Belgium</sub> |
+| 314 | [Devoxx4Kids](https://github.com/devoxx4kids) <sub>&#64;devoxx4kids</sub> | **138** | 2 | <sub>Belgium</sub> |
 | 315 | [Alyx](https://github.com/ephys) <sub>&#64;ephys</sub> | **137** | 94 | <sub>Remote, Belgium</sub> |
 | 316 | [Linux Fish](https://github.com/m0h4x) <sub>&#64;m0h4x</sub> | **137** | 79 | <sub>Belgium</sub> |
 | 317 | [Ridan Vandenbergh](https://github.com/zeroeightysix) <sub>&#64;zeroeightysix</sub> | **137** | 55 | <sub>Holsbeek, Belgium</sub> |
@@ -1554,7 +1554,7 @@
 | 896 | [NotAPenguin](https://github.com/NotAPenguin0) <sub>&#64;NotAPenguin0</sub> | **52** | 88 | <sub>Leuven, Belgium</sub> |
 | 897 | [Pieter](https://github.com/PieterDePauw) <sub>&#64;PieterDePauw</sub> | **52** | 87 | <sub>Ghent, Belgium</sub> |
 | 898 | [eMerzh](https://github.com/eMerzh) <sub>&#64;eMerzh</sub> | **52** | 82 | <sub>Belgium</sub> |
-| 899 | [Kenny Van de Maele](https://github.com/vdmkenny) <sub>&#64;vdmkenny</sub> | **52** | 77 | <sub>Belgium</sub> |
+| 899 | [Kenny Van de Maele](https://github.com/vdmkenny) <sub>&#64;vdmkenny</sub> | **52** | 79 | <sub>Belgium</sub> |
 | 900 | [Durmuş Furkan Özkan](https://github.com/DurmusFurkanOzkan) <sub>&#64;DurmusFurkanOzkan</sub> | **52** | 53 | <sub>Belgium</sub> |
 | 901 | [Ralf Gabriels](https://github.com/RalfG) <sub>&#64;RalfG</sub> | **52** | 53 | <sub>Ghent, Belgium</sub> |
 | 902 | [Mykman](https://github.com/Alienxbe) <sub>&#64;Alienxbe</sub> | **52** | 47 | <sub>Belgium</sub> |

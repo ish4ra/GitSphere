@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 354</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 361</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1239,16 +1239,16 @@
 | 589 | [Boris DOSSA](https://github.com/jbdossa) <sub>&#64;jbdossa</sub> | **0** | 11 | <sub>Cotonou, Benin</sub> |
 | 590 | [AHLE Madi](https://github.com/madiahle) <sub>&#64;madiahle</sub> | **0** | 11 | <sub>BENIN/Cotonou</sub> |
 | 591 | [FEKOTAN Moustapha](https://github.com/MoustaphaFEKOTAN) <sub>&#64;MoustaphaFEKOTAN</sub> | **0** | 11 | <sub>Benin</sub> |
-| 592 | [DANNON ROCK](https://github.com/rdannon) <sub>&#64;rdannon</sub> | **0** | 11 | <sub>Benin</sub> |
-| 593 | [Mr SASTRE](https://github.com/Sastreexauce01) <sub>&#64;Sastreexauce01</sub> | **0** | 11 | <sub>Benin cotonou</sub> |
-| 594 | [Hamet Kévin E. ODOUTAN](https://github.com/vinoskey524) <sub>&#64;vinoskey524</sub> | **0** | 11 | <sub>Cotonou, Benin</sub> |
-| 595 | [Virgile Dimon](https://github.com/virgiledimon) <sub>&#64;virgiledimon</sub> | **0** | 11 | <sub>Benin</sub> |
-| 596 | [BABABODI Nabile](https://github.com/BABABODINabile) <sub>&#64;BABABODINabile</sub> | **0** | 10 | <sub>Cotonou, Benin</sub> |
-| 597 | [Cal Hoope](https://github.com/calyarte) <sub>&#64;calyarte</sub> | **0** | 10 | <sub>Benin</sub> |
-| 598 | [Dnasty Group](https://github.com/DnastyGroup) <sub>&#64;DnastyGroup</sub> | **0** | 10 | <sub>Atlantique,Bénin</sub> |
-| 599 | [APOTHEY](https://github.com/eliletishbit) <sub>&#64;eliletishbit</sub> | **0** | 10 | <sub>benin</sub> |
-| 600 | [Jean-Laurest AGBOHINOU](https://github.com/onfroy880) <sub>&#64;onfroy880</sub> | **0** | 10 | <sub>Cotonou, Benin</sub> |
-| 601 | [Osée AÏZANNON](https://github.com/Osee11) <sub>&#64;Osee11</sub> | **0** | 10 | <sub>BENIN,Cotonou</sub> |
+| 592 | [Osée AÏZANNON](https://github.com/Osee11) <sub>&#64;Osee11</sub> | **0** | 11 | <sub>BENIN,Cotonou</sub> |
+| 593 | [DANNON ROCK](https://github.com/rdannon) <sub>&#64;rdannon</sub> | **0** | 11 | <sub>Benin</sub> |
+| 594 | [Mr SASTRE](https://github.com/Sastreexauce01) <sub>&#64;Sastreexauce01</sub> | **0** | 11 | <sub>Benin cotonou</sub> |
+| 595 | [Hamet Kévin E. ODOUTAN](https://github.com/vinoskey524) <sub>&#64;vinoskey524</sub> | **0** | 11 | <sub>Cotonou, Benin</sub> |
+| 596 | [Virgile Dimon](https://github.com/virgiledimon) <sub>&#64;virgiledimon</sub> | **0** | 11 | <sub>Benin</sub> |
+| 597 | [BABABODI Nabile](https://github.com/BABABODINabile) <sub>&#64;BABABODINabile</sub> | **0** | 10 | <sub>Cotonou, Benin</sub> |
+| 598 | [Cal Hoope](https://github.com/calyarte) <sub>&#64;calyarte</sub> | **0** | 10 | <sub>Benin</sub> |
+| 599 | [Dnasty Group](https://github.com/DnastyGroup) <sub>&#64;DnastyGroup</sub> | **0** | 10 | <sub>Atlantique,Bénin</sub> |
+| 600 | [APOTHEY](https://github.com/eliletishbit) <sub>&#64;eliletishbit</sub> | **0** | 10 | <sub>benin</sub> |
+| 601 | [Jean-Laurest AGBOHINOU](https://github.com/onfroy880) <sub>&#64;onfroy880</sub> | **0** | 10 | <sub>Cotonou, Benin</sub> |
 | 602 | [Pascal S. KAKPO](https://github.com/pascalkakpo) <sub>&#64;pascalkakpo</sub> | **0** | 10 | <sub>Benin</sub> |
 | 603 | [Paul HOUNGBEDJI](https://github.com/Peter29-heap) <sub>&#64;Peter29-heap</sub> | **0** | 10 | <sub>Benin, Cotonou</sub> |
 | 604 | [Viwossin Dégboé](https://github.com/vdegboe) <sub>&#64;vdegboe</sub> | **0** | 10 | <sub>Cotonou - Benin</sub> |

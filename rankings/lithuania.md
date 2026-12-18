@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -348,13 +348,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
 <td align="right"><b>563</b></td>
-<td align="right">100</td>
+<td align="right">101</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/UgnisSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UgnisSoftware/react-spreadsheet-import"><b>UgnisSoftware/react-spreadsheet-import</b></a><br><sub>Import flow for Excel (.xlsx) and CSV file with automated column matching and validation.</sub></td>
-<td align="right"><b>561</b></td>
+<td align="right"><b>560</b></td>
 <td align="right">156</td>
 <td>TypeScript</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/alexantr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexantr/filemanager"><b>alexantr/filemanager</b></a><br><sub>File manager in a single php file</sub></td>
 <td align="right"><b>559</b></td>
-<td align="right">331</td>
+<td align="right">330</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ArtiomTr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArtiomTr/jest-coverage-report-action"><b>ArtiomTr/jest-coverage-report-action</b></a><br><sub>Track your code coverage in every pull request.</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">147</td>
 <td>TypeScript</td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/norkunas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norkunas/youtube-dl-php"><b>norkunas/youtube-dl-php</b></a><br><sub>A PHP wrapper for youtube-dl or yt-dlp.</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">154</td>
 <td>PHP</td>
 </tr>

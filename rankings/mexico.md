@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 425</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 431</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/global_phone"><b>sstephenson/global&#95;phone</b></a> <sub>archived</sub><br><sub>Parse, validate, and format phone numbers in Ruby using Google&#39;s libphonenumber database</sub></td>
+<td align="right"><b>548</b></td>
+<td align="right">102</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/christianroman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianroman/Doppio"><b>christianroman/Doppio</b></a><br><sub>An open source iOS app to find the nearest Starbucks store using NSURLSession, AFNetworking 2.0, Mantle and Starbucks p…</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">138</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/global_phone"><b>sstephenson/global&#95;phone</b></a> <sub>archived</sub><br><sub>Parse, validate, and format phone numbers in Ruby using Google&#39;s libphonenumber database</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">102</td>
-<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/subreddit-analyzer"><b>PhantomInsights/subreddit-analyzer</b></a><br><sub>A comprehensive Data and Text Mining workflow for submissions and comments from any given public subreddit.</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>

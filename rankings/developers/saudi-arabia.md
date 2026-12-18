@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">33</td>
 <td><sub>Riyadh</sub></td>
 </tr>
@@ -968,13 +968,13 @@
 | 326 | [Sana Garah](https://github.com/sanagarah) <sub>&#64;sanagarah</sub> | **44** | 24 | <sub>Saudi Arabia</sub> |
 | 327 | [ShahadAlmalki-cs](https://github.com/ShahadAlmalki-cs) <sub>&#64;ShahadAlmalki-cs</sub> | **44** | 10 | <sub>Saudi Arabia</sub> |
 | 328 | [Mohamed Ashraf (سعدني)](https://github.com/sa3dany) <sub>&#64;sa3dany</sub> | **44** | 0 | <sub>Riyadh</sub> |
-| 329 | [Mustaque Nadim](https://github.com/mustaquenadim) <sub>&#64;mustaquenadim</sub> | **43** | 85 | <sub>Riyadh, Saudi Arabia</sub> |
-| 330 | [ayoub cherguelaine](https://github.com/AyoubCherguelaine) <sub>&#64;AyoubCherguelaine</sub> | **43** | 50 | <sub>Saudi Arabia, Riyadh</sub> |
-| 331 | [Bandar Al jameely](https://github.com/B2nd9R) <sub>&#64;B2nd9R</sub> | **43** | 25 | <sub>Saudi Arabia</sub> |
-| 332 | [Reem](https://github.com/ReemALHamed) <sub>&#64;ReemALHamed</sub> | **43** | 23 | <sub>Saudi Arabia</sub> |
-| 333 | [Unifonic](https://github.com/Unifonic) <sub>&#64;Unifonic</sub> | **43** | 2 | <sub>Saudi Arabia</sub> |
-| 334 | [Ahmed Bani](https://github.com/tazjel) <sub>&#64;tazjel</sub> | **43** | 1 | <sub>Saudi Arabia</sub> |
-| 335 | [Suliman Alsowelim](https://github.com/salsowelim) <sub>&#64;salsowelim</sub> | **43** | 0 | <sub>Riyadh</sub> |
+| 329 | [Suliman Alsowelim](https://github.com/salsowelim) <sub>&#64;salsowelim</sub> | **44** | 0 | <sub>Riyadh</sub> |
+| 330 | [Mustaque Nadim](https://github.com/mustaquenadim) <sub>&#64;mustaquenadim</sub> | **43** | 85 | <sub>Riyadh, Saudi Arabia</sub> |
+| 331 | [ayoub cherguelaine](https://github.com/AyoubCherguelaine) <sub>&#64;AyoubCherguelaine</sub> | **43** | 50 | <sub>Saudi Arabia, Riyadh</sub> |
+| 332 | [Bandar Al jameely](https://github.com/B2nd9R) <sub>&#64;B2nd9R</sub> | **43** | 25 | <sub>Saudi Arabia</sub> |
+| 333 | [Reem](https://github.com/ReemALHamed) <sub>&#64;ReemALHamed</sub> | **43** | 23 | <sub>Saudi Arabia</sub> |
+| 334 | [Unifonic](https://github.com/Unifonic) <sub>&#64;Unifonic</sub> | **43** | 2 | <sub>Saudi Arabia</sub> |
+| 335 | [Ahmed Bani](https://github.com/tazjel) <sub>&#64;tazjel</sub> | **43** | 1 | <sub>Saudi Arabia</sub> |
 | 336 | [Mohamed Shahawy](https://github.com/MhamedEl-shahawy) <sub>&#64;MhamedEl-shahawy</sub> | **42** | 105 | <sub>Riyadh, Saudi Arabia</sub> |
 | 337 | [Hassan](https://github.com/HasanBGit) <sub>&#64;HasanBGit</sub> | **42** | 31 | <sub>UQU, Saudi Arabia</sub> |
 | 338 | [Mustafa Youldash](https://github.com/youldash) <sub>&#64;youldash</sub> | **42** | 24 | <sub>Dammam, Saudi Arabia</sub> |

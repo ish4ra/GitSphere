@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 308</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 311</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">126</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
@@ -734,9 +734,9 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Dzhanaliev Aktan](https://github.com/MorgueMorg) <sub>&#64;MorgueMorg</sub> | **29** | 39 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 102 | [kdelinx](https://github.com/kdelinx) <sub>&#64;kdelinx</sub> | **29** | 38 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 103 | [Daniyar Chambylov](https://github.com/daniyarchambylov) <sub>&#64;daniyarchambylov</sub> | **29** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 104 | [Alex](https://github.com/AlexanderSolodyankin) <sub>&#64;AlexanderSolodyankin</sub> | **29** | 1 | <sub>Kyrgyzstan/Bishkek</sub> |
-| 105 | [Undeath&#39;](https://github.com/samakovuluk) <sub>&#64;samakovuluk</sub> | **28** | 61 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 103 | [Alex](https://github.com/AlexanderSolodyankin) <sub>&#64;AlexanderSolodyankin</sub> | **29** | 1 | <sub>Kyrgyzstan/Bishkek</sub> |
+| 104 | [Undeath&#39;](https://github.com/samakovuluk) <sub>&#64;samakovuluk</sub> | **28** | 61 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 105 | [Daniyar Chambylov](https://github.com/daniyarchambylov) <sub>&#64;daniyarchambylov</sub> | **28** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 106 | [Кайрат](https://github.com/Kairat-Nobels) <sub>&#64;Kairat-Nobels</sub> | **27** | 111 | <sub>Кыргызстан. Бишкек</sub> |
 | 107 | [Durdona](https://github.com/navruzovadurdona) <sub>&#64;navruzovadurdona</sub> | **27** | 38 | <sub>RAZZAKOV , KYRGYZSTAN</sub> |
 | 108 | [aktann](https://github.com/AktanKasymaliev) <sub>&#64;AktanKasymaliev</sub> | **27** | 37 | <sub>Bishkek, Kyrgyzstan</sub> |
@@ -1684,7 +1684,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,684 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 12 of 89 in round 1.
+- **Location discovery:** term 15 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

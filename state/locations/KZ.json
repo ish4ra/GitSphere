@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:8302be46"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kazakhstan","kind":"users","queue":[{"metric":[3,4],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:22:41.050Z","stats":{"splits":26,"leaves":25,"pages":76}},
+"active": {"term":"Kazakhstan","kind":"users","queue":[{"metric":[3,4],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:22:41.050Z","stats":{"splits":26,"leaves":25,"pages":82}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":102,"pages":76,"accounts":2714},
+"stats": {"requests":108,"pages":82,"accounts":3014},
 "updatedAt": "2026-12-12T18:22:41.049Z"
 }

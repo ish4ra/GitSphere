@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 474</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -777,10 +777,10 @@
 | 143 | [Yordan](https://github.com/ysanatomic) <sub>&#64;ysanatomic</sub> | **137** | 15 | <sub>Bulgaria</sub> |
 | 144 | [Atanas Korchev](https://github.com/akorchev) <sub>&#64;akorchev</sub> | **136** | 7 | <sub>Sofia, Bulgaria</sub> |
 | 145 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **135** | 47 | <sub>Sofia, Bulgaria</sub> |
-| 146 | [Vasil Arnaudov](https://github.com/npocmaka) <sub>&#64;npocmaka</sub> | **134** | 11 | <sub>Sofia,Bulgaria</sub> |
-| 147 | [Yanko Rashkov](https://github.com/qceka88) <sub>&#64;qceka88</sub> | **133** | 36 | <sub>Varna, Bulgaria</sub> |
-| 148 | [Viktor Aleksandrov](https://github.com/Mandarin0016) <sub>&#64;Mandarin0016</sub> | **133** | 26 | <sub>Sofia, Bulgaria</sub> |
-| 149 | [Tsvetilian Yankov](https://github.com/tsvetilian-ty) <sub>&#64;tsvetilian-ty</sub> | **133** | 24 | <sub>Sofia, Bulgaria</sub> |
+| 146 | [Vasil Arnaudov](https://github.com/npocmaka) <sub>&#64;npocmaka</sub> | **135** | 11 | <sub>Sofia,Bulgaria</sub> |
+| 147 | [Tsvetilian Yankov](https://github.com/tsvetilian-ty) <sub>&#64;tsvetilian-ty</sub> | **134** | 24 | <sub>Sofia, Bulgaria</sub> |
+| 148 | [Yanko Rashkov](https://github.com/qceka88) <sub>&#64;qceka88</sub> | **133** | 36 | <sub>Varna, Bulgaria</sub> |
+| 149 | [Viktor Aleksandrov](https://github.com/Mandarin0016) <sub>&#64;Mandarin0016</sub> | **133** | 26 | <sub>Sofia, Bulgaria</sub> |
 | 150 | [Ivaylo Jelev](https://github.com/DCay) <sub>&#64;DCay</sub> | **132** | 14 | <sub>Sofia, Bulgaria</sub> |
 | 151 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **131** | 72 | <sub>Bulgaria</sub> |
 | 152 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **131** | 50 | <sub>Sofia, Bulgaria</sub> |

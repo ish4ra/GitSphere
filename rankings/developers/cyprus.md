@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 438</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/thatlev"><img src="https://avatars.githubusercontent.com/u/249467914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatlev"><b>Lev Lavrentev</b></a><br><sub>&#64;thatlev</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">11</td>
 <td><sub>Paphos, Cyprus</sub></td>
 </tr>
@@ -1094,7 +1094,7 @@
 | 452 | [Ece ŞERKA](https://github.com/eceserka) <sub>&#64;eceserka</sub> | **19** | 1 | <sub>Kyrenia / North Cyprus</sub> |
 | 453 | [Sergey Kuleshov](https://github.com/svyatogor) <sub>&#64;svyatogor</sub> | **18** | 74 | <sub>Cyprus</sub> |
 | 454 | [Nick Bondarenko](https://github.com/misterion) <sub>&#64;misterion</sub> | **18** | 36 | <sub>Cyprus</sub> |
-| 455 | [Nikos Glikis](https://github.com/nikos-glikis) <sub>&#64;nikos-glikis</sub> | **18** | 34 | <sub>Cyprus</sub> |
+| 455 | [Nikos Glikis](https://github.com/nikos-glikis) <sub>&#64;nikos-glikis</sub> | **18** | 35 | <sub>Cyprus</sub> |
 | 456 | [Anton Maksimovich](https://github.com/ABSLord) <sub>&#64;ABSLord</sub> | **18** | 33 | <sub>Limassol, Cyprus</sub> |
 | 457 | [Andreas Pattichis](https://github.com/apattichis) <sub>&#64;apattichis</sub> | **18** | 33 | <sub>Nicosia, Cyprus</sub> |
 | 458 | [Anna](https://github.com/foxy-eyed) <sub>&#64;foxy-eyed</sub> | **18** | 33 | <sub>Limassol, Cyprus</sub> |

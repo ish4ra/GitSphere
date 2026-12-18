@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/xiprox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiprox/ErrorView"><b>xiprox/ErrorView</b></a> <sub>archived</sub><br><sub>A custom view that displays an image, a title, and a subtitle. Use it for errors, empty states, or just messages with i…</sub></td>
-<td align="right"><b>560</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">89</td>
 <td>Kotlin</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/angular2-express-starter"><b>vladotesanovic/angular2-express-starter</b></a><br><sub>Angular 8 and Express :family: ( Heroku ready )</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">225</td>
+<td align="right">224</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Swift | 2 | ▊ | 572 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | Scala | 2 | ▊ | 189 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
-| Kotlin | 1 | ▍ | 560 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
+| Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 304 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
 | C++ | 1 | ▍ | 266 | #41 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 312</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟡 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 316</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/richxcame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richxcame/ride-hailing"><b>richxcame/ride-hailing</b></a><br><sub>A scalable, microservice-ready backend powering a modern ride-hailing ecosystem — including passenger, driver, and admi…</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>Go</td>
 </tr>
 <tr>

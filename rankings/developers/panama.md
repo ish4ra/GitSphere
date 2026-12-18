@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -751,18 +751,18 @@
 | 117 | [Antoine Berger](https://github.com/antoine-berger) <sub>&#64;antoine-berger</sub> | **15** | 23 | <sub>Panama City, Panama</sub> |
 | 118 | [Aaron C.](https://github.com/A-Cronnex) <sub>&#64;A-Cronnex</sub> | **15** | 18 | <sub>Panama</sub> |
 | 119 | [Alejandro Pérez](https://github.com/aeperezt) <sub>&#64;aeperezt</sub> | **15** | 13 | <sub>Panama City, Panama</sub> |
-| 120 | [Lior Gefen](https://github.com/arookieds) <sub>&#64;arookieds</sub> | **15** | 13 | <sub>Panama</sub> |
-| 121 | [Manuel Alejandro Lee](https://github.com/PinePad79) <sub>&#64;PinePad79</sub> | **15** | 8 | <sub>Panama</sub> |
-| 122 | [Ulises Gonzalez](https://github.com/gonzalezulises) <sub>&#64;gonzalezulises</sub> | **14** | 209 | <sub>Panama</sub> |
-| 123 | [Juan Pablo Cuevas Sclopis](https://github.com/jpcuevas) <sub>&#64;jpcuevas</sub> | **14** | 69 | <sub>PANAMA</sub> |
-| 124 | [Emmanuel Paternina](https://github.com/softd3v) <sub>&#64;softd3v</sub> | **14** | 42 | <sub>Panama</sub> |
-| 125 | [Jonathan Ortega](https://github.com/Jhony0311) <sub>&#64;Jhony0311</sub> | **14** | 33 | <sub>Panama</sub> |
-| 126 | [Gilber Moreno](https://github.com/6ilberM) <sub>&#64;6ilberM</sub> | **14** | 28 | <sub>Panama</sub> |
-| 127 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **14** | 28 | <sub>Panama</sub> |
-| 128 | [Moi](https://github.com/moisnx) <sub>&#64;moisnx</sub> | **14** | 23 | <sub>Panama</sub> |
-| 129 | [Jose Luis Regalado](https://github.com/jose507) <sub>&#64;jose507</sub> | **14** | 18 | <sub>Panama</sub> |
-| 130 | [Luis Leiva](https://github.com/leivadev) <sub>&#64;leivadev</sub> | **14** | 14 | <sub>Panama</sub> |
-| 131 | [Alfonso Alvarado](https://github.com/Akatsuki507) <sub>&#64;Akatsuki507</sub> | **14** | 13 | <sub>Panama</sub> |
+| 120 | [Manuel Alejandro Lee](https://github.com/PinePad79) <sub>&#64;PinePad79</sub> | **15** | 8 | <sub>Panama</sub> |
+| 121 | [Ulises Gonzalez](https://github.com/gonzalezulises) <sub>&#64;gonzalezulises</sub> | **14** | 209 | <sub>Panama</sub> |
+| 122 | [Juan Pablo Cuevas Sclopis](https://github.com/jpcuevas) <sub>&#64;jpcuevas</sub> | **14** | 69 | <sub>PANAMA</sub> |
+| 123 | [Emmanuel Paternina](https://github.com/softd3v) <sub>&#64;softd3v</sub> | **14** | 42 | <sub>Panama</sub> |
+| 124 | [Jonathan Ortega](https://github.com/Jhony0311) <sub>&#64;Jhony0311</sub> | **14** | 33 | <sub>Panama</sub> |
+| 125 | [Gilber Moreno](https://github.com/6ilberM) <sub>&#64;6ilberM</sub> | **14** | 28 | <sub>Panama</sub> |
+| 126 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **14** | 28 | <sub>Panama</sub> |
+| 127 | [Moi](https://github.com/moisnx) <sub>&#64;moisnx</sub> | **14** | 23 | <sub>Panama</sub> |
+| 128 | [Jose Luis Regalado](https://github.com/jose507) <sub>&#64;jose507</sub> | **14** | 18 | <sub>Panama</sub> |
+| 129 | [Luis Leiva](https://github.com/leivadev) <sub>&#64;leivadev</sub> | **14** | 14 | <sub>Panama</sub> |
+| 130 | [Alfonso Alvarado](https://github.com/Akatsuki507) <sub>&#64;Akatsuki507</sub> | **14** | 13 | <sub>Panama</sub> |
+| 131 | [Lior Gefen](https://github.com/arookieds) <sub>&#64;arookieds</sub> | **14** | 13 | <sub>Panama</sub> |
 | 132 | [Rolando Medina](https://github.com/rmed1na) <sub>&#64;rmed1na</sub> | **14** | 11 | <sub>Panama</sub> |
 | 133 | [David Flores](https://github.com/davidddfm) <sub>&#64;davidddfm</sub> | **14** | 2 | <sub>Panama</sub> |
 | 134 | [Karina Diaz](https://github.com/KariD13) <sub>&#64;KariD13</sub> | **14** | 2 | <sub>Panama</sub> |

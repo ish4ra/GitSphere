@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 344</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 349</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -840,8 +840,8 @@
 | 206 | [Alban Bajraktari](https://github.com/InstantProgramming) <sub>&#64;InstantProgramming</sub> | **10** | 10 | <sub>Kosovo</sub> |
 | 207 | [Avdirrahman Gegaj](https://github.com/AGegaj) <sub>&#64;AGegaj</sub> | **10** | 9 | <sub>Kosovo</sub> |
 | 208 | [Dion Mulaj](https://github.com/dionmulaj) <sub>&#64;dionmulaj</sub> | **10** | 9 | <sub>Kosovo</sub> |
-| 209 | [Shkurte](https://github.com/shkurtesadiku91) <sub>&#64;shkurtesadiku91</sub> | **10** | 9 | <sub>Kosovo</sub> |
-| 210 | [Leon Berisha](https://github.com/matrixleo) <sub>&#64;matrixleo</sub> | **10** | 8 | <sub>Kosovo</sub> |
+| 209 | [Leon Berisha](https://github.com/matrixleo) <sub>&#64;matrixleo</sub> | **10** | 9 | <sub>Kosovo</sub> |
+| 210 | [Shkurte](https://github.com/shkurtesadiku91) <sub>&#64;shkurtesadiku91</sub> | **10** | 9 | <sub>Kosovo</sub> |
 | 211 | [Endrit Germizaj](https://github.com/EndritG) <sub>&#64;EndritG</sub> | **10** | 7 | <sub>Kosova</sub> |
 | 212 | [Rinesa Zuzaku](https://github.com/RinesaZuzaku) <sub>&#64;RinesaZuzaku</sub> | **10** | 7 | <sub>Kosovo</sub> |
 | 213 | [Artan Hysenaj](https://github.com/Artan-Hysenaj) <sub>&#64;Artan-Hysenaj</sub> | **10** | 6 | <sub>Peja, Kosovo</sub> |

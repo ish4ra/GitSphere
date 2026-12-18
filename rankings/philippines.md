@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,37 +494,37 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/vignetteapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vignetteapp/vignette"><b>vignetteapp/vignette</b></a><br><sub>The open source VTuber software. ❤</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">80</td>
 <td>Typst</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/mattenarle10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattenarle10/markamd"><b>mattenarle10/markamd</b></a><br><sub>local-first markdown editor with live preview, reading mode, diagrams, themes, and context bundles.</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
+<td align="right"><b>504</b></td>
+<td align="right">130</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/jedld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jedld/tensor_stream"><b>jedld/tensor&#95;stream</b></a><br><sub>A ground-up and standalone reimplementation of TensorFlow for ruby. Comes with a pure ruby and OpenCL opcode evaluator</sub></td>
 <td align="right"><b>502</b></td>
 <td align="right">16</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>501</b></td>
-<td align="right">127</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -755,7 +755,7 @@
 | QML | 1 | ▌ | 796 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 631 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
-| Typst | 1 | ▌ | 520 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #73 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 | Go Template | 1 | ▌ | 368 | #99 <a href="https://github.com/guerzon/vaultwarden">guerzon/vaultwarden</a> |
 | SCSS | 1 | ▌ | 363 | #100 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |

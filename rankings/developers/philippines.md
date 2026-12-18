@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 437</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,13 +846,13 @@
 | 212 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
 | 213 | [CATHIO](https://github.com/saintofdecay) <sub>&#64;saintofdecay</sub> | **138** | 1 | <sub>in the Philippines</sub> |
 | 214 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **137** | 101 | <sub>Philippines</sub> |
-| 215 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **137** | 5 | <sub>PH, LAG</sub> |
-| 216 | [Paul John Santos](https://github.com/pjzpadskg) <sub>&#64;pjzpadskg</sub> | **136** | 10 | <sub>Cebu City, Philippines</sub> |
-| 217 | [Mark Edzel Potane](https://github.com/mpotane) <sub>&#64;mpotane</sub> | **135** | 66 | <sub>Philippines</sub> |
-| 218 | [Saya](https://github.com/Deivu) <sub>&#64;Deivu</sub> | **135** | 44 | <sub>Philippines</sub> |
-| 219 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **135** | 5 | <sub>Philippines</sub> |
+| 215 | [Paul John Santos](https://github.com/pjzpadskg) <sub>&#64;pjzpadskg</sub> | **136** | 10 | <sub>Cebu City, Philippines</sub> |
+| 216 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **136** | 5 | <sub>PH, LAG</sub> |
+| 217 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **136** | 5 | <sub>Philippines</sub> |
+| 218 | [John Lester Legaspi](https://github.com/PseudoDevs) <sub>&#64;PseudoDevs</sub> | **135** | 56 | <sub>Manila , Philippines</sub> |
+| 219 | [Saya](https://github.com/Deivu) <sub>&#64;Deivu</sub> | **135** | 44 | <sub>Philippines</sub> |
 | 220 | [Harukiro](https://github.com/itsmeharuki) <sub>&#64;itsmeharuki</sub> | **134** | 86 | <sub>Roxas, Oriental Mindoro Philipp…</sub> |
-| 221 | [John Lester Legaspi](https://github.com/PseudoDevs) <sub>&#64;PseudoDevs</sub> | **134** | 56 | <sub>Manila , Philippines</sub> |
+| 221 | [Mark Edzel Potane](https://github.com/mpotane) <sub>&#64;mpotane</sub> | **134** | 66 | <sub>Philippines</sub> |
 | 222 | [Joshua Russel Uy](https://github.com/JOSHUA-A69) <sub>&#64;JOSHUA-A69</sub> | **134** | 42 | <sub>Philippines</sub> |
 | 223 | [Luck](https://github.com/luckstraw) <sub>&#64;luckstraw</sub> | **134** | 8 | <sub>Philippines</sub> |
 | 224 | [Charles Jason](https://github.com/selrahcjt) <sub>&#64;selrahcjt</sub> | **133** | 10 | <sub>Philippines</sub> |
