@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/neurobin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neurobin/shc"><b>neurobin/shc</b></a><br><sub>Shell script compiler</sub></td>
-<td align="right"><b>2,265</b></td>
+<td align="right"><b>2,263</b></td>
 <td align="right">372</td>
 <td>C</td>
 </tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/bangla-programming-resources"><b>me-shaon/bangla-programming-resources</b></a><br><sub>Bangla tutorial, reference and resource list on programming topics</sub></td>
-<td align="right"><b>2,021</b></td>
+<td align="right"><b>2,020</b></td>
 <td align="right">1,540</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Offline first, self hostable note taking application</sub></td>
-<td align="right"><b>1,903</b></td>
+<td align="right"><b>1,909</b></td>
 <td align="right">82</td>
 <td>Dart</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/eendroroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eendroroy/alacritty-theme"><b>eendroroy/alacritty-theme</b></a> <sub>archived</sub><br><sub>Collection of Alacritty color schemes</sub></td>
-<td align="right"><b>1,847</b></td>
+<td align="right"><b>1,846</b></td>
 <td align="right">215</td>
 <td>—</td>
 </tr>

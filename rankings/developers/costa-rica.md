@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 466</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -832,12 +832,12 @@
 | 198 | [Joseph Vargas](https://github.com/JosephTico) <sub>&#64;JosephTico</sub> | **28** | 45 | <sub>Costa Rica</sub> |
 | 199 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **28** | 42 | <sub>Costa Rica</sub> |
 | 200 | [Stefano Ramirez](https://github.com/ramirezStefano) <sub>&#64;ramirezStefano</sub> | **28** | 42 | <sub>Costa Rica</sub> |
-| 201 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 29 | <sub>Costa Rica</sub> |
-| 202 | [Alexander Sánchez Céspedes](https://github.com/ALEXUSCR-27) <sub>&#64;ALEXUSCR-27</sub> | **28** | 24 | <sub>Costa Rica</sub> |
-| 203 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
-| 204 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
-| 205 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **27** | 53 | <sub>Costa Rica</sub> |
-| 206 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **27** | 41 | <sub>Cartago, Costa Rica</sub> |
+| 201 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **28** | 41 | <sub>Cartago, Costa Rica</sub> |
+| 202 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 29 | <sub>Costa Rica</sub> |
+| 203 | [Alexander Sánchez Céspedes](https://github.com/ALEXUSCR-27) <sub>&#64;ALEXUSCR-27</sub> | **28** | 24 | <sub>Costa Rica</sub> |
+| 204 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
+| 205 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
+| 206 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **27** | 53 | <sub>Costa Rica</sub> |
 | 207 | [Alejandro Zamora Esquivel](https://github.com/alitoxSB) <sub>&#64;alitoxSB</sub> | **27** | 24 | <sub>Costa Rica</sub> |
 | 208 | [Valerie M. Hernández Fernández](https://github.com/valeriehernandez-7) <sub>&#64;valeriehernandez-7</sub> | **27** | 24 | <sub>Costa Rica</sub> |
 | 209 | [Andrés Peña](https://github.com/lapc506) <sub>&#64;lapc506</sub> | **27** | 22 | <sub>Heredia, Costa Rica</sub> |

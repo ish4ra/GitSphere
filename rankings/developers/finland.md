@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/wesenbergg"><img src="https://avatars.githubusercontent.com/u/42120838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesenbergg"><b>Boriss Jerjomkin</b></a><br><sub>&#64;wesenbergg</sub></td>
-<td align="right"><b>955</b></td>
+<td align="right"><b>956</b></td>
 <td align="right">72</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/duducheng"><img src="https://avatars.githubusercontent.com/u/15570993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duducheng"><b>Jiancheng (JC) Yang</b></a><br><sub>&#64;duducheng</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">27</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode</sub></td>
 <td align="right"><b>347</b></td>
-<td align="right">354</td>
+<td align="right">355</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
 <tr>

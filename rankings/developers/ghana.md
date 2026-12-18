@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Cedric-Raichand"><img src="https://avatars.githubusercontent.com/u/172207564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cedric-Raichand"><b>DZODZODZI CEDRICK</b></a><br><sub>&#64;Cedric-Raichand</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">49</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/codeoverdoze"><img src="https://avatars.githubusercontent.com/u/33605796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeoverdoze"><b>Codeoverdoze</b></a><br><sub>&#64;codeoverdoze</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">21</td>
 <td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Cedric-Raichand"><img src="https://avatars.githubusercontent.com/u/172207564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cedric-Raichand"><b>DZODZODZI CEDRICK</b></a><br><sub>&#64;Cedric-Raichand</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">49</td>
+<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Manasseh-Ankrah"><img src="https://avatars.githubusercontent.com/u/66146297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manasseh-Ankrah"><b>Mandev🤓💻❤🔥</b></a><br><sub>&#64;Manasseh-Ankrah</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">142</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mmabiaa"><b>Boateng Prince Agyenim</b></a><br><sub>&#64;Mmabiaa</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">59</td>
 <td><sub>Ghana</sub></td>
 </tr>

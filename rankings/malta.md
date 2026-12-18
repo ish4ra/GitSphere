@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 392</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
-<td align="right"><b>2,220</b></td>
+<td align="right"><b>2,221</b></td>
 <td align="right">161</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/uiautomator"><b>xiaocong/uiautomator</b></a><br><sub>Python wrapper of Android uiautomator test tool.</sub></td>
-<td align="right"><b>2,095</b></td>
+<td align="right"><b>2,094</b></td>
 <td align="right">625</td>
 <td>Python</td>
 </tr>

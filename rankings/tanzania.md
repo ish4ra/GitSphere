@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,570</b></td>
-<td align="right">441</td>
+<td align="right"><b>2,573</b></td>
+<td align="right">442</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/vinceanalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinceanalytics/vince"><b>vinceanalytics/vince</b></a><br><sub>Self Hosted Alternative To Google Analytics</sub></td>
-<td align="right"><b>2,009</b></td>
+<td align="right"><b>2,010</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
 <td align="right"><b>1,985</b></td>
-<td align="right">362</td>
+<td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>

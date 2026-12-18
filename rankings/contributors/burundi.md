@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 681</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 315</sub> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 681</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 316</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>315</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>316</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BI.json">JSON</a>
 
 </div>
 
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 365 followers</sub></td>
+<td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl · 367 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">107</td>
 <td align="right">0</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–315
+### Ranks 101–316
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–315</b></summary>
+<summary><b>Ranks 251–316</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1155,8 +1155,9 @@
 | 311 | [BurundiJobs Group](https://github.com/burundijobs-group) <sub>&#64;burundijobs-group</sub> | **1** | 0 | 0 | 0 | 0 |
 | 312 | [Deus](https://github.com/deusdedieu17-dotcom) <sub>&#64;deusdedieu17-dotcom</sub> | **1** | 0 | 0 | 0 | 0 |
 | 313 | [Elite-Digital-Lab](https://github.com/Elite-digital-lab) <sub>&#64;Elite-digital-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 314 | [Egide Ndayizeye](https://github.com/ndafu) <sub>&#64;ndafu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 315 | [shabani alex](https://github.com/shabanialexandre) <sub>&#64;shabanialexandre</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Matenga Grace](https://github.com/graceafrinai) <sub>&#64;graceafrinai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [Egide Ndayizeye](https://github.com/ndafu) <sub>&#64;ndafu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 316 | [shabani alex](https://github.com/shabanialexandre) <sub>&#64;shabanialexandre</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1220,7 +1221,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 623 of 681 discovered developers (58 awaiting measurement).
+- **Measured:** 630 of 681 discovered developers (51 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 16 Dec 2026.

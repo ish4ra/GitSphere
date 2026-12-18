@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:912fe589"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Armenia","kind":"users","queue":[{"metric":[0,0],"created":["2019-09-18T06:44:58Z","2022-02-08T08:05:56Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2017-04-27T05:23:58Z","2019-09-18T06:44:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:23:57Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:54.011Z","stats":{"splits":32,"leaves":30,"pages":130}},
+"active": {"term":"Armenia","kind":"users","queue":[{"metric":[0,0],"created":["2019-09-18T06:44:58Z","2022-02-08T08:05:56Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-04-27T05:23:58Z","2019-09-18T06:44:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T05:23:57Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:47:54.011Z","stats":{"splits":32,"leaves":30,"pages":136}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":162,"pages":130,"accounts":5304},
+"stats": {"requests":168,"pages":136,"accounts":5604},
 "updatedAt": "2026-11-22T10:47:54.011Z"
 }

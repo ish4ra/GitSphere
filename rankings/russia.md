@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 479</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 484</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -383,13 +383,13 @@
 <td align="right">52</td>
 <td><img src="https://github.com/Azoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azoft/CarouselLayoutManager"><b>Azoft/CarouselLayoutManager</b></a><br><sub>Android Carousel LayoutManager for RecyclerView</sub></td>
 <td align="right"><b>2,561</b></td>
-<td align="right">364</td>
+<td align="right">363</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
-<td align="right"><b>2,464</b></td>
+<td align="right"><b>2,469</b></td>
 <td align="right">113</td>
 <td>Shell</td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/VadimBoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VadimBoev/FlappyBird"><b>VadimBoev/FlappyBird</b></a><br><sub>Less than 100 Kilobytes. Works for Android 5.0 and above</sub></td>
-<td align="right"><b>2,455</b></td>
-<td align="right">151</td>
+<td align="right"><b>2,457</b></td>
+<td align="right">152</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/anticensority.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anticensority/runet-censorship-bypass"><b>anticensority/runet-censorship-bypass</b></a><br><sub>Web-extension for bypassing censorship in Russia</sub></td>
-<td align="right"><b>2,434</b></td>
+<td align="right"><b>2,433</b></td>
 <td align="right">77</td>
 <td>JavaScript</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
-<td align="right"><b>2,412</b></td>
+<td align="right"><b>2,414</b></td>
 <td align="right">298</td>
 <td>—</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/sqlserver-kit"><b>ktaranov/sqlserver-kit</b></a><br><sub>Useful links, scripts, tools and best practice for Microsoft SQL Server Database</sub></td>
 <td align="right"><b>2,408</b></td>
-<td align="right">728</td>
+<td align="right">730</td>
 <td>TSQL</td>
 </tr>
 <tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/jwadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwadow/kiro-gateway"><b>jwadow/kiro-gateway</b></a><br><sub>👻 Proxy API gateway for Kiro IDE &amp; CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any clien…</sub></td>
 <td align="right"><b>2,370</b></td>
-<td align="right">557</td>
+<td align="right">556</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/red-prig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/red-prig/fpPS4"><b>red-prig/fpPS4</b></a><br><sub>PS4 compatibility layer (emulator) on Free Pascal</sub></td>
-<td align="right"><b>2,125</b></td>
+<td align="right"><b>2,126</b></td>
 <td align="right">151</td>
 <td>Pascal</td>
 </tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
 <td align="right"><b>2,109</b></td>
-<td align="right">721</td>
+<td align="right">722</td>
 <td>—</td>
 </tr>
 <tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/exteraSquad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraSquad/exteraGram"><b>exteraSquad/exteraGram</b></a><br><sub>Telegram client based on Android sources with new features</sub></td>
+<td align="right"><b>2,059</b></td>
+<td align="right">633</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/mpeterv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpeterv/luacheck"><b>mpeterv/luacheck</b></a><br><sub>A tool for linting and static analysis of Lua code.</sub></td>
 <td align="right"><b>2,056</b></td>
 <td align="right">337</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/exteraSquad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraSquad/exteraGram"><b>exteraSquad/exteraGram</b></a><br><sub>Telegram client based on Android sources with new features</sub></td>
-<td align="right"><b>2,055</b></td>
-<td align="right">630</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/rekryt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekryt/iplist"><b>rekryt/iplist</b></a><br><sub>IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx,…</sub></td>
-<td align="right"><b>1,990</b></td>
+<td align="right"><b>1,989</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>
@@ -620,35 +620,35 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/m4dEngi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4dEngi/RemotePlayWhatever"><b>m4dEngi/RemotePlayWhatever</b></a><br><sub>Tiny application that lets you force remote play together any game you have in your steam library including non-steam o…</sub></td>
-<td align="right"><b>1,950</b></td>
+<td align="right"><b>1,949</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/vshulcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshulcz/deja-vu"><b>vshulcz/deja-vu</b></a><br><sub>Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk,…</sub></td>
+<td align="right"><b>1,947</b></td>
+<td align="right">282</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/RD17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RD17/ambar"><b>RD17/ambar</b></a> <sub>archived</sub><br><sub>:mag: Ambar: Document Search Engine</sub></td>
 <td align="right"><b>1,941</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/vshulcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshulcz/deja-vu"><b>vshulcz/deja-vu</b></a><br><sub>Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk,…</sub></td>
-<td align="right"><b>1,940</b></td>
-<td align="right">277</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">89</td>
 <td><img src="https://github.com/massivemadness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massivemadness/Squircle-CE"><b>massivemadness/Squircle-CE</b></a><br><sub>👨💻 Squircle CE is a fast and free multi-language code editor for Android</sub></td>
-<td align="right"><b>1,929</b></td>
+<td align="right"><b>1,931</b></td>
 <td align="right">178</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/Chat"><b>exyte/Chat</b></a><br><sub>A SwiftUI Chat UI framework with fully customizable message cells and a built-in media picker</sub></td>
-<td align="right"><b>1,921</b></td>
+<td align="right"><b>1,922</b></td>
 <td align="right">348</td>
 <td>Swift</td>
 </tr>
@@ -656,13 +656,13 @@
 <td align="right">91</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/naming-convention"><b>ktaranov/naming-convention</b></a><br><sub>Templates for naming convention - TSQL, JavaScript, C#, R, Python, Powershell</sub></td>
 <td align="right"><b>1,884</b></td>
-<td align="right">525</td>
+<td align="right">524</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/nmikhailov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmikhailov/Validity90"><b>nmikhailov/Validity90</b></a><br><sub>Reverse engineering of Validity/Synaptics 138a:0090, 138a:0094, 138a:0097, 06cb:0081, 06cb:009a fingerprint readers pro…</sub></td>
-<td align="right"><b>1,875</b></td>
+<td align="right"><b>1,876</b></td>
 <td align="right">112</td>
 <td>C</td>
 </tr>
@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,842</b></td>
 <td align="right">586</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,842</b></td>
 <td align="right">26</td>
 <td>Astro</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/HoShiMin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoShiMin/Kernel-Bridge"><b>HoShiMin/Kernel-Bridge</b></a><br><sub>Windows kernel hacking framework, driver template, hypervisor and API written on C++</sub></td>
-<td align="right"><b>1,826</b></td>
+<td align="right"><b>1,825</b></td>
 <td align="right">402</td>
 <td>C++</td>
 </tr>
@@ -752,7 +752,7 @@
 | C# | 1 | ▋ | 3.4k | #39 <a href="https://github.com/AlexanderPro/SmartSystemMenu">AlexanderPro/SmartSystemMenu</a> |
 | Objective-C | 1 | ▋ | 2.8k | #43 <a href="https://github.com/kolyvan/kxmovie">kolyvan/kxmovie</a> |
 | TSQL | 1 | ▋ | 2.4k | #59 <a href="https://github.com/ktaranov/sqlserver-kit">ktaranov/sqlserver-kit</a> |
-| Lua | 1 | ▋ | 2.1k | #76 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
+| Lua | 1 | ▋ | 2.1k | #77 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
 | Verilog | 1 | ▋ | 2.0k | #79 <a href="https://github.com/pConst/basic_verilog">pConst/basic&#95;verilog</a> |
 | Astro | 1 | ▋ | 1.8k | #97 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
 

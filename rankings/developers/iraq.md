@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 393</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -898,7 +898,7 @@
 | 256 | [Mohammed Diary](https://github.com/hamadmh) <sub>&#64;hamadmh</sub> | **26** | 81 | <sub>Iraq</sub> |
 | 257 | [Ali-Adnan](https://github.com/Ali-Adnan219) <sub>&#64;Ali-Adnan219</sub> | **26** | 30 | <sub>iraq</sub> |
 | 258 | [Mustafa Naser](https://github.com/sof9816) <sub>&#64;sof9816</sub> | **26** | 30 | <sub>Iraq</sub> |
-| 259 | [Dr. Zaid Rahhawi](https://github.com/the-braveknight) <sub>&#64;the-braveknight</sub> | **26** | 28 | <sub>Iraq</sub> |
+| 259 | [Dr. Zaid Rahhawi](https://github.com/the-braveknight) <sub>&#64;the-braveknight</sub> | **26** | 29 | <sub>Iraq</sub> |
 | 260 | [Amanj Adnan](https://github.com/Amanj-Adnan) <sub>&#64;Amanj-Adnan</sub> | **26** | 19 | <sub>Erbil/Iraq</sub> |
 | 261 | [Ahmed Aljaff](https://github.com/aljaff94) <sub>&#64;aljaff94</sub> | **26** | 17 | <sub>Baghdad, Iraq</sub> |
 | 262 | [Sako Ranj](https://github.com/sako-ranj) <sub>&#64;sako-ranj</sub> | **26** | 14 | <sub>Kurdistan - Iraq</sub> |

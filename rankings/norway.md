@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/Shuffle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shuffle/Shuffle"><b>Shuffle/Shuffle</b></a><br><sub>Shuffle: A general purpose security automation platform. Our focus is on collaboration and resource sharing.</sub></td>
-<td align="right"><b>2,526</b></td>
-<td align="right">448</td>
+<td align="right"><b>2,527</b></td>
+<td align="right">449</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -530,14 +530,14 @@
 <td align="right">73</td>
 <td><img src="https://github.com/bitfocus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfocus/companion"><b>bitfocus/companion</b></a><br><sub>Bitfocus Companion enables the Elgato Stream Deck and other controllers to be a professional shotbox surface for an inc…</sub></td>
 <td align="right"><b>2,396</b></td>
-<td align="right">606</td>
+<td align="right">607</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/0Chencc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Chencc/clawgod"><b>0Chencc/clawgod</b></a><br><sub>ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.</sub></td>
-<td align="right"><b>2,386</b></td>
-<td align="right">382</td>
+<td align="right"><b>2,388</b></td>
+<td align="right">383</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -564,14 +564,14 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Foxboron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foxboron/sbctl"><b>Foxboron/sbctl</b></a><br><sub>:computer: :lock: :key: Secure Boot key manager</sub></td>
-<td align="right"><b>2,300</b></td>
-<td align="right">115</td>
+<td align="right"><b>2,301</b></td>
+<td align="right">116</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/zenangst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zenangst/KeyboardCowboy"><b>zenangst/KeyboardCowboy</b></a><br><sub>:keyboard: The missing keyboard shortcut utility for macOS</sub></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">39</td>
 <td>Swift</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/circumflex"><b>bensadeh/circumflex</b></a><br><sub>🌿 It&#39;s Hacker News in your terminal</sub></td>
-<td align="right"><b>2,126</b></td>
+<td align="right"><b>2,127</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/shcherbak-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shcherbak-ai/contextgem"><b>shcherbak-ai/contextgem</b></a><br><sub>Extract structured data and insights from documents using LLMs and decision models</sub></td>
-<td align="right"><b>2,103</b></td>
-<td align="right">191</td>
+<td align="right"><b>2,104</b></td>
+<td align="right">190</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/JackHack96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JackHack96/EasyEffects-Presets"><b>JackHack96/EasyEffects-Presets</b></a><br><sub>Collection of PulseEffects presets</sub></td>
-<td align="right"><b>2,044</b></td>
+<td align="right"><b>2,045</b></td>
 <td align="right">147</td>
 <td>Shell</td>
 </tr>
@@ -691,14 +691,14 @@
 <td align="right">96</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
 <td align="right"><b>1,778</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
-<td align="right"><b>1,760</b></td>
-<td align="right">105</td>
+<td align="right"><b>1,758</b></td>
+<td align="right">106</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/hyperoslo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperoslo/Lightbox"><b>hyperoslo/Lightbox</b></a><br><sub>:milky&#95;way: A convenient and easy to use image viewer for your iOS app</sub></td>
 <td align="right"><b>1,743</b></td>
-<td align="right">330</td>
+<td align="right">331</td>
 <td>Swift</td>
 </tr>
 </tbody>

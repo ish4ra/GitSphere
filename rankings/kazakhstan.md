@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 444</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,36 +81,36 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>1,965</b></td>
-<td align="right">69</td>
+<td align="right"><b>1,990</b></td>
+<td align="right">72</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/go-algorithms"><b>0xAX/go-algorithms</b></a><br><sub>Algorithms and data structures for golang</sub></td>
-<td align="right"><b>1,954</b></td>
-<td align="right">359</td>
+<td align="right"><b>1,955</b></td>
+<td align="right">360</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/roxy-wi"><b>roxy-wi/roxy-wi</b></a><br><sub>Web interface for managing Haproxy, Nginx, Apache and Keepalived servers</sub></td>
-<td align="right"><b>1,839</b></td>
+<td align="right"><b>1,838</b></td>
 <td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,725</b></td>
-<td align="right">208</td>
+<td align="right"><b>1,727</b></td>
+<td align="right">209</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,697</b></td>
-<td align="right">123</td>
+<td align="right"><b>1,702</b></td>
+<td align="right">125</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 42k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
 | No language detected | 13 | ██████▌ | 9.0k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
-| Kotlin | 11 | █████▌ | 7.5k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
+| Kotlin | 11 | █████▌ | 7.6k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | JavaScript | 11 | █████▌ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
 | Shell | 6 | ███ | 8.1k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |

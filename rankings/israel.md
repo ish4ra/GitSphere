@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -452,21 +452,21 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Desktop"><b>Lightricks/LTX-Desktop</b></a><br><sub>An open-source desktop app for generating videos with LTX models</sub></td>
-<td align="right"><b>2,530</b></td>
-<td align="right">493</td>
+<td align="right"><b>2,538</b></td>
+<td align="right">494</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nirsky/react-native-size-matters"><b>nirsky/react-native-size-matters</b></a><br><sub>A lightweight, zero-dependencies, React-Native utility belt for scaling the size of your apps UI across different sized…</sub></td>
-<td align="right"><b>2,516</b></td>
+<td align="right"><b>2,517</b></td>
 <td align="right">154</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/sk3pp3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sk3pp3r/cheat-sheet-pdf"><b>sk3pp3r/cheat-sheet-pdf</b></a><br><sub>📜 A Cheat-Sheet Collection from the WWW</sub></td>
-<td align="right"><b>2,464</b></td>
+<td align="right"><b>2,465</b></td>
 <td align="right">768</td>
 <td>HTML</td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
 <td align="right"><b>2,267</b></td>
-<td align="right">302</td>
+<td align="right">303</td>
 <td>C</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
 <td align="right"><b>2,053</b></td>
-<td align="right">191</td>
+<td align="right">190</td>
 <td>—</td>
 </tr>
 <tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/MorDavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorDavid/BruteForceAI"><b>MorDavid/BruteForceAI</b></a><br><sub>Advanced LLM-powered brute-force tool combining AI intelligence with automated login attacks</sub></td>
 <td align="right"><b>1,956</b></td>
-<td align="right">394</td>
+<td align="right">393</td>
 <td>Python</td>
 </tr>
 <tr>

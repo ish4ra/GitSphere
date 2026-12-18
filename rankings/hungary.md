@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/onenote"><b>patrikx3/onenote</b></a><br><sub>📚 Linux Electron Onenote - A Linux compatible version of OneNote</sub></td>
-<td align="right"><b>2,082</b></td>
+<td align="right"><b>2,081</b></td>
 <td align="right">113</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/vizzuhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizzuhq/vizzu-lib"><b>vizzuhq/vizzu-lib</b></a><br><sub>Library for animated data visualizations and data stories.</sub></td>
-<td align="right"><b>2,054</b></td>
+<td align="right"><b>2,055</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
 <td align="right"><b>1,956</b></td>
-<td align="right">184</td>
+<td align="right">183</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
 <td align="right"><b>1,762</b></td>
-<td align="right">204</td>
+<td align="right">206</td>
 <td>—</td>
 </tr>
 <tr>

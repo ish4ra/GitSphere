@@ -5,7 +5,7 @@
 "country": {"code":"TN","name":"Tunisia","slug":"tunisia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":15,"candidates":1952,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":154,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":15,"candidates":1968,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":154,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkxMDMyNzM1","login":"chahe-dridi","name":"chaher dridi","url":"https://github.com/chahe-dridi","avatarUrl":"https://avatars.githubusercontent.com/u/91032735?s=80&v=4","followers":3638,"publicRepos":57,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"U_kgDOCmgTKg","login":"JawherKl","name":"Jawher Kl","url":"https://github.com/JawherKl","avatarUrl":"https://avatars.githubusercontent.com/u/174592810?s=80&v=4","followers":3257,"publicRepos":97,"location":"Tunis","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -33,9 +33,9 @@
   {"rank":24,"id":"MDQ6VXNlcjQzOTcxNTQy","login":"3imed-jaberi","name":"Imed Jaberi","url":"https://github.com/3imed-jaberi","avatarUrl":"https://avatars.githubusercontent.com/u/43971542?s=80&v=4","followers":458,"publicRepos":192,"location":"Tunis, Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":25,"id":"MDQ6VXNlcjEyNDYyMTg4","login":"Ademking","name":"Adem Kouki","url":"https://github.com/Ademking","avatarUrl":"https://avatars.githubusercontent.com/u/12462188?s=80&v=4","followers":431,"publicRepos":161,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":26,"id":"U_kgDOCTtlYw","login":"iheblaswd","name":"iheb lassoued","url":"https://github.com/iheblaswd","avatarUrl":"https://avatars.githubusercontent.com/u/154887523?s=80&v=4","followers":414,"publicRepos":11,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":27,"id":"MDQ6VXNlcjI2MDI1ODY2","login":"OmaarElAmri","name":"El Amri Omar","url":"https://github.com/OmaarElAmri","avatarUrl":"https://avatars.githubusercontent.com/u/26025866?s=80&v=4","followers":403,"publicRepos":28,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":28,"id":"U_kgDOCuDEfQ","login":"korbirayen","name":"Rayen Korbi","url":"https://github.com/korbirayen","avatarUrl":"https://avatars.githubusercontent.com/u/182502525?s=80&v=4","followers":389,"publicRepos":31,"location":"Tunis , Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
-  {"rank":29,"id":"MDQ6VXNlcjE2OTQwMzg=","login":"codex009","name":"Aladin Chaouachi","url":"https://github.com/codex009","avatarUrl":"https://avatars.githubusercontent.com/u/1694038?s=80&v=4","followers":368,"publicRepos":37,"location":"tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":27,"id":"MDQ6VXNlcjI2MDI1ODY2","login":"OmaarElAmri","name":"El Amri Omar","url":"https://github.com/OmaarElAmri","avatarUrl":"https://avatars.githubusercontent.com/u/26025866?s=80&v=4","followers":404,"publicRepos":28,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":28,"id":"U_kgDOCuDEfQ","login":"korbirayen","name":"Rayen Korbi","url":"https://github.com/korbirayen","avatarUrl":"https://avatars.githubusercontent.com/u/182502525?s=80&v=4","followers":390,"publicRepos":31,"location":"Tunis , Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":29,"id":"MDQ6VXNlcjE2OTQwMzg=","login":"codex009","name":"Aladin Chaouachi","url":"https://github.com/codex009","avatarUrl":"https://avatars.githubusercontent.com/u/1694038?s=80&v=4","followers":367,"publicRepos":37,"location":"tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":30,"id":"MDQ6VXNlcjIzNTYzNTI4","login":"anouarbensaad","name":"Anouar Ben Saad","url":"https://github.com/anouarbensaad","avatarUrl":"https://avatars.githubusercontent.com/u/23563528?s=80&v=4","followers":357,"publicRepos":30,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":31,"id":"MDQ6VXNlcjExNjMzMTMw","login":"khaledayed","name":"KhaledDev","url":"https://github.com/khaledayed","avatarUrl":"https://avatars.githubusercontent.com/u/11633130?s=80&v=4","followers":347,"publicRepos":49,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":32,"id":"MDQ6VXNlcjcwNDExODEz","login":"not-lain","name":"Not Lain","url":"https://github.com/not-lain","avatarUrl":"https://avatars.githubusercontent.com/u/70411813?s=80&v=4","followers":330,"publicRepos":128,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEyNTA0MTU5","login":"bayremg","name":"Bayrem","url":"https://github.com/bayremg","avatarUrl":"https://avatars.githubusercontent.com/u/12504159?s=80&v=4","followers":15,"publicRepos":17,"location":"Tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":1000,"id":"MDQ6VXNlcjM0OTYyODQz","login":"houssem85","name":"Houssemeddine daoud","url":"https://github.com/houssem85","avatarUrl":"https://avatars.githubusercontent.com/u/34962843?s=80&v=4","followers":15,"publicRepos":17,"location":"tunisia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "1dc3d3551b9300d3",
-"updatedAt": "2026-12-18T22:24:55.880Z",
+"contentHash": "fed91f4184958062",
+"updatedAt": "2026-12-18T23:06:51.963Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T22:24:55.880Z"
+"generatedAt": "2026-12-18T23:06:51.963Z"
 }

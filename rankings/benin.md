@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 406</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 413</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,416 +311,416 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/kevindegila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevindegila/deep_learning_course"><b>kevindegila/deep&#95;learning&#95;course</b></a><br><sub>Notebooks pour le cours Deep Learning de zéro à la certification Tensorflow</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">24</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/JacobGomez325.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacobGomez325/benin-portfolio-v2"><b>JacobGomez325/benin-portfolio-v2</b></a><br><sub>&quot;Benin Portfolio&quot; is an open-source project aimed at listing all developers from Benin on a single platform. This is to…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">28</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/devalade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devalade/shipnode"><b>devalade/shipnode</b></a><br><sub>Deploy Node.js apps to your own server with a single command. Zero-downtime deployments, automatic rollbacks, HTTPS, an…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/weather_neumorphism_ui"><b>JideGuru/weather&#95;neumorphism&#95;ui</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterTrailers"><b>JideGuru/FlutterTrailers</b></a><br><sub>A flutter App to download Movie Trailers.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/material-about"><b>JideGuru/material-about</b></a> <sub>archived</sub><br><sub>An about screen to use in your Mobile apps.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/Aw-Jeez"><b>JideGuru/Aw-Jeez</b></a><br><sub>A simple app to demonstrate riverpod using Rick and Morty API(https://rickandmortyapi.com/)</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/django-api-nextjs"><b>koladev32/django-api-nextjs</b></a></td>
 <td align="right"><b>32</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/django-nextjs-auth"><b>koladev32/django-nextjs-auth</b></a></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/expert-mt5"><b>GeneralTradingSarl/expert-mt5</b></a><br><sub>Curated collection of optimized MetaTrader 5 Expert Advisors, with screenshots and documentation.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">14</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/phone-number-input"><b>lbgm/phone-number-input</b></a><br><sub>Phone Input library for Vue 3</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/Pokemon-App"><b>JideGuru/Pokemon-App</b></a><br><sub>Pokemon App with animations, beautiful UI and network call.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_scripts"><b>GeneralTradingSarl/mql5&#95;scripts</b></a><br><sub>Collection of 299+ open-source MQL5 scripts for MetaTrader 5: forex trading automation and analysis tools.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/golang-wehook"><b>koladev32/golang-wehook</b></a><br><sub>A simple repository showcasing how to build an architecture with webhook delivery using Golang.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/lixalistudio-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lixalistudio-oss/makisend"><b>lixalistudio-oss/makisend</b></a><br><sub>Self Hostable Mailing Service and Open Source Alternative To Resend. No Infra. No Pricing. Infinite Emails. Fully On Yo…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterWeb-Movies"><b>JideGuru/FlutterWeb-Movies</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/mikekenneth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikekenneth/duckdb_streamlit_arrow_flight"><b>mikekenneth/duckdb&#95;streamlit&#95;arrow&#95;flight</b></a><br><sub>SQL query executor on remote DuckDB instance using Apache Arrow Flight RPC through Streamlit Web interface.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/underscoDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/underscoDe/alx-low_level_programming"><b>underscoDe/alx-low&#95;level&#95;programming</b></a><br><sub>This repository contains programs written for the low-level programming track at ALX Africa - Holberton School.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/olivsinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivsinz/made-in-benin"><b>olivsinz/made-in-benin</b></a><br><sub>Here is a curation of awesome tools built by 🇧🇯 beninese developers. This selection is not necessarily complete.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/fabricethilaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabricethilaw/sonarnet"><b>fabricethilaw/sonarnet</b></a><br><sub>Android library for seamless awareness of true Internet access and captive portals on top of Android connectivity API.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/fedapay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedapay/fedapay-php"><b>fedapay/fedapay-php</b></a><br><sub>PHP library for FedaPay Api</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql4_experts"><b>GeneralTradingSarl/mql4&#95;experts</b></a><br><sub>Collection of 1,129+ open-source MQL4 Expert Advisors for MetaTrader 4: algorithmic trading robots with source code.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">9</td>
 <td>MQL4</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/dev_icons"><b>JideGuru/dev&#95;icons</b></a><br><sub>A Flutter package to use DevIcons https://devicon.dev/</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/terrain_gen_element_embedding_flutter"><b>JideGuru/terrain&#95;gen&#95;element&#95;embedding&#95;flutter</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Sorcel-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sorcel-Tech/logman.dart"><b>Sorcel-Tech/logman.dart</b></a><br><sub>A simple yet powerful logging package for Flutter apps with an integrated UI and an optional debug page.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/5uru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5uru/Median"><b>5uru/Median</b></a><br><sub>Median is an open-source flashcard application that leverages the power of spaced repetition and artificial intelligenc…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/fabricethilaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabricethilaw/notable-ui-compose"><b>fabricethilaw/notable-ui-compose</b></a><br><sub>Notable UI aims to provide plenty of consistent Compose UI widgets to enrich your Android applications.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/fabricethilaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabricethilaw/expandable-recyclerview-with-gridlayout"><b>fabricethilaw/expandable-recyclerview-with-gridlayout</b></a><br><sub>This project provides an Expandable RecyclerView with group items that can be individually expanded to show its childre…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Goldy98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goldy98/chrome-currency-exchanger"><b>Goldy98/chrome-currency-exchanger</b></a><br><sub>Convert more than a hundred currencies directly in your browser with updated exchange rates with this extension</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/restaurant-menu-tutorial"><b>koladev32/restaurant-menu-tutorial</b></a><br><sub>A simple application built with Django and React for learning purposes.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flutter-tic-tac-toe"><b>JideGuru/flutter-tic-tac-toe</b></a><br><sub>This is a basic Tic-tac-toe game with sleek animations and AI opponent</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/basic_flutter_animations"><b>JideGuru/basic&#95;flutter&#95;animations</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/tcisse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcisse/husky-image-guard"><b>tcisse/husky-image-guard</b></a><br><sub>Un hook Husky pour verifier la taille des images avant un push Git. Empêchez les images trop lourdes d&#39;être poussées da…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/techprophet229.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techprophet229/fibonacci-teaser"><b>techprophet229/fibonacci-teaser</b></a><br><sub>Ce projet open source a pour objectif de rassembler des implémentations de la suite de Fibonacci dans tous les langages…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/django-auth-react-tutorial"><b>koladev32/django-auth-react-tutorial</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/cine_book_scrapping_api"><b>NemesisX1/cine&#95;book&#95;scrapping&#95;api</b></a><br><sub>A simple api to scrap a popular theater in Africa to get movies and theaters data</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/issotina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issotina/WebSocketAndroidClient"><b>issotina/WebSocketAndroidClient</b></a><br><sub>Android webSocket client for Ratchet Server</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/david15tonon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david15tonon/multichat"><b>david15tonon/multichat</b></a><br><sub>Multi languages chatting app</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/ng-pro-calendar"><b>lbgm/ng-pro-calendar</b></a><br><sub>Professional Calendar for Angular</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/marqetintl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marqetintl/django-astro-jsx-demo"><b>marqetintl/django-astro-jsx-demo</b></a><br><sub>Build better html pages for your Django projects</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/underscoDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/underscoDe/alx-higher_level_programming"><b>underscoDe/alx-higher&#95;level&#95;programming</b></a><br><sub>This repository contains programs written for the higher-level programming track at ALX Africa - Holberton School.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/PythonBenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonBenin/kkiapay-python"><b>PythonBenin/kkiapay-python</b></a><br><sub>💰 🐍 🇧🇯 Community-driven Admin KkiaPay Sdk for Python</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/tawaliou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tawaliou/TinyDatabase_Arduino"><b>tawaliou/TinyDatabase&#95;Arduino</b></a><br><sub>Library to manage EEPROM of microcontroller with a syntax like SQL queries</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/hbiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbiaou/openalex-mcp"><b>hbiaou/openalex-mcp</b></a><br><sub>An MCP server designed for academic literature research using the OpenAlex free API.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1"><b>GeneralTradingSarl/mql5&#95;indicators&#95;mt5&#95;part1</b></a><br><sub>Part 1/4 of an 845+ open-source MQL5 indicator collection for MetaTrader 5: technical analysis tools for forex trading.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/simple-drawing-app-collab"><b>JideGuru/simple-drawing-app-collab</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/NemesisX1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NemesisX1/NemesisX1"><b>NemesisX1/NemesisX1</b></a><br><sub>Me in a nutshell</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/node-docker-tutorial"><b>koladev32/node-docker-tutorial</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/koladev32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koladev32/django-react-auth-app"><b>koladev32/django-react-auth-app</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/stangandaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stangandaho/declas"><b>stangandaho/declas</b></a><br><sub>Species detection and classification software designed to handle efficiently camera trap data.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/tcisse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcisse/react-ui-components"><b>tcisse/react-ui-components</b></a><br><sub>Drawer, Table and Modal package</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mrstev3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrstev3n/balise-skills"><b>mrstev3n/balise-skills</b></a><br><sub>Catalogue francophone de skills portables pour Claude Code, Codex, Cursor, le Figma Agent et Figma Make, fondé sur le s…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/mrstev3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrstev3n/figma-widgets-on-github"><b>mrstev3n/figma-widgets-on-github</b></a><br><sub>A list of Figma widgets and related resources that have been shared on Github.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/kevindegila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevindegila/flask-joey"><b>kevindegila/flask-joey</b></a><br><sub>A Simple Flask App to interact with your Machine Translation Model</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">12</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flutter-web-samples"><b>JideGuru/flutter-web-samples</b></a><br><sub>Flutter Web Samples</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/otp-widget-vue"><b>lbgm/otp-widget-vue</b></a><br><sub>OTP code input widget for Vue</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/GeneralTradingSarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeneralTradingSarl/quantsphere-terminal"><b>GeneralTradingSarl/quantsphere-terminal</b></a><br><sub>Institutional-grade quantitative finance terminal: C++20 engine + Python. Options pricing (Black-Scholes, Heston, Merto…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/issotina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issotina/mns"><b>issotina/mns</b></a><br><sub>Dgram Server to query phone number information (carrier) over DNS protocol</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/fedapay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedapay/fedapay-node"><b>fedapay/fedapay-node</b></a><br><sub>NodeJs library for FedaPay Api</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/jsbenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsbenin/bj-decoupage-territorial"><b>jsbenin/bj-decoupage-territorial</b></a></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ludndev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ludndev/tool-backup-emails"><b>ludndev/tool-backup-emails</b></a><br><sub>Automate your email backups effortlessly</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -733,25 +733,25 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 30 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
-| TypeScript | 20 | █████▍ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
-| Python | 13 | ███▌ | 391 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| TypeScript | 19 | █████▏ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
+| Python | 13 | ███▌ | 392 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
 | JavaScript | 6 | █▋ | 355 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | Vue | 4 | █▏ | 153 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
-| MQL5 | 3 | ▊ | 75 | #50 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
-| Kotlin | 3 | ▊ | 64 | #60 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
-| No language detected | 3 | ▊ | 53 | #59 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
-| Jupyter Notebook | 2 | ▌ | 146 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
+| Jupyter Notebook | 3 | ▊ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
+| MQL5 | 3 | ▊ | 75 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
+| Kotlin | 3 | ▊ | 64 | #61 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
+| No language detected | 3 | ▊ | 53 | #60 <a href="https://github.com/olivsinz/made-in-benin">olivsinz/made-in-benin</a> |
 | PHP | 2 | ▌ | 105 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Go | 2 | ▌ | 69 | #39 <a href="https://github.com/Transfa/sendhooks-engine">Transfa/sendhooks-engine</a> |
 | QML | 1 | ▎ | 412 | #8 <a href="https://github.com/brexis/qml-bootstrap">brexis/qml-bootstrap</a> |
 | Svelte | 1 | ▎ | 75 | #28 <a href="https://github.com/nazifbara/repos-timeline">nazifbara/repos-timeline</a> |
 | HTML | 1 | ▎ | 70 | #29 <a href="https://github.com/AnalyticAce/myresumo">AnalyticAce/myresumo</a> |
-| Perl | 1 | ▎ | 25 | #58 <a href="https://github.com/underscoDe/alx-low_level_programming">underscoDe/alx-low&#95;level&#95;programming</a> |
-| MQL4 | 1 | ▎ | 24 | #62 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
-| Astro | 1 | ▎ | 17 | #80 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
-| C++ | 1 | ▎ | 16 | #83 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
-| Zig | 1 | ▎ | 13 | #97 <a href="https://github.com/issotina/mns">issotina/mns</a> |
+| Perl | 1 | ▎ | 25 | #59 <a href="https://github.com/underscoDe/alx-low_level_programming">underscoDe/alx-low&#95;level&#95;programming</a> |
+| MQL4 | 1 | ▎ | 24 | #63 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
+| Astro | 1 | ▎ | 17 | #81 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
+| C++ | 1 | ▎ | 16 | #84 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
+| Zig | 1 | ▎ | 13 | #99 <a href="https://github.com/issotina/mns">issotina/mns</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12 stars; 150 attributed candidates are tracked.
-- 110 multi-repository owners are queued for expansion.
+- 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

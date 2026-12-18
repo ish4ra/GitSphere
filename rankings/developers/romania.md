@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntdevlabs"><img src="https://avatars.githubusercontent.com/u/38796849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdevlabs"><b>NTDEV</b></a><br><sub>&#64;ntdevlabs</sub></td>
-<td align="right"><b>2,530</b></td>
+<td align="right"><b>2,531</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -367,16 +367,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/TibixDev"><img src="https://avatars.githubusercontent.com/u/21055141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TibixDev"><b>Tibix</b></a><br><sub>&#64;TibixDev</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">149</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
+<td><a href="https://github.com/TibixDev"><img src="https://avatars.githubusercontent.com/u/21055141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TibixDev"><b>Tibix</b></a><br><sub>&#64;TibixDev</sub></td>
 <td align="right"><b>378</b></td>
-<td align="right">149</td>
+<td align="right">48</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Demon000"><img src="https://avatars.githubusercontent.com/u/12939434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demon000"><b>Cosmin Tanislav</b></a><br><sub>&#64;Demon000</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">69</td>
 <td><sub>Cluj-Napoca, România</sub></td>
 </tr>
@@ -416,24 +416,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">8</td>
-<td><sub>bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/limitwebdesign"><img src="https://avatars.githubusercontent.com/u/57817430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limitwebdesign"><b>Viorel Brisc</b></a><br><sub>&#64;limitwebdesign</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/razvand"><img src="https://avatars.githubusercontent.com/u/232418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razvand"><b>Razvan Deaconescu</b></a><br><sub>&#64;razvand</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">79</td>
 <td><sub>Bucharest, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">8</td>
+<td><sub>bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

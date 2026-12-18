@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>2,415</b></td>
-<td align="right">280</td>
+<td align="right"><b>2,438</b></td>
+<td align="right">281</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/PatrikH0lop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PatrikH0lop/malware_showcase"><b>PatrikH0lop/malware&#95;showcase</b></a><br><sub>Understand the nature of malicious software with practical examples in Python.</sub></td>
-<td align="right"><b>2,324</b></td>
+<td align="right"><b>2,323</b></td>
 <td align="right">397</td>
 <td>Python</td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/poedit"><b>vslavik/poedit</b></a><br><sub>Simple translation editor for PO, XLIFF, JSON etc. for Mac/Windows/Unix</sub></td>
-<td align="right"><b>2,065</b></td>
+<td align="right"><b>2,066</b></td>
 <td align="right">308</td>
 <td>C++</td>
 </tr>
@@ -515,30 +515,30 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/Chleba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chleba/netscanner"><b>Chleba/netscanner</b></a><br><sub>Terminal Network scanner &amp; diagnostic tool with modern TUI</sub></td>
-<td align="right"><b>1,920</b></td>
+<td align="right"><b>1,921</b></td>
 <td align="right">64</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
+<td align="right"><b>1,916</b></td>
+<td align="right">194</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/Mimino666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mimino666/langdetect"><b>Mimino666/langdetect</b></a><br><sub>Port of Google&#39;s language-detection library to Python.</sub></td>
 <td align="right"><b>1,907</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
-<td align="right"><b>1,890</b></td>
+<td align="right"><b>1,893</b></td>
 <td align="right">846</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
-<td align="right"><b>1,847</b></td>
-<td align="right">186</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/urbandroid-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbandroid-team/dont-kill-my-app"><b>urbandroid-team/dont-kill-my-app</b></a><br><sub>Android vendors, don&#39;t kill my app!</sub></td>
-<td align="right"><b>1,749</b></td>
-<td align="right">13,166</td>
+<td align="right"><b>1,751</b></td>
+<td align="right">13,205</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/satoshilabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satoshilabs/slips"><b>satoshilabs/slips</b></a><br><sub>SatoshiLabs Improvement Proposals</sub></td>
 <td align="right"><b>1,699</b></td>
-<td align="right">1,944</td>
+<td align="right">1,946</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware-Buddy"><b>prusa3d/Prusa-Firmware-Buddy</b></a><br><sub>Firmware for the Original Prusa MINI, Original Prusa MK4, Original Prusa XL and Prusa CORE One 3D printers by Prusa Res…</sub></td>
-<td align="right"><b>1,655</b></td>
-<td align="right">432</td>
+<td align="right"><b>1,656</b></td>
+<td align="right">430</td>
 <td>C</td>
 </tr>
 <tr>

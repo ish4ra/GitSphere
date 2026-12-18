@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 430</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/minafarideleia"><img src="https://avatars.githubusercontent.com/u/57396105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minafarideleia"><b>minafarideleia</b></a><br><sub>&#64;minafarideleia</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">6</td>
 <td><sub>Riyadh, KSA</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Safiullahgithub"><img src="https://avatars.githubusercontent.com/u/141447767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safiullahgithub"><b>Safi Ullah Khan</b></a><br><sub>&#64;Safiullahgithub</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">44</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -923,7 +923,7 @@
 | 281 | [FAISAL](https://github.com/200-0K) <sub>&#64;200-0K</sub> | **52** | 33 | <sub>Kingdom of Saudi Arabia</sub> |
 | 282 | [Abdullah Alghamdi](https://github.com/abdullahriad-alghamdi) <sub>&#64;abdullahriad-alghamdi</sub> | **52** | 8 | <sub>Dammam, Eastern Province, Saudi…</sub> |
 | 283 | [Mohammad Altaweel](https://github.com/mtawil) <sub>&#64;mtawil</sub> | **51** | 53 | <sub>Riyadh, Saudi Arabia</sub> |
-| 284 | [Bahaa](https://github.com/0xffvirus) <sub>&#64;0xffvirus</sub> | **51** | 49 | <sub>Dammam, Saudi Arabia</sub> |
+| 284 | [Bahaa](https://github.com/0xffvirus) <sub>&#64;0xffvirus</sub> | **51** | 51 | <sub>Dammam, Saudi Arabia</sub> |
 | 285 | [Hossam Zee](https://github.com/hossamzee) <sub>&#64;hossamzee</sub> | **51** | 10 | <sub>Saudi Arabia, Riyadh</sub> |
 | 286 | [Muaath Alqarni](https://github.com/Muaath5) <sub>&#64;Muaath5</sub> | **50** | 41 | <sub>Dhahran, Saudi Arabia</sub> |
 | 287 | [Abdulmajeed Alahmadi](https://github.com/MjedAl) <sub>&#64;MjedAl</sub> | **50** | 29 | <sub>Saudi arabia</sub> |

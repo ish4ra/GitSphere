@@ -755,7 +755,7 @@
 | 121 | [Tsele Ramoroke](https://github.com/Orisha-Obt) <sub>&#64;Orisha-Obt</sub> | **1** | 18 | <sub>Maseru, Lesotho</sub> |
 | 122 | [Tokelo Foso](https://github.com/justslick23) <sub>&#64;justslick23</sub> | **1** | 16 | <sub>Maseru, Lesotho</sub> |
 | 123 | [Relebohile Ntsetselane](https://github.com/ntsetselane) <sub>&#64;ntsetselane</sub> | **1** | 16 | <sub>Maseru, Lesotho</sub> |
-| 124 | [Lehlohonolo Moketa](https://github.com/LehlohonoloMoketa) <sub>&#64;LehlohonoloMoketa</sub> | **1** | 14 | <sub>Maseru</sub> |
+| 124 | [Lehlohonolo Moketa](https://github.com/LehlohonoloMoketa) <sub>&#64;LehlohonoloMoketa</sub> | **1** | 15 | <sub>Maseru</sub> |
 | 125 | [Mpho Qaba](https://github.com/Mpho1314) <sub>&#64;Mpho1314</sub> | **1** | 14 | <sub>Maseru, Lesotho</sub> |
 | 126 | [Morapeli Thetsane](https://github.com/thetsane) <sub>&#64;thetsane</sub> | **1** | 14 | <sub>Lesotho</sub> |
 | 127 | [Thabiso Nthako](https://github.com/lefahla-thabiso) <sub>&#64;lefahla-thabiso</sub> | **1** | 13 | <sub>lesotho</sub> |

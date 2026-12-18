@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,22 +249,22 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,450</b></td>
+<td align="right"><b>2,451</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
-<td align="right"><b>2,333</b></td>
+<td align="right"><b>2,331</b></td>
 <td align="right">39</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,290</b></td>
-<td align="right">156</td>
+<td align="right"><b>2,291</b></td>
+<td align="right">157</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
@@ -277,28 +277,28 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,244</b></td>
+<td align="right"><b>2,243</b></td>
 <td align="right">250</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/shortuuid"><b>skorokithakis/shortuuid</b></a><br><sub>A generator library for concise, unambiguous and URL-safe UUIDs.</sub></td>
-<td align="right"><b>2,199</b></td>
+<td align="right"><b>2,198</b></td>
 <td align="right">125</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/MFDGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFDGaming/ubuntu-in-termux"><b>MFDGaming/ubuntu-in-termux</b></a><br><sub>This is a script by which you can install Ubuntu in your termux application without a rooted device</sub></td>
-<td align="right"><b>1,965</b></td>
+<td align="right"><b>1,966</b></td>
 <td align="right">426</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/charkost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charkost/prosopite"><b>charkost/prosopite</b></a><br><sub>Rails N+1 queries auto-detection with zero false positives / false negatives</sub></td>
-<td align="right"><b>1,929</b></td>
+<td align="right"><b>1,931</b></td>
 <td align="right">64</td>
 <td>Ruby</td>
 </tr>

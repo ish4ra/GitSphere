@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 445</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 450</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/marco-soria"><img src="https://avatars.githubusercontent.com/u/138739751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marco-soria"><b>Marco Soria</b></a><br><sub>&#64;marco-soria</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">225</td>
 <td><sub>Huancayo, Peru</sub></td>
 </tr>
@@ -263,21 +263,21 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/gustarting"><img src="https://avatars.githubusercontent.com/u/89204234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustarting"><b>Gustavo Mamani</b></a><br><sub>&#64;gustarting</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">33</td>
 <td><sub>Arequipa, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/luismayta"><img src="https://avatars.githubusercontent.com/u/833664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismayta"><b>Lucho</b></a><br><sub>&#64;luismayta</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">441</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/gianbdev"><img src="https://avatars.githubusercontent.com/u/174745552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianbdev"><b>Giancarlo Silva</b></a><br><sub>&#64;gianbdev</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">36</td>
 <td><sub>Peru</sub></td>
 </tr>

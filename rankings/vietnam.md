@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 472</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,36 +242,36 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/hungps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungps/flutter_pokedex"><b>hungps/flutter&#95;pokedex</b></a><br><sub>Pokedex app built with Flutter (with lots of animations) using Clean Architecture</sub></td>
-<td align="right"><b>2,527</b></td>
+<td align="right"><b>2,528</b></td>
 <td align="right">563</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
-<td align="right"><b>2,507</b></td>
+<td align="right"><b>2,508</b></td>
 <td align="right">127</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 11 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
-<td align="right"><b>2,460</b></td>
-<td align="right">606</td>
+<td align="right"><b>2,461</b></td>
+<td align="right">608</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ncdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncdai/chanhdai.com"><b>ncdai/chanhdai.com</b></a><br><sub>A pixel-perfect dev portfolio and shadcn registry.</sub></td>
-<td align="right"><b>2,457</b></td>
+<td align="right"><b>2,460</b></td>
 <td align="right">334</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,415</b></td>
-<td align="right">320</td>
+<td align="right"><b>2,422</b></td>
+<td align="right">323</td>
 <td>C</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
-<td align="right"><b>2,252</b></td>
+<td align="right"><b>2,253</b></td>
 <td align="right">419</td>
 <td>Python</td>
 </tr>
@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,056</b></td>
-<td align="right">419</td>
+<td align="right"><b>2,062</b></td>
+<td align="right">421</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -333,28 +333,28 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>1,996</b></td>
+<td align="right"><b>2,009</b></td>
 <td align="right">109</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
-<td align="right"><b>1,989</b></td>
+<td align="right"><b>1,990</b></td>
 <td align="right">743</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
-<td align="right"><b>1,892</b></td>
-<td align="right">439</td>
+<td align="right"><b>1,893</b></td>
+<td align="right">438</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/angular-vietnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angular-vietnam/100-days-of-angular"><b>angular-vietnam/100-days-of-angular</b></a><br><sub>Series độc quyền cung cấp bởi thành viên của Angular Vietnam về các chủ đề liên quan tới Angular trong vòng 100 ngày.</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,888</b></td>
 <td align="right">774</td>
 <td>—</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_shimmer"><b>hnvn/flutter&#95;shimmer</b></a><br><sub>A package provides an easy way to add shimmer effect in Flutter project</sub></td>
-<td align="right"><b>1,860</b></td>
+<td align="right"><b>1,861</b></td>
 <td align="right">204</td>
 <td>Dart</td>
 </tr>
@@ -397,35 +397,35 @@
 <td align="right">54</td>
 <td><img src="https://github.com/duytq94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duytq94/flutter-chat-demo"><b>duytq94/flutter-chat-demo</b></a><br><sub>The chat app made by Flutter and Firebase</sub></td>
 <td align="right"><b>1,827</b></td>
-<td align="right">679</td>
+<td align="right">680</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
-<td align="right"><b>1,794</b></td>
-<td align="right">198</td>
+<td align="right"><b>1,800</b></td>
+<td align="right">200</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kirevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirevdokimov/Unity-UI-Rounded-Corners"><b>kirevdokimov/Unity-UI-Rounded-Corners</b></a><br><sub>These components and shaders allow you to add rounded corners to UI elements!</sub></td>
 <td align="right"><b>1,763</b></td>
-<td align="right">149</td>
+<td align="right">148</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
 <td align="right"><b>1,731</b></td>
-<td align="right">236</td>
+<td align="right">237</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
-<td align="right"><b>1,670</b></td>
-<td align="right">252</td>
+<td align="right"><b>1,671</b></td>
+<td align="right">253</td>
 <td>—</td>
 </tr>
 <tr>

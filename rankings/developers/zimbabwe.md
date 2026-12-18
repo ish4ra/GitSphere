@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 400</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -799,19 +799,19 @@
 | 165 | [Munyaradzi Matindike](https://github.com/devMunyaradziMatindike) <sub>&#64;devMunyaradziMatindike</sub> | **21** | 45 | <sub>Harare,Zimbabwe</sub> |
 | 166 | [Abigirl Muchineripi](https://github.com/AbigirlMuchineripi) <sub>&#64;AbigirlMuchineripi</sub> | **21** | 37 | <sub>Zimbabwe</sub> |
 | 167 | [TERRENCE CHUWE](https://github.com/PAPA-CHUWE) <sub>&#64;PAPA-CHUWE</sub> | **21** | 34 | <sub>HARARE,ZIMBABWE</sub> |
-| 168 | [Darlington Hapanamambo](https://github.com/darlingtonhp) <sub>&#64;darlingtonhp</sub> | **21** | 24 | <sub>Mutare, Zimbabwe</sub> |
-| 169 | [Zawadi](https://github.com/Z3DDIEZ) <sub>&#64;Z3DDIEZ</sub> | **21** | 12 | <sub>Zimbabwe</sub> |
-| 170 | [Lincoln Tawanda Dausi](https://github.com/WandaDausi) <sub>&#64;WandaDausi</sub> | **21** | 9 | <sub>Harare, Zimbabwe</sub> |
-| 171 | [Bruce Chigwa](https://github.com/BruceIC) <sub>&#64;BruceIC</sub> | **21** | 7 | <sub>Harare, Zimbabwe</sub> |
-| 172 | [thembelihle-ncube](https://github.com/thembiencube08-dotcom) <sub>&#64;thembiencube08-dotcom</sub> | **20** | 139 | <sub>Bulawayo Zimbabwe</sub> |
-| 173 | [Douglas Maringa](https://github.com/douglasmaringa) <sub>&#64;douglasmaringa</sub> | **20** | 96 | <sub>Zimbabwe</sub> |
-| 174 | [Munyaradzi chakwenya](https://github.com/munyaradzichakwenya60-coder) <sub>&#64;munyaradzichakwenya60-coder</sub> | **20** | 90 | <sub>Bulawayo Zimbabwe</sub> |
-| 175 | [Menelisi Ngwenya](https://github.com/menelisingwenya) <sub>&#64;menelisingwenya</sub> | **20** | 87 | <sub>Zimbabwe Bulawayo</sub> |
-| 176 | [Pelagia Svare](https://github.com/pelagiasvare) <sub>&#64;pelagiasvare</sub> | **20** | 85 | <sub>Bulawayo, Zimbabwe</sub> |
-| 177 | [Kuda Rukuni](https://github.com/kudarukuni) <sub>&#64;kudarukuni</sub> | **20** | 67 | <sub>Zimbabwe</sub> |
-| 178 | [Kevin Chiwakaya](https://github.com/kchiwakaya) <sub>&#64;kchiwakaya</sub> | **20** | 49 | <sub>Harare, Zimbabwe</sub> |
-| 179 | [RiskySaptra](https://github.com/RiskySaptra) <sub>&#64;RiskySaptra</sub> | **20** | 49 | <sub>Zimbabwe</sub> |
-| 180 | [Alpha Muchechesi](https://github.com/flanquit) <sub>&#64;flanquit</sub> | **20** | 35 | <sub>Harare Zimbabwe</sub> |
+| 168 | [Zawadi](https://github.com/Z3DDIEZ) <sub>&#64;Z3DDIEZ</sub> | **21** | 12 | <sub>Zimbabwe</sub> |
+| 169 | [Lincoln Tawanda Dausi](https://github.com/WandaDausi) <sub>&#64;WandaDausi</sub> | **21** | 9 | <sub>Harare, Zimbabwe</sub> |
+| 170 | [Bruce Chigwa](https://github.com/BruceIC) <sub>&#64;BruceIC</sub> | **21** | 7 | <sub>Harare, Zimbabwe</sub> |
+| 171 | [thembelihle-ncube](https://github.com/thembiencube08-dotcom) <sub>&#64;thembiencube08-dotcom</sub> | **20** | 139 | <sub>Bulawayo Zimbabwe</sub> |
+| 172 | [Douglas Maringa](https://github.com/douglasmaringa) <sub>&#64;douglasmaringa</sub> | **20** | 96 | <sub>Zimbabwe</sub> |
+| 173 | [Munyaradzi chakwenya](https://github.com/munyaradzichakwenya60-coder) <sub>&#64;munyaradzichakwenya60-coder</sub> | **20** | 90 | <sub>Bulawayo Zimbabwe</sub> |
+| 174 | [Menelisi Ngwenya](https://github.com/menelisingwenya) <sub>&#64;menelisingwenya</sub> | **20** | 87 | <sub>Zimbabwe Bulawayo</sub> |
+| 175 | [Pelagia Svare](https://github.com/pelagiasvare) <sub>&#64;pelagiasvare</sub> | **20** | 85 | <sub>Bulawayo, Zimbabwe</sub> |
+| 176 | [Kuda Rukuni](https://github.com/kudarukuni) <sub>&#64;kudarukuni</sub> | **20** | 67 | <sub>Zimbabwe</sub> |
+| 177 | [Kevin Chiwakaya](https://github.com/kchiwakaya) <sub>&#64;kchiwakaya</sub> | **20** | 49 | <sub>Harare, Zimbabwe</sub> |
+| 178 | [RiskySaptra](https://github.com/RiskySaptra) <sub>&#64;RiskySaptra</sub> | **20** | 49 | <sub>Zimbabwe</sub> |
+| 179 | [Alpha Muchechesi](https://github.com/flanquit) <sub>&#64;flanquit</sub> | **20** | 35 | <sub>Harare Zimbabwe</sub> |
+| 180 | [Darlington Hapanamambo](https://github.com/darlingtonhp) <sub>&#64;darlingtonhp</sub> | **20** | 25 | <sub>Mutare, Zimbabwe</sub> |
 | 181 | [Nyasha](https://github.com/SageTendo) <sub>&#64;SageTendo</sub> | **20** | 19 | <sub>Harare, Zimbabwe</sub> |
 | 182 | [Tatenda Munenge](https://github.com/tatenda11) <sub>&#64;tatenda11</sub> | **20** | 14 | <sub>Zimbabwe</sub> |
 | 183 | [Talent Muchairi](https://github.com/Talent365) <sub>&#64;Talent365</sub> | **20** | 6 | <sub>Harare, Zimbabwe</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,680 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 9 of 66 in round 1.
+- **Location discovery:** term 12 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nospeaker"><b>os6/nospeaker</b></a><br><sub>make your macbook&#39;s trackpad talk using its haptic motor</sub></td>
-<td align="right"><b>2,527</b></td>
+<td align="right"><b>2,550</b></td>
 <td align="right">156</td>
 <td>Swift</td>
 </tr>

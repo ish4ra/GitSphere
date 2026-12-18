@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 384</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a><br><sub>Configurations for Marlin Firmware</sub></td>
-<td align="right"><b>2,294</b></td>
+<td align="right"><b>2,295</b></td>
 <td align="right">3,433</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a><br><sub>Best Sub, Best for Your Net</sub></td>
-<td align="right"><b>2,142</b></td>
+<td align="right"><b>2,141</b></td>
 <td align="right">1,425</td>
 <td>TypeScript</td>
 </tr>

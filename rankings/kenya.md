@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 481</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 487</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/larymak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larymak/Python-project-Scripts"><b>larymak/Python-project-Scripts</b></a><br><sub>This repositories contains a list of python scripts projects from beginner level advancing slowly. More code snippets t…</sub></td>
-<td align="right"><b>2,553</b></td>
+<td align="right"><b>2,552</b></td>
 <td align="right">1,157</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -68,21 +68,21 @@
 <td align="right">7</td>
 <td><img src="https://github.com/JohnTroony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnTroony/php-webshells"><b>JohnTroony/php-webshells</b></a><br><sub>Common PHP webshells you might need for your Penetration Testing assignments or CTF challenges. Do not host the file(s)…</sub></td>
 <td align="right"><b>1,962</b></td>
-<td align="right">748</td>
+<td align="right">747</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">6,405</td>
+<td align="right"><b>1,789</b></td>
+<td align="right">6,408</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a> <sub>archived</sub><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
 <td align="right"><b>1,696</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td>Shell</td>
 </tr>
 <tr>

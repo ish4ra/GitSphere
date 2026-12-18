@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/WalterInSH"><img src="https://avatars.githubusercontent.com/u/4099427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WalterInSH"><b>Walter</b></a><br><sub>&#64;WalterInSH</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">34</td>
 <td><sub>Po Shanghai</sub></td>
 </tr>
@@ -745,7 +745,7 @@
 | 111 | [Michael Banks](https://github.com/Mbanks1) <sub>&#64;Mbanks1</sub> | **21** | 39 | <sub>San Juan, Puerto Rico</sub> |
 | 112 | [Eduardo Figueroa](https://github.com/semaed) <sub>&#64;semaed</sub> | **21** | 25 | <sub>Puerto Rico</sub> |
 | 113 | [Emanuel Casiano Díaz](https://github.com/ecasiano) <sub>&#64;ecasiano</sub> | **21** | 20 | <sub>Puerto Rico</sub> |
-| 114 | [Steve Goldberg](https://github.com/steve-goldberg) <sub>&#64;steve-goldberg</sub> | **21** | 13 | <sub>Puerto Rico</sub> |
+| 114 | [Steve Goldberg](https://github.com/steve-goldberg) <sub>&#64;steve-goldberg</sub> | **21** | 14 | <sub>Puerto Rico</sub> |
 | 115 | [Jose Fontanez](https://github.com/jfontanez) <sub>&#64;jfontanez</sub> | **21** | 8 | <sub>Puerto Rico</sub> |
 | 116 | [Medha Parlikar](https://github.com/MParlikar) <sub>&#64;MParlikar</sub> | **21** | 6 | <sub>Puerto rico</sub> |
 | 117 | [Yamir Encarnacion](https://github.com/yencarnacion) <sub>&#64;yencarnacion</sub> | **21** | 0 | <sub>San Juan, PR</sub> |

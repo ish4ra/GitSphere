@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/finland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/finland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 557</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -501,21 +501,21 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/tphakala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tphakala/birdnet-go"><b>tphakala/birdnet-go</b></a><br><sub>Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7…</sub></td>
-<td align="right"><b>2,535</b></td>
+<td align="right"><b>2,538</b></td>
 <td align="right">225</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Nelarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nelarius/imnodes"><b>Nelarius/imnodes</b></a><br><sub>A small, dependency-free node editor for dear imgui</sub></td>
-<td align="right"><b>2,507</b></td>
+<td align="right"><b>2,506</b></td>
 <td align="right">314</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/bungle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bungle/awesome-resty"><b>bungle/awesome-resty</b></a><br><sub>A List of Quality OpenResty Libraries, and Resources.</sub></td>
-<td align="right"><b>2,479</b></td>
+<td align="right"><b>2,478</b></td>
 <td align="right">262</td>
 <td>—</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/aleksilassila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksilassila/reiverr"><b>aleksilassila/reiverr</b></a><br><sub>Selfhosted Netflix</sub></td>
-<td align="right"><b>2,368</b></td>
+<td align="right"><b>2,370</b></td>
 <td align="right">72</td>
 <td>TypeScript</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/Matoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matoking/protontricks"><b>Matoking/protontricks</b></a><br><sub>A wrapper that does winetricks things for Proton enabled games, requires Winetricks.</sub></td>
-<td align="right"><b>2,361</b></td>
+<td align="right"><b>2,364</b></td>
 <td align="right">55</td>
 <td>Python</td>
 </tr>
@@ -586,21 +586,21 @@
 <td align="right">81</td>
 <td><img src="https://github.com/jarikomppa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarikomppa/soloud"><b>jarikomppa/soloud</b></a><br><sub>Free, easy, portable audio engine for games</sub></td>
 <td align="right"><b>2,209</b></td>
-<td align="right">361</td>
+<td align="right">359</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
-<td align="right"><b>2,209</b></td>
+<td align="right"><b>2,208</b></td>
 <td align="right">230</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/andrumak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrumak/MyBox"><b>andrumak/MyBox</b></a><br><sub>MyBox is a set of attributes, tools and extensions for Unity</sub></td>
-<td align="right"><b>2,192</b></td>
-<td align="right">246</td>
+<td align="right"><b>2,193</b></td>
+<td align="right">245</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/memononen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memononen/nanosvg"><b>memononen/nanosvg</b></a><br><sub>Simple stupid SVG parser</sub></td>
-<td align="right"><b>2,048</b></td>
+<td align="right"><b>2,049</b></td>
 <td align="right">427</td>
 <td>C</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Vexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vexu/arocc"><b>Vexu/arocc</b></a><br><sub>A modern fully featured C compiler.</sub></td>
-<td align="right"><b>1,877</b></td>
+<td align="right"><b>1,878</b></td>
 <td align="right">123</td>
 <td>Zig</td>
 </tr>
@@ -670,29 +670,29 @@
 <td align="right">93</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/10-days-of-git-and-github"><b>Asabeneh/10-days-of-git-and-github</b></a><br><sub>Some video lessons on YouTube: This videos may help too: https://www.youtube.com/watch?v=9cCApTLb&#95;Io&amp;t=3s&amp;ab&#95;channel=Wa…</sub></td>
 <td align="right"><b>1,806</b></td>
-<td align="right">418</td>
+<td align="right">417</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
+<td align="right"><b>1,800</b></td>
+<td align="right">67</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/typeguard"><b>agronholm/typeguard</b></a><br><sub>Run-time type checker for Python</sub></td>
 <td align="right"><b>1,799</b></td>
 <td align="right">167</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/harskish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harskish/ganspace"><b>harskish/ganspace</b></a><br><sub>Discovering Interpretable GAN Controls &#91;NeurIPS 2020&#93;</sub></td>
 <td align="right"><b>1,797</b></td>
 <td align="right">263</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,797</b></td>
-<td align="right">67</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/jaukia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaukia/zoomooz"><b>jaukia/zoomooz</b></a><br><sub>An easy-to-use jQuery plugin for making zooming web pages.</sub></td>
-<td align="right"><b>1,769</b></td>
-<td align="right">265</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-Florence2"><b>kijai/ComfyUI-Florence2</b></a><br><sub>Inference Microsoft Florence2 VLM</sub></td>
 <td align="right"><b>1,769</b></td>
 <td align="right">139</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/jaukia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaukia/zoomooz"><b>jaukia/zoomooz</b></a><br><sub>An easy-to-use jQuery plugin for making zooming web pages.</sub></td>
+<td align="right"><b>1,768</b></td>
+<td align="right">265</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -754,7 +754,7 @@
 | Ruby | 1 | ▍ | 2.5k | #72 <a href="https://github.com/sharetribe/sharetribe">sharetribe/sharetribe</a> |
 | TeX | 1 | ▍ | 2.3k | #79 <a href="https://github.com/avehtari/BDA_course_Aalto">avehtari/BDA&#95;course&#95;Aalto</a> |
 | Zig | 1 | ▍ | 1.9k | #91 <a href="https://github.com/Vexu/arocc">Vexu/arocc</a> |
-| Jupyter Notebook | 1 | ▍ | 1.8k | #95 <a href="https://github.com/harskish/ganspace">harskish/ganspace</a> |
+| Jupyter Notebook | 1 | ▍ | 1.8k | #96 <a href="https://github.com/harskish/ganspace">harskish/ganspace</a> |
 | Clojure | 1 | ▍ | 1.8k | #97 <a href="https://github.com/metosin/malli">metosin/malli</a> |
 
 </details>
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,769 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,768 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -5,7 +5,7 @@
 "country": {"code":"IN","name":"India","slug":"india"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":404,"candidates":2353,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":184,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":404,"candidates":2356,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":184,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjExNjEzMzEx","login":"hiteshchoudhary","name":"Hitesh Choudhary","url":"https://github.com/hiteshchoudhary","avatarUrl":"https://avatars.githubusercontent.com/u/11613311?s=80&v=4","followers":61994,"publicRepos":130,"location":"India","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":2,"id":"MDQ6VXNlcjIwMDQxMjMx","login":"krishnaik06","name":"Krish C Naik","url":"https://github.com/krishnaik06","avatarUrl":"https://avatars.githubusercontent.com/u/20041231?s=80&v=4","followers":43567,"publicRepos":348,"location":"Bangalore","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB2LhJA","login":"alxn787","name":"Alen Abraham","url":"https://github.com/alxn787","avatarUrl":"https://avatars.githubusercontent.com/u/123920676?s=80&v=4","followers":405,"publicRepos":71,"location":"Trivandrum, Kerala","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"MDQ6VXNlcjI4NzE3Njg2","login":"thatbeautifuldream","name":"Milind Mishra","url":"https://github.com/thatbeautifuldream","avatarUrl":"https://avatars.githubusercontent.com/u/28717686?s=80&v=4","followers":404,"publicRepos":416,"location":"Bangalore, India","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "b7b4b90bd50ee204",
-"updatedAt": "2026-12-18T22:24:55.880Z",
+"contentHash": "5d2b8b0e722e7785",
+"updatedAt": "2026-12-18T23:06:51.963Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-18T22:24:55.880Z"
+"generatedAt": "2026-12-18T23:06:51.963Z"
 }

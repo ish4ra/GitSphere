@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/karelz"><img src="https://avatars.githubusercontent.com/u/5776068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karelz"><b>Karel Zikmund</b></a><br><sub>&#64;karelz</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">28</td>
 <td><sub>Brno, CZ</sub></td>
 </tr>
@@ -570,23 +570,23 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/igorkulman"><img src="https://avatars.githubusercontent.com/u/4746070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorkulman"><b>Igor Kulman</b></a><br><sub>&#64;igorkulman</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">31</td>
-<td><sub>Prague, Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/hroncok"><img src="https://avatars.githubusercontent.com/u/2401856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hroncok"><b>Miro Hrončok</b></a><br><sub>&#64;hroncok</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">715</td>
 <td><sub>Bratkovice u Velvar, Czechia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Cvolton"><img src="https://avatars.githubusercontent.com/u/5721187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cvolton"><b>Cvolton</b></a><br><sub>&#64;Cvolton</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">65</td>
+<td><sub>Prague, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/igorkulman"><img src="https://avatars.githubusercontent.com/u/4746070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorkulman"><b>Igor Kulman</b></a><br><sub>&#64;igorkulman</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">31</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -1181,7 +1181,7 @@
 | 531 | [Lubomir Jagos](https://github.com/LubomirJagos) <sub>&#64;LubomirJagos</sub> | **60** | 59 | <sub>Brno, Czech republic</sub> |
 | 532 | [Jiří Krblich](https://github.com/JiriKrblich) <sub>&#64;JiriKrblich</sub> | **60** | 19 | <sub>Prague, Czech Republic</sub> |
 | 533 | [Matteo Fabbri](https://github.com/matteofabbri) <sub>&#64;matteofabbri</sub> | **60** | 13 | <sub>Prague</sub> |
-| 534 | [Jan Cizmar](https://github.com/JanCizmar) <sub>&#64;JanCizmar</sub> | **59** | 36 | <sub>Brno, Czechia</sub> |
+| 534 | [Jan Cizmar](https://github.com/JanCizmar) <sub>&#64;JanCizmar</sub> | **59** | 37 | <sub>Brno, Czechia</sub> |
 | 535 | [Aitor](https://github.com/aitorllj93) <sub>&#64;aitorllj93</sub> | **59** | 0 | <sub>Prague</sub> |
 | 536 | [Jakub Strnad](https://github.com/strnad) <sub>&#64;strnad</sub> | **59** | 0 | <sub>Czech republic, Brno</sub> |
 | 537 | [Daniel Dolejška](https://github.com/dolejska-daniel) <sub>&#64;dolejska-daniel</sub> | **58** | 55 | <sub>Brno, Czech Republic</sub> |

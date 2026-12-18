@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,20 +439,20 @@
 <td align="right">60</td>
 <td><img src="https://github.com/eventflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eventflow/EventFlow"><b>eventflow/EventFlow</b></a><br><sub>Async/await first CQRS+ES and DDD framework for .NET</sub></td>
 <td align="right"><b>2,565</b></td>
-<td align="right">467</td>
+<td align="right">466</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/SimonVT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimonVT/android-menudrawer"><b>SimonVT/android-menudrawer</b></a><br><sub>&#42;DEPRECATED&#42; A slide-out menu implementation, which allows users to navigate between views in your app.</sub></td>
 <td align="right"><b>2,564</b></td>
-<td align="right">1,088</td>
+<td align="right">1,087</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/sepandhaghighi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepandhaghighi/art"><b>sepandhaghighi/art</b></a><br><sub>🎨 ASCII art library for Python</sub></td>
-<td align="right"><b>2,535</b></td>
+<td align="right"><b>2,536</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/chhoumann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chhoumann/quickadd"><b>chhoumann/quickadd</b></a><br><sub>QuickAdd for Obsidian</sub></td>
-<td align="right"><b>2,424</b></td>
+<td align="right"><b>2,423</b></td>
 <td align="right">200</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/AssetBundles-Browser"><b>Unity-Technologies/AssetBundles-Browser</b></a><br><sub>Editor tool for viewing and debugging asset bundle contents before and after builds</sub></td>
-<td align="right"><b>2,411</b></td>
+<td align="right"><b>2,412</b></td>
 <td align="right">548</td>
 <td>C#</td>
 </tr>
@@ -502,22 +502,22 @@
 <td align="right">69</td>
 <td><img src="https://github.com/Bottelet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bottelet/DaybydayCRM"><b>Bottelet/DaybydayCRM</b></a><br><sub>DaybydayCRM an open-source CRM, to help you keep track of your daily workflow.</sub></td>
 <td align="right"><b>2,330</b></td>
-<td align="right">764</td>
+<td align="right">763</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
-<td align="right"><b>2,322</b></td>
-<td align="right">103</td>
-<td>Swift</td>
+<td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UniversalRenderingExamples"><b>Unity-Technologies/UniversalRenderingExamples</b></a><br><sub>This project contains a collection of Custom Renderer examples. This will be updated as we refine the feature and add m…</sub></td>
+<td align="right"><b>2,323</b></td>
+<td align="right">406</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UniversalRenderingExamples"><b>Unity-Technologies/UniversalRenderingExamples</b></a><br><sub>This project contains a collection of Custom Renderer examples. This will be updated as we refine the feature and add m…</sub></td>
+<td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
 <td align="right"><b>2,321</b></td>
-<td align="right">406</td>
-<td>C#</td>
+<td align="right">103</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/wandenberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wandenberg/nginx-push-stream-module"><b>wandenberg/nginx-push-stream-module</b></a><br><sub>A pure stream http push technology for your Nginx setup. Comet made easy and really scalable.</sub></td>
-<td align="right"><b>2,227</b></td>
+<td align="right"><b>2,226</b></td>
 <td align="right">288</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/andsens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andsens/homeshick"><b>andsens/homeshick</b></a><br><sub>git dotfiles synchronizer written in bash</sub></td>
-<td align="right"><b>2,202</b></td>
+<td align="right"><b>2,203</b></td>
 <td align="right">146</td>
 <td>Shell</td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/VisualEffectGraph-Samples"><b>Unity-Technologies/VisualEffectGraph-Samples</b></a><br><sub>Visual Effect Graph - Samples Project</sub></td>
 <td align="right"><b>2,152</b></td>
-<td align="right">434</td>
+<td align="right">435</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"><b>Unity-Technologies/com.unity.multiplayer.samples.coop</b></a><br><sub>A small-scale cooperative game sample built on the new, Unity networking framework to teach developers about creating a…</sub></td>
-<td align="right"><b>2,013</b></td>
-<td align="right">607</td>
+<td align="right"><b>2,016</b></td>
+<td align="right">608</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/TKJElectronics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKJElectronics/KalmanFilter"><b>TKJElectronics/KalmanFilter</b></a><br><sub>This is a Kalman filter used to calculate the angle, rate and bias from from the input of an accelerometer/magnetometer…</sub></td>
 <td align="right"><b>1,953</b></td>
-<td align="right">737</td>
+<td align="right">736</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -663,20 +663,20 @@
 <td align="right">92</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
 <td align="right"><b>1,933</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/maragudk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maragudk/gomponents"><b>maragudk/gomponents</b></a><br><sub>HTML components in pure Go.</sub></td>
-<td align="right"><b>1,933</b></td>
-<td align="right">63</td>
+<td align="right"><b>1,932</b></td>
+<td align="right">64</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
-<td align="right"><b>1,914</b></td>
+<td align="right"><b>1,916</b></td>
 <td align="right">84</td>
 <td>D</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/pixop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixop/video-compare"><b>pixop/video-compare</b></a><br><sub>Split-screen video comparison tool using FFmpeg and SDL2</sub></td>
-<td align="right"><b>1,849</b></td>
+<td align="right"><b>1,851</b></td>
 <td align="right">80</td>
 <td>C++</td>
 </tr>

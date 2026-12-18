@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 488</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/bootOS"><b>nanochess/bootOS</b></a><br><sub>bootOS is a monolithic operating system in 512 bytes of x86 machine code.</sub></td>
-<td align="right"><b>2,174</b></td>
+<td align="right"><b>2,176</b></td>
 <td align="right">121</td>
 <td>Assembly</td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
-<td align="right"><b>2,118</b></td>
+<td align="right"><b>2,119</b></td>
 <td align="right">265</td>
 <td>Python</td>
 </tr>

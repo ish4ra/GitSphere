@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 424</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -977,7 +977,7 @@
 | 335 | [Edwin Changwe](https://github.com/mwakabela) <sub>&#64;mwakabela</sub> | **9** | 20 | <sub>Lusaka, Zambia</sub> |
 | 336 | [Chibwe Chungu Musendeka](https://github.com/Chibs5) <sub>&#64;Chibs5</sub> | **9** | 19 | <sub>Lusaka, Lusaka, Zambia.</sub> |
 | 337 | [John Soneka](https://github.com/johnSoneka) <sub>&#64;johnSoneka</sub> | **9** | 18 | <sub>lusaka, Zambia</sub> |
-| 338 | [MWANZA MISHECK](https://github.com/mwanzamishcoolunpassed-boop) <sub>&#64;mwanzamishcoolunpassed-boop</sub> | **9** | 16 | <sub>Lusaka , Zambia</sub> |
+| 338 | [MWANZA MISHECK](https://github.com/mwanzamishcoolunpassed-boop) <sub>&#64;mwanzamishcoolunpassed-boop</sub> | **9** | 17 | <sub>Lusaka , Zambia</sub> |
 | 339 | [Ruel Mumba](https://github.com/reuelrmx) <sub>&#64;reuelrmx</sub> | **9** | 13 | <sub>Lusaka Zambia</sub> |
 | 340 | [The&#95;Low&#95;Level&#95;Guy&#95;&#91;0x00&#93;](https://github.com/rwx-700) <sub>&#64;rwx-700</sub> | **9** | 13 | <sub>Zambia, Southern Africa</sub> |
 | 341 | [Chiyembekezo](https://github.com/Chiyembekezo) <sub>&#64;Chiyembekezo</sub> | **9** | 10 | <sub>Lusaka Zambia</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"SY","name":"Syria","slug":"syria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":22,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":22,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":9,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPz62BQ","name":"Agentic-Design-Patterns","nameWithOwner":"evoiz/Agentic-Design-Patterns","url":"https://github.com/evoiz/Agentic-Design-Patterns","description":null,"stars":4266,"forks":657,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2025-09-21T07:22:50Z","pushedAt":"2026-07-24T14:23:04Z","archived":false,"owner":{"login":"evoiz","name":"Elias Al-bittar","type":"User","url":"https://github.com/evoiz","location":"Homs, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjE3NTA1MDg=","name":"mkv-muxing-batch-gui","nameWithOwner":"yaser01/mkv-muxing-batch-gui","url":"https://github.com/yaser01/mkv-muxing-batch-gui","description":"App to muxing videos with audios/subtitles with so many options!","stars":667,"forks":46,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2021-04-26T12:57:26Z","pushedAt":"2024-01-17T09:20:10Z","archived":false,"owner":{"login":"yaser01","name":"Yasser Milato","type":"User","url":"https://github.com/yaser01","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPo_8CQ","name":"postgres-extensions-pg_ttl","nameWithOwner":"ibrahimkarimeddin/postgres-extensions-pg_ttl","url":"https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl","description":"ttl index","stars":24,"forks":3,"primaryLanguage":"PLpgSQL","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-09-03T08:54:42Z","pushedAt":"2026-03-21T10:23:38Z","archived":false,"owner":{"login":"ibrahimkarimeddin","name":"ibrahim karimeddin","type":"User","url":"https://github.com/ibrahimkarimeddin","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":100,"id":"R_kgDOGhWzJA","name":"obsidian-quran-vault","nameWithOwner":"AmmarCodes/obsidian-quran-vault","url":"https://github.com/AmmarCodes/obsidian-quran-vault","description":"Obsidian Quran vault","stars":22,"forks":5,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2021-12-12T18:52:39Z","pushedAt":"2024-06-25T09:46:46Z","archived":true,"owner":{"login":"AmmarCodes","name":"Ammar Alakkad","type":"User","url":"https://github.com/AmmarCodes","location":"Damascus, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "f1b97c8ef43210e9",
-"updatedAt": "2026-12-18T22:24:55.880Z",
+"contentHash": "e6f54ca3abc69f3b",
+"updatedAt": "2026-12-18T23:06:51.963Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-18T22:24:55.880Z"
+"generatedAt": "2026-12-18T23:06:51.963Z"
 }

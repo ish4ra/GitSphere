@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:d24ede8c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Türkiye","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:04.976Z","stats":{"splits":27,"leaves":26,"pages":91}},
+"active": {"term":"Türkiye","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:04.976Z","stats":{"splits":27,"leaves":26,"pages":97}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":118,"pages":91,"accounts":3449},
+"stats": {"requests":124,"pages":97,"accounts":3749},
 "updatedAt": "2026-12-10T18:18:04.976Z"
 }

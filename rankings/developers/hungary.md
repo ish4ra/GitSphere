@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/icza"><img src="https://avatars.githubusercontent.com/u/4719406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icza"><b>András Belicza</b></a><br><sub>&#64;icza</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">49</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/molnarg"><img src="https://avatars.githubusercontent.com/u/894421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molnarg"><b>Gábor Molnár</b></a><br><sub>&#64;molnarg</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">61</td>
-<td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/DaWe35"><img src="https://avatars.githubusercontent.com/u/10603822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaWe35"><b>DaWe</b></a><br><sub>&#64;DaWe35</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">119</td>
 <td><sub>Veszprém, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/molnarg"><img src="https://avatars.githubusercontent.com/u/894421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molnarg"><b>Gábor Molnár</b></a><br><sub>&#64;molnarg</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">61</td>
+<td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 467</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 469</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -96,13 +96,13 @@
 <td align="right">11</td>
 <td><img src="https://github.com/mrackwitz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrackwitz/MRProgress"><b>mrackwitz/MRProgress</b></a><br><sub>Collection of iOS drop-in components to visualize progress</sub></td>
 <td align="right"><b>2,521</b></td>
-<td align="right">295</td>
+<td align="right">294</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,424</b></td>
+<td align="right"><b>2,425</b></td>
 <td align="right">169</td>
 <td>Go</td>
 </tr>

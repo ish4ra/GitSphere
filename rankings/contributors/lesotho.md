@@ -566,6 +566,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/LehlohonoloMoketa"><img src="https://avatars.githubusercontent.com/u/120141010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LehlohonoloMoketa"><b>Lehlohonolo Moketa</b></a><br><sub>&#64;LehlohonoloMoketa · 1 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/qhashomosito41-dotcom"><img src="https://avatars.githubusercontent.com/u/273297963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qhashomosito41-dotcom"><b>Mosito Qhasho</b></a><br><sub>&#64;qhashomosito41-dotcom · 0 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">28</td>
@@ -574,19 +583,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/MAKARA-UI"><img src="https://avatars.githubusercontent.com/u/181342501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAKARA-UI"><b>MAKARA MATOOANE</b></a><br><sub>&#64;MAKARA-UI · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/LehlohonoloMoketa"><img src="https://avatars.githubusercontent.com/u/120141010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LehlohonoloMoketa"><b>Lehlohonolo Moketa</b></a><br><sub>&#64;LehlohonoloMoketa · 1 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

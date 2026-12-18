@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 381</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -1335,25 +1335,25 @@
 | 685 | [Khatanbold Munkhtur](https://github.com/KrowKuro) <sub>&#64;KrowKuro</sub> | **1** | 10 | <sub>Mongolia</sub> |
 | 686 | [Tushigt](https://github.com/Madvellony) <sub>&#64;Madvellony</sub> | **1** | 10 | <sub>Mongolia</sub> |
 | 687 | [Jon Nall](https://github.com/Monpolymet) <sub>&#64;Monpolymet</sub> | **1** | 10 | <sub>Mongolia</sub> |
-| 688 | [temka1218](https://github.com/temka1218) <sub>&#64;temka1218</sub> | **1** | 10 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 689 | [Velithria](https://github.com/Velithria) <sub>&#64;Velithria</sub> | **1** | 10 | <sub>Mongolia</sub> |
-| 690 | [Tsend Altankhuyag](https://github.com/altanom) <sub>&#64;altanom</sub> | **1** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 691 | [UbuntuErka](https://github.com/erdenebold) <sub>&#64;erdenebold</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 692 | [GanaTuka](https://github.com/GanaTuka) <sub>&#64;GanaTuka</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 693 | [munkhbat1](https://github.com/munkhbat1) <sub>&#64;munkhbat1</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 694 | [Nyam](https://github.com/nyamjantsan) <sub>&#64;nyamjantsan</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 695 | [NexNide](https://github.com/temvvlen1211) <sub>&#64;temvvlen1211</sub> | **1** | 9 | <sub>Mongolia/Ulaanbaator</sub> |
-| 696 | [Toby](https://github.com/tobeyortaku) <sub>&#64;tobeyortaku</sub> | **1** | 9 | <sub>Mongolia</sub> |
-| 697 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **1** | 9 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 698 | [Baagii](https://github.com/Baagiich) <sub>&#64;Baagiich</sub> | **1** | 8 | <sub>Ulaanbaatar Mongolia</sub> |
-| 699 | [Babi](https://github.com/BatbilegP) <sub>&#64;BatbilegP</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 700 | [Khatanbold Batzorig](https://github.com/BKhatnaa) <sub>&#64;BKhatnaa</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 701 | [Enkhtuvshin](https://github.com/Enkhtuvshin1) <sub>&#64;Enkhtuvshin1</sub> | **1** | 8 | <sub>Mongolia</sub> |
-| 702 | [Margad](https://github.com/Margadbt) <sub>&#64;Margadbt</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 703 | [miigaa80112519](https://github.com/miigaa80112519) <sub>&#64;miigaa80112519</sub> | **1** | 8 | <sub>ulaanbaatar mongolia</sub> |
-| 704 | [Namuun Bt](https://github.com/naomi-gitx) <sub>&#64;naomi-gitx</sub> | **1** | 8 | <sub>Mongolia</sub> |
-| 705 | [Qogambek](https://github.com/qgmbek) <sub>&#64;qgmbek</sub> | **1** | 8 | <sub>Bayan-Ölgii</sub> |
-| 706 | [Gantugs](https://github.com/Skytenn) <sub>&#64;Skytenn</sub> | **1** | 8 | <sub>Ulaanbaatar mongolia</sub> |
+| 688 | [Gantugs](https://github.com/Skytenn) <sub>&#64;Skytenn</sub> | **1** | 10 | <sub>Ulaanbaatar mongolia</sub> |
+| 689 | [temka1218](https://github.com/temka1218) <sub>&#64;temka1218</sub> | **1** | 10 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 690 | [Velithria](https://github.com/Velithria) <sub>&#64;Velithria</sub> | **1** | 10 | <sub>Mongolia</sub> |
+| 691 | [Tsend Altankhuyag](https://github.com/altanom) <sub>&#64;altanom</sub> | **1** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 692 | [UbuntuErka](https://github.com/erdenebold) <sub>&#64;erdenebold</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 693 | [GanaTuka](https://github.com/GanaTuka) <sub>&#64;GanaTuka</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 694 | [munkhbat1](https://github.com/munkhbat1) <sub>&#64;munkhbat1</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 695 | [Nyam](https://github.com/nyamjantsan) <sub>&#64;nyamjantsan</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 696 | [NexNide](https://github.com/temvvlen1211) <sub>&#64;temvvlen1211</sub> | **1** | 9 | <sub>Mongolia/Ulaanbaator</sub> |
+| 697 | [Toby](https://github.com/tobeyortaku) <sub>&#64;tobeyortaku</sub> | **1** | 9 | <sub>Mongolia</sub> |
+| 698 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **1** | 9 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 699 | [Baagii](https://github.com/Baagiich) <sub>&#64;Baagiich</sub> | **1** | 8 | <sub>Ulaanbaatar Mongolia</sub> |
+| 700 | [Babi](https://github.com/BatbilegP) <sub>&#64;BatbilegP</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 701 | [Khatanbold Batzorig](https://github.com/BKhatnaa) <sub>&#64;BKhatnaa</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 702 | [Enkhtuvshin](https://github.com/Enkhtuvshin1) <sub>&#64;Enkhtuvshin1</sub> | **1** | 8 | <sub>Mongolia</sub> |
+| 703 | [Margad](https://github.com/Margadbt) <sub>&#64;Margadbt</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 704 | [miigaa80112519](https://github.com/miigaa80112519) <sub>&#64;miigaa80112519</sub> | **1** | 8 | <sub>ulaanbaatar mongolia</sub> |
+| 705 | [Namuun Bt](https://github.com/naomi-gitx) <sub>&#64;naomi-gitx</sub> | **1** | 8 | <sub>Mongolia</sub> |
+| 706 | [Qogambek](https://github.com/qgmbek) <sub>&#64;qgmbek</sub> | **1** | 8 | <sub>Bayan-Ölgii</sub> |
 | 707 | [tsomone](https://github.com/tsomone) <sub>&#64;tsomone</sub> | **1** | 8 | <sub>Mongolia</sub> |
 | 708 | [Tuguldur Govikhuu](https://github.com/Tugu-san) <sub>&#64;Tugu-san</sub> | **1** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 709 | [Anjyc](https://github.com/anjyc) <sub>&#64;anjyc</sub> | **1** | 7 | <sub>Mongolia</sub> |

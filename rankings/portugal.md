@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 511</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 517</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/brunnolou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brunnolou/react-morph"><b>brunnolou/react-morph</b></a><br><sub>Morphing Ui transitions made simple</sub></td>
 <td align="right"><b>2,548</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -340,21 +340,21 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
-<td align="right"><b>2,489</b></td>
+<td align="right"><b>2,490</b></td>
 <td align="right">110</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,462</b></td>
-<td align="right">165</td>
+<td align="right"><b>2,465</b></td>
+<td align="right">167</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/swiper"><b>abo-abo/swiper</b></a><br><sub>Ivy - a generic completion frontend for Emacs, Swiper - isearch with an overview, and more. Oh, man!</sub></td>
-<td align="right"><b>2,438</b></td>
+<td align="right"><b>2,437</b></td>
 <td align="right">332</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
 <td align="right"><b>2,366</b></td>
-<td align="right">1,720</td>
+<td align="right">1,719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/tentone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tentone/nunuStudio"><b>tentone/nunuStudio</b></a><br><sub>Web powered cross-platform 3D, WebXR game engine.</sub></td>
-<td align="right"><b>2,244</b></td>
+<td align="right"><b>2,245</b></td>
 <td align="right">344</td>
 <td>JavaScript</td>
 </tr>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,142</b></td>
-<td align="right">401</td>
+<td align="right"><b>2,155</b></td>
+<td align="right">409</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -445,23 +445,23 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/start-here"><b>dwyl/start-here</b></a><br><sub>:bulb: A Quick-start Guide for People who want to dwyl :heart: :white&#95;check&#95;mark:</sub></td>
-<td align="right"><b>1,853</b></td>
+<td align="right"><b>1,852</b></td>
 <td align="right">110</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
+<td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
 <td align="right"><b>1,827</b></td>
-<td align="right">94</td>
-<td>Go</td>
+<td align="right">225</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
-<td align="right"><b>1,819</b></td>
-<td align="right">220</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
+<td align="right"><b>1,827</b></td>
+<td align="right">95</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -472,37 +472,37 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
+<td align="right"><b>1,807</b></td>
+<td align="right">300</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/dhanishgajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhanishgajjar/vscode-icons"><b>dhanishgajjar/vscode-icons</b></a><br><sub>Custom Visual Studio Code Icons</sub></td>
 <td align="right"><b>1,807</b></td>
 <td align="right">128</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
-<td align="right"><b>1,806</b></td>
-<td align="right">300</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/python-week-2022"><b>rochacbruno/python-week-2022</b></a><br><sub>Template Para a Python Week 2002 - 25 a 29 de Abril na LINUXTips</sub></td>
 <td align="right"><b>1,788</b></td>
-<td align="right">1,106</td>
+<td align="right">1,105</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
-<td align="right"><b>1,759</b></td>
-<td align="right">298</td>
+<td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
+<td align="right"><b>1,763</b></td>
+<td align="right">451</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,754</b></td>
-<td align="right">448</td>
+<td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
+<td align="right"><b>1,759</b></td>
+<td align="right">298</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/UVtools"><b>sn4k3/UVtools</b></a><br><sub>MSLA/DLP, file analysis, calibration, repair, conversion and manipulation</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">147</td>
 <td>C#</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/NetSonar"><b>sn4k3/NetSonar</b></a><br><sub>Network pings and other utilities</sub></td>
-<td align="right"><b>1,666</b></td>
+<td align="right"><b>1,665</b></td>
 <td align="right">159</td>
 <td>C#</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 74k | #1 <a href="https://github.com/jonasschmedtmann/complete-javascript-course">jonasschmedtmann/complete-javascript-co…</a> |
 | No language detected | 10 | ████ | 31k | #4 <a href="https://github.com/mxssl/sre-interview-prep-guide">mxssl/sre-interview-prep-guide</a> |
-| TypeScript | 10 | ████ | 22k | #27 <a href="https://github.com/alixaxel/chrome-aws-lambda">alixaxel/chrome-aws-lambda</a> |
+| TypeScript | 10 | ████ | 23k | #27 <a href="https://github.com/alixaxel/chrome-aws-lambda">alixaxel/chrome-aws-lambda</a> |
 | Python | 9 | ███▋ | 30k | #3 <a href="https://github.com/dwyl/english-words">dwyl/english-words</a> |
 | HTML | 8 | ███▎ | 27k | #7 <a href="https://github.com/vasturiano/3d-force-graph">vasturiano/3d-force-graph</a> |
 | PHP | 6 | ██▍ | 30k | #2 <a href="https://github.com/filp/whoops">filp/whoops</a> |

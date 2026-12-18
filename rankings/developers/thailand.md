@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 503</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -838,13 +838,13 @@
 | 204 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
 | 205 | [Vaz](https://github.com/vazw) <sub>&#64;vazw</sub> | **133** | 87 | <sub>Northern, Thailand</sub> |
 | 206 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **131** | 34 | <sub>Bangkok, Thailand</sub> |
-| 207 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
-| 208 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **130** | 188 | <sub>Thailand</sub> |
-| 209 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **130** | 173 | <sub>Bangkok, Thailand</sub> |
-| 210 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
-| 211 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **130** | 66 | <sub>Pathum Thani, Thailand</sub> |
-| 212 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
-| 213 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **130** | 4 | <sub>bangkok</sub> |
+| 207 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **131** | 4 | <sub>bangkok</sub> |
+| 208 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
+| 209 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **130** | 188 | <sub>Thailand</sub> |
+| 210 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **130** | 173 | <sub>Bangkok, Thailand</sub> |
+| 211 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
+| 212 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **130** | 66 | <sub>Pathum Thani, Thailand</sub> |
+| 213 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
 | 214 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **129** | 230 | <sub>Thailand</sub> |
 | 215 | [Supanut Apikulvanich](https://github.com/zugarzeeker) <sub>&#64;zugarzeeker</sub> | **129** | 177 | <sub>Thailand</sub> |
 | 216 | [Hazuki Onohara](https://github.com/Hazuki-san) <sub>&#64;Hazuki-san</sub> | **129** | 110 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,031 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,067 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

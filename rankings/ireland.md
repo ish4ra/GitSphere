@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 522</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,13 +327,13 @@
 <td align="right">44</td>
 <td><img src="https://github.com/mrdavidlaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrdavidlaing/javascript-koans"><b>mrdavidlaing/javascript-koans</b></a><br><sub>Koans to learn Javascript</sub></td>
 <td align="right"><b>2,414</b></td>
-<td align="right">3,457</td>
+<td align="right">3,456</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
-<td align="right"><b>2,401</b></td>
+<td align="right"><b>2,402</b></td>
 <td align="right">531</td>
 <td>C</td>
 </tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
-<td align="right"><b>2,304</b></td>
-<td align="right">359</td>
+<td align="right"><b>2,306</b></td>
+<td align="right">360</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -382,35 +382,35 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,240</b></td>
 <td align="right">118</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
-<td align="right"><b>2,176</b></td>
+<td align="right"><b>2,178</b></td>
 <td align="right">125</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microdot"><b>miguelgrinberg/microdot</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/microdot</sub></td>
-<td align="right"><b>2,160</b></td>
+<td align="right"><b>2,159</b></td>
 <td align="right">155</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,146</b></td>
+<td align="right"><b>2,150</b></td>
 <td align="right">121</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/nsomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsomar/OAStackView"><b>nsomar/OAStackView</b></a><br><sub>Porting UIStackView to iOS 7+</sub></td>
-<td align="right"><b>2,119</b></td>
+<td align="right"><b>2,118</b></td>
 <td align="right">183</td>
 <td>Objective-C</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mjs"><b>cesanta/mjs</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
-<td align="right"><b>2,073</b></td>
+<td align="right"><b>2,074</b></td>
 <td align="right">187</td>
 <td>C</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/elk"><b>cesanta/elk</b></a><br><sub>A low footprint JavaScript engine for embedded systems</sub></td>
-<td align="right"><b>1,906</b></td>
+<td align="right"><b>1,907</b></td>
 <td align="right">99</td>
 <td>C</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
-<td align="right"><b>1,857</b></td>
+<td align="right"><b>1,859</b></td>
 <td align="right">1,093</td>
 <td>HTML</td>
 </tr>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/12Knocksinna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12Knocksinna/Office365itpros"><b>12Knocksinna/Office365itpros</b></a><br><sub>PowerShell examples for articles published on https://office365itpros.com and https://practical365.com. See https://o36…</sub></td>
 <td align="right"><b>1,817</b></td>
-<td align="right">672</td>
+<td align="right">671</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/vechain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechain/vechain-dapp-kit"><b>vechain/vechain-dapp-kit</b></a><br><sub>An SDK for vechain dApp development</sub></td>
-<td align="right"><b>1,712</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/luizgrp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luizgrp/SectionedRecyclerViewAdapter"><b>luizgrp/SectionedRecyclerViewAdapter</b></a> <sub>archived</sub><br><sub>An Adapter that allows a RecyclerView to be split into Sections with headers and/or footers. Each Section can have its…</sub></td>
 <td align="right"><b>1,675</b></td>
-<td align="right">373</td>
+<td align="right">372</td>
 <td>Java</td>
 </tr>
 <tr>

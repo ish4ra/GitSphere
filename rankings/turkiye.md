@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 456</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 462</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -418,13 +418,13 @@
 <td align="right">57</td>
 <td><img src="https://github.com/gkngkc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gkngkc/UnityStandaloneFileBrowser"><b>gkngkc/UnityStandaloneFileBrowser</b></a><br><sub>A native file browser for unity standalone platforms</sub></td>
 <td align="right"><b>2,457</b></td>
-<td align="right">366</td>
+<td align="right">365</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/ReaLTaiizor"><b>Taiizor/ReaLTaiizor</b></a><br><sub>ReaLTaiizor is a .NET WinForms control library that offers a wide range of components and is user-friendly and design-f…</sub></td>
-<td align="right"><b>2,445</b></td>
+<td align="right"><b>2,446</b></td>
 <td align="right">361</td>
 <td>C#</td>
 </tr>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/deeplearningturkiye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deeplearningturkiye/turkce-yapay-zeka-kaynaklari"><b>deeplearningturkiye/turkce-yapay-zeka-kaynaklari</b></a><br><sub>Türkiye&#39;de yapılan derin öğrenme (deep learning) ve makine öğrenmesi (machine learning) çalışmalarının derlendiği sayfa.</sub></td>
-<td align="right"><b>2,433</b></td>
-<td align="right">441</td>
+<td align="right"><b>2,432</b></td>
+<td align="right">440</td>
 <td>—</td>
 </tr>
 <tr>
@@ -459,15 +459,15 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Tasshack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tasshack/dreame-vacuum"><b>Tasshack/dreame-vacuum</b></a><br><sub>Home Assistant integration for Dreame robot vacuums with map support</sub></td>
-<td align="right"><b>2,378</b></td>
-<td align="right">346</td>
+<td align="right"><b>2,379</b></td>
+<td align="right">348</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/agmmnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agmmnn/tauri-ui"><b>agmmnn/tauri-ui</b></a><br><sub>🦀 Tauri + shadcn/ui desktop app scaffolder with desktop-ready defaults and optional batteries. Supports: Vite, Next.js…</sub></td>
 <td align="right"><b>2,367</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -500,30 +500,30 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/gokayfem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokayfem/glsl-studies"><b>gokayfem/glsl-studies</b></a><br><sub>1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atm…</sub></td>
-<td align="right"><b>2,171</b></td>
-<td align="right">229</td>
-<td>GLSL</td>
+<td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/sleepytoken"><b>erkamyaman/sleepytoken</b></a><br><sub>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</sub></td>
+<td align="right"><b>2,216</b></td>
+<td align="right">216</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/gokayfem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokayfem/glsl-studies"><b>gokayfem/glsl-studies</b></a><br><sub>1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atm…</sub></td>
+<td align="right"><b>2,201</b></td>
+<td align="right">232</td>
+<td>GLSL</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/ozgrozer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozgrozer/ai-renamer"><b>ozgrozer/ai-renamer</b></a><br><sub>A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their c…</sub></td>
 <td align="right"><b>2,142</b></td>
 <td align="right">146</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/sleepytoken"><b>erkamyaman/sleepytoken</b></a><br><sub>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</sub></td>
-<td align="right"><b>2,119</b></td>
-<td align="right">208</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/fatih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatih/vim-go-tutorial"><b>fatih/vim-go-tutorial</b></a> <sub>archived</sub><br><sub>Tutorial for vim-go</sub></td>
 <td align="right"><b>2,085</b></td>
-<td align="right">178</td>
+<td align="right">177</td>
 <td>Vim Script</td>
 </tr>
 <tr>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Kopuz-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kopuz-org/kopuz"><b>Kopuz-org/kopuz</b></a><br><sub>Your next music player</sub></td>
-<td align="right"><b>2,052</b></td>
+<td align="right"><b>2,055</b></td>
 <td align="right">125</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/helallao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helallao/perplexity-ai"><b>helallao/perplexity-ai</b></a><br><sub>Unofficial API Wrapper for Perplexity.ai + Account Generator with Web Interface</sub></td>
-<td align="right"><b>2,035</b></td>
+<td align="right"><b>2,038</b></td>
 <td align="right">352</td>
 <td>Python</td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/mustafamuratcoskun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustafamuratcoskun/Sifirdan-Ileri-Seviyeye-Python-Programlama"><b>mustafamuratcoskun/Sifirdan-Ileri-Seviyeye-Python-Programlama</b></a><br><sub>Udemy üzerindeki Python kurslarında kullanılan materyaller</sub></td>
 <td align="right"><b>1,986</b></td>
-<td align="right">752</td>
+<td align="right">751</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -606,14 +606,14 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/kadirnar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirnar/whisper-plus"><b>kadirnar/whisper-plus</b></a><br><sub>WhisperPlus: Faster, Smarter, and More Capable 🚀</sub></td>
-<td align="right"><b>1,945</b></td>
+<td align="right"><b>1,944</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/GoogleRecaptchaBypass"><b>sarperavci/GoogleRecaptchaBypass</b></a><br><sub>Solve Google reCAPTCHA in less than 5 seconds! 🚀</sub></td>
-<td align="right"><b>1,917</b></td>
+<td align="right"><b>1,918</b></td>
 <td align="right">292</td>
 <td>Python</td>
 </tr>
@@ -656,14 +656,14 @@
 <td align="right">91</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenBrew"><b>reisxd/TizenBrew</b></a><br><sub>A way to experience modded websites and you can install newer apps without fighting with Tizen Studio</sub></td>
 <td align="right"><b>1,799</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Milad-Akarie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Milad-Akarie/auto_route_library"><b>Milad-Akarie/auto&#95;route&#95;library</b></a><br><sub>Flutter route generator</sub></td>
 <td align="right"><b>1,760</b></td>
-<td align="right">480</td>
+<td align="right">481</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/Sucrose"><b>Taiizor/Sucrose</b></a><br><sub>Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.</sub></td>
-<td align="right"><b>1,666</b></td>
+<td align="right"><b>1,667</b></td>
 <td align="right">81</td>
 <td>C#</td>
 </tr>
@@ -752,7 +752,7 @@
 | CSS | 1 | ▍ | 8.3k | #14 <a href="https://github.com/primefaces/primereact">primefaces/primereact</a> |
 | Swift | 1 | ▍ | 4.6k | #30 <a href="https://github.com/f/textream">f/textream</a> |
 | Ruby | 1 | ▍ | 4.5k | #31 <a href="https://github.com/seyhunak/twitter-bootstrap-rails">seyhunak/twitter-bootstrap-rails</a> |
-| GLSL | 1 | ▍ | 2.2k | #69 <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> |
+| GLSL | 1 | ▍ | 2.2k | #70 <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> |
 | Dart | 1 | ▍ | 1.8k | #92 <a href="https://github.com/Milad-Akarie/auto_route_library">Milad-Akarie/auto&#95;route&#95;library</a> |
 
 </details>

@@ -6,9 +6,9 @@
 "terms": {"count":109,"fingerprint":"109:4770c0ea"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Argentina","kind":"users","queue":[{"metric":[15,16],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[12,14],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:26.276Z","stats":{"splits":29,"leaves":27,"pages":130}},
+"active": {"term":"Argentina","kind":"users","queue":[{"metric":[14,14],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[12,13],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:26.276Z","stats":{"splits":30,"leaves":28,"pages":135}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":159,"pages":130,"accounts":5461},
+"stats": {"requests":165,"pages":135,"accounts":5692},
 "updatedAt": "2026-11-22T10:48:26.276Z"
 }

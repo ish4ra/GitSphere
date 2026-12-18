@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 455</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 460</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/semanser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semanser/codel"><b>semanser/codel</b></a><br><sub>✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor.</sub></td>
-<td align="right"><b>2,476</b></td>
+<td align="right"><b>2,477</b></td>
 <td align="right">200</td>
 <td>TypeScript</td>
 </tr>
@@ -606,8 +606,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/simplify-js"><b>mourner/simplify-js</b></a><br><sub>High-performance JavaScript polyline simplification library</sub></td>
-<td align="right"><b>2,386</b></td>
-<td align="right">210</td>
+<td align="right"><b>2,387</b></td>
+<td align="right">211</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/ukrbublik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ukrbublik/react-awesome-query-builder"><b>ukrbublik/react-awesome-query-builder</b></a><br><sub>User-friendly query builder for React</sub></td>
 <td align="right"><b>2,271</b></td>
-<td align="right">532</td>
+<td align="right">531</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
+<td align="right"><b>2,246</b></td>
+<td align="right">142</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/dedoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedoc/scramble"><b>dedoc/scramble</b></a><br><sub>Modern Laravel OpenAPI (Swagger) documentation generator. No PHPDoc annotations required.</sub></td>
 <td align="right"><b>2,238</b></td>
 <td align="right">225</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/vshymanskyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshymanskyy/TinyGSM"><b>vshymanskyy/TinyGSM</b></a><br><sub>A small Arduino library for GSM modules, that just works</sub></td>
 <td align="right"><b>2,234</b></td>
 <td align="right">794</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
-<td align="right"><b>2,223</b></td>
-<td align="right">139</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
-<td align="right"><b>2,195</b></td>
+<td align="right"><b>2,196</b></td>
 <td align="right">287</td>
 <td>Swift</td>
 </tr>
@@ -746,7 +746,7 @@
 | C | 1 | ▌ | 5.2k | #28 <a href="https://github.com/foobnix/LibreraReader">foobnix/LibreraReader</a> |
 | Objective-C | 1 | ▌ | 3.7k | #48 <a href="https://github.com/Yalantis/FoldingTabBar.iOS">Yalantis/FoldingTabBar.iOS</a> |
 | Rust | 1 | ▌ | 2.8k | #68 <a href="https://github.com/RazrFalcon/cargo-bloat">RazrFalcon/cargo-bloat</a> |
-| PHP | 1 | ▌ | 2.2k | #89 <a href="https://github.com/dedoc/scramble">dedoc/scramble</a> |
+| PHP | 1 | ▌ | 2.2k | #90 <a href="https://github.com/dedoc/scramble">dedoc/scramble</a> |
 | Ruby | 1 | ▌ | 2.2k | #92 <a href="https://github.com/galetahub/ckeditor">galetahub/ckeditor</a> |
 
 </details>
