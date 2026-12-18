@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 517</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 200</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 517</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 206</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,14 +732,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Klim Kostiuk](https://github.com/malbiruk) <sub>&#64;malbiruk</sub> | **64** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 102 | [Levan Katsadze](https://github.com/leodevbro) <sub>&#64;leodevbro</sub> | **61** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 103 | [Sᴛѧʀʟɪɴɢ](https://github.com/Max-Starling) <sub>&#64;Max-Starling</sub> | **61** | 0 | <sub>Georgia, Tbilisi</sub> |
+| 101 | [Klim Kostiuk](https://github.com/malbiruk) <sub>&#64;malbiruk</sub> | **64** | 35 | <sub>Tbilisi, Georgia</sub> |
+| 102 | [Levan Katsadze](https://github.com/leodevbro) <sub>&#64;leodevbro</sub> | **61** | 39 | <sub>Tbilisi, Georgia</sub> |
+| 103 | [Sᴛѧʀʟɪɴɢ](https://github.com/Max-Starling) <sub>&#64;Max-Starling</sub> | **61** | 15 | <sub>Georgia, Tbilisi</sub> |
 | 104 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **60** | 56 | <sub>Tbilisi</sub> |
-| 105 | [Max Barinov](https://github.com/mbarinov) <sub>&#64;mbarinov</sub> | **58** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 106 | [Sviatoslav Bulbakha](https://github.com/ssbb) <sub>&#64;ssbb</sub> | **57** | 0 | <sub>Batumi, Georgia</sub> |
+| 105 | [Max Barinov](https://github.com/mbarinov) <sub>&#64;mbarinov</sub> | **58** | 34 | <sub>Tbilisi, Georgia</sub> |
+| 106 | [Sviatoslav Bulbakha](https://github.com/ssbb) <sub>&#64;ssbb</sub> | **57** | 117 | <sub>Batumi, Georgia</sub> |
 | 107 | [Aslan Dukaev](https://github.com/dukaev) <sub>&#64;dukaev</sub> | **56** | 30 | <sub>Tbilisi, Georgia</sub> |
-| 108 | [Dmitry Gritsenko](https://github.com/evtn) <sub>&#64;evtn</sub> | **55** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 108 | [Dmitry Gritsenko](https://github.com/evtn) <sub>&#64;evtn</sub> | **55** | 34 | <sub>Tbilisi, Georgia</sub> |
 | 109 | [Giorgi Kavrelishvili](https://github.com/grkek) <sub>&#64;grkek</sub> | **55** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 110 | [Pavel Dubrovsky](https://github.com/pozitronik) <sub>&#64;pozitronik</sub> | **55** | 0 | <sub>Tbilisi</sub> |
 | 111 | [Saba Pochkhua](https://github.com/CSenshi) <sub>&#64;CSenshi</sub> | **53** | 0 | <sub>Tbilisi, Georgia</sub> |

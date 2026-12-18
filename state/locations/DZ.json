@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Algeria","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:28.921Z","stats":{"splits":27,"leaves":26,"pages":99}},
+"active": {"term":"Algeria","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:28.921Z","stats":{"splits":27,"leaves":26,"pages":100}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":99,"accounts":3880},
+"stats": {"requests":127,"pages":100,"accounts":3930},
 "updatedAt": "2026-11-22T22:03:28.920Z"
 }

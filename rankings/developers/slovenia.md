@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 330</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 333</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -866,7 +866,7 @@
 | 232 | [DooHyun Kim](https://github.com/hyun7586) <sub>&#64;hyun7586</sub> | **33** | 10 | <sub>Ljubljana, Slovenia 🇸🇮</sub> |
 | 233 | [Rodoljub Petrović](https://github.com/rodp) <sub>&#64;rodp</sub> | **33** | 8 | <sub>Ljubljana, Slovenia</sub> |
 | 234 | [Blaž Oražem](https://github.com/BlazOrazem) <sub>&#64;BlazOrazem</sub> | **32** | 42 | <sub>Slovenia</sub> |
-| 235 | [Astrit Zeqiri](https://github.com/astritzeqiri) <sub>&#64;astritzeqiri</sub> | **32** | 40 | <sub>Slovenia</sub> |
+| 235 | [Astrit Zeqiri](https://github.com/astritzeqiri) <sub>&#64;astritzeqiri</sub> | **32** | 41 | <sub>Slovenia</sub> |
 | 236 | [Jure Jurij Grom](https://github.com/Jurij15) <sub>&#64;Jurij15</sub> | **32** | 37 | <sub>Slovenia</sub> |
 | 237 | [Anze](https://github.com/LegationPro) <sub>&#64;LegationPro</sub> | **32** | 29 | <sub>Slovenia</sub> |
 | 238 | [David Hožič](https://github.com/davidhozic) <sub>&#64;davidhozic</sub> | **32** | 28 | <sub>Slovenia</sub> |

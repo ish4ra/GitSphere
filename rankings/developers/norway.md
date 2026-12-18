@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jonhoo"><img src="https://avatars.githubusercontent.com/u/176295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhoo"><b>Jon Gjengset</b></a><br><sub>&#64;jonhoo</sub></td>
-<td align="right"><b>14,114</b></td>
+<td align="right"><b>14,116</b></td>
 <td align="right">270</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/inconvergent"><img src="https://avatars.githubusercontent.com/u/404858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inconvergent"><b>ncnvrgnt</b></a><br><sub>&#64;inconvergent</sub></td>
-<td align="right"><b>4,542</b></td>
+<td align="right"><b>4,541</b></td>
 <td align="right">61</td>
 <td><sub>norway</sub></td>
 </tr>
@@ -1057,7 +1057,7 @@
 | 415 | [Marek Magdziak](https://github.com/mkmarek) <sub>&#64;mkmarek</sub> | **103** | 29 | <sub>Oslo, Norway</sub> |
 | 416 | [Amund Tveit](https://github.com/atveit) <sub>&#64;atveit</sub> | **102** | 172 | <sub>Trondheim, Norway</sub> |
 | 417 | [Trond Hindenes](https://github.com/trondhindenes) <sub>&#64;trondhindenes</sub> | **102** | 152 | <sub>Norway</sub> |
-| 418 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **102** | 148 | <sub>Sandefjord, Norway</sub> |
+| 418 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **102** | 149 | <sub>Sandefjord, Norway</sub> |
 | 419 | [Sigurd Gartmann](https://github.com/sigurdga) <sub>&#64;sigurdga</sub> | **102** | 53 | <sub>Trondheim, Norway</sub> |
 | 420 | [Kristoffer Vassbø](https://github.com/vassbo) <sub>&#64;vassbo</sub> | **102** | 27 | <sub>Lyefjell / Norway</sub> |
 | 421 | [Ole-André](https://github.com/rodlie) <sub>&#64;rodlie</sub> | **101** | 104 | <sub>Norway</sub> |

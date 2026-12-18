@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -809,7 +809,7 @@
 | 175 | [Nana Kwadwo](https://github.com/bxffour) <sub>&#64;bxffour</sub> | **90** | 38 | <sub>Accra, Ghana</sub> |
 | 176 | [Shadrack Darku](https://github.com/shaddydevops) <sub>&#64;shaddydevops</sub> | **89** | 138 | <sub>Ghana, Accra</sub> |
 | 177 | [Joseph Nii Lante Lamptey](https://github.com/niiwade) <sub>&#64;niiwade</sub> | **88** | 178 | <sub>Accra - Ghana</sub> |
-| 178 | [Konadu Akwasi Akuoko](https://github.com/Konadu-Akwasi-Akuoko) <sub>&#64;Konadu-Akwasi-Akuoko</sub> | **87** | 88 | <sub>Ghana</sub> |
+| 178 | [Konadu Akwasi Akuoko](https://github.com/Konadu-Akwasi-Akuoko) <sub>&#64;Konadu-Akwasi-Akuoko</sub> | **87** | 89 | <sub>Ghana</sub> |
 | 179 | [John Kpordje](https://github.com/Outkarm) <sub>&#64;Outkarm</sub> | **87** | 73 | <sub>Accra, Ghana</sub> |
 | 180 | [Nicholas Ayim Yaw Yirenkyi (NAYY)](https://github.com/Nicholas-Ayim) <sub>&#64;Nicholas-Ayim</sub> | **87** | 32 | <sub>GHANA</sub> |
 | 181 | [Wonder Kwaku Susuassey](https://github.com/Marvrog) <sub>&#64;Marvrog</sub> | **87** | 9 | <sub>Ghana</sub> |

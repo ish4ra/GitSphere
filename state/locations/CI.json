@@ -6,9 +6,9 @@
 "terms": {"count":151,"fingerprint":"151:6c72033d"},
 "termIndex": 18,
 "specIndex": 0,
-"active": {"term":"Abidjan","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:45:30.582Z","stats":{"splits":1}},
+"active": {"term":"Abidjan","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:45:30.582Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":120,"pages":95,"accounts":1885},
+"stats": {"requests":126,"pages":98,"accounts":1885},
 "updatedAt": "2026-12-17T20:45:30.582Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 364</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense</sub></td>
-<td align="right"><b>3,906</b></td>
+<td align="right"><b>3,907</b></td>
 <td align="right">364</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -690,29 +690,29 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/Param-Harrison"><img src="https://avatars.githubusercontent.com/u/2607519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Param-Harrison"><b>Paramanantham Harrison</b></a><br><sub>&#64;Param-Harrison</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">992</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/zbalkan"><img src="https://avatars.githubusercontent.com/u/39981909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbalkan"><b>Zafer Balkan</b></a><br><sub>&#64;zbalkan</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">161</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/nikhilmufc7"><img src="https://avatars.githubusercontent.com/u/20841184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikhilmufc7"><b>Nikhil Singh</b></a><br><sub>&#64;nikhilmufc7</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">96</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/mortenpi"><img src="https://avatars.githubusercontent.com/u/147757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortenpi"><b>Morten Piibeleht</b></a><br><sub>&#64;mortenpi</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">172</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/zbalkan"><img src="https://avatars.githubusercontent.com/u/39981909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbalkan"><b>Zafer Balkan</b></a><br><sub>&#64;zbalkan</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">161</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>

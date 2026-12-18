@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 374</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/SamBelkacem"><img src="https://avatars.githubusercontent.com/u/33413333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamBelkacem"><b>Sami Belkacem</b></a><br><sub>&#64;SamBelkacem</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">8</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
@@ -995,20 +995,20 @@
 | 353 | [Mohammed-Said Belaid](https://github.com/msbelaid) <sub>&#64;msbelaid</sub> | **52** | 6 | <sub>Oran, Algeria</sub> |
 | 354 | [Tarek Berkane](https://github.com/tarek-berkane) <sub>&#64;tarek-berkane</sub> | **51** | 64 | <sub>Algeria</sub> |
 | 355 | [Reda Bouchaala](https://github.com/breda) <sub>&#64;breda</sub> | **51** | 52 | <sub>Algiers, Algeria</sub> |
-| 356 | [Fathi Abdelmalek](https://github.com/fathiabdelmalek) <sub>&#64;fathiabdelmalek</sub> | **51** | 52 | <sub>Algeria</sub> |
-| 357 | [Riad Hallouch](https://github.com/GaziRiad) <sub>&#64;GaziRiad</sub> | **51** | 52 | <sub>Algeria</sub> |
-| 358 | [Abadli Badreddine](https://github.com/Abadli-Badro) <sub>&#64;Abadli-Badro</sub> | **51** | 49 | <sub>Algeria</sub> |
-| 359 | [Mr.UNIX](https://github.com/mrunix00) <sub>&#64;mrunix00</sub> | **51** | 46 | <sub>Algeria</sub> |
-| 360 | [Ayad seghiri](https://github.com/ayadseghairi) <sub>&#64;ayadseghairi</sub> | **51** | 39 | <sub>khenchela ,Algeria</sub> |
-| 361 | [Ilyes GUERAOUI](https://github.com/migueraoui) <sub>&#64;migueraoui</sub> | **51** | 36 | <sub>Algeria</sub> |
-| 362 | [RAHMANI AbdElKader Seif El Islem](https://github.com/RAHAMNIabdelkaderseifelislem) <sub>&#64;RAHAMNIabdelkaderseifelislem</sub> | **51** | 34 | <sub>Saida,Algeria</sub> |
-| 363 | [Imed Boumalek](https://github.com/imedboumalek) <sub>&#64;imedboumalek</sub> | **51** | 30 | <sub>Annaba, Algeria</sub> |
-| 364 | [Ahlam ✨](https://github.com/Ahlamghribi) <sub>&#64;Ahlamghribi</sub> | **51** | 25 | <sub>Algeria</sub> |
-| 365 | [Benrandja Akram](https://github.com/benrandja-akram) <sub>&#64;benrandja-akram</sub> | **51** | 15 | <sub>Algeria</sub> |
-| 366 | [Khalil Nouar](https://github.com/khalilnouar87) <sub>&#64;khalilnouar87</sub> | **51** | 13 | <sub>Algeria</sub> |
-| 367 | [souhaib](https://github.com/souhaib-benbouzid) <sub>&#64;souhaib-benbouzid</sub> | **51** | 11 | <sub>Algeria, Algiers</sub> |
-| 368 | [Nourelhouda Boutemine](https://github.com/nrxv0) <sub>&#64;nrxv0</sub> | **51** | 8 | <sub>Algeria-Jijel</sub> |
-| 369 | [Ahmed Bouzenada](https://github.com/ahmedbouzenada) <sub>&#64;ahmedbouzenada</sub> | **51** | 2 | <sub>Constantine, Algeria</sub> |
+| 356 | [Riad Hallouch](https://github.com/GaziRiad) <sub>&#64;GaziRiad</sub> | **51** | 52 | <sub>Algeria</sub> |
+| 357 | [Abadli Badreddine](https://github.com/Abadli-Badro) <sub>&#64;Abadli-Badro</sub> | **51** | 49 | <sub>Algeria</sub> |
+| 358 | [Mr.UNIX](https://github.com/mrunix00) <sub>&#64;mrunix00</sub> | **51** | 46 | <sub>Algeria</sub> |
+| 359 | [Ayad seghiri](https://github.com/ayadseghairi) <sub>&#64;ayadseghairi</sub> | **51** | 39 | <sub>khenchela ,Algeria</sub> |
+| 360 | [Ilyes GUERAOUI](https://github.com/migueraoui) <sub>&#64;migueraoui</sub> | **51** | 36 | <sub>Algeria</sub> |
+| 361 | [RAHMANI AbdElKader Seif El Islem](https://github.com/RAHAMNIabdelkaderseifelislem) <sub>&#64;RAHAMNIabdelkaderseifelislem</sub> | **51** | 34 | <sub>Saida,Algeria</sub> |
+| 362 | [Imed Boumalek](https://github.com/imedboumalek) <sub>&#64;imedboumalek</sub> | **51** | 30 | <sub>Annaba, Algeria</sub> |
+| 363 | [Ahlam ✨](https://github.com/Ahlamghribi) <sub>&#64;Ahlamghribi</sub> | **51** | 25 | <sub>Algeria</sub> |
+| 364 | [Benrandja Akram](https://github.com/benrandja-akram) <sub>&#64;benrandja-akram</sub> | **51** | 15 | <sub>Algeria</sub> |
+| 365 | [Khalil Nouar](https://github.com/khalilnouar87) <sub>&#64;khalilnouar87</sub> | **51** | 13 | <sub>Algeria</sub> |
+| 366 | [souhaib](https://github.com/souhaib-benbouzid) <sub>&#64;souhaib-benbouzid</sub> | **51** | 11 | <sub>Algeria, Algiers</sub> |
+| 367 | [Nourelhouda Boutemine](https://github.com/nrxv0) <sub>&#64;nrxv0</sub> | **51** | 8 | <sub>Algeria-Jijel</sub> |
+| 368 | [Ahmed Bouzenada](https://github.com/ahmedbouzenada) <sub>&#64;ahmedbouzenada</sub> | **51** | 2 | <sub>Constantine, Algeria</sub> |
+| 369 | [Fathi Abdelmalek](https://github.com/fathiabdelmalek) <sub>&#64;fathiabdelmalek</sub> | **50** | 52 | <sub>Algeria</sub> |
 | 370 | [cherchali mohamed walid](https://github.com/walidozich) <sub>&#64;walidozich</sub> | **50** | 36 | <sub>Algeria</sub> |
 | 371 | [Chouaib Djerdi](https://github.com/Chouaib-Djerdi) <sub>&#64;Chouaib-Djerdi</sub> | **50** | 32 | <sub>Setif,Algeria</sub> |
 | 372 | [Meriem FERRAH](https://github.com/FERRAHmeriem) <sub>&#64;FERRAHmeriem</sub> | **50** | 24 | <sub>Alger, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,863 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,869 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

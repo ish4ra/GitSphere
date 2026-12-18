@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 173</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 436</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 175</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>175</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–173
+### Ranks 101–175
 
 <details>
-<summary><b>Ranks 101–173</b></summary>
+<summary><b>Ranks 101–175</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1004,9 +1004,11 @@
 | 168 | [Julien](https://github.com/Julien-TechOps) <sub>&#64;Julien-TechOps</sub> | **1** | 0 | 0 | 0 | 0 |
 | 169 | [Julien ETHEVE](https://github.com/mfnrun-orus) <sub>&#64;mfnrun-orus</sub> | **1** | 0 | 0 | 0 | 0 |
 | 170 | [Matthieu GURAK](https://github.com/mgurak) <sub>&#64;mgurak</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Mika974](https://github.com/Mika97400) <sub>&#64;Mika97400</sub> | **1** | 0 | 0 | 0 | 1 |
+| 172 | [Damien N](https://github.com/nativeldamien47-glitch) <sub>&#64;nativeldamien47-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1070,7 +1072,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 395 of 436 discovered developers (41 awaiting measurement).
+- **Measured:** 400 of 436 discovered developers (36 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

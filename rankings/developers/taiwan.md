@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 353</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;282k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;282k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TW.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088</sub></td>
-<td align="right"><b>4,642</b></td>
+<td align="right"><b>4,641</b></td>
 <td align="right">870</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/kwea123"><img src="https://avatars.githubusercontent.com/u/11364490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwea123"><b>AI葵</b></a><br><sub>&#64;kwea123</sub></td>
-<td align="right"><b>2,460</b></td>
+<td align="right"><b>2,458</b></td>
 <td align="right">59</td>
 <td><sub>Taipei</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/ButTaiwan"><img src="https://avatars.githubusercontent.com/u/5418570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ButTaiwan"><b>But Ko</b></a><br><sub>&#64;ButTaiwan</sub></td>
-<td align="right"><b>940</b></td>
+<td align="right"><b>941</b></td>
 <td align="right">24</td>
 <td><sub>Taipei</sub></td>
 </tr>
@@ -1331,12 +1331,12 @@
 | 681 | [FuYaoDe](https://github.com/FuYaoDe) <sub>&#64;FuYaoDe</sub> | **101** | 91 | <sub>Taiwan</sub> |
 | 682 | [Richie](https://github.com/whitedogg13) <sub>&#64;whitedogg13</sub> | **101** | 51 | <sub>Taiwan</sub> |
 | 683 | [Mosil](https://github.com/mosil) <sub>&#64;mosil</sub> | **101** | 39 | <sub>Taipei, Taiwan</sub> |
-| 684 | [chiu](https://github.com/mingchiuli) <sub>&#64;mingchiuli</sub> | **101** | 11 | <sub>Republic of China</sub> |
-| 685 | [kang chih lun](https://github.com/kangchihlun) <sub>&#64;kangchihlun</sub> | **100** | 111 | <sub>Taiwan</sub> |
-| 686 | [Dino Wang](https://github.com/dinowang) <sub>&#64;dinowang</sub> | **100** | 95 | <sub>Taipei, Taiwan</sub> |
-| 687 | [rStar](https://github.com/L1247) <sub>&#64;L1247</sub> | **100** | 84 | <sub>Taichung,Taiwan</sub> |
-| 688 | [Wolf Yuan](https://github.com/wolf-yuan-6115) <sub>&#64;wolf-yuan-6115</sub> | **100** | 72 | <sub>Taiwan</sub> |
-| 689 | [Chih-Mao Chen](https://github.com/PkmX) <sub>&#64;PkmX</sub> | **100** | 36 | <sub>Taipei, Taiwan</sub> |
+| 684 | [kang chih lun](https://github.com/kangchihlun) <sub>&#64;kangchihlun</sub> | **100** | 111 | <sub>Taiwan</sub> |
+| 685 | [Dino Wang](https://github.com/dinowang) <sub>&#64;dinowang</sub> | **100** | 95 | <sub>Taipei, Taiwan</sub> |
+| 686 | [rStar](https://github.com/L1247) <sub>&#64;L1247</sub> | **100** | 84 | <sub>Taichung,Taiwan</sub> |
+| 687 | [Wolf Yuan](https://github.com/wolf-yuan-6115) <sub>&#64;wolf-yuan-6115</sub> | **100** | 72 | <sub>Taiwan</sub> |
+| 688 | [Chih-Mao Chen](https://github.com/PkmX) <sub>&#64;PkmX</sub> | **100** | 36 | <sub>Taipei, Taiwan</sub> |
+| 689 | [chiu](https://github.com/mingchiuli) <sub>&#64;mingchiuli</sub> | **100** | 11 | <sub>Republic of China</sub> |
 | 690 | [GPT01](https://github.com/ChatGPT3a01) <sub>&#64;ChatGPT3a01</sub> | **99** | 91 | <sub>Taiwan</sub> |
 | 691 | [旋風之音 GoneTone](https://github.com/GoneTone) <sub>&#64;GoneTone</sub> | **99** | 88 | <sub>Kaohsiung, Taiwan</sub> |
 | 692 | [Kewang](https://github.com/kewang) <sub>&#64;kewang</sub> | **99** | 81 | <sub>Taiwan</sub> |

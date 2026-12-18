@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,638</b></td>
+<td align="right"><b>3,637</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -778,8 +778,8 @@
 | 144 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **103** | 13 | <sub>Tunisia</sub> |
 | 145 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
 | 146 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **102** | 19 | <sub>Tunisia</sub> |
-| 147 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 509 | <sub>Tunisia</sub> |
-| 148 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 15 | <sub>Tunisia</sub> |
+| 147 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 510 | <sub>Tunisia</sub> |
+| 148 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
 | 149 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
 | 150 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **100** | 43 | <sub>Tunisia</sub> |
 | 151 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |

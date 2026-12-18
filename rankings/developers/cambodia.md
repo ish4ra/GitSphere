@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 359</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><img src="https://avatars.githubusercontent.com/u/234181718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><b>Phath Sopheakmeangkuol</b></a><br><sub>&#64;phathsopheakmeangkuol2007-netizen</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">19</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -1033,8 +1033,8 @@
 | 391 | [Haysan](https://github.com/Haysansan) <sub>&#64;Haysansan</sub> | **11** | 73 | <sub>Cambodia</sub> |
 | 392 | [ButSeavThong](https://github.com/ButSeavThong) <sub>&#64;ButSeavThong</sub> | **11** | 69 | <sub>Cambodia</sub> |
 | 393 | [Rotana NOB](https://github.com/Rotananob) <sub>&#64;Rotananob</sub> | **11** | 59 | <sub>Cambodia</sub> |
-| 394 | [TANG Vannyou](https://github.com/TVYDev) <sub>&#64;TVYDev</sub> | **11** | 56 | <sub>Cambodia</sub> |
-| 395 | [im4tta](https://github.com/im4tta) <sub>&#64;im4tta</sub> | **11** | 55 | <sub>Cambodia</sub> |
+| 394 | [im4tta](https://github.com/im4tta) <sub>&#64;im4tta</sub> | **11** | 56 | <sub>Cambodia</sub> |
+| 395 | [TANG Vannyou](https://github.com/TVYDev) <sub>&#64;TVYDev</sub> | **11** | 56 | <sub>Cambodia</sub> |
 | 396 | [Lay Nath](https://github.com/LayNath242) <sub>&#64;LayNath242</sub> | **11** | 55 | <sub>Koh Kong, Cambodia</sub> |
 | 397 | [Ruined](https://github.com/SunchhayK) <sub>&#64;SunchhayK</sub> | **11** | 52 | <sub>Phnom Penh, Cambodia</sub> |
 | 398 | [Soklong HIM](https://github.com/himsoklong) <sub>&#64;himsoklong</sub> | **11** | 51 | <sub>Phnom Penh, Cambodia</sub> |

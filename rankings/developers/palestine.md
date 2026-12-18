@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 293</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 296</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1174,8 +1174,8 @@
 | 524 | [Mohammed Serhy](https://github.com/m0sirhy) <sub>&#64;m0sirhy</sub> | **14** | 52 | <sub>Gaza,Palestine</sub> |
 | 525 | [Sally Ibaid](https://github.com/sallyibaid19) <sub>&#64;sallyibaid19</sub> | **14** | 45 | <sub>Palestine,gaza</sub> |
 | 526 | [Salam Adel Quran](https://github.com/SE-SalamAQuran) <sub>&#64;SE-SalamAQuran</sub> | **14** | 45 | <sub>Palestine, Ramallah</sub> |
-| 527 | [Ibrahem Alward](https://github.com/Ibrahemherzallah) <sub>&#64;Ibrahemherzallah</sub> | **14** | 40 | <sub>Palestine-Jenin</sub> |
-| 528 | [OsssGhoul](https://github.com/Osama-Alghoul) <sub>&#64;Osama-Alghoul</sub> | **14** | 40 | <sub>Palestine</sub> |
+| 527 | [OsssGhoul](https://github.com/Osama-Alghoul) <sub>&#64;Osama-Alghoul</sub> | **14** | 42 | <sub>Palestine</sub> |
+| 528 | [Ibrahem Alward](https://github.com/Ibrahemherzallah) <sub>&#64;Ibrahemherzallah</sub> | **14** | 39 | <sub>Palestine-Jenin</sub> |
 | 529 | [Muhaimen Khatib](https://github.com/m5atib) <sub>&#64;m5atib</sub> | **14** | 38 | <sub>Palestine</sub> |
 | 530 | [Maria Abu Sammour](https://github.com/Maria-Samoor) <sub>&#64;Maria-Samoor</sub> | **14** | 34 | <sub>Palestine</sub> |
 | 531 | [Osama H. Hillis](https://github.com/OsamaHillis) <sub>&#64;OsamaHillis</sub> | **14** | 33 | <sub>Palestine</sub> |

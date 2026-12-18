@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">22</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/foocker"><img src="https://avatars.githubusercontent.com/u/21965361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foocker"><b>fq</b></a><br><sub>&#64;foocker</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">29</td>
+<td><sub>CD</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/IronOnet"><img src="https://avatars.githubusercontent.com/u/17996611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IronOnet"><b>Arnaud Wanet</b></a><br><sub>&#64;IronOnet</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">456</td>
 <td><sub>Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/foocker"><img src="https://avatars.githubusercontent.com/u/21965361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foocker"><b>fq</b></a><br><sub>&#64;foocker</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">29</td>
-<td><sub>CD</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/joekabusako-dot"><img src="https://avatars.githubusercontent.com/u/264938801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joekabusako-dot"><b>Joe Kabusako Iviti</b></a><br><sub>&#64;joekabusako-dot</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">7</td>
-<td><sub>DR Congo 🇨🇩</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/Balick"><img src="https://avatars.githubusercontent.com/u/68236786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Balick"><b>Théo Balick</b></a><br><sub>&#64;Balick</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">16</td>
 <td><sub>Haut-katanga lubumbashi</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/joekabusako-dot"><img src="https://avatars.githubusercontent.com/u/264938801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joekabusako-dot"><b>Joe Kabusako Iviti</b></a><br><sub>&#64;joekabusako-dot</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">7</td>
+<td><sub>DR Congo 🇨🇩</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Schandroid243"><img src="https://avatars.githubusercontent.com/u/68709058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Schandroid243"><b>Chadrack Ngunza</b></a><br><sub>&#64;Schandroid243</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">7</td>
-<td><sub>Kinshasa, DR Congo (UTC+1)</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/EMMADEKO10"><img src="https://avatars.githubusercontent.com/u/135969392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EMMADEKO10"><b>Emmanuel&#95;Deko&#95;W</b></a><br><sub>&#64;EMMADEKO10</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">26</td>
 <td><sub>Kinshasa, DR. Congo</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/Schandroid243"><img src="https://avatars.githubusercontent.com/u/68709058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Schandroid243"><b>Chadrack Ngunza</b></a><br><sub>&#64;Schandroid243</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">8</td>
+<td><sub>Kinshasa, DR Congo (UTC+1)</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Ernesto-IntControl"><img src="https://avatars.githubusercontent.com/u/170678341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ernesto-IntControl"><b>ernesto lavigueur</b></a><br><sub>&#64;Ernesto-IntControl</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">7</td>
-<td><sub>Kolwezi, Republique Democratique du congo</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/ItVal"><img src="https://avatars.githubusercontent.com/u/48090294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItVal"><b>Valentin Nasibu</b></a><br><sub>&#64;ItVal</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">52</td>
 <td><sub>Goma, DR Congo</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/IrAlfred"><img src="https://avatars.githubusercontent.com/u/44422833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrAlfred"><b>Alfred Syatsukwa</b></a><br><sub>&#64;IrAlfred</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">49</td>
+<td><sub>Butembo, DRC</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **19** | 49 | <sub>Butembo, DRC</sub> |
-| 102 | [Victoire Mupikano](https://github.com/victoiremupikano) <sub>&#64;victoiremupikano</sub> | **19** | 36 | <sub>Butembo, DRC</sub> |
-| 103 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **19** | 27 | <sub>DRC, Bukavu</sub> |
-| 104 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
-| 105 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
+| 101 | [Victoire Mupikano](https://github.com/victoiremupikano) <sub>&#64;victoiremupikano</sub> | **19** | 36 | <sub>Butembo, DRC</sub> |
+| 102 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **19** | 27 | <sub>DRC, Bukavu</sub> |
+| 103 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
+| 104 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
+| 105 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
 | 106 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
 | 107 | [Alphonse Kazadi](https://github.com/alphonsekazadi) <sub>&#64;alphonsekazadi</sub> | **18** | 44 | <sub>Mbujimayi , DRC</sub> |
 | 108 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |

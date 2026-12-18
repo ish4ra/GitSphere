@@ -117,28 +117,28 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/kembe699"><img src="https://avatars.githubusercontent.com/u/99461838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kembe699"><b>Levi Mark Kembe</b></a><br><sub>&#64;kembe699 · 3 followers</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">490</td>
+<td align="right"><b>497</b></td>
+<td align="right">492</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/admindau"><img src="https://avatars.githubusercontent.com/u/232372263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admindau"><b>Savvy Rilla Technologies</b></a><br><sub>&#64;admindau · 0 followers</sub></td>
-<td align="right"><b>478</b></td>
-<td align="right">475</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/WANI12"><img src="https://avatars.githubusercontent.com/u/26743344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WANI12"><b>wani geoffrey</b></a><br><sub>&#64;WANI12 · 11 followers</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">309</td>
 <td align="right">153</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/admindau"><img src="https://avatars.githubusercontent.com/u/232372263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admindau"><b>Savvy Rilla Technologies</b></a><br><sub>&#64;admindau · 0 followers</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">384</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -233,19 +233,19 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/NebuTNBMiner"><img src="https://avatars.githubusercontent.com/u/261852673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebuTNBMiner"><b>NebuTNBMiner</b></a><br><sub>&#64;NebuTNBMiner · 0 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">108</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Jur815"><img src="https://avatars.githubusercontent.com/u/74957399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jur815"><b>Peter Jur</b></a><br><sub>&#64;Jur815 · 0 followers</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">100</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Jur815"><img src="https://avatars.githubusercontent.com/u/74957399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jur815"><b>Peter Jur</b></a><br><sub>&#64;Jur815 · 0 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">100</td>
-<td align="right">7</td>
+<td><a href="https://github.com/NebuTNBMiner"><img src="https://avatars.githubusercontent.com/u/261852673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebuTNBMiner"><b>NebuTNBMiner</b></a><br><sub>&#64;NebuTNBMiner · 0 followers</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">104</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -332,18 +332,18 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com · 1 followers</sub></td>
+<td><a href="https://github.com/Tutgatluak-bol"><img src="https://avatars.githubusercontent.com/u/242669909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tutgatluak-bol"><b>Tut Gatluak-bol</b></a><br><sub>&#64;Tutgatluak-bol · 0 followers</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">46</td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Tutgatluak-bol"><img src="https://avatars.githubusercontent.com/u/242669909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tutgatluak-bol"><b>Tut Gatluak-bol</b></a><br><sub>&#64;Tutgatluak-bol · 0 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">48</td>
+<td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com · 1 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1021,12 +1021,12 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,665** | #4 |
 | 🥈 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #9 |
-| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **153** | #13 |
+| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **153** | #12 |
 | 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
 | 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #34 |
 | 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #3 |
-| 8 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #25 |
+| 8 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #24 |
 | 9 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #27 |
 | 10 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **5** | #2 |
 
@@ -1040,7 +1040,7 @@
 | 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **9** | #4 |
 | 🥈 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #7 |
-| 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **1** | #13 |
+| 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **1** | #12 |
 | 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #34 |
 | 6 | [Riak Isaac](https://github.com/riakizo) <sub>&#64;riakizo</sub> | **1** | #100 |
 | 7 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #127 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 214</sub> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟡 444</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 214</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2 · 32 followers</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">108</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/ceifeirocv"><img src="https://avatars.githubusercontent.com/u/20646833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceifeirocv"><b>Jair Almeida Oliveira</b></a><br><sub>&#64;ceifeirocv · 3 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">107</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2 · 29 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">106</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -431,24 +431,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Jota935"><img src="https://avatars.githubusercontent.com/u/147872543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jota935"><b>Jota935</b></a><br><sub>&#64;Jota935 · 0 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">65</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe · 11 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">70</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/Leoxznn"><img src="https://avatars.githubusercontent.com/u/153086721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leoxznn"><b>Leonardo</b></a><br><sub>&#64;Leoxznn · 3 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">68</td>
@@ -457,11 +439,29 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">47</td>
+<td><a href="https://github.com/Jota935"><img src="https://avatars.githubusercontent.com/u/147872543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jota935"><b>Jota935</b></a><br><sub>&#64;Jota935 · 0 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">62</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/MarcoFortes"><img src="https://avatars.githubusercontent.com/u/138716483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoFortes"><b>MarcoFortes</b></a><br><sub>&#64;MarcoFortes · 5 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">78</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe · 11 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">67</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1111,10 +1111,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 443 of 443 discovered developers (0 awaiting measurement).
+- **Measured:** 444 of 444 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 57 of 120 in round 1.
+- **Location discovery:** term 60 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

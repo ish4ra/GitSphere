@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 366</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile</sub></td>
-<td align="right"><b>3,459</b></td>
+<td align="right"><b>3,458</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Makitey"><img src="https://avatars.githubusercontent.com/u/125828184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makitey"><b>Makda Abraham</b></a><br><sub>&#64;Makitey</sub></td>
-<td align="right"><b>2,846</b></td>
+<td align="right"><b>2,847</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -1573,7 +1573,7 @@
 | 915 | [Gebreigziabher M. Ab](https://github.com/gebreigziabher) <sub>&#64;gebreigziabher</sub> | **19** | 23 | <sub>Assosa, Ethiopia</sub> |
 | 916 | [Samuel Endale](https://github.com/samienda) <sub>&#64;samienda</sub> | **19** | 23 | <sub>Ethiopia</sub> |
 | 917 | [Misganaw Mekashaw](https://github.com/BirthMark21) <sub>&#64;BirthMark21</sub> | **19** | 22 | <sub>Addis Ababa, Ethiopia</sub> |
-| 918 | [Khalid Shikur](https://github.com/KhalidShikur) <sub>&#64;KhalidShikur</sub> | **19** | 22 | <sub>Bahirdar, Ethiopia</sub> |
+| 918 | [Khalid Shikur](https://github.com/KhalidShikur) <sub>&#64;KhalidShikur</sub> | **19** | 22 | <sub>Addis Ababa, Ethiopia</sub> |
 | 919 | [Mihiretu Tigistu](https://github.com/zeru0916) <sub>&#64;zeru0916</sub> | **19** | 20 | <sub>Addis Ababa,Ethiopia</sub> |
 | 920 | [Tewodros Nibret Adal](https://github.com/tezena) <sub>&#64;tezena</sub> | **19** | 19 | <sub>Addis Abeba , Ethiopia</sub> |
 | 921 | [Burka Muhammed Hussien](https://github.com/Burkakoo) <sub>&#64;Burkakoo</sub> | **19** | 16 | <sub>Ethiopia</sub> |
@@ -1662,11 +1662,11 @@
 ## 📍 By city
 
 <details>
-<summary><b>Top 14 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 13 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Addis Ababa | 489 | ████████ | #1 <a href="https://github.com/Ambesawi">&#64;Ambesawi</a> |
+| Addis Ababa | 490 | ████████ | #1 <a href="https://github.com/Ambesawi">&#64;Ambesawi</a> |
 | Addis Abeba | 23 | ▍ | #45 <a href="https://github.com/SamAsEnd">&#64;SamAsEnd</a> |
 | Adama | 18 | ▎ | #68 <a href="https://github.com/noble-ch">&#64;noble-ch</a> |
 | Bahir Dar | 12 | ▎ | #106 <a href="https://github.com/jenberu">&#64;jenberu</a> |
@@ -1679,7 +1679,6 @@
 | Dessie | 3 | ▏ | #143 <a href="https://github.com/TemesgenMeles">&#64;TemesgenMeles</a> |
 | Debre Birhan | 3 | ▏ | #175 <a href="https://github.com/Leta-Kasahun">&#64;Leta-Kasahun</a> |
 | Adama Ethiopia | 3 | ▏ | #423 <a href="https://github.com/MubarakAd">&#64;MubarakAd</a> |
-| bahirdar | 3 | ▏ | #706 <a href="https://github.com/Yoni1221">&#64;Yoni1221</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

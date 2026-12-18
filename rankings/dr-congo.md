@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 339</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 345</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,184 +542,184 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/Mardo-k12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mardo-k12/Orienta_Projet"><b>Mardo-k12/Orienta&#95;Projet</b></a><br><sub>Orienta est une plateforme de guide accademique pour les nouveaux etudiant</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/Mardo-k12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mardo-k12/Scolaris-"><b>Mardo-k12/Scolaris-</b></a><br><sub>Scolaris : plateforme éducative d&#39;Espoir Compagnie, digitalise la gestion scolaire, les événements, les réseaux sociaux…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/Bienfait-ijambo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bienfait-ijambo/uber-clone"><b>Bienfait-ijambo/uber-clone</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ljoboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ljoboy/puzzle"><b>ljoboy/puzzle</b></a><br><sub>One more pazzle game using javascript</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/congodevelopersclub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/congodevelopersclub/opendata"><b>congodevelopersclub/opendata</b></a><br><sub>Congo Open data</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Mahi2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahi2/email-bombing"><b>Mahi2/email-bombing</b></a><br><sub>Ce script python permet de bombarder une adresse e-mail des mails.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Balick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Balick/kb-restaurant"><b>Balick/kb-restaurant</b></a><br><sub>Demonstrate the use of react+tailwind by creating a recipe presentation page.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Victoire243.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Victoire243/flet_mobile_preview"><b>Victoire243/flet&#95;mobile&#95;preview</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/GedeonTS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GedeonTS/Artficial-intelligence-forum"><b>GedeonTS/Artficial-intelligence-forum</b></a><br><sub>This is a responsive website that navigates from the home page to the about page, following mobile first rule.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/guillainbisimwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillainbisimwa/Worl-Music-Festival"><b>guillainbisimwa/Worl-Music-Festival</b></a><br><sub>This Project is based on an online website for a conference. I have followed the given design of the website CC Global…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/iambenkis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iambenkis/Global-summit-GMIS-"><b>iambenkis/Global-summit-GMIS-</b></a><br><sub>Website of the Global Manufacture and Industry Summit I build as my final capstone of the HTML and CSS course.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/katendeglory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katendeglory/svelte-with-tailwind"><b>katendeglory/svelte-with-tailwind</b></a><br><sub>How to use Svelte.js with tailwindCSS</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/AndrixNg1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrixNg1/cercle-scientifique-"><b>AndrixNg1/cercle-scientifique-</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/AndrixNg1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrixNg1/Loopback-Load-Tester"><b>AndrixNg1/Loopback-Load-Tester</b></a><br><sub>Loopback Load Tester is a small localhost-only load testing tool. It sends bounded high-volume GET traffic to another A…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/chrinoreEsambu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrinoreEsambu/chrinoreEsambu"><b>chrinoreEsambu/chrinoreEsambu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/GedeonTS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GedeonTS/Awesome-books"><b>GedeonTS/Awesome-books</b></a><br><sub>An app that records a list of books and allow users to add/remove books from a list.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/GedeonTS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GedeonTS/GedeonTS"><b>GedeonTS/GedeonTS</b></a><br><sub>A file that contains information about my work, capabilities and realizations</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/GedeonTS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GedeonTS/Leaderboard_App"><b>GedeonTS/Leaderboard&#95;App</b></a><br><sub>A website that displays scores submitted by different players. It also allows you to submit your score. All data is pre…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/geniruphin-junior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geniruphin-junior/statistics-in-python"><b>geniruphin-junior/statistics-in-python</b></a><br><sub>ce depot renferme un notebook de mon apprentissage des stats en python avec pandas,numpy,skrlearn,statistics...</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/GloireIrenge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GloireIrenge/Irenge_currency_convertor_ALC"><b>GloireIrenge/Irenge&#95;currency&#95;convertor&#95;ALC</b></a><br><sub>Web app for currency conversion built in JavaScript</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/guillainbisimwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillainbisimwa/AppleClone"><b>guillainbisimwa/AppleClone</b></a><br><sub>This is the 4th Microverse project on using background and gradient. It&#39;s an Apple website clone.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Jeanbulambo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeanbulambo/Todolist"><b>Jeanbulambo/Todolist</b></a><br><sub>The to-do list is a tool that helps to organize your day. It simply lists the things that you need to do and allows you…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/kalemadaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalemadaniel/Demo_Java_Mysql_Picture"><b>kalemadaniel/Demo&#95;Java&#95;Mysql&#95;Picture</b></a><br><sub>Dans ce mini projet nous allons découvrir comment insérer et récupérer une image à partir d’une table de base de donnée…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/kalemadaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalemadaniel/Demo-dashboard-java"><b>kalemadaniel/Demo-dashboard-java</b></a><br><sub>Comme nous le savons bien, le tableau de bord est un outil de pilotage d&#39;une entreprise constitué de plusieurs indicate…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/kalemadaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalemadaniel/Demo-java-json-data-file"><b>kalemadaniel/Demo-java-json-data-file</b></a><br><sub>JSON (Java Script Object Notation) est un format d&#39;échange de données accessible mais la migration de la plus pars des…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Ndaboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ndaboom/stream-video"><b>Ndaboom/stream-video</b></a><br><sub>With this sample program i illustrate a video live stream using nodejs. Check out the code and do not hesitate to let m…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/alphonsekazadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphonsekazadi/Web_Dev_Learning"><b>alphonsekazadi/Web&#95;Dev&#95;Learning</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">10</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Savalone47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Savalone47/Qrcode"><b>Savalone47/Qrcode</b></a><br><sub>A QR Code is a 2-dimensional bar code. They&#39;re generally used to encode a URL so someone can just scan the code and vis…</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>15 languages</b> — led by JavaScript (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 199 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
-| No language detected | 13 | ██████▏ | 648 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
-| PHP | 11 | █████▏ | 253 | #7 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
-| CSS | 11 | █████▏ | 79 | #44 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
-| HTML | 9 | ████▎ | 58 | #54 <a href="https://github.com/valamandar/online-shop-sample">valamandar/online-shop-sample</a> |
-| Dart | 8 | ███▊ | 426 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
-| Python | 8 | ███▊ | 287 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
-| Java | 5 | ██▍ | 314 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
-| TypeScript | 4 | █▉ | 60 | #25 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
-| Vue | 3 | █▍ | 346 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
-| TeX | 3 | █▍ | 254 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
-| Shell | 3 | █▍ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
+| JavaScript | 16 | ████████ | 194 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
+| No language detected | 13 | ██████▌ | 648 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
+| PHP | 12 | ██████ | 260 | #7 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
+| CSS | 11 | █████▌ | 79 | #44 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
+| HTML | 9 | ████▌ | 60 | #54 <a href="https://github.com/valamandar/online-shop-sample">valamandar/online-shop-sample</a> |
+| Dart | 8 | ████ | 426 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
+| Python | 8 | ████ | 287 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
+| Java | 5 | ██▌ | 314 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
+| TypeScript | 4 | ██ | 60 | #25 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
+| Vue | 3 | █▌ | 346 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
+| TeX | 3 | █▌ | 254 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
+| Shell | 3 | █▌ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
 | Kotlin | 2 | █ | 134 | #12 <a href="https://github.com/yveskalume/gemini-chat">yveskalume/gemini-chat</a> |
 | Jupyter Notebook | 2 | █ | 13 | #60 <a href="https://github.com/bernard-ng/drc-election-2023">bernard-ng/drc-election-2023</a> |
 | C++ | 1 | ▌ | 22 | #27 <a href="https://github.com/ged-flod/google_gemini">ged-flod/google&#95;gemini</a> |
@@ -755,8 +755,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 108 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 28 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

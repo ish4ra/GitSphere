@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 301</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 305</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,422</b></td>
+<td align="right"><b>4,421</b></td>
 <td align="right">111</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -862,22 +862,22 @@
 | 228 | [Thant Ko Zaw](https://github.com/thantko20) <sub>&#64;thantko20</sub> | **24** | 101 | <sub>Yangon, Myanmar.</sub> |
 | 229 | [Htet Zarni](https://github.com/retardH) <sub>&#64;retardH</sub> | **24** | 49 | <sub>Yangon, Myanmar</sub> |
 | 230 | [Retro](https://github.com/retrouser955) <sub>&#64;retrouser955</sub> | **24** | 46 | <sub>Yangon, Myanmar</sub> |
-| 231 | [Hein Zin](https://github.com/heinzin) <sub>&#64;heinzin</sub> | **24** | 44 | <sub>Yangon,Burma(Myanmar)</sub> |
-| 232 | [Larry](https://github.com/LarryPinicola) <sub>&#64;LarryPinicola</sub> | **24** | 34 | <sub>Myanmar</sub> |
-| 233 | [Min Kaung Htet](https://github.com/kaunghtett) <sub>&#64;kaunghtett</sub> | **24** | 31 | <sub>Myanmar</sub> |
-| 234 | [Saw Ye Htet](https://github.com/BurmaJASON) <sub>&#64;BurmaJASON</sub> | **24** | 24 | <sub>Myanmar</sub> |
-| 235 | [Yell Min Naing](https://github.com/YellMinNaing-micro) <sub>&#64;YellMinNaing-micro</sub> | **24** | 22 | <sub>Yangon, Myanmar</sub> |
-| 236 | [Aung Mon](https://github.com/Amoz19) <sub>&#64;Amoz19</sub> | **24** | 18 | <sub>Mawlamyine, Myanmar</sub> |
-| 237 | [Kaung Htet Htun](https://github.com/kogyikaunghtet) <sub>&#64;kogyikaunghtet</sub> | **24** | 15 | <sub>Myanmar</sub> |
-| 238 | [Wai Yan Htun](https://github.com/waiyanhtun-edoc) <sub>&#64;waiyanhtun-edoc</sub> | **24** | 14 | <sub>Myanmar</sub> |
-| 239 | [wathon](https://github.com/Wathon) <sub>&#64;Wathon</sub> | **24** | 0 | <sub>Yangon</sub> |
-| 240 | [Thet Htoo San](https://github.com/taikkyithar) <sub>&#64;taikkyithar</sub> | **23** | 85 | <sub>Myanmar</sub> |
-| 241 | [Pyae Sone Khant](https://github.com/zeroboycoder) <sub>&#64;zeroboycoder</sub> | **23** | 79 | <sub>Myanmar</sub> |
-| 242 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **23** | 65 | <sub>Yangon/Myanmar</sub> |
-| 243 | [Swan Yee Tun](https://github.com/developedBySwan) <sub>&#64;developedBySwan</sub> | **23** | 56 | <sub>Yangon, Myanmar</sub> |
-| 244 | [Nay Myo Khant](https://github.com/Nmk78) <sub>&#64;Nmk78</sub> | **23** | 51 | <sub>Myeik/Myanmar(Burma)</sub> |
-| 245 | [Aung Thet Khaing](https://github.com/khaing17) <sub>&#64;khaing17</sub> | **23** | 49 | <sub>Yangon , Myanmar</sub> |
-| 246 | [Aung Aung Htet](https://github.com/aungaunghtet29) <sub>&#64;aungaunghtet29</sub> | **23** | 44 | <sub>Yangon, Myanmar</sub> |
+| 231 | [Aung Aung Htet](https://github.com/aungaunghtet29) <sub>&#64;aungaunghtet29</sub> | **24** | 44 | <sub>Yangon, Myanmar</sub> |
+| 232 | [Hein Zin](https://github.com/heinzin) <sub>&#64;heinzin</sub> | **24** | 44 | <sub>Yangon,Burma(Myanmar)</sub> |
+| 233 | [Larry](https://github.com/LarryPinicola) <sub>&#64;LarryPinicola</sub> | **24** | 34 | <sub>Myanmar</sub> |
+| 234 | [Min Kaung Htet](https://github.com/kaunghtett) <sub>&#64;kaunghtett</sub> | **24** | 31 | <sub>Myanmar</sub> |
+| 235 | [Saw Ye Htet](https://github.com/BurmaJASON) <sub>&#64;BurmaJASON</sub> | **24** | 24 | <sub>Myanmar</sub> |
+| 236 | [Yell Min Naing](https://github.com/YellMinNaing-micro) <sub>&#64;YellMinNaing-micro</sub> | **24** | 22 | <sub>Yangon, Myanmar</sub> |
+| 237 | [Aung Mon](https://github.com/Amoz19) <sub>&#64;Amoz19</sub> | **24** | 18 | <sub>Mawlamyine, Myanmar</sub> |
+| 238 | [Kaung Htet Htun](https://github.com/kogyikaunghtet) <sub>&#64;kogyikaunghtet</sub> | **24** | 15 | <sub>Myanmar</sub> |
+| 239 | [Wai Yan Htun](https://github.com/waiyanhtun-edoc) <sub>&#64;waiyanhtun-edoc</sub> | **24** | 14 | <sub>Myanmar</sub> |
+| 240 | [wathon](https://github.com/Wathon) <sub>&#64;Wathon</sub> | **24** | 0 | <sub>Yangon</sub> |
+| 241 | [Thet Htoo San](https://github.com/taikkyithar) <sub>&#64;taikkyithar</sub> | **23** | 85 | <sub>Myanmar</sub> |
+| 242 | [Pyae Sone Khant](https://github.com/zeroboycoder) <sub>&#64;zeroboycoder</sub> | **23** | 79 | <sub>Myanmar</sub> |
+| 243 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **23** | 65 | <sub>Yangon/Myanmar</sub> |
+| 244 | [Swan Yee Tun](https://github.com/developedBySwan) <sub>&#64;developedBySwan</sub> | **23** | 56 | <sub>Yangon, Myanmar</sub> |
+| 245 | [Nay Myo Khant](https://github.com/Nmk78) <sub>&#64;Nmk78</sub> | **23** | 51 | <sub>Myeik/Myanmar(Burma)</sub> |
+| 246 | [Aung Thet Khaing](https://github.com/khaing17) <sub>&#64;khaing17</sub> | **23** | 49 | <sub>Yangon , Myanmar</sub> |
 | 247 | [Hein Htet](https://github.com/JamesCartar) <sub>&#64;JamesCartar</sub> | **23** | 43 | <sub>Taikkyi, Yangon, Myanmar</sub> |
 | 248 | [Bro Cyclone](https://github.com/BroCyclone) <sub>&#64;BroCyclone</sub> | **23** | 29 | <sub>Myanmar, Taungoo</sub> |
 | 249 | [Kam Khan Sang](https://github.com/Hawk0p) <sub>&#64;Hawk0p</sub> | **23** | 28 | <sub>Yangon, Myanmar</sub> |

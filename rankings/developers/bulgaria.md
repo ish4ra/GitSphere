@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 399</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 403</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,470</b></td>
+<td align="right"><b>21,473</b></td>
 <td align="right">72</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -866,11 +866,11 @@
 | 232 | [Alexander Dzhoganov](https://github.com/AlexanderDzhoganov) <sub>&#64;AlexanderDzhoganov</sub> | **93** | 94 | <sub>Sofia, Bulgaria</sub> |
 | 233 | [Vasil Velichkov](https://github.com/velichkov) <sub>&#64;velichkov</sub> | **93** | 54 | <sub>Sofia, Bulgaria</sub> |
 | 234 | [Lachezar Peshterliev](https://github.com/lacho55) <sub>&#64;lacho55</sub> | **93** | 44 | <sub>Sofia,Bulgaria</sub> |
-| 235 | [Marian Ignev](https://github.com/mignev) <sub>&#64;mignev</sub> | **92** | 122 | <sub>Sofia, Bulgaria</sub> |
-| 236 | [Todor Balabanov](https://github.com/TodorBalabanov) <sub>&#64;TodorBalabanov</sub> | **92** | 113 | <sub>Sofia, Bulgaria</sub> |
-| 237 | [Yassen Shopov](https://github.com/yassenshopov) <sub>&#64;yassenshopov</sub> | **92** | 40 | <sub>Sofia, Bulgaria</sub> |
-| 238 | [Krisztian Fodor](https://github.com/KaiserDMC) <sub>&#64;KaiserDMC</sub> | **92** | 15 | <sub>Bulgaria</sub> |
-| 239 | [Maria Grozdeva](https://github.com/MariaGrozdeva) <sub>&#64;MariaGrozdeva</sub> | **92** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 235 | [Todor Balabanov](https://github.com/TodorBalabanov) <sub>&#64;TodorBalabanov</sub> | **92** | 113 | <sub>Sofia, Bulgaria</sub> |
+| 236 | [Yassen Shopov](https://github.com/yassenshopov) <sub>&#64;yassenshopov</sub> | **92** | 40 | <sub>Sofia, Bulgaria</sub> |
+| 237 | [Krisztian Fodor](https://github.com/KaiserDMC) <sub>&#64;KaiserDMC</sub> | **92** | 15 | <sub>Bulgaria</sub> |
+| 238 | [Maria Grozdeva](https://github.com/MariaGrozdeva) <sub>&#64;MariaGrozdeva</sub> | **92** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 239 | [Marian Ignev](https://github.com/mignev) <sub>&#64;mignev</sub> | **91** | 122 | <sub>Sofia, Bulgaria</sub> |
 | 240 | [Alexander Gekov](https://github.com/alexander-gekov) <sub>&#64;alexander-gekov</sub> | **91** | 97 | <sub>Sofia, Bulgaria</sub> |
 | 241 | [&#91;object Object&#93;](https://github.com/KonstantinSimeonov) <sub>&#64;KonstantinSimeonov</sub> | **91** | 63 | <sub>Bulgaria, Sofia</sub> |
 | 242 | [TsvetanUsunov](https://github.com/TsvetanUsunov) <sub>&#64;TsvetanUsunov</sub> | **91** | 0 | <sub>BULGARIA</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,928 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 1,978 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 303</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 306</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,84 +640,84 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/CodeAcademic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAcademic/CodeAcademic"><b>CodeAcademic/CodeAcademic</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/tigernetframework.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigernetframework/Tigernet"><b>tigernetframework/Tigernet</b></a><br><sub>Minimalistic, Open-Source and Cross-platform server-side framework for .NET</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/praktikum_datasets"><b>anvarnarz/praktikum&#95;datasets</b></a><br><sub>Datasets for Data Science and AI Praktikum</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">41</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/akahon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akahon/vue-sidebar-menu-akahon"><b>akahon/vue-sidebar-menu-akahon</b></a><br><sub>Vue sidebar menu akahon</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">27</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/outline-server-arm64"><b>kugaevsky/outline-server-arm64</b></a><br><sub>Oultine server with arm64 support</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/azamjonbro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azamjonbro/azamjonbro"><b>azamjonbro/azamjonbro</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/10"><b>abadovsardor45-alt/10</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/11"><b>abadovsardor45-alt/11</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/4"><b>abadovsardor45-alt/4</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/5"><b>abadovsardor45-alt/5</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/6"><b>abadovsardor45-alt/6</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/7"><b>abadovsardor45-alt/7</b></a></td>
-<td align="right"><b>71</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/8"><b>abadovsardor45-alt/8</b></a></td>
+<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/7"><b>abadovsardor45-alt/7</b></a></td>
 <td align="right"><b>71</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 29 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
-| HTML | 8 | ██▎ | 626 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
-| No language detected | 6 | █▋ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
+| No language detected | 7 | █▉ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
+| HTML | 7 | █▉ | 555 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | Kotlin | 6 | █▋ | 988 | #26 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | JavaScript | 5 | █▍ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | TypeScript | 5 | █▍ | 2.5k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |

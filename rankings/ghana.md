@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 337</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Fluxxan"><b>thedumbtechguy/Fluxxan</b></a><br><sub>Fluxxan is an Android implementation of the Flux Architecture that combines concepts from both Fluxxor and Redux.</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">9</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/lesliearkorful.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lesliearkorful/juxtapose"><b>lesliearkorful/juxtapose</b></a><br><sub>A flutter widget for comparing two stacked widgets by dragging a slider thumb to reveal either sides of the slider hori…</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">5</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Fluxxan"><b>thedumbtechguy/Fluxxan</b></a><br><sub>Fluxxan is an Android implementation of the Flux Architecture that combines concepts from both Fluxxor and Redux.</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">9</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -738,7 +738,7 @@
 | PHP | 11 | ████▋ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ███▍ | 892 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| Java | 7 | ███ | 830 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| Java | 7 | ███ | 829 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | C++ | 3 | █▎ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Rust | 3 | █▎ | 321 | #26 <a href="https://github.com/joanonline1987/topogun">joanonline1987/topogun</a> |
 | Go | 3 | █▎ | 317 | #29 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |

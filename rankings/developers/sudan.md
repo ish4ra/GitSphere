@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 255</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 259</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1009,9 +1009,9 @@
 | 367 | [mohamed elemam abudrais](https://github.com/mabudrais) <sub>&#64;mabudrais</sub> | **3** | 12 | <sub>sudan</sub> |
 | 368 | [yhia ahmed](https://github.com/yhiayhia) <sub>&#64;yhiayhia</sub> | **3** | 12 | <sub>sudan</sub> |
 | 369 | [Younis Alteab](https://github.com/Amononadv) <sub>&#64;Amononadv</sub> | **3** | 11 | <sub>Sudan</sub> |
-| 370 | [Marwa Yousif](https://github.com/MarwaSalih1) <sub>&#64;MarwaSalih1</sub> | **3** | 11 | <sub>Khartoum sudan</sub> |
-| 371 | [Moataz Azhary](https://github.com/MuatzAzhary) <sub>&#64;MuatzAzhary</sub> | **3** | 11 | <sub>Sudan</sub> |
-| 372 | [Huzaifa Mohammed](https://github.com/HuzaifaMohammed00) <sub>&#64;HuzaifaMohammed00</sub> | **3** | 10 | <sub>Kassala, Sudan</sub> |
+| 370 | [Huzaifa Mohammed](https://github.com/HuzaifaMohammed00) <sub>&#64;HuzaifaMohammed00</sub> | **3** | 11 | <sub>Kassala, Sudan</sub> |
+| 371 | [Marwa Yousif](https://github.com/MarwaSalih1) <sub>&#64;MarwaSalih1</sub> | **3** | 11 | <sub>Khartoum sudan</sub> |
+| 372 | [Moataz Azhary](https://github.com/MuatzAzhary) <sub>&#64;MuatzAzhary</sub> | **3** | 11 | <sub>Sudan</sub> |
 | 373 | [Ashraf Hussein](https://github.com/ashraf-hussein-dev) <sub>&#64;ashraf-hussein-dev</sub> | **3** | 9 | <sub>Sudan, Khartoum</sub> |
 | 374 | [Wadbirim2](https://github.com/Wadbirim2) <sub>&#64;Wadbirim2</sub> | **3** | 9 | <sub>sudan</sub> |
 | 375 | [Zeinab Osman](https://github.com/zesuliman) <sub>&#64;zesuliman</sub> | **3** | 9 | <sub>Khartoum, Sudan</sub> |

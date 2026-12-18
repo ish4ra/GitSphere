@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 329</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 334</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1036,9 +1036,9 @@
 | 394 | [Emmanuel AHIABOR](https://github.com/0xbignuel) <sub>&#64;0xbignuel</sub> | **3** | 21 | <sub>Cacaveli, Lomé-TOGO</sub> |
 | 395 | [balaky Félix](https://github.com/balakyf) <sub>&#64;balakyf</sub> | **3** | 21 | <sub>Lomé Togo</sub> |
 | 396 | [Blaise Mouné Tchoubou](https://github.com/Mounix756) <sub>&#64;Mounix756</sub> | **3** | 21 | <sub>Lomé - TOGO</sub> |
-| 397 | [GeekoBueno (SIMTAYA Martin)](https://github.com/geekobueno) <sub>&#64;geekobueno</sub> | **3** | 18 | <sub>Lome-Togo</sub> |
-| 398 | [Prunelle ADOSSI](https://github.com/Ada-style) <sub>&#64;Ada-style</sub> | **3** | 17 | <sub>Lomé</sub> |
-| 399 | [AWOUGNO Kofi Yosua](https://github.com/awougno-kofi-josue) <sub>&#64;awougno-kofi-josue</sub> | **3** | 17 | <sub>Togo</sub> |
+| 397 | [AWOUGNO Kofi Yosua](https://github.com/awougno-kofi-josue) <sub>&#64;awougno-kofi-josue</sub> | **3** | 19 | <sub>Togo</sub> |
+| 398 | [GeekoBueno (SIMTAYA Martin)](https://github.com/geekobueno) <sub>&#64;geekobueno</sub> | **3** | 18 | <sub>Lome-Togo</sub> |
+| 399 | [Prunelle ADOSSI](https://github.com/Ada-style) <sub>&#64;Ada-style</sub> | **3** | 17 | <sub>Lomé</sub> |
 | 400 | [Cephas Nukunu Soga](https://github.com/CephasSoga) <sub>&#64;CephasSoga</sub> | **3** | 17 | <sub>Sokodé, Togo</sub> |
 | 401 | [StèpheBelDa](https://github.com/tchallaStephanie) <sub>&#64;tchallaStephanie</sub> | **3** | 17 | <sub>Sokodé Togo</sub> |
 | 402 | [LoicDev](https://github.com/thloic) <sub>&#64;thloic</sub> | **3** | 17 | <sub>Lome-togo</sub> |

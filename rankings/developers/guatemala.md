@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 300</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,14 +772,14 @@
 | 138 | [Joao Castillo](https://github.com/bcastillo-2022474) <sub>&#64;bcastillo-2022474</sub> | **30** | 99 | <sub>Guatemala</sub> |
 | 139 | [Rodolfo Robles](https://github.com/Chofito) <sub>&#64;Chofito</sub> | **30** | 88 | <sub>Guatemala City</sub> |
 | 140 | [Fernanda Esquivel](https://github.com/FerEsq) <sub>&#64;FerEsq</sub> | **30** | 69 | <sub>Guatemala</sub> |
-| 141 | [Herman Morales](https://github.com/hackemateninja) <sub>&#64;hackemateninja</sub> | **30** | 64 | <sub>Guatemala</sub> |
-| 142 | [Randy López](https://github.com/ralfxdev) <sub>&#64;ralfxdev</sub> | **30** | 55 | <sub>Guatemala</sub> |
-| 143 | [Francisco Rosal](https://github.com/FR98) <sub>&#64;FR98</sub> | **30** | 40 | <sub>Guatemala</sub> |
-| 144 | [Kevin Calderón](https://github.com/kevcalderon) <sub>&#64;kevcalderon</sub> | **30** | 39 | <sub>Guatemala</sub> |
-| 145 | [Javier I. Hernández](https://github.com/Javier022) <sub>&#64;Javier022</sub> | **30** | 27 | <sub>Guatemala City</sub> |
-| 146 | [Darwin Arevalo](https://github.com/alexizzarevalo) <sub>&#64;alexizzarevalo</sub> | **30** | 14 | <sub>Guatemala</sub> |
-| 147 | [Alejandro Dubon](https://github.com/DubAvenXP) <sub>&#64;DubAvenXP</sub> | **29** | 82 | <sub>Guatemala</sub> |
-| 148 | [Eduardo Barrios](https://github.com/EbarriosCode) <sub>&#64;EbarriosCode</sub> | **29** | 71 | <sub>Guatemala</sub> |
+| 141 | [Randy López](https://github.com/ralfxdev) <sub>&#64;ralfxdev</sub> | **30** | 55 | <sub>Guatemala</sub> |
+| 142 | [Francisco Rosal](https://github.com/FR98) <sub>&#64;FR98</sub> | **30** | 40 | <sub>Guatemala</sub> |
+| 143 | [Kevin Calderón](https://github.com/kevcalderon) <sub>&#64;kevcalderon</sub> | **30** | 39 | <sub>Guatemala</sub> |
+| 144 | [Javier I. Hernández](https://github.com/Javier022) <sub>&#64;Javier022</sub> | **30** | 27 | <sub>Guatemala City</sub> |
+| 145 | [Darwin Arevalo](https://github.com/alexizzarevalo) <sub>&#64;alexizzarevalo</sub> | **30** | 14 | <sub>Guatemala</sub> |
+| 146 | [Alejandro Dubon](https://github.com/DubAvenXP) <sub>&#64;DubAvenXP</sub> | **29** | 82 | <sub>Guatemala</sub> |
+| 147 | [Eduardo Barrios](https://github.com/EbarriosCode) <sub>&#64;EbarriosCode</sub> | **29** | 71 | <sub>Guatemala</sub> |
+| 148 | [Herman Morales](https://github.com/hackemateninja) <sub>&#64;hackemateninja</sub> | **29** | 64 | <sub>Guatemala</sub> |
 | 149 | [Kevin Lajpop](https://github.com/Adiel13) <sub>&#64;Adiel13</sub> | **29** | 61 | <sub>Guatemala</sub> |
 | 150 | [Luis Saavedra](https://github.com/nriqu322) <sub>&#64;nriqu322</sub> | **29** | 51 | <sub>Guatemala</sub> |
 | 151 | [Kevin Curruchich](https://github.com/Kevin-Curruchich) <sub>&#64;Kevin-Curruchich</sub> | **29** | 47 | <sub>Chimaltenango, Guatemala</sub> |

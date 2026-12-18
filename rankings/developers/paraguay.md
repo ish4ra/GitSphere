@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 323</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,45 +598,45 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/enzoM97"><img src="https://avatars.githubusercontent.com/u/31116070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzoM97"><b>Enzo Marecos</b></a><br><sub>&#64;enzoM97</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">33</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/cl0v"><img src="https://avatars.githubusercontent.com/u/22938764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cl0v"><b>Marcelo F. Viana</b></a><br><sub>&#64;cl0v</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">3</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/blasferna"><img src="https://avatars.githubusercontent.com/u/8385910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blasferna"><b>Blas Isaias Fernández</b></a><br><sub>&#64;blasferna</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">36</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/lovera00"><img src="https://avatars.githubusercontent.com/u/34527527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lovera00"><b>Mathias Lovera</b></a><br><sub>&#64;lovera00</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">36</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/giorgiolucca"><img src="https://avatars.githubusercontent.com/u/1304593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giorgiolucca"><b>Giorgio Lucca</b></a><br><sub>&#64;giorgiolucca</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">22</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/carlaoca"><img src="https://avatars.githubusercontent.com/u/34243937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlaoca"><b>Carlos A. Caballero Yunis</b></a><br><sub>&#64;carlaoca</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">49</td>
 <td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/enzoM97"><img src="https://avatars.githubusercontent.com/u/31116070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enzoM97"><b>Enzo Marecos</b></a><br><sub>&#64;enzoM97</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">33</td>
+<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

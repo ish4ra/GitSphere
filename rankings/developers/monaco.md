@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;992 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>383</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;993 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/sat0oshi"><img src="https://avatars.githubusercontent.com/u/36512314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sat0oshi"><b>KARIM CHISU</b></a><br><sub>&#64;sat0oshi</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">3</td>
+<td align="right">5</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
@@ -591,136 +591,136 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/BlazeMonk"><img src="https://avatars.githubusercontent.com/u/126120817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlazeMonk"><b>Allan Garbagnati</b></a><br><sub>&#64;BlazeMonk</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">6</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/fedecarz"><img src="https://avatars.githubusercontent.com/u/257547412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedecarz"><b>fedecarz</b></a><br><sub>&#64;fedecarz</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/MissAxelle"><img src="https://avatars.githubusercontent.com/u/188710671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissAxelle"><b>𝐀𝐱𝐞𝐥𝐥𝐞 💫</b></a><br><sub>&#64;MissAxelle</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Fontvieille, Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/hugonallet"><img src="https://avatars.githubusercontent.com/u/174352634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugonallet"><b>Hugo NALLET</b></a><br><sub>&#64;hugonallet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Maxito1605"><img src="https://avatars.githubusercontent.com/u/183737185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxito1605"><b>Massimiliano Biggio</b></a><br><sub>&#64;Maxito1605</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Montecarlo, Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/pouiseau"><img src="https://avatars.githubusercontent.com/u/135137996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pouiseau"><b>pouiseau</b></a><br><sub>&#64;pouiseau</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/scribelia-anthony"><img src="https://avatars.githubusercontent.com/u/241801795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scribelia-anthony"><b>Anthony</b></a><br><sub>&#64;scribelia-anthony</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/axgmc"><img src="https://avatars.githubusercontent.com/u/2444125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axgmc"><b>Alexandre</b></a><br><sub>&#64;axgmc</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Elysys"><img src="https://avatars.githubusercontent.com/u/110692417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elysys"><b>Elysys SARL</b></a><br><sub>&#64;Elysys</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/empirasign"><img src="https://avatars.githubusercontent.com/u/1739962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/empirasign"><b>Empirasign Strategies LLC</b></a><br><sub>&#64;empirasign</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>New York, London, Monaco, Zermat</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/niccolo-panepinto"><img src="https://avatars.githubusercontent.com/u/149475582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niccolo-panepinto"><b>nickopain</b></a><br><sub>&#64;niccolo-panepinto</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/tomochan01"><img src="https://avatars.githubusercontent.com/u/67445365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomochan01"><b>tomo</b></a><br><sub>&#64;tomochan01</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/uncave"><img src="https://avatars.githubusercontent.com/u/135662861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncave"><b>uncave</b></a><br><sub>&#64;uncave</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/danielalber"><img src="https://avatars.githubusercontent.com/u/57448348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielalber"><b>Daniel</b></a><br><sub>&#64;danielalber</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Mrchakerhamza"><img src="https://avatars.githubusercontent.com/u/130211243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrchakerhamza"><b>Mr.Chaker</b></a><br><sub>&#64;Mrchakerhamza</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Timod12"><img src="https://avatars.githubusercontent.com/u/190545243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timod12"><b>Timod12</b></a><br><sub>&#64;Timod12</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/itsmonaco666"><img src="https://avatars.githubusercontent.com/u/227145412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmonaco666"><b>Monaco</b></a><br><sub>&#64;itsmonaco666</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">75</td>
 <td><sub>monaco</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/groupecomplus"><img src="https://avatars.githubusercontent.com/u/92367435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/groupecomplus"><b>Groupe Complus</b></a><br><sub>&#64;groupecomplus</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">22</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/igouidriss"><img src="https://avatars.githubusercontent.com/u/51753769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igouidriss"><b>Idris Igoulalene</b></a><br><sub>&#64;igouidriss</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Nice / Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/PhilCANDIDO"><img src="https://avatars.githubusercontent.com/u/13585152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilCANDIDO"><b>Philippe CANDIDO</b></a><br><sub>&#64;PhilCANDIDO</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">19</td>
-<td><sub>Monaco</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,18 +732,18 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Matt.](https://github.com/MattSWTZ) <sub>&#64;MattSWTZ</sub> | **1** | 17 | <sub>Monaco</sub> |
-| 102 | [nevreless](https://github.com/nevreless) <sub>&#64;nevreless</sub> | **1** | 17 | <sub>Monaco</sub> |
-| 103 | [Demian Ortega](https://github.com/DemianOrt) <sub>&#64;DemianOrt</sub> | **1** | 12 | <sub>Monaco</sub> |
-| 104 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **1** | 10 | <sub>Monaco</sub> |
-| 105 | [Omer Eren](https://github.com/ooo3) <sub>&#64;ooo3</sub> | **1** | 8 | <sub>Monaco</sub> |
-| 106 | [SHIBA INU at Solana](https://github.com/shibainusolana) <sub>&#64;shibainusolana</sub> | **1** | 7 | <sub>Monaco</sub> |
-| 107 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **1** | 6 | <sub>Monaco</sub> |
-| 108 | [Vladyslav Zakharov](https://github.com/vlzakh689) <sub>&#64;vlzakh689</sub> | **1** | 6 | <sub>Monaco</sub> |
-| 109 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | 5 | <sub>Monaco</sub> |
-| 110 | [Amélie Fargevieille](https://github.com/ameliefar) <sub>&#64;ameliefar</sub> | **1** | 5 | <sub>Monaco, MC</sub> |
-| 111 | [the.majik](https://github.com/anuaralpiyev) <sub>&#64;anuaralpiyev</sub> | **1** | 5 | <sub>Monaco</sub> |
-| 112 | [Allan Garbagnati](https://github.com/BlazeMonk) <sub>&#64;BlazeMonk</sub> | **1** | 5 | <sub>Monaco</sub> |
+| 101 | [Philippe CANDIDO](https://github.com/PhilCANDIDO) <sub>&#64;PhilCANDIDO</sub> | **1** | 19 | <sub>Monaco</sub> |
+| 102 | [Matt.](https://github.com/MattSWTZ) <sub>&#64;MattSWTZ</sub> | **1** | 17 | <sub>Monaco</sub> |
+| 103 | [nevreless](https://github.com/nevreless) <sub>&#64;nevreless</sub> | **1** | 17 | <sub>Monaco</sub> |
+| 104 | [Demian Ortega](https://github.com/DemianOrt) <sub>&#64;DemianOrt</sub> | **1** | 12 | <sub>Monaco</sub> |
+| 105 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **1** | 10 | <sub>Monaco</sub> |
+| 106 | [Omer Eren](https://github.com/ooo3) <sub>&#64;ooo3</sub> | **1** | 8 | <sub>Monaco</sub> |
+| 107 | [SHIBA INU at Solana](https://github.com/shibainusolana) <sub>&#64;shibainusolana</sub> | **1** | 7 | <sub>Monaco</sub> |
+| 108 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **1** | 6 | <sub>Monaco</sub> |
+| 109 | [Vladyslav Zakharov](https://github.com/vlzakh689) <sub>&#64;vlzakh689</sub> | **1** | 6 | <sub>Monaco</sub> |
+| 110 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | 5 | <sub>Monaco</sub> |
+| 111 | [Amélie Fargevieille](https://github.com/ameliefar) <sub>&#64;ameliefar</sub> | **1** | 5 | <sub>Monaco, MC</sub> |
+| 112 | [the.majik](https://github.com/anuaralpiyev) <sub>&#64;anuaralpiyev</sub> | **1** | 5 | <sub>Monaco</sub> |
 | 113 | [QmcLab officierl GitHub](https://github.com/QmcLabOfficial) <sub>&#64;QmcLabOfficial</sub> | **1** | 5 | <sub>Monaco</sub> |
 | 114 | [Fabien CAMBI](https://github.com/toddoli) <sub>&#64;toddoli</sub> | **1** | 5 | <sub>Monaco</sub> |
 | 115 | [WhiteBlueRed](https://github.com/WhiteBlueRed) <sub>&#64;WhiteBlueRed</sub> | **1** | 5 | <sub>Monaco</sub> |

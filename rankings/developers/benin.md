@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 279</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 284</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -825,7 +825,7 @@
 | 191 | [MnserX](https://github.com/sergeadande) <sub>&#64;sergeadande</sub> | **6** | 42 | <sub>Cotonou, Benin</sub> |
 | 192 | [ALLOWAKOU Yao Ferdinand](https://github.com/FerdinandPyCode) <sub>&#64;FerdinandPyCode</sub> | **6** | 41 | <sub>Abomey-Calavi, Rep of Benin</sub> |
 | 193 | [Freid AGNONTCHEME](https://github.com/FreidCoders) <sub>&#64;FreidCoders</sub> | **6** | 24 | <sub>Benin Abomey-Calavi</sub> |
-| 194 | [Meric GBEMETONOU](https://github.com/Meric-BG) <sub>&#64;Meric-BG</sub> | **6** | 15 | <sub>Cotonou, Benin</sub> |
+| 194 | [Meric GBEMETONOU](https://github.com/Meric-BG) <sub>&#64;Meric-BG</sub> | **6** | 16 | <sub>Cotonou, Benin</sub> |
 | 195 | [Salem Souleymane NOUHOU](https://github.com/salemnouhou) <sub>&#64;salemnouhou</sub> | **6** | 15 | <sub>Cotonou, BENIN</sub> |
 | 196 | [Noe joel VIGAN](https://github.com/noe-joel) <sub>&#64;noe-joel</sub> | **6** | 13 | <sub>Cotonou Benin</sub> |
 | 197 | [Ola Lbn&#39;s](https://github.com/olalbns) <sub>&#64;olalbns</sub> | **6** | 13 | <sub>Benin, Porto-novo</sub> |
@@ -1691,7 +1691,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,079 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 16 of 86 in round 1.
+- **Location discovery:** term 18 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

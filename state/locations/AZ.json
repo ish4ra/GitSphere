@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:1a1188e8"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Azerbaijan","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:49:31.249Z","stats":{"splits":27,"leaves":26,"pages":99}},
+"active": {"term":"Azerbaijan","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:49:31.249Z","stats":{"splits":27,"leaves":27,"pages":105}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":99,"accounts":3939},
+"stats": {"requests":132,"pages":105,"accounts":4212},
 "updatedAt": "2026-11-22T10:49:31.249Z"
 }
