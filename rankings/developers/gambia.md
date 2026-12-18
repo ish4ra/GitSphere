@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/Baboucar"><img src="https://avatars.githubusercontent.com/u/20600766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baboucar"><b>Baboucarr</b></a><br><sub>&#64;Baboucar</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>

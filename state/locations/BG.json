@@ -6,9 +6,9 @@
 "terms": {"count":140,"fingerprint":"140:eeb2d722"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bulgaria","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:50.311Z","stats":{"splits":27,"leaves":26,"pages":103}},
+"active": {"term":"Bulgaria","kind":"users","queue":[{"metric":[5,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[3,4],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:50.311Z","stats":{"splits":29,"leaves":27,"pages":107}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":130,"pages":103,"accounts":4132},
+"stats": {"requests":136,"pages":107,"accounts":4330},
 "updatedAt": "2026-11-22T10:50:50.311Z"
 }

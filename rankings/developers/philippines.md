@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 396</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/bonezegei"><img src="https://avatars.githubusercontent.com/u/93502321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonezegei"><b>Bonezegei</b></a><br><sub>&#64;bonezegei</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">123</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimMouse"><b>Anim Mouse</b></a><br><sub>&#64;AnimMouse</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">103</td>
 <td><sub>Caloocan, Philippines</sub></td>
 </tr>
@@ -1024,10 +1024,10 @@
 | 382 | [Stoick The Vast](https://github.com/iamstoick) <sub>&#64;iamstoick</sub> | **86** | 300 | <sub>Philippines</sub> |
 | 383 | [Joseph Emmanuel Dayo](https://github.com/jedld) <sub>&#64;jedld</sub> | **86** | 177 | <sub>Manila, Philippines</sub> |
 | 384 | [Ed Legaspi](https://github.com/czetsuya) <sub>&#64;czetsuya</sub> | **86** | 158 | <sub>Philippines</sub> |
-| 385 | [Eden Ramoneda](https://github.com/edenramoneda) <sub>&#64;edenramoneda</sub> | **86** | 90 | <sub>Manila, Philippines</sub> |
-| 386 | [Michael B. Bañaria](https://github.com/m1ch93l) <sub>&#64;m1ch93l</sub> | **86** | 44 | <sub>Baao, Cam. Sur, Philippines</sub> |
-| 387 | [Erika Fille](https://github.com/eflegara) <sub>&#64;eflegara</sub> | **86** | 31 | <sub>Makati City, Philippines</sub> |
-| 388 | [Ricardo Joson](https://github.com/rrjoson) <sub>&#64;rrjoson</sub> | **85** | 95 | <sub>Philippines</sub> |
+| 385 | [Michael B. Bañaria](https://github.com/m1ch93l) <sub>&#64;m1ch93l</sub> | **86** | 44 | <sub>Baao, Cam. Sur, Philippines</sub> |
+| 386 | [Erika Fille](https://github.com/eflegara) <sub>&#64;eflegara</sub> | **86** | 31 | <sub>Makati City, Philippines</sub> |
+| 387 | [Ricardo Joson](https://github.com/rrjoson) <sub>&#64;rrjoson</sub> | **85** | 95 | <sub>Philippines</sub> |
+| 388 | [Eden Ramoneda](https://github.com/edenramoneda) <sub>&#64;edenramoneda</sub> | **85** | 90 | <sub>Manila, Philippines</sub> |
 | 389 | [Marvin Quillo Saik](https://github.com/msaik1998) <sub>&#64;msaik1998</sub> | **85** | 81 | <sub>Palawan, Philippines</sub> |
 | 390 | [Matteu](https://github.com/MatteuSan) <sub>&#64;MatteuSan</sub> | **85** | 76 | <sub>Philippines</sub> |
 | 391 | [Jacob Maximus Limosnero Usaraga](https://github.com/miniloda) <sub>&#64;miniloda</sub> | **85** | 57 | <sub>Philippines</sub> |

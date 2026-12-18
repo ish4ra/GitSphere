@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 251</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 256</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -800,11 +800,11 @@
 | 166 | [Mo Mansour](https://github.com/itsmohmans) <sub>&#64;itsmohmans</sub> | **43** | 32 | <sub>Amman, Jordan</sub> |
 | 167 | [Mohammad Abu Musa](https://github.com/mabumusa1) <sub>&#64;mabumusa1</sub> | **43** | 15 | <sub>Amman,Jordan</sub> |
 | 168 | [Mohammad AL-Moghrabi](https://github.com/moghrabi1996) <sub>&#64;moghrabi1996</sub> | **43** | 8 | <sub>Amman-Jordan</sub> |
-| 169 | [Shaker AbuDrais](https://github.com/shakerAbuDrais) <sub>&#64;shakerAbuDrais</sub> | **42** | 52 | <sub>Jordan - Amman</sub> |
-| 170 | [Abdallah Zakaria](https://github.com/Abdallah-Zakaria) <sub>&#64;Abdallah-Zakaria</sub> | **42** | 50 | <sub>Amman, Jordan</sub> |
-| 171 | [Bisharah Estephan](https://github.com/estephanbe) <sub>&#64;estephanbe</sub> | **42** | 29 | <sub>Jordan</sub> |
-| 172 | [Dana Kiswani](https://github.com/Dana-Kiswani) <sub>&#64;Dana-Kiswani</sub> | **42** | 19 | <sub>Amman-Jordan</sub> |
-| 173 | [Majd Alkilany](https://github.com/majdalkilany) <sub>&#64;majdalkilany</sub> | **41** | 94 | <sub>Amman, Jordan</sub> |
+| 169 | [Abdallah Zakaria](https://github.com/Abdallah-Zakaria) <sub>&#64;Abdallah-Zakaria</sub> | **42** | 50 | <sub>Amman, Jordan</sub> |
+| 170 | [Bisharah Estephan](https://github.com/estephanbe) <sub>&#64;estephanbe</sub> | **42** | 29 | <sub>Jordan</sub> |
+| 171 | [Dana Kiswani](https://github.com/Dana-Kiswani) <sub>&#64;Dana-Kiswani</sub> | **42** | 19 | <sub>Amman-Jordan</sub> |
+| 172 | [Majd Alkilany](https://github.com/majdalkilany) <sub>&#64;majdalkilany</sub> | **41** | 94 | <sub>Amman, Jordan</sub> |
+| 173 | [Shaker AbuDrais](https://github.com/shakerAbuDrais) <sub>&#64;shakerAbuDrais</sub> | **41** | 52 | <sub>Jordan - Amman</sub> |
 | 174 | [Osama Abdallah Essa Haikal](https://github.com/OsamaHaikal) <sub>&#64;OsamaHaikal</sub> | **41** | 49 | <sub>Amman, Jordan</sub> |
 | 175 | [Ahmad Aldabouqi²](https://github.com/ahmadaldabouqii) <sub>&#64;ahmadaldabouqii</sub> | **41** | 47 | <sub>Amman, Jordan</sub> |
 | 176 | [Maher](https://github.com/abaza738) <sub>&#64;abaza738</sub> | **41** | 45 | <sub>Amman, Jordan</sub> |

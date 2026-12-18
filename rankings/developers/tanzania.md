@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/TheCollinsByte"><img src="https://avatars.githubusercontent.com/u/85203667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheCollinsByte"><b>Collins Boniface</b></a><br><sub>&#64;TheCollinsByte</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">16</td>
 <td><sub>Arusha, Tanzania</sub></td>
 </tr>
@@ -917,19 +917,19 @@
 | 275 | [enock&#95;stephano](https://github.com/Enockdeghost) <sub>&#64;Enockdeghost</sub> | **27** | 61 | <sub>Tanzania</sub> |
 | 276 | [Danny Tech](https://github.com/Daniel432-gift) <sub>&#64;Daniel432-gift</sub> | **27** | 55 | <sub>Arusha Tanzania</sub> |
 | 277 | [ClementDunstan](https://github.com/ClementDunstanSiaffu) <sub>&#64;ClementDunstanSiaffu</sub> | **27** | 48 | <sub>Dar es salaam,Tanzania</sub> |
-| 278 | [angelobuse](https://github.com/angelobuse) <sub>&#64;angelobuse</sub> | **27** | 46 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 279 | [Walter V. Faustine](https://github.com/waltervfaustine) <sub>&#64;waltervfaustine</sub> | **27** | 42 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 280 | [Erick Clement Bupilipili](https://github.com/Bupilipili) <sub>&#64;Bupilipili</sub> | **27** | 34 | <sub>Dar es Salaam,Tanzania</sub> |
-| 281 | [Douglas Fortunatus](https://github.com/douglas-fortunatus) <sub>&#64;douglas-fortunatus</sub> | **27** | 27 | <sub>Tanzania</sub> |
-| 282 | [Yusuph Wickama](https://github.com/yusuphwickama) <sub>&#64;yusuphwickama</sub> | **27** | 25 | <sub>Dar es salaam, Tanzania</sub> |
-| 283 | [Benedict](https://github.com/Benkabo) <sub>&#64;Benkabo</sub> | **27** | 23 | <sub>Dar-es-Salaam,Tanzania</sub> |
-| 284 | [Neema Mduma](https://github.com/bakishule) <sub>&#64;bakishule</sub> | **27** | 10 | <sub>Arusha, Tanzania</sub> |
-| 285 | [Vladmir Boniface](https://github.com/Vladmir47) <sub>&#64;Vladmir47</sub> | **27** | 9 | <sub>Tanzania, United republic of</sub> |
-| 286 | [criss-vevo](https://github.com/criss-vevo) <sub>&#64;criss-vevo</sub> | **27** | 5 | <sub>DAR ES SALAM TANZANIA</sub> |
-| 287 | [Abeid](https://github.com/Ab3id) <sub>&#64;Ab3id</sub> | **26** | 114 | <sub>Arusha Tanzania</sub> |
-| 288 | [Emmanuel Kamala](https://github.com/emmanuelkamala) <sub>&#64;emmanuelkamala</sub> | **26** | 93 | <sub>Dar es salaam, Tanzania</sub> |
-| 289 | [Yosia Lukumai](https://github.com/yosiaLukumai) <sub>&#64;yosiaLukumai</sub> | **26** | 80 | <sub>Arusha, Tanzania</sub> |
-| 290 | [Edgar Nyandoro](https://github.com/Major2000) <sub>&#64;Major2000</sub> | **26** | 56 | <sub>Dar es Salaam, Tanzania</sub> |
+| 278 | [Walter V. Faustine](https://github.com/waltervfaustine) <sub>&#64;waltervfaustine</sub> | **27** | 42 | <sub>Dar Es Salaam, Tanzania</sub> |
+| 279 | [Erick Clement Bupilipili](https://github.com/Bupilipili) <sub>&#64;Bupilipili</sub> | **27** | 34 | <sub>Dar es Salaam,Tanzania</sub> |
+| 280 | [Douglas Fortunatus](https://github.com/douglas-fortunatus) <sub>&#64;douglas-fortunatus</sub> | **27** | 27 | <sub>Tanzania</sub> |
+| 281 | [Yusuph Wickama](https://github.com/yusuphwickama) <sub>&#64;yusuphwickama</sub> | **27** | 25 | <sub>Dar es salaam, Tanzania</sub> |
+| 282 | [Benedict](https://github.com/Benkabo) <sub>&#64;Benkabo</sub> | **27** | 23 | <sub>Dar-es-Salaam,Tanzania</sub> |
+| 283 | [Neema Mduma](https://github.com/bakishule) <sub>&#64;bakishule</sub> | **27** | 10 | <sub>Arusha, Tanzania</sub> |
+| 284 | [Vladmir Boniface](https://github.com/Vladmir47) <sub>&#64;Vladmir47</sub> | **27** | 9 | <sub>Tanzania, United republic of</sub> |
+| 285 | [criss-vevo](https://github.com/criss-vevo) <sub>&#64;criss-vevo</sub> | **27** | 5 | <sub>DAR ES SALAM TANZANIA</sub> |
+| 286 | [Abeid](https://github.com/Ab3id) <sub>&#64;Ab3id</sub> | **26** | 114 | <sub>Arusha Tanzania</sub> |
+| 287 | [Emmanuel Kamala](https://github.com/emmanuelkamala) <sub>&#64;emmanuelkamala</sub> | **26** | 93 | <sub>Dar es salaam, Tanzania</sub> |
+| 288 | [Yosia Lukumai](https://github.com/yosiaLukumai) <sub>&#64;yosiaLukumai</sub> | **26** | 80 | <sub>Arusha, Tanzania</sub> |
+| 289 | [Edgar Nyandoro](https://github.com/Major2000) <sub>&#64;Major2000</sub> | **26** | 56 | <sub>Dar es Salaam, Tanzania</sub> |
+| 290 | [angelobuse](https://github.com/angelobuse) <sub>&#64;angelobuse</sub> | **26** | 46 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 291 | [Aprian](https://github.com/Aprian-rie) <sub>&#64;Aprian-rie</sub> | **26** | 36 | <sub>Dar es Salaam, Tanzania</sub> |
 | 292 | [Brian Ceasar](https://github.com/Brianceasar) <sub>&#64;Brianceasar</sub> | **26** | 31 | <sub>dar es salaam, Tanzania</sub> |
 | 293 | [The larason](https://github.com/davidkivuyo) <sub>&#64;davidkivuyo</sub> | **26** | 30 | <sub>Tanzania</sub> |

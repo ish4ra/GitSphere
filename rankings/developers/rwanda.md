@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 373</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">20</td>
 <td><sub>KIGALI-RWANDA</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">32</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>

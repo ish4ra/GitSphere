@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 335</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -890,9 +890,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Chella Kamina](https://github.com/rkchellah) <sub>&#64;rkchellah</sub> | **13** | 24 | <sub>Zambia</sub> |
-| 252 | [Kondwani Zulu](https://github.com/kzcipherr404) <sub>&#64;kzcipherr404</sub> | **13** | 22 | <sub>Ndola, Zambia</sub> |
-| 253 | [JeremiahPhiri8](https://github.com/JEREMIAHPHIRI) <sub>&#64;JEREMIAHPHIRI</sub> | **13** | 16 | <sub>ZAMBIA</sub> |
+| 251 | [Kondwani Zulu](https://github.com/kzcipherr404) <sub>&#64;kzcipherr404</sub> | **13** | 22 | <sub>Ndola, Zambia</sub> |
+| 252 | [JeremiahPhiri8](https://github.com/JEREMIAHPHIRI) <sub>&#64;JEREMIAHPHIRI</sub> | **13** | 16 | <sub>ZAMBIA</sub> |
+| 253 | [Chella Kamina](https://github.com/rkchellah) <sub>&#64;rkchellah</sub> | **13** | 13 | <sub>Lusaka, Zambia</sub> |
 | 254 | [James Tembo](https://github.com/drcarter20) <sub>&#64;drcarter20</sub> | **13** | 5 | <sub>Zambia</sub> |
 | 255 | [Parity Chizela](https://github.com/paritybits) <sub>&#64;paritybits</sub> | **13** | 1 | <sub>Zambia</sub> |
 | 256 | [Atupele Mboya](https://github.com/Atupele4) <sub>&#64;Atupele4</sub> | **12** | 75 | <sub>Zambia</sub> |
@@ -1133,7 +1133,7 @@
 | 491 | [Nick Katambo](https://github.com/NickKatambo) <sub>&#64;NickKatambo</sub> | **5** | 31 | <sub>Zambia</sub> |
 | 492 | [Isaac Mulemfwe](https://github.com/Mwilembo) <sub>&#64;Mwilembo</sub> | **5** | 28 | <sub>Ndola, Zambia</sub> |
 | 493 | [Chalwe Chisela](https://github.com/Chalwe19) <sub>&#64;Chalwe19</sub> | **5** | 25 | <sub>Lusaka, Zambia</sub> |
-| 494 | [Kuunda Simuchimba](https://github.com/simuchimba) <sub>&#64;simuchimba</sub> | **5** | 24 | <sub>Chingola, Zambia</sub> |
+| 494 | [Kuunda Simuchimba](https://github.com/simuchimba) <sub>&#64;simuchimba</sub> | **5** | 25 | <sub>Chingola, Zambia</sub> |
 | 495 | [Meshullam Jae Mulenga](https://github.com/4xstaInk) <sub>&#64;4xstaInk</sub> | **5** | 21 | <sub>zambia</sub> |
 | 496 | [Andre Lesa](https://github.com/AndreLesa) <sub>&#64;AndreLesa</sub> | **5** | 19 | <sub>Lusaka, Zambia</sub> |
 | 497 | [Baraka Mwang&#39;amba](https://github.com/BarakaMwa) <sub>&#64;BarakaMwa</sub> | **5** | 19 | <sub>Zambia</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lusaka | 459 | ████████ | #1 <a href="https://github.com/malgamves">&#64;malgamves</a> |
+| Lusaka | 460 | ████████ | #1 <a href="https://github.com/malgamves">&#64;malgamves</a> |
 | Lusaka Zambia | 72 | █▎ | #53 <a href="https://github.com/Isaac-Zimba-J">&#64;Isaac-Zimba-J</a> |
 | Ndola | 28 | ▌ | #4 <a href="https://github.com/KMKCODER">&#64;KMKCODER</a> |
 | Kitwe | 14 | ▎ | #310 <a href="https://github.com/Kayzm18">&#64;Kayzm18</a> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,605 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 0 of 83 in round 1.
+- **Location discovery:** term 3 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

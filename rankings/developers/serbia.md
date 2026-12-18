@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 368</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 376</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/namishh"><img src="https://avatars.githubusercontent.com/u/68964499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/namishh"><b>nam</b></a><br><sub>&#64;namishh</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">92</td>
 <td><sub>Nix</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/davidivkovic"><img src="https://avatars.githubusercontent.com/u/16724395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidivkovic"><b>David Ivkovic</b></a><br><sub>&#64;davidivkovic</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">23</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>

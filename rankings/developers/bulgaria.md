@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 433</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/gsamokovarov"><img src="https://avatars.githubusercontent.com/u/604618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsamokovarov"><b>Genadi Samokovarov</b></a><br><sub>&#64;gsamokovarov</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">192</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">67</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,978 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,011 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 409</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 417</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey</sub></td>
 <td align="right"><b>344</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>Dublin</sub></td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | 119 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **259** | 254 | <sub>Ireland</sub> |
 | 120 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
 | 121 | [Michele Cattafesta](https://github.com/mesta1) <sub>&#64;mesta1</sub> | **257** | 48 | <sub>Dublin (Ireland)</sub> |
-| 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **253** | 116 | <sub>Limerick, Ireland</sub> |
+| 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **252** | 116 | <sub>Limerick, Ireland</sub> |
 | 123 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **250** | 96 | <sub>Dublin</sub> |
 | 124 | [Greg Chapple](https://github.com/gchp) <sub>&#64;gchp</sub> | **250** | 55 | <sub>Dublin, Ireland</sub> |
 | 125 | [Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman) <sub>&#64;Kevin-Mattheus-Moerman</sub> | **246** | 99 | <sub>Galway, Ireland</sub> |
@@ -1596,7 +1596,7 @@
 | 938 | [AnalysIR.com](https://github.com/AnalysIR) <sub>&#64;AnalysIR</sub> | **46** | 5 | <sub>Dublin, Ireland</sub> |
 | 939 | [Antonio Marin](https://github.com/marinantonio) <sub>&#64;marinantonio</sub> | **46** | 4 | <sub>Ireland</sub> |
 | 940 | [Craig Brookes](https://github.com/maleck13) <sub>&#64;maleck13</sub> | **45** | 195 | <sub>Ireland</sub> |
-| 941 | [Pádraic Ó Muiris](https://github.com/Padraic-O-Mhuiris) <sub>&#64;Padraic-O-Mhuiris</sub> | **45** | 83 | <sub>Ireland</sub> |
+| 941 | [Pádraic Ó Muiris](https://github.com/Padraic-O-Mhuiris) <sub>&#64;Padraic-O-Mhuiris</sub> | **45** | 84 | <sub>Ireland</sub> |
 | 942 | [Evan McGrane](https://github.com/mcgraneder) <sub>&#64;mcgraneder</sub> | **45** | 79 | <sub>County Dublin Ireland</sub> |
 | 943 | [Jack Boylan](https://github.com/jackboyla) <sub>&#64;jackboyla</sub> | **45** | 75 | <sub>Ireland</sub> |
 | 944 | [Gary Munnelly](https://github.com/munnellg) <sub>&#64;munnellg</sub> | **45** | 62 | <sub>Dublin, Ireland</sub> |

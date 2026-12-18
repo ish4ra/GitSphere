@@ -9,9 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **167,333** developers ranked
+**250** countries and territories · **167,350** developers ranked
 
-<sub>🟢 105 published · 🟡 145 provisional</sub>
+<sub>🟢 106 published · 🟡 144 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -73,7 +73,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟡 1,000 | 8.8k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 1,000 | 8.5k | <sub>&#64;malgamves · 437</sub> |
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 1,000 | 8.1k | <sub>&#64;DandelionSprout · 455</sub> |
-| 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.2k | <sub>&#64;Mardo-k12 · 698</sub> |
+| 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.6k | <sub>&#64;Mardo-k12 · 698</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 444 | 7.1k | <sub>&#64;Shipow · 899</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 722</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟡 1,000 | 5.7k | <sub>&#64;sealsoro · 436</sub> |
@@ -87,7 +87,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 34 | 🇳🇪 [Niger](./niger.md) | 🟡 527 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟡 1,000 | 2.9k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟡 1,000 | 2.7k | <sub>&#64;Fuzzworth · 241</sub> |
-| 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 970 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
+| 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 986 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
 | 38 | 🇲🇱 [Mali](./mali.md) | 🟡 778 | 2.0k | <sub>&#64;ibrahimkelly · 195</sub> |
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 895 | 1.9k | <sub>&#64;mdsomah · 301</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 473 | 1.9k | <sub>&#64;AymanMady · 156</sub> |
@@ -230,7 +230,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌎 North America
 
-<sub>41 countries and territories · 41 with results · 🟢 26 published · 🟡 15 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>41 countries and territories · 41 with results · 🟢 27 published · 🟡 14 provisional · <a href="../regions/north-america.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -253,10 +253,10 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 275 | 3.1k | <sub>&#64;raggi · 911</sub> |
 | 18 | 🇭🇹 [Haiti](./haiti.md) | 🟡 773 | 3.1k | <sub>&#64;DEVPRIMIS · 317</sub> |
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 368 | 2.8k | <sub>&#64;daley-mottley · 540</sub> |
-| 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 415 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
+| 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 415 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟡 308 | 1.3k | <sub>&#64;nodersteam · 154</sub> |
 | 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 84 | 888 | <sub>&#64;BalusC · 447</sub> |
-| 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 272 | 781 | <sub>&#64;iamcryptoki · 143</sub> |
+| 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 273 | 784 | <sub>&#64;iamcryptoki · 143</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 84 | 730 | <sub>&#64;justmoon · 555</sub> |
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 374 | 636 | <sub>&#64;AlexDev404 · 112</sub> |
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 493 | <sub>&#64;johnsBeharry · 141</sub> |

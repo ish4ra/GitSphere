@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 567</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 215</sub> |
+| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 567</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 217</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>215</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>217</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–215
+### Ranks 101–217
 
 <details>
-<summary><b>Ranks 101–215</b></summary>
+<summary><b>Ranks 101–217</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1045,10 +1045,12 @@
 | 209 | [Pholoho Hlaha](https://github.com/PholohoHlaha) <sub>&#64;PholohoHlaha</sub> | **1** | 0 | 0 | 0 | 0 |
 | 210 | [Refiloe Raselane](https://github.com/raselanerefiloe) <sub>&#64;raselanerefiloe</sub> | **1** | 0 | 0 | 0 | 0 |
 | 211 | [Remobu-We&#39;re the soil](https://github.com/Remobu) <sub>&#64;Remobu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 212 | [isaack](https://github.com/mokatsana6) <sub>&#64;mokatsana6</sub> | **1** | 0 | 0 | 0 | 0 |
-| 213 | [musa-poster designs-site](https://github.com/musa-loan2025) <sub>&#64;musa-loan2025</sub> | **1** | 0 | 0 | 0 | 0 |
-| 214 | [Hlompho Mohapi](https://github.com/officialearningis4fun) <sub>&#64;officialearningis4fun</sub> | **1** | 0 | 0 | 0 | 0 |
-| 215 | [Sebolai Nkheloane](https://github.com/snkheloane) <sub>&#64;snkheloane</sub> | **1** | 0 | 0 | 0 | 0 |
+| 212 | [Attif Bhuyan](https://github.com/2SevenHail5) <sub>&#64;2SevenHail5</sub> | **1** | 0 | 0 | 0 | 0 |
+| 213 | [Afridine](https://github.com/afridine) <sub>&#64;afridine</sub> | **1** | 0 | 0 | 0 | 0 |
+| 214 | [isaack](https://github.com/mokatsana6) <sub>&#64;mokatsana6</sub> | **1** | 0 | 0 | 0 | 0 |
+| 215 | [musa-poster designs-site](https://github.com/musa-loan2025) <sub>&#64;musa-loan2025</sub> | **1** | 0 | 0 | 0 | 0 |
+| 216 | [Hlompho Mohapi](https://github.com/officialearningis4fun) <sub>&#64;officialearningis4fun</sub> | **1** | 0 | 0 | 0 | 0 |
+| 217 | [Sebolai Nkheloane](https://github.com/snkheloane) <sub>&#64;snkheloane</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1111,7 +1113,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 442 of 567 discovered developers (125 awaiting measurement).
+- **Measured:** 451 of 567 discovered developers (116 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

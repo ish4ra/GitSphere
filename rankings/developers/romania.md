@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 389</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 397</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,65 +361,65 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">118</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">149</td>
-<td><sub>Romania</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/TibixDev"><img src="https://avatars.githubusercontent.com/u/21055141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TibixDev"><b>Tibix</b></a><br><sub>&#64;TibixDev</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">48</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">8</td>
-<td><sub>bucharest</sub></td>
+<td align="right">51</td>
+<td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">149</td>
+<td><sub>Romania</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/lor6"><img src="https://avatars.githubusercontent.com/u/18684932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lor6"><b>Loredana Crusoveanu</b></a><br><sub>&#64;lor6</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">20</td>
 <td><sub>Bucharest</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aromanro"><b>Adrian Roman</b></a><br><sub>&#64;aromanro</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">29</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/icflorescu"><img src="https://avatars.githubusercontent.com/u/581999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icflorescu"><b>Ionut-Cristian Florescu</b></a><br><sub>&#64;icflorescu</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">91</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Demon000"><img src="https://avatars.githubusercontent.com/u/12939434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demon000"><b>Cosmin Tanislav</b></a><br><sub>&#64;Demon000</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">69</td>
 <td><sub>Cluj-Napoca, România</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/gabrielpreda"><img src="https://avatars.githubusercontent.com/u/4171005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielpreda"><b>Gabriel Preda</b></a><br><sub>&#64;gabrielpreda</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">51</td>
 <td><sub>Bucharest</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">8</td>
+<td><sub>bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -767,8 +767,8 @@
 | 133 | [Marilu Dobrescu](https://github.com/mariludobrescu) <sub>&#64;mariludobrescu</sub> | **168** | 33 | <sub>Bucharest Romania</sub> |
 | 134 | [clau](https://github.com/clauadv) <sub>&#64;clauadv</sub> | **164** | 16 | <sub>Ploiesti, Romania</sub> |
 | 135 | [Nicoleta Ciaușu](https://github.com/mehanix) <sub>&#64;mehanix</sub> | **163** | 46 | <sub>Romania</sub> |
-| 136 | [Diana Popa](https://github.com/dianpopa) <sub>&#64;dianpopa</sub> | **162** | 12 | <sub>Bucharest</sub> |
-| 137 | [Sergiu Nisioi](https://github.com/senisioi) <sub>&#64;senisioi</sub> | **161** | 69 | <sub>Bucharest</sub> |
+| 136 | [Sergiu Nisioi](https://github.com/senisioi) <sub>&#64;senisioi</sub> | **162** | 69 | <sub>Bucharest</sub> |
+| 137 | [Diana Popa](https://github.com/dianpopa) <sub>&#64;dianpopa</sub> | **162** | 12 | <sub>Bucharest</sub> |
 | 138 | [Popa Marius Adrian](https://github.com/mariuz) <sub>&#64;mariuz</sub> | **160** | 280 | <sub>Romania</sub> |
 | 139 | [Iulian Onofrei](https://github.com/revolter) <sub>&#64;revolter</sub> | **159** | 385 | <sub>Brasov, Romania</sub> |
 | 140 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **159** | 42 | <sub>Bacau, România</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 326</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 331</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/smixs"><img src="https://avatars.githubusercontent.com/u/32239508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smixs"><b>serge shima</b></a><br><sub>&#64;smixs</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -985,7 +985,7 @@
 | 343 | [Javohirbek](https://github.com/javokhirbekmakhmudov) <sub>&#64;javokhirbekmakhmudov</sub> | **43** | 0 | <sub>Tashkent, Uzbekistan</sub> |
 | 344 | [SarvarKhalimov](https://github.com/SarvarKh) <sub>&#64;SarvarKh</sub> | **42** | 139 | <sub>Uzbekistan</sub> |
 | 345 | [Asilbek Bekmurodov](https://github.com/Asilbek-Bekmurodov) <sub>&#64;Asilbek-Bekmurodov</sub> | **42** | 98 | <sub>Tashkent Uzbekistan</sub> |
-| 346 | [Ajmal](https://github.com/Brahm03) <sub>&#64;Brahm03</sub> | **42** | 75 | <sub>Tashkent, Uzbekistan</sub> |
+| 346 | [Ajmal](https://github.com/Brahm03) <sub>&#64;Brahm03</sub> | **42** | 76 | <sub>Tashkent, Uzbekistan</sub> |
 | 347 | [Diyorbek Olimov](https://github.com/diyorbek0309) <sub>&#64;diyorbek0309</sub> | **42** | 73 | <sub>Urgench, Uzbekistan</sub> |
 | 348 | [Asadbek](https://github.com/aad05) <sub>&#64;aad05</sub> | **42** | 68 | <sub>Uzbekistan, Namangan</sub> |
 | 349 | [Mirafzal Shavkatov](https://github.com/mirafzal) <sub>&#64;mirafzal</sub> | **42** | 64 | <sub>Tashkent, Uzbekistan</sub> |

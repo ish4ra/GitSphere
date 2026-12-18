@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 356</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 364</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1415,7 +1415,7 @@
 | 757 | [Bojan Potočnik](https://github.com/bojanpotocnik) <sub>&#64;bojanpotocnik</sub> | **9** | 50 | <sub>Slovenia</sub> |
 | 758 | [Maj Mohar](https://github.com/majmohar4) <sub>&#64;majmohar4</sub> | **9** | 49 | <sub>Slovenia</sub> |
 | 759 | [Gal Podlipnik](https://github.com/galpodlipnik1) <sub>&#64;galpodlipnik1</sub> | **9** | 41 | <sub>Slovenia</sub> |
-| 760 | [Tadej Satler, PhD](https://github.com/Poko18) <sub>&#64;Poko18</sub> | **9** | 38 | <sub>Slovenia</sub> |
+| 760 | [Tadej Satler, PhD](https://github.com/Poko18) <sub>&#64;Poko18</sub> | **9** | 39 | <sub>Slovenia</sub> |
 | 761 | [Niko Kovačič](https://github.com/nkovacic) <sub>&#64;nkovacic</sub> | **9** | 35 | <sub>Pragersko, Slovenia</sub> |
 | 762 | [Troi](https://github.com/TroiMakesGames) <sub>&#64;TroiMakesGames</sub> | **9** | 35 | <sub>Ljubljana, Slovenia</sub> |
 | 763 | [Jaka Černetič](https://github.com/jakecernet) <sub>&#64;jakecernet</sub> | **9** | 30 | <sub>Slovenia</sub> |

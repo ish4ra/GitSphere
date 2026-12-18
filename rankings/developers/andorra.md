@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 498</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟡 221</sub></a> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 498</sub> | <a href="../contributors/andorra.md">🔥<br><sub>Contributors</sub><br><sub>🟢 222</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1134,7 +1134,7 @@
 | 492 | [wisesam323](https://github.com/wisesam323) <sub>&#64;wisesam323</sub> | **0** | 0 | <sub>Andorra</sub> |
 | 493 | [Wouter Meijboom](https://github.com/Wouter-Montandor) <sub>&#64;Wouter-Montandor</sub> | **0** | 0 | <sub>Andorra</sub> |
 | 494 | [Simon Sidorov](https://github.com/wSycro) <sub>&#64;wSycro</sub> | **0** | 0 | <sub>Andorra la Vella</sub> |
-| 495 | [Xus Boya](https://github.com/xboya1) <sub>&#64;xboya1</sub> | **0** | 0 | <sub>Andorra</sub> |
+| 495 | [Xus Boya](https://github.com/xboya-ulab) <sub>&#64;xboya-ulab</sub> | **0** | 0 | <sub>Andorra</sub> |
 | 496 | [Yani](https://github.com/yanisitax) <sub>&#64;yanisitax</sub> | **0** | 0 | <sub>Andorra</sub> |
 | 497 | [PowerIsEdible](https://github.com/ZennyFuuko) <sub>&#64;ZennyFuuko</sub> | **0** | 0 | <sub>Andorra La Vella</sub> |
 | 498 | [Zero](https://github.com/Zerodevpro) <sub>&#64;Zerodevpro</sub> | **0** | 0 | <sub>Andorra</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 351</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 358</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/eythaann"><img src="https://avatars.githubusercontent.com/u/76607907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eythaann"><b>Eythan David</b></a><br><sub>&#64;eythaann</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">28</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -774,9 +774,9 @@
 | 140 | [Anthony Ismael Manotoa Moreno](https://github.com/anthonymanotoa) <sub>&#64;anthonymanotoa</sub> | **43** | 22 | <sub>Ecuador</sub> |
 | 141 | [James Wilson](https://github.com/jameswilson) <sub>&#64;jameswilson</sub> | **42** | 74 | <sub>Cuenca, Ecuador</sub> |
 | 142 | [Luis Sanchez](https://github.com/sanieni6) <sub>&#64;sanieni6</sub> | **42** | 72 | <sub>Ecuador</sub> |
-| 143 | [Juan Paucar](https://github.com/juanpaucar) <sub>&#64;juanpaucar</sub> | **42** | 39 | <sub>Quito - Ecuador - Earth Prime</sub> |
-| 144 | [Alejandro ⚡](https://github.com/alejandro-llanganate) <sub>&#64;alejandro-llanganate</sub> | **42** | 24 | <sub>Ecuador</sub> |
-| 145 | [Tomás Loor](https://github.com/thomasklz) <sub>&#64;thomasklz</sub> | **41** | 61 | <sub>Ecuador, Manabí</sub> |
+| 143 | [Tomás Loor](https://github.com/thomasklz) <sub>&#64;thomasklz</sub> | **42** | 61 | <sub>Ecuador, Manabí</sub> |
+| 144 | [Juan Paucar](https://github.com/juanpaucar) <sub>&#64;juanpaucar</sub> | **42** | 39 | <sub>Quito - Ecuador - Earth Prime</sub> |
+| 145 | [Alejandro ⚡](https://github.com/alejandro-llanganate) <sub>&#64;alejandro-llanganate</sub> | **42** | 24 | <sub>Ecuador</sub> |
 | 146 | [Pablo Alexis Zambrano](https://github.com/Alexoid1) <sub>&#64;Alexoid1</sub> | **41** | 58 | <sub>Quito - Ecuador</sub> |
 | 147 | [Dario Cabascango](https://github.com/DarioCabas) <sub>&#64;DarioCabas</sub> | **41** | 43 | <sub>Quito, Ecuador</sub> |
 | 148 | [Leonardo](https://github.com/gomezgleonardob) <sub>&#64;gomezgleonardob</sub> | **41** | 39 | <sub>Ecuador</sub> |
@@ -790,13 +790,13 @@
 | 156 | [Eduardo Raad](https://github.com/eraad) <sub>&#64;eraad</sub> | **40** | 13 | <sub>Guayaquil, Ecuador</sub> |
 | 157 | [Marlon Quinde](https://github.com/aVERA8) <sub>&#64;aVERA8</sub> | **40** | 2 | <sub>Ecuador-Milagro</sub> |
 | 158 | [Fernando Ledesma](https://github.com/f3r10) <sub>&#64;f3r10</sub> | **39** | 104 | <sub>Quito - Ecuador</sub> |
-| 159 | [Carlos V.](https://github.com/po5i) <sub>&#64;po5i</sub> | **39** | 61 | <sub>Ecuador</sub> |
-| 160 | [Steven A. Silva](https://github.com/sasilva1998) <sub>&#64;sasilva1998</sub> | **39** | 59 | <sub>Guayaquil, Ecuador</sub> |
-| 161 | [Joe Fernando Vélez Calero](https://github.com/Kimura-IV) <sub>&#64;Kimura-IV</sub> | **39** | 18 | <sub>Ecuador</sub> |
-| 162 | [SaulM12](https://github.com/SaulM12) <sub>&#64;SaulM12</sub> | **39** | 15 | <sub>Quito, Ecuador</sub> |
-| 163 | [Andreyna Navas](https://github.com/andrenavas) <sub>&#64;andrenavas</sub> | **39** | 14 | <sub>Ecuador</sub> |
-| 164 | [Roberto Esteves](https://github.com/restevesd) <sub>&#64;restevesd</sub> | **38** | 836 | <sub>Ecuador</sub> |
-| 165 | [saulfabreg Wii VC Project](https://github.com/saulfabregwiivc) <sub>&#64;saulfabregwiivc</sub> | **38** | 98 | <sub>Ecuador</sub> |
+| 159 | [Steven A. Silva](https://github.com/sasilva1998) <sub>&#64;sasilva1998</sub> | **39** | 59 | <sub>Guayaquil, Ecuador</sub> |
+| 160 | [Joe Fernando Vélez Calero](https://github.com/Kimura-IV) <sub>&#64;Kimura-IV</sub> | **39** | 18 | <sub>Ecuador</sub> |
+| 161 | [SaulM12](https://github.com/SaulM12) <sub>&#64;SaulM12</sub> | **39** | 15 | <sub>Quito, Ecuador</sub> |
+| 162 | [Andreyna Navas](https://github.com/andrenavas) <sub>&#64;andrenavas</sub> | **39** | 14 | <sub>Ecuador</sub> |
+| 163 | [Roberto Esteves](https://github.com/restevesd) <sub>&#64;restevesd</sub> | **38** | 836 | <sub>Ecuador</sub> |
+| 164 | [saulfabreg Wii VC Project](https://github.com/saulfabregwiivc) <sub>&#64;saulfabregwiivc</sub> | **38** | 98 | <sub>Ecuador</sub> |
+| 165 | [Carlos V.](https://github.com/po5i) <sub>&#64;po5i</sub> | **38** | 61 | <sub>Ecuador</sub> |
 | 166 | [Juan Pablo Cadena Aguilar](https://github.com/jpcadena) <sub>&#64;jpcadena</sub> | **38** | 60 | <sub>Guayaquil, Ecuador</sub> |
 | 167 | [Marcelo Argotti Gómez](https://github.com/margottig) <sub>&#64;margottig</sub> | **38** | 55 | <sub>Quito, Ecuador</sub> |
 | 168 | [Agustin Camino](https://github.com/acamino) <sub>&#64;acamino</sub> | **38** | 22 | <sub>Quito, Ecuador</sub> |
@@ -1504,7 +1504,7 @@
 | 846 | [Leonel](https://github.com/leonelparrales22) <sub>&#64;leonelparrales22</sub> | **9** | 67 | <sub>Quito, Ecuador</sub> |
 | 847 | [David Frías](https://github.com/Adavidfr) <sub>&#64;Adavidfr</sub> | **9** | 66 | <sub>Quito, Ecuador</sub> |
 | 848 | [David Zambrano Corral](https://github.com/yayoamigo) <sub>&#64;yayoamigo</sub> | **9** | 66 | <sub>Guayaquil, Ecuador</sub> |
-| 849 | [Ruddy Pico](https://github.com/TRASH-PROGRAMMER) <sub>&#64;TRASH-PROGRAMMER</sub> | **9** | 61 | <sub>manta -Ecuador</sub> |
+| 849 | [Ruddy Pico](https://github.com/TRASH-PROGRAMMER) <sub>&#64;TRASH-PROGRAMMER</sub> | **9** | 62 | <sub>manta -Ecuador</sub> |
 | 850 | [Roxana Torres](https://github.com/roxanalitorres) <sub>&#64;roxanalitorres</sub> | **9** | 60 | <sub>Ecuador</sub> |
 | 851 | [Juan Manuel Zaragoza](https://github.com/juanmzaragoza) <sub>&#64;juanmzaragoza</sub> | **9** | 59 | <sub>Cuenca, Ecuador</sub> |
 | 852 | [Diego Geovanny B](https://github.com/GeoannyCode) <sub>&#64;GeoannyCode</sub> | **9** | 58 | <sub>Quito, Ecuador</sub> |

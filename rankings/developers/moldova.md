@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 313</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/messsimo"><img src="https://avatars.githubusercontent.com/u/163902601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/messsimo"><b>Daniel Mihai</b></a><br><sub>&#64;messsimo</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>350</b></td>
 <td align="right">33</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/Marcel-MD"><img src="https://avatars.githubusercontent.com/u/70024859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcel-MD"><b>Marcel Vlasenco</b></a><br><sub>&#64;Marcel-MD</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 407</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 412</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1082,7 +1082,7 @@
 | 440 | [Delmond Bongha](https://github.com/delmond147) <sub>&#64;delmond147</sub> | **12** | 60 | <sub>Cameroon, Douala</sub> |
 | 441 | [Ngai Elizabeth](https://github.com/Ngai-E) <sub>&#64;Ngai-E</sub> | **12** | 60 | <sub>Cameroon</sub> |
 | 442 | [OUSMANE MERIGA](https://github.com/Agirem) <sub>&#64;Agirem</sub> | **12** | 53 | <sub>Cameroon</sub> |
-| 443 | [Esdras Fopa](https://github.com/IamdLite) <sub>&#64;IamdLite</sub> | **12** | 50 | <sub>Cameroon</sub> |
+| 443 | [Esdras Fopa](https://github.com/IamdLite) <sub>&#64;IamdLite</sub> | **12** | 51 | <sub>Cameroon</sub> |
 | 444 | [Cyril Bandolo](https://github.com/Bandolo) <sub>&#64;Bandolo</sub> | **12** | 44 | <sub>Cameroon</sub> |
 | 445 | [Ndang Essi Pierre Junior](https://github.com/EssiJunior) <sub>&#64;EssiJunior</sub> | **12** | 40 | <sub>Yaounde, Cameroon</sub> |
 | 446 | [Sandra Emma](https://github.com/sandraemma03) <sub>&#64;sandraemma03</sub> | **12** | 40 | <sub>Douala Cameroon</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,638 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,666 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

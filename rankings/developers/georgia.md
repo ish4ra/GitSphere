@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 518</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 231</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 518</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 239</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/h-mdm"><img src="https://avatars.githubusercontent.com/u/52421141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-mdm"><b>Headwind MDM</b></a><br><sub>&#64;h-mdm</sub></td>
 <td align="right"><b>418</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Iustine Abuladze st. N15, Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
@@ -781,20 +781,20 @@
 | 147 | [RatiRukhadze](https://github.com/Heyosseus) <sub>&#64;Heyosseus</sub> | **28** | 52 | <sub>Tbilisi</sub> |
 | 148 | [Artur Babichev](https://github.com/softartdev) <sub>&#64;softartdev</sub> | **27** | 57 | <sub>Tbilisi</sub> |
 | 149 | [Mikhail Mezyakov](https://github.com/aluminiumgeek) <sub>&#64;aluminiumgeek</sub> | **27** | 35 | <sub>Batumi, Georgia</sub> |
-| 150 | [Mishiko Okropiridze](https://github.com/namper) <sub>&#64;namper</sub> | **26** | 80 | <sub>Tbilisi, Georgia (საქართველო)</sub> |
-| 151 | [Alex Antonov](https://github.com/asiniy) <sub>&#64;asiniy</sub> | **26** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 152 | [Ivan Palamarchuk](https://github.com/delef) <sub>&#64;delef</sub> | **26** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 153 | [Nikita Tolkachev](https://github.com/n7olkachev) <sub>&#64;n7olkachev</sub> | **25** | 0 | <sub>Georgia, Batumi</sub> |
+| 150 | [Alex Antonov](https://github.com/asiniy) <sub>&#64;asiniy</sub> | **26** | 132 | <sub>Tbilisi, Georgia</sub> |
+| 151 | [Mishiko Okropiridze](https://github.com/namper) <sub>&#64;namper</sub> | **26** | 80 | <sub>Tbilisi, Georgia (საქართველო)</sub> |
+| 152 | [Ivan Palamarchuk](https://github.com/delef) <sub>&#64;delef</sub> | **26** | 78 | <sub>Tbilisi, Georgia</sub> |
+| 153 | [Nikita Tolkachev](https://github.com/n7olkachev) <sub>&#64;n7olkachev</sub> | **25** | 75 | <sub>Georgia, Batumi</sub> |
 | 154 | [Pridon Tetradze](https://github.com/pridont) <sub>&#64;pridont</sub> | **24** | 67 | <sub>Georgia (საქართველო)</sub> |
 | 155 | [MrDzhofik](https://github.com/MrDzhofik) <sub>&#64;MrDzhofik</sub> | **24** | 31 | <sub>Gagra, Abkhazia</sub> |
-| 156 | [George Dzotsenidze](https://github.com/Zuluft) <sub>&#64;Zuluft</sub> | **24** | 17 | <sub>Tbilisi, Georgia</sub> |
-| 157 | [Nikita](https://github.com/evansvl) <sub>&#64;evansvl</sub> | **24** | 0 | <sub>Georgia, Kutaisi</sub> |
-| 158 | [Leri Gogsadze](https://github.com/Lg0gs) <sub>&#64;Lg0gs</sub> | **24** | 0 | <sub>Tbilisi</sub> |
-| 159 | [Nika](https://github.com/nika-begiashvili) <sub>&#64;nika-begiashvili</sub> | **24** | 0 | <sub>Tbilisi,Georgia</sub> |
+| 156 | [Nika](https://github.com/nika-begiashvili) <sub>&#64;nika-begiashvili</sub> | **24** | 17 | <sub>Tbilisi,Georgia</sub> |
+| 157 | [George Dzotsenidze](https://github.com/Zuluft) <sub>&#64;Zuluft</sub> | **24** | 17 | <sub>Tbilisi, Georgia</sub> |
+| 158 | [Nikita](https://github.com/evansvl) <sub>&#64;evansvl</sub> | **24** | 11 | <sub>Georgia, Kutaisi</sub> |
+| 159 | [Leri Gogsadze](https://github.com/Lg0gs) <sub>&#64;Lg0gs</sub> | **24** | 8 | <sub>Tbilisi</sub> |
 | 160 | [Vadim Lopatiuk](https://github.com/qnub) <sub>&#64;qnub</sub> | **23** | 48 | <sub>Tbilisi, Georgia</sub> |
-| 161 | [Pataridze Givi](https://github.com/givip) <sub>&#64;givip</sub> | **23** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 162 | [Radik](https://github.com/H2xDev) <sub>&#64;H2xDev</sub> | **23** | 0 | <sub>Batumi, Georgia</sub> |
-| 163 | [Giorgi Megrelishvili](https://github.com/GiorgioMegrelli) <sub>&#64;GiorgioMegrelli</sub> | **22** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 161 | [Radik](https://github.com/H2xDev) <sub>&#64;H2xDev</sub> | **23** | 13 | <sub>Batumi, Georgia</sub> |
+| 162 | [Pataridze Givi](https://github.com/givip) <sub>&#64;givip</sub> | **23** | 11 | <sub>Tbilisi, Georgia</sub> |
+| 163 | [Giorgi Megrelishvili](https://github.com/GiorgioMegrelli) <sub>&#64;GiorgioMegrelli</sub> | **22** | 17 | <sub>Tbilisi, Georgia</sub> |
 | 164 | [Danila Nikolaev](https://github.com/dartungar) <sub>&#64;dartungar</sub> | **21** | 0 | <sub>Tbilisi</sub> |
 | 165 | [Giorgi Tskhondia](https://github.com/gigatskhondia) <sub>&#64;gigatskhondia</sub> | **21** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 166 | [Fonov Sergei](https://github.com/fonov) <sub>&#64;fonov</sub> | **20** | 0 | <sub>Tbilisi</sub> |

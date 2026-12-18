@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 390</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 398</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SuprimOjha"><img src="https://avatars.githubusercontent.com/u/219619277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprimOjha"><b>Suprim Ojha</b></a><br><sub>&#64;SuprimOjha</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">21</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -942,12 +942,12 @@
 | 300 | [Prabhat Ale](https://github.com/prabhat-123) <sub>&#64;prabhat-123</sub> | **73** | 0 | <sub>Butwal</sub> |
 | 301 | [Dilli Ram Chaudhary](https://github.com/dilliram-code) <sub>&#64;dilliram-code</sub> | **72** | 119 | <sub>Chitlang, Nepal</sub> |
 | 302 | [Nischal Baidar](https://github.com/baidarnischal) <sub>&#64;baidarnischal</sub> | **72** | 105 | <sub>Bagmati, Nepal</sub> |
-| 303 | [Ram Udgar Yadav](https://github.com/Ramudgar) <sub>&#64;Ramudgar</sub> | **72** | 79 | <sub>Kupondole, Lalitpur, Nepal</sub> |
-| 304 | [Orion](https://github.com/OrionJoshi) <sub>&#64;OrionJoshi</sub> | **72** | 77 | <sub>Kathmandu Nepal</sub> |
-| 305 | [Sandesh Katwal](https://github.com/xandemon) <sub>&#64;xandemon</sub> | **72** | 36 | <sub>Kathmandu, Nepal</sub> |
-| 306 | [Sujan Poudel](https://github.com/psuzn) <sub>&#64;psuzn</sub> | **72** | 32 | <sub>Kathmandu, Nepal</sub> |
-| 307 | [Bishal Rai](https://github.com/learningnoobi) <sub>&#64;learningnoobi</sub> | **72** | 0 | <sub>kathmandu,Jadibuti</sub> |
-| 308 | [Umesh Mehta](https://github.com/UmeshMehta1) <sub>&#64;UmeshMehta1</sub> | **71** | 113 | <sub>Nepal</sub> |
+| 303 | [Orion](https://github.com/OrionJoshi) <sub>&#64;OrionJoshi</sub> | **72** | 77 | <sub>Kathmandu Nepal</sub> |
+| 304 | [Sandesh Katwal](https://github.com/xandemon) <sub>&#64;xandemon</sub> | **72** | 36 | <sub>Kathmandu, Nepal</sub> |
+| 305 | [Sujan Poudel](https://github.com/psuzn) <sub>&#64;psuzn</sub> | **72** | 32 | <sub>Kathmandu, Nepal</sub> |
+| 306 | [Bishal Rai](https://github.com/learningnoobi) <sub>&#64;learningnoobi</sub> | **72** | 0 | <sub>kathmandu,Jadibuti</sub> |
+| 307 | [Umesh Mehta](https://github.com/UmeshMehta1) <sub>&#64;UmeshMehta1</sub> | **71** | 113 | <sub>Nepal</sub> |
+| 308 | [Ram Udgar Yadav](https://github.com/Ramudgar) <sub>&#64;Ramudgar</sub> | **71** | 79 | <sub>Kupondole, Lalitpur, Nepal</sub> |
 | 309 | [Siddhartha Khanal](https://github.com/buffmomoeveryday) <sub>&#64;buffmomoeveryday</sub> | **71** | 63 | <sub>Kathmandu, Nepal</sub> |
 | 310 | [Ananda Rimal](https://github.com/AnandaRimal) <sub>&#64;AnandaRimal</sub> | **71** | 53 | <sub>Nepal</sub> |
 | 311 | [Sanjeev Thapa](https://github.com/sanjeevlcc) <sub>&#64;sanjeevlcc</sub> | **71** | 34 | <sub>Nepal</sub> |

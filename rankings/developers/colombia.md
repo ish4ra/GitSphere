@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 426</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/victor291201"><img src="https://avatars.githubusercontent.com/u/63429860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor291201"><b>Victor Hugo Cervantes Anaya</b></a><br><sub>&#64;victor291201</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">124</td>
 <td><sub>santa marta (colombia)</sub></td>
 </tr>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/contactochronoshield-cyber"><img src="https://avatars.githubusercontent.com/u/250069304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactochronoshield-cyber"><b>Chrono Shield Systems</b></a><br><sub>&#64;contactochronoshield-cyber</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">35</td>
-<td><sub>Bogotá,Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/DeveloperMDCM"><img src="https://avatars.githubusercontent.com/u/54366580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeveloperMDCM"><b>MDCM</b></a><br><sub>&#64;DeveloperMDCM</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">60</td>
 <td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/contactochronoshield-cyber"><img src="https://avatars.githubusercontent.com/u/250069304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactochronoshield-cyber"><b>Chrono Shield Systems</b></a><br><sub>&#64;contactochronoshield-cyber</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">35</td>
+<td><sub>Bogotá,Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -997,11 +997,11 @@
 | 355 | [Sebastian Ospina](https://github.com/Ethodeus) <sub>&#64;Ethodeus</sub> | **89** | 14 | <sub>Bogota, Colombia</sub> |
 | 356 | [Unidad de Ciencia de Datos](https://github.com/ucd-dnp) <sub>&#64;ucd-dnp</sub> | **89** | 9 | <sub>Bogotá, Colombia</sub> |
 | 357 | [ANDRES PEREZ DIAZ](https://github.com/ruedalibre) <sub>&#64;ruedalibre</sub> | **89** | 1 | <sub>Colombia</sub> |
-| 358 | [Paulo Suzart](https://github.com/paulosuzart) <sub>&#64;paulosuzart</sub> | **89** | 0 | <sub>Medellín</sub> |
-| 359 | [Juan Roa](https://github.com/roadev) <sub>&#64;roadev</sub> | **88** | 135 | <sub>Cali, Colombia</sub> |
-| 360 | [AG](https://github.com/psirusteam) <sub>&#64;psirusteam</sub> | **88** | 63 | <sub>Colombia</sub> |
-| 361 | [P. kenneth](https://github.com/kenpulicorre) <sub>&#64;kenpulicorre</sub> | **88** | 33 | <sub>Colombia</sub> |
-| 362 | [Gerson Lázaro](https://github.com/GersonLazaro) <sub>&#64;GersonLazaro</sub> | **88** | 15 | <sub>Bogotá, Colombia</sub> |
+| 358 | [Juan Roa](https://github.com/roadev) <sub>&#64;roadev</sub> | **88** | 135 | <sub>Cali, Colombia</sub> |
+| 359 | [AG](https://github.com/psirusteam) <sub>&#64;psirusteam</sub> | **88** | 63 | <sub>Colombia</sub> |
+| 360 | [P. kenneth](https://github.com/kenpulicorre) <sub>&#64;kenpulicorre</sub> | **88** | 33 | <sub>Colombia</sub> |
+| 361 | [Gerson Lázaro](https://github.com/GersonLazaro) <sub>&#64;GersonLazaro</sub> | **88** | 15 | <sub>Bogotá, Colombia</sub> |
+| 362 | [Paulo Suzart](https://github.com/paulosuzart) <sub>&#64;paulosuzart</sub> | **88** | 0 | <sub>Medellín</sub> |
 | 363 | [Juan Marcos Caicedo Mejía](https://github.com/juanmarcosdev) <sub>&#64;juanmarcosdev</sub> | **87** | 85 | <sub>Cali, Colombia</sub> |
 | 364 | [Juan M. Reyes G.](https://github.com/seyerman) <sub>&#64;seyerman</sub> | **87** | 57 | <sub>Cali, Colombia</sub> |
 | 365 | [Leonardo Calderon](https://github.com/leocjj) <sub>&#64;leocjj</sub> | **87** | 32 | <sub>Cali, Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,032 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,065 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

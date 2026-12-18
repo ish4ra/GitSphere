@@ -5,7 +5,7 @@
 "country": {"code":"CG","name":"Republic of the Congo","slug":"republic-of-the-congo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":11,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":5,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":123,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHKurpQ","name":"GoldHen-Cheats-PKG","nameWithOwner":"chronoss09/GoldHen-Cheats-PKG","url":"https://github.com/chronoss09/GoldHen-Cheats-PKG","description":"Your cheats kingdom to use with the GoldHen Hen on PS4 Jailbreak !!!","stars":155,"forks":10,"primaryLanguage":null,"license":null,"createdAt":"2022-04-13T00:10:08Z","pushedAt":"2025-10-20T23:55:43Z","archived":false,"owner":{"login":"chronoss09","name":"Chronoss","type":"User","url":"https://github.com/chronoss09","location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTM0MjQ5NTQ=","name":"gluon-mobilenet-yolov3","nameWithOwner":"sufeidechabei/gluon-mobilenet-yolov3","url":"https://github.com/sufeidechabei/gluon-mobilenet-yolov3","description":"Gluon-Mobilenet-yolov3","stars":98,"forks":33,"primaryLanguage":"Python","license":null,"createdAt":"2018-10-17T08:46:04Z","pushedAt":"2020-05-14T15:09:52Z","archived":false,"owner":{"login":"sufeidechabei","name":"Hao Zhang","type":"User","url":"https://github.com/sufeidechabei","location":"刚果","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOT8kfeQ","name":"GoFetch","nameWithOwner":"jxsey19/GoFetch","url":"https://github.com/jxsey19/GoFetch","description":"A Neofetch inspired program, made in Golang.","stars":6,"forks":0,"primaryLanguage":"Go","license":null,"createdAt":"2026-08-18T15:48:23Z","pushedAt":"2026-08-21T15:18:04Z","archived":false,"owner":{"login":"jxsey19","name":"Jxsé","type":"User","url":"https://github.com/jxsey19","location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-15"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzNjk3NzgzMw==","name":"QuickBooking","nameWithOwner":"knowledge-sharing-campaign/QuickBooking","url":"https://github.com/knowledge-sharing-campaign/QuickBooking","description":"A python web app for the knowledge sharing campaign","stars":5,"forks":7,"primaryLanguage":"HTML","license":{"spdxId":"GPL-2.0"},"createdAt":"2015-06-06T11:32:42Z","pushedAt":"2020-10-07T07:24:35Z","archived":false,"owner":{"login":"knowledge-sharing-campaign","name":"Knowledge Sharing Campaign (KSC)","type":"Organization","url":"https://github.com/knowledge-sharing-campaign","location":"Congo (Brazzaville)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "a3518373700c1644",
-"updatedAt": "2026-12-18T02:57:42.944Z",
+"contentHash": "13ee689346b13e3c",
+"updatedAt": "2026-12-18T05:33:09.040Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-18T02:57:42.944Z"
+"generatedAt": "2026-12-18T05:33:09.040Z"
 }

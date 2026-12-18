@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 317</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 324</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,7 +846,7 @@
 | 212 | [Md Sharif](https://github.com/mdsharifremon) <sub>&#64;mdsharifremon</sub> | **9** | 24 | <sub>Doha, Qatar</sub> |
 | 213 | [Islam Hafez](https://github.com/islamhafez0) <sub>&#64;islamhafez0</sub> | **9** | 20 | <sub>Qatar, Doha</sub> |
 | 214 | [Reza Moghaddam](https://github.com/rm1dev) <sub>&#64;rm1dev</sub> | **9** | 20 | <sub>Qatar</sub> |
-| 215 | [Vyshnav Rajesh](https://github.com/vyshnvv) <sub>&#64;vyshnvv</sub> | **9** | 18 | <sub>Doha, Qatar</sub> |
+| 215 | [Vyshnav Rajesh](https://github.com/vyshnvv) <sub>&#64;vyshnvv</sub> | **9** | 19 | <sub>Doha, Qatar</sub> |
 | 216 | [Rana Ayman](https://github.com/RanaAymann) <sub>&#64;RanaAymann</sub> | **9** | 13 | <sub>Doha, Qatar</sub> |
 | 217 | [Huzaifa](https://github.com/getawife) <sub>&#64;getawife</sub> | **9** | 12 | <sub>Qatar</sub> |
 | 218 | [Aysha Sithara](https://github.com/Aysha-sithara) <sub>&#64;Aysha-sithara</sub> | **9** | 9 | <sub>Qatar</sub> |

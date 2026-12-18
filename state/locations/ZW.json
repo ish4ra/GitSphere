@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T21:26:17.458Z",
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Zimbabwe","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:43:08Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:26:17.458Z","stats":{"splits":30,"leaves":30,"pages":96}},
+"specIndex": 1,
+"active": {"term":"Zimbabwe","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-18T05:08:23.165Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":126,"pages":96,"accounts":3632},
-"updatedAt": "2026-11-24T21:26:17.458Z"
+"stats": {"requests":132,"pages":102,"accounts":3892},
+"updatedAt": "2026-12-18T05:08:23.165Z"
 }

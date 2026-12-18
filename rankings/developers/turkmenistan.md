@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 791</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 281</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 791</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 288</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -812,31 +812,31 @@
 | 178 | [ChinGiz](https://github.com/CodeAssasinKing) <sub>&#64;CodeAssasinKing</sub> | **8** | 7 | <sub>Turkmenistan</sub> |
 | 179 | [Gurbangeldi](https://github.com/GurbanMC) <sub>&#64;GurbanMC</sub> | **8** | 3 | <sub>Turkemenistan/Ashgabat</sub> |
 | 180 | [Myrat](https://github.com/myrat1334) <sub>&#64;myrat1334</sub> | **8** | 3 | <sub>Turkmenistan</sub> |
-| 181 | [Suxanoff](https://github.com/The-Suhan) <sub>&#64;The-Suhan</sub> | **8** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 182 | [Mekan Baýlyýew](https://github.com/mekanio20) <sub>&#64;mekanio20</sub> | **7** | 37 | <sub>Turkmenistan</sub> |
-| 183 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **7** | 31 | <sub>Ashgabat, Turkmenistan</sub> |
-| 184 | [Mekan Agamyradov](https://github.com/Mekan-developer) <sub>&#64;Mekan-developer</sub> | **7** | 27 | <sub>Turkmenistan, Ashgabat</sub> |
-| 185 | [Merdan Kuliyev](https://github.com/KuliyevMerdan) <sub>&#64;KuliyevMerdan</sub> | **7** | 25 | <sub>Ashgabat, Turkmenistan</sub> |
-| 186 | [Muhammetali Ashyrmuhammedov](https://github.com/mali-ab) <sub>&#64;mali-ab</sub> | **7** | 17 | <sub>Turkmenistan</sub> |
-| 187 | [Jasur Babajanow](https://github.com/jasurbabajanow) <sub>&#64;jasurbabajanow</sub> | **7** | 15 | <sub>Ashgabat</sub> |
-| 188 | [Allaberdi Yazkhanov](https://github.com/yazkhanov93) <sub>&#64;yazkhanov93</sub> | **7** | 15 | <sub>Mary, Turkmenistan</sub> |
-| 189 | [Muhammet Ashirov](https://github.com/maaadOne) <sub>&#64;maaadOne</sub> | **7** | 14 | <sub>Ashgabat</sub> |
-| 190 | [Rowshen](https://github.com/luxx77) <sub>&#64;luxx77</sub> | **7** | 13 | <sub>Ashgabat</sub> |
-| 191 | [Orazow Oraz](https://github.com/mrxacker) <sub>&#64;mrxacker</sub> | **7** | 13 | <sub>Turkmenistan, Ashgabat</sub> |
-| 192 | [Yusup Charyyev](https://github.com/yusupcharyyev) <sub>&#64;yusupcharyyev</sub> | **7** | 13 | <sub>Turkmenistan</sub> |
-| 193 | [Abdyleziz Sopyyev](https://github.com/mad808) <sub>&#64;mad808</sub> | **7** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
-| 194 | [Ayshirin](https://github.com/Ayshyrin) <sub>&#64;Ayshyrin</sub> | **7** | 9 | <sub>Turkmenistan</sub> |
-| 195 | [Muhammetmyrat Shamuradov](https://github.com/cl0777) <sub>&#64;cl0777</sub> | **7** | 9 | <sub>169, Andalyp street, Ashgabat c…</sub> |
-| 196 | [Mergen Taganow](https://github.com/MergenTaganow) <sub>&#64;MergenTaganow</sub> | **7** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
-| 197 | [Kakamyrat](https://github.com/kervenov) <sub>&#64;kervenov</sub> | **7** | 8 | <sub>Ashgabat, Turkmenistan</sub> |
-| 198 | [Dovlet Sohratov](https://github.com/drugprirody) <sub>&#64;drugprirody</sub> | **7** | 7 | <sub>Turkmenabat, Turkmenistan</sub> |
-| 199 | [Alibeg Begow](https://github.com/alibeg-begow) <sub>&#64;alibeg-begow</sub> | **7** | 6 | <sub>Ashgabat, Turkmenistan</sub> |
-| 200 | [Aegon Targaryen](https://github.com/kurbanow09) <sub>&#64;kurbanow09</sub> | **7** | 5 | <sub>Ashgabat</sub> |
-| 201 | [Kemal Atdayev](https://github.com/atdayev) <sub>&#64;atdayev</sub> | **7** | 4 | <sub>Ashgabat, Turkmenistan</sub> |
-| 202 | [Gurban](https://github.com/gurban29) <sub>&#64;gurban29</sub> | **7** | 4 | <sub>Ashgabat, Turkmenistan</sub> |
-| 203 | [Nyyaz](https://github.com/nyyazxu) <sub>&#64;nyyazxu</sub> | **7** | 4 | <sub>Turkmenistan, Ashgabat</sub> |
-| 204 | [Dovlet Odeberdiyev](https://github.com/odeberdiyev) <sub>&#64;odeberdiyev</sub> | **7** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 205 | [yazmyrat](https://github.com/yazmyrathudaynazarow) <sub>&#64;yazmyrathudaynazarow</sub> | **7** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
+| 181 | [Mekan Baýlyýew](https://github.com/mekanio20) <sub>&#64;mekanio20</sub> | **7** | 37 | <sub>Turkmenistan</sub> |
+| 182 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **7** | 31 | <sub>Ashgabat, Turkmenistan</sub> |
+| 183 | [Mekan Agamyradov](https://github.com/Mekan-developer) <sub>&#64;Mekan-developer</sub> | **7** | 27 | <sub>Turkmenistan, Ashgabat</sub> |
+| 184 | [Merdan Kuliyev](https://github.com/KuliyevMerdan) <sub>&#64;KuliyevMerdan</sub> | **7** | 25 | <sub>Ashgabat, Turkmenistan</sub> |
+| 185 | [Muhammetali Ashyrmuhammedov](https://github.com/mali-ab) <sub>&#64;mali-ab</sub> | **7** | 17 | <sub>Turkmenistan</sub> |
+| 186 | [Jasur Babajanow](https://github.com/jasurbabajanow) <sub>&#64;jasurbabajanow</sub> | **7** | 15 | <sub>Ashgabat</sub> |
+| 187 | [Allaberdi Yazkhanov](https://github.com/yazkhanov93) <sub>&#64;yazkhanov93</sub> | **7** | 15 | <sub>Mary, Turkmenistan</sub> |
+| 188 | [Muhammet Ashirov](https://github.com/maaadOne) <sub>&#64;maaadOne</sub> | **7** | 14 | <sub>Ashgabat</sub> |
+| 189 | [Rowshen](https://github.com/luxx77) <sub>&#64;luxx77</sub> | **7** | 13 | <sub>Ashgabat</sub> |
+| 190 | [Orazow Oraz](https://github.com/mrxacker) <sub>&#64;mrxacker</sub> | **7** | 13 | <sub>Turkmenistan, Ashgabat</sub> |
+| 191 | [Yusup Charyyev](https://github.com/yusupcharyyev) <sub>&#64;yusupcharyyev</sub> | **7** | 13 | <sub>Turkmenistan</sub> |
+| 192 | [Abdyleziz Sopyyev](https://github.com/mad808) <sub>&#64;mad808</sub> | **7** | 12 | <sub>Ashgabat, Turkmenistan</sub> |
+| 193 | [Ayshirin](https://github.com/Ayshyrin) <sub>&#64;Ayshyrin</sub> | **7** | 9 | <sub>Turkmenistan</sub> |
+| 194 | [Muhammetmyrat Shamuradov](https://github.com/cl0777) <sub>&#64;cl0777</sub> | **7** | 9 | <sub>169, Andalyp street, Ashgabat c…</sub> |
+| 195 | [Mergen Taganow](https://github.com/MergenTaganow) <sub>&#64;MergenTaganow</sub> | **7** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
+| 196 | [Kakamyrat](https://github.com/kervenov) <sub>&#64;kervenov</sub> | **7** | 8 | <sub>Ashgabat, Turkmenistan</sub> |
+| 197 | [Dovlet Sohratov](https://github.com/drugprirody) <sub>&#64;drugprirody</sub> | **7** | 7 | <sub>Turkmenabat, Turkmenistan</sub> |
+| 198 | [Alibeg Begow](https://github.com/alibeg-begow) <sub>&#64;alibeg-begow</sub> | **7** | 6 | <sub>Ashgabat, Turkmenistan</sub> |
+| 199 | [Aegon Targaryen](https://github.com/kurbanow09) <sub>&#64;kurbanow09</sub> | **7** | 5 | <sub>Ashgabat</sub> |
+| 200 | [Kemal Atdayev](https://github.com/atdayev) <sub>&#64;atdayev</sub> | **7** | 4 | <sub>Ashgabat, Turkmenistan</sub> |
+| 201 | [Gurban](https://github.com/gurban29) <sub>&#64;gurban29</sub> | **7** | 4 | <sub>Ashgabat, Turkmenistan</sub> |
+| 202 | [Nyyaz](https://github.com/nyyazxu) <sub>&#64;nyyazxu</sub> | **7** | 4 | <sub>Turkmenistan, Ashgabat</sub> |
+| 203 | [Dovlet Odeberdiyev](https://github.com/odeberdiyev) <sub>&#64;odeberdiyev</sub> | **7** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
+| 204 | [yazmyrat](https://github.com/yazmyrathudaynazarow) <sub>&#64;yazmyrathudaynazarow</sub> | **7** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
+| 205 | [Suxanoff](https://github.com/The-Suhan) <sub>&#64;The-Suhan</sub> | **7** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
 | 206 | [Merdan Ashmakov](https://github.com/ashmakov-merdan) <sub>&#64;ashmakov-merdan</sub> | **7** | 1 | <sub>Turkmenistan</sub> |
 | 207 | [dovlet](https://github.com/hallayevd) <sub>&#64;hallayevd</sub> | **7** | 1 | <sub>Ashgabat, Turkmenistan</sub> |
 | 208 | [Dowlpack](https://github.com/Dowlpack) <sub>&#64;Dowlpack</sub> | **7** | 0 | <sub>Ashgabat</sub> |
@@ -1459,7 +1459,7 @@
 | :-- | --: | :-- | :-- |
 | Ashgabat | 288 | ████████ | #2 <a href="https://github.com/evgeniy-dammer">&#64;evgeniy-dammer</a> |
 | Balkan | 19 | ▌ | #241 <a href="https://github.com/sekuchu">&#64;sekuchu</a> |
-| Mary | 18 | ▌ | #188 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
+| Mary | 18 | ▌ | #187 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
 | Turkmenabat | 11 | ▎ | #22 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
 | Ashgabat Turkmenistan | 7 | ▎ | #52 <a href="https://github.com/wekilos">&#64;wekilos</a> |
 | Turkmenistan Ashgabat | 6 | ▏ | #73 <a href="https://github.com/Ezkahan">&#64;Ezkahan</a> |

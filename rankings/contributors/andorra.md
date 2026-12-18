@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 221</sub> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 222</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>221</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>222</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/AdrianMastronardi"><img src="https://avatars.githubusercontent.com/u/7809331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianMastronardi"><b>Adrian Mastronardi</b></a><br><sub>&#64;AdrianMastronardi · 10 followers</sub></td>
+<td align="right"><b>1,245</b></td>
+<td align="right">728</td>
+<td align="right">276</td>
+<td align="right">0</td>
+<td align="right">231</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana · 55 followers</sub></td>
 <td align="right"><b>1,201</b></td>
 <td align="right">700</td>
 <td align="right">440</td>
 <td align="right">2</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/AdrianMastronardi"><img src="https://avatars.githubusercontent.com/u/7809331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdrianMastronardi"><b>Adrian Mastronardi</b></a><br><sub>&#64;AdrianMastronardi · 10 followers</sub></td>
-<td align="right"><b>1,179</b></td>
-<td align="right">685</td>
-<td align="right">261</td>
-<td align="right">0</td>
-<td align="right">223</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–221
+### Ranks 101–222
 
 <details>
-<summary><b>Ranks 101–221</b></summary>
+<summary><b>Ranks 101–222</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1055,6 +1055,7 @@
 | 219 | [Gabriel Hernandez](https://github.com/suprimeeccc) <sub>&#64;suprimeeccc</sub> | **1** | 0 | 0 | 0 | 0 |
 | 220 | [TABMA, S.A.](https://github.com/tabmagroup) <sub>&#64;tabmagroup</sub> | **1** | 0 | 0 | 0 | 0 |
 | 221 | [TortillaVoladora](https://github.com/TortillaVoladora) <sub>&#64;TortillaVoladora</sub> | **1** | 0 | 0 | 0 | 0 |
+| 222 | [Wouter Meijboom](https://github.com/Wouter-Montandor) <sub>&#64;Wouter-Montandor</sub> | **1** | 0 | 0 | 0 | 1 |
 
 </details>
 
@@ -1067,9 +1068,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **563** | #3 |
 | 🥈 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **495** | #1 |
-| 🥉 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **440** | #5 |
+| 🥉 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **440** | #6 |
 | 4 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **437** | #4 |
-| 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **261** | #6 |
+| 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **211** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **185** | #11 |
 | 8 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #23 |
@@ -1102,7 +1103,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **390** | #3 |
-| 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **223** | #6 |
+| 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **231** | #5 |
 | 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #26 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **135** | #11 |
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #4 |
@@ -1117,8 +1118,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 490 of 498 discovered developers (8 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 498 of 498 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

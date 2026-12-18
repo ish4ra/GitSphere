@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 314</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 321</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/mabushelbaia"><img src="https://avatars.githubusercontent.com/u/47891125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabushelbaia"><b>Mohammad Abu-Shelbaia</b></a><br><sub>&#64;mabushelbaia</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>

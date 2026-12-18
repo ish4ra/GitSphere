@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 322</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">50</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -1110,7 +1110,7 @@
 | 468 | [FelixMin](https://github.com/felixmin111) <sub>&#64;felixmin111</sub> | **11** | 54 | <sub>Myanmar</sub> |
 | 469 | [Phyoe Min Thant](https://github.com/PMinThant) <sub>&#64;PMinThant</sub> | **11** | 53 | <sub>Yangon, Myanmar</sub> |
 | 470 | [Phyo Myat Min](https://github.com/Phyomyatmin646) <sub>&#64;Phyomyatmin646</sub> | **11** | 47 | <sub>Myanmar Yangon</sub> |
-| 471 | [Thaw Thu Han](https://github.com/ThawThuHan) <sub>&#64;ThawThuHan</sub> | **11** | 41 | <sub>Myanmar</sub> |
+| 471 | [Thaw Thu Han](https://github.com/ThawThuHan) <sub>&#64;ThawThuHan</sub> | **11** | 42 | <sub>Myanmar</sub> |
 | 472 | [Kaungmyatkyaw2](https://github.com/Kaungmyatkyaw2) <sub>&#64;Kaungmyatkyaw2</sub> | **11** | 40 | <sub>Myanmar</sub> |
 | 473 | [Pyae Phyo Hlaing](https://github.com/pyaephyo11979) <sub>&#64;pyaephyo11979</sub> | **11** | 37 | <sub>Myanmar</sub> |
 | 474 | [Kaung Myat San](https://github.com/lucasdmarshall) <sub>&#64;lucasdmarshall</sub> | **11** | 35 | <sub>Yangon, Myanmar</sub> |

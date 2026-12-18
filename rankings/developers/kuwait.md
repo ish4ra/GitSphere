@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 289</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 295</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/abdallahelsokary"><img src="https://avatars.githubusercontent.com/u/14831376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahelsokary"><b>Abdallah Elsokary</b></a><br><sub>&#64;abdallahelsokary</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
@@ -1269,12 +1269,12 @@
 | 619 | [beshr](https://github.com/beshrismael) <sub>&#64;beshrismael</sub> | **1** | 14 | <sub>kuwait</sub> |
 | 620 | [Marc Esso](https://github.com/e55o) <sub>&#64;e55o</sub> | **1** | 14 | <sub>Kuwait</sub> |
 | 621 | [Fakhruddin Tahery](https://github.com/ftahery) <sub>&#64;ftahery</sub> | **1** | 14 | <sub>Kuwait</sub> |
-| 622 | [vijinsvijay](https://github.com/v1j1n) <sub>&#64;v1j1n</sub> | **1** | 14 | <sub>Kuwait</sub> |
-| 623 | [Alaoy24](https://github.com/ALALOY24) <sub>&#64;ALALOY24</sub> | **1** | 13 | <sub>Kuwait</sub> |
-| 624 | [wassim](https://github.com/wmoukhaiber) <sub>&#64;wmoukhaiber</sub> | **1** | 13 | <sub>kuwait</sub> |
-| 625 | [hussam maher](https://github.com/HusamMaher) <sub>&#64;HusamMaher</sub> | **1** | 12 | <sub>kuwait</sub> |
-| 626 | [Kunal Jawalkar](https://github.com/kunaljawalkar) <sub>&#64;kunaljawalkar</sub> | **1** | 12 | <sub>Kuwait</sub> |
-| 627 | [Mohamed Nabel Abdeldayem](https://github.com/mohamednabel91) <sub>&#64;mohamednabel91</sub> | **1** | 12 | <sub>Kuwait</sub> |
+| 622 | [Mohamed Nabel Abdeldayem](https://github.com/mohamednabel91) <sub>&#64;mohamednabel91</sub> | **1** | 14 | <sub>Kuwait</sub> |
+| 623 | [vijinsvijay](https://github.com/v1j1n) <sub>&#64;v1j1n</sub> | **1** | 14 | <sub>Kuwait</sub> |
+| 624 | [Alaoy24](https://github.com/ALALOY24) <sub>&#64;ALALOY24</sub> | **1** | 13 | <sub>Kuwait</sub> |
+| 625 | [wassim](https://github.com/wmoukhaiber) <sub>&#64;wmoukhaiber</sub> | **1** | 13 | <sub>kuwait</sub> |
+| 626 | [hussam maher](https://github.com/HusamMaher) <sub>&#64;HusamMaher</sub> | **1** | 12 | <sub>kuwait</sub> |
+| 627 | [Kunal Jawalkar](https://github.com/kunaljawalkar) <sub>&#64;kunaljawalkar</sub> | **1** | 12 | <sub>Kuwait</sub> |
 | 628 | [Lateefa Albalool](https://github.com/albalool) <sub>&#64;albalool</sub> | **1** | 11 | <sub>kuwait</sub> |
 | 629 | [Abdulrahim Hannure](https://github.com/arhannure2) <sub>&#64;arhannure2</sub> | **1** | 11 | <sub>Kuwait</sub> |
 | 630 | [Aziz Bohra](https://github.com/azizbohra) <sub>&#64;azizbohra</sub> | **1** | 11 | <sub>Kuwait City</sub> |

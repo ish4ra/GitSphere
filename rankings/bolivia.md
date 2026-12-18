@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 377</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 385</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/SamuelRioTz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamuelRioTz/SimpleDisplay"><b>SamuelRioTz/SimpleDisplay</b></a><br><sub>Lightweight macOS menu bar app to manage displays and create virtual monitors</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">16</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/jamerbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamerbi/Taskban"><b>jamerbi/Taskban</b></a><br><sub>A personal productivity tool developed with C# and XAML.</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">10</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/SamuelRioTz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamuelRioTz/SimpleDisplay"><b>SamuelRioTz/SimpleDisplay</b></a><br><sub>Lightweight macOS menu bar app to manage displays and create virtual monitors</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">16</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -741,12 +741,12 @@
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | JavaScript | 4 | █▍ | 134 | #40 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | C | 4 | █▍ | 132 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
-| Swift | 3 | █ | 131 | #27 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
+| Swift | 3 | █ | 132 | #26 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
 | Jupyter Notebook | 3 | █ | 88 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | Ruby | 2 | ▋ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
 | C++ | 2 | ▋ | 548 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
 | Go | 2 | ▋ | 152 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
-| C# | 2 | ▋ | 95 | #26 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
+| C# | 2 | ▋ | 95 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Shell | 2 | ▋ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▋ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
 | HTML | 2 | ▋ | 62 | #47 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
